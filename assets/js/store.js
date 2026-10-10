@@ -1,0 +1,102 @@
+/* store.js — 数据加载与缓存
+ *
+ * 职责：
+ *  1. 加载 geo/ 下的边界数据（世界 TopoJSON / 中国·省·市 GeoJSON）
+ *  2. 加载 data/places/{adcode}.json 条目
+ *  3. 维护 adcode → 层级 的映射，供地图下钻决策
+ *
+ * 世界地图的特殊处理：world-atlas 用 ISO 3166-1 数字码（中国=156），
+ * 而中国行政区划用 adcode（中国=100000）。这里做一次映射。
+ */
+
+const Store = (() => {
+  // 世界地图中，可下钻到中国地图的国家 → 对应 adcode
+  const WORLD_TO_ADCODE = {
+    "156": "100000",   // China → 中国
+  };
+  // 反向：adcode → 世界地图 id
+  const ADCODE_TO_WORLD = { "100000": "156" };
+
+  const geoCache = new Map();
+  const placeCache = new Map();
+  let index = null;
+
+  async function getJSON(url) {
+    const res = await fetch(url, { cache: "no-cache" });
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText} — ${url}`);
+    return res.json();
+  }
+
+  /** 加载边界数据。key 为 "world" 或 adcode 字符串。 */
+  async function geo(key) {
+    if (geoCache.has(key)) return geoCache.get(key);
+    const file = key === "world" ? "world-110m.json" : `${key}.json`;
+    const data = await getJSON(`geo/${file}`);
+    geoCache.set(key, data);
+    return data;
+  }
+
+  /** 该 key 是否已有本地边界缓存（不发起网络请求）。 */
+  function hasGeo(key) {
+    return geoCache.has(key);
+  }
+
+  /** 加载条目索引（只含已建条目）。 */
+  async function getIndex() {
+    if (index) return index;
+    try {
+      index = await getJSON("data/index.json");
+    } catch {
+      index = { places: [] };
+    }
+    return index;
+  }
+
+  /** 加载单个条目，不存在返回 null。 */
+  async function place(adcode) {
+    if (placeCache.has(adcode)) return placeCache.get(adcode);
+    let data = null;
+    try {
+      data = await getJSON(`data/places/${adcode}.json`);
+    } catch {
+      data = null;
+    }
+    placeCache.set(adcode, data);
+    return data;
+  }
+
+  /**
+   * 尝试加载某 adcode 的「下级」边界（用于下钻）。
+   * 世界 → 若该国有中国映射则返回中国；否则 null。
+   * 中国 adcode → geo/{adcode}.json，404 则 null（区县无下级）。
+   */
+  async function childGeo(adcode) {
+    if (adcode === "world") return geo("world");
+    const mapped = WORLD_TO_ADCODE[adcode];
+    if (mapped) return geo(mapped);
+    try {
+      return await geo(adcode);
+    } catch {
+      return null;
+    }
+  }
+
+  /** 归一化：TopoJSON → GeoJSON FeatureCollection；GeoJSON 原样返回。 */
+  function toFeatureCollection(data) {
+    if (!data) return null;
+    if (data.type === "Topology") {
+      const key = Object.keys(data.objects)[0];
+      return topojson.feature(data, data.objects[key]);
+    }
+    if (data.type === "FeatureCollection") return data;
+    if (data.type === "Feature") return { type: "FeatureCollection", features: [data] };
+    return null;
+  }
+
+  /** 世界 Feature 的 id → adcode（若有）。 */
+  function worldIdToAdcode(id) {
+    return WORLD_TO_ADCODE[String(id)] || null;
+  }
+
+  return { geo, hasGeo, getIndex, place, childGeo, toFeatureCollection, worldIdToAdcode, getJSON };
+})();

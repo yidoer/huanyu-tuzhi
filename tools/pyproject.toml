@@ -1,0 +1,9 @@
+[project]
+name = "huanyu-tuzhi-tools"
+version = "1.0.0"
+description = "寰宇图志 — 边界抓取与条目校验工具"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.uv]
+package = false

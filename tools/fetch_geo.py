@@ -1,0 +1,73 @@
+"""fetch_geo.py — 从 DataV GeoAtlas 抓取行政区边界并缓存到 geo/。
+
+用法：
+    uv run python fetch_geo.py --adcode 410000
+    uv run python fetch_geo.py --adcode 410000 410100 411500
+    uv run python fetch_geo.py --henan          # 河南全省 + 18 市
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+GEO = ROOT / "geo"
+BASE = "https://geo.datav.aliyun.com/areas_v3/bound/{adcode}_full.json"
+
+# 河南 18 个地级市（含济源省直辖）
+HENAN_CITIES = [
+    "410100", "410200", "410300", "410400", "410500", "410600",
+    "410700", "410800", "410900", "411000", "411100", "411200",
+    "411300", "411400", "411500", "411600", "411700", "419001",
+]
+CHINA = "100000"
+HENAN = "410000"
+
+
+def fetch(adcode: str) -> bool:
+    GEO.mkdir(parents=True, exist_ok=True)
+    url = BASE.format(adcode=adcode)
+    out = GEO / f"{adcode}.json"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "huanyu-tuzhi/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = r.read()
+        # 校验是合法 JSON 且有 features
+        obj = json.loads(data)
+        n = len(obj.get("features", []))
+        out.write_bytes(data)
+        print(f"  ✓ {adcode}  ({n} 个下级)  {len(data)//1024}KB")
+        return True
+    except urllib.error.HTTPError as e:
+        print(f"  ✗ {adcode}  HTTP {e.code}（区县通常无下级，属正常）")
+    except Exception as e:
+        print(f"  ✗ {adcode}  {e}")
+    return False
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="抓取行政区边界到 geo/")
+    ap.add_argument("--adcode", nargs="*", default=[], help="要抓取的 adcode")
+    ap.add_argument("--henan", action="store_true", help="抓取河南全省及 18 市")
+    args = ap.parse_args()
+
+    targets = list(args.adcode)
+    if args.henan:
+        targets = [CHINA, HENAN] + HENAN_CITIES
+
+    if not targets:
+        ap.print_help()
+        return 1
+
+    print(f"抓取 {len(targets)} 个边界到 {GEO}")
+    ok = sum(fetch(a) for a in targets)
+    print(f"完成：{ok}/{len(targets)} 成功")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

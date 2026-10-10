@@ -1,0 +1,94 @@
+"""fetch_images.py — 下载条目中的实物图到本地 assets/img/，并回写站内路径。
+
+用法：
+    uv run python fetch_images.py --all              # 处理所有条目
+    uv run python fetch_images.py --adcode 410100    # 只处理某条目
+    uv run python fetch_images.py --all --dry-run    # 只报告，不下载
+
+只处理 images[].src 为 http(s) 外链的条目；下载后：
+  - 存为 assets/img/{adcode}-{n}.{ext}
+  - 把 images[].src 改写为站内相对路径 assets/img/...
+  - 记录原始外链到 images[].origin
+失败不影响其他条目。
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import mimetypes
+import re
+import sys
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PLACES = ROOT / "data" / "places"
+IMG = ROOT / "assets" / "img"
+
+UA = {"User-Agent": "Mozilla/5.0 (compatible; huanyu-tuzhi/1.0; +local)"}
+EXT_BY_MIME = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp",
+               "image/gif": ".gif", "image/svg+xml": ".svg"}
+
+
+def download(url: str, dest_base: Path) -> str | None:
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=45) as r:
+        data = r.read()
+        ctype = (r.headers.get("Content-Type") or "").split(";")[0].strip()
+    if not ctype.startswith("image/"):
+        return None
+    ext = EXT_BY_MIME.get(ctype)
+    if not ext:
+        ext = Path(re.sub(r"[?#].*$", "", url)).suffix or ".jpg"
+    dest = dest_base.with_suffix(ext)
+    dest.write_bytes(data)
+    return dest.name
+
+
+def process(path: Path, dry: bool) -> int:
+    o = json.loads(path.read_text(encoding="utf-8"))
+    imgs = o.get("images") or []
+    changed = 0
+    for i, im in enumerate(imgs, 1):
+        src = im.get("src", "")
+        if not re.match(r"^https?://", src):
+            continue
+        if dry:
+            print(f"  [{o.get('adcode')}] 将下载 {src}")
+            continue
+        try:
+            name = download(src, IMG / f"{o.get('adcode')}-{i}")
+            if not name:
+                print(f"  ✗ [{o.get('adcode')}] 非图片: {src}")
+                continue
+            im["origin"] = src
+            im["src"] = f"assets/img/{name}"
+            changed += 1
+            print(f"  ✓ [{o.get('adcode')}] {name}")
+        except Exception as e:
+            print(f"  ✗ [{o.get('adcode')}] {e}")
+    if changed and not dry:
+        path.write_text(json.dumps(o, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return changed
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="下载实物图到本地")
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--adcode")
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+
+    IMG.mkdir(parents=True, exist_ok=True)
+    if args.adcode:
+        files = [PLACES / f"{args.adcode}.json"]
+    else:
+        files = sorted(PLACES.glob("*.json"))
+
+    total = sum(process(f, args.dry_run) for f in files if f.exists())
+    print(f"\n完成：{total} 张图片{'（预览）' if args.dry_run else '已本地化'}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
