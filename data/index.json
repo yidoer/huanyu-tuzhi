@@ -30,16 +30,16 @@
       "name": "开封市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "410300",
       "name": "洛阳市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "410400",
