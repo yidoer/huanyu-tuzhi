@@ -46,120 +46,120 @@
       "name": "平顶山市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "410500",
       "name": "安阳市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "410600",
       "name": "鹤壁市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "410700",
       "name": "新乡市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "410800",
       "name": "焦作市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "410900",
       "name": "濮阳市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "411000",
       "name": "许昌市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "411100",
       "name": "漯河市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "411200",
       "name": "三门峡市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "411300",
       "name": "南阳市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "411400",
       "name": "商丘市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "411500",
       "name": "信阳市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "411600",
       "name": "周口市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "411700",
       "name": "驻马店市",
       "level": "city",
       "parent": "410000",
-      "status": "待补充",
-      "has_content": false
+      "status": "草稿",
+      "has_content": true
     },
     {
       "adcode": "419001",
       "name": "济源市",
-      "level": "county",
-      "parent": "419000",
-      "status": "待补充",
-      "has_content": false
+      "level": "city",
+      "parent": "410000",
+      "status": "草稿",
+      "has_content": true
     }
   ]
 }
