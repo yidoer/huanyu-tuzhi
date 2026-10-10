@@ -8,6 +8,10 @@ tools/.venv/
 # uv
 tools/uv.lock
 
+# scratch files from tools / one-off fetch scripts
+tools/*.json
+tools/*.txt
+
 # OS
 .DS_Store
 Thumbs.db
