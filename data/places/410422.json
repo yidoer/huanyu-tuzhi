@@ -123,7 +123,13 @@
       "source": "https://zh.wikipedia.org/wiki/叶县"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "霸王鞭",
+      "level": "省级",
+      "note": "2011 年列入第三批河南省省级非物质文化遗产名录；叶县仙台镇董寨村一带的民间舞蹈，集武术与舞蹈于一体，已传承 400 余年。"
+    }
+  ],
   "foods": [
     {
       "name": "叶县烩面",
@@ -174,6 +180,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "叶县董寨村：“霸王鞭”让年味儿延续（大河网）",
+      "url": "https://news.dahe.cn/2021/02-25/804604.html",
+      "publisher": "大河网",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"
