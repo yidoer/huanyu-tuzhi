@@ -85,7 +85,20 @@
       "note": "以黄河故道沉积泥烧制而成的陶砚。民间美术类，2007 年列入第一批河南省省级非物质文化遗产代表性项目名录，申报地区含孟州市。"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "孟州炒面",
+      "note": "孟州的特色面食，焦作市文化广电和旅游局推介的非遗美食之一。"
+    },
+    {
+      "name": "孟州南庄浑浆凉粉",
+      "note": "孟州南庄一带的传统凉粉，焦作市文化广电和旅游局推介的非遗美食之一。"
+    },
+    {
+      "name": "孟州糖饼",
+      "note": "孟州的传统面点，焦作市文化广电和旅游局推介的非遗美食之一。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -106,8 +119,8 @@
       "tier": "S2"
     },
     {
-      "title": "孟州市行政区划边界（DataV.GeoAtlas）",
-      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410883_full.json",
+      "title": "孟州市行政区划边界（DataV.GeoAtlas，见焦作市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410800_full.json",
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
@@ -139,6 +152,13 @@
       "publisher": "河南省人民政府",
       "accessed": "2026-10-11",
       "tier": "S1"
+    },
+    {
+      "title": "焦作「最有味道」的非遗美食上桌啦！（焦作市文化广电和旅游局）",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34152697",
+      "publisher": "澎湃新闻（澎湃号转载焦作市文广旅局）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"
