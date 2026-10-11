@@ -25,13 +25,84 @@
   },
   "admin": "龙安区下辖 6 个街道办事处、3 个镇、2 个乡：田村街道、彰武街道、文昌大道街道、文明大道街道、太行小区街道、中州路街道；龙泉镇、马投涧镇、善应镇；东风乡、马家乡。",
   "history": "龙安区于 2002 年 12 月设立，由原郊区和安阳县部分区域组成，为安阳市区西南部的城区。",
-  "timeline": [],
+  "timeline": [
+    {
+      "period": "1949年",
+      "event": "属安阳市第四区。",
+      "source": "http://henandmxh.org.cn/search_show.html?ID=380020"
+    },
+    {
+      "period": "1954年",
+      "event": "改置为郊区。",
+      "source": "http://henandmxh.org.cn/search_show.html?ID=380020"
+    },
+    {
+      "period": "2002年12月28日",
+      "event": "国务院批准撤销安阳市铁西区、郊区，设立殷都区、龙安区。",
+      "source": "https://www.gov.cn/gongbao/content/2003/content_62555.htm"
+    },
+    {
+      "period": "2003年2月25日",
+      "event": "龙安区人民政府正式成立。",
+      "source": "http://henandmxh.org.cn/search_show.html?ID=380020"
+    },
+    {
+      "period": "2017年11月24日",
+      "event": "安阳县善应镇、马家乡划归龙安区管辖。",
+      "source": "http://henandmxh.org.cn/search_show.html?ID=380020"
+    }
+  ],
   "layout": "龙安区位于安阳市区西南部，西依太行山余脉，东部为平原，与文峰区、殷都区以京广铁路、文峰大道等为界，洹河流经；西南部龙泉、善应一带多丘陵与泉源。",
-  "customs": "",
-  "sights": [],
+  "customs": "龙安区一带民间艺术有抬阁、四大扇、二鬼扳跌等，马投涧剪纸、秦氏木雕等传统技艺流传至今；龙泉、马投涧一带以贡杏闻名，每年举办贡杏丰收暨民俗文化节。西部善应镇因旧时村西奶奶庙「行善积德、有求必应」而得名，民间有祈子进香之俗。",
+  "sights": [
+    {
+      "name": "灵泉寺石窟",
+      "level": "全国重点文物保护单位",
+      "where": "龙安区善应镇宝山",
+      "desc": "东魏至宋代的石窟及摩崖造像群，现存窟龛二百余个，1996 年公布为第四批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/灵泉寺石窟"
+    },
+    {
+      "name": "小南海石窟",
+      "level": "全国重点文物保护单位",
+      "where": "龙安区善应镇",
+      "desc": "北齐石窟，现存洞窟三座，2001 年公布为第五批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/小南海石窟"
+    }
+  ],
   "people": [],
-  "heritage": [],
-  "foods": [],
+  "heritage": [
+    {
+      "name": "龙泉抬阁",
+      "level": "市级",
+      "note": "传统舞蹈，流行于龙泉镇一带。"
+    },
+    {
+      "name": "马投涧剪纸",
+      "level": "市级",
+      "note": "传统美术，马投涧镇王二岗村一带流传的剪纸技艺。"
+    },
+    {
+      "name": "秦氏木雕",
+      "level": "市级",
+      "note": "传统美术，龙安区秦氏木雕技艺。"
+    },
+    {
+      "name": "二鬼扳跌",
+      "level": "市级",
+      "note": "传统舞蹈，流传于马投涧镇一带。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "马投涧贡杏",
+      "note": "龙安区马投涧镇特产，曾为贡品，其相关技艺列入安阳市市级非物质文化遗产名录。"
+    },
+    {
+      "name": "彰德粉浆饭",
+      "note": "安阳传统风味，龙安区「彰德粉浆饭传统制作技艺」列入第七批安阳市市级非物质文化遗产名录。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -55,6 +126,55 @@
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"
+    },
+    {
+      "title": "行政区划 — 安阳市龙安区人民政府",
+      "url": "https://www.longan.gov.cn/2025/04-29/3518946.html",
+      "publisher": "安阳市龙安区人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "河南省行政区划与地名学会 龙安区",
+      "url": "http://henandmxh.org.cn/search_show.html?ID=380020",
+      "publisher": "河南省行政区划与地名学会",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "国务院关于同意河南省调整安阳市市辖区和安阳县行政区划的批复",
+      "url": "https://www.gov.cn/gongbao/content/2003/content_62555.htm",
+      "publisher": "中国政府网（国务院公报）",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "安阳市文化广电体育旅游局关于 2024 年度市级非物质文化遗产保护专项资金申报评审情况的公示",
+      "url": "https://wgtlj.anyang.gov.cn/2024/10-24/2452486.html",
+      "publisher": "安阳市文化广电体育旅游局",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "第七批市级非物质文化遗产代表性项目名录推荐项目名单（新增项目）",
+      "url": "https://wgtlj.anyang.gov.cn/2025/03-03/2465746.html",
+      "publisher": "安阳市文化广电体育旅游局",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "龙安区首届贡杏丰收暨民俗文化节",
+      "url": "https://www.aynews.net.cn/ayinfo/48728",
+      "publisher": "安阳融媒",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "安阳市民俗与文化 — 安阳市人民政府",
+      "url": "https://www.anyang.gov.cn/2021/06-11/2158628.html",
+      "publisher": "安阳市人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     }
   ],
   "updated": "2026-10-11"

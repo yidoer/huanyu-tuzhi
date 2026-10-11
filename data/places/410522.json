@@ -54,7 +54,7 @@
     }
   ],
   "layout": "安阳县位于河南省北缘、安阳市北部，南邻汤阴县、鹤壁市，北与河北磁县、临漳县、涉县隔河相望，西接林州市，东连内黄县。",
-  "customs": "",
+  "customs": "安阳县民间艺术以战鼓、秧歌著称。吕村镇为「中国民间文化艺术之乡」，吕村战鼓集音乐、舞蹈、对打于一体，传自宋代，有六种阵势、十二种步伐，每逢春节除夕举行战鼓巡街，已延续三十余年；吕村集村还流传大秧歌、三皇炮拳、饸饹面制作等民间技艺。安阳一带节庆还有背阁、抬阁、高跷、旱船、龙灯等社火表演。",
   "sights": [
     {
       "name": "马氏庄园景区",
@@ -128,8 +128,28 @@
       "source": "https://zh.wikipedia.org/wiki/马丕瑶"
     }
   ],
-  "heritage": [],
-  "foods": [],
+  "heritage": [
+    {
+      "name": "安阳淮调",
+      "level": "国家级",
+      "note": "传统戏剧，主要传承地为安阳县辛村镇蔡太保村。"
+    },
+    {
+      "name": "吕村战鼓",
+      "level": "省级",
+      "note": "传统舞蹈，流传于安阳县吕村镇，2009 年列入第二批河南省非物质文化遗产名录。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "魏氏饸饹面",
+      "note": "安阳县吕村镇吕村集村特色面食，为安阳市市级非物质文化遗产项目。"
+    },
+    {
+      "name": "老珠烧鸡",
+      "note": "安阳县吕村集一带的地方风味食品。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -225,6 +245,41 @@
       "title": "马丕瑶 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/马丕瑶",
       "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "安阳市国家级、省级、市级非物质文化遗产代表性项目名单 — 安阳市文化广电体育旅游局",
+      "url": "https://wgtlj.anyang.gov.cn/2025/08-28/2486639.html",
+      "publisher": "安阳市文化广电体育旅游局",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "安阳市民俗与文化 — 安阳市人民政府",
+      "url": "https://www.anyang.gov.cn/2021/06-11/2158628.html",
+      "publisher": "安阳市人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "吕村战鼓：铿锵激越响千年",
+      "url": "http://www.ayrbs.com/szb/pc/content/202505/26/content_88297.html",
+      "publisher": "安阳日报",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "吕村战鼓铿锵「鼓」舞人心",
+      "url": "https://wap.anyang.gov.cn/2025/02-05/2462565.html",
+      "publisher": "安阳市人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "安阳淮调战鼓的薪火之盼",
+      "url": "https://newpaper.dahe.cn/hnrbncb/h5/html5/2025-06/26/content_443_1744739.htm",
+      "publisher": "河南日报农村版",
       "accessed": "2026-10-11",
       "tier": "S2"
     }

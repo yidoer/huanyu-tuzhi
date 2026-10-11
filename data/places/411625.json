@@ -17,7 +17,12 @@
     "行政区划": "3 街道 + 8 镇 + 11 乡",
     "所属": "河南省周口市"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "暖温带半湿润大陆性季风气候",
+    "年平均气温": "14.6℃",
+    "年降水量": "738.6 毫米",
+    "无霜期": "223 天"
+  },
   "admin": "郸城县下辖 3 个街道（洺南、洺北、新城）、8 个镇（吴台、南丰、白马、宁平、宜路、钱店、汲冢、石槽）和 11 个乡（城郊、虎头岗、汲水、张完集、丁村、双楼、秋渠、东风、巴集、李楼、胡集）。",
   "history": "郸城西汉设宁平县、宜禄县；三国魏后分属武平、苦县；隋开皇六年（586 年）置郸县；唐废郸县，北部归鹿邑、真源，南部归宛丘、项城；1951 年设县级郸城办事处；1952 年 8 月置郸城县。",
   "timeline": [
@@ -42,15 +47,64 @@
       "source": "https://zh.wikipedia.org/wiki/郸城县"
     }
   ],
-  "layout": "",
-  "customs": "",
-  "sights": [],
-  "people": [],
+  "layout": "郸城县地处黄淮平原腹地、豫皖两省交界，地势平坦，由西北向东南微倾，海拔约 35.6—43.8 米。洺河流经县境，相传老子炼丹「丹成」于此，河畔旧有老君庙、王子升仙桥等遗迹。交通上，220 国道、344 国道过境，商固高速（G3031）穿境。",
+  "customs": "郸城县相传为老子炼丹「丹成」之地，别称「仙城」，也是传说中的智圣鬼谷子王禅故里。文化积淀深厚，2008 年获「中国书法之乡」称号，并被誉为「中华诗词名县」，全县书画、诗词人才众多，多所中小学开设书法课，县城建有书法生态公园。民间艺术有杂技、狮子舞、竹马舞、肘歌、秧歌、高跷、跑旱船、盘鼓、唢呐等，东风乡以高跷著名，2009 年被文化部命名为「中国民间艺术之乡」。郸城素有「戏窝子」之称，戏曲以坠剧（坠子戏）、道情、大鼓等闻名，省级非遗有郸城大鼓、郸城道情筒、郸城泥塑、周氏针灸、鲁氏温舒贴制作技艺等。",
+  "sights": [
+    {
+      "name": "段寨遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "郸城县巴集乡段寨村",
+      "desc": "新石器时代遗址，高出地面 5—6 米，含仰韶、大汶口、龙山及商周文化遗存，面积约 11 万平方米。",
+      "source": "https://zh.wikipedia.org/wiki/郸城县各级文物保护单位列表"
+    },
+    {
+      "name": "汲冢遗址（汲黯墓）",
+      "level": "河南省文物保护单位",
+      "where": "郸城县汲冢镇",
+      "desc": "以西汉名臣汲黯葬地得名，残存高台约 5000 平方米，有新石器时代龙山文化及商周遗存。",
+      "source": "https://zh.wikipedia.org/wiki/郸城县各级文物保护单位列表"
+    },
+    {
+      "name": "宁平故城",
+      "level": "河南省文物保护单位（第七批，2016）",
+      "where": "郸城县宁平镇",
+      "desc": "战国至晋代城址，西汉宁平县治所，西晋石勒曾在此大败司马越军。",
+      "source": "https://zh.wikipedia.org/wiki/郸城县各级文物保护单位列表"
+    },
+    {
+      "name": "中原民俗园",
+      "level": "国家 2A 级旅游景区",
+      "where": "郸城县大何庄",
+      "desc": "河南较早的自建民俗园，陈列传统农具、生活器具两千余件。",
+      "source": "https://www.dancheng.gov.cn/sitesources/dcx/page_pc/zjdc/dcjj/article1c18c9aa190142cfb8383c555df5ad60.html"
+    },
+    {
+      "name": "洺河生态旅游区",
+      "level": "国家 3A 级旅游景区",
+      "where": "郸城县",
+      "desc": "以洺河为主体的生态旅游景区，与老子炼丹「丹成」、王子升仙传说相关。",
+      "source": "https://www.dancheng.gov.cn/sitesources/dcx/page_pc/zjdc/dcjj/article1c18c9aa190142cfb8383c555df5ad60.html"
+    }
+  ],
+  "people": [
+    {
+      "name": "鬼谷子（王禅）",
+      "era": "战国（传说）",
+      "note": "郸城被授牌「鬼谷子王禅故里」，相传其于洺河畔炼丹「丹成」，郸城因之别称「仙城」，今河上有王子桥。",
+      "source": "https://www.dancheng.gov.cn/sitesources/dcx/page_pc/zjdc/dcjj/article1c18c9aa190142cfb8383c555df5ad60.html"
+    },
+    {
+      "name": "汲黯",
+      "era": "西汉",
+      "note": "西汉名臣，葬于今郸城县汲冢镇，墓冢尚存，为河南省文物保护单位（汲冢遗址）。",
+      "source": "https://mzj.zhoukou.gov.cn/sitesources/mzj/page_pc/zmxw/ywdt/articlec2403ff8cafa4ee1ab5aa7c6ff4f0520.html"
+    }
+  ],
   "heritage": [
     {
       "name": "郸城坠剧",
-      "level": "国家级（第四批，2014）",
-      "note": "以坠胡伴奏的河南地方戏曲剧种，2014 年列入第四批国家级非物质文化遗产名录（传统戏剧）。"
+      "level": "省级",
+      "note": "以坠胡伴奏的河南地方戏曲剧种，全国稀有剧种，由曲艺「坠子」发展而成，列入河南省省级非物质文化遗产代表性项目名录（传统戏剧）。"
     }
   ],
   "foods": [
@@ -79,6 +133,41 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "郸城县情简介 — 郸城县人民政府",
+      "url": "https://www.dancheng.gov.cn/sitesources/dcx/page_pc/zjdc/dcjj/article1c18c9aa190142cfb8383c555df5ad60.html",
+      "publisher": "郸城县人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "郸城县各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/郸城县各级文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "建置地名故事——郸城县 — 周口市民族宗教局",
+      "url": "https://mzj.zhoukou.gov.cn/sitesources/mzj/page_pc/zmxw/ywdt/articlec2403ff8cafa4ee1ab5aa7c6ff4f0520.html",
+      "publisher": "周口市民族宗教局",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "郸城：书法诗词并蒂开 — 周口日报",
+      "url": "http://www.zhld.com/zkrb/html/2011-11/22/content_190602.htm",
+      "publisher": "周口日报",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "周口市国家、省级非物质文化遗产代表性项目名单",
+      "url": "http://wglj.zhoukou.gov.cn/sitesources/whgdlyj/page_pc/zwgk/zdlygk/ggwh/article4d7dc51bf29646d0a29618c57da2f52f.html",
+      "publisher": "周口市文化广电和旅游局",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     }
   ],
   "updated": "2026-10-11"
