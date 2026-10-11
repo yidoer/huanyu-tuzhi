@@ -26,6 +26,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Leaf entries cited a DataV boundary URL that does not exist.** All 128
+  county-level entries listed `{adcode}_full.json` as their S0 boundary
+  source, but DataV only serves `_full.json` for adcodes that have children,
+  so every one of those citations was a 404. They now point at the parent
+  city's `{parent}_full.json`, which is the file `fetch_geo.py` and
+  `new_place.py` actually read to obtain the leaf's `name` and `center`.
 - **陈家沟 was recorded as a national protected site.** The 焦作市 entry
   listed it under 全国重点文物保护单位; Wen County has only two national
   units (慈胜寺 and 温县遇仙观), and the village's traditional dwellings are

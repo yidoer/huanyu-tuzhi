@@ -66,7 +66,11 @@ $UV run python commons_candidates.py --adcode X   # propose free-licensed Common
 ```
 
 Note: DataV returns HTTP 404 for adcodes with no sub-divisions (e.g. 710000 台湾省);
-`fetch_geo.py` treats that as normal and moves on.
+`fetch_geo.py` treats that as normal and moves on. A leaf entry (a county or district)
+therefore cites its **parent** city's `{parent}_full.json` as its S0 boundary source —
+that is the file the pipeline actually reads to obtain the leaf's `name` and `center`,
+and the leaf's own `{adcode}_full.json` does not exist. Citing the leaf's own `_full.json`
+would be a dead link.
 
 Python is managed with `uv` and requires Python >= 3.12 (system Python 3.14 has no
 pandas wheels; Anaconda 3.6 is too old).
