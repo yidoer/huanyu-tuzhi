@@ -77,7 +77,12 @@ Always run before committing:
 
 ```bash
 cd tools && $UV run python validate.py && $UV run python build_index.py
+$UV run python qa_sources.py          # 补全质量：逐条 source + 字段覆盖率
+$UV run python qa_sources.py 4106     # 只看某市（adcode 前缀）
 ```
+
+`qa_sources.py` 比 `validate.py` 更严：它要求每条 `sights` / `people` /
+`timeline` 都带自己的 `source` URL，并打印各字段覆盖率，便于衡量补全进度。
 
 Then serve locally and check the drill-down:
 

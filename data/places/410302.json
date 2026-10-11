@@ -27,15 +27,15 @@
       "source": "https://zh.wikipedia.org/wiki/老城区"
     }
   ],
-  "layout": "老城区位于洛阳市中心东侧。",
-  "customs": "",
+  "layout": "老城区位于洛阳市中心城区东侧，是古洛阳风貌保存较完整、文物古迹较丰富的区域。东西南隅历史文化街区、十字街夜市、民主街与洛邑古城共同构成历史文化和夜间文旅片区；文峰塔、文庙、妥灵宫及新潭、护城河等构成洛邑古城的历史景观节点。",
+  "customs": "老城区的城市文化以古城街巷、历史文化街区和夜间文旅活动为主要载体。洛邑古城及十字街、民主街等片区开展唐风市集、夜游和文峰塔灯光秀等活动；具体传统技艺、方言及地方饮食缺少可核实的本地官方资料，故不另列。",
   "sights": [
     {
       "name": "洛邑古城",
       "level": "",
       "where": "老城区",
-      "desc": "老城区内的代表性历史文化街区。",
-      "source": "https://zh.wikipedia.org/wiki/老城区"
+      "desc": "洛邑古城位于老城区历史文化片区，以文峰塔、文庙、妥灵宫等历史遗址为节点，并与东西南隅历史文化街区相连。",
+      "source": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/hn/202208/t20220809_935225.html"
     }
   ],
   "people": [],
@@ -74,6 +74,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "老城区历史文化街区及洛邑古城相关文旅资料",
+      "url": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/hn/202208/t20220809_935225.html",
+      "publisher": "中华人民共和国文化和旅游部",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     }
   ],
   "updated": "2026-10-11"

@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `tools/qa_sources.py`: a stricter complement to `validate.py`. It requires a
+  per-item `source` URL on every `sights` / `people` / `timeline` entry and
+  prints field-by-field coverage across the Henan city/county entries, so
+  enrichment progress is measurable rather than anecdotal.
+
+### Changed
+
+- **Henan city and county entries enriched from tiered sources.** The
+  city/county layer was filled in from official and secondary sources, every
+  substantive item carrying its own source URL. Coverage across the 174
+  Henan city/county entries now stands at: history 96%, timeline 91%, sights
+  91%, layout 90%, climate 71%, people 64%, customs 58%, foods 58%, heritage
+  40%, alias 40%, images 75%. Gaps are deliberate — a field with no verifiable
+  source is left empty rather than guessed.
+
 ## [1.6.2] - 2026-10-11
 
 ### Changed
