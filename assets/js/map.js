@@ -19,6 +19,10 @@ const MapView = (() => {
 
   const WORLD_LEVEL = "world";
 
+  // 世界地图取「平坦矩形」：等距圆柱（plate carrée），并裁到 ±62° 纬度，
+  // 使画面干净、与省/市级平面图一致，而不是似球非球的椭圆。
+  const WORLD_FRAME = { type: "MultiPoint", coordinates: [[-180, 78], [180, -58]] };
+
   // 动效参数（毫秒）——单块 ≤400ms，整体错峰后仍在一拍之内
   const PLATE_MS     = 380;   // 单块板块翻起
   const STAGGER_MAX  = 26;    // 相邻板块最大间隔
@@ -77,9 +81,9 @@ const MapView = (() => {
     state.svg.attr("viewBox", [0, 0, w, h]);
 
     const projection = (opts.level === WORLD_LEVEL
-      ? d3.geoNaturalEarth1()
+      ? d3.geoEquirectangular()
       : d3.geoMercator()
-    ).fitExtent([[20, 20], [w - 20, h - 20]], fc);
+    ).fitExtent([[20, 20], [w - 20, h - 20]], opts.level === WORLD_LEVEL ? WORLD_FRAME : fc);
 
     const path = d3.geoPath(projection);
     state.path = path;

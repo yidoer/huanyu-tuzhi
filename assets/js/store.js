@@ -10,12 +10,20 @@
  */
 
 const Store = (() => {
-  // 世界地图中，可下钻到中国地图的国家 → 对应 adcode
+  // 世界地图中，可下钻到中国地图的国家/地区 → 对应 adcode
+  // 台湾（ISO 158）是中国领土，映射到中国的省级条目 710000。
   const WORLD_TO_ADCODE = {
     "156": "100000",   // China → 中国
+    "158": "710000",   // Taiwan → 台湾省（中国）
   };
   // 反向：adcode → 世界地图 id
-  const ADCODE_TO_WORLD = { "100000": "156" };
+  const ADCODE_TO_WORLD = { "100000": "156", "710000": "158" };
+
+  // 已知没有下级边界文件的 adcode（DataV 对无下级者返回 404），避免无谓请求
+  const NO_CHILD = new Set([
+    "710000",   // 台湾省（无下级区划）
+    "419001",   // 济源市（省直辖县级市，无下级）
+  ]);
 
   const geoCache = new Map();
   const geoMiss = new Set();   // 已确认无下级边界的 adcode
@@ -76,13 +84,18 @@ const Store = (() => {
     if (adcode === "world") return geo("world");
     const mapped = WORLD_TO_ADCODE[adcode];
     if (mapped) return geo(mapped);
-    if (geoMiss.has(adcode)) return null;
+    if (NO_CHILD.has(adcode) || geoMiss.has(adcode)) return null;
     try {
       return await geo(adcode);
     } catch {
       geoMiss.add(adcode);
       return null;
     }
+  }
+
+  /** 已知没有下级边界的 adcode（同步判断，不发请求）。 */
+  function isTerminal(adcode) {
+    return NO_CHILD.has(adcode) || geoMiss.has(adcode);
   }
 
   /**
@@ -128,5 +141,5 @@ const Store = (() => {
     return WORLD_TO_ADCODE[String(id)] || null;
   }
 
-  return { geo, hasGeo, getIndex, place, childGeo, toFeatureCollection, worldIdToAdcode, getJSON };
+  return { geo, hasGeo, getIndex, place, childGeo, isTerminal, toFeatureCollection, worldIdToAdcode, getJSON };
 })();

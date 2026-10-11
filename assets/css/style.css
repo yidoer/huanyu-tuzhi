@@ -158,8 +158,8 @@ body::before {
 /* ---------- 板块（地图区域）---------- */
 .region {
   fill: var(--region);
-  stroke: var(--glass-line);
-  stroke-width: .8px;
+  stroke: var(--edge-soft);
+  stroke-width: .45px;
   cursor: pointer;
   transform-box: fill-box;
   transform-origin: center;
@@ -167,14 +167,15 @@ body::before {
 }
 .region:hover {
   fill: var(--region-hi);
-  stroke: #fff;
+  stroke: var(--edge);
+  stroke-width: .8px;
   transform: translateY(-2px);
   filter: drop-shadow(0 8px 16px rgba(40, 60, 95, .28));
 }
 .region.active {
   fill: var(--region-on);
   stroke: var(--accent);
-  stroke-width: 1.4px;
+  stroke-width: 1.1px;
 }
 .region.no-entry { cursor: default; opacity: .5; }
 .region.no-entry:hover { transform: none; filter: none; }

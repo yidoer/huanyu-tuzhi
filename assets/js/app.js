@@ -103,6 +103,14 @@
 
       const isWorld = (id === "world");
 
+      // 世界图去掉南极洲（无条目、且投影后会拉成一条横带，破坏画面）
+      if (isWorld) {
+        fc.features = fc.features.filter(f => {
+          const nm = (f.properties || {}).name || "";
+          return !/Antarctica|Fr\. S\. Antarctic/i.test(nm);
+        });
+      }
+
       // 下级列表（用于侧栏「下辖区域」与检索）
       const children = fc.features.map(f => {
         const p = f.properties || {};
@@ -148,15 +156,13 @@
   async function onRegionClick(rid, isWorld, feature) {
     if (navigating) return;
 
-    const targetId = isWorld ? (Store.worldIdToAdcode(rid) || rid) : rid;
+    // rid 已由 idOf 归一化：世界地图上返回的是 adcode（中国 100000、台湾 710000）。
+    const targetId = rid;
 
-    // 是否可下钻：区县已是末端（无下级边界），直接跳过网络探测，
-    // 避免每次点选都产生一次 404。
+    // 是否可下钻：仅对「已建条目、且为省/市/国家、且非末端」者下钻。
+    // 同步判断，不发请求——避免点选国家/区县时产生 404。
     const it = indexMap.get(targetId);
-    let drill;
-    if (isWorld) drill = !!Store.worldIdToAdcode(rid);
-    else if (it && it.level === "county") drill = false;
-    else drill = !!(await Store.childGeo(rid));
+    const drill = !!it && it.level !== "county" && !Store.isTerminal(targetId);
     if (feature && drill) {
       navigating = true;
       await MapView.flyToRegion(feature);

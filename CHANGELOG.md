@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-10-11
+
+### Fixed
+
+- **Drilling from a country to its provinces did not work.** On the world map
+  `idOf` already maps China's ISO code 156 → adcode 100000, but `onRegionClick`
+  mapped it a second time (`worldIdToAdcode("100000")` → null), so China was
+  never treated as drillable and the province view never opened. Region ids are
+  now passed through unchanged; drillability is decided from the index `level`
+  field plus a terminal set, with no per-click network probe.
+- **Taiwan (ISO 158) now maps to China's 710000** (台湾省), so selecting it on the
+  world map opens the province entry inside China rather than doing nothing.
+
+### Changed
+
+- **World map is a flat rectangular map.** Replaced the Natural Earth oval with
+  an equirectangular (plate carrée) projection fitted to a fixed frame, matching
+  the flat look of the China/province views; Antarctica is dropped (no entry, and
+  it stretched into a bar along the bottom edge).
+- Thinner region borders (0.45px, soft edge colour) and no white outline on
+  hover, which read as too heavy at world scale.
+
 ## [1.5.2] - 2026-10-11
 
 ### Fixed
