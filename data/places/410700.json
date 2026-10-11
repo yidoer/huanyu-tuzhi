@@ -225,7 +225,16 @@
       "name": "长垣市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410700-1.jpg",
+      "caption": "比干庙（卫辉）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240803_Bi_Gan_Temple_04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/20240803_Bi_Gan_Temple_04.jpg/960px-20240803_Bi_Gan_Temple_04.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "新乡市 — 维基百科",

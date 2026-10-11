@@ -242,7 +242,16 @@
       "name": "新蔡县"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411700-1.jpg",
+      "caption": "嵖岈山（遂平）",
+      "credit": "Gary Todd",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chaya_Shan_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Chaya_Shan_01.jpg/960px-Chaya_Shan_01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "驻马店市 — 维基百科",

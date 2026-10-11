@@ -181,7 +181,16 @@
       "name": "淇县"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410600-1.jpg",
+      "caption": "浚县文庙",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20241201_Confucian_Temple_of_Xun_County_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/20241201_Confucian_Temple_of_Xun_County_01.jpg/960px-20241201_Confucian_Temple_of_Xun_County_01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "鹤壁市 — 维基百科",

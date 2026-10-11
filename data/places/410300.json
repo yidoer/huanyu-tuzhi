@@ -296,7 +296,16 @@
       "name": "偃师区"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410300-1.jpg",
+      "caption": "龙门石窟（洛阳）",
+      "credit": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:27381-Luoyang,_Longmen_Grottoes.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/27381-Luoyang%2C_Longmen_Grottoes.jpg/960px-27381-Luoyang%2C_Longmen_Grottoes.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "洛阳市 — 维基百科",

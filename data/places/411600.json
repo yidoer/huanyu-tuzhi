@@ -234,7 +234,16 @@
       "name": "项城市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411600-1.jpg",
+      "caption": "淮阳城区鸟瞰（周口）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260425_Aerial_View_of_Huaiyang_District_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/20260425_Aerial_View_of_Huaiyang_District_01.jpg/960px-20260425_Aerial_View_of_Huaiyang_District_01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "周口市 — 维基百科",

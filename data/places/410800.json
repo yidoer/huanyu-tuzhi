@@ -242,7 +242,16 @@
       "name": "孟州市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410800-1.jpg",
+      "caption": "云台山猕猴谷（焦作）",
+      "credit": "Gary Todd",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Yuntai_Mountain_Macaque_Valley_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/2018_Yuntai_Mountain_Macaque_Valley_01.jpg/960px-2018_Yuntai_Mountain_Macaque_Valley_01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "焦作市 — 维基百科",

@@ -178,7 +178,16 @@
       "name": "临颍县"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411100-1.jpg",
+      "caption": "小商桥（临颍）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240818_Xiaoshang_Bridge_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/20240818_Xiaoshang_Bridge_01.jpg/960px-20240818_Xiaoshang_Bridge_01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "漯河市 — 维基百科",

@@ -251,7 +251,16 @@
       "name": "兰考县"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410200-1.jpg",
+      "caption": "开封铁塔（祐国寺塔）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250622_Iron_Pagoda_Park_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/20250622_Iron_Pagoda_Park_01.jpg/960px-20250622_Iron_Pagoda_Park_01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "开封市 — 维基百科",

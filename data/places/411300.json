@@ -282,7 +282,16 @@
       "name": "邓州市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411300-1.jpg",
+      "caption": "南阳府衙",
+      "credit": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ancient_Government_Office_of_Nanyang.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Ancient_Government_Office_of_Nanyang.jpg/960px-Ancient_Government_Office_of_Nanyang.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "南阳市 — 维基百科",

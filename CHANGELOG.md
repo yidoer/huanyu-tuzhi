@@ -9,15 +9,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- 河南省 (410000) and 郑州市 (410100) entries: full sourced content — summary, key
-  statistics, climate, history, historical timeline, urban layout, local customs,
-  scenic sites (with protection levels), historical figures, intangible cultural
-  heritage, local foods, sub-district lists, and locally-hosted images with
-  credit/license/source.
+- Fully sourced draft entries for all 18 Henan prefecture cities plus the
+  province and China: summary, key statistics, climate, history, historical
+  timeline, urban layout, local customs, scenic sites (with protection levels),
+  historical figures, intangible cultural heritage, local foods, sub-district
+  lists and sources. Every Henan prefecture city carries at least one
+  locally-hosted image with credit/license/source.
 
 ### Changed
 
-- Replaced the two demonstration entries with fully sourced drafts (`status: 草稿`).
+- Replaced all skeleton entries with fully sourced drafts (`status: 草稿`).
+- `tools/fetch_images.py`: comply with Wikimedia robot policy (descriptive
+  User-Agent), pace requests and retry on HTTP 429.
+
+### Fixed
+
+- Removed scratch JSON that research subagents had written into `tools/`; the
+  pattern is now ignored by `.gitignore`.
 
 ## [1.0.0] - 2026-10-11
 

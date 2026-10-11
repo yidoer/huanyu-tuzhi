@@ -18,6 +18,7 @@ import json
 import mimetypes
 import re
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
@@ -25,7 +26,10 @@ ROOT = Path(__file__).resolve().parent.parent
 PLACES = ROOT / "data" / "places"
 IMG = ROOT / "assets" / "img"
 
-UA = {"User-Agent": "Mozilla/5.0 (compatible; huanyu-tuzhi/1.0; +local)"}
+UA = {"User-Agent": "huanyu-tuzhi/1.0 (https://github.com/yidoer; local gazetteer project) "
+                    "python-urllib/3"}
+# Wikimedia's robot policy throttles rapid downloads; pace requests.
+PACE_SECONDS = 8.0
 EXT_BY_MIME = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp",
                "image/gif": ".gif", "image/svg+xml": ".svg"}
 
@@ -56,17 +60,29 @@ def process(path: Path, dry: bool) -> int:
         if dry:
             print(f"  [{o.get('adcode')}] 将下载 {src}")
             continue
-        try:
-            name = download(src, IMG / f"{o.get('adcode')}-{i}")
-            if not name:
-                print(f"  ✗ [{o.get('adcode')}] 非图片: {src}")
-                continue
+        # already localized: skip re-download
+        if not re.match(r"^https?://", src):
+            continue
+        name = None
+        for attempt in range(4):
+            try:
+                name = download(src, IMG / f"{o.get('adcode')}-{i}")
+                break
+            except Exception as e:
+                msg = str(e)
+                if "429" in msg and attempt < 3:
+                    wait = PACE_SECONDS * (attempt + 2)
+                    print(f"  … [{o.get('adcode')}] 限流，{wait:.0f}s 后重试")
+                    time.sleep(wait)
+                    continue
+                print(f"  ✗ [{o.get('adcode')}] {e}")
+                break
+        if name:
             im["origin"] = src
             im["src"] = f"assets/img/{name}"
             changed += 1
             print(f"  ✓ [{o.get('adcode')}] {name}")
-        except Exception as e:
-            print(f"  ✗ [{o.get('adcode')}] {e}")
+        time.sleep(PACE_SECONDS)
     if changed and not dry:
         path.write_text(json.dumps(o, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return changed
