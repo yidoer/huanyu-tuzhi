@@ -69,7 +69,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410811-1.jpg",
+      "caption": "山阳故城遗址",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250719_Site_of_Shanyang_City_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/11/20250719_Site_of_Shanyang_City_01.jpg"
+    },
+    {
+      "src": "assets/img/410811-2.jpg",
+      "caption": "山阳故城遗址",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250719_Site_of_Shanyang_City_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a6/20250719_Site_of_Shanyang_City_02.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "山阳区 — 维基百科",

@@ -108,7 +108,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411003-1.jpg",
+      "caption": "灵井「许昌人」遗址",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260111_Site_of_Xuchang_Man_in_Lingjing_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/31/20260111_Site_of_Xuchang_Man_in_Lingjing_02.jpg"
+    },
+    {
+      "src": "assets/img/411003-2.jpg",
+      "caption": "天宝宫",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240820_Tianbao_Gong_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/91/20240820_Tianbao_Gong_02.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "建安区 — 维基百科",
