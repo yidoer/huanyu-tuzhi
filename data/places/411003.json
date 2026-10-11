@@ -31,11 +31,76 @@
       "source": "https://zh.wikipedia.org/wiki/建安区"
     }
   ],
-  "layout": "",
-  "customs": "",
-  "sights": [],
-  "people": [],
-  "heritage": [],
+  "layout": "建安区地处豫东平原西部、伏牛山脉东端，地势西北高、东南低；境内有清潩河、运粮河、滹沱河等，属淮河流域沙颍河水系。京广铁路、京港澳高速公路、107 国道纵贯南北，许禹快速通道、永登高速等横穿东西。",
+  "customs": "建安区为许昌三国文化与建安文化核心区。相传唐尧时高士许由在此牧耕，「许」姓由此得名；「许昌」则得名于魏文帝曹丕所称「魏基昌于许」。区内有许氏宗庙、汉魏许都故城等遗迹，民间有正月社火、铜器舞、舞狮等民俗活动。",
+  "sights": [
+    {
+      "name": "灵井「许昌人」遗址",
+      "level": "全国重点文物保护单位",
+      "where": "建安区灵井镇",
+      "desc": "出土距今约8—10万年古人类头盖骨化石「许昌人」，填补中国现代人起源研究空白，2017年研究成果发表于美国《科学》杂志并入选中国科学十大进展。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    },
+    {
+      "name": "汉魏许都故城（张潘故城）",
+      "level": "全国重点文物保护单位",
+      "where": "建安区张潘镇",
+      "desc": "原为周时许国国都，东汉建安元年（196年）曹操迎汉献帝都许于此，为第七批全国重点文物保护单位。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    },
+    {
+      "name": "天宝宫",
+      "level": "全国重点文物保护单位",
+      "where": "建安区艾庄回族乡艾庄村北",
+      "desc": "道教宫观，始建于南宋嘉熙四年（1240年），为真大道教第九、第十祖祖庭，2013年列为第七批全国重点文物保护单位。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    },
+    {
+      "name": "华佗墓（华佗祠）",
+      "level": "河南省文物保护单位",
+      "where": "建安区",
+      "desc": "相传为东汉名医华佗归葬处，有华佗祠及华佗墓苑。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    }
+  ],
+  "people": [
+    {
+      "name": "许由",
+      "era": "唐尧",
+      "note": "上古高士，相传牧耕于此，「许」名由此而来。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    },
+    {
+      "name": "曹操",
+      "era": "东汉末",
+      "note": "建安元年（196年）迎汉献帝都许，许县成为东汉末年政治中心。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    },
+    {
+      "name": "曹丕",
+      "era": "三国·魏",
+      "note": "魏文帝，以「魏基昌于许」为由将许县改称许昌县。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    },
+    {
+      "name": "华佗",
+      "era": "东汉末",
+      "note": "东汉名医，相传归葬于此，今有华佗祠、华佗墓苑。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "艾庄铜器舞",
+      "level": "省级",
+      "note": "发源于建安区艾庄回族乡鲁湾村，由古老祈雨仪式演变而来；2008年艾庄乡被命名为「中国民间文化艺术之乡」。"
+    },
+    {
+      "name": "河街腐竹制作技艺",
+      "level": "省级",
+      "note": "建安区河街乡传统豆制品技艺，河街乡素有「腐竹之乡」之称。"
+    }
+  ],
   "foods": [
     {
       "name": "许昌腐竹",
@@ -58,6 +123,34 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "名胜旅游（许昌市建安区人民政府）",
+      "url": "https://www.jianan.gov.cn/jagk/002003/subpage.html",
+      "publisher": "许昌市建安区人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "多彩建安 故城新韵（许昌市建安区人民政府）",
+      "url": "https://www.jianan.gov.cn/jagk/002003/20200117/8a5dbb33-a32b-4e81-9379-754d4ca89447.html",
+      "publisher": "许昌市建安区人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "许昌市建安区文化馆2022年「文化和自然遗产日」非遗云上展览项目表",
+      "url": "https://www.xuchang.gov.cn/openDetailDynamic.html?infoid=f230c9c4-aba2-4670-a3a8-a7febd0bbd21",
+      "publisher": "许昌市人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "社火表演，千年传承同祈福（许昌晨报）",
+      "url": "http://szb.21xc.com/xccb/PC/con/202102/19/c67255.html",
+      "publisher": "许昌晨报",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

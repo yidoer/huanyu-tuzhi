@@ -1,7 +1,7 @@
 {
   "adcode": "410381",
   "name": "偃师区",
-  "alias": "",
+  "alias": "西亳",
   "level": "county",
   "parent": "410300",
   "center": [
@@ -45,7 +45,7 @@
     }
   ],
   "layout": "偃师区东邻巩义市，东南邻登封市，西接洛龙区，西北接孟津区，南以万安山与伊川县为界，北隔黄河与孟州市相望。",
-  "customs": "",
+  "customs": "偃师区为夏商都城所在，二里头遗址、尸乡沟商城遗址、唐恭陵等重要遗址集中。玄奘故里与玄奘传说（国家级非物质文化遗产）是重要文化标识，河洛大鼓发源于此；民间尚有牛心山信俗、洛神的传说等。方言属中原官话。",
   "sights": [
     {
       "name": "二里头遗址（斟鄩）",
@@ -104,8 +104,68 @@
       "source": "https://zh.wikipedia.org/wiki/偃师区"
     }
   ],
-  "people": [],
-  "heritage": [],
+  "people": [
+    {
+      "name": "玄奘",
+      "era": "唐代",
+      "note": "唐代高僧，法相宗创始人，本籍洛州缑氏（今偃师区缑氏镇陈河村），西行取经；玄奘传说为国家级非物质文化遗产。",
+      "source": "https://www.henan.gov.cn/2021/06-11/2162473.html"
+    },
+    {
+      "name": "吕不韦",
+      "era": "战国末",
+      "note": "秦相，其墓相传在偃师区首阳山镇大冢头村，为洛阳市文物保护单位。",
+      "source": "https://yanshi.gov.cn/upload/content/file/20240606/1717637215600699.pdf"
+    },
+    {
+      "name": "颜真卿",
+      "era": "唐代",
+      "note": "唐代书法家，其墓在偃师区山化镇汤泉村，为洛阳市文物保护单位。",
+      "source": "http://www.mglyswh.gov.cn/articleinfo/792.html"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "玄奘传说",
+      "level": "国家级",
+      "note": "民间文学，2021年入选第五批国家级非物质文化遗产代表性项目名录，申报地区为偃师区。"
+    },
+    {
+      "name": "河洛大鼓",
+      "level": "国家级",
+      "note": "曲艺，发源于偃师，国家级非遗名录申报地区为洛阳市、保护单位为洛阳市文化馆。"
+    },
+    {
+      "name": "传拓技艺（偃师传拓技艺）",
+      "level": "省级",
+      "note": "传统技艺，2021年入选第五批河南省省级非物质文化遗产名录扩展项目。"
+    },
+    {
+      "name": "玄奘信俗",
+      "level": "市级",
+      "note": "民俗类。"
+    },
+    {
+      "name": "牛心山信俗",
+      "level": "市级",
+      "note": "民俗类。"
+    },
+    {
+      "name": "洛神的传说",
+      "level": "市级",
+      "note": "民间文学类。"
+    },
+    {
+      "name": "东蔡庄高抬「故事」",
+      "level": "市级",
+      "note": "民间舞蹈类。"
+    },
+    {
+      "name": "糖塑技艺",
+      "level": "市级",
+      "note": "传统手工技艺类。"
+    }
+  ],
   "foods": [
     {
       "name": "偃师银条",
@@ -149,6 +209,55 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "第五批国家级非遗名录公布 洛阳偃师申报的玄奘传说上榜",
+      "url": "https://www.henan.gov.cn/2021/06-11/2162473.html",
+      "publisher": "河南省人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "玄奘传说 — 中国非物质文化遗产网",
+      "url": "https://www.ihchina.cn/art/detail/id/23437.html",
+      "publisher": "中国非物质文化遗产网",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "偃师非遗文化",
+      "url": "https://www.yanshi.gov.cn/2025/09-10/795892.html",
+      "publisher": "洛阳市偃师区人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "民革偃师支部筹备组调研会圣宫碑文物保护情况",
+      "url": "http://www.mglyswh.gov.cn/articleinfo/792.html",
+      "publisher": "民革洛阳市委会",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "偃师区文物保护单位名单（偃政办〔2024〕3号）",
+      "url": "https://yanshi.gov.cn/upload/content/file/20240606/1717637215600699.pdf",
+      "publisher": "洛阳市偃师区人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "洛阳市人民政府关于公布第二批市级非物质文化遗产名录及第一批市级非物质文化遗产扩展项目名录的通知",
+      "url": "https://m.ly.gov.cn/2013/08-08/31002.html",
+      "publisher": "洛阳市人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "洛阳市27个项目列入省级非遗名录",
+      "url": "https://m.henan.gov.cn/2021/07-22/2187267.html",
+      "publisher": "河南省人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     }
   ],
   "updated": "2026-10-11"

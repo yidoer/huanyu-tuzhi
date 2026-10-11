@@ -106,12 +106,56 @@
       "source": "https://zh.wikipedia.org/wiki/禹州市"
     }
   ],
-  "people": [],
-  "heritage": [],
+  "people": [
+    {
+      "name": "吴道子",
+      "era": "唐代",
+      "note": "阳翟（今禹州）人，唐代画家，被尊为「画圣」。",
+      "source": "https://zh.wikipedia.org/wiki/吴道子"
+    },
+    {
+      "name": "吕不韦",
+      "era": "战国",
+      "note": "战国末秦国相国、编《吕氏春秋》；《史记》称其为「阳翟大贾」，长期经商居于阳翟（今禹州）。",
+      "source": "https://zh.wikipedia.org/wiki/吕不韦"
+    },
+    {
+      "name": "郭嘉",
+      "era": "东汉",
+      "note": "颍川阳翟（今禹州）人，曹操重要谋士。",
+      "source": "https://zh.wikipedia.org/wiki/郭嘉"
+    },
+    {
+      "name": "司马徽",
+      "era": "东汉",
+      "note": "颍川阳翟（今禹州）人，东汉名士，号「水镜先生」。",
+      "source": "https://zh.wikipedia.org/wiki/司马徽"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "钧瓷烧制技艺",
+      "level": "国家级",
+      "note": "2008年列入第二批国家级非物质文化遗产名录（编号Ⅷ-93），唯一产地在禹州市神垕镇。"
+    },
+    {
+      "name": "药市习俗（禹州药会）",
+      "level": "国家级",
+      "note": "2008年6月列入国家级非物质文化遗产名录（民俗类，项目序号508，编号Ⅹ-60），申报地区为河南省禹州市。"
+    }
+  ],
   "foods": [
     {
       "name": "钧瓷",
       "note": "中国五大名瓷之首，有「黄金有价钧无价」之说。"
+    },
+    {
+      "name": "禹州十三碗",
+      "note": "源于明代的成套宴席，为禹州传统待客礼仪，已有五百余年历史。"
+    },
+    {
+      "name": "禹州粉条",
+      "note": "禹州传统农产品加工名产。"
     }
   ],
   "districts": [],
@@ -147,6 +191,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "来禹州，溯源中医药文化、感受千年瓷都魅力",
+      "url": "https://fgw.henan.gov.cn/2024/01-22/2890914.html",
+      "publisher": "河南省发展和改革委员会",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "舌尖、指尖、心尖上的许昌！一文带你看遍咱家乡的非遗「全家福」",
+      "url": "https://hct.henan.gov.cn/2026/04-15/3342862.html",
+      "publisher": "河南省文化和旅游厅",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     }
   ],
   "updated": "2026-10-11"

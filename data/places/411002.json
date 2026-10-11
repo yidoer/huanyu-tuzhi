@@ -16,7 +16,11 @@
     "政府驻地": "天宝路666号",
     "行政区划": "13 街道 + 东城区管委会"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "暖温带季风气候",
+    "年平均气温": "14.7℃",
+    "年降水量": "约 720 毫米"
+  },
   "admin": "魏都区现辖西大街道、东大街道、西关街道、南关街道、北大街道、五一路街道、高桥营街道、丁庄街道、颍昌街道、文峰街道、新兴街道、灞陵街道、半截河街道、魏北街道和东城区管委会。",
   "history": "魏都区民国大陆时期为许昌县县城；1947年设县级许昌市；1948年6月第六次解放许昌，9月恢复建立许昌市政府；1949年2月许昌专区专员公署成立后隶之；1960年许昌县并入许昌市，1963年恢复；1969年后属许昌地区；1986年2月10日撤许昌地区、许昌市升地级市，原县级许昌市辖6办事处和4乡划为魏都区。区名源于许昌曾为三国曹魏五都之一。",
   "timeline": [
@@ -36,20 +40,71 @@
       "source": "https://zh.wikipedia.org/wiki/魏都区"
     }
   ],
-  "layout": "",
-  "customs": "",
+  "layout": "魏都区地处许昌市中心城区，属黄淮平原，地势西北高、东南低，自西北向东南微倾，为许昌市委、市政府驻地。河流属淮河流域颍河水系，清潩河、清泥河、运粮河、灞陵河等流经区境。京广铁路、京港澳高速公路及 107 国道纵贯南北，交通便利。",
+  "customs": "魏都区为三国曹魏文化核心区，许昌素有「三国文化之乡」之称，区内曹魏古城、春秋楼、灞陵桥等三国遗迹集中，民间流传关羽夜读《春秋》、灞陵挑袍等故事。方言属中原官话。",
   "sights": [
     {
       "name": "许昌文峰塔",
-      "level": "",
+      "level": "全国重点文物保护单位",
       "where": "魏都区",
-      "desc": "许昌标志性古塔。",
-      "source": "https://zh.wikipedia.org/wiki/魏都区"
+      "desc": "明代楼阁式砖塔，明万历年间由许州知州郑振光倡建，通高约51.3米，八角十三层，为河南省明代砖塔之冠，现为许昌塔文化博物馆中心游览区。",
+      "source": "https://xc.rootinhenan.gov.cn/sitesources/xc/page_pc/whwht/article6d2e11bde80140c4b18509b8927a11ca.html"
+    },
+    {
+      "name": "灞陵桥（许昌关帝庙）",
+      "level": "全国重点文物保护单位",
+      "where": "魏都区许继大道西段灞陵桥景区",
+      "desc": "相传为曹操送关羽、关羽挑袍辞曹处；景区含灞陵桥与许昌关帝庙，关帝庙始建于清康熙二十八年（1689年），2013年列为第七批全国重点文物保护单位。",
+      "source": "https://www.xuchang.gov.cn/zjxc/005004/20190614/4c92f242-ee02-4720-97b3-e0e87347b6ee.html"
+    },
+    {
+      "name": "春秋楼（关宅）",
+      "level": "",
+      "where": "魏都区文庙前街",
+      "desc": "相传为关羽夜读《春秋》处，始建于元代，历代修葺，形成「一宅两院」格局。",
+      "source": "https://xc.rootinhenan.gov.cn/sitesources/xc/page_pc/whwht/article6d2e11bde80140c4b18509b8927a11ca.html"
+    },
+    {
+      "name": "曹丞相府",
+      "level": "国家3A级旅游景区",
+      "where": "魏都区府前街魏武帝广场东侧",
+      "desc": "曹操处理军国大政的遗址，2007年重建，含求贤堂、议事堂、赋诗楼、藏兵洞等，为展示曹魏文化的主题景区。",
+      "source": "https://xc.rootinhenan.gov.cn/sitesources/xc/page_pc/whwht/article6d2e11bde80140c4b18509b8927a11ca.html"
     }
   ],
-  "people": [],
-  "heritage": [],
-  "foods": [],
+  "people": [
+    {
+      "name": "曹操",
+      "era": "东汉末",
+      "note": "建安元年（196年）迎汉献帝都许（今许昌），屯兵理政于此，后为魏武帝，许昌为其主要活动地。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    },
+    {
+      "name": "汉献帝",
+      "era": "东汉末",
+      "note": "建安元年（196年）曹操迎其都许，许昌成为东汉末年都城；后禅位于曹丕，受封山阳公。",
+      "source": "https://www.jianan.gov.cn/jagk/002003/subpage.html"
+    },
+    {
+      "name": "关羽",
+      "era": "东汉末",
+      "note": "相传在许昌夜读《春秋》（春秋楼），并于灞陵桥挑袍辞曹，区内多相关遗迹。",
+      "source": "https://xc.rootinhenan.gov.cn/sitesources/xc/page_pc/whwht/article6d2e11bde80140c4b18509b8927a11ca.html"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "越调（许昌越调）",
+      "level": "国家级",
+      "note": "越调（编号 Ⅳ-27）于 2006 年列入第一批国家级非物质文化遗产名录，原申报地区为周口市；许昌越调列于第一批国家级非物质文化遗产扩展项目名录，申报地区为河南省许昌市，保护单位为许昌市越调剧团。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "许昌腐竹",
+      "note": "许昌为全国重要豆制品加工基地，许昌腐竹为中国地理标志产品，魏都区颍昌街道、高桥营街道为保护范围之一。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -75,6 +130,41 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "许昌市魏都区人民政府·走进魏都",
+      "url": "https://www.weidu.gov.cn/zjwd/walkIntoWD.html",
+      "publisher": "许昌市魏都区人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "灞陵桥（许昌市人民政府）",
+      "url": "https://www.xuchang.gov.cn/zjxc/005004/20190614/4c92f242-ee02-4720-97b3-e0e87347b6ee.html",
+      "publisher": "许昌市人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "许昌：三国文化遗迹灿若星辰",
+      "url": "https://xc.rootinhenan.gov.cn/sitesources/xc/page_pc/whwht/article6d2e11bde80140c4b18509b8927a11ca.html",
+      "publisher": "河南省委统战部（根在中原·许昌）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产项目——《越调》（许昌市）",
+      "url": "http://www.hawh.cn/hawh/heritage/directory/details.html?id=104113060784967377",
+      "publisher": "河南文化网（河南省文化和旅游厅）",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "舌尖、指尖、心尖上的许昌！一文带你看遍咱家乡的非遗「全家福」",
+      "url": "https://hct.henan.gov.cn/2026/04-15/3342862.html",
+      "publisher": "河南省文化和旅游厅",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     }
   ],
   "updated": "2026-10-11"
