@@ -19,9 +19,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Henan city and county entries enriched from tiered sources.** The
   city/county layer was filled in from official and secondary sources, every
   substantive item carrying its own source URL. Coverage across the 174
-  Henan city/county entries now stands at: history 99%, sights 98%, timeline
-  95%, layout 94%, images 89%, climate 84%, people 79%, customs 72%, foods
-  69%, heritage 62%, alias 48%. Gaps are deliberate — a field with no
+  Henan city/county entries now stands at: sights 100%, history 99%, timeline
+  98%, layout 97%, climate 91%, images 89%, customs 85%, people 84%, foods
+  77%, heritage 72%, alias 52%. Gaps are deliberate — a field with no
   verifiable source is left empty rather than guessed.
 
 ### Fixed
@@ -34,6 +34,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **411002 越调's national listing was mis-described** as a first-batch
   (2006) entry declared by 许昌市. The project code is Ⅳ-27, the original
   2006 listing was 周口市, and 许昌 entered through the extension list.
+- **Three heritage items were marked 国家级 without a national listing.**
+  A repo-wide audit of every 国家级 heritage item found: 安阳市's「安阳殷商
+  文化」, which is not a project in the national register (removed rather than
+  given a fabricated designation); 濮阳市's「濮阳杂技」, where the real national
+  item is 东北庄杂技 (华龙区, second batch 2008); and 商丘市's 豫东调, which is
+  a provincial, not national, item — 豫剧 itself is national (2006), the
+  豫东调 school is not.
+- **411625 郸城坠剧 was recorded as a fourth-batch national item**; it is a
+  Henan provincial item.
+- **411602's 高志航 citation pointed at a dead Zhoukou Daily URL.** Replaced
+  with the Wikipedia article on him.
+- **410422's 霸王鞭 carried an unverified「花鞭舞」alternate name.** The
+  provincial listing is a third-batch (2011) item named 霸王鞭; the
+  parenthetical was dropped.
 
 ## [1.6.2] - 2026-10-11
 
