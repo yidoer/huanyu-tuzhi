@@ -1,0 +1,48 @@
+{
+  "adcode": "410603",
+  "name": "山城区",
+  "alias": "",
+  "level": "county",
+  "parent": "410600",
+  "center": [
+    114.184202,
+    35.896058
+  ],
+  "status": "草稿",
+  "summary": "山城区，河南省鹤壁市市辖区。",
+  "stats": {
+    "面积": "136.3 平方千米",
+    "常住人口": "155,449 人（2020年第七次全国人口普查）",
+    "政府驻地": "红旗街83号",
+    "所属": "河南省鹤壁市"
+  },
+  "climate": {},
+  "admin": "山城区下辖 7 个街道办事处、1 个镇：红旗街道、长风中路街道、山城路街道、汤河街街道、鹿楼街道、宝山街道、大胡街道和石林镇。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "山城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410603_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

@@ -1,0 +1,64 @@
+{
+  "adcode": "410923",
+  "name": "南乐县",
+  "alias": "",
+  "level": "county",
+  "parent": "410900",
+  "center": [
+    115.204336,
+    36.075204
+  ],
+  "status": "草稿",
+  "summary": "南乐县，河南省濮阳市辖县，与山东省莘县、河北省魏县、大名县毗邻。",
+  "stats": {
+    "面积": "622.86 平方千米",
+    "常住人口": "476,557 人（2020年第七次全国人口普查）",
+    "政府驻地": "城关镇",
+    "所属": "河南省濮阳市"
+  },
+  "climate": {},
+  "admin": "南乐县下辖 7 个镇、5 个乡：城关镇、韩张镇、元村镇、福堪镇、张果屯镇、千口镇、谷金楼镇；杨村乡、西邵乡、寺庄乡、梁村乡、近德固乡。",
+  "history": "汉代县境内有乐昌县，南乐城位于西部；北魏时设昌乐县；五代时已改称南乐县。常见说法是后梁贞明二年（916年）李存勖避祖父李国昌讳而改名；1986 年出土的唐咸通年间阎肇墓志否定此说。北宋归大名府，元代归大名路，明清两代归大名府；民国初年废府后属河北省大名道。1949 年归平原省濮阳专区管辖；1952 年划入河南，属濮阳专区；1954 年归安阳专区；1958 年转归新乡专区；1960 年复归安阳专区；1983 年 9 月安阳专区撤销后归濮阳市。",
+  "timeline": [
+    {
+      "period": "北魏",
+      "event": "设昌乐县。",
+      "source": "https://zh.wikipedia.org/wiki/南乐县"
+    },
+    {
+      "period": "五代",
+      "event": "改称南乐县。",
+      "source": "https://zh.wikipedia.org/wiki/南乐县"
+    },
+    {
+      "period": "1983年9月",
+      "event": "安阳专区撤销后归濮阳市。",
+      "source": "https://zh.wikipedia.org/wiki/南乐县"
+    }
+  ],
+  "layout": "南乐县与山东省莘县、河北省魏县、大名县毗邻。106 国道、341 国道过境。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "南乐县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南乐县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "南乐县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410923_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

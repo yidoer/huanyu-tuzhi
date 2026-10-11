@@ -1,0 +1,87 @@
+{
+  "adcode": "411425",
+  "name": "虞城县",
+  "alias": "虞国",
+  "level": "county",
+  "parent": "411400",
+  "center": [
+    115.863811,
+    34.399634
+  ],
+  "status": "草稿",
+  "summary": "虞城县是河南省商丘市辖县，位于商丘市区东侧、西接商丘新区。相传禹封舜子商均于虞国，此地因得名虞城；夏少康奔有虞，秦置虞县。虞城是花木兰故里，有「中国钢卷尺城」之称。",
+  "stats": {
+    "面积": "1543.57 平方千米",
+    "常住人口": "97.21 万（2020 年七普）",
+    "政府驻地": "城关镇",
+    "行政区划": "11 镇 + 15 乡",
+    "所属": "河南省商丘市"
+  },
+  "climate": {},
+  "admin": "虞城县无街道，下辖 11 个镇（城关、界沟、木兰、杜集、谷熟、大杨集、贾寨、利民、张集、站集、稍岗、乔集、大侯、黄冢、田庙等）和 15 个乡（沙集、店集、闻集、芒种桥、刘店、城郊、郑集、李老家、镇里堌、古王集、刘集等）。",
+  "history": "相传禹封舜子商均于虞国，此地因得名虞城；夏少康奔有虞。秦置虞县。",
+  "timeline": [
+    {
+      "period": "上古",
+      "event": "相传禹封舜子商均于虞国，此地因得名虞城；夏少康奔有虞。",
+      "source": "https://zh.wikipedia.org/wiki/虞城县"
+    },
+    {
+      "period": "秦",
+      "event": "置虞县。",
+      "source": "https://zh.wikipedia.org/wiki/虞城县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "花木兰祠",
+      "level": "",
+      "where": "虞城县",
+      "desc": "纪念花木兰的祠堂。",
+      "source": "https://zh.wikipedia.org/wiki/虞城县"
+    },
+    {
+      "name": "花木兰故里",
+      "level": "",
+      "where": "虞城县",
+      "desc": "花木兰故里所在。",
+      "source": "https://zh.wikipedia.org/wiki/虞城县"
+    }
+  ],
+  "people": [
+    {
+      "name": "花木兰",
+      "era": "北魏",
+      "note": "传说中代父从军的女英雄，虞城为其故里。",
+      "source": "https://zh.wikipedia.org/wiki/虞城县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "钢卷尺",
+      "note": "虞城以钢卷尺及相关五金产业著称，有「中国钢卷尺城」之称。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "虞城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/虞城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "虞城县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411425_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

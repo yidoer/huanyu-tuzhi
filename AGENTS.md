@@ -54,11 +54,18 @@ cd tools
 UV=C:/Users/34748/.local/bin/uv.exe
 $UV run python fetch_world.py            # world-atlas → geo/world-110m.json
 $UV run python fetch_geo.py --henan      # Henan city boundaries → geo/
+$UV run python fetch_geo.py --provinces  # all 34 province boundaries → geo/
+$UV run python fetch_geo.py --china      # China + provinces + Henan cities
 $UV run python new_place.py --adcode X   # skeleton for a new entry
+$UV run python new_place.py --all-provinces   # skeletons for all 34 provinces
+$UV run python new_place.py --henan-counties  # skeletons for all Henan counties
 $UV run python build_index.py            # data/places/ → data/index.json
 $UV run python validate.py               # validate all entries (exit 1 on error)
 $UV run python fetch_images.py --all     # download images to assets/img/
 ```
+
+Note: DataV returns HTTP 404 for adcodes with no sub-divisions (e.g. 710000 台湾省);
+`fetch_geo.py` treats that as normal and moves on.
 
 Python is managed with `uv` and requires Python >= 3.12 (system Python 3.14 has no
 pandas wheels; Anaconda 3.6 is too old).

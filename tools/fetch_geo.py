@@ -27,6 +27,18 @@ HENAN_CITIES = [
 CHINA = "100000"
 HENAN = "410000"
 
+# 全国 34 个省级行政区（23 省、5 自治区、4 直辖市、2 特别行政区）
+PROVINCES = [
+    "110000", "120000", "130000", "140000", "150000",          # 华北
+    "210000", "220000", "230000",                                # 东北
+    "310000", "320000", "330000", "340000", "350000", "360000",  # 华东
+    "370000", "410000", "420000", "430000",                      # 华中华东
+    "440000", "450000", "460000",                                # 华南
+    "500000", "510000", "520000", "530000", "540000",            # 西南
+    "610000", "620000", "630000", "640000", "650000",            # 西北
+    "710000", "810000", "820000",                                # 台港澳
+]
+
 
 def fetch(adcode: str) -> bool:
     GEO.mkdir(parents=True, exist_ok=True)
@@ -53,11 +65,18 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="抓取行政区边界到 geo/")
     ap.add_argument("--adcode", nargs="*", default=[], help="要抓取的 adcode")
     ap.add_argument("--henan", action="store_true", help="抓取河南全省及 18 市")
+    ap.add_argument("--provinces", action="store_true", help="抓取全国 34 个省级行政区边界")
+    ap.add_argument("--china", action="store_true",
+                    help="抓取中国 + 34 省 + 河南各市（全国下钻骨架）")
     args = ap.parse_args()
 
     targets = list(args.adcode)
     if args.henan:
         targets = [CHINA, HENAN] + HENAN_CITIES
+    if args.provinces:
+        targets = [CHINA] + PROVINCES
+    if args.china:
+        targets = [CHINA] + PROVINCES + HENAN_CITIES
 
     if not targets:
         ap.print_help()

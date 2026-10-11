@@ -1,0 +1,87 @@
+{
+  "adcode": "411623",
+  "name": "商水县",
+  "alias": "阳城、殷水",
+  "level": "county",
+  "parent": "411600",
+  "center": [
+    114.60927,
+    33.543845
+  ],
+  "status": "草稿",
+  "summary": "商水县是河南省周口市辖县，位于河南省东部。秦朝设阳城县，为建县之始；隋朝因境内有「大殷水」且河水丰盛，设殷水县；北宋建隆元年（960 年）赵匡胤为避父赵弘殷名讳，改殷水为商水至今。",
+  "stats": {
+    "面积": "1270.75 平方千米",
+    "常住人口": "96.05 万（2020 年七普）",
+    "政府驻地": "",
+    "行政区划": "3 街道 + 12 镇 + 8 乡",
+    "所属": "河南省周口市"
+  },
+  "climate": {},
+  "admin": "商水县下辖 3 个街道（新城、东城、老城）、12 个镇（黄寨、练集、魏集、固墙、白寺、巴村、谭庄、邓城、胡吉、郝岗、姚集、张庄）和 8 个乡（城关、平店、袁老、化河、舒庄、大武、张明、汤庄）。",
+  "history": "商水县秦朝设阳城县，为建县之始；隋朝因境内有「大殷水」且河水丰盛，设殷水县；宋朝建隆元年（960 年），赵匡胤为避父赵弘殷名讳，改殷水为商水至今。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "设阳城县，为建县之始。",
+      "source": "https://zh.wikipedia.org/wiki/商水县"
+    },
+    {
+      "period": "隋",
+      "event": "因境内有「大殷水」且河水丰盛，设殷水县。",
+      "source": "https://zh.wikipedia.org/wiki/商水县"
+    },
+    {
+      "period": "北宋建隆元年（960年）",
+      "event": "赵匡胤为避父赵弘殷名讳，改殷水为商水至今。",
+      "source": "https://zh.wikipedia.org/wiki/商水县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "阳城故城遗址",
+      "level": "河南省重点文物保护单位",
+      "where": "商水县",
+      "desc": "秦阳城县故城遗址，被记为陈胜出生地。",
+      "source": "https://zh.wikipedia.org/wiki/商水县"
+    },
+    {
+      "name": "商水寿圣寺塔",
+      "level": "全国重点文物保护单位（第六批）；第二批河南省文物保护单位",
+      "where": "商水县",
+      "desc": "商水古塔。",
+      "source": "https://zh.wikipedia.org/wiki/商水县"
+    }
+  ],
+  "people": [
+    {
+      "name": "陈胜",
+      "era": "秦末",
+      "note": "阳城故城遗址被记为陈胜出生地。",
+      "source": "https://zh.wikipedia.org/wiki/商水县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "商水县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/商水县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "商水县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411623_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

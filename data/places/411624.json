@@ -1,0 +1,114 @@
+{
+  "adcode": "411624",
+  "name": "沈丘县",
+  "alias": "项县、秣陵、寝丘",
+  "level": "county",
+  "parent": "411600",
+  "center": [
+    115.078375,
+    33.395514
+  ],
+  "status": "草稿",
+  "summary": "沈丘县是河南省周口市辖县，位于河南东部、颍河中游。秦代设项县，东魏改称秣陵县，隋代改为项城县，明代移置沈丘县；县名源于周朝沈国，含沈国废墟之意。约有三千年历史。",
+  "stats": {
+    "面积": "1082.04 平方千米",
+    "常住人口": "95.66 万（2020 年七普）",
+    "政府驻地": "槐店回族镇（槐店镇）",
+    "行政区划": "2 街道 + 15 镇 + 5 乡",
+    "所属": "河南省周口市"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候",
+    "年平均气温": "14.5℃",
+    "年平均降水量": "约 700 毫米",
+    "无霜期": "约 200 天"
+  },
+  "admin": "沈丘县下辖 2 个街道（东城、北城）、15 个镇（槐店回族、刘庄店、留福、老城、赵德营、付井、纸店、新安集、白集、刘湾、莲池、洪山、北杨集、邢庄、周营、冯营等）和 5 个乡（石槽集、范营、李老庄、卞路口等）。",
+  "history": "沈丘秦代设项县，东魏改称秣陵县，隋代改为项城县，明代移置沈丘县；县名源于周朝沈国，含沈国废墟之意。西周时今县城西郊为项子国都，春秋时县境南部属楚寝丘邑，约有三千年历史。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "设项县。",
+      "source": "https://zh.wikipedia.org/wiki/沈丘县"
+    },
+    {
+      "period": "东魏",
+      "event": "改称秣陵县。",
+      "source": "https://zh.wikipedia.org/wiki/沈丘县"
+    },
+    {
+      "period": "隋",
+      "event": "改为项城县。",
+      "source": "https://zh.wikipedia.org/wiki/沈丘县"
+    },
+    {
+      "period": "明",
+      "event": "移置沈丘县。",
+      "source": "https://zh.wikipedia.org/wiki/沈丘县"
+    }
+  ],
+  "layout": "沈丘县地势西北高、海拔 42 米，东南低、海拔 36 米；坑塘较多。有 7 条河流、总长 149 公里，主要河流为颍河、蔡河、泉河、汾河等。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "乳香台",
+      "level": "",
+      "where": "沈丘县",
+      "desc": "新石器时代文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/沈丘县"
+    },
+    {
+      "name": "青固堆",
+      "level": "",
+      "where": "沈丘县",
+      "desc": "新石器时代文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/沈丘县"
+    },
+    {
+      "name": "东冢",
+      "level": "",
+      "where": "沈丘县",
+      "desc": "新石器时代文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/沈丘县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "顾家馍",
+      "note": "沈丘名吃。"
+    },
+    {
+      "name": "槐山羊板皮",
+      "note": "中国地理标志产品。"
+    },
+    {
+      "name": "沈丘兆丰贡酒",
+      "note": "沈丘地方名酒。"
+    },
+    {
+      "name": "熏羊肉",
+      "note": "沈丘土特产。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "沈丘县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沈丘县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "沈丘县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411624_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

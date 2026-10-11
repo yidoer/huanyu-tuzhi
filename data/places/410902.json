@@ -1,0 +1,48 @@
+{
+  "adcode": "410902",
+  "name": "华龙区",
+  "alias": "",
+  "level": "county",
+  "parent": "410900",
+  "center": [
+    115.03184,
+    35.760473
+  ],
+  "status": "草稿",
+  "summary": "华龙区，河南省濮阳市市辖区。",
+  "stats": {
+    "面积": "380.2 平方千米",
+    "常住人口": "607,028 人（2020年第七次全国人口普查）",
+    "政府驻地": "中原路街道",
+    "所属": "河南省濮阳市"
+  },
+  "climate": {},
+  "admin": "华龙区下辖中原路街道、胜利路街道、建设路街道、人民路街道、大庆路街道、黄河路街道、任丘路街道、长庆路街道、昆吾街道、濮东街道、皇甫街道、开州街道、濮上街道、昌湖街道、王助镇、岳村镇、孟轲乡、胡村乡、新习镇和开发区街道等。",
+  "history": "",
+  "timeline": [],
+  "layout": "华龙区有 106 国道、342 国道过境。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "华龙区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/华龙区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "华龙区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410902_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

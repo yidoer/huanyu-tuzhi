@@ -1,0 +1,47 @@
+{
+  "adcode": "410411",
+  "name": "湛河区",
+  "alias": "",
+  "level": "county",
+  "parent": "410400",
+  "center": [
+    113.320873,
+    33.725681
+  ],
+  "status": "草稿",
+  "summary": "湛河区，河南省平顶山市市辖区，由原平顶山市郊区更名而来。2020年第七次全国人口普查常住人口345928人。",
+  "stats": {
+    "面积": "178.91 平方千米",
+    "常住人口": "345928 人（2020年11月1日，第七次全国人口普查）",
+    "行政区划": "9 街道 + 1 乡"
+  },
+  "climate": {},
+  "admin": "湛河区下辖 9 个街道办事处：马庄街道、南环路街道、姚孟街道、九里山街道、轻工路街道、高阳路街道、北渡街道、荆山街道、河滨街道；1 个乡：曹镇乡。",
+  "history": "湛河区由平顶山市郊区更名设立（民政部批复将平顶山市郊区更名为湛河区）。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "湛河区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湛河区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "湛河区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410411_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

@@ -1,0 +1,72 @@
+{
+  "adcode": "411002",
+  "name": "魏都区",
+  "alias": "",
+  "level": "county",
+  "parent": "411000",
+  "center": [
+    113.828307,
+    34.02711
+  ],
+  "status": "草稿",
+  "summary": "魏都区，河南省许昌市市辖区，为许昌市中心城区。区名源于许昌曾为三国曹魏五都之一。区人民政府驻天宝路666号。",
+  "stats": {
+    "面积": "89.49 平方千米",
+    "常住人口": "400974 人（2020年11月1日，第七次全国人口普查）",
+    "政府驻地": "天宝路666号",
+    "行政区划": "13 街道 + 东城区管委会"
+  },
+  "climate": {},
+  "admin": "魏都区现辖西大街道、东大街道、西关街道、南关街道、北大街道、五一路街道、高桥营街道、丁庄街道、颍昌街道、文峰街道、新兴街道、灞陵街道、半截河街道、魏北街道和东城区管委会。",
+  "history": "魏都区民国大陆时期为许昌县县城；1947年设县级许昌市；1948年6月第六次解放许昌，9月恢复建立许昌市政府；1949年2月许昌专区专员公署成立后隶之；1960年许昌县并入许昌市，1963年恢复；1969年后属许昌地区；1986年2月10日撤许昌地区、许昌市升地级市，原县级许昌市辖6办事处和4乡划为魏都区。区名源于许昌曾为三国曹魏五都之一。",
+  "timeline": [
+    {
+      "period": "1947年",
+      "event": "设县级许昌市。",
+      "source": "https://zh.wikipedia.org/wiki/魏都区"
+    },
+    {
+      "period": "1948年6月",
+      "event": "第六次解放许昌，9月恢复建立许昌市政府。",
+      "source": "https://zh.wikipedia.org/wiki/魏都区"
+    },
+    {
+      "period": "1986年2月10日",
+      "event": "撤许昌地区、许昌市升地级市，原县级许昌市辖6办事处和4乡划为魏都区。",
+      "source": "https://zh.wikipedia.org/wiki/魏都区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "许昌文峰塔",
+      "level": "",
+      "where": "魏都区",
+      "desc": "许昌标志性古塔。",
+      "source": "https://zh.wikipedia.org/wiki/魏都区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "魏都区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/魏都区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "魏都区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411002_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

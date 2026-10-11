@@ -1,0 +1,82 @@
+{
+  "adcode": "411725",
+  "name": "确山县",
+  "alias": "",
+  "level": "county",
+  "parent": "411700",
+  "center": [
+    114.026679,
+    32.801538
+  ],
+  "status": "草稿",
+  "summary": "确山县，河南省驻马店市辖县，地处淮河北岸，西依桐柏、伏牛余脉，东眺黄淮平原，有「中原之腹地，豫鄂之咽喉」之称。面积 1716.5 平方千米，2020 年第七次全国人口普查常住人口 403044 人。汉置朗陵县，宋改确山县。是抗日民族英雄杨靖宇的故乡，确山铁花起源于北宋，确山夏枯草为国家地理标志产品。",
+  "stats": {
+    "面积": "1716.5 平方千米",
+    "常住人口": "403044 人（2020年第七次全国人口普查）",
+    "城镇人口": "163130 人（2020年）",
+    "人口密度": "235 人/平方千米",
+    "所属": "河南省驻马店市"
+  },
+  "climate": {},
+  "admin": "确山县下辖 3 个街道办事处、10 个镇：盘龙、三里河、朗陵街道；竹沟、任店、新安店、留庄、刘店、瓦岗、双河、石滚河、李新店、普会寺镇。",
+  "history": "确山县汉置朗陵县，北魏安昌县移治朗陵城，隋改朗山县，宋改确山县。确山是杨靖宇故乡，确山铁花起源于北宋。",
+  "timeline": [
+    {
+      "period": "汉朝",
+      "event": "置朗陵县。",
+      "source": "https://zh.wikipedia.org/wiki/确山县"
+    },
+    {
+      "period": "隋朝",
+      "event": "改朗山县。",
+      "source": "https://zh.wikipedia.org/wiki/确山县"
+    },
+    {
+      "period": "宋朝",
+      "event": "改确山县。",
+      "source": "https://zh.wikipedia.org/wiki/确山县"
+    },
+    {
+      "period": "北宋",
+      "event": "确山铁花起源。",
+      "source": "https://zh.wikipedia.org/wiki/确山县"
+    }
+  ],
+  "layout": "确山县地处淮河北岸，西依桐柏、伏牛余脉，东眺黄淮平原，有「中原之腹地，豫鄂之咽喉」之称；平原、丘陵、山地各约三分之一。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "杨靖宇",
+      "era": "近现代",
+      "note": "抗日民族英雄，确山（李湾村）人。",
+      "source": "https://zh.wikipedia.org/wiki/确山县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "确山夏枯草",
+      "note": "国家地理标志产品，产竹沟等 5 乡镇。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "确山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/确山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "确山县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411725_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

@@ -1,0 +1,108 @@
+{
+  "adcode": "411104",
+  "name": "召陵区",
+  "alias": "召陵邑、召陵县",
+  "level": "county",
+  "parent": "411100",
+  "center": [
+    114.051686,
+    33.567555
+  ],
+  "status": "草稿",
+  "summary": "召陵区，河南省漯河市市辖区。春秋时期齐、楚等国在此会盟（召陵之盟），是东汉文字学家许慎的故乡。区人民政府驻汾河路 1 号。",
+  "stats": {
+    "面积": "405 平方千米",
+    "常住人口": "40.09 万（2020 年第七次全国人口普查，400875 人；城镇 190797 人）",
+    "政府驻地": "汾河路 1 号",
+    "年均气温": "14.7℃",
+    "所属": "河南省漯河市"
+  },
+  "climate": {
+    "年均气温": "14.7℃"
+  },
+  "admin": "召陵区下辖 3 个街道、7 个镇：天桥街道、翟庄街道、东城街道、召陵镇、万金镇、老窝镇、姬石镇、邓襄镇、青年镇、后谢镇。",
+  "history": "相传夏朝为皋陶子孙受封地、古郾子国；西周属胡国；春秋后期为楚地；战国魏建召陵邑；秦改召陵县，属陈郡；汉属汝南郡；东汉建武三年析置征羌县；三国属曹魏；两晋避司马昭讳改「邵陵」；隋开皇三年南北合并，开皇五年并入郾城县；唐武德四年复置召陵县，属道州，贞观元年再并入郾城县；2004 年 12 月 27 日郾城县划入漯河市设召陵区。召陵是东汉文字学家许慎的故乡。",
+  "timeline": [
+    {
+      "period": "战国",
+      "event": "魏国建召陵邑。",
+      "source": "https://zh.wikipedia.org/wiki/召陵区"
+    },
+    {
+      "period": "东汉建武三年",
+      "event": "析置征羌县。",
+      "source": "https://zh.wikipedia.org/wiki/召陵区"
+    },
+    {
+      "period": "隋开皇五年（585 年）",
+      "event": "召陵县并入郾城县。",
+      "source": "https://zh.wikipedia.org/wiki/召陵区"
+    },
+    {
+      "period": "2004 年 12 月 27 日",
+      "event": "郾城县划入漯河市设召陵区，辖区大体为原郾城县及原源汇区在沙河及京广铁路以东部分。",
+      "source": "https://zh.wikipedia.org/wiki/召陵区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "召陵故城遗址",
+      "level": "河南省文物保护单位",
+      "where": "召陵寨西北隅的召陵岗",
+      "desc": "春秋齐、楚等国在中原会盟的召陵之盟发生地。",
+      "source": "https://zh.wikipedia.org/wiki/召陵区"
+    },
+    {
+      "name": "许慎文化园",
+      "level": "AAAA 级景区",
+      "where": "召陵区龙江路与中山路交叉口向东 800 米",
+      "desc": "以许慎墓为基础扩建而成的文化游览景区。",
+      "source": "https://zh.wikipedia.org/wiki/召陵区"
+    },
+    {
+      "name": "齐桓公点将台",
+      "level": "县级文物保护单位",
+      "where": "召陵寨南门外",
+      "desc": "1959 年被公布为县级文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/召陵区"
+    },
+    {
+      "name": "孔子思归处",
+      "level": "",
+      "where": "召陵镇东的归村",
+      "desc": "清顺治十一年（1654 年）郾城知县荆其惇为纪念孔子陈、蔡之行，在归村寨孔庙立《孔子归村遗迹碑记》碑。",
+      "source": "https://zh.wikipedia.org/wiki/召陵区"
+    }
+  ],
+  "people": [
+    {
+      "name": "许慎",
+      "era": "东汉",
+      "note": "召陵人，文字学家，著《说文解字》，被尊为「字圣」。",
+      "source": "https://zh.wikipedia.org/wiki/召陵区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "召陵区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/召陵区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "召陵区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411104_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

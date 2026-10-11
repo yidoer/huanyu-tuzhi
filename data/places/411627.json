@@ -1,0 +1,98 @@
+{
+  "adcode": "411627",
+  "name": "太康县",
+  "alias": "阳夏",
+  "level": "county",
+  "parent": "411600",
+  "center": [
+    114.853834,
+    34.065312
+  ],
+  "status": "草稿",
+  "summary": "太康县是河南省周口市辖县，位于河南省东南部，与扶沟、西华、淮阳、柘城、睢县、杞县、通许接壤。秦置阳夏县，隋改阳夏县为太康县。名称相传因夏代太康筑城并葬此而得名。",
+  "stats": {
+    "面积": "1754.96 平方千米",
+    "常住人口": "115.27 万（2020 年七普）",
+    "政府驻地": "",
+    "行政区划": "2 街道 + 15 镇 + 8 乡",
+    "所属": "河南省周口市"
+  },
+  "climate": {},
+  "admin": "太康县下辖 2 个街道（毛庄、阳夏）、15 个镇（常营、逊母口、老冢、朱口、马头、龙曲、板桥、符草楼、马厂、张集、清集、大许寨、转楼、高贤、城关回族等）和 8 个乡（城郊、杨庙、王集、芝麻洼、独塘、五里口、高朗等）。",
+  "history": "太康夏初属戈地，商属豫州，西周属陈国，前 479 年楚灭陈后属楚；秦置阳夏县，属颍川郡；隋改阳夏县为太康县。汉属淮阳郡、国、陈国、陈郡；三国魏属陈郡；晋属梁国、陈国；五代属开封府；1305 年、1448 年黄河决口淹太康。名称由来相传太康城为夏代太康所筑并葬此，故称太康。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "置阳夏县，属颍川郡。",
+      "source": "https://zh.wikipedia.org/wiki/太康县"
+    },
+    {
+      "period": "隋",
+      "event": "改阳夏县为太康县。",
+      "source": "https://zh.wikipedia.org/wiki/太康县"
+    },
+    {
+      "period": "元大德九年（1305年）、明正统十三年（1448年）",
+      "event": "黄河决口淹太康。",
+      "source": "https://zh.wikipedia.org/wiki/太康县"
+    },
+    {
+      "period": "1939年",
+      "event": "建中共太康县委。",
+      "source": "https://zh.wikipedia.org/wiki/太康县"
+    }
+  ],
+  "layout": "太康县位于华北平原腹地，地势平坦，为黄河水淤积平原。涡河流经太康县城。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "太康陵",
+      "level": "",
+      "where": "太康县",
+      "desc": "相传为夏代太康之陵。",
+      "source": "https://zh.wikipedia.org/wiki/太康县"
+    },
+    {
+      "name": "小吴塔",
+      "level": "",
+      "where": "太康县",
+      "desc": "太康古塔。",
+      "source": "https://zh.wikipedia.org/wiki/太康县"
+    },
+    {
+      "name": "寿圣寺塔",
+      "level": "",
+      "where": "太康县",
+      "desc": "太康古塔。",
+      "source": "https://zh.wikipedia.org/wiki/太康县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "太康道情",
+      "level": "国家级",
+      "note": "太康地方剧种，列入国家非物质文化遗产名单。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "太康县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/太康县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "太康县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411627_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

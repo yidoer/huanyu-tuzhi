@@ -1,0 +1,48 @@
+{
+  "adcode": "410506",
+  "name": "龙安区",
+  "alias": "",
+  "level": "county",
+  "parent": "410500",
+  "center": [
+    114.323522,
+    36.095568
+  ],
+  "status": "草稿",
+  "summary": "龙安区，河南省安阳市市辖区，位于安阳市西南部。",
+  "stats": {
+    "面积": "366.2 平方千米",
+    "常住人口": "272,224 人（2020年第七次全国人口普查）",
+    "政府驻地": "梅东路南段",
+    "所属": "河南省安阳市"
+  },
+  "climate": {},
+  "admin": "龙安区下辖 6 个街道办事处、3 个镇、2 个乡：田村街道、彰武街道、文昌大道街道、文明大道街道、太行小区街道、中州路街道；龙泉镇、马投涧镇、善应镇；东风乡、马家乡。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "龙安区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/龙安区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "龙安区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410506_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

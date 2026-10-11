@@ -1,0 +1,124 @@
+{
+  "adcode": "411329",
+  "name": "新野县",
+  "alias": "贵地、百里平川",
+  "level": "county",
+  "parent": "411300",
+  "center": [
+    112.365624,
+    32.524006
+  ],
+  "status": "草稿",
+  "summary": "新野县，河南省南阳市辖县，位于河南省西南部、南阳盆地中心，属汉水流域，与湖北襄阳接壤，古称「贵地」，号称「百里平川」，为三国历史文化名城。县人民政府驻汉城街道。",
+  "stats": {
+    "面积": "1061.28 平方千米（维基百科信息框；正文另作 1062、1026 平方千米）",
+    "常住人口": "60.28 万（2020 年第七次全国人口普查，602827 人；城镇 273782 人）",
+    "政府驻地": "汉城街道",
+    "所属": "河南省南阳市"
+  },
+  "climate": {
+    "气候类型": "北亚热带大陆性季风气候",
+    "四季特征": "温暖湿润，四季分明",
+    "年均气温": "15.1℃",
+    "年降水量": "721.0 毫米",
+    "无霜期": "228 天",
+    "年日照时数": "1815.8 小时"
+  },
+  "admin": "新野县下辖 2 个街道、8 个镇、5 个乡：汉城街道、汉华街道；王庄镇、沙堰镇、新甸铺镇、施庵镇、歪子镇、五星镇、溧河铺镇、王集镇；城郊乡、前高庙乡、樊集乡、上庄乡、上港乡。",
+  "history": "新石器时代晚期形成部落，西汉初年置县；春秋时已为封邑，称「蒸野」。",
+  "timeline": [
+    {
+      "period": "西汉初年",
+      "event": "置新野县。",
+      "source": "https://zh.wikipedia.org/wiki/新野县"
+    }
+  ],
+  "layout": "新野县位于河南省西南部、南阳盆地中心，属汉水流域，与湖北襄阳接壤；全境南北长 52 公里、东西宽 22 公里，境内平坦，沃野百里；唐河、白河、湍河、刁河等八水竞流，为南水北调工程受水区。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "汉议事台",
+      "level": "省级重点保护文物",
+      "where": "新野县",
+      "desc": "三国时期刘备议事之处。",
+      "source": "https://zh.wikipedia.org/wiki/新野县"
+    },
+    {
+      "name": "汉桑城",
+      "level": "省级重点保护文物",
+      "where": "新野县",
+      "desc": "相传与关羽有关的古迹。",
+      "source": "https://zh.wikipedia.org/wiki/新野县"
+    },
+    {
+      "name": "火烧新野遗址",
+      "level": "",
+      "where": "新野县",
+      "desc": "相传为《三国演义》火烧新野发生地。",
+      "source": "https://zh.wikipedia.org/wiki/新野县"
+    },
+    {
+      "name": "汉津码头遗址",
+      "level": "",
+      "where": "新野县",
+      "desc": "汉津古码头遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新野县"
+    }
+  ],
+  "people": [
+    {
+      "name": "邓禹",
+      "era": "东汉",
+      "note": "新野人，东汉开国名将，云台二十八将之首。",
+      "source": "https://zh.wikipedia.org/wiki/新野县"
+    },
+    {
+      "name": "阴丽华",
+      "era": "东汉",
+      "note": "新野人，汉光武帝刘秀皇后。",
+      "source": "https://zh.wikipedia.org/wiki/新野县"
+    },
+    {
+      "name": "岑参",
+      "era": "唐代",
+      "note": "新野人，唐代边塞诗人。",
+      "source": "https://zh.wikipedia.org/wiki/新野县"
+    },
+    {
+      "name": "庾信",
+      "era": "南北朝",
+      "note": "新野人，文学家。",
+      "source": "https://zh.wikipedia.org/wiki/新野县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "张飞板面",
+      "note": "新野地方名吃。"
+    },
+    {
+      "name": "三国臊子",
+      "note": "新野地方名吃。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "新野县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新野县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "新野县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411329_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

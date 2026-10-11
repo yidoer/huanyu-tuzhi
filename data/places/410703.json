@@ -1,0 +1,58 @@
+{
+  "adcode": "410703",
+  "name": "卫滨区",
+  "alias": "新华区",
+  "level": "county",
+  "parent": "410700",
+  "center": [
+    113.866065,
+    35.304905
+  ],
+  "status": "草稿",
+  "summary": "卫滨区，河南省新乡市市辖区，旧称新华区，位于新乡市区西南部。区人民政府驻人民路。京广铁路新乡站位于区内。2020年第七次全国人口普查常住人口 23.99 万。",
+  "stats": {
+    "面积": "64.27 平方千米",
+    "常住人口": "239,956 人（2020年第七次全国人口普查，城镇 239,956 人）",
+    "政府驻地": "人民路",
+    "行政区划": "7 街道 + 1 镇",
+    "旧称": "新华区",
+    "所属": "河南省新乡市"
+  },
+  "climate": {},
+  "admin": "卫滨区下辖 7 个街道、1 个镇：胜利路街道、解放路街道、中同街街道、健康路街道、自由路街道、南桥街道、铁西街道、平原镇。",
+  "history": "卫滨区旧称新华区。",
+  "timeline": [],
+  "layout": "卫滨区位于新乡市区西南部，京广铁路新乡站设于区内，是新乡的铁路交通门户。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "姜太公故里",
+      "level": "",
+      "where": "卫滨区",
+      "desc": "相传为姜太公（吕尚）故里，与新乡市博物馆同列区内名胜。",
+      "source": "https://zh.wikipedia.org/wiki/卫滨区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "卫滨区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卫滨区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "卫滨区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410703_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

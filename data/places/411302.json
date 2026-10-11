@@ -1,0 +1,67 @@
+{
+  "adcode": "411302",
+  "name": "宛城区",
+  "alias": "宛",
+  "level": "county",
+  "parent": "411300",
+  "center": [
+    112.544591,
+    32.994857
+  ],
+  "status": "草稿",
+  "summary": "宛城区，河南省南阳市市辖区。历史上为古宛城所在，今有汉代宛城遗址留存。区人民政府驻东关街道建设路。",
+  "stats": {
+    "面积": "971.02 平方千米（维基百科信息框；正文另作 880 平方千米）",
+    "常住人口": "63.36 万（2020 年第七次全国人口普查，633563 人）",
+    "政府驻地": "东关街道建设路",
+    "年均气温": "14.9℃",
+    "年降水量": "805.8 毫米",
+    "所属": "河南省南阳市"
+  },
+  "climate": {
+    "年均气温": "14.9℃",
+    "年降水量": "805.8 毫米"
+  },
+  "admin": "宛城区下辖 9 个街道办事处、6 个镇、4 个乡（维基百科正文口径）：东关街道、新华街道、汉冶街道、仲景街道、白河街道、枣林街道、赤虎街道、五里堡街道、姜营街道、官庄镇、瓦店镇、红泥湾镇、黄台岗镇、金华镇、高庙镇、新店乡、溧河街道、汉冢乡、茶庵街道。",
+  "history": "宛城区历史上为古宛城所在，今有汉代宛城遗址留存。",
+  "timeline": [
+    {
+      "period": "汉代",
+      "event": "为古宛城所在，今有汉代宛城遗址留存。",
+      "source": "https://zh.wikipedia.org/wiki/宛城区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "宛城遗址",
+      "level": "",
+      "where": "宛城区",
+      "desc": "汉代宛城遗址。",
+      "source": "https://zh.wikipedia.org/wiki/宛城区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "宛城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宛城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "宛城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411302_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

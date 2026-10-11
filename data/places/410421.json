@@ -1,0 +1,97 @@
+{
+  "adcode": "410421",
+  "name": "宝丰县",
+  "alias": "",
+  "level": "county",
+  "parent": "410400",
+  "center": [
+    113.066812,
+    33.866359
+  ],
+  "status": "草稿",
+  "summary": "宝丰县，河南省平顶山市辖县，位于河南省中部、北汝河流域。以清凉寺汝官窑遗址、马街书会与宝丰酒闻名，有「中国曲艺之乡」「中国魔术之乡」之称。县人民政府驻文峰街道人民路178号。",
+  "stats": {
+    "面积": "729.49 平方千米",
+    "常住人口": "498157 人（2020年11月1日，第七次全国人口普查）",
+    "政府驻地": "文峰街道人民路178号",
+    "行政区划": "3 街道 + 7 镇 + 3 乡"
+  },
+  "climate": {},
+  "admin": "宝丰县下辖 3 个街道办事处：铁路街道、父城街道、文峰街道；7 个镇：周庄镇、闹店镇、石桥镇、商酒务镇、大营镇、张八桥镇、赵庄镇；3 个乡：肖旗乡、前营乡、李庄乡。",
+  "history": "宝丰县建置沿革悠久。东周楚平王时属楚，名「城父」；汉代为「父城县」；北朝至隋置「汝南县」；唐代改「龙兴县」；北宋徽宗宣和二年（1120年）因「宝货兴发」赐名「宝丰县」。",
+  "timeline": [
+    {
+      "period": "东周（楚平王时）",
+      "event": "属楚，名「城父」。",
+      "source": "https://zh.wikipedia.org/wiki/宝丰县"
+    },
+    {
+      "period": "汉代",
+      "event": "为父城县。",
+      "source": "https://zh.wikipedia.org/wiki/宝丰县"
+    },
+    {
+      "period": "北朝至隋",
+      "event": "置汝南县。",
+      "source": "https://zh.wikipedia.org/wiki/宝丰县"
+    },
+    {
+      "period": "唐代",
+      "event": "改称龙兴县。",
+      "source": "https://zh.wikipedia.org/wiki/宝丰县"
+    },
+    {
+      "period": "1120年（北宋宣和二年）",
+      "event": "宋徽宗因「宝货兴发」赐名「宝丰县」。",
+      "source": "https://zh.wikipedia.org/wiki/宝丰县"
+    }
+  ],
+  "layout": "宝丰县位于河南省中部，属北汝河流域。",
+  "customs": "宝丰文化底蕴深厚，有「中国曲艺之乡」「中国魔术之乡」之称。马街书会列入第一批国家级非物质文化遗产；周营村以魔术产业著称。境内知名企业有河南宝丰酒业、宝丰金叶烟草。",
+  "sights": [
+    {
+      "name": "清凉寺汝官窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "宝丰县",
+      "desc": "出土汝窑天蓝釉刻花鹅颈瓶，为目前唯一考古发掘的完整的汝窑瓷器。",
+      "source": "https://zh.wikipedia.org/wiki/宝丰县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "马街书会",
+      "level": "国家级",
+      "note": "列入第一批国家级非物质文化遗产名录。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "宝丰酒",
+      "note": "中国地理标志产品。"
+    },
+    {
+      "name": "翟集醋",
+      "note": "宝丰地方特产。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "宝丰县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宝丰县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "宝丰县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410421_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

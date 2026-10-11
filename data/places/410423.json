@@ -1,0 +1,114 @@
+{
+  "adcode": "410423",
+  "name": "鲁山县",
+  "alias": "鲁阳",
+  "level": "county",
+  "parent": "410400",
+  "center": [
+    112.906703,
+    33.740325
+  ],
+  "status": "草稿",
+  "summary": "鲁山县，河南省平顶山市辖县，古称鲁阳，位于河南省中西部、伏牛山东麓。境内七山一水二分田，有中原大佛、尧山等名胜。县人民政府驻鲁阳镇。",
+  "stats": {
+    "面积": "2409.21 平方千米",
+    "常住人口": "787109 人（2020年11月1日，第七次全国人口普查）",
+    "政府驻地": "鲁阳镇",
+    "行政区划": "4 街道 + 7 镇 + 13 乡"
+  },
+  "climate": {
+    "气候类型": "地处北亚热带向暖温带过渡地带",
+    "年均气温": "14.8℃",
+    "年均降水量": "1000 毫米"
+  },
+  "admin": "鲁山县下辖 4 个街道办事处：露峰街道、琴台街道、鲁阳街道、汇源街道；7 个镇：下汤镇、梁洼镇、张官营镇、张良镇、尧山镇、瓦屋镇、赵村镇；13 个乡：四棵树乡、团城乡、熊背乡、让河乡、观音寺乡、昭平台库区乡、背孜乡、仓头乡、董周乡、张店乡、辛集乡、滚子营乡、马楼乡。",
+  "history": "鲁山县古称鲁阳。战国《竹书纪年》记刘累迁鲁阳；西汉置鲁阳县，北周改鲁山县。1942至1944年国民党河南省政府等迁驻于此；1947至1949年中共豫陕鄂边区、豫西区机关驻此。1983年由许昌地区划归平顶山市。",
+  "timeline": [
+    {
+      "period": "战国",
+      "event": "《竹书纪年》记刘累迁鲁阳。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    },
+    {
+      "period": "西汉",
+      "event": "置鲁阳县。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    },
+    {
+      "period": "北周",
+      "event": "改鲁阳县为鲁山县。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    },
+    {
+      "period": "1942—1944年",
+      "event": "国民党河南省政府等迁驻鲁山。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    },
+    {
+      "period": "1983年",
+      "event": "由许昌地区划归平顶山市。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    }
+  ],
+  "layout": "鲁山县地形「七山一水二分田」，山区占总面积的77%，西部山地、中部丘陵、东部平原。沙河从西向东过境，其它较大河流有24条，均为沙河支流；有库容6.4亿立方米的昭平台水库。",
+  "customs": "鲁山县矿产丰富，已发现的各类矿产42种，矿产地近200处，已探明储量及探明部分储量的矿产有19种，煤、铁、铝土、耐火粘土、石膏、石墨等丰富；主产小麦、玉米、谷子、水稻、豆类和薯类。",
+  "sights": [
+    {
+      "name": "望城岗冶铁遗址",
+      "level": "全国重点文物保护单位",
+      "where": "鲁山县",
+      "desc": "古代冶铁遗址。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    },
+    {
+      "name": "段店窑址",
+      "level": "全国重点文物保护单位",
+      "where": "鲁山县",
+      "desc": "古代瓷窑遗址。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    },
+    {
+      "name": "元次山碑",
+      "level": "全国重点文物保护单位",
+      "where": "鲁山县",
+      "desc": "唐代碑刻。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    },
+    {
+      "name": "中原大佛",
+      "level": "",
+      "where": "鲁山县",
+      "desc": "大型佛像景观。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    },
+    {
+      "name": "尧山风景区",
+      "level": "",
+      "where": "鲁山县",
+      "desc": "原名石人山风景区。",
+      "source": "https://zh.wikipedia.org/wiki/鲁山县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "鲁山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鲁山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "鲁山县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410423_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

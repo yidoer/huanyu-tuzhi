@@ -1,0 +1,88 @@
+{
+  "adcode": "411321",
+  "name": "南召县",
+  "alias": "",
+  "level": "county",
+  "parent": "411300",
+  "center": [
+    112.435583,
+    33.488617
+  ],
+  "status": "草稿",
+  "summary": "南召县，河南省南阳市辖县。明成化十二年（1476 年）置县，因南召店驿名得名。境内有南召猿人遗址、楚长城遗址。县人民政府驻城关镇中华路 290 号。",
+  "stats": {
+    "面积": "2931.82 平方千米（维基百科信息框；正文另作 2946 平方千米）",
+    "常住人口": "54.55 万（2020 年第七次全国人口普查，545475 人；城镇 230233 人）",
+    "政府驻地": "城关镇中华路 290 号",
+    "所属": "河南省南阳市"
+  },
+  "climate": {},
+  "admin": "南召县下辖 8 个镇、8 个乡：城关镇、留山镇、云阳镇、皇路店镇、南河店镇、板山坪镇、乔端镇、白土岗镇；城郊乡、小店乡、皇后乡、太山庙乡、石门乡、四棵树乡、马市坪乡、崔庄乡。另有河南红阳机械厂、河南向东机械厂、河南红宇机械厂、国营东风机械厂、国营长江机械厂等类似乡级单位。",
+  "history": "秦昭襄王三十五年（前 272 年）置南阳郡，始置雉县；明成化十二年（1476 年）置南召县，因南召店驿名得名。境内有南召猿人遗址、楚长城遗址。",
+  "timeline": [
+    {
+      "period": "秦昭襄王三十五年（前 272 年）",
+      "event": "置南阳郡，始置雉县。",
+      "source": "https://zh.wikipedia.org/wiki/南召县"
+    },
+    {
+      "period": "明成化十二年（1476 年）",
+      "event": "置南召县，因南召店驿名得名。",
+      "source": "https://zh.wikipedia.org/wiki/南召县"
+    }
+  ],
+  "layout": "南召县地形主要为丘陵，山脉属伏牛山余脉；水系有鸭河、鸭河口水库、白河。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "南召猿人遗址",
+      "level": "",
+      "where": "南召县",
+      "desc": "旧石器时代猿人遗址。",
+      "source": "https://zh.wikipedia.org/wiki/南召县"
+    },
+    {
+      "name": "南召县楚长城遗址",
+      "level": "",
+      "where": "南召县",
+      "desc": "战国楚长城遗址。",
+      "source": "https://zh.wikipedia.org/wiki/南召县"
+    },
+    {
+      "name": "丹霞寺",
+      "level": "",
+      "where": "南召县",
+      "desc": "境内古寺，为旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/南召县"
+    },
+    {
+      "name": "五朵山",
+      "level": "",
+      "where": "南召县",
+      "desc": "境内名山，为旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/南召县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "南召县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南召县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "南召县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411321_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

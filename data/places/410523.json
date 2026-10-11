@@ -1,0 +1,82 @@
+{
+  "adcode": "410523",
+  "name": "汤阴县",
+  "alias": "",
+  "level": "county",
+  "parent": "410500",
+  "center": [
+    114.362357,
+    35.922349
+  ],
+  "status": "草稿",
+  "summary": "汤阴县，河南省安阳市辖县。境内有羑里城遗址与汤阴岳飞庙两处全国重点文物保护单位；周初为邶国之地，《诗经·邶风》即此地古代歌谣。",
+  "stats": {
+    "面积": "636.61 平方千米",
+    "常住人口": "455,136 人（2020年第七次全国人口普查）",
+    "政府驻地": "城关镇",
+    "所属": "河南省安阳市"
+  },
+  "climate": {},
+  "admin": "汤阴县下辖 9 个镇、1 个乡：城关、菜园、任固、五陵、宜沟、白营、伏道、韩庄、古贤，瓦岗（乡）。",
+  "history": "周武王克商后分商王畿，邶国在今汤阴县境内，《诗经·邶风》即该地古代歌谣。",
+  "timeline": [
+    {
+      "period": "周初",
+      "event": "周武王克商后分商王畿，邶国在今汤阴县境内，《诗经·邶风》属该地古代歌谣。",
+      "source": "https://zh.wikipedia.org/wiki/汤阴县"
+    }
+  ],
+  "layout": "汤阴县有 107 国道过境，京广铁路设汤阴站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "羑里城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "汤阴县",
+      "desc": "传说周文王在此演《周易》之处。",
+      "source": "https://zh.wikipedia.org/wiki/汤阴县"
+    },
+    {
+      "name": "汤阴岳飞庙",
+      "level": "全国重点文物保护单位",
+      "where": "汤阴县",
+      "desc": "纪念南宋名将岳飞的庙宇。",
+      "source": "https://zh.wikipedia.org/wiki/汤阴县"
+    }
+  ],
+  "people": [
+    {
+      "name": "周文王",
+      "era": "商末周初",
+      "note": "相传被囚于羑里城，演《周易》。",
+      "source": "https://zh.wikipedia.org/wiki/汤阴县"
+    },
+    {
+      "name": "岳飞",
+      "era": "南宋",
+      "note": "汤阴县人，南宋抗金名将，汤阴建有岳飞庙。",
+      "source": "https://zh.wikipedia.org/wiki/汤阴县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "汤阴县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汤阴县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "汤阴县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410523_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

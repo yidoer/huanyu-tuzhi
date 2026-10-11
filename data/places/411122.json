@@ -1,0 +1,95 @@
+{
+  "adcode": "411122",
+  "name": "临颍县",
+  "alias": "",
+  "level": "county",
+  "parent": "411100",
+  "center": [
+    113.938891,
+    33.80609
+  ],
+  "status": "草稿",
+  "summary": "临颍县，河南省漯河市辖县。位于河南省中部、黄河南岸，因濒临颍河得名。境内有小商桥、受禅台与受禅碑等古迹，南街村以集体经济发展著称。县人民政府驻颍川大道。",
+  "stats": {
+    "面积": "802.67 平方千米（维基百科信息框；正文另作 821 平方千米）",
+    "常住人口": "59.37 万（2020 年第七次全国人口普查，593673 人；城镇 297683 人）",
+    "政府驻地": "颍川大道",
+    "所属": "河南省漯河市"
+  },
+  "climate": {},
+  "admin": "临颍县下辖 2 个街道、10 个镇、4 个乡：城关街道、新城街道、繁城镇、杜曲镇、王岗镇、台陈镇、巨陵镇、瓦店镇、三家店镇、窝城镇、王孟镇、大郭镇、皇帝庙乡、固厢乡、石桥乡、陈庄乡。",
+  "history": "汉高祖六年（前 201 年）析许县置临颍县，因濒临颍河得名。",
+  "timeline": [
+    {
+      "period": "汉高祖六年（前 201 年）",
+      "event": "析许县置临颍县，因濒临颍河得名。",
+      "source": "https://zh.wikipedia.org/wiki/临颍县"
+    },
+    {
+      "period": "220 年",
+      "event": "汉献帝于临颍繁城受禅台禅让曹丕，立《受禅碑》。",
+      "source": "https://zh.wikipedia.org/wiki/漯河市"
+    }
+  ],
+  "layout": "临颍县位于河南省中部、黄河南岸，西接襄城县，北邻许昌县，东连鄢陵县、西华县，南接郾城区。107 国道、344 国道过境，京港澳高速、京广铁路、京广高铁过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "小商桥",
+      "level": "",
+      "where": "临颍县",
+      "desc": "隋代敞肩石拱桥，年代早于赵州桥。",
+      "source": "https://zh.wikipedia.org/wiki/临颍县"
+    },
+    {
+      "name": "受禅台与受禅碑",
+      "level": "",
+      "where": "临颍县繁城镇",
+      "desc": "汉献帝禅让、曹丕称帝之处，为曹魏代汉的实物见证。",
+      "source": "https://zh.wikipedia.org/wiki/漯河市"
+    },
+    {
+      "name": "南街村",
+      "level": "",
+      "where": "临颍县",
+      "desc": "以集体经济发展著称的村庄，为红色旅游与工业旅游景点。",
+      "source": "https://zh.wikipedia.org/wiki/临颍县"
+    },
+    {
+      "name": "临颍谯楼",
+      "level": "",
+      "where": "临颍县",
+      "desc": "临颍县城古谯楼。",
+      "source": "https://zh.wikipedia.org/wiki/临颍县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "临颍县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/临颍县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "漯河市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/漯河市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "临颍县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411122_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

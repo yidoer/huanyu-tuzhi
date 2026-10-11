@@ -1,0 +1,151 @@
+{
+  "adcode": "410781",
+  "name": "卫辉市",
+  "alias": "汲县",
+  "level": "county",
+  "parent": "410700",
+  "center": [
+    114.065855,
+    35.404295
+  ],
+  "status": "草稿",
+  "summary": "卫辉市，河南省新乡市代管县级市，位于河南省北部、太行山东麓。旧称汲县，1988年撤县设市。毗邻辉县市、凤泉区、延津县、浚县、淇县、林州市。境内有比干庙、姜太公故里等名胜。2020年第七次全国人口普查常住人口 47.69 万。",
+  "stats": {
+    "面积": "858.86 平方千米",
+    "常住人口": "476,867 人（2020年第七次全国人口普查，城镇 227,143 人）",
+    "政府驻地": "行政路",
+    "行政区划": "7 镇 + 6 乡",
+    "旧称": "汲县",
+    "所属": "河南省新乡市",
+    "方言": "中原官话"
+  },
+  "climate": {},
+  "admin": "卫辉市下辖 7 个镇、6 个乡。镇为汲水镇、太公镇、孙杏村镇、后河镇、李源屯镇、唐庄镇、上乐村镇；乡为狮豹头乡、安都乡、顿坊店乡、柳庄乡、庞寨乡、城郊乡。另辖原种场、东风农场、苗圃场、农科所、五四农场。",
+  "history": "卫辉市地西汉置汲县，北周设卫州。隋开皇六年（586年）县治由汲城村迁至今址。唐属卫州，元属卫辉路，明、清属卫辉府。1948年11月7日中共政权占领汲县全境，曾分设卫辉市，1949年併回汲县。1988年撤汲县设卫辉市。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置汲县。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "period": "北周",
+      "event": "设卫州。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "period": "隋开皇六年（586年）",
+      "event": "汲县县治由汲城村迁至今址。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "period": "1988年",
+      "event": "撤汲县设卫辉市。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "period": "2021年7月",
+      "event": "河南特大暴雨，共产主义渠与卫河洪水漫溢，市区全城被洪水围困，水位最深 1.6 米以上，至少 20 万人受灾。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    }
+  ],
+  "layout": "卫辉市位于河南省北部、太行山东麓，共产主义渠、卫河经境。京广铁路、京港澳高速公路纵贯南北。",
+  "customs": "卫辉市矿产包括煤、铁、铜、麦饭石、大理石；农产品有小麦、玉米、大豆、谷子、棉花、油菜籽、芝麻，为小麦商品粮生产基地、棉花生产中心；牧业养黑山羊，药材有红花。工业偏轻纺、建材，水泥厂在工业总产值中占比大，「虎头牌」钢钳较有名，上乐村空心挂面为名产。",
+  "sights": [
+    {
+      "name": "比干庙",
+      "level": "",
+      "where": "卫辉市",
+      "desc": "奉祀殷商忠臣比干的庙宇。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "name": "姜太公故里",
+      "level": "",
+      "where": "卫辉市太公镇",
+      "desc": "相传为姜太公（吕尚）故里。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "name": "孔子击磬处",
+      "level": "",
+      "where": "卫辉市",
+      "desc": "相传孔子周游列国时击磬之处。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "name": "陀罗尼经幢",
+      "level": "",
+      "where": "卫辉市",
+      "desc": "古代经幢。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "name": "望京楼",
+      "level": "",
+      "where": "卫辉市",
+      "desc": "明代潞王所建高楼。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "name": "徐世昌公馆与水竹村故居",
+      "level": "",
+      "where": "卫辉市",
+      "desc": "民国大总统徐世昌的宅邸与故居。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "name": "袁世凯西关花园",
+      "level": "",
+      "where": "卫辉市",
+      "desc": "袁世凯在卫辉的园林府第。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    }
+  ],
+  "people": [
+    {
+      "name": "比干",
+      "era": "商",
+      "note": "殷商忠臣，卫辉有比干庙奉祀。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "name": "姜太公",
+      "era": "周",
+      "note": "相传故里在卫辉（今太公镇）。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    },
+    {
+      "name": "徐世昌",
+      "era": "清末民初",
+      "note": "北洋政府大总统，卫辉有公馆与故居。",
+      "source": "https://zh.wikipedia.org/wiki/卫辉市"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "上乐村空心挂面",
+      "note": "卫辉市上乐村镇名产。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "卫辉市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卫辉市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "卫辉市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410781_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

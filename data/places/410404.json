@@ -1,0 +1,75 @@
+{
+  "adcode": "410404",
+  "name": "石龙区",
+  "alias": "",
+  "level": "county",
+  "parent": "410400",
+  "center": [
+    112.889885,
+    33.901538
+  ],
+  "status": "草稿",
+  "summary": "石龙区，河南省平顶山市市辖区，位于平顶山西部，地处韩梁煤田。原名平顶山市西区，1997年12月改设石龙区，因境内河名石龙而得名。区人民政府驻人民路街道。",
+  "stats": {
+    "面积": "34.85 平方千米",
+    "常住人口": "42066 人（2020年）",
+    "政府驻地": "人民路街道",
+    "行政区划": "4 街道",
+    "主要资源": "煤炭、石灰石"
+  },
+  "climate": {},
+  "admin": "石龙区下辖 4 个街道办事处：高庄街道、龙兴街道、人民路街道、龙河街道。",
+  "history": "石龙区原名平顶山市西区。1971年5月设平顶山市西区，1973年3月废，1977年5月复设，1979年4月再废并改设西区办事处，1982年12月又复设；1990年2月西区与南顾庄乡合并；1994年7月获批为平顶山市改革开放试验区；1997年12月18日改设石龙区，辖南顾庄乡和梁洼、高庄2个街道。区名因境内河名石龙而改称。",
+  "timeline": [
+    {
+      "period": "1971年5月",
+      "event": "设平顶山市西区。",
+      "source": "https://zh.wikipedia.org/wiki/石龙区"
+    },
+    {
+      "period": "1979年4月",
+      "event": "西区废，改设西区办事处。",
+      "source": "https://zh.wikipedia.org/wiki/石龙区"
+    },
+    {
+      "period": "1982年12月",
+      "event": "复设平顶山市西区。",
+      "source": "https://zh.wikipedia.org/wiki/石龙区"
+    },
+    {
+      "period": "1990年2月",
+      "event": "西区与南顾庄乡合并。",
+      "source": "https://zh.wikipedia.org/wiki/石龙区"
+    },
+    {
+      "period": "1997年12月18日",
+      "event": "改设石龙区，辖南顾庄乡和梁洼、高庄2个街道。",
+      "source": "https://zh.wikipedia.org/wiki/石龙区"
+    }
+  ],
+  "layout": "石龙区地处韩梁煤田，境内主要资源为煤炭和石灰石。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "石龙区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/石龙区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "石龙区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410404_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

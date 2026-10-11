@@ -1,0 +1,96 @@
+{
+  "adcode": "411221",
+  "name": "渑池县",
+  "alias": "",
+  "level": "county",
+  "parent": "411200",
+  "center": [
+    111.762992,
+    34.763487
+  ],
+  "status": "草稿",
+  "summary": "渑池县，河南省三门峡市辖县，因山水得名，是中华民族发祥地之一。仰韶村为仰韶文化的发现地与命名地，距今约 5000 至 7000 年；《史记》所载渑池会亦发生于此。",
+  "stats": {
+    "面积": "1358 平方千米（页面另作 1421、1368 平方千米）",
+    "常住人口": "31.01 万（2020年第七次全国人口普查）",
+    "人口密度": "228 人/平方千米（2020）",
+    "政府驻地": "城关镇",
+    "行政区划": "6 个镇、6 个乡",
+    "所属": "河南省三门峡市"
+  },
+  "climate": {},
+  "admin": "渑池县下辖 6 个镇、6 个乡。镇：城关、英豪、张村、洪阳、天池、仰韶；乡：仁村、果园、陈村、坡头、段村、南村。无街道。",
+  "history": "渑池为中华民族发祥地之一，因山水得名，《水经注》有「洛水之北熊耳山，山际有池，世谓之渑池矣」之语；为《史记》渑池会发生地。仰韶村发现仰韶文化，距今约 5000 至 7000 年，安特生、袁复礼、安德森等参与发掘。",
+  "timeline": [
+    {
+      "period": "新石器时代",
+      "event": "仰韶村形成仰韶文化，距今约 5000 至 7000 年，后成为仰韶文化的发现地与命名地。",
+      "source": "https://zh.wikipedia.org/wiki/渑池县"
+    },
+    {
+      "period": "战国",
+      "event": "《史记》所载秦赵渑池会在此发生。",
+      "source": "https://zh.wikipedia.org/wiki/渑池县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "秦赵会盟台",
+      "level": "",
+      "where": "渑池县城南 500 米",
+      "desc": "相传为秦赵渑池会盟处，立有碑文。",
+      "source": "https://zh.wikipedia.org/wiki/渑池县"
+    },
+    {
+      "name": "仰韶大峡谷",
+      "level": "",
+      "where": "渑池县北部南村乡",
+      "desc": "境内峡谷景观。",
+      "source": "https://zh.wikipedia.org/wiki/渑池县"
+    },
+    {
+      "name": "仰韶村遗址",
+      "level": "",
+      "where": "渑池县仰韶村",
+      "desc": "仰韶文化的发现地与命名地。",
+      "source": "https://zh.wikipedia.org/wiki/渑池县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "仰韶大杏",
+      "note": "「仰韶三宝」之一，中国国家地理标志产品。"
+    },
+    {
+      "name": "仰韶柿饼",
+      "note": "「仰韶三宝」之一。"
+    },
+    {
+      "name": "仰韶小米",
+      "note": "「仰韶三宝」之一。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "渑池县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/渑池县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "渑池县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411221_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

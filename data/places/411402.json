@@ -1,0 +1,62 @@
+{
+  "adcode": "411402",
+  "name": "梁园区",
+  "alias": "",
+  "level": "county",
+  "parent": "411400",
+  "center": [
+    115.65459,
+    34.436553
+  ],
+  "status": "草稿",
+  "summary": "梁园区是河南省商丘市市辖区，为商丘市中心城区之一，地处商丘市区西北部。区人民政府驻平原街道民主西路。1997 年 6 月，国务院批准设立梁园区、睢阳区。",
+  "stats": {
+    "面积": "692.47 平方千米",
+    "常住人口": "63.13 万（2020 年七普）",
+    "政府驻地": "平原街道民主西路",
+    "行政区划": "11 街道 + 5 镇 + 5 乡",
+    "所属": "河南省商丘市"
+  },
+  "climate": {},
+  "admin": "梁园区下辖 11 个街道办事处（前进、长征、八八、东风、中州、白云、平原、建设、平安、解放、平台）和 5 个镇、5 个乡（谢集、双八、张阁、观堂、刘口、水池铺、周集、王楼、李庄、孙福集等）。",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1997年6月",
+      "event": "国务院批准设立梁园区和睢阳区。",
+      "source": "https://zh.wikipedia.org/wiki/睢阳区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "梁园区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梁园区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "睢阳区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/睢阳区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "梁园区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411402_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

@@ -1,0 +1,109 @@
+{
+  "adcode": "411481",
+  "name": "永城市",
+  "alias": "马甫城",
+  "level": "county",
+  "parent": "411400",
+  "center": [
+    116.449672,
+    33.931318
+  ],
+  "status": "草稿",
+  "summary": "永城市是河南省商丘市代管的县级市，位于河南东端、苏鲁豫皖交界处。春秋战国属宋，置芒邑；秦设芒县，属砀郡，被视为设县开端；隋末复置县，称永城。永城煤炭资源丰富，有「能源之都」「中国面粉城」「长寿之乡」之称。",
+  "stats": {
+    "面积": "2020.53 平方千米",
+    "常住人口": "125.64 万（2020 年七普）",
+    "政府驻地": "东方大道中段人民广场北",
+    "行政区划": "6 街道 + 20 镇 + 4 乡",
+    "所属": "河南省商丘市（县级市，省直管试点）"
+  },
+  "climate": {
+    "气候类型": "温带季风气候"
+  },
+  "admin": "永城市下辖 6 个街道（崇法寺、侯岭、沱滨、演集、日月湖、雪枫等）、20 个镇（芒山、高庄、酂城、裴桥、马桥、薛湖、蒋口、陈集、十八里、太邱、李寨、苗桥、顺和、茴村、酂阳、龙岗、马牧、大王集、刘河、双桥、卧龙、黄口、新桥、条河、陈官庄等）和 4 个乡。",
+  "history": "永城春秋战国属宋，置芒邑；秦设芒县，属砀郡，被视为设县开端。隋末复置县，称永城。1996 年撤县设县级永城市。2011 年省直管、商丘代管；2014 年由河南省政府全面直管；2016 年规划为商丘市域副中心；2018 年恢复商丘管辖。",
+  "timeline": [
+    {
+      "period": "春秋战国",
+      "event": "属宋，置芒邑。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    },
+    {
+      "period": "秦",
+      "event": "设芒县，属砀郡，被视为设县开端。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    },
+    {
+      "period": "隋末",
+      "event": "复置县，称永城。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    },
+    {
+      "period": "1996年",
+      "event": "撤县设县级永城市。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    },
+    {
+      "period": "2011年",
+      "event": "省直管、商丘代管。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    },
+    {
+      "period": "2018年",
+      "event": "恢复商丘管辖。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    }
+  ],
+  "layout": "永城市地处淮河流域、黄淮平原腹地，平均海拔 33 米。沱河经过城区，芒砀山主峰 159 米。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "芒砀山",
+      "level": "",
+      "where": "永城市",
+      "desc": "永城境内山丘，主峰海拔 159 米，为汉文化景区所在。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    },
+    {
+      "name": "崇法寺塔",
+      "level": "",
+      "where": "永城市",
+      "desc": "永城古塔。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    },
+    {
+      "name": "永城市博物馆",
+      "level": "",
+      "where": "永城市",
+      "desc": "永城市综合博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "面粉",
+      "note": "永城为「中国面粉城」，面粉与小麦为主要物产。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "永城市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/永城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "永城市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411481_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

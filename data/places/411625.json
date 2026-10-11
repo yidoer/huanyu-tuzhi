@@ -1,0 +1,70 @@
+{
+  "adcode": "411625",
+  "name": "郸城县",
+  "alias": "郸县",
+  "level": "county",
+  "parent": "411600",
+  "center": [
+    115.189,
+    33.643852
+  ],
+  "status": "草稿",
+  "summary": "郸城县是河南省周口市辖县，位于河南省东部。西汉设宁平县、宜禄县；隋开皇六年（586 年）置郸县；1952 年 8 月置郸城县。",
+  "stats": {
+    "面积": "1490 平方千米",
+    "常住人口": "105.71 万（2020 年七普）",
+    "政府驻地": "新城街道",
+    "行政区划": "3 街道 + 8 镇 + 11 乡",
+    "所属": "河南省周口市"
+  },
+  "climate": {},
+  "admin": "郸城县下辖 3 个街道（洺南、洺北、新城）、8 个镇（吴台、南丰、白马、宁平、宜路、钱店、汲冢、石槽）和 11 个乡（城郊、虎头岗、汲水、张完集、丁村、双楼、秋渠、东风、巴集、李楼、胡集）。",
+  "history": "郸城西汉设宁平县、宜禄县；三国魏后分属武平、苦县；隋开皇六年（586 年）置郸县；唐废郸县，北部归鹿邑、真源，南部归宛丘、项城；1951 年设县级郸城办事处；1952 年 8 月置郸城县。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "设宁平县、宜禄县。",
+      "source": "https://zh.wikipedia.org/wiki/郸城县"
+    },
+    {
+      "period": "隋开皇六年（586年）",
+      "event": "置郸县。",
+      "source": "https://zh.wikipedia.org/wiki/郸城县"
+    },
+    {
+      "period": "唐",
+      "event": "废郸县，北部归鹿邑、真源，南部归宛丘、项城。",
+      "source": "https://zh.wikipedia.org/wiki/郸城县"
+    },
+    {
+      "period": "1952年8月",
+      "event": "置郸城县。",
+      "source": "https://zh.wikipedia.org/wiki/郸城县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "郸城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/郸城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "郸城县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411625_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

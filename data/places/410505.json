@@ -1,0 +1,62 @@
+{
+  "adcode": "410505",
+  "name": "殷都区",
+  "alias": "",
+  "level": "county",
+  "parent": "410500",
+  "center": [
+    114.300098,
+    36.108974
+  ],
+  "status": "草稿",
+  "summary": "殷都区，河南省安阳市市辖区，中国商代晚期都城遗址殷墟即位于此。",
+  "stats": {
+    "面积": "648.45 平方千米",
+    "常住人口": "219,780 人（2020年第七次全国人口普查）",
+    "政府驻地": "梅东路96号",
+    "所属": "河南省安阳市"
+  },
+  "climate": {},
+  "admin": "殷都区下辖 9 个街道办事处、1 个乡：梅园庄街道、李珍街道、电厂路街道、纱厂路街道、铁西路街道、水冶街道、清风街街道、北蒙街道、相台街道和西郊乡。另托管安阳县水冶镇、铜冶镇、曲沟镇、伦掌镇、都里镇、洪河屯乡、磊口乡、许家沟乡、安丰乡。",
+  "history": "殷都区为中国商代晚期都城遗址殷墟所在地。",
+  "timeline": [
+    {
+      "period": "商代晚期",
+      "event": "商代晚期都城遗址殷墟位于殷都区境内。",
+      "source": "https://zh.wikipedia.org/wiki/殷都区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "殷墟",
+      "level": "",
+      "where": "殷都区",
+      "desc": "中国商代晚期都城遗址。",
+      "source": "https://zh.wikipedia.org/wiki/殷都区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "殷都区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/殷都区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "殷都区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410505_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

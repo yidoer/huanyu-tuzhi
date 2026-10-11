@@ -1,0 +1,89 @@
+{
+  "adcode": "410922",
+  "name": "清丰县",
+  "alias": "顿丘",
+  "level": "county",
+  "parent": "410900",
+  "center": [
+    115.107287,
+    35.902413
+  ],
+  "status": "草稿",
+  "summary": "清丰县，河南省濮阳市辖县，位于河南东北部，邻接山东、河北两省。旧称顿丘，因隋代孝子张清丰而更名清丰。",
+  "stats": {
+    "面积": "869 平方千米",
+    "常住人口": "592,425 人（2020年第七次全国人口普查）",
+    "政府驻地": "城关镇",
+    "所属": "河南省濮阳市"
+  },
+  "climate": {},
+  "admin": "清丰县下辖 8 个镇、9 个乡：城关镇、马庄桥镇、瓦屋头镇、仙庄镇、柳格镇、韩村镇、固城镇、阳邵镇等镇；巩营乡、马村乡、高堡乡、古城乡、大流乡、大屯乡、双庙乡、纸房乡等乡。",
+  "history": "清丰旧称顿丘；三国曹操曾任顿丘令；因隋张清丰，唐大历年间更名清丰县。唐至元先后属河北路、澶州；明清属直隶省大名府；1928 年直隶改河北；1952 年改隶河南濮阳专区；1954 年濮阳专区撤销并入安阳地区；1983 年改属濮阳市。",
+  "timeline": [
+    {
+      "period": "三国",
+      "event": "曹操曾任顿丘令。",
+      "source": "https://zh.wikipedia.org/wiki/清丰县"
+    },
+    {
+      "period": "唐大历年间",
+      "event": "因隋张清丰，更名清丰县。",
+      "source": "https://zh.wikipedia.org/wiki/清丰县"
+    },
+    {
+      "period": "1983年",
+      "event": "改属濮阳市。",
+      "source": "https://zh.wikipedia.org/wiki/清丰县"
+    }
+  ],
+  "layout": "清丰县在中国河南省东北部，邻接山东、河北两省。106 国道过境。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "京房",
+      "era": "西汉",
+      "note": "学者、易学家。",
+      "source": "https://zh.wikipedia.org/wiki/清丰县"
+    },
+    {
+      "name": "张清丰",
+      "era": "隋代",
+      "note": "孝子，县以其命名。",
+      "source": "https://zh.wikipedia.org/wiki/清丰县"
+    },
+    {
+      "name": "南霁云",
+      "era": "唐代（712-757）",
+      "note": "唐魏州顿丘即今清丰双庙乡人。",
+      "source": "https://zh.wikipedia.org/wiki/清丰县"
+    },
+    {
+      "name": "吴双战",
+      "era": "当代",
+      "note": "第六任武警部队司令员，上将。",
+      "source": "https://zh.wikipedia.org/wiki/清丰县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "清丰县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/清丰县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "清丰县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410922_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

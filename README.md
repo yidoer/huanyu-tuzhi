@@ -9,11 +9,13 @@
 
 ## 这是什么
 
-打开网页 → 世界地图 → 点击中国 → 河南省 → 18 个地级市可点击 → 下钻到区县
+打开网页 → 世界地图 → 点击中国 → 全国 **34 个省级行政区**（省 / 自治区 / 直辖市 / 特别行政区）
+→ 点击河南省 → **17 个地级市 + 济源** → 下钻到 **156 个区县**
 → 点任一处即可看到其条目：概况、气候、历史变迁时间轴、城市布局、风土人情、
 名胜（标注保护级别）、历史名人、非物质文化遗产、特色饮食、实物图、资料来源。
 
-架构自始即按「**世界 → 国家 → 省 → 市 → 区县**」设计，河南只是第一个填充的内容层。
+架构自始即按「**世界 → 国家 → 省 → 市 → 区县**」设计。当前：中国框架（34 省）已建，
+**河南全省已下钻到区县**；世界层为可点击的框架（点击中国进入，其余国家待补充）。
 
 ## 快速开始
 
@@ -52,8 +54,10 @@ cd tools
 UV=C:/Users/34748/.local/bin/uv.exe
 
 $UV run python fetch_world.py            # 世界边界 → geo/world-110m.json
-$UV run python fetch_geo.py --henan      # 河南 18 市边界 → geo/
-$UV run python new_place.py --adcode 410300   # 生成新条目骨架
+$UV run python fetch_geo.py --china      # 中国 + 34 省 + 河南各市边界 → geo/
+$UV run python new_place.py --all-provinces   # 34 个省级行政区骨架
+$UV run python new_place.py --henan-counties  # 河南 156 个区县骨架
+$UV run python new_place.py --adcode 410300   # 单个新条目骨架
 $UV run python build_index.py            # 扫描 data/places/ → data/index.json
 $UV run python validate.py               # 校验所有条目
 $UV run python fetch_images.py --all     # 下载实物图到 assets/img/

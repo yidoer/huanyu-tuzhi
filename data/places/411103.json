@@ -1,0 +1,61 @@
+{
+  "adcode": "411103",
+  "name": "郾城区",
+  "alias": "",
+  "level": "county",
+  "parent": "411100",
+  "center": [
+    114.016813,
+    33.588897
+  ],
+  "status": "草稿",
+  "summary": "郾城区，河南省漯河市市辖区。郾城是龙山文化的发祥地之一、东汉文字学家许慎的故里，也是南宋岳飞「郾城大捷」的古战场。区人民政府驻海河路 269 号。",
+  "stats": {
+    "面积": "451.87 平方千米（维基百科信息框；正文另作 413.1 平方千米）",
+    "常住人口": "50.53 万（2020 年第七次全国人口普查，505302 人；城镇 305884 人）",
+    "政府驻地": "海河路 269 号",
+    "所属": "河南省漯河市"
+  },
+  "climate": {},
+  "admin": "郾城区下辖 3 个街道、7 个镇：沙北街道、龙塔街道、淞江街道、孟庙镇、商桥镇、裴城镇、新店镇、龙城镇、李集镇、黑龙潭镇。",
+  "history": "郾城是龙山文化的发祥地之一、东汉文字学家许慎的故里；南宋绍兴十年（1140 年），岳飞在此大败金军，史称「郾城大捷」，郾城为其古战场。",
+  "timeline": [
+    {
+      "period": "南宋绍兴十年（1140 年）",
+      "event": "岳飞在郾城大败金军，史称「郾城大捷」，郾城为其古战场。",
+      "source": "https://zh.wikipedia.org/wiki/郾城区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "许慎",
+      "era": "东汉",
+      "note": "文字学家，著《说文解字》，被尊为「字圣」，郾城为其故里。",
+      "source": "https://zh.wikipedia.org/wiki/郾城区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "郾城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/郾城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "郾城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411103_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

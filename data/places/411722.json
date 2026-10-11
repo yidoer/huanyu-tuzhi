@@ -1,0 +1,95 @@
+{
+  "adcode": "411722",
+  "name": "上蔡县",
+  "alias": "",
+  "level": "county",
+  "parent": "411700",
+  "center": [
+    114.266892,
+    33.264719
+  ],
+  "status": "草稿",
+  "summary": "上蔡县，河南省驻马店市辖县。面积 1514.23 平方千米，2020 年第七次全国人口普查常住人口 1005745 人。县人民政府驻重阳街道。上蔡是古蔡国所在地，境内有蔡国故城——西周至春秋时期保存较为完整的先秦列国都城之一，也是秦相李斯的故里。",
+  "stats": {
+    "面积": "1514.23 平方千米",
+    "常住人口": "1005745 人（2020年第七次全国人口普查）",
+    "城镇人口": "347593 人（2020年）",
+    "人口密度": "664 人/平方千米",
+    "政府驻地": "重阳街道",
+    "所属": "河南省驻马店市"
+  },
+  "climate": {},
+  "admin": "上蔡县下辖 4 个街道、13 个镇、9 个乡：蔡都、芦岗、重阳、卧龙街道；黄埠、杨集、洙湖、党店、朱里、华陂、塔桥、东洪、邵店、五龙、和店、韩寨、蔡沟镇；大路李、无量寺、杨屯、齐海、崇礼、东岸、小岳寺、西洪、百尺乡。县人民政府驻蔡都大道 129 号。",
+  "history": "上蔡县设立于公元前 9 世纪，为古蔡国所在地。境内蔡国故城位于县城周围，属西周至春秋时期的一座历史名城，是保存较为完整的先秦列国都城之一，为西周时期的蔡叔度及其子蔡仲所建。",
+  "timeline": [
+    {
+      "period": "公元前9世纪",
+      "event": "设立上蔡县（古蔡国所在地）。",
+      "source": "https://zh.wikipedia.org/wiki/上蔡县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "蔡国故城",
+      "level": "",
+      "where": "上蔡县城周围",
+      "desc": "西周至春秋时期的一座历史名城，是保存较为完整的先秦列国都城之一，为西周时期的蔡叔度及其子蔡仲所建。",
+      "source": "https://zh.wikipedia.org/wiki/上蔡县"
+    }
+  ],
+  "people": [
+    {
+      "name": "李斯",
+      "era": "秦朝",
+      "note": "秦代政治家，上蔡人。",
+      "source": "https://zh.wikipedia.org/wiki/上蔡县"
+    },
+    {
+      "name": "桓宽",
+      "era": "西汉",
+      "note": "上蔡人。",
+      "source": "https://zh.wikipedia.org/wiki/上蔡县"
+    },
+    {
+      "name": "翟方进",
+      "era": "西汉",
+      "note": "上蔡人。",
+      "source": "https://zh.wikipedia.org/wiki/上蔡县"
+    },
+    {
+      "name": "谢良佐",
+      "era": "北宋",
+      "note": "上蔡人。",
+      "source": "https://zh.wikipedia.org/wiki/上蔡县"
+    },
+    {
+      "name": "程元章",
+      "era": "清朝",
+      "note": "上蔡人，清朝安徽巡抚、浙江总督、浙江巡抚、漕运总督、吏部侍郎。",
+      "source": "https://zh.wikipedia.org/wiki/上蔡县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "上蔡县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/上蔡县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "上蔡县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411722_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

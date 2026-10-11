@@ -1,0 +1,124 @@
+{
+  "adcode": "410882",
+  "name": "沁阳市",
+  "alias": "怀庆",
+  "level": "county",
+  "parent": "410800",
+  "center": [
+    112.934538,
+    35.08901
+  ],
+  "status": "草稿",
+  "summary": "沁阳市，河南省焦作市代管县级市，位于河南省西北部、沁河下游，因在沁河北岸得名。秦设野王县，北魏设怀州，隋改河内县，1913年改沁阳县，1989年撤县设市。历史上为药材集散地，以「怀药」驰名。2020年第七次全国人口普查常住人口 44.75 万。",
+  "stats": {
+    "面积": "594.9 平方千米",
+    "常住人口": "447,487 人（2020年第七次全国人口普查，城镇 279,809 人）",
+    "政府驻地": "覃怀街道县东街",
+    "行政区划": "4 街道 + 6 镇 + 3 乡",
+    "别称": "怀庆",
+    "所属": "河南省焦作市"
+  },
+  "climate": {},
+  "admin": "沁阳市下辖 4 个街道、6 个镇、3 个乡。街道为覃怀街道、怀庆街道、太行街道、沁园街道；镇为崇义镇、西向镇、西万镇、柏香镇、山王庄镇、紫陵镇；乡为常平乡、王召乡、王曲乡。",
+  "history": "沁阳市商代有盂方；秦设野王县；北魏天安二年（467年）设怀州，治野王县；隋开皇十六年（596年）改河内县。1126年12月10日金将完颜宗翰攻下怀州，宋守将霍安国等抵抗。1913年改沁阳县；1949年10月后归平原省新乡专署；1952年11月15日平原省撤销，转属河南省新乡专署；1989年9月27日撤县设市。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "设野王县。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    },
+    {
+      "period": "北魏天安二年（467年）",
+      "event": "设怀州，治野王县。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    },
+    {
+      "period": "隋开皇十六年（596年）",
+      "event": "改河内县。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    },
+    {
+      "period": "1913年",
+      "event": "改沁阳县。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    },
+    {
+      "period": "1989年9月27日",
+      "event": "撤县设市，成立沁阳市。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    }
+  ],
+  "layout": "沁阳市位于河南省西北部、沁河下游，北接山西省晋城市泽州县，东邻博爱县，西接济源市，南毗温县、孟州市。南北最长约 36.8 千米，东西最长约 29.3 千米。",
+  "customs": "沁阳市历史上为药材集散地，以「怀药」驰名。闹汤驴肉为河南汉族传统名吃，属豫菜系，源于沁阳城，据称已有百余年历史。",
+  "sights": [
+    {
+      "name": "天宁寺三圣塔",
+      "level": "",
+      "where": "沁阳市",
+      "desc": "金代古塔，沁阳名胜。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    },
+    {
+      "name": "清真北大寺",
+      "level": "",
+      "where": "沁阳市",
+      "desc": "伊斯兰教古寺。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    },
+    {
+      "name": "尧庙",
+      "level": "",
+      "where": "沁阳市",
+      "desc": "奉祀帝尧的庙宇，附近有尧泉。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    },
+    {
+      "name": "太平军北伐指挥部旧址",
+      "level": "",
+      "where": "沁阳市",
+      "desc": "太平天国北伐军指挥部旧址。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    },
+    {
+      "name": "紫金顶旅游胜地",
+      "level": "",
+      "where": "沁阳市",
+      "desc": "太行山南麓风景名胜。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    }
+  ],
+  "people": [
+    {
+      "name": "霍安国",
+      "era": "北宋",
+      "note": "宋怀州守将，1126年金将完颜宗翰攻怀州时率众抵抗。",
+      "source": "https://zh.wikipedia.org/wiki/沁阳市"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "怀府闹汤驴肉",
+      "note": "国家地理标志产品，河南汉族传统名吃，源于沁阳城。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "沁阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沁阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "沁阳市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410882_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

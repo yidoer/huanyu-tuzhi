@@ -1,0 +1,111 @@
+{
+  "adcode": "410522",
+  "name": "安阳县",
+  "alias": "",
+  "level": "county",
+  "parent": "410500",
+  "center": [
+    114.130207,
+    36.130585
+  ],
+  "status": "草稿",
+  "summary": "安阳县，河南省安阳市辖县，位于河南省北缘、安阳市北部，南邻汤阴县、鹤壁市，北与河北磁县、临漳县、涉县隔河相望，西接林州市，东连内黄县。县人民政府驻安阳新区，与安阳市城乡一体化示范区套合。",
+  "stats": {
+    "面积": "505.61 平方千米",
+    "常住人口": "821,530 人（2020年第七次全国人口普查）",
+    "政府驻地": "安阳新区文明大道东段路北",
+    "所属": "河南省安阳市",
+    "少数民族": "壮、苗、回等 17 个少数民族"
+  },
+  "climate": {},
+  "admin": "安阳县原辖 13 镇 6 乡，后经区划调整：2016 年后水冶镇与蒋村镇合并；铜冶、伦掌、都里、洪河屯、磊口、许家沟、安丰由殷都区托管；2021 年 9 月 14 日水冶、曲沟划归殷都区管辖。截至 2025 年 3 月辖 8 镇 1 乡：白璧镇、高庄镇、崔家桥镇、韩陵镇、永和镇、吕村镇、辛村镇、瓦店镇、北郭乡。",
+  "history": "秦二十六年（前221年）置安阳县，属邯郸郡；西汉废，西晋复置；东魏天平初并入邺县，隋开皇十年（590年）重置。北周大象二年相州、魏郡、邺县南移安阳城。金元明清分属彰德府/彰德路。民国初废府，直属河南省；1937年沦陷后伪政权改名彰德县，1945年恢复。1949年以安阳县城及四关新置安阳市，县政府仍驻安阳城；后属平原省安阳专区、河南省安阳专区。1954年安阳县与邺县合并；1959年划归安阳市；1960年撤销并入安阳市；1961年恢复；1983年划归安阳市。2017年底县委、县政府迁至安阳新区。",
+  "timeline": [
+    {
+      "period": "前221年（秦二十六年）",
+      "event": "置安阳县，属邯郸郡。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    },
+    {
+      "period": "590年（隋开皇十年）",
+      "event": "重置安阳县。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    },
+    {
+      "period": "1949年",
+      "event": "以安阳县城及四关新置安阳市，县政府仍驻安阳城。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    },
+    {
+      "period": "1983年",
+      "event": "划归安阳市。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    },
+    {
+      "period": "2021年9月14日",
+      "event": "水冶、曲沟划归殷都区管辖。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    }
+  ],
+  "layout": "安阳县位于河南省北缘、安阳市北部，南邻汤阴县、鹤壁市，北与河北磁县、临漳县、涉县隔河相望，西接林州市，东连内黄县。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "马氏庄园景区",
+      "level": "",
+      "where": "安阳县",
+      "desc": "安阳县旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    },
+    {
+      "name": "小南海风景名胜区",
+      "level": "",
+      "where": "安阳县",
+      "desc": "安阳县旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    },
+    {
+      "name": "珍珠泉景区",
+      "level": "",
+      "where": "安阳县",
+      "desc": "安阳县旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    },
+    {
+      "name": "灵泉寺文化旅游区",
+      "level": "",
+      "where": "安阳县",
+      "desc": "安阳县旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    },
+    {
+      "name": "修定寺景区",
+      "level": "",
+      "where": "安阳县",
+      "desc": "安阳县旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/安阳县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "安阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "安阳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410522_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

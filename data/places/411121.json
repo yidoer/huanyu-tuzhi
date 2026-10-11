@@ -1,0 +1,105 @@
+{
+  "adcode": "411121",
+  "name": "舞阳县",
+  "alias": "合伯",
+  "level": "county",
+  "parent": "411100",
+  "center": [
+    113.610565,
+    33.436278
+  ],
+  "status": "草稿",
+  "summary": "舞阳县，河南省漯河市辖县。因位于舞水之阳而得名。境内有贾湖遗址，出土距今约 7700 年的骨笛，被誉为「中华第一笛」。县人民政府驻舞泉镇人民路。",
+  "stats": {
+    "面积": "773.98 平方千米（维基百科信息框；正文另作 776 平方千米）",
+    "常住人口": "44.71 万（2020 年第七次全国人口普查，447130 人）",
+    "政府驻地": "舞泉镇人民路",
+    "所属": "河南省漯河市"
+  },
+  "climate": {
+    "气候类型": "温热带季风型大陆性气候"
+  },
+  "admin": "舞阳县下辖 10 个镇、4 个乡：舞泉镇、吴城镇、北舞渡镇、莲花镇、辛安镇、孟寨镇、太尉镇、侯集镇、九街镇、章化镇、文峰乡、保和乡、马村乡、姜店乡。",
+  "history": "夏禹时即得名，因位于舞水之阳而得名；秦置县，属颍川郡；三国属魏之襄城郡，南朝宋时废；唐开元四年（716 年）复置，属仙州；818 年县治改至吴城；北宋属颍昌府；金（1208 年）移县治于今地，属裕州；清代属南阳府；民国初属河南汝阳道，1927 年直属河南省；1949 年 2 月改属许昌专区；1982 年 2 月属漯河市。",
+  "timeline": [
+    {
+      "period": "夏禹时",
+      "event": "得名舞阳，因位于舞水之阳而得名。",
+      "source": "https://zh.wikipedia.org/wiki/舞阳县"
+    },
+    {
+      "period": "秦",
+      "event": "置舞阳县，属颍川郡。",
+      "source": "https://zh.wikipedia.org/wiki/舞阳县"
+    },
+    {
+      "period": "唐开元四年（716 年）",
+      "event": "复置舞阳县，属仙州。",
+      "source": "https://zh.wikipedia.org/wiki/舞阳县"
+    },
+    {
+      "period": "金（1208 年）",
+      "event": "移县治于今地，属裕州。",
+      "source": "https://zh.wikipedia.org/wiki/舞阳县"
+    },
+    {
+      "period": "1982 年 2 月",
+      "event": "舞阳县改属漯河市。",
+      "source": "https://zh.wikipedia.org/wiki/舞阳县"
+    }
+  ],
+  "layout": "舞阳县位于河南省中南部，因位于舞水之阳而得名。境内古文化遗址众多，有贾湖、阿岗寺、东不羹城、胡国城、简襄王城、周汉舞阳故城等 40 余处。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "贾湖遗址",
+      "level": "裴李岗文化遗址",
+      "where": "舞阳县北舞渡镇",
+      "desc": "新石器时代文化遗址，出土了距今约 7700 年的骨笛，被誉为「中华第一笛」。",
+      "source": "https://zh.wikipedia.org/wiki/舞阳县"
+    },
+    {
+      "name": "北舞渡山陕会馆",
+      "level": "",
+      "where": "舞阳县北舞渡镇",
+      "desc": "其中的彩牌楼被称为清代河南牌楼建筑之冠。",
+      "source": "https://zh.wikipedia.org/wiki/舞阳县"
+    },
+    {
+      "name": "阿岗寺遗址",
+      "level": "河南省文物保护单位",
+      "where": "舞阳县",
+      "desc": "1983 年 6 月 20 日河南省人民政府公布为省级文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/舞阳县"
+    }
+  ],
+  "people": [
+    {
+      "name": "郭代伟",
+      "era": "",
+      "note": "历史学家，著作有《南北战争中的华人》《美国南方华人史》《美中史迹寻踪》等。",
+      "source": "https://zh.wikipedia.org/wiki/舞阳县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "舞阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/舞阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "舞阳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411121_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

@@ -1,0 +1,135 @@
+{
+  "adcode": "410422",
+  "name": "叶县",
+  "alias": "昆阳",
+  "level": "county",
+  "parent": "410400",
+  "center": [
+    113.358298,
+    33.621252
+  ],
+  "status": "草稿",
+  "summary": "叶县，河南省平顶山市辖县，古称昆阳，为叶公沈诸梁故地、「叶公好龙」典故与昆阳之战发生地。县人民政府驻九龙街道。",
+  "stats": {
+    "面积": "1389.09 平方千米",
+    "常住人口": "702345 人（2020年11月1日，第七次全国人口普查）",
+    "政府驻地": "九龙街道",
+    "行政区划": "3 街道 + 9 镇 + 5 乡 + 1 民族乡"
+  },
+  "climate": {
+    "年均气温": "15.2℃",
+    "年平均降水量": "723.7 毫米",
+    "年日照": "1916.4 小时"
+  },
+  "admin": "叶县下辖 3 个街道办事处：九龙街道、昆阳街道、盐都街道；镇包括任店镇、保安镇、仙台镇、遵化店镇、叶邑镇、廉村镇、常村镇、辛店镇、洪庄杨镇、龚店镇、龙泉镇等；乡包括夏李乡、马庄回族乡、田庄乡、水寨乡、邓李乡等。",
+  "history": "叶县古属应国，春秋为楚所灭。前576年迁许于叶，前524年楚封沈诸梁于叶邑，号「叶公」。秦分属颍川郡昆阳县、南阳郡叶县；汉代分属颍川郡昆阳县与南阳郡叶县，昆阳之战发生于此。此后历代隶属多变：隋曾名澧水县，唐曾置叶州、仙州，宋属汝州，金泰和八年属南京路裕州，元至元三年并昆阳、舞阳入叶县，明属南阳府裕州，清属南阳府。",
+  "timeline": [
+    {
+      "period": "前576年",
+      "event": "迁许于叶。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    },
+    {
+      "period": "前524年",
+      "event": "楚封沈诸梁于叶邑，号「叶公」。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    },
+    {
+      "period": "秦代",
+      "event": "分属颍川郡昆阳县、南阳郡叶县。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    },
+    {
+      "period": "汉代",
+      "event": "分属颍川郡昆阳县与南阳郡叶县；昆阳之战发生于此。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    },
+    {
+      "period": "元代（至元三年）",
+      "event": "并昆阳、舞阳入叶县。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    }
+  ],
+  "layout": "叶县地处河南省中部，境内有滍水、汝水（俗名沙河）、湛河、辉河（古昆水）、拐河（醴水）、贾河等水系。地下矿产资源丰富，有盐。",
+  "customs": "叶县是河南蒙古族主要聚居地之一，有少数民族人口两万余，占总人口超过2%，有37个少数民族聚居村。本地小吃有米线、烩面（叶县烩面、方城烩面）和本地牛肉。",
+  "sights": [
+    {
+      "name": "叶邑故城",
+      "level": "全国重点文物保护单位（第六批，古遗址）",
+      "where": "叶县",
+      "desc": "周代古城遗址。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    },
+    {
+      "name": "叶县县衙",
+      "level": "全国重点文物保护单位（第六批，古建筑）",
+      "where": "叶县",
+      "desc": "明至清古建筑，亦为河南省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    },
+    {
+      "name": "叶县楚长城遗址（含烽火台）",
+      "level": "河南省文物保护单位",
+      "where": "叶县",
+      "desc": "战国楚长城遗址。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    },
+    {
+      "name": "叶陂（西陂）遗址",
+      "level": "河南省文物保护单位",
+      "where": "叶县",
+      "desc": "古代水利工程遗址。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    }
+  ],
+  "people": [
+    {
+      "name": "沈诸梁（叶公）",
+      "era": "春秋",
+      "note": "楚国叶邑尹，问政于孔子，「叶公好龙」典故主人公。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    },
+    {
+      "name": "黄庭坚",
+      "era": "北宋",
+      "note": "曾任叶县尉。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    },
+    {
+      "name": "梅尧臣",
+      "era": "北宋",
+      "note": "曾知叶县事。",
+      "source": "https://zh.wikipedia.org/wiki/叶县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "叶县烩面",
+      "note": "本地名吃。"
+    },
+    {
+      "name": "米线",
+      "note": "叶县地方小吃。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "叶县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/叶县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "叶县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410422_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

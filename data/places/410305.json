@@ -1,0 +1,61 @@
+{
+  "adcode": "410305",
+  "name": "涧西区",
+  "alias": "",
+  "level": "county",
+  "parent": "410300",
+  "center": [
+    112.399243,
+    34.654251
+  ],
+  "status": "草稿",
+  "summary": "涧西区，河南省洛阳市市辖区，因地处涧河以西而得名，是「一五」时期国家重点建设的工业基地之一，1955 年建区。",
+  "stats": {
+    "面积": "81.96 平方千米（正文另作约 89 平方千米）",
+    "常住人口": "50.9962 万（2020年第七次全国人口普查）",
+    "人口密度": "6222 人/平方千米（2020）",
+    "政府驻地": "西苑路 12 号",
+    "行政区划": "街道",
+    "所属": "河南省洛阳市"
+  },
+  "climate": {},
+  "admin": "涧西区下辖街道办事处，页面列出 12 个：湖北路、天津路、长春路、南昌路、长安路、重庆路、郑州路、武汉路、徐家营、珠江路、周山路、工农街道。无镇、乡。",
+  "history": "1954 年第一个五年计划中，涧西被选为全国工业建设基地之一；1955 年经国务院批准建区。",
+  "timeline": [
+    {
+      "period": "1954年",
+      "event": "第一个五年计划将涧西选为全国工业建设基地之一。",
+      "source": "https://zh.wikipedia.org/wiki/涧西区"
+    },
+    {
+      "period": "1955年",
+      "event": "经国务院批准设立涧西区。",
+      "source": "https://zh.wikipedia.org/wiki/涧西区"
+    }
+  ],
+  "layout": "涧西区因地处涧河以西而得名。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "涧西区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/涧西区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "涧西区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410305_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

@@ -1,0 +1,86 @@
+{
+  "adcode": "411322",
+  "name": "方城县",
+  "alias": "",
+  "level": "county",
+  "parent": "411300",
+  "center": [
+    113.010933,
+    33.255138
+  ],
+  "status": "草稿",
+  "summary": "方城县，河南省南阳市辖县，位于河南省西南部、唐河上游，南水北调工程穿境而过。北魏始设方城县。",
+  "stats": {
+    "面积": "2543.18 平方千米",
+    "常住人口": "113 万（2023 年，常住人口）",
+    "所属": "河南省南阳市"
+  },
+  "climate": {},
+  "admin": "方城县下辖 3 个街道办事处、14 个镇、1 个民族乡：凤瑞街道、释之街道、赭阳街道（另有广安街道，正文与信息框口径不一）、独树镇、博望镇、拐河镇、小史店镇、赵河镇、广阳镇、杨楼镇、券桥镇、清河镇、四里店镇、古庄店镇、杨集镇、柳河镇、二郎庙镇、袁店回族乡。另有方城大寺林场（类似乡级单位）。",
+  "history": "秦置阳城县；汉改称堵阳县；北魏始设方城县；金置裕州，领方城、舞阳、叶三县；明废方城入州；民国二年（1913 年）复改方城县。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "置阳城县。",
+      "source": "https://zh.wikipedia.org/wiki/方城县"
+    },
+    {
+      "period": "汉",
+      "event": "改称堵阳县。",
+      "source": "https://zh.wikipedia.org/wiki/方城县"
+    },
+    {
+      "period": "北魏",
+      "event": "始设方城县。",
+      "source": "https://zh.wikipedia.org/wiki/方城县"
+    },
+    {
+      "period": "金",
+      "event": "置裕州，领方城、舞阳、叶三县。",
+      "source": "https://zh.wikipedia.org/wiki/方城县"
+    },
+    {
+      "period": "民国二年（1913 年）",
+      "event": "复改方城县。",
+      "source": "https://zh.wikipedia.org/wiki/方城县"
+    }
+  ],
+  "layout": "方城县位于河南省西南部、唐河上游，南水北调工程穿境而过。矿产资源有金、银、铅、锌、铝、钛等金属矿及萤石、滑石、钾长石、白云岩、硅石、大理石、花岗石、石灰石等非金属矿。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "方城羊肉烩面",
+      "note": "方城地方小吃。"
+    },
+    {
+      "name": "博望锅盔",
+      "note": "方城地方小吃。"
+    },
+    {
+      "name": "羊肉胡辣汤",
+      "note": "方城地方小吃。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "方城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/方城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "方城县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411322_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

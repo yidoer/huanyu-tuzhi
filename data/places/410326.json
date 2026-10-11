@@ -1,0 +1,109 @@
+{
+  "adcode": "410326",
+  "name": "汝阳县",
+  "alias": "伊阳",
+  "level": "county",
+  "parent": "410300",
+  "center": [
+    112.473789,
+    34.15323
+  ],
+  "status": "草稿",
+  "summary": "汝阳县，河南省洛阳市辖县，位于洛阳东南豫西山地，伏牛山与嵩山之间，北汝河流经，素有「七山二岭一分川」之称。原称伊阳县，1959 年改今名，相传为杜康造酒之地。",
+  "stats": {
+    "面积": "1328.08 平方千米",
+    "常住人口": "43.48 万（2020年第七次全国人口普查）",
+    "人口密度": "327 人/平方千米（2020）",
+    "政府驻地": "城关镇",
+    "行政区划": "8 个镇、5 个乡",
+    "所属": "河南省洛阳市"
+  },
+  "climate": {
+    "年均降水量": "690.3 毫米"
+  },
+  "admin": "汝阳县下辖 8 个镇、5 个乡。镇：城关镇、上店镇、付店镇、小店镇、三屯镇、刘店镇、内埠镇、陶营镇；乡：柏树乡、十八盘乡、靳村乡、王坪乡、蔡店乡。另设大安工业园区。无街道。",
+  "history": "汝阳县原称伊阳县。唐置伊阳县，隶汝州；五代周撤销；明初为嵩县地，成化十二年析嵩县东、汝州西复置伊阳县，隶汝州直隶州；清至民国初仍隶汝州。1959 年改汝阳县：因原伊阳郡伊河流域已归嵩县、伊川，县治在北汝河之阳且近汝州，且「伊阳」与宜阳音近，遂改名。",
+  "timeline": [
+    {
+      "period": "唐",
+      "event": "置伊阳县，隶汝州；五代周撤销。",
+      "source": "https://zh.wikipedia.org/wiki/汝阳县"
+    },
+    {
+      "period": "明成化十二年",
+      "event": "析嵩县东、汝州西复置伊阳县，隶汝州直隶州。",
+      "source": "https://zh.wikipedia.org/wiki/汝阳县"
+    },
+    {
+      "period": "1959年",
+      "event": "改伊阳县为汝阳县。",
+      "source": "https://zh.wikipedia.org/wiki/汝阳县"
+    }
+  ],
+  "layout": "汝阳县位于洛阳东南豫西山地，伏牛山与嵩山之间，沙河支流北汝河流经。地势自南向北呈阶梯状；南部高山，鸡冠山约 1602 米；中部丘陵；北部平川丘陵，杜康河底约 220 米，称「七山二岭一分川」。平均海拔 543 米。北汝河、杜康河等 22 条河流分属淮河、黄河水系。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "杜康仙庄",
+      "level": "",
+      "where": "汝阳县",
+      "desc": "相传为杜康造酒之处。",
+      "source": "https://zh.wikipedia.org/wiki/汝阳县"
+    },
+    {
+      "name": "杜康造酒遗址",
+      "level": "",
+      "where": "汝阳县",
+      "desc": "相传杜康造酒的遗址。",
+      "source": "https://zh.wikipedia.org/wiki/汝阳县"
+    },
+    {
+      "name": "云梦山古军校遗址",
+      "level": "",
+      "where": "汝阳县",
+      "desc": "相传鬼谷子讲学处。",
+      "source": "https://zh.wikipedia.org/wiki/汝阳县"
+    },
+    {
+      "name": "魏明帝陵",
+      "level": "",
+      "where": "汝阳县",
+      "desc": "曹魏明帝陵墓。",
+      "source": "https://zh.wikipedia.org/wiki/汝阳县"
+    },
+    {
+      "name": "西泰山原始生态旅游区",
+      "level": "",
+      "where": "汝阳县",
+      "desc": "境内自然生态景区。",
+      "source": "https://zh.wikipedia.org/wiki/汝阳县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "杜康酒",
+      "note": "相传杜康造酒于此，杜康泉宜酿。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "汝阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汝阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "汝阳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410326_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

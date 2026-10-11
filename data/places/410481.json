@@ -1,0 +1,94 @@
+{
+  "adcode": "410481",
+  "name": "舞钢市",
+  "alias": "",
+  "level": "county",
+  "parent": "410400",
+  "center": [
+    113.52625,
+    33.302082
+  ],
+  "status": "草稿",
+  "summary": "舞钢市，河南省平顶山市代管的县级市，位于河南中部、伏牛山东麓。因境内舞阳钢铁公司而得名，是中国唯一一个以企业名称来命名的城市，有「北国小江南」之称。",
+  "stats": {
+    "面积": "629.32 平方千米",
+    "常住人口": "294839 人（2020年11月1日，第七次全国人口普查）",
+    "行政区划": "7 街道 + 4 镇 + 3 乡",
+    "主导产业": "采矿、钢铁（舞阳钢铁公司）"
+  },
+  "climate": {
+    "年平均气温": "14℃",
+    "年降水量": "996 毫米"
+  },
+  "admin": "舞钢市下辖 7 个街道办事处：垭口街道、寺坡街道、朱兰街道、院岭街道、矿建街道、铁山街道、红山街道；4 个镇：尚店镇、八台镇、尹集镇、枣林镇；3 个乡：庙街乡、武功乡、杨庄乡。",
+  "history": "舞钢市1973年与舞阳县分离，同年12月经省革委批准成立舞阳工区工作委员会，舞阳县尚店等6个公社划归其办事处；1977年5月该办事处撤销并划归平顶山市，同年10月改属许昌地区，11月更名舞钢区；1982年10月复归平顶山市，1990年撤区设县级市。名称源于境内的舞阳钢铁公司。",
+  "timeline": [
+    {
+      "period": "1973年",
+      "event": "与舞阳县分离，12月经省革委批准成立舞阳工区工作委员会。",
+      "source": "https://zh.wikipedia.org/wiki/舞钢市"
+    },
+    {
+      "period": "1977年",
+      "event": "办事处撤销并划归平顶山市，同年10月改属许昌地区，11月更名舞钢区。",
+      "source": "https://zh.wikipedia.org/wiki/舞钢市"
+    },
+    {
+      "period": "1982年10月",
+      "event": "复归平顶山市。",
+      "source": "https://zh.wikipedia.org/wiki/舞钢市"
+    },
+    {
+      "period": "1990年",
+      "event": "撤区设县级市。",
+      "source": "https://zh.wikipedia.org/wiki/舞钢市"
+    }
+  ],
+  "layout": "舞钢市地处伏牛山东麓，以石漫滩水库为基础建有石漫滩国家水利风景区。铁矿储量丰富，多数属贫矿、冶炼难度较大，但总储量居全国前十，自古为重要冶铁地；经济支柱为采矿业和钢铁业。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "二郎山风景区",
+      "level": "",
+      "where": "舞钢市",
+      "desc": "境内风景名胜区。",
+      "source": "https://zh.wikipedia.org/wiki/舞钢市"
+    },
+    {
+      "name": "石漫滩风景区",
+      "level": "国家水利风景区",
+      "where": "舞钢市",
+      "desc": "以石漫滩水库为基础的国家水利风景区。",
+      "source": "https://zh.wikipedia.org/wiki/舞钢市"
+    },
+    {
+      "name": "灯台架风景区",
+      "level": "",
+      "where": "舞钢市",
+      "desc": "境内风景名胜区。",
+      "source": "https://zh.wikipedia.org/wiki/舞钢市"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "舞钢市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/舞钢市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "舞钢市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410481_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

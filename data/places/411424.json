@@ -1,0 +1,101 @@
+{
+  "adcode": "411424",
+  "name": "柘城县",
+  "alias": "株野、秋地",
+  "level": "county",
+  "parent": "411400",
+  "center": [
+    115.307433,
+    34.075277
+  ],
+  "status": "草稿",
+  "summary": "柘城县是河南省商丘市辖县，位于河南东部。上古为朱襄氏故居，夏称株野、商称秋地，秦置柘县，隋开皇十六年（596 年）改名柘城县。以三樱椒、金刚石（人造钻石）产业著称。",
+  "stats": {
+    "面积": "1041.45 平方千米",
+    "常住人口": "79.92 万（2020 年七普）",
+    "政府驻地": "未来大道 77 号",
+    "行政区划": "4 街道 + 9 镇 + 9 乡",
+    "所属": "河南省商丘市"
+  },
+  "climate": {
+    "气候类型": "温带季风气候"
+  },
+  "admin": "柘城县下辖 4 个街道（凤凰、浦东、春水、双河等）、9 个镇（陈青集、起台、胡襄、慈圣、安平、远襄、岗王、伯岗、张桥、老王集、朱襄等）和 9 个乡（洪恩、马集、牛城、惠济、申桥、李原、皇集等）。",
+  "history": "柘城县上古为朱襄氏故居，夏称株野、商称秋地。秦筑城置柘县。隋开皇十六年（596 年）更名柘城县。明嘉靖二十一年（1542 年）旧城毁于水，嘉靖三十三年（1554 年）南迁至今址。",
+  "timeline": [
+    {
+      "period": "上古",
+      "event": "为朱襄氏故居；夏称株野、商称秋地。",
+      "source": "https://zh.wikipedia.org/wiki/柘城县"
+    },
+    {
+      "period": "秦",
+      "event": "筑城置柘县。",
+      "source": "https://zh.wikipedia.org/wiki/柘城县"
+    },
+    {
+      "period": "隋开皇十六年（596年）",
+      "event": "更名柘城县。",
+      "source": "https://zh.wikipedia.org/wiki/柘城县"
+    },
+    {
+      "period": "明嘉靖三十三年（1554年）",
+      "event": "旧城于嘉靖二十一年（1542年）毁于水后，南迁至今址。",
+      "source": "https://zh.wikipedia.org/wiki/柘城县"
+    }
+  ],
+  "layout": "柘城县地处豫东平原，历史上「柘沟环流」。境内有煤田分布，面积 218 平方千米。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "容湖",
+      "level": "",
+      "where": "柘城县",
+      "desc": "柘城县城区湖泊景观。",
+      "source": "https://zh.wikipedia.org/wiki/柘城县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "三樱椒",
+      "note": "柘城物产，以辣椒种植著称。"
+    },
+    {
+      "name": "柘丝",
+      "note": "柘城传统物产。"
+    },
+    {
+      "name": "胡芹",
+      "note": "柘城物产。"
+    },
+    {
+      "name": "酥制腐乳",
+      "note": "柘城传统食品。"
+    },
+    {
+      "name": "王贡酒",
+      "note": "柘城地方名酒。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "柘城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/柘城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "柘城县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411424_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

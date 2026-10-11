@@ -7,8 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-10-11
+
 ### Added
 
+- **China framework.** Boundaries cached for all 34 province-level divisions
+  under `geo/` (`fetch_geo.py --provinces/--china`; 台湾省 returns HTTP 404 from
+  DataV and has no sub-boundaries, which the script treats as normal). Skeleton
+  entries for all 34 provinces (`new_place.py --all-provinces`), so every
+  province is clickable on the China map.
+- **Henan county layer.** Skeleton entries for all 156 county-level divisions of
+  Henan's 17 prefecture cities (`new_place.py --henan-counties`), completing the
+  Henan drill-down to the county level.
+- **Sourced content.** Fully sourced draft entries (`status: 草稿`) for all 34
+  province-level divisions and for all 156 county-level divisions of Henan's 17
+  prefecture cities, joining the 18 Henan prefecture cities, the province and
+  China already in place. Content is drawn from zh.wikipedia (S2) plus the
+  authoritative DataV boundary data (S0); fields the sources do not support are
+  left empty rather than guessed.
 - Fully sourced draft entries for all 18 Henan prefecture cities plus the
   province and China: summary, key statistics, climate, history, historical
   timeline, urban layout, local customs, scenic sites (with protection levels),
@@ -18,6 +34,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `assets/js/app.js`: a region with no child boundaries and no entry now shows a
+  calm "暂无边界数据 / 条目未建立" notice instead of a red load error.
 - Replaced all skeleton entries with fully sourced drafts (`status: 草稿`).
 - Enriched the China entry (`100000.json`) from a minimal summary to a full
   draft: key statistics, climate zones, provincial administrative divisions,

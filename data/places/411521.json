@@ -1,0 +1,128 @@
+{
+  "adcode": "411521",
+  "name": "罗山县",
+  "alias": "",
+  "level": "county",
+  "parent": "411500",
+  "center": [
+    114.533414,
+    32.203206
+  ],
+  "status": "草稿",
+  "summary": "罗山县，河南省信阳市辖县。面积 2077 平方千米，2020 年第七次全国人口普查常住人口 493208 人。县人民政府驻龙山街道。境内有信阳灵山风景名胜区、河南董寨鸟类国家级自然保护区等。",
+  "stats": {
+    "面积": "2077 平方千米",
+    "常住人口": "493208 人（2020年第七次全国人口普查）",
+    "城镇人口": "219624 人（2020年）",
+    "人口密度": "237 人/平方千米",
+    "政府驻地": "龙山街道",
+    "所属": "河南省信阳市"
+  },
+  "climate": {},
+  "admin": "罗山县下辖 3 个街道、11 个镇、6 个乡：丽水、宝城、龙山街道；周党、竹竿、灵山、子路、楠杆、青山、潘新、彭新、莽张、东铺、铁铺镇；庙仙、定远、山店、朱堂、尤店、高店乡。另有河南省五一农场。县人民政府驻龙山街道。",
+  "history": "罗山县商属息方；西汉置鄳县；南朝宋分置宝城县，南齐改保城，北魏分置保城、鄳、东随，北齐合置高安县；隋开皇十六年（596 年）析钟山地置罗山县，因西南小罗山得名；唐武德四年（621 年）置南罗州，八年废；宋开宝九年（976 年）废县，雍熙三年（986 年）复置；元至元二十年（1283 年）信阳州改治罗山县城；明洪武七年（1374 年）改属汝宁府，成化十年（1475 年）复属信阳州；清属汝宁府；民国二年（1913 年）废州改县，民国二十二年（1933 年）析南部置湖北省礼山县（今大悟县）；1949 年属潢川专区；1952 年并入信阳专区；1998 年信阳撤地设市，罗山为其辖县。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置鄳县。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    },
+    {
+      "period": "隋开皇十六年（596年）",
+      "event": "析钟山地置罗山县，因西南小罗山得名。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    },
+    {
+      "period": "唐武德四年（621年）",
+      "event": "置南罗州，八年（625年）废。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    },
+    {
+      "period": "民国二十二年（1933年）",
+      "event": "析南部置湖北省礼山县（今大悟县）。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    },
+    {
+      "period": "1998年",
+      "event": "信阳撤地设市，罗山为其辖县。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    }
+  ],
+  "layout": "罗山县位于河南东南部、大别山北麓、淮河上游。地势西南高、东北低，全境属淮河流域，土地构成大致为「五山一水四分田」。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "信阳灵山风景名胜区",
+      "level": "国家4A级旅游景区",
+      "where": "罗山县",
+      "desc": "罗山县境内的国家级风景名胜区。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    },
+    {
+      "name": "河南董寨鸟类国家级自然保护区",
+      "level": "国家级自然保护区",
+      "where": "罗山县",
+      "desc": "以白冠长尾雉最为著名的鸟类自然保护区。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    },
+    {
+      "name": "红二十五军长征出发地",
+      "level": "全国重点文物保护单位",
+      "where": "罗山县",
+      "desc": "红二十五军长征出发地。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    }
+  ],
+  "people": [
+    {
+      "name": "费祎",
+      "era": "三国（蜀汉）",
+      "note": "蜀汉四英之一，出自罗山。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    },
+    {
+      "name": "黎世序",
+      "era": "清朝",
+      "note": "南河总督、治河功臣，出自罗山。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    },
+    {
+      "name": "尚钺",
+      "era": "近代",
+      "note": "近代历史名家，出自罗山。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    },
+    {
+      "name": "刘慈欣",
+      "era": "当代",
+      "note": "著名科幻小说作家，出自罗山。",
+      "source": "https://zh.wikipedia.org/wiki/罗山县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "天湖古酒",
+      "note": "中国地理标志产品。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "罗山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/罗山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "罗山县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411521_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

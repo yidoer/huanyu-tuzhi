@@ -1,0 +1,66 @@
+{
+  "adcode": "410327",
+  "name": "宜阳县",
+  "alias": "",
+  "level": "county",
+  "parent": "410300",
+  "center": [
+    112.179989,
+    34.516478
+  ],
+  "status": "草稿",
+  "summary": "宜阳县，河南省洛阳市辖县，属暖温带大陆性季风气候。金大定六年（1166 年）改寿安县为宜阳县，元代福昌县并入。",
+  "stats": {
+    "面积": "1650.7 平方千米",
+    "常住人口": "57.61 万（2020年第七次全国人口普查）",
+    "行政区划": "1 个街道、13 个镇、2 个乡",
+    "所属": "河南省洛阳市"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候"
+  },
+  "admin": "宜阳县下辖 1 个街道、13 个镇、2 个乡：兴宜街道；柳泉镇、韩城镇、白杨镇、香鹿山镇、锦屏镇、三乡镇、张坞镇、莲庄镇、赵保镇、樊村镇、高村镇、盐镇镇、董王庄镇；花果山乡、上观乡。",
+  "history": "唐宋年间，宜阳县分为福昌县（后唐时避李国昌讳改为福庆县，北宋初复名）和寿安县。金朝大定六年（1166 年）改寿安县为宜阳县；元代后至元三年（1337 年）福昌县并入宜阳县。",
+  "timeline": [
+    {
+      "period": "唐宋",
+      "event": "宜阳分置福昌县（后唐避讳改福庆县，北宋初复名）和寿安县。",
+      "source": "https://zh.wikipedia.org/wiki/宜阳县"
+    },
+    {
+      "period": "金大定六年（1166年）",
+      "event": "改寿安县为宜阳县。",
+      "source": "https://zh.wikipedia.org/wiki/宜阳县"
+    },
+    {
+      "period": "元后至元三年（1337年）",
+      "event": "福昌县并入宜阳县。",
+      "source": "https://zh.wikipedia.org/wiki/宜阳县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "宜阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宜阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "宜阳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410327_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

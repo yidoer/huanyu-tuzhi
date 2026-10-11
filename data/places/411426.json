@@ -1,0 +1,77 @@
+{
+  "adcode": "411426",
+  "name": "夏邑县",
+  "alias": "栗城、栗县、下邑",
+  "level": "county",
+  "parent": "411400",
+  "center": [
+    116.13989,
+    34.240894
+  ],
+  "status": "草稿",
+  "summary": "夏邑县是河南省商丘市辖县，位于河南东部，地处豫鲁苏皖四省交界。古称栗城，战国时设下邑，属楚；秦置栗县和祁乡县，属砀郡；明洪武初改为夏邑。",
+  "stats": {
+    "面积": "1481 平方千米",
+    "常住人口": "89.66 万（2020 年七普）",
+    "政府驻地": "县府西路 399 号",
+    "行政区划": "13 镇 + 11 乡",
+    "所属": "河南省商丘市"
+  },
+  "climate": {
+    "气候类型": "温带季风气候"
+  },
+  "admin": "夏邑县无街道，下辖 13 个镇（城关镇、会亭镇、马头镇、济阳镇、李集镇、车站镇、杨集镇、韩道口镇、太平镇、罗庄镇、火店镇、北岭镇、郭店镇）和 11 个乡（曹集乡、胡桥乡、歧河乡、业庙乡、中峰乡、桑固乡、何营乡、王集乡、刘店集乡、骆集乡、孔庄乡）。",
+  "history": "夏邑古称栗城。战国时设下邑，属楚；秦置栗县和祁乡县，属砀郡；西汉初新置建平县，后栗、祁乡、建平三县为侯国，属沛郡；北朝时为下邑县，治所迁至今河南夏邑；明代洪武初改为夏邑。旧称栗县、下邑。",
+  "timeline": [
+    {
+      "period": "战国",
+      "event": "设下邑，属楚。",
+      "source": "https://zh.wikipedia.org/wiki/夏邑县"
+    },
+    {
+      "period": "秦",
+      "event": "置栗县和祁乡县，属砀郡。",
+      "source": "https://zh.wikipedia.org/wiki/夏邑县"
+    },
+    {
+      "period": "西汉",
+      "event": "初新置建平县，后栗、祁乡、建平三县为侯国，属沛郡。",
+      "source": "https://zh.wikipedia.org/wiki/夏邑县"
+    },
+    {
+      "period": "北朝",
+      "event": "时为下邑县，治所迁至今河南夏邑。",
+      "source": "https://zh.wikipedia.org/wiki/夏邑县"
+    },
+    {
+      "period": "明洪武初",
+      "event": "改为夏邑。",
+      "source": "https://zh.wikipedia.org/wiki/夏邑县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "夏邑县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/夏邑县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "夏邑县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411426_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

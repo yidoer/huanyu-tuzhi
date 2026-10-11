@@ -1,0 +1,169 @@
+{
+  "adcode": "411628",
+  "name": "鹿邑县",
+  "alias": "苦县、鸣鹿、真源、卫真",
+  "level": "county",
+  "parent": "411600",
+  "center": [
+    115.486386,
+    33.861067
+  ],
+  "status": "草稿",
+  "summary": "鹿邑县是河南省周口市辖县，河南省直管县，地处豫皖交界。古称苦县、鸣鹿、真源、卫真，为老子故里、道家之源、道教祖庭、李姓之根。县人民政府驻真源街道紫气大道 1136 号。",
+  "stats": {
+    "面积": "1238 平方千米",
+    "常住人口": "95.86 万（2020 年七普）",
+    "政府驻地": "真源街道，紫气大道 1136 号",
+    "行政区划": "4 街道 + 13 镇 + 7 乡",
+    "所属": "河南省周口市（省直管县）"
+  },
+  "climate": {
+    "气候类型": "温带季风性气候"
+  },
+  "admin": "鹿邑县下辖 4 个街道（真源、谷阳、卫真、鸣鹿）、13 个镇（涡北、玄武、宋河、太清宫、王皮溜、试量、辛集、马铺、贾滩、杨湖口、张店、观堂、生铁冢）和 7 个乡（郑家集、赵村、任集、唐集、高集、邱集、穆店）。",
+  "history": "鹿邑春秋战国称苦（hù），属陈国，后楚灭陈属楚；西汉苦县属兖州淮阳国；五代称真源，属亳州；旧称苦县、鸣鹿、武平、真源、卫真、仙源。县名与古时境内多鹿有关。被称为老子故里、道家之源、道教祖庭、李姓之根。",
+  "timeline": [
+    {
+      "period": "春秋战国",
+      "event": "称苦（hù），属陈国，后楚灭陈属楚。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "period": "西汉",
+      "event": "苦县属兖州淮阳国。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "period": "五代",
+      "event": "称真源，属亳州。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    }
+  ],
+  "layout": "鹿邑县地处豫东平原，涡河省级湿地公园、惠济河国家级湿地公园位于境内。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "太清宫",
+      "level": "国家 4A 级旅游景区",
+      "where": "鹿邑县",
+      "desc": "相传老子诞生地，道教祖庭。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "明道宫",
+      "level": "国家 4A 级旅游景区",
+      "where": "鹿邑县",
+      "desc": "老子讲学传道之地。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "明城墙遗址",
+      "level": "",
+      "where": "鹿邑县",
+      "desc": "明洪武二年重修，今存约 200 米。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "垓下古战场遗址",
+      "level": "",
+      "where": "鹿邑县",
+      "desc": "楚汉相争垓下之战相关遗址。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "虞姬墓（虞姬园）",
+      "level": "",
+      "where": "鹿邑县",
+      "desc": "相传为虞姬墓。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "惠济河国家级湿地公园",
+      "level": "国家级湿地公园",
+      "where": "鹿邑县",
+      "desc": "惠济河沿线湿地公园。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "涡河省级湿地公园",
+      "level": "省级湿地公园",
+      "where": "鹿邑县",
+      "desc": "涡河沿线湿地公园。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    }
+  ],
+  "people": [
+    {
+      "name": "老子",
+      "era": "春秋",
+      "note": "道家学派创始人，鹿邑为其故里。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "虞诩",
+      "era": "东汉",
+      "note": "鹿邑籍人物。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "陈抟",
+      "era": "宋",
+      "note": "鹿邑籍人物。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "陈頵",
+      "era": "",
+      "note": "鹿邑籍人物。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    },
+    {
+      "name": "轩輗",
+      "era": "明",
+      "note": "鹿邑籍人物。",
+      "source": "https://zh.wikipedia.org/wiki/鹿邑县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "宋河粮液",
+      "note": "鹿邑名酒。"
+    },
+    {
+      "name": "观堂麻片",
+      "note": "鹿邑观堂特产。"
+    },
+    {
+      "name": "试量狗肉",
+      "note": "鹿邑试量镇名吃。"
+    },
+    {
+      "name": "孔集烧鸡",
+      "note": "鹿邑孔集名吃。"
+    },
+    {
+      "name": "妈糊",
+      "note": "鹿邑地方小吃。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "鹿邑县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鹿邑县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "鹿邑县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411628_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

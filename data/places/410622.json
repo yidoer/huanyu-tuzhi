@@ -1,0 +1,95 @@
+{
+  "adcode": "410622",
+  "name": "淇县",
+  "alias": "朝歌",
+  "level": "county",
+  "parent": "410600",
+  "center": [
+    114.200379,
+    35.609478
+  ],
+  "status": "草稿",
+  "summary": "淇县，河南省鹤壁市辖县，位于河南省北部、黄河以北，因淇河得名。商朝后期都城朝歌即在此地，武乙、太丁、帝乙、帝辛四代商王曾在此建都。",
+  "stats": {
+    "面积": "576.03 平方千米",
+    "常住人口": "26.23 万人（2022年）",
+    "政府驻地": "朝歌街道",
+    "所属": "河南省鹤壁市"
+  },
+  "climate": {},
+  "admin": "淇县下辖 4 个街道办事处、4 个镇、1 个乡：朝歌、桥盟、卫都、灵山街道；高村、北阳、西岗、庙口镇；黄洞乡。",
+  "history": "淇县为商朝后期都城朝歌所在地，武乙、太丁（文丁）、帝乙、帝辛四代商王在此建都。周灭商后，周成王平三监之乱，朝歌分为邺、卫（含朝歌城）、鄘（浚）；封康叔于卫，卫国都此 403 年。淇之名见于《诗经》。秦时朝歌邑属三川郡；汉代置朝歌县；元代置淇州；明代改为淇县，受卫辉府管辖。中华人民共和国时期县政府驻朝歌镇；1954 年并入汤阴县，1962 年 8 月恢复淇县。",
+  "timeline": [
+    {
+      "period": "商朝后期",
+      "event": "商朝后期都城朝歌所在地，武乙、太丁、帝乙、帝辛四代商王在此建都。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    },
+    {
+      "period": "周代",
+      "event": "封康叔于卫，卫国都此 403 年。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    },
+    {
+      "period": "元代",
+      "event": "置淇州。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    },
+    {
+      "period": "明代",
+      "event": "改为淇县，受卫辉府管辖。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    },
+    {
+      "period": "1962年8月",
+      "event": "恢复淇县。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    }
+  ],
+  "layout": "淇县地处黄河以北。淇县因淇河得名，淇水源于河南林县临淇东部，经鹤壁流入淇县，再入卫河。107 国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "摘心台",
+      "level": "",
+      "where": "淇县",
+      "desc": "原称摘星台，相传比干于此被挖心，有「比干摘心处」石碑；相传也是帝辛（纣王）自焚的鹿台遗址。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    }
+  ],
+  "people": [
+    {
+      "name": "比干",
+      "era": "商代",
+      "note": "相传于摘心台（摘星台）被挖心。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    },
+    {
+      "name": "帝辛（纣王）",
+      "era": "商代",
+      "note": "商朝末代君王，相传自焚于鹿台遗址。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "淇县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/淇县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "淇县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410622_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

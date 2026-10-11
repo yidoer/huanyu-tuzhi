@@ -1,0 +1,146 @@
+{
+  "adcode": "411522",
+  "name": "光山县",
+  "alias": "",
+  "level": "county",
+  "parent": "411500",
+  "center": [
+    114.903577,
+    32.010398
+  ],
+  "status": "草稿",
+  "summary": "光山县，河南省信阳市辖县。面积 1829 平方千米，2020 年第七次全国人口普查常住人口 593486 人。县人民政府驻紫水街道平安路 6 号。光山是红色革命老区，有邓颖超祖居、大苏山国家森林公园等。",
+  "stats": {
+    "面积": "1829 平方千米",
+    "常住人口": "593486 人（2020年第七次全国人口普查）",
+    "城镇人口": "249694 人（2020年）",
+    "户籍人口": "86.31 万人",
+    "人口密度": "324 人/平方千米",
+    "政府驻地": "紫水街道",
+    "所属": "河南省信阳市"
+  },
+  "climate": {},
+  "admin": "光山县下辖 2 个街道、7 个镇、10 个乡：弦山、紫水街道；十里、寨河、孙铁铺、马畈、泼陂河、白雀园、砖桥镇；仙居、北向店、罗陈、殷棚、南向店、晏河、凉亭、斛山、槐店、文殊乡。县人民政府驻紫水街道平安路 6 号。",
+  "history": "光山县周朝为光国；楚国灭弦国时灭亡光国；春秋属楚，秦属九江郡；王莽时废国立县，境内设光城、茹由、东安三县；西汉置西阳县；南朝宋元嘉二十五年（448 年）置光城县，同年并置乐安县；隋朝开皇九年（589 年）光城县并入乐安县，开皇十八年（598 年）析置光山县，县名由此而来。光山县是红色革命老区。",
+  "timeline": [
+    {
+      "period": "周朝",
+      "event": "为光国。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "period": "西汉",
+      "event": "置西阳县。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "period": "南朝宋元嘉二十五年（448年）",
+      "event": "置光城县，同年并置乐安县。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "period": "隋开皇十八年（598年）",
+      "event": "析置光山县，县名由此而来。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "period": "2016年2月",
+      "event": "国家发改委同意阜阳经潢川至九江铁路按高铁纳入中长期铁路网规划修编方案。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    }
+  ],
+  "layout": "光山县北临淮河，南依大别山，位于河南、湖北、安徽三省交界处。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大苏山国家森林公园",
+      "level": "国家4A级旅游景区",
+      "where": "光山县",
+      "desc": "光山县境内的国家森林公园与 4A 级旅游景区。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "name": "邓颖超祖居",
+      "level": "全国重点文物保护单位",
+      "where": "光山县",
+      "desc": "邓颖超祖居。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "name": "白雀园殉难烈士纪念地",
+      "level": "河南省文物保护单位",
+      "where": "光山县",
+      "desc": "白雀园殉难烈士纪念地。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "name": "永济桥",
+      "level": "河南省文物保护单位",
+      "where": "光山县",
+      "desc": "光山县古桥。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "name": "紫水塔",
+      "level": "河南省文物保护单位",
+      "where": "光山县",
+      "desc": "光山县古塔。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "name": "净居寺",
+      "level": "河南省文物保护单位",
+      "where": "光山县",
+      "desc": "光山县寺院。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "name": "光山吉鸿昌旧居",
+      "level": "河南省文物保护单位",
+      "where": "光山县",
+      "desc": "吉鸿昌旧居。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    }
+  ],
+  "people": [
+    {
+      "name": "邓颖超",
+      "era": "当代",
+      "note": "光山县相关人物（页面以「邓颖超祖居」间接提及）。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "name": "司马光",
+      "era": "北宋",
+      "note": "光山县相关人物（页面以「司马光火车站」间接提及）。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    },
+    {
+      "name": "吉鸿昌",
+      "era": "民国",
+      "note": "光山县相关人物（页面以「光山吉鸿昌旧居」间接提及）。",
+      "source": "https://zh.wikipedia.org/wiki/光山县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "光山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/光山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "光山县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411522_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

@@ -1,0 +1,110 @@
+{
+  "adcode": "411025",
+  "name": "襄城县",
+  "alias": "氾城",
+  "level": "county",
+  "parent": "411000",
+  "center": [
+    113.493166,
+    33.855943
+  ],
+  "status": "草稿",
+  "summary": "襄城县，河南省许昌市辖县，古称氾城，位于河南省中部。因周襄王避乱居此筑城而得名，秦代置县。境内有襄城文庙、襄城城墙、乾明寺等全国重点文物保护单位。县人民政府驻城关镇烟城东路。",
+  "stats": {
+    "面积": "920 平方千米",
+    "常住人口": "674832 人（2020年11月1日，第七次全国人口普查）",
+    "政府驻地": "城关镇烟城东路",
+    "行政区划": "10 镇 + 6 乡"
+  },
+  "climate": {},
+  "admin": "襄城县下辖 10 个镇：城关镇、颍桥回族镇、麦岭镇、颍阳镇、王洛镇、紫云镇、库庄镇、十里铺镇、山头店镇、汾陈镇；6 个乡：湛北乡、茨沟乡、丁营乡、姜庄乡、范湖乡、双庙乡。",
+  "history": "周襄王避王子带之乱居此筑城，秦代置襄城县，属颍川郡，治所即今河南襄城县。五代避朱诚讳，曾改襄县后复名。1949年后属许昌地区；1986年2月划为平顶山市辖县，1997年8月又回到许昌市。",
+  "timeline": [
+    {
+      "period": "周代",
+      "event": "周襄王避王子带之乱居此筑城。",
+      "source": "https://zh.wikipedia.org/wiki/襄城县"
+    },
+    {
+      "period": "秦代",
+      "event": "置襄城县，属颍川郡。",
+      "source": "https://zh.wikipedia.org/wiki/襄城县"
+    },
+    {
+      "period": "1986年2月",
+      "event": "划为平顶山市辖县。",
+      "source": "https://zh.wikipedia.org/wiki/襄城县"
+    },
+    {
+      "period": "1997年8月",
+      "event": "复归许昌市。",
+      "source": "https://zh.wikipedia.org/wiki/襄城县"
+    }
+  ],
+  "layout": "",
+  "customs": "襄城县煤炭、烟草、大豆等特色物产丰富；产业包括新能源、装备制造、服装制鞋及卫生用品等，以及高纯硅材料、单晶硅电池片、电子级多晶硅等新兴产业。",
+  "sights": [
+    {
+      "name": "襄城文庙",
+      "level": "全国重点文物保护单位",
+      "where": "襄城县",
+      "desc": "古代祭祀孔子的庙宇建筑。",
+      "source": "https://zh.wikipedia.org/wiki/襄城县"
+    },
+    {
+      "name": "襄城城墙",
+      "level": "全国重点文物保护单位",
+      "where": "襄城县",
+      "desc": "古代城墙遗存。",
+      "source": "https://zh.wikipedia.org/wiki/襄城县"
+    },
+    {
+      "name": "乾明寺",
+      "level": "全国重点文物保护单位",
+      "where": "襄城县",
+      "desc": "称「中州第一禅林」。",
+      "source": "https://zh.wikipedia.org/wiki/襄城县"
+    },
+    {
+      "name": "紫云书院",
+      "level": "",
+      "where": "襄城县",
+      "desc": "明代全国八大书院之一。",
+      "source": "https://zh.wikipedia.org/wiki/襄城县"
+    },
+    {
+      "name": "柏宁岗五岳庙",
+      "level": "",
+      "where": "襄城县",
+      "desc": "道教庙宇建筑群，道教活动场所。",
+      "source": "https://zh.wikipedia.org/wiki/襄城县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "河南拉面",
+      "note": "上海「河南拉面」以河南牛肉面为基准，2021年统计上海有2000多家襄城人开设的河南拉面店。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "襄城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/襄城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "襄城县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411025_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

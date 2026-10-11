@@ -1,0 +1,96 @@
+{
+  "adcode": "410726",
+  "name": "延津县",
+  "alias": "",
+  "level": "county",
+  "parent": "410700",
+  "center": [
+    114.200982,
+    35.149515
+  ],
+  "status": "草稿",
+  "summary": "延津县，河南省新乡市下辖县，位于河南省北部。西距新乡 37 公里，南距郑州 93 公里，东南距开封 50 公里。北宋政和年间始置，前身为秦王政五年（前242年）所置酸枣县。2020年第七次全国人口普查常住人口 44.31 万。",
+  "stats": {
+    "面积": "887.96 平方千米",
+    "常住人口": "443,068 人（2020年第七次全国人口普查，城镇 173,088 人）",
+    "政府驻地": "城关镇",
+    "行政区划": "3 街道 + 4 镇 + 6 乡",
+    "所属": "河南省新乡市"
+  },
+  "climate": {},
+  "admin": "延津县下辖 3 个街道、4 个镇、6 个乡。街道为文岩街道、潭龙街道、塔铺街道；镇为东屯镇、丰庄镇、石婆固镇、王楼镇；乡为僧固乡、魏邱乡、司寨乡、马庄乡、胙城乡、榆林乡。另辖国营林场、新兴农场、新乡市食品工业聚集区、新乡市纺织工业聚集区等类似乡级单位。",
+  "history": "延津县前身为秦王政五年（前242年）所置酸枣县，北宋政和年间始置延津县。明属开封府；清雍正二年（1724）改属卫辉府，雍正五年（1727）胙城县废入延津县。",
+  "timeline": [
+    {
+      "period": "秦王政五年（前242年）",
+      "event": "置酸枣县，为延津县前身。",
+      "source": "https://zh.wikipedia.org/wiki/延津县"
+    },
+    {
+      "period": "北宋政和年间",
+      "event": "始置延津县。",
+      "source": "https://zh.wikipedia.org/wiki/延津县"
+    },
+    {
+      "period": "清雍正二年（1724年）",
+      "event": "延津县改属卫辉府。",
+      "source": "https://zh.wikipedia.org/wiki/延津县"
+    },
+    {
+      "period": "清雍正五年（1727年）",
+      "event": "胙城县废入延津县。",
+      "source": "https://zh.wikipedia.org/wiki/延津县"
+    }
+  ],
+  "layout": "延津县位于河南省北部，西距新乡 37 公里，南距郑州 93 公里，东南距开封 50 公里，北距安阳 130 公里。230 国道过境。",
+  "customs": "延津火烧为豫北传统小吃，比烧饼大、比肉盒焦，圆饼状、紫铜色、中间鼓凸、层次分明，个大肉多、外焦里嫩、香而不腻。",
+  "sights": [
+    {
+      "name": "大觉寺万寿塔",
+      "level": "",
+      "where": "延津县",
+      "desc": "延津县古塔，为当地名胜。",
+      "source": "https://zh.wikipedia.org/wiki/延津县"
+    }
+  ],
+  "people": [
+    {
+      "name": "刘震云",
+      "era": "当代",
+      "note": "延津人，当代作家。",
+      "source": "https://zh.wikipedia.org/wiki/延津县"
+    },
+    {
+      "name": "肖思远",
+      "era": "当代",
+      "note": "延津人。",
+      "source": "https://zh.wikipedia.org/wiki/延津县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "延津火烧",
+      "note": "豫北汉族传统小吃，外焦里嫩、香而不腻。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "延津县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/延津县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "延津县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410726_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

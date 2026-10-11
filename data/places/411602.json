@@ -1,0 +1,49 @@
+{
+  "adcode": "411602",
+  "name": "川汇区",
+  "alias": "",
+  "level": "county",
+  "parent": "411600",
+  "center": [
+    114.652136,
+    33.614836
+  ],
+  "status": "草稿",
+  "summary": "川汇区是河南省周口市市辖区，为周口市中心城区。沙河、颍河、贾鲁河在城区交汇，故名「川汇」。区人民政府驻老街。",
+  "stats": {
+    "面积": "337.5 平方千米",
+    "常住人口": "60.77 万（2020 年七普）",
+    "政府驻地": "老街",
+    "行政区划": "12 街道 + 2 乡",
+    "所属": "河南省周口市"
+  },
+  "climate": {},
+  "admin": "川汇区下辖 12 个街道（陈州回族、七一路、荷花、人和、小桥、城南、城北、文昌、搬口、金海路、太昊路、淮河路等）和 2 个乡（李埠口乡、许湾乡）。",
+  "history": "",
+  "timeline": [],
+  "layout": "川汇区地处沙颍河下游冲积平原，沙河、颍河、贾鲁河在此交汇，为周口市城区所在地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "川汇区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/川汇区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "川汇区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411602_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

@@ -1,0 +1,48 @@
+{
+  "adcode": "411102",
+  "name": "源汇区",
+  "alias": "",
+  "level": "county",
+  "parent": "411100",
+  "center": [
+    114.017948,
+    33.565441
+  ],
+  "status": "草稿",
+  "summary": "源汇区，河南省漯河市市辖区，漯河市中心城区之一。区人民政府驻干河陈街道（长江路 99 号）。",
+  "stats": {
+    "面积": "230.3 平方千米（维基百科信息框；正文另作 201 平方千米）",
+    "常住人口": "32.23 万（2020 年第七次全国人口普查，322334 人；城镇 223696 人）",
+    "政府驻地": "干河陈街道（区政府驻长江路 99 号）",
+    "所属": "河南省漯河市"
+  },
+  "climate": {},
+  "admin": "源汇区下辖 4 个街道、3 个镇、1 个乡：老街街道、马路街街道、顺河街街道、干河陈街道、大刘镇、阴阳赵镇、空冢郭镇、问十乡。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "源汇区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/源汇区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "源汇区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411102_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

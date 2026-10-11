@@ -23,6 +23,18 @@ HENAN_CITIES = [
     "411300", "411400", "411500", "411600", "411700", "419001",
 ]
 
+# 全国 34 个省级行政区（与 fetch_geo.PROVINCES 保持一致）
+PROVINCES = [
+    "110000", "120000", "130000", "140000", "150000",
+    "210000", "220000", "230000",
+    "310000", "320000", "330000", "340000", "350000", "360000",
+    "370000", "410000", "420000", "430000",
+    "440000", "450000", "460000",
+    "500000", "510000", "520000", "530000", "540000",
+    "610000", "620000", "630000", "640000", "650000",
+    "710000", "810000", "820000",
+]
+
 
 def find_feature(adcode: str):
     """在 geo/ 中查找该 adcode 的 feature（可能出现在父级文件里）。"""
@@ -53,6 +65,24 @@ def level_of(adcode: str) -> str:
     if adcode.endswith("00"):
         return "city"
     return "county"
+
+
+def henan_county_adcodes() -> list[str]:
+    """从 geo/{city}.json 收集河南 17 市下辖的全部区县 adcode。"""
+    codes: list[str] = []
+    for city in HENAN_CITIES:
+        f = GEO / f"{city}.json"
+        if not f.exists():
+            continue
+        try:
+            obj = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for feat in obj.get("features", []):
+            ad = str(feat.get("properties", {}).get("adcode", "")).strip()
+            if ad:
+                codes.append(ad)
+    return codes
 
 
 def parent_of(adcode: str) -> str:
@@ -107,11 +137,17 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="生成地点条目骨架")
     ap.add_argument("--adcode")
     ap.add_argument("--all-henan", action="store_true")
+    ap.add_argument("--all-provinces", action="store_true", help="为全国 34 个省级行政区生成骨架")
+    ap.add_argument("--henan-counties", action="store_true", help="为河南 17 市下辖的全部区县生成骨架")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
     if args.all_henan:
         targets = ["410000"] + HENAN_CITIES
+    elif args.all_provinces:
+        targets = PROVINCES
+    elif args.henan_counties:
+        targets = henan_county_adcodes()
     elif args.adcode:
         targets = [args.adcode]
     else:

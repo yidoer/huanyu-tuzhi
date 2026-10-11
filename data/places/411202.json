@@ -1,0 +1,49 @@
+{
+  "adcode": "411202",
+  "name": "湖滨区",
+  "alias": "",
+  "level": "county",
+  "parent": "411200",
+  "center": [
+    111.19487,
+    34.77812
+  ],
+  "status": "草稿",
+  "summary": "湖滨区，河南省三门峡市市辖区，为三门峡市中心城区。",
+  "stats": {
+    "面积": "204.76 平方千米（正文另作 164 平方千米）",
+    "常住人口": "28.46 万（2020年第七次全国人口普查）",
+    "政府驻地": "北堤路与文化路交叉口",
+    "行政区划": "7 个街道、3 个乡",
+    "所属": "河南省三门峡市"
+  },
+  "climate": {},
+  "admin": "湖滨区下辖 7 个街道、3 个乡：湖滨街道、前进街道、车站街道、涧河街道、大安街道、会兴街道、崖底街道；交口乡、磁钟乡、高庙乡。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "湖滨区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖滨区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "湖滨区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411202_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

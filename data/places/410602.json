@@ -1,0 +1,48 @@
+{
+  "adcode": "410602",
+  "name": "鹤山区",
+  "alias": "",
+  "level": "county",
+  "parent": "410600",
+  "center": [
+    114.166551,
+    35.936128
+  ],
+  "status": "草稿",
+  "summary": "鹤山区，河南省鹤壁市市辖区。",
+  "stats": {
+    "面积": "130.2 平方千米",
+    "常住人口": "62,713 人（2020年第七次全国人口普查）",
+    "政府驻地": "中山北路街道",
+    "所属": "河南省鹤壁市"
+  },
+  "climate": {},
+  "admin": "鹤山区下辖 5 个街道办事处、1 个镇、1 个乡：中山北路街道、中山路街道、新华街街道、鹤山街街道、九矿广场街道；鹤壁集镇；姬家山乡。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "鹤山区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鹤山区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "鹤山区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410602_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

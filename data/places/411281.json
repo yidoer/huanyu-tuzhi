@@ -1,0 +1,97 @@
+{
+  "adcode": "411281",
+  "name": "义马市",
+  "alias": "",
+  "level": "county",
+  "parent": "411200",
+  "center": [
+    111.869417,
+    34.746868
+  ],
+  "status": "草稿",
+  "summary": "义马市，河南省三门峡市代管的县级市，是改革开放后河南省第一个县级市（1981 年建市）。境内有鸿庆寺石窟、楚坑遗址等古迹。",
+  "stats": {
+    "面积": "99.45 平方千米（正文另作 112 平方千米）",
+    "常住人口": "13.58 万（2020年第七次全国人口普查）",
+    "政府驻地": "",
+    "行政区划": "7 个街道",
+    "所属": "河南省三门峡市"
+  },
+  "climate": {
+    "气候类型": "暖温带南缘过渡北亚热带，四季分明，日照充足",
+    "年平均气温": "12.4℃",
+    "最热月均温": "25.5℃（7月）",
+    "最冷月均温": "-2.1℃",
+    "年平均日照": "2250.4 小时",
+    "年平均降雨": "666.9 毫米",
+    "风向": "春夏多东南风，秋冬多西北风"
+  },
+  "admin": "义马市下辖 7 个街道办事处：千秋路街道、朝阳路街道、新义街街道、常村路街道、泰山路街道、新区街道、东区街道。",
+  "history": "义马建制历史可上溯至两千多年前秦朝的「新安县」；改革开放后成为河南省第一个县级市（1981 年建市），原由洛阳行署管理，1986 年起由三门峡市代管，现为河南省四十八个扩权县之一。",
+  "timeline": [
+    {
+      "period": "1981年",
+      "event": "义马建市，成为改革开放后河南省第一个县级市，原由洛阳行署管理。",
+      "source": "https://zh.wikipedia.org/wiki/义马市"
+    },
+    {
+      "period": "1986年",
+      "event": "义马市改由三门峡市代管。",
+      "source": "https://zh.wikipedia.org/wiki/义马市"
+    }
+  ],
+  "layout": "义马市东西长约 14 公里，南北宽约 9 公里。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "鸿庆寺石窟",
+      "level": "",
+      "where": "义马市",
+      "desc": "北魏晚期开凿，存洞窟 5 个、佛龛 46 个、造像 120 余尊，规模在河南省中仅次于龙门、巩县石窟。",
+      "source": "https://zh.wikipedia.org/wiki/义马市"
+    },
+    {
+      "name": "楚坑遗址",
+      "level": "",
+      "where": "义马市",
+      "desc": "俗称「万人坑」，相传为项羽坑杀 20 万秦降卒处。",
+      "source": "https://zh.wikipedia.org/wiki/义马市"
+    },
+    {
+      "name": "秦新安故城遗址",
+      "level": "",
+      "where": "义马市",
+      "desc": "秦代新安县故城遗址。",
+      "source": "https://zh.wikipedia.org/wiki/义马市"
+    },
+    {
+      "name": "慈禧行宫",
+      "level": "",
+      "where": "义马市",
+      "desc": "清末行宫建筑。",
+      "source": "https://zh.wikipedia.org/wiki/义马市"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "义马市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/义马市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "义马市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411281_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

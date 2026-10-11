@@ -1,0 +1,61 @@
+{
+  "adcode": "410527",
+  "name": "内黄县",
+  "alias": "",
+  "level": "county",
+  "parent": "410500",
+  "center": [
+    114.904582,
+    35.953702
+  ],
+  "status": "草稿",
+  "summary": "内黄县，河南省安阳市辖县，位于河南省北部。汉高祖九年（前198年）始置县，因陈留郡有外黄县而称内黄。本地特产有红枣、尖椒、腐竹和木材，中药有名。",
+  "stats": {
+    "面积": "1,144.58 平方千米",
+    "常住人口": "682,070 人（2020年第七次全国人口普查）",
+    "政府驻地": "城关镇",
+    "所属": "河南省安阳市"
+  },
+  "climate": {},
+  "admin": "内黄县下辖 12 个镇、5 个乡：城关、东庄、井店、梁庄、后河、楚旺、田氏、二安、亳城、豆公、中召、六村等镇；张龙、马上、高堤、宋村、石盘屯等乡。",
+  "history": "战国属魏；秦属魏郡。汉高祖九年（前198年）始置县，因陈留郡有外黄县而称内黄，并在县北分置繁阳县，隶魏郡。传说颛顼、帝喾及商朝太戊建都于此。",
+  "timeline": [
+    {
+      "period": "前198年（汉高祖九年）",
+      "event": "始置内黄县，并在县北分置繁阳县，隶魏郡。",
+      "source": "https://zh.wikipedia.org/wiki/内黄县"
+    }
+  ],
+  "layout": "内黄县位于河南省北部。济郑高速铁路经过并设内黄站；230国道和341国道经过该县。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "商鞅",
+      "era": "战国",
+      "note": "法家代表人物，生于内黄。",
+      "source": "https://zh.wikipedia.org/wiki/内黄县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "内黄县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/内黄县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "内黄县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410527_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

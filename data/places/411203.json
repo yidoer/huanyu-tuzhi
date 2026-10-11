@@ -1,0 +1,68 @@
+{
+  "adcode": "411203",
+  "name": "陕州区",
+  "alias": "陕县",
+  "level": "county",
+  "parent": "411200",
+  "center": [
+    111.103851,
+    34.720244
+  ],
+  "status": "草稿",
+  "summary": "陕州区，河南省三门峡市市辖区，2015 年由陕县撤县设区。陕西省省名中的「陕」字即源于此地。",
+  "stats": {
+    "面积": "1610.79 平方千米（正文另作 1763 平方千米）",
+    "常住人口": "28.85 万（2020年第七次全国人口普查）",
+    "政府驻地": "大营镇",
+    "行政区划": "4 个镇、9 个乡",
+    "所属": "河南省三门峡市"
+  },
+  "climate": {},
+  "admin": "陕州区下辖 4 个镇、9 个乡。镇：大营镇、原店镇、西张村镇、观音堂镇；乡：张汴乡、张湾乡、菜园乡、张茅乡、王家后乡、硖石乡、西李村乡、宫前乡、店子乡。无街道。",
+  "history": "2015 年 2 月 16 日国务院批准陕县撤县设区，在原陕县行政区域成立陕州区；陕西省省名中的「陕」字源于此地。",
+  "timeline": [
+    {
+      "period": "2015年2月16日",
+      "event": "国务院批准陕县撤县设区，成立陕州区。",
+      "source": "https://zh.wikipedia.org/wiki/陕州区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "上官仪",
+      "era": "唐代",
+      "note": "陕州人，初唐诗人、宰相。",
+      "source": "https://zh.wikipedia.org/wiki/陕州区"
+    },
+    {
+      "name": "郭光麟",
+      "era": "1879—1964年",
+      "note": "中华民国政治人物，1916 年在众议院任立法委员。",
+      "source": "https://zh.wikipedia.org/wiki/陕州区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "陕州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "陕州区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411203_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

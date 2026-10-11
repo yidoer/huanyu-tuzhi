@@ -1,0 +1,219 @@
+{
+  "adcode": "411422",
+  "name": "睢县",
+  "alias": "襄邑、睢州",
+  "level": "county",
+  "parent": "411400",
+  "center": [
+    115.070109,
+    34.428433
+  ],
+  "status": "草稿",
+  "summary": "睢县是河南省商丘市辖县，位于河南东部、惠济河中游、商丘市西部，邻民权、杞县、宁陵、太康、柘城。秦置襄邑县，金朝始以「睢」得名。城内有北湖及五个卫星湖，湿地面积 2112 公顷，有「中原水城」之称。",
+  "stats": {
+    "面积": "920.31 平方千米",
+    "常住人口": "72.38 万（2020 年七普）",
+    "政府驻地": "凤城街道，凤城大道 1 号",
+    "行政区划": "2 街道 + 10 镇 + 8 乡",
+    "所属": "河南省商丘市"
+  },
+  "climate": {
+    "气候类型": "暖温带季风气候",
+    "年均气温": "约 14℃",
+    "7月均温": "27.1℃（极端最高 42.3℃，1966-07-19）",
+    "1月均温": "-0.7℃（极端最低 -15.7℃，1969-02-06）"
+  },
+  "admin": "睢县下辖 2 个街道（凤城、董店）、10 个镇（长岗、平岗、周堂、蓼堤、西陵寺、城关回族、潮庄、尚屯、河堤、匡城）和 8 个乡（后台、河集、孙聚寨、白楼、白庙、胡堂、尤吉屯、涧岗）。",
+  "history": "睢县新石器时代已有人居。秦置襄邑县，属砀郡，为设县之始。金朝因睢水改拱州保庆军为睢州，始以「睢」得名。明洪武十年（1377 年）曾降为睢县，十三年复升睢州。民国二年（1913 年）改睢州为睢县。1948 年后属商丘专区，1997 年属地级商丘市。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "置襄邑县，属砀郡，为设县之始。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "period": "金",
+      "event": "因睢水改拱州保庆军为睢州，始以「睢」得名。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "period": "明洪武十年（1377年）",
+      "event": "曾降为睢县，洪武十三年（1380年）复升睢州。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "period": "民国二年（1913年）",
+      "event": "改睢州为睢县。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "period": "1997年",
+      "event": "属地级商丘市。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    }
+  ],
+  "layout": "睢县地处豫东平原、黄河下游冲积扇，地势平坦，西北略高、东南略低，高差 9 米。有惠济河、通惠渠等河道。城内有北湖及五个卫星湖，湿地面积 2112 公顷，被称为「中原水城」。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣寿寺塔",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "睢县",
+      "desc": "北宋六角九级密檐砖塔。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "汤斌祠",
+      "level": "河南省文物保护单位（第一批，1963）",
+      "where": "睢县",
+      "desc": "清代名臣汤斌的祠堂。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "周龙岗遗址",
+      "level": "河南省文物保护单位（第二批，1988）",
+      "where": "睢县",
+      "desc": "新石器时代文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "乔寨遗址",
+      "level": "河南省文物保护单位（第二批，1988）",
+      "where": "睢县",
+      "desc": "古文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "吕祖庙（袁家山）",
+      "level": "河南省文物保护单位（第三批，2000）",
+      "where": "睢县",
+      "desc": "明代建筑群，又称袁家山。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "东关清真寺",
+      "level": "河南省文物保护单位（第五批，2008）",
+      "where": "睢县",
+      "desc": "睢县东关清真寺。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "匡城故城",
+      "level": "河南省文物保护单位（第五批，2008）",
+      "where": "睢县",
+      "desc": "古匡城城址。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "睢州故城（北湖景区）",
+      "level": "河南省文物保护单位（第五批，2008）；国家 4A 级旅游景区",
+      "where": "睢县",
+      "desc": "今北湖景区。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "无忧寺塔",
+      "level": "河南省文物保护单位（第七批，2016）",
+      "where": "睢县",
+      "desc": "古塔。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "河南省立睢县中学教学楼",
+      "level": "河南省文物保护单位（第八批，2021）",
+      "where": "睢县",
+      "desc": "近现代教育建筑。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "睢县王氏三烈故居",
+      "level": "河南省文物保护单位",
+      "where": "睢县",
+      "desc": "近代烈士故居。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    }
+  ],
+  "people": [
+    {
+      "name": "张去华",
+      "era": "",
+      "note": "睢县籍历史人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "张师德",
+      "era": "",
+      "note": "睢县籍历史人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "许安世",
+      "era": "",
+      "note": "睢县籍历史人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "许翰",
+      "era": "",
+      "note": "睢县籍历史人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "李汝华",
+      "era": "",
+      "note": "睢县籍历史人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "袁可立",
+      "era": "明",
+      "note": "睢县籍历史人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "汤斌",
+      "era": "清",
+      "note": "睢县籍历史人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "魏子卿",
+      "era": "当代",
+      "note": "睢县籍人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "李永舫",
+      "era": "当代",
+      "note": "睢县籍人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    },
+    {
+      "name": "任长霞",
+      "era": "当代",
+      "note": "睢县籍人物。",
+      "source": "https://zh.wikipedia.org/wiki/睢县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "睢县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/睢县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "睢县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411422_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}

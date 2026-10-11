@@ -1,0 +1,83 @@
+{
+  "adcode": "410883",
+  "name": "孟州市",
+  "alias": "孟县",
+  "level": "county",
+  "parent": "410800",
+  "center": [
+    112.78708,
+    34.90963
+  ],
+  "status": "草稿",
+  "summary": "孟州市，河南省焦作市代管县级市，位于河南省西北部、黄河以北。古称孟涂国，秦设河雍县，汉晋为河阳郡，唐武宗会昌三年（843年）升河阳为孟州，明洪武十年（1377年）撤州为孟县，1996年5月撤县设孟州市。孟州是唐代文学家韩愈的故乡。2020年第七次全国人口普查常住人口 33.42 万。",
+  "stats": {
+    "面积": "503.49 平方千米",
+    "常住人口": "334,213 人（2020年第七次全国人口普查，城镇 190,965 人）",
+    "政府驻地": "大定路 293 号",
+    "行政区划": "4 街道 + 6 镇 + 1 乡",
+    "旧称": "孟县",
+    "所属": "河南省焦作市"
+  },
+  "climate": {},
+  "admin": "孟州市下辖 4 个街道、6 个镇、1 个乡。街道为大定、会昌、河雍、河阳；镇为化工、南庄、城伯、谷旦、赵和、西虢；乡为槐树。",
+  "history": "孟州市古称孟涂国；秦设河雍县；汉晋为河阳郡；唐武宗会昌三年（843年）升河阳为孟州；明洪武十年（1377年）撤州为孟县；1996年5月撤县设孟州市。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "设河雍县。",
+      "source": "https://zh.wikipedia.org/wiki/孟州市"
+    },
+    {
+      "period": "汉晋",
+      "event": "为河阳郡。",
+      "source": "https://zh.wikipedia.org/wiki/孟州市"
+    },
+    {
+      "period": "唐会昌三年（843年）",
+      "event": "升河阳为孟州。",
+      "source": "https://zh.wikipedia.org/wiki/孟州市"
+    },
+    {
+      "period": "明洪武十年（1377年）",
+      "event": "撤州为孟县。",
+      "source": "https://zh.wikipedia.org/wiki/孟州市"
+    },
+    {
+      "period": "1996年5月",
+      "event": "撤县设孟州市。",
+      "source": "https://zh.wikipedia.org/wiki/孟州市"
+    }
+  ],
+  "layout": "孟州市位于河南省西北部、黄河以北，由焦作市管辖。二广高速、沿黄高速、208 国道过境。",
+  "customs": "孟州是韩愈故乡，曾获国家卫生城市、国家园林城市、中国工业百强县（市）、中国创新百强县（市）、全国绿色发展百强县（市）等称号。",
+  "sights": [],
+  "people": [
+    {
+      "name": "韩愈",
+      "era": "唐",
+      "note": "唐代文学家，「唐宋八大家」之首，孟州为其故乡。",
+      "source": "https://zh.wikipedia.org/wiki/孟州市"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "孟州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/孟州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "孟州市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/410883_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-11",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-11"
+}
