@@ -83,7 +83,12 @@
     }
   ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "梅溪麻花",
+      "note": "宛城区传统点心，又称梅溪郭麻花，制作技艺列入南阳市市级非物质文化遗产，为源自清末的百年老字号。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -104,8 +109,8 @@
       "tier": "S2"
     },
     {
-      "title": "宛城区行政区划边界（DataV.GeoAtlas）",
-      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411302_full.json",
+      "title": "宛城区行政区划边界（DataV.GeoAtlas，见南阳市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411300_full.json",
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
@@ -135,6 +140,13 @@
       "title": "瓦房庄冶铁遗址 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/瓦房庄冶铁遗址",
       "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "南阳市宛城区：传统技艺成就人间风味 — 央广网河南",
+      "url": "https://hn.cnr.cn/hnpdgb/xzhn/20240901/t20240901_526882756.html",
+      "publisher": "央广网河南频道",
       "accessed": "2026-10-11",
       "tier": "S2"
     }

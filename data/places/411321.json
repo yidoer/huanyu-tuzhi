@@ -16,7 +16,12 @@
     "政府驻地": "城关镇中华路 290 号",
     "所属": "河南省南阳市"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带季风型大陆性气候（地处秦岭—淮河分界带）",
+    "年平均气温": "约 15.2℃（1991—2020 年）",
+    "年降水量": "约 840.9 毫米（1991—2020 年）",
+    "备注": "山区气温随海拔升高明显下降"
+  },
   "admin": "南召县下辖 8 个镇、8 个乡：城关镇、留山镇、云阳镇、皇路店镇、南河店镇、板山坪镇、乔端镇、白土岗镇；城郊乡、小店乡、皇后乡、太山庙乡、石门乡、四棵树乡、马市坪乡、崔庄乡。另有河南红阳机械厂、河南向东机械厂、河南红宇机械厂、国营东风机械厂、国营长江机械厂等类似乡级单位。",
   "history": "秦昭襄王三十五年（前 272 年）置南阳郡，始置雉县；明成化十二年（1476 年）置南召县，因南召店驿名得名。境内有南召猿人遗址、楚长城遗址。",
   "timeline": [
@@ -63,7 +68,20 @@
       "source": "https://zh.wikipedia.org/wiki/五朵山"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "王永民",
+      "era": "当代",
+      "note": "南召人，五笔字型（王码）汉字输入法发明人，全国劳动模范。",
+      "source": "https://zh.wikipedia.org/wiki/王永民"
+    },
+    {
+      "name": "袁宝华",
+      "era": "近现代",
+      "note": "南召人，曾任国家经济委员会主任、中国人民大学校长。",
+      "source": "https://zh.wikipedia.org/wiki/袁宝华"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -77,8 +95,8 @@
       "tier": "S2"
     },
     {
-      "title": "南召县行政区划边界（DataV.GeoAtlas）",
-      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411321_full.json",
+      "title": "南召县行政区划边界（DataV.GeoAtlas，见南阳市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411300_full.json",
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
@@ -86,6 +104,27 @@
     {
       "title": "五朵山 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/五朵山",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "Nanzhao County — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nanzhao_County",
+      "publisher": "Wikipedia（English，气候数据引自中国气象局 1991—2020 年）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "王永民 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/王永民",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "袁宝华 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/袁宝华",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

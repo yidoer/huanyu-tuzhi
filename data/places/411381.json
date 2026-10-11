@@ -123,7 +123,12 @@
       "note": "传统戏剧，国家级非物质文化遗产代表性项目名录（第四批扩展），编号 Ⅳ—123，申报地区河南省邓州市。"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "邓州糊辣汤",
+      "note": "邓州名吃，以鲜羊肉、面筋、面糊为主，配胡椒、花椒、茴香、金针菇等二十余种作料熬制，其色褐、其味鲜，食用前加小磨香油、陈醋；相传与医圣张仲景「药食同源」的药膳相关。「仲景糊辣汤」2025 年列入邓州市市级传统技艺非物质文化遗产。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -152,8 +157,8 @@
       "tier": "S2"
     },
     {
-      "title": "邓州市行政区划边界（DataV.GeoAtlas）",
-      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411381_full.json",
+      "title": "邓州市行政区划边界（DataV.GeoAtlas，见南阳市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411300_full.json",
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
@@ -183,6 +188,20 @@
       "title": "国家级非物质文化遗产代表性项目名录 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/国家级非物质文化遗产代表性项目名录",
       "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "邓州糊辣汤（快乐休闲·地方名吃）— 人民日报海外版（新浪转载）",
+      "url": "https://news.sina.cn/sa/2004-08-17/detail-ikkntiam0798407.d.html",
+      "publisher": "人民日报海外版",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "仲景糊辣汤通过「非遗」认定 — 邓州网（今日邓州）",
+      "url": "http://www.jinridengzhou.com/zhxw/45474.html",
+      "publisher": "邓州市新闻中心",
       "accessed": "2026-10-11",
       "tier": "S2"
     }

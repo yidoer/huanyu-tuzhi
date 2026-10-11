@@ -67,7 +67,32 @@
       "source": "https://zh.wikipedia.org/wiki/社旗县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "张炳熹",
+      "era": "近现代",
+      "note": "社旗人，中国科学院院士（地质学家）。",
+      "source": "http://henan.people.com.cn/GB/356898/377250/index.html"
+    },
+    {
+      "name": "马大为",
+      "era": "当代",
+      "note": "社旗人，中国科学院院士（化学家）。",
+      "source": "http://henan.people.com.cn/GB/356898/377250/index.html"
+    },
+    {
+      "name": "周同宾",
+      "era": "当代",
+      "note": "社旗人，南阳作家群代表作家之一。",
+      "source": "http://henan.people.com.cn/GB/356898/377250/index.html"
+    },
+    {
+      "name": "周春秀",
+      "era": "当代",
+      "note": "社旗人，国际马拉松冠军。",
+      "source": "http://henan.people.com.cn/GB/356898/377250/index.html"
+    }
+  ],
   "heritage": [
     {
       "name": "赊店老酒酿造技艺",
@@ -117,8 +142,8 @@
       "tier": "S2"
     },
     {
-      "title": "社旗县行政区划边界（DataV.GeoAtlas）",
-      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411327_full.json",
+      "title": "社旗县行政区划边界（DataV.GeoAtlas，见南阳市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411300_full.json",
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
@@ -127,6 +152,13 @@
       "title": "赊店老酒 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/赊店老酒",
       "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "中国·社旗 — 人民网河南频道",
+      "url": "http://henan.people.com.cn/GB/356898/377250/index.html",
+      "publisher": "人民网河南频道",
       "accessed": "2026-10-11",
       "tier": "S2"
     }

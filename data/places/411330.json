@@ -68,7 +68,14 @@
       "source": "https://zh.wikipedia.org/wiki/桐柏县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "魏延",
+      "era": "三国",
+      "note": "字文长，义阳（今桐柏县固县镇）人，蜀汉名将，官至汉中太守、封南郑侯；故里今存魏家祠堂遗址等。",
+      "source": "http://nypubweb.nydt.cn/xianqu/article/1/1277089591551201280"
+    }
+  ],
   "heritage": [
     {
       "name": "盘古神话",
@@ -81,7 +88,12 @@
       "note": "传统戏剧，第二批国家级非物质文化遗产代表性项目名录扩展项目，编号 Ⅳ—91，申报地区河南省桐柏县。"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "桐柏豆筋",
+      "note": "桐柏淮河源一带传统豆制品，以当地大豆与山泉水手工制成，当地俗称「软黄金」；依据食品类百科资料，尚未经官方来源核实。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -102,8 +114,8 @@
       "tier": "S2"
     },
     {
-      "title": "桐柏县行政区划边界（DataV.GeoAtlas）",
-      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411330_full.json",
+      "title": "桐柏县行政区划边界（DataV.GeoAtlas，见南阳市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/411300_full.json",
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
@@ -121,6 +133,20 @@
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"
+    },
+    {
+      "title": "航拍桐柏：魏延故里 固县镇 — 桐柏县融媒体中心",
+      "url": "http://nypubweb.nydt.cn/xianqu/article/1/1277089591551201280",
+      "publisher": "桐柏县融媒体中心",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "桐柏豆筋 — 食品百科全书",
+      "url": "http://book.foodmate.net/wiki/%E6%A1%90%E6%9F%8F%E8%B1%86%E7%AD%8B",
+      "publisher": "食品百科全书（食品伙伴网）",
+      "accessed": "2026-10-11",
+      "tier": "S3"
     }
   ],
   "updated": "2026-10-11"
