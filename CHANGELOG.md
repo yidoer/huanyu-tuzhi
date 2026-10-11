@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-10-11
+
+### Added
+
+- `启动.bat`: one-click launcher that starts a local HTTP server and opens the
+  browser. Double-clicking `index.html` (`file://`) leaves the page blank because
+  the browser blocks `fetch()` of local JSON, which looked like a broken site.
+
+### Changed
+
+- `index.html`: when opened over `file://`, show an explanatory page (how to
+  start the server / run `启动.bat`) instead of a blank screen.
+
 ## [1.5.0] - 2026-10-11
 
 ### Added

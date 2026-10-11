@@ -7,6 +7,23 @@
 <title>寰宇图志</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>">
 <link rel="stylesheet" href="assets/css/style.css">
+<script>
+/* 直接双击打开（file://）时，浏览器会因 CORS 拦截本地 JSON 的 fetch，
+ * 页面将空白。这里提前拦截并给出明确指引，而不是让人对着空页面发懵。 */
+if (location.protocol === "file:") {
+  document.addEventListener("DOMContentLoaded", function () {
+    document.body.innerHTML =
+      '<div style="max-width:640px;margin:14vh auto;padding:0 24px;font-family:\'Microsoft YaHei\',system-ui,sans-serif;line-height:1.9;color:#1b2430">' +
+      '<h1 style="font-size:22px;margin:0 0 12px">寰宇图志 · 需要本地服务器</h1>' +
+      '<p>你正在用 <code>file://</code> 直接打开本页。浏览器出于安全策略，禁止网页用 <code>fetch()</code> 读取本地 JSON 数据，因此地图与条目无法载入。</p>' +
+      '<p><b>最简单的办法：</b>回到项目文件夹，双击运行 <code>启动.bat</code>，它会自动开好服务器并打开浏览器。</p>' +
+      '<p><b>或者手动：</b>在本文件夹打开命令行，运行</p>' +
+      '<pre style="background:#eef1f6;border:1px solid #d8dee8;border-radius:8px;padding:12px 14px;overflow:auto">python -m http.server 8777</pre>' +
+      '<p>然后访问 <a href="http://127.0.0.1:8777/">http://127.0.0.1:8777/</a> 。</p>' +
+      '</div>';
+  });
+}
+</script>
 </head>
 <body>
 

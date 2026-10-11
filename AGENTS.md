@@ -86,7 +86,9 @@ python -m http.server 8777   # from repo root
 # http://127.0.0.1:8777/ → world → China → Henan → any city
 ```
 
-`file://` will not work: `fetch()` of local JSON is blocked by CORS.
+`file://` will not work: `fetch()` of local JSON is blocked by CORS. For humans,
+`启动.bat` starts the server and opens the browser in one step; opening
+`index.html` directly shows an explanatory message instead of a blank page.
 
 ## Changelog
 
