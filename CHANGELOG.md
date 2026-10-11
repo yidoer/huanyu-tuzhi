@@ -7,6 +7,32 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-10-11
+
+### Added
+
+- **Map motion and liquid-glass UI.** Each map region is now an independent
+  "plate" that enters with a staggered left-to-right rise (a page-turning feel,
+  not a literal page flip), and hover lifts the plate slightly. Clicking a plate
+  flies the map in so the region enlarges to fill the viewport, then either
+  drills into its children or pins it highlighted and opens its detail panel.
+- **Glass surfaces.** Header, panel, tooltip and hint are frosted translucent
+  glass (`backdrop-filter`) over a soft two-tone background wash, with a
+  light/dark pair of semantic token sets. Panel is now a floating rounded card
+  with a blurred backdrop and a refined scrollbar.
+
+### Changed
+
+- `assets/js/map.js`: rewrote the renderer around staggered plate entrances and
+  a `flyToRegion()` camera move; animation uses transform/opacity only, honours
+  `prefers-reduced-motion`, and hands hover transforms back to CSS when done.
+- `assets/js/app.js`: region clicks now fly in first, then navigate; the
+  redundant child-chip grid was replaced by a single click path from the map.
+- `assets/js/store.js`: cache negative `childGeo()` lookups so selecting a leaf
+  county no longer re-requests a missing boundary file (removes a console 404).
+- `assets/css/style.css`: full rewrite to the glass system (semantic tokens,
+  light + dark), no emoji, 150–380ms transitions.
+
 ## [1.4.1] - 2026-10-11
 
 ### Added

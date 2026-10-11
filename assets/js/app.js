@@ -15,7 +15,7 @@
 
   let indexMap = new Map();   // adcode → 索引项
   let currentId = "world";
-  let lastChildren = [];      // 当前视图的下级（用于侧栏导航）
+  let navigating = false;     // 翻页/推近期间抑制重复点击
 
   // ---------- 工具 ----------
   function showStatus(msg, isError) {
@@ -24,6 +24,7 @@
     statusEl.textContent = msg;
   }
   function hideStatus() { statusEl.hidden = true; }
+  function openPanel() { panelEl.classList.remove("collapsed"); }
 
   function parentOf(id) {
     if (id === "world") return null;
@@ -81,6 +82,7 @@
     if (!raw) {
       MapView.clear();
       const self = indexMap.has(id) ? await Store.place(id) : null;
+      MapView.markActive(null);
       if (!self) showStatus(`「${nameOf(id)}」暂无边界数据，条目亦未建立。`, false);
       PlaceView.render(self, {
         adcode: id,
@@ -97,12 +99,12 @@
 
       const isWorld = (id === "world");
 
-      // 收集下级列表（用于侧栏），并判断哪些有 geo/条目
-      lastChildren = fc.features.map(f => {
+      // 下级列表（用于侧栏「下辖区域」与检索）
+      const children = fc.features.map(f => {
         const p = f.properties || {};
         const rawId = p.adcode != null ? String(p.adcode) : String(f.id);
         const adcode = isWorld ? (Store.worldIdToAdcode(rawId) || rawId) : rawId;
-        return { adcode, name: p.name || adcode, hasGeo: isWorld ? !!Store.worldIdToAdcode(rawId) : null };
+        return { adcode, name: p.name || adcode };
       });
 
       MapView.render(mapEl, {
@@ -117,7 +119,7 @@
         labelOf: f => (f.properties || {}).name || "",
         activeId: null,
         hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
-        onSelect: (rid, f) => onRegionClick(rid, isWorld),
+        onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
       });
 
       // 侧栏：显示当前区域自身的条目（若有）
@@ -125,7 +127,7 @@
       PlaceView.render(self, {
         adcode: id,
         fallbackName: nameOf(id),
-        children: lastChildren,
+        children,
         onNavigate: (ad) => { location.hash = "#/" + ad; },
       });
 
@@ -135,31 +137,39 @@
     }
   }
 
-  async function onRegionClick(rid, isWorld) {
-    if (isWorld) {
-      // 世界地图：只有映射到中国的国家可下钻；其余提示暂无条目
-      if (Store.worldIdToAdcode(rid)) {
-        location.hash = "#/" + Store.worldIdToAdcode(rid);
-      } else {
-        const it = indexMap.get(rid);
-        PlaceView.render(it ? await Store.place(rid) : null, {
-          adcode: rid, fallbackName: (indexMap.get(rid) || {}).name || rid,
-          onNavigate: (ad) => { location.hash = "#/" + ad; },
-        });
-      }
+  /**
+   * 点选一块板块：先把它平滑放大充满画面（「抽出来看」），
+   * 随后若有下级边界则翻页下钻，否则在侧栏展开该地详细信息。
+   */
+  async function onRegionClick(rid, isWorld, feature) {
+    if (navigating) return;
+
+    const targetId = isWorld ? (Store.worldIdToAdcode(rid) || rid) : rid;
+
+    // 1) 推近放大该板块（世界地图上的非中国国家无下级，仅高亮）
+    const drill = isWorld ? !!Store.worldIdToAdcode(rid) : !!(await Store.childGeo(rid));
+    if (feature && drill) {
+      navigating = true;
+      await MapView.flyToRegion(feature);
+      navigating = false;
+      location.hash = "#/" + targetId;
       return;
     }
-    // 中国行政区：若有下级 geo 则下钻，否则在侧栏显示条目
-    const child = await Store.childGeo(rid);
-    if (child) {
-      location.hash = "#/" + rid;
-    } else {
-      const p = await Store.place(rid);
-      PlaceView.render(p, {
-        adcode: rid, fallbackName: nameOf(rid),
-        onNavigate: (ad) => { location.hash = "#/" + ad; },
-      });
+
+    // 2) 末端区域（区县 / 无下级）：放大后「钉住」高亮，右侧展开详情
+    if (feature) {
+      navigating = true;
+      await MapView.flyToRegion(feature, 520);
+      navigating = false;
     }
+    MapView.markActive(targetId);
+    const p = indexMap.has(targetId) ? await Store.place(targetId) : null;
+    PlaceView.render(p, {
+      adcode: targetId,
+      fallbackName: (indexMap.get(targetId) || {}).name || nameOf(targetId),
+      onNavigate: (ad) => { location.hash = "#/" + ad; },
+    });
+    openPanel();
   }
 
   // ---------- 路由 ----------

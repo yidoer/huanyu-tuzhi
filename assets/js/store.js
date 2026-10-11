@@ -18,6 +18,7 @@ const Store = (() => {
   const ADCODE_TO_WORLD = { "100000": "156" };
 
   const geoCache = new Map();
+  const geoMiss = new Set();   // 已确认无下级边界的 adcode
   const placeCache = new Map();
   let index = null;
 
@@ -69,14 +70,17 @@ const Store = (() => {
    * 尝试加载某 adcode 的「下级」边界（用于下钻）。
    * 世界 → 若该国有中国映射则返回中国；否则 null。
    * 中国 adcode → geo/{adcode}.json，404 则 null（区县无下级）。
+   * 未命中的结果会缓存，避免每次点选末端区县都重复一次 404。
    */
   async function childGeo(adcode) {
     if (adcode === "world") return geo("world");
     const mapped = WORLD_TO_ADCODE[adcode];
     if (mapped) return geo(mapped);
+    if (geoMiss.has(adcode)) return null;
     try {
       return await geo(adcode);
     } catch {
+      geoMiss.add(adcode);
       return null;
     }
   }
