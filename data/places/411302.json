@@ -20,15 +20,26 @@
   },
   "climate": {
     "年均气温": "14.9℃",
-    "年降水量": "805.8 毫米"
+    "年降水量": "805.8 毫米",
+    "气候类型": "北亚热带北部半湿润大陆性季风气候"
   },
   "admin": "宛城区下辖 9 个街道办事处、6 个镇、4 个乡（维基百科正文口径）：东关街道、新华街道、汉冶街道、仲景街道、白河街道、枣林街道、赤虎街道、五里堡街道、姜营街道、官庄镇、瓦店镇、红泥湾镇、黄台岗镇、金华镇、高庙镇、新店乡、溧河街道、汉冢乡、茶庵街道。",
-  "history": "宛城区历史上为古宛城所在，今有汉代宛城遗址留存。",
+  "history": "宛城区历史上为古宛城所在，今有汉代宛城遗址留存。\n\n秦昭王三十五年（前 272 年）置南阳郡，郡治设于宛县（今南阳城区一带），为南阳简称「宛」之由来。1994 年 7 月，国务院批准撤销南阳地区、设立地级南阳市，撤销县级南阳市和南阳县，分设宛城区、卧龙区。区境为南阳府衙、医圣祠（张仲景墓及祠）等古迹所在，是南阳历史文化名城的核心城区之一。",
   "timeline": [
     {
       "period": "汉代",
       "event": "为古宛城所在，今有汉代宛城遗址留存。",
       "source": "https://zh.wikipedia.org/wiki/宛城区"
+    },
+    {
+      "period": "秦昭王三十五年（前 272 年）",
+      "event": "置南阳郡，郡治宛县，为南阳简称「宛」之由来。",
+      "source": "https://zh.wikipedia.org/wiki/南阳市"
+    },
+    {
+      "period": "1994 年 7 月",
+      "event": "国务院批准撤销南阳地区、设立地级南阳市，原县级南阳市、南阳县分设宛城区、卧龙区。",
+      "source": "https://zh.wikipedia.org/wiki/南阳市"
     }
   ],
   "layout": "",
@@ -40,9 +51,37 @@
       "where": "宛城区",
       "desc": "汉代宛城遗址。",
       "source": "https://zh.wikipedia.org/wiki/宛城区"
+    },
+    {
+      "name": "医圣祠（张仲景墓及祠）",
+      "level": "全国重点文物保护单位（第三批，1988 年）",
+      "where": "宛城区医圣祠路",
+      "desc": "纪念东汉医圣张仲景的祠堂园林，现为全国重点文物保护单位、国家 4A 级景区。",
+      "source": "https://zh.wikipedia.org/wiki/医圣祠"
+    },
+    {
+      "name": "南阳府衙",
+      "level": "全国重点文物保护单位（第五批，2001 年）",
+      "where": "宛城区民主街 100 号",
+      "desc": "始建于元代，2001 年 6 月被国务院列为全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/南阳府衙"
+    },
+    {
+      "name": "瓦房庄冶铁遗址",
+      "level": "全国重点文物保护单位（第六批，2006 年）",
+      "where": "宛城区",
+      "desc": "汉代冶铁遗址。",
+      "source": "https://zh.wikipedia.org/wiki/瓦房庄冶铁遗址"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "张仲景",
+      "era": "东汉",
+      "note": "医圣，著《伤寒杂病论》；境内医圣祠（张仲景墓及祠）为纪念其而建。",
+      "source": "https://zh.wikipedia.org/wiki/医圣祠"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -70,6 +109,34 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "南阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "医圣祠 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/医圣祠",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "南阳府衙 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南阳府衙",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "瓦房庄冶铁遗址 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦房庄冶铁遗址",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

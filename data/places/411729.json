@@ -24,7 +24,15 @@
   "timeline": [],
   "layout": "新蔡县位于河南东南部，洪河、汝河在境内汇合，与安徽省接壤。106 国道过境。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "葛陵故城",
+      "level": "全国重点文物保护单位",
+      "where": "新蔡县",
+      "desc": "战国时期城址，第七批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -53,6 +61,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

@@ -115,7 +115,13 @@
       "source": "https://zh.wikipedia.org/wiki/西峡县"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "西坪民歌",
+      "level": "国家级",
+      "note": "传统音乐，第二批国家级非物质文化遗产代表性项目名录，编号 Ⅱ—80，申报地区河南省西峡县。"
+    }
+  ],
   "foods": [
     {
       "name": "西峡香菇",
@@ -163,6 +169,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/国家级非物质文化遗产代表性项目名录",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

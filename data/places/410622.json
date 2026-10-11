@@ -16,7 +16,12 @@
     "政府驻地": "朝歌街道",
     "所属": "河南省鹤壁市"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候",
+    "年平均气温": "约 14.2℃",
+    "年降水量": "约 600 毫米",
+    "无霜期": "约 220 天"
+  },
   "admin": "淇县下辖 4 个街道办事处、4 个镇、1 个乡：朝歌、桥盟、卫都、灵山街道；高村、北阳、西岗、庙口镇；黄洞乡。",
   "history": "淇县为商朝后期都城朝歌所在地，武乙、太丁（文丁）、帝乙、帝辛四代商王在此建都。周灭商后，周成王平三监之乱，朝歌分为邺、卫（含朝歌城）、鄘（浚）；封康叔于卫，卫国都此 403 年。淇之名见于《诗经》。秦时朝歌邑属三川郡；汉代置朝歌县；元代置淇州；明代改为淇县，受卫辉府管辖。中华人民共和国时期县政府驻朝歌镇；1954 年并入汤阴县，1962 年 8 月恢复淇县。",
   "timeline": [
@@ -28,6 +33,16 @@
     {
       "period": "周代",
       "event": "封康叔于卫，卫国都此 403 年。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    },
+    {
+      "period": "秦代",
+      "event": "朝歌邑属三川郡。",
+      "source": "https://zh.wikipedia.org/wiki/淇县"
+    },
+    {
+      "period": "汉代",
+      "event": "置朝歌县。",
       "source": "https://zh.wikipedia.org/wiki/淇县"
     },
     {
@@ -46,15 +61,43 @@
       "source": "https://zh.wikipedia.org/wiki/淇县"
     }
   ],
-  "layout": "淇县地处黄河以北。淇县因淇河得名，淇水源于河南林县临淇东部，经鹤壁流入淇县，再入卫河。107 国道过境。",
-  "customs": "",
+  "layout": "淇县地处黄河以北。淇县因淇河得名，淇水源于河南林县临淇东部，经鹤壁流入淇县，再入卫河。107 国道过境。县境西部为太行山东麓的云梦山，属低山丘陵，云梦山有「云梦仙境」之称，为鬼谷子隐居授徒传说之地。",
+  "customs": "淇县古称朝歌，民俗多与殷商、封神文化相关。春节期间有社火表演，形式包括舞狮、舞龙、高跷、旱船、秧歌、背阁、抬阁等，并常融入封神榜人物造型。云梦山、灵山寺等地有传统庙会。",
   "sights": [
     {
-      "name": "摘心台",
-      "level": "",
+      "name": "云梦山摩崖",
+      "level": "全国重点文物保护单位",
+      "where": "淇县西部云梦山",
+      "desc": "云梦山摩崖题记与石刻，第七批全国重点文物保护单位（2013年）。云梦山相传为战国纵横家鬼谷子隐居讲学之地，有「中华第一古军校」之称。",
+      "source": "https://zh.wikipedia.org/wiki/鹤壁市"
+    },
+    {
+      "name": "卫国故城",
+      "level": "全国重点文物保护单位",
       "where": "淇县",
-      "desc": "原称摘星台，相传比干于此被挖心，有「比干摘心处」石碑；相传也是帝辛（纣王）自焚的鹿台遗址。",
-      "source": "https://zh.wikipedia.org/wiki/淇县"
+      "desc": "西周至春秋战国时期卫国都城遗址，第六批全国重点文物保护单位（2006年），时代为周。",
+      "source": "https://zh.wikipedia.org/wiki/卫国故城"
+    },
+    {
+      "name": "摘心台（摘星台）",
+      "level": "省级文物保护单位",
+      "where": "淇县县城摘星台公园",
+      "desc": "原称摘星台，相传比干于此被挖心，有「比干摘心处」石碑；相传也是帝辛（纣王）自焚的鹿台遗址。现为「摘心台石刻及遗址」，属省级文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/摘星台"
+    },
+    {
+      "name": "前嘴石窟",
+      "level": "省级文物保护单位",
+      "where": "淇县前嘴村",
+      "desc": "开凿于东魏时期，为河南省较早的石窟之一。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "纣王墓",
+      "level": "省级文物保护单位",
+      "where": "淇县",
+      "desc": "又称帝辛陵，相传为商末纣王（帝辛）之墓。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
     }
   ],
   "people": [
@@ -69,10 +112,31 @@
       "era": "商代",
       "note": "商朝末代君王，相传自焚于鹿台遗址。",
       "source": "https://zh.wikipedia.org/wiki/淇县"
+    },
+    {
+      "name": "鬼谷子（王禅）",
+      "era": "战国",
+      "note": "纵横家，相传隐居云梦山授徒，一说为卫国（今淇县）人；明代《淇县志》记「云梦山是鬼谷先生仙栖之处」。",
+      "source": "https://zh.wikipedia.org/wiki/鬼谷子"
+    },
+    {
+      "name": "孙膑",
+      "era": "战国",
+      "note": "战国军事家，相传与庞涓同师事鬼谷子于云梦山，著有《孙膑兵法》。",
+      "source": "https://zh.wikipedia.org/wiki/孙膑"
     }
   ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "淇河鲫鱼",
+      "note": "产于淇河的鲫鱼，体形丰满、肉质细嫩，为当地名菜，《诗经》中即提及淇水之鱼。"
+    },
+    {
+      "name": "缠丝鸭蛋（缠丝蛋）",
+      "note": "淇河沿岸鸭蛋腌制而成，蛋黄切开可见环形丝状纹理，故名，旧为贡品。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -91,6 +155,69 @@
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"
+    },
+    {
+      "title": "鹤壁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鹤壁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "云梦山 (河南) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云梦山_(河南)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "鬼谷子 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鬼谷子",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "孙膑 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/孙膑",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "卫国故城 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卫国故城",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "摘星台 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/摘星台",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "淇河 (卫河支流) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/淇河_(卫河支流)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "淇县人民政府网",
+      "url": "https://www.qixian.gov.cn/",
+      "publisher": "淇县人民政府",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     },
     {
       "title": "淇县行政区划边界（DataV.GeoAtlas）",

@@ -18,11 +18,35 @@
   },
   "climate": {},
   "admin": "新华区现辖 10 个街道办事处：曙光街街道、光明路街道、中兴路街道、矿工路街道、西市场街道、新新街街道、青石山街道、湛河北路街道、湖滨路街道、西高皇街道；2 个镇：焦店镇、滍阳镇。另设香山管委会、滨湖管委会、应滨管委会。",
-  "history": "",
-  "timeline": [],
+  "history": "新华区境域古属应国。应国为殷商旧国，周武王灭商后迁应国军民于今平顶山滍阳镇一带，另封其子为应侯；春秋中期应国亡于楚。区内薛庄镇有应国墓地，为西周至春秋时期应国贵族墓地，出土大量带铭文青铜器。1957 年平顶山设市后城区逐步形成，新华区为平顶山市中心城区之一。",
+  "timeline": [
+    {
+      "period": "西周初",
+      "event": "周武王封其子于应地，应国都于今平顶山滍阳镇一带。",
+      "source": "https://zh.wikipedia.org/wiki/应国"
+    },
+    {
+      "period": "春秋中期",
+      "event": "应国亡于楚。",
+      "source": "https://zh.wikipedia.org/wiki/应国"
+    },
+    {
+      "period": "2006年5月25日",
+      "event": "应国墓地由国务院公布为第六批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/应国墓地"
+    }
+  ],
   "layout": "",
   "customs": "新华区于2020年1月获评「中国曲艺之乡」。",
-  "sights": [],
+  "sights": [
+    {
+      "name": "应国墓地",
+      "level": "全国重点文物保护单位",
+      "where": "新华区薛庄镇北村西黄土岭",
+      "desc": "西周至春秋时期应国贵族墓地，已发掘古墓葬 320 余座，出土敔簋、应侯鼎、鸭形盉等大批带铭文青铜器；2006 年列入第六批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/应国墓地"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -32,6 +56,20 @@
     {
       "title": "新华区 (平顶山市) — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/新华区_(平顶山市)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "应国墓地 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/应国墓地",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "应国 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/应国",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

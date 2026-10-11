@@ -48,10 +48,10 @@
   "sights": [
     {
       "name": "内乡县衙",
-      "level": "",
+      "level": "全国重点文物保护单位（第四批，1996 年）",
       "where": "内乡县",
       "desc": "中国目前保存最完整的封建时代县级官署衙门。",
-      "source": "https://zh.wikipedia.org/wiki/内乡县"
+      "source": "https://zh.wikipedia.org/wiki/内乡县衙"
     },
     {
       "name": "内乡文庙",
@@ -69,10 +69,10 @@
     },
     {
       "name": "邓窑遗址",
-      "level": "",
+      "level": "全国重点文物保护单位（第七批，2013 年）",
       "where": "内乡县",
       "desc": "宋代北方「汝窑」系瓷窑。",
-      "source": "https://zh.wikipedia.org/wiki/内乡县"
+      "source": "https://zh.wikipedia.org/wiki/邓窑遗址"
     },
     {
       "name": "茶庵遗址",
@@ -115,7 +115,13 @@
       "source": "https://zh.wikipedia.org/wiki/内乡县"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "宛梆",
+      "level": "国家级",
+      "note": "传统戏剧，第一批国家级非物质文化遗产代表性项目名录，编号 Ⅳ—24，申报地区河南省内乡县。"
+    }
+  ],
   "foods": [
     {
       "name": "内乡朝天椒",
@@ -155,6 +161,27 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "内乡县衙 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/内乡县衙",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "邓窑遗址 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/邓窑遗址",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/国家级非物质文化遗产代表性项目名录",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

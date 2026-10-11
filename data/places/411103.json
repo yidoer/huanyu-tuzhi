@@ -16,7 +16,12 @@
     "政府驻地": "海河路 269 号",
     "所属": "河南省漯河市"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候",
+    "年平均气温": "约 14.7℃",
+    "年降水量": "约 786 毫米",
+    "无霜期": "约 220 天"
+  },
   "admin": "郾城区下辖 3 个街道、7 个镇：沙北街道、龙塔街道、淞江街道、孟庙镇、商桥镇、裴城镇、新店镇、龙城镇、李集镇、黑龙潭镇。",
   "history": "郾城是龙山文化的发祥地之一、东汉文字学家许慎的故里；南宋绍兴十年（1140 年），岳飞在此大败金军，史称「郾城大捷」，郾城为其古战场。",
   "timeline": [
@@ -26,25 +31,70 @@
       "source": "https://zh.wikipedia.org/wiki/郾城区"
     }
   ],
-  "layout": "",
-  "customs": "",
-  "sights": [],
+  "layout": "郾城区地处黄淮平原，位于漯河市区西北部，地势西高东低，以平原为主，有少量黄土岗。沙河、澧河贯穿境内，属淮河流域沙颍河水系。京广铁路、漯宝铁路、107 国道、京港澳高速过境。",
+  "customs": "郾城区通行漯河话，属中原官话。漯河为食品名城，地方饮食以面食为主，著名小吃有北舞渡胡辣汤、繁城五香牛肉等；每年 5 月举办中国（漯河）食品博览会。",
+  "sights": [
+    {
+      "name": "郾城大捷古战场",
+      "level": "",
+      "where": "郾城区",
+      "desc": "南宋绍兴十年（1140 年）岳飞大败金军之处，史称「郾城大捷」。",
+      "source": "https://zh.wikipedia.org/wiki/郾城区"
+    },
+    {
+      "name": "许慎故里",
+      "level": "",
+      "where": "郾城区",
+      "desc": "东汉文字学家、《说文解字》作者许慎的故里（许慎墓及许慎文化园在今召陵区姬石乡许庄村）。",
+      "source": "https://zh.wikipedia.org/wiki/郾城区"
+    }
+  ],
   "people": [
     {
       "name": "许慎",
       "era": "东汉",
       "note": "文字学家，著《说文解字》，被尊为「字圣」，郾城为其故里。",
-      "source": "https://zh.wikipedia.org/wiki/郾城区"
+      "source": "https://zh.wikipedia.org/wiki/许慎"
     }
   ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "北舞渡胡辣汤",
+      "note": "漯河名小吃，以骨汤、牛羊肉、面筋、花生等熬制，辛香浓稠。"
+    },
+    {
+      "name": "繁城五香牛肉",
+      "note": "漯河地方名吃。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
     {
       "title": "郾城区 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/郾城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "漯河市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/漯河市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "郾城之战 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/郾城之战",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "许慎 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/许慎",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

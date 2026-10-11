@@ -24,24 +24,42 @@
     "无霜期": "229 天"
   },
   "admin": "卧龙区下辖 11 个街道办事处、9 个镇（维基百科正文口径）：七一街道、卧龙岗街道、武侯街道、梅溪街道、车站街道、光武街道、靳岗街道、张衡街道、百里奚街道、七里园街道、王村街道；石桥镇、潦河镇、安皋镇、蒲山镇、陆营镇、青华镇、英庄镇、潦河坡镇、谢庄镇。另有龙王沟风景区（类似乡级单位）。",
-  "history": "",
-  "timeline": [],
+  "history": "卧龙区因境内卧龙岗而得名，是南阳市行政中心所在地。1994 年 7 月，国务院批准撤销南阳地区、设立地级南阳市，撤销县级南阳市和南阳县，分设宛城区、卧龙区。\n\n区境卧龙岗为三国蜀汉丞相诸葛亮躬耕之地，魏晋时已有祭祀，唐代成为人文景观；元大德二年（1298 年）修葺，延祐四年（1317 年）获「武侯祠」之名，1996 年列为第四批全国重点文物保护单位。石桥镇有东汉科学家张衡之墓，1988 年列为第三批全国重点文物保护单位；石桥镇另有隋代始建的鄂城寺。",
+  "timeline": [
+    {
+      "period": "元延祐四年（1317 年）",
+      "event": "卧龙岗诸葛庵获「武侯祠」之名。",
+      "source": "https://zh.wikipedia.org/wiki/南阳武侯祠"
+    },
+    {
+      "period": "1994 年 7 月",
+      "event": "国务院批准撤销南阳地区、设立地级南阳市，原县级南阳市、南阳县分设宛城区、卧龙区。",
+      "source": "https://zh.wikipedia.org/wiki/南阳市"
+    }
+  ],
   "layout": "卧龙区地势北高南低，南北长、东西窄，由西北向东南以浅山丘陵、垄岗和平原三种地表形态缓慢倾斜，属长江流域汉水水系。",
   "customs": "",
   "sights": [
     {
       "name": "卧龙岗·南阳武侯祠",
-      "level": "",
+      "level": "全国重点文物保护单位（第四批，1996 年）",
       "where": "卧龙区",
       "desc": "纪念三国蜀汉丞相诸葛亮的祠庙。",
-      "source": "https://zh.wikipedia.org/wiki/卧龙区"
+      "source": "https://zh.wikipedia.org/wiki/南阳武侯祠"
     },
     {
       "name": "张衡墓",
-      "level": "",
+      "level": "全国重点文物保护单位（第三批，1988 年）",
       "where": "卧龙区",
       "desc": "纪念汉代科学家张衡。",
-      "source": "https://zh.wikipedia.org/wiki/卧龙区"
+      "source": "https://zh.wikipedia.org/wiki/张衡墓"
+    },
+    {
+      "name": "鄂城寺",
+      "level": "全国重点文物保护单位（第六批，2006 年）",
+      "where": "卧龙区石桥镇",
+      "desc": "始建于隋大业十三年（617 年）的古寺。",
+      "source": "https://zh.wikipedia.org/wiki/鄂城寺"
     }
   ],
   "people": [
@@ -58,7 +76,13 @@
       "source": "https://zh.wikipedia.org/wiki/卧龙区"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "南阳烙画",
+      "level": "国家级",
+      "note": "传统美术，第五批国家级非物质文化遗产代表性项目名录，编号 Ⅶ—125，申报地区河南省南阳市卧龙区。"
+    }
+  ],
   "foods": [],
   "districts": [],
   "images": [
@@ -85,6 +109,41 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "南阳武侯祠 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南阳武侯祠",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "张衡墓 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/张衡墓",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "鄂城寺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鄂城寺",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "南阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/国家级非物质文化遗产代表性项目名录",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

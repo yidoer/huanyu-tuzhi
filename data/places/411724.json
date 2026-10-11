@@ -38,9 +38,31 @@
       "source": "https://zh.wikipedia.org/wiki/正阳县"
     }
   ],
-  "layout": "正阳县地处淮河上游北岸。",
+  "layout": "正阳县地处淮河上游北岸、淮北平原，地势平坦；淮河沿县境南部东流，慎水等河汇入，230 国道过境。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "正阳石阙",
+      "level": "全国重点文物保护单位",
+      "where": "正阳县",
+      "desc": "汉代石阙，第七批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表"
+    },
+    {
+      "name": "闰楼遗址",
+      "level": "全国重点文物保护单位",
+      "where": "正阳县",
+      "desc": "商周时期遗址，第八批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表"
+    },
+    {
+      "name": "江国故城",
+      "level": "河南省文物保护单位",
+      "where": "正阳县东南大林镇涂店一带（淮水北岸）",
+      "desc": "周代江国都城遗址，城址呈长方形，出土商、周陶片。",
+      "source": "https://zh.wikipedia.org/wiki/江国"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [
@@ -69,6 +91,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "江国 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江国",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

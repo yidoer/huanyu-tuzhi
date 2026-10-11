@@ -45,13 +45,28 @@
   ],
   "layout": "平舆县地处淮北平原，地势平坦。粮食作物以小麦和玉米为主，经济作物以白芝麻为主。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "沈国故城",
+      "level": "全国重点文物保护单位",
+      "where": "平舆县",
+      "desc": "西周、春秋时期沈国都城遗址，第七批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表"
+    },
+    {
+      "name": "秀公戒师和尚塔",
+      "level": "全国重点文物保护单位",
+      "where": "平舆县",
+      "desc": "第七批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表"
+    }
+  ],
   "people": [
     {
       "name": "陈蕃",
       "era": "东汉",
-      "note": "平舆人。",
-      "source": "https://zh.wikipedia.org/wiki/平舆县"
+      "note": "东汉名臣，汝南平舆人，官至太尉、太傅，与窦武谋诛宦官被害；少时有名句「大丈夫处世，当扫除天下，安事一室乎」。",
+      "source": "https://zh.wikipedia.org/wiki/陈蕃"
     },
     {
       "name": "奚仲",
@@ -83,6 +98,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

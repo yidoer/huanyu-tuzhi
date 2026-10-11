@@ -55,31 +55,38 @@
   "customs": "灵宝小吃有贵妃杏、阌莲、厥山葱、灵宝线椒、甑糕、脂油烧饼、灵宝羊肉汤、羊肉糊卜、烧饼夹肉、石子馍、米线、麻辣粉等。",
   "sights": [
     {
-      "name": "函谷关",
-      "level": "",
+      "name": "灵宝函谷关（含太初宫、函谷夹铺、崤函古道）",
+      "level": "河南省文物保护单位（第三批，编号 3-172）",
       "where": "灵宝市",
-      "desc": "相传为老子著《道德经》处，有太初宫等景点 20 余处。",
-      "source": "https://zh.wikipedia.org/wiki/灵宝市"
+      "desc": "相传为老子著《道德经》处。关最早在春秋战国时代由秦国所建，前 330 年秦为守关中而修建临晋关、函谷关和武关；战国时秦曾在此抵御六国联军。西汉在函谷关边设县，称弘农。太初宫相传为老子著经之处，2009 年灵宝市在太初宫举办千人诵读《道德经》活动。函谷关为道家、道教圣地，另有「紫气东来」「鸡鸣狗盗」等传说。",
+      "source": "https://zh.wikipedia.org/wiki/灵宝市各级文物保护单位列表"
     },
     {
-      "name": "西坡遗址与北阳平遗址群",
+      "name": "北阳平遗址",
       "level": "全国重点文物保护单位",
+      "where": "灵宝市阳平镇北阳平村",
+      "desc": "第五批全国重点文物保护单位（编号 5-67，新石器时代），主要遗存为仰韶文化中期庙底沟类型文化堆积。",
+      "source": "https://zh.wikipedia.org/wiki/北阳平遗址"
+    },
+    {
+      "name": "铸鼎原遗址群",
+      "level": "河南省文物保护单位（第三批，编号 3-138）",
       "where": "灵宝市",
-      "desc": "2005 年列入「中华文明探源工程」六大首选遗址。",
-      "source": "https://zh.wikipedia.org/wiki/灵宝市"
+      "desc": "新石器时代遗址群，含西坡遗址等。",
+      "source": "https://zh.wikipedia.org/wiki/灵宝市各级文物保护单位列表"
+    },
+    {
+      "name": "灵宝黄帝陵",
+      "level": "河南省文物保护单位（第三批，编号 3-182）",
+      "where": "灵宝市阳平镇荆山",
+      "desc": "相传为黄帝铸鼎、驭龙升天处，传为衣冠冢。",
+      "source": "https://zh.wikipedia.org/wiki/灵宝市各级文物保护单位列表"
     },
     {
       "name": "亚武山",
       "level": "国家森林公园、省级风景名胜区",
       "where": "灵宝市",
-      "desc": "境内山岳景观。",
-      "source": "https://zh.wikipedia.org/wiki/灵宝市"
-    },
-    {
-      "name": "黄帝陵",
-      "level": "",
-      "where": "灵宝市",
-      "desc": "相传为黄帝铸鼎、驭龙升天处。",
+      "desc": "境内山岳景观，亦为道教圣地。",
       "source": "https://zh.wikipedia.org/wiki/灵宝市"
     },
     {
@@ -90,8 +97,28 @@
       "source": "https://zh.wikipedia.org/wiki/灵宝市"
     }
   ],
-  "people": [],
-  "heritage": [],
+  "people": [
+    {
+      "name": "老子（李耳）",
+      "era": "春秋",
+      "note": "相传骑青牛过函谷关时，关令尹喜恳请其著书，遂在此写下《道德经》五千言，函谷关因此成为道教文化圣地。",
+      "source": "https://zh.wikipedia.org/wiki/函谷关"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "老子传说",
+      "level": "国家级",
+      "note": "国家级非物质文化遗产，类别民间文学，地域灵宝市。",
+      "source": "https://zh.wikipedia.org/wiki/三门峡市各级非物质文化遗产列表"
+    },
+    {
+      "name": "灵宝剪纸",
+      "level": "国家级",
+      "note": "国家级非物质文化遗产，类别传统美术，地域灵宝市。",
+      "source": "https://zh.wikipedia.org/wiki/三门峡市各级非物质文化遗产列表"
+    }
+  ],
   "foods": [
     {
       "name": "灵宝苹果",
@@ -121,6 +148,34 @@
     {
       "title": "灵宝市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/灵宝市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "灵宝市各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/灵宝市各级文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "北阳平遗址 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北阳平遗址",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "函谷关 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/函谷关",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "三门峡市各级非物质文化遗产列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/三门峡市各级非物质文化遗产列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

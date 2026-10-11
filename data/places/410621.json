@@ -41,38 +41,71 @@
       "period": "1994年",
       "event": "被定为国家历史文化名城。",
       "source": "https://zh.wikipedia.org/wiki/浚县"
+    },
+    {
+      "period": "2014年",
+      "event": "中国大运河列入《世界遗产名录》，黎阳仓遗址及卫河（永济渠）浚县段为其组成部分。",
+      "source": "https://zh.wikipedia.org/wiki/大运河"
     }
   ],
   "layout": "浚县地处河南北部、黄河旧道北侧，平原占主导，中部略高、两侧较平缓；有卫河、淇河、共产主义渠等地表水。县城两侧有大伾山、浮丘山，形成两山夹城、「十里城池半入山」之势。古城曾因卫河、淇河及古黄河溃决被淹四次，后重建。",
-  "customs": "每年正月初九、正月十六有社火表演。",
+  "customs": "每年正月初九、正月十六有社火表演。浚县正月古庙会自农历正月初一延续至二月初二，以大伾山、浮丘山为中心，汇集社火、祭祀、民间工艺与商贸，为国家级非物质文化遗产。",
   "sights": [
     {
       "name": "大伾山大石佛",
-      "level": "",
-      "where": "浚县大伾山",
-      "desc": "十六国时建，高 22 米余，专家称「北方最大，全国最早」。",
-      "source": "https://zh.wikipedia.org/wiki/浚县"
+      "level": "全国重点文物保护单位",
+      "where": "浚县大伾山（天宁寺内）",
+      "desc": "十六国时建，高 22 米余，专家称「北方最大，全国最早」。属「大伾山摩崖大佛及石刻」国保单位组成部分。",
+      "source": "https://zh.wikipedia.org/wiki/大伾山摩崖大佛及石刻"
     },
     {
       "name": "碧霞宫",
       "level": "全国重点文物保护单位",
       "where": "浚县浮丘山",
-      "desc": "俗称「老奶大殿」。",
-      "source": "https://zh.wikipedia.org/wiki/浚县"
+      "desc": "俗称「老奶大殿」，明至清建筑，第七批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/碧霞宫_(浚县)"
     },
     {
       "name": "千佛寺石窟",
       "level": "全国重点文物保护单位",
       "where": "浚县浮丘山",
-      "desc": "浮丘山石窟造像。",
-      "source": "https://zh.wikipedia.org/wiki/浚县"
+      "desc": "浮丘山石窟造像，属「大伾山摩崖大佛及石刻」国保单位组成部分。",
+      "source": "https://zh.wikipedia.org/wiki/大伾山摩崖大佛及石刻"
     },
     {
       "name": "文治阁",
-      "level": "",
+      "level": "全国重点文物保护单位",
+      "where": "浚县古城中心",
+      "desc": "又名中心阁，明代始建、清代重修，与古城墙合并为「浚县古城墙及文治阁」国保单位。",
+      "source": "https://zh.wikipedia.org/wiki/浚县古城墙"
+    },
+    {
+      "name": "浚县古城墙",
+      "level": "全国重点文物保护单位",
+      "where": "浚县古城",
+      "desc": "始建于明洪武三年（1370年），与文治阁合并公布为第七批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/浚县古城墙"
+    },
+    {
+      "name": "黎阳仓遗址",
+      "level": "全国重点文物保护单位",
+      "where": "浚县大伾山北麓",
+      "desc": "隋唐时期国家粮仓遗址，与含嘉仓、回洛仓等齐名；第七批全国重点文物保护单位，并列入中国大运河世界遗产。",
+      "source": "https://zh.wikipedia.org/wiki/大运河"
+    },
+    {
+      "name": "大运河（卫河/永济渠浚县段）",
+      "level": "世界文化遗产",
       "where": "浚县",
-      "desc": "浚县古城重要文物。",
-      "source": "https://zh.wikipedia.org/wiki/浚县"
+      "desc": "隋唐大运河永济渠（今卫河）河段，2014 年作为中国大运河组成部分列入《世界遗产名录》。",
+      "source": "https://zh.wikipedia.org/wiki/大运河"
+    },
+    {
+      "name": "天宁寺",
+      "level": "省级文物保护单位",
+      "where": "浚县大伾山",
+      "desc": "浚县古寺，含大石佛及康显侯碑、准敕不停废记、大伾山铭等碑铭。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
     },
     {
       "name": "子贡祠",
@@ -80,18 +113,49 @@
       "where": "浚县",
       "desc": "纪念孔子弟子子贡的祠庙。",
       "source": "https://zh.wikipedia.org/wiki/浚县"
-    },
-    {
-      "name": "天宁寺",
-      "level": "",
-      "where": "浚县",
-      "desc": "浚县古寺。",
-      "source": "https://zh.wikipedia.org/wiki/浚县"
     }
   ],
-  "people": [],
-  "heritage": [],
-  "foods": [],
+  "people": [
+    {
+      "name": "端木赐（子贡）",
+      "era": "春秋",
+      "note": "孔子弟子，孔门十哲之一，以言语著称、善于经商，被后世视为儒商鼻祖；相传为卫国（今浚县一带）人，浚县旧有子贡祠。",
+      "source": "https://zh.wikipedia.org/wiki/端木赐"
+    },
+    {
+      "name": "王越",
+      "era": "明代",
+      "note": "字世昌，直隶大名府濬县（今浚县）人；景泰二年进士，官至兵部尚书，封威宁伯，谥襄敏，为明代中期名将。",
+      "source": "https://zh.wikipedia.org/wiki/王越_(明朝)"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "泥塑（浚县泥咕咕）",
+      "level": "国家级",
+      "note": "传统美术，第一批国家级非物质文化遗产名录（2006年），编号 Ⅶ-47。"
+    },
+    {
+      "name": "民间社火（浚县民间社火）",
+      "level": "国家级",
+      "note": "民俗，第二批国家级非物质文化遗产名录（2008年），编号 Ⅹ-54。"
+    },
+    {
+      "name": "庙会（浚县正月古庙会）",
+      "level": "国家级",
+      "note": "民俗，第四批国家级非物质文化遗产名录（2014年），编号 Ⅹ-84。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "石子馍（子馍）",
+      "note": "以烧热鹅卵石烙制的传统面食，浚县特色小吃。"
+    },
+    {
+      "name": "王桥豆腐皮",
+      "note": "浚县王桥一带的传统手工豆制品。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -118,6 +182,76 @@
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"
+    },
+    {
+      "title": "大伾山摩崖大佛及石刻 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大伾山摩崖大佛及石刻",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "浚县古城墙 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浚县古城墙",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "碧霞宫 (浚县) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/碧霞宫_(浚县)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "大运河 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大运河",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "端木赐 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/端木赐",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "王越 (明朝) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/王越_(明朝)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "国务院关于公布第一批国家级非物质文化遗产名录的通知",
+      "url": "https://www.gov.cn/zwgk/2006-06/02/content_297946.htm",
+      "publisher": "中国政府网",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "国务院关于公布第二批国家级非物质文化遗产名录的通知",
+      "url": "https://www.gov.cn/zwgk/2008-06/14/content_1016331.htm",
+      "publisher": "中国政府网",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "中国非物质文化遗产网 · 项目查询（浚县）",
+      "url": "https://www.ihchina.cn/Article/Index/getProject.html?keywords=%E6%B5%9A%E5%8E%BF",
+      "publisher": "中国非物质文化遗产网",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     },
     {
       "title": "浚县行政区划边界（DataV.GeoAtlas）",

@@ -41,8 +41,8 @@
     },
     {
       "period": "960年",
-      "event": "赵匡胤在封丘陈桥驿发动陈桥兵变，黄袍加身，建立北宋。",
-      "source": "https://zh.wikipedia.org/wiki/封丘县"
+      "event": "赵匡胤在封丘陈桥驿发动陈桥兵变，黄袍加身，建立北宋。（后周显德七年正月初三夜驻陈桥驿，初四恭帝禅位）",
+      "source": "https://zh.wikipedia.org/wiki/陳橋兵變"
     },
     {
       "period": "清乾隆四十一年（1776年）",
@@ -59,11 +59,32 @@
   "customs": "封丘地处黄河故道，农业主要种植小麦、水稻、玉米，是全国 100 个商品粮生产基地之一；工业门类包括建材、化工、食品加工、酿酒、机械制造，封丘也是中国重要的皮毛集散地之一。",
   "sights": [
     {
-      "name": "陈桥驿",
-      "level": "",
-      "where": "封丘县陈桥镇",
-      "desc": "960年赵匡胤发动陈桥兵变、黄袍加身之处。",
-      "source": "https://zh.wikipedia.org/wiki/封丘县"
+      "name": "陈桥驿（东岳庙）",
+      "level": "河南省文物保护单位",
+      "where": "封丘县城东南约 13 公里陈桥镇陈桥村",
+      "desc": "后周显德七年（960年）正月初三，赵匡胤率军北御契丹，夜驻陈桥驿，将士黄袍加身拥立为天子，次日回师汴梁，恭帝禅位，宋朝建立。驿址唐代名上元驿，后晋改都亭驿，后汉改陈桥驿，宋改班荆馆，崇宁四年（1105）改显烈观，明天顺三年（1459）建为东岳庙，清顺治、乾隆、咸丰、光绪年间均有修缮；围墙内面积 15184 平方米，保护范围 22192 平方米。1986年11月21日列为第二批河南省文物保护单位（2-104）。",
+      "source": "https://zh.wikipedia.org/wiki/陈桥驿"
+    },
+    {
+      "name": "黄池会盟故城",
+      "level": "河南省文物保护单位",
+      "where": "封丘县",
+      "desc": "古城址，第二批河南省文物保护单位（2-228）。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "青堆村遗址",
+      "level": "河南省文物保护单位",
+      "where": "封丘县",
+      "desc": "古遗址，第一批河南省文物保护单位（1-156）。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "封丘城隍庙",
+      "level": "河南省文物保护单位",
+      "where": "封丘县",
+      "desc": "古建筑，第五批河南省文物保护单位（5-91）。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
     }
   ],
   "people": [
@@ -97,6 +118,27 @@
     {
       "title": "封丘县 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/封丘县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "陈桥驿 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陈桥驿",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "陈桥兵变 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陳橋兵變",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

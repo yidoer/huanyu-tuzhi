@@ -71,10 +71,10 @@
     },
     {
       "name": "明福寺塔",
-      "level": "",
-      "where": "滑县",
-      "desc": "滑县著名古塔。",
-      "source": "https://zh.wikipedia.org/wiki/滑县"
+      "level": "全国重点文物保护单位",
+      "where": "滑县城关镇",
+      "desc": "宋代七级楼阁式砖塔，平面呈八边形，高 43 米，2001 年公布为第五批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/明福寺塔"
     },
     {
       "name": "欧阳书院",
@@ -91,7 +91,20 @@
       "source": "https://zh.wikipedia.org/wiki/滑县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "翟让",
+      "era": "隋代",
+      "note": "隋末瓦岗军领袖，东郡韦城县（今滑县）人，611 年在瓦岗起兵反隋。",
+      "source": "https://zh.wikipedia.org/wiki/翟让"
+    },
+    {
+      "name": "李密",
+      "era": "隋末唐初",
+      "note": "隋末瓦岗军首领，617 年称魏公，主要活动于瓦岗（今滑县南）一带。",
+      "source": "https://zh.wikipedia.org/wiki/瓦岗军"
+    }
+  ],
   "heritage": [
     {
       "name": "滑县木版年画",
@@ -138,6 +151,27 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "明福寺塔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/明福寺塔",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "翟让 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/翟让",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "瓦岗军 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦岗军",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

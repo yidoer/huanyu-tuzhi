@@ -52,8 +52,8 @@
       "source": "https://zh.wikipedia.org/wiki/睢阳区"
     }
   ],
-  "layout": "",
-  "customs": "",
+  "layout": "睢阳区地处豫东黄淮平原，为商丘市主城区。商丘古城由内城、城河、外郭构成，平面「外圆内方」，内城近长方形，城墙周长约 4355 米，设宾阳、垤泽、拱阳、拱辰四门，街巷呈棋盘式，与清代格局相近。古城一带叠压有宋国故城、汉唐睢阳城、宋代应天府城、元代归德旧城，形成「城摞城」奇观。",
+  "customs": "睢阳区为商丘古城所在，民间崇火习俗悠久，阏伯台（火神台）每年春节举行庙会，香客云集。商丘方言属中原官话商阜片。区内饮食以面食为主，郭村烧鸡、大有丰酱菜等为地方名产。",
   "sights": [
     {
       "name": "张巡暨许远之墓",
@@ -68,6 +68,34 @@
       "where": "睢阳区",
       "desc": "北宋著名书院，应天府（南京）学府，为宋代四大书院之一。",
       "source": "https://zh.wikipedia.org/wiki/睢阳区"
+    },
+    {
+      "name": "归德府城墙",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "睢阳区商丘古城",
+      "desc": "明代归德府城墙，周长约 4355 米，四门俱存。",
+      "source": "https://zh.wikipedia.org/wiki/商丘古城"
+    },
+    {
+      "name": "宋国故城（含三陵台、阏伯台）",
+      "level": "河南省文物保护单位（第三批）",
+      "where": "睢阳区",
+      "desc": "西周宋国故城遗址，含阏伯台（火神台）。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "燧皇陵（燧人氏陵）",
+      "level": "河南省文物保护单位（第五批）",
+      "where": "睢阳区商丘古城西南",
+      "desc": "相传为钻木取火的燧人氏之陵。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "归德府文庙",
+      "level": "河南省文物保护单位（第三批）",
+      "where": "睢阳区商丘古城内",
+      "desc": "归德府文庙。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
     }
   ],
   "people": [
@@ -126,6 +154,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "商丘古城 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/商丘古城",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

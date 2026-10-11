@@ -49,8 +49,51 @@
   ],
   "layout": "",
   "customs": "",
-  "sights": [],
-  "people": [],
+  "sights": [
+    {
+      "name": "吕潭学校旧址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "扶沟县吕潭乡",
+      "desc": "吉鸿昌于 1921 年创办的学校（今吉鸿昌学校）旧址，为近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/扶沟县各级文物保护单位列表"
+    },
+    {
+      "name": "吉鸿昌烈士故居",
+      "level": "河南省文物保护单位（第二批）",
+      "where": "扶沟县吕潭乡",
+      "desc": "抗日将领吉鸿昌故居。",
+      "source": "https://zh.wikipedia.org/wiki/扶沟县各级文物保护单位列表"
+    },
+    {
+      "name": "吉鸿昌烈士墓",
+      "level": "河南省文物保护单位（第一批）",
+      "where": "扶沟县",
+      "desc": "吉鸿昌烈士墓。",
+      "source": "https://zh.wikipedia.org/wiki/扶沟县各级文物保护单位列表"
+    },
+    {
+      "name": "大程书院",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "扶沟县",
+      "desc": "清代书院建筑，含文庙。",
+      "source": "https://zh.wikipedia.org/wiki/扶沟县各级文物保护单位列表"
+    },
+    {
+      "name": "扶沟城隍庙",
+      "level": "河南省文物保护单位（第七批）",
+      "where": "扶沟县城关镇昌盛路西段",
+      "desc": "清代城隍庙。",
+      "source": "https://zh.wikipedia.org/wiki/扶沟县各级文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "吉鸿昌",
+      "era": "近现代",
+      "note": "扶沟人，抗日名将，曾任察哈尔民众抗日同盟军第二军军长、北路前敌总指挥，1934 年在北平就义。",
+      "source": "https://zh.wikipedia.org/wiki/吉鸿昌"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -78,6 +121,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "扶沟县各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/扶沟县各级文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

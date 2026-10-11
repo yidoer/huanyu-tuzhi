@@ -66,7 +66,7 @@
     },
     {
       "name": "崇法寺塔",
-      "level": "",
+      "level": "全国重点文物保护单位（第六批，2006）",
       "where": "永城市",
       "desc": "永城古塔。",
       "source": "https://zh.wikipedia.org/wiki/永城市"
@@ -77,9 +77,37 @@
       "where": "永城市",
       "desc": "永城市综合博物馆。",
       "source": "https://zh.wikipedia.org/wiki/永城市"
+    },
+    {
+      "name": "汉梁王墓群",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "永城市芒山镇芒砀山",
+      "desc": "西汉梁国诸侯王陵墓群，含梁孝王刘武墓及王后墓等，凿山为室、规模宏大；芒砀山旅游区为国家 5A 级旅游景区。",
+      "source": "https://zh.wikipedia.org/wiki/汉梁王墓群"
+    },
+    {
+      "name": "淮海战役陈官庄战斗纪念地",
+      "level": "河南省文物保护单位（第七批）",
+      "where": "永城市陈官庄乡",
+      "desc": "1949 年初淮海战役第三阶段陈官庄战斗纪念地。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "芒砀山文庙",
+      "level": "河南省文物保护单位（第三批）",
+      "where": "永城市芒山镇",
+      "desc": "含三座塔、孔子避雨处。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "彭雪枫",
+      "era": "近现代",
+      "note": "新四军第四师师长，1944 年殉国；永城曾改名「雪枫县」以纪念。",
+      "source": "https://zh.wikipedia.org/wiki/永城市"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
@@ -120,6 +148,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "汉梁王墓群 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汉梁王墓群",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

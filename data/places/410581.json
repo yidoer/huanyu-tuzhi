@@ -52,10 +52,10 @@
   "sights": [
     {
       "name": "红旗渠",
-      "level": "",
+      "level": "全国重点文物保护单位；国家 5A 级旅游景区",
       "where": "林州市",
-      "desc": "有「人工天河」之称的著名水利工程。",
-      "source": "https://zh.wikipedia.org/wiki/林州市"
+      "desc": "1960—1969 年修建的引漳入林灌溉工程，主渠 70.6 公里，干支斗渠总长约 1500 公里，有「人工天河」之称；2006 年公布为第六批全国重点文物保护单位，与太行大峡谷同为国家 5A 级旅游景区（2016 年）。",
+      "source": "https://zh.wikipedia.org/wiki/红旗渠"
     },
     {
       "name": "太行山风光（石板岩镇）",
@@ -63,9 +63,30 @@
       "where": "林州市石板岩镇",
       "desc": "太行山东麓自然风光。",
       "source": "https://zh.wikipedia.org/wiki/林州市"
+    },
+    {
+      "name": "林虑山",
+      "level": "国家重点风景名胜区",
+      "where": "林州市西侧",
+      "desc": "属太行山脉，主峰海拔约 1675 米，含太行大峡谷、王相岩、桃花谷、天平山等景观。",
+      "source": "https://zh.wikipedia.org/wiki/林虑山"
+    },
+    {
+      "name": "太行大峡谷",
+      "level": "国家 5A 级旅游景区",
+      "where": "林州市石板岩镇一带",
+      "desc": "林州市太行山东麓峡谷景观，与红旗渠共同评定为国家 5A 级旅游景区（2016 年）。",
+      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "谷文昌",
+      "era": "近现代",
+      "note": "1915 年生于林县（今林州市）石板岩镇，曾任福建东山县委书记，以治沙造林著称，2009 年当选「100 位新中国成立以来感动中国人物」。",
+      "source": "https://zh.wikipedia.org/wiki/谷文昌"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -101,6 +122,34 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "红旗渠 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/红旗渠",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "国家5A级旅游景区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/国家5A级旅游景区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "林虑山 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/林虑山",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "谷文昌 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/谷文昌",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

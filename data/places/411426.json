@@ -51,8 +51,37 @@
   ],
   "layout": "",
   "customs": "",
-  "sights": [],
-  "people": [],
+  "sights": [
+    {
+      "name": "孔子还乡祠",
+      "level": "河南省文物保护单位（第五批）",
+      "where": "夏邑县刘店集乡王公楼村",
+      "desc": "相传孔子先祖为宋人、祖籍夏邑，后人在此建祠纪念孔子还乡祭祖。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "彭雪枫烈士殉国纪念地",
+      "level": "河南省文物保护单位（第二批）",
+      "where": "夏邑县",
+      "desc": "新四军第四师师长彭雪枫 1944 年殉国处纪念地。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "大圣寺石塔",
+      "level": "河南省文物保护单位（第五批）",
+      "where": "夏邑县",
+      "desc": "石塔。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "彭雪枫",
+      "era": "近现代",
+      "note": "新四军高级将领，1944 年在夏邑八里庄战斗中殉国。",
+      "source": "https://zh.wikipedia.org/wiki/彭雪枫"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -80,6 +109,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

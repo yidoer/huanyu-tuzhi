@@ -19,11 +19,61 @@
   },
   "climate": {},
   "admin": "项城市下辖 6 个街道（花园、水寨、东方、莲花、千佛阁、光武）和 15 个镇（南顿、孙店、李寨、贾岭、高寺、新桥、付集、官会、丁集、郑郭、秣陵、王明口、范集、三店、永丰），无乡。",
-  "history": "",
-  "timeline": [],
+  "history": "项城西周为项国（前 643 年亡于鲁国）；春秋属楚，有南顿邑；秦置项县；隋改项县为项城县，此后「项城」之名沿用；明、清属陈州府；民国属河南省；1993 年撤项城县设县级项城市，2000 年周口撤地设市后由周口市代管。项城为袁世凯故里，袁氏旧居（袁寨古民居）在今王明口镇袁寨村。",
+  "timeline": [
+    {
+      "period": "西周",
+      "event": "为项国，前 643 年亡于鲁国。",
+      "source": "https://zh.wikipedia.org/wiki/项国"
+    },
+    {
+      "period": "秦",
+      "event": "置项县。",
+      "source": "https://zh.wikipedia.org/wiki/项城市"
+    },
+    {
+      "period": "隋",
+      "event": "改项县为项城县。",
+      "source": "https://zh.wikipedia.org/wiki/项城市"
+    },
+    {
+      "period": "1993年",
+      "event": "撤项城县设县级项城市。",
+      "source": "https://zh.wikipedia.org/wiki/项城市"
+    }
+  ],
   "layout": "项城市位于河南东南部，属黄河冲积平原南部，处淮河支流沙颍河中游；南北 49.5 公里、东西 35.25 公里；西接上蔡、商水，东连沈丘，北隔河望淮阳，南邻平舆，东南毗邻安徽临泉。为河南 5 个重点扩权市之一。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "南顿故城",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "项城市南顿镇",
+      "desc": "夏、商、汉时期城址，与顿子国、南顿县相关。",
+      "source": "https://zh.wikipedia.org/wiki/项城市各级文物保护单位列表"
+    },
+    {
+      "name": "袁寨古民居（袁世凯故居）",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "项城市王明口镇袁寨村",
+      "desc": "袁世凯出生地，清代官僚庄园建筑群。",
+      "source": "https://zh.wikipedia.org/wiki/项城市各级文物保护单位列表"
+    },
+    {
+      "name": "袁世凯行宫",
+      "level": "河南省文物保护单位（第三批）",
+      "where": "项城市南大街",
+      "desc": "袁世凯行宫。",
+      "source": "https://zh.wikipedia.org/wiki/项城市各级文物保护单位列表"
+    },
+    {
+      "name": "张伯驹旧居",
+      "level": "河南省文物保护单位（第七批）",
+      "where": "项城市秣陵镇东街",
+      "desc": "收藏家张伯驹旧居，含其母校莲溪书院。",
+      "source": "https://zh.wikipedia.org/wiki/项城市各级文物保护单位列表"
+    }
+  ],
   "people": [
     {
       "name": "袁世凯",
@@ -62,6 +112,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "项国 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/项国",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "项城市各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/项城市各级文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

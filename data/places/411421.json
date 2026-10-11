@@ -50,7 +50,29 @@
   ],
   "layout": "民权县位于河南省商丘市西北部，地处黄河冲积扇南翼，地势西北向东南倾斜，海拔约 70 米至 60 米。以黄河故道为界，北为高滩地，南多沙碱地。属淮河水系，主要河流有黄河故道、小堤河、通惠河等。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "庄周墓（含庄周故里）",
+      "level": "河南省文物保护单位（第三批）",
+      "where": "民权县庄子镇",
+      "desc": "相传为战国思想家庄周（庄子）之墓及故里，民权据此立「庄子故里」文化品牌；故里之说另有安徽蒙城、山东东明等。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "白云寺",
+      "level": "河南省文物保护单位（第二批）",
+      "where": "民权县白云寺镇",
+      "desc": "始建于唐代的佛教寺院，现存建筑多为清代遗构。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "李馆地道战旧址",
+      "level": "河南省文物保护单位（第二批）",
+      "where": "民权县",
+      "desc": "抗日战争时期地道战遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    }
+  ],
   "people": [
     {
       "name": "戴旭",
@@ -63,6 +85,12 @@
       "era": "当代",
       "note": "民权县人。",
       "source": "https://zh.wikipedia.org/wiki/民权县"
+    },
+    {
+      "name": "庄子（庄周）",
+      "era": "战国",
+      "note": "宋国蒙人，道家代表人物；民权县有庄周墓（含庄周故里），故里之说另有安徽蒙城、山东东明等。",
+      "source": "https://zh.wikipedia.org/wiki/庄子"
     }
   ],
   "heritage": [],
@@ -109,6 +137,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

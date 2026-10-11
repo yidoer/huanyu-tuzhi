@@ -62,11 +62,11 @@
     }
   ],
   "layout": "淮阳区地处沙颍河北岸冲积平原，地势平坦，西北向东南微倾，海拔 40—50 米，多耕地。境内河道 60 余条、主要 14 条，属淮河水系；最大为沙颍河，境内长 41.8 公里。",
-  "customs": "",
+  "customs": "淮阳太昊陵庙会又称「人祖会」「朝祖会」，每年农历二月初二至三月初三举行，是依托太昊陵形成的朝祖与民俗活动，规模盛大，为国家级非物质文化遗产「太昊伏羲祭典」的重要载体。",
   "sights": [
     {
       "name": "伏羲太昊陵",
-      "level": "",
+      "level": "全国重点文物保护单位（第四批，1996，太昊陵庙）",
       "where": "淮阳区",
       "desc": "祭祀太昊伏羲氏的陵庙，为淮阳著名古迹。",
       "source": "https://zh.wikipedia.org/wiki/淮阳区"
@@ -87,7 +87,7 @@
     },
     {
       "name": "平粮台",
-      "level": "",
+      "level": "全国重点文物保护单位（第三批，1988）",
       "where": "淮阳区",
       "desc": "龙山文化古城遗址。",
       "source": "https://zh.wikipedia.org/wiki/淮阳区"
@@ -101,14 +101,40 @@
     },
     {
       "name": "弦歌台",
-      "level": "",
+      "level": "全国重点文物保护单位（第八批，2019）",
       "where": "淮阳区",
       "desc": "传说孔子厄于陈蔡弦歌之处。",
       "source": "https://zh.wikipedia.org/wiki/淮阳区"
+    },
+    {
+      "name": "陈楚故城",
+      "level": "河南省文物保护单位（第二批）",
+      "where": "淮阳区",
+      "desc": "陈、楚故城遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
     }
   ],
-  "people": [],
-  "heritage": [],
+  "people": [
+    {
+      "name": "伏羲",
+      "era": "上古（传说）",
+      "note": "传说都于陈（今淮阳），太昊陵为祭祀太昊伏羲氏之陵庙。",
+      "source": "https://zh.wikipedia.org/wiki/太昊陵"
+    },
+    {
+      "name": "陈胡公（妫满）",
+      "era": "西周",
+      "note": "陈国始封君，陈姓始祖，葬于淮阳，有陈胡公陵园。",
+      "source": "https://zh.wikipedia.org/wiki/淮阳区"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "太昊伏羲祭典",
+      "level": "国家级（第一批，2006）",
+      "note": "在淮阳太昊陵举行的祭祀太昊伏羲氏典礼，2006 年列入第一批国家级非物质文化遗产名录（民俗类）。"
+    }
+  ],
   "foods": [
     {
       "name": "淮阳黄花菜",
@@ -148,6 +174,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "太昊陵 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/太昊陵",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

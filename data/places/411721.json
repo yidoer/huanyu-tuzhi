@@ -38,7 +38,7 @@
       "source": "https://zh.wikipedia.org/wiki/西平县"
     }
   ],
-  "layout": "西平县位于河南南部，郑州、武汉之间，北为漯河市，南为遂平县。境内有京广铁路、京港澳高速、107 国道、345 国道贯穿，距新郑机场 140 千米。",
+  "layout": "西平县位于河南南部，郑州、武汉之间，北为漯河市，南为遂平县。境内有京广铁路、京港澳高速、107 国道、345 国道贯穿，距新郑机场 140 千米。地势西高东低，西部为伏牛山余脉低山丘陵（棠溪源一带），东部为黄淮平原。",
   "customs": "",
   "sights": [
     {
@@ -47,9 +47,30 @@
       "where": "西平县",
       "desc": "西平县境内的国家级森林公园。",
       "source": "https://zh.wikipedia.org/wiki/西平县"
+    },
+    {
+      "name": "宝严寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "西平县城（俗称东关塔）",
+      "desc": "北宋六边形七层楼阁式砖塔，通高 28.8 米，2006 年公布为第六批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/宝严寺塔"
+    },
+    {
+      "name": "酒店冶铁遗址",
+      "level": "全国重点文物保护单位",
+      "where": "西平县出山镇酒店村一带",
+      "desc": "战国至汉代冶铁遗址，为中国较早的冶铁作坊遗址之一，1996 年公布为第四批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/酒店冶铁遗址"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "嫘祖",
+      "era": "上古",
+      "note": "传说为黄帝元妃、养蚕缫丝之祖，西平县设有嫘祖镇。",
+      "source": "https://zh.wikipedia.org/wiki/西平县"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -85,6 +106,27 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "宝严寺塔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宝严寺塔",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "酒店冶铁遗址 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/酒店冶铁遗址",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

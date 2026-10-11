@@ -27,9 +27,52 @@
       "source": "https://zh.wikipedia.org/wiki/陕州区"
     }
   ],
-  "layout": "",
+  "layout": "陕州区位于三门峡市西部，区政府驻大营镇。交通方面，陇海铁路设三门峡西站，浩吉铁路设陕州站；310 国道过境。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "陕县安国寺",
+      "level": "全国重点文物保护单位",
+      "where": "陕州区",
+      "desc": "第七批全国重点文物保护单位（编号 7-1191，古建筑，明至清）。",
+      "source": "https://zh.wikipedia.org/wiki/陕州区各级文物保护单位列表"
+    },
+    {
+      "name": "庙上村地坑窑院（庙上村地坑院民居）",
+      "level": "全国重点文物保护单位",
+      "where": "陕州区",
+      "desc": "第七批全国重点文物保护单位（编号 7-1211，古建筑，清至民国）。地坑院又称天井院、地窑，被称为中国北方的「地下四合院」，陕州地坑院为其典型代表。",
+      "source": "https://zh.wikipedia.org/wiki/陕州区各级文物保护单位列表"
+    },
+    {
+      "name": "崤函古道石壕段",
+      "level": "全国重点文物保护单位",
+      "where": "陕州区",
+      "desc": "第八批全国重点文物保护单位（编号 8-0092-1-092，古遗址，唐宋）。",
+      "source": "https://zh.wikipedia.org/wiki/陕州区各级文物保护单位列表"
+    },
+    {
+      "name": "姚懿碑",
+      "level": "河南省文物保护单位",
+      "where": "陕州区大营镇温塘村",
+      "desc": "唐代石刻，编号 5-52。",
+      "source": "https://zh.wikipedia.org/wiki/陕州区各级文物保护单位列表"
+    },
+    {
+      "name": "夏后皋墓",
+      "level": "河南省文物保护单位",
+      "where": "陕州区菜园乡沟北村",
+      "desc": "夏代古墓葬，编号 5-272。",
+      "source": "https://zh.wikipedia.org/wiki/陕州区各级文物保护单位列表"
+    },
+    {
+      "name": "温塘摩崖造像",
+      "level": "河南省文物保护单位",
+      "where": "陕州区",
+      "desc": "唐代石窟造像，编号 1-20。",
+      "source": "https://zh.wikipedia.org/wiki/陕州区各级文物保护单位列表"
+    }
+  ],
   "people": [
     {
       "name": "上官仪",
@@ -44,7 +87,13 @@
       "source": "https://zh.wikipedia.org/wiki/陕州区"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "地坑院营造技艺",
+      "level": "国家级",
+      "note": "2011 年列入国家级非物质文化遗产名录，分类传统技艺，序号 963，编号 Ⅷ—180，申报地区河南省陕县（今三门峡市陕州区）。地坑院在地面下挖方形天井、于坑壁开凿窑洞，有「见树不见村，进村不见房，闻声不见人」之说。"
+    }
+  ],
   "foods": [],
   "districts": [],
   "images": [
@@ -61,6 +110,20 @@
     {
       "title": "陕州区 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/陕州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "陕州区各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕州区各级文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "地坑院 — 维基百科（含地坑院营造技艺非遗信息）",
+      "url": "https://zh.wikipedia.org/wiki/地坑院",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

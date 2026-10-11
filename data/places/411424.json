@@ -53,9 +53,30 @@
       "where": "柘城县",
       "desc": "柘城县城区湖泊景观。",
       "source": "https://zh.wikipedia.org/wiki/柘城县"
+    },
+    {
+      "name": "柘城故城（含邵元汉墓）",
+      "level": "河南省文物保护单位（第三批）",
+      "where": "柘城县",
+      "desc": "柘城故城遗址，含邵元汉墓。",
+      "source": "https://zh.wikipedia.org/wiki/河南省文物保护单位"
+    },
+    {
+      "name": "朱襄氏陵",
+      "level": "",
+      "where": "柘城县",
+      "desc": "相传为上古朱襄氏（炎帝系统）之陵，柘城有「朱襄氏故里」之说。",
+      "source": "https://zh.wikipedia.org/wiki/柘城县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "朱襄氏",
+      "era": "上古（传说）",
+      "note": "相传为上古部落首领、炎帝系统人物，柘城为其故里，有朱襄氏陵。",
+      "source": "https://zh.wikipedia.org/wiki/柘城县"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
@@ -112,6 +133,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

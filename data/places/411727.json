@@ -55,10 +55,31 @@
   "sights": [
     {
       "name": "宏济桥（北关石桥）",
+      "level": "全国重点文物保护单位",
+      "where": "汝南县城北门外汝河上",
+      "desc": "明正德年间始建的明代五孔石桥，为汝宁石桥之一，2019 年随汝宁石桥公布为第八批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/汝宁石桥"
+    },
+    {
+      "name": "悟颖塔",
+      "level": "全国重点文物保护单位",
+      "where": "汝南县",
+      "desc": "宋代古塔，第六批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表"
+    },
+    {
+      "name": "天堂寺遗址",
+      "level": "全国重点文物保护单位",
+      "where": "汝南县",
+      "desc": "新石器时代遗址，第七批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表"
+    },
+    {
+      "name": "宿鸭湖",
       "level": "",
-      "where": "汝南县汝河",
-      "desc": "汝河上的古石桥。",
-      "source": "https://zh.wikipedia.org/wiki/汝南县"
+      "where": "汝南县城东 8 公里",
+      "desc": "1958 年动工兴建的平原人工水库，库区面积 239 平方千米，库容 8.2 亿立方米，为中国面积最大、堤坝最长的平原人工水库，有北方「人造洞庭」之称。",
+      "source": "https://zh.wikipedia.org/wiki/宿鸭湖"
     }
   ],
   "people": [],
@@ -97,6 +118,27 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "汝宁石桥 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汝宁石桥",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "宿鸭湖 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宿鸭湖",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

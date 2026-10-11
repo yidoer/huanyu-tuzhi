@@ -53,28 +53,28 @@
     }
   ],
   "layout": "邓州市位于南阳盆地中部偏西地区，山少岗多平原广，地势西北高东南低；西部的朱连山（海拔 469.7 米）为全市最高点，东南部最低处海拔 85 米；境内有大小河流 29 条，河流包括湍河、刁河、涅水、严陵河、沐河、茱萸河、排子河、爬鱼河，山脉包括灵山、禹山、紫金山、洞儿山、析隈山，水最终注入白河，流入汉水。",
-  "customs": "",
+  "customs": "邓州话属中原官话南鲁片，区分尖团音、保留部分入声痕迹。\n\n邓州为医圣张仲景故里、邓姓发源地，北宋范仲淹曾任邓州知州并创办花洲书院，《岳阳楼记》即诞生于此。地方文化以花洲书院、福胜寺塔等为标志。",
   "sights": [
     {
       "name": "花洲书院",
-      "level": "",
+      "level": "全国重点文物保护单位（第八批，2019 年）",
       "where": "邓州市",
       "desc": "范仲淹捐资创办，《岳阳楼记》便诞生于此。",
-      "source": "https://zh.wikipedia.org/wiki/邓州市"
+      "source": "https://zh.wikipedia.org/wiki/花洲书院"
     },
     {
       "name": "福胜寺塔",
-      "level": "全国重点文物保护单位",
+      "level": "全国重点文物保护单位（第六批，2006 年）",
       "where": "邓州市",
       "desc": "邓州古塔。",
-      "source": "https://zh.wikipedia.org/wiki/邓州市"
+      "source": "https://zh.wikipedia.org/wiki/福胜寺塔"
     },
     {
       "name": "八里岗遗址",
-      "level": "",
+      "level": "全国重点文物保护单位（第五批，2001 年）",
       "where": "邓州市",
       "desc": "属仰韶晚期偏早阶段及庙底沟时期。",
-      "source": "https://zh.wikipedia.org/wiki/邓州市"
+      "source": "https://zh.wikipedia.org/wiki/八里岗遗址"
     },
     {
       "name": "吾离陵",
@@ -111,7 +111,18 @@
       "source": "https://zh.wikipedia.org/wiki/邓州市"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "越调",
+      "level": "国家级",
+      "note": "传统戏剧，国家级非物质文化遗产代表性项目名录（第三批扩展），编号 Ⅳ—27，申报地区河南省邓州市等。"
+    },
+    {
+      "name": "罗卷戏",
+      "level": "国家级",
+      "note": "传统戏剧，国家级非物质文化遗产代表性项目名录（第四批扩展），编号 Ⅳ—123，申报地区河南省邓州市。"
+    }
+  ],
   "foods": [],
   "districts": [],
   "images": [
@@ -146,6 +157,34 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "花洲书院 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/花洲书院",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "福胜寺塔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福胜寺塔",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "八里岗遗址 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/八里岗遗址",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/国家级非物质文化遗产代表性项目名录",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

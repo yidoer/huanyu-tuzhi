@@ -53,21 +53,21 @@
     }
   ],
   "layout": "淅川县位于伏牛山南麓，西北—东南长约 107 公里、宽约 46 公里，形似马蹄；西北为低山、中部为丘陵、东南为岗地及冲积平原，丹江口水库在南部。水系属长江流域汉水水系，丹江为汉江一级支流，淇河、滔河、鹳河等为汉江二级支流；大小河流 467 条，100 平方公里以上为丹江，占 93.5%。",
-  "customs": "",
+  "customs": "淅川话属汉语北方方言中原官话河南话分支，可分西北区（以荆紫关、西簧、寺湾为代表）和东南区（以香花、九重、厚坡为代表，近邓州话）。\n\n境内有源远流长的丹江航运文化与楚文化，香严寺、荆紫关古镇为文化地标。地方特产有淅川酸菜、香花小辣椒、丹江鱼等。",
   "sights": [
     {
       "name": "荆紫关古建筑群",
-      "level": "中国历史文化名镇",
+      "level": "全国重点文物保护单位（第五批，2001 年）",
       "where": "淅川县荆紫关镇",
       "desc": "荆紫关镇为「中国历史文化名镇」，有古建筑群。",
-      "source": "https://zh.wikipedia.org/wiki/淅川县"
+      "source": "https://zh.wikipedia.org/wiki/荆紫关古建筑群"
     },
     {
       "name": "香严寺",
-      "level": "河南四大名寺之一",
+      "level": "全国重点文物保护单位（第六批，2006 年）",
       "where": "淅川县",
       "desc": "河南四大名寺之一。",
-      "source": "https://zh.wikipedia.org/wiki/淅川县"
+      "source": "https://zh.wikipedia.org/wiki/香严寺_(淅川县)"
     },
     {
       "name": "丹江湿地",
@@ -78,10 +78,10 @@
     },
     {
       "name": "下寺春秋楚墓群",
-      "level": "",
+      "level": "河南省文物保护单位（第二批，1986 年）",
       "where": "淅川县",
-      "desc": "春秋楚国墓葬群。",
-      "source": "https://zh.wikipedia.org/wiki/淅川县"
+      "desc": "春秋中晚期楚国贵族墓群，出土王子午升鼎、云纹铜禁、王孙诰编钟等一级文物。",
+      "source": "https://zh.wikipedia.org/wiki/淅川下寺春秋楚墓"
     },
     {
       "name": "范蠡公园",
@@ -97,6 +97,12 @@
       "era": "春秋",
       "note": "淅川人，春秋末期政治家、军事家、经济学家，境内有范蠡公园。",
       "source": "https://zh.wikipedia.org/wiki/淅川县"
+    },
+    {
+      "name": "慧忠",
+      "era": "唐代",
+      "note": "唐代高僧，香严寺开山祖师，曾在白崖山结庐潜修。",
+      "source": "https://zh.wikipedia.org/wiki/香严寺_(淅川县)"
     }
   ],
   "heritage": [],
@@ -147,6 +153,27 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "荆紫关古建筑群 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/荆紫关古建筑群",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "香严寺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/香严寺_(淅川县)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "淅川下寺春秋楚墓 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/淅川下寺春秋楚墓",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

@@ -33,28 +33,35 @@
       "source": "https://zh.wikipedia.org/wiki/渑池县"
     }
   ],
-  "layout": "",
+  "layout": "渑池县位于河南省西部、三门峡市辖下，因山水得名，《水经注》有「洛水之北熊耳山，山际有池，世谓之渑池矣」之语。县政府驻城关镇。",
   "customs": "",
   "sights": [
+    {
+      "name": "仰韶村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "渑池县仰韶乡仰韶村",
+      "desc": "新石器时代遗址，编号 1-138，1961 年被国务院确定为全国重点文物保护单位。仰韶文化的发现地与命名地，年代为距今约 6000 至 7000 年前，含仰韶、龙山两类遗存。1921 年 10 月，瑞典学者安特生与袁复礼等在此进行 36 天的正式考古发掘。",
+      "source": "https://zh.wikipedia.org/wiki/仰韶村遗址"
+    },
+    {
+      "name": "不召寨遗址",
+      "level": "全国重点文物保护单位",
+      "where": "渑池县",
+      "desc": "新石器时代遗址，编号 7-0275。",
+      "source": "https://zh.wikipedia.org/wiki/渑池县各级文物保护单位列表"
+    },
     {
       "name": "秦赵会盟台",
       "level": "",
       "where": "渑池县城南 500 米",
-      "desc": "相传为秦赵渑池会盟处，立有碑文。",
+      "desc": "相传为秦赵渑池会盟处，台上四季常青，立有碑文记史，与《史记·廉颇蔺相如列传》所载秦赵会盟相关。",
       "source": "https://zh.wikipedia.org/wiki/渑池县"
     },
     {
       "name": "仰韶大峡谷",
       "level": "",
       "where": "渑池县北部南村乡",
-      "desc": "境内峡谷景观。",
-      "source": "https://zh.wikipedia.org/wiki/渑池县"
-    },
-    {
-      "name": "仰韶村遗址",
-      "level": "",
-      "where": "渑池县仰韶村",
-      "desc": "仰韶文化的发现地与命名地。",
+      "desc": "境内峡谷景观，有绝崖、潭瀑、奇石等，为豫西漂流、游山玩水去处。",
       "source": "https://zh.wikipedia.org/wiki/渑池县"
     }
   ],
@@ -89,6 +96,27 @@
     {
       "title": "渑池县 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/渑池县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "仰韶村遗址 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/仰韶村遗址",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "仰韶文化 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/仰韶文化",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "渑池县各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/渑池县各级文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

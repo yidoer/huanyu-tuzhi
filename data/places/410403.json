@@ -18,11 +18,25 @@
   },
   "climate": {},
   "admin": "卫东区下辖 13 个街道办事处：东安路街道、优越路街道、五一路街道、建设路街道、东环路街道、东工人镇街道、光华路街道、鸿鹰街道、皇台街道、北环路街道、东高皇街道、蒲城街道、申楼街道。",
-  "history": "",
-  "timeline": [],
+  "history": "卫东区地处平顶山市区东部，为平顶山市主城区之一。境内东高皇一带的蒲城店遗址，为新石器时代至汉代的古文化遗址，2006 年由国务院公布为第六批全国重点文物保护单位。",
+  "timeline": [
+    {
+      "period": "2006年5月25日",
+      "event": "蒲城店遗址被国务院公布为第六批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/卫东区各级文物保护单位列表"
+    }
+  ],
   "layout": "",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "蒲城店遗址",
+      "level": "全国重点文物保护单位",
+      "where": "卫东区东高皇一带",
+      "desc": "新石器时代至汉代古文化遗址，编号 6-137。",
+      "source": "https://zh.wikipedia.org/wiki/卫东区各级文物保护单位列表"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -32,6 +46,13 @@
     {
       "title": "卫东区 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/卫东区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "卫东区各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卫东区各级文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

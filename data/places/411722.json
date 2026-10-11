@@ -28,15 +28,15 @@
       "source": "https://zh.wikipedia.org/wiki/上蔡县"
     }
   ],
-  "layout": "",
+  "layout": "上蔡县地处黄淮平原，地势平坦，属淮河流域洪河、汝河水系；县城即蔡国故城所在，230 国道、345 国道过境。",
   "customs": "",
   "sights": [
     {
       "name": "蔡国故城",
-      "level": "",
+      "level": "全国重点文物保护单位",
       "where": "上蔡县城周围",
-      "desc": "西周至春秋时期的一座历史名城，是保存较为完整的先秦列国都城之一，为西周时期的蔡叔度及其子蔡仲所建。",
-      "source": "https://zh.wikipedia.org/wiki/上蔡县"
+      "desc": "西周至春秋时期蔡国都城遗址，城址面积约 68 平方千米，蔡国在此建都约 500 年，1996 年公布为第四批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/蔡国故城"
     }
   ],
   "people": [
@@ -106,6 +106,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "蔡国故城 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蔡国故城",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"
