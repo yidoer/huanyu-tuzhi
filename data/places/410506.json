@@ -104,7 +104,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410506-1.jpg",
+      "caption": "灵泉寺石窟（万佛沟）——第四批全国重点文物保护单位，位于龙安区善应镇宝山",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%81%B5%E6%B3%89%E5%AF%BA%E7%9F%B3%E7%AA%9F.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3d/%E7%81%B5%E6%B3%89%E5%AF%BA%E7%9F%B3%E7%AA%9F.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "龙安区 — 维基百科",

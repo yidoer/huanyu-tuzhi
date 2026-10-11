@@ -26,6 +26,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **安阳县 double-counted two grottoes that are 龙安区's.** Both the 安阳县
+  and 龙安区 entries listed 灵泉寺石窟 and 小南海石窟. 善应镇 and 马家乡 were
+  transferred 整建制 from 安阳县 to 龙安区 in November 2017 (豫民行批〔2017〕
+  16 号, confirmed by 安政文〔2018〕11 号), so both sites are 龙安区's; the
+  安阳县 entry no longer claims them.
 - **Leaf entries cited a DataV boundary URL that does not exist.** All 128
   county-level entries listed `{adcode}_full.json` as their S0 boundary
   source, but DataV only serves `_full.json` for adcodes that have children,

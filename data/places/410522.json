@@ -64,21 +64,7 @@
       "source": "https://zh.wikipedia.org/wiki/马氏庄园"
     },
     {
-      "name": "小南海风景名胜区",
-      "level": "",
-      "where": "安阳县",
-      "desc": "安阳县旅游景点之一。",
-      "source": "https://zh.wikipedia.org/wiki/安阳县"
-    },
-    {
       "name": "珍珠泉景区",
-      "level": "",
-      "where": "安阳县",
-      "desc": "安阳县旅游景点之一。",
-      "source": "https://zh.wikipedia.org/wiki/安阳县"
-    },
-    {
-      "name": "灵泉寺文化旅游区",
       "level": "",
       "where": "安阳县",
       "desc": "安阳县旅游景点之一。",
@@ -97,20 +83,6 @@
       "where": "安阳县磊口乡清凉山村",
       "desc": "唐代单层方形浮雕砖塔，四壁满布雕砖，1982 年公布为第二批全国重点文物保护单位。",
       "source": "https://zh.wikipedia.org/wiki/修定寺塔"
-    },
-    {
-      "name": "灵泉寺石窟",
-      "level": "全国重点文物保护单位",
-      "where": "安阳县善应镇",
-      "desc": "东魏至宋石窟及摩崖石刻，1996 年公布为第四批全国重点文物保护单位。",
-      "source": "https://zh.wikipedia.org/wiki/灵泉寺石窟"
-    },
-    {
-      "name": "小南海石窟",
-      "level": "全国重点文物保护单位",
-      "where": "安阳县善应镇善应村",
-      "desc": "北齐石窟，现存洞窟三座，2001 年公布为第五批全国重点文物保护单位。",
-      "source": "https://zh.wikipedia.org/wiki/小南海石窟"
     },
     {
       "name": "曹操高陵（安阳高陵）",
@@ -179,13 +151,6 @@
   ],
   "sources": [
     {
-      "title": "安阳县 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/安阳县",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
       "title": "安阳县行政区划边界（DataV.GeoAtlas，见安阳市）",
       "url": "https://geo.datav.aliyun.com/areas_v3/bound/410500_full.json",
       "publisher": "阿里云 DataV",
@@ -202,48 +167,6 @@
     {
       "title": "河南省全国重点文物保护单位列表 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/河南全国重点文物保护单位列表",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "马氏庄园 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/马氏庄园",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "修定寺塔 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/修定寺塔",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "灵泉寺石窟 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/灵泉寺石窟",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "小南海石窟 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/小南海石窟",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "曹操高陵 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/曹操高陵",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "马丕瑶 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/马丕瑶",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"
