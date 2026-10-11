@@ -54,7 +54,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410527-1.jpg",
+      "caption": "内黄县田野风光",
+      "credit": "东坡丁",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Neihuang,_Anyang,_Henan,_China_-_panoramio_(5).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/56/Neihuang%2C_Anyang%2C_Henan%2C_China_-_panoramio_%285%29.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "内黄县 — 维基百科",

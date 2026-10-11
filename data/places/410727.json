@@ -113,7 +113,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410727-1.jpg",
+      "caption": "陈桥驿东岳庙（封丘县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260217_Dongyue_Temple_at_Chenqiaoyi_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d5/20260217_Dongyue_Temple_at_Chenqiaoyi_01.jpg"
+    },
+    {
+      "src": "assets/img/410727-2.jpg",
+      "caption": "陈桥驿东岳庙碑刻（封丘县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260217_Dongyue_Temple_at_Chenqiaoyi_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/78/20260217_Dongyue_Temple_at_Chenqiaoyi_02.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "封丘县 — 维基百科",

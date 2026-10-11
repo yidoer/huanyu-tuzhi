@@ -131,7 +131,32 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410522-1.jpg",
+      "caption": "修定寺塔（安阳县）",
+      "credit": "Acot一杯茶",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E9%98%B3%E4%BF%AE%E5%AE%9A%E5%AF%BA%E5%A1%94.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/29/%E5%AE%89%E9%98%B3%E4%BF%AE%E5%AE%9A%E5%AF%BA%E5%A1%94.jpg"
+    },
+    {
+      "src": "assets/img/410522-2.jpg",
+      "caption": "灵泉寺石窟（安阳县）",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%81%B5%E6%B3%89%E5%AF%BA%E7%9F%B3%E7%AA%9F1.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%E7%81%B5%E6%B3%89%E5%AF%BA%E7%9F%B3%E7%AA%9F1.JPG"
+    },
+    {
+      "src": "assets/img/410522-3.jpg",
+      "caption": "马氏庄园（安阳县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260404_Ma_Family_Estate_04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0a/20260404_Ma_Family_Estate_04.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "安阳县 — 维基百科",

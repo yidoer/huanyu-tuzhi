@@ -83,7 +83,16 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411330-1.jpg",
+      "caption": "河南佛教学院（桐柏县）",
+      "credit": "Fjxydr",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:HNBC_(1).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/02/HNBC_%281%29.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "桐柏县 — 维基百科",

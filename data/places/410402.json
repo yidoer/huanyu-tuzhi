@@ -51,7 +51,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410402-1.jpg",
+      "caption": "平顶山市新华区",
+      "credit": "杜帥鵬",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xinhua,_Pingdingshan,_Henan,_China_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Xinhua%2C_Pingdingshan%2C_Henan%2C_China_-_panoramio.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "新华区 (平顶山市) — 维基百科",

@@ -103,7 +103,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411329-1.jpg",
+      "caption": "汉桑城（新野县）",
+      "credit": "Eniss a",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:HanSangCheng-Xinye-China.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c0/HanSangCheng-Xinye-China.JPG"
+    }
+  ],
   "sources": [
     {
       "title": "新野县 — 维基百科",

@@ -146,7 +146,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411522-1.jpg",
+      "caption": "光山县城区（航拍）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Guangshan_County_aerial_view.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/61/Guangshan_County_aerial_view.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "光山县 — 维基百科",

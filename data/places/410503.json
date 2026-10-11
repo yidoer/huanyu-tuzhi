@@ -55,7 +55,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410503-1.jpg",
+      "caption": "中国文字博物馆（安阳市北关区）",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%96%87%E5%AD%97%E5%8D%9A%E7%89%A9%E9%A6%86.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/67/%E4%B8%AD%E5%9B%BD%E6%96%87%E5%AD%97%E5%8D%9A%E7%89%A9%E9%A6%86.JPG"
+    },
+    {
+      "src": "assets/img/410503-2.jpg",
+      "caption": "袁林——袁世凯墓（安阳市北关区）",
+      "credit": "Acstar",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%A2%81%E4%B8%96%E5%87%AF%E5%A2%93.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E8%A2%81%E4%B8%96%E5%87%AF%E5%A2%93.JPG"
+    }
+  ],
   "sources": [
     {
       "title": "北关区 — 维基百科",

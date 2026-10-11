@@ -47,7 +47,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410411-1.jpg",
+      "caption": "平顶山市湛河区",
+      "credit": "杜帥鵬",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhanhe,_Pingdingshan,_Henan,_China_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Zhanhe%2C_Pingdingshan%2C_Henan%2C_China_-_panoramio.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "湛河区 — 维基百科",
