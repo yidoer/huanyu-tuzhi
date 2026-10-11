@@ -19,10 +19,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Henan city and county entries enriched from tiered sources.** The
   city/county layer was filled in from official and secondary sources, every
   substantive item carrying its own source URL. Coverage across the 174
-  Henan city/county entries now stands at: history 96%, timeline 91%, sights
-  91%, layout 90%, climate 71%, people 64%, customs 58%, foods 58%, heritage
-  40%, alias 40%, images 75%. Gaps are deliberate — a field with no verifiable
-  source is left empty rather than guessed.
+  Henan city/county entries now stands at: history 99%, sights 98%, timeline
+  95%, layout 94%, images 89%, climate 84%, people 79%, customs 72%, foods
+  69%, heritage 62%, alias 48%. Gaps are deliberate — a field with no
+  verifiable source is left empty rather than guessed.
+
+### Fixed
+
+- **陈家沟 was recorded as a national protected site.** The 焦作市 entry
+  listed it under 全国重点文物保护单位; Wen County has only two national
+  units (慈胜寺 and 温县遇仙观), and the village's traditional dwellings are
+  a Henan provincial unit. Corrected, with the source changed to the county's
+  protected-sites list.
+- **411002 越调's national listing was mis-described** as a first-batch
+  (2006) entry declared by 许昌市. The project code is Ⅳ-27, the original
+  2006 listing was 周口市, and 许昌 entered through the extension list.
 
 ## [1.6.2] - 2026-10-11
 
