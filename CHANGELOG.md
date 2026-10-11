@@ -19,6 +19,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Replaced all skeleton entries with fully sourced drafts (`status: 草稿`).
+- Enriched the China entry (`100000.json`) from a minimal summary to a full
+  draft: key statistics, climate zones, provincial administrative divisions,
+  history, historical timeline, national layout, culture and customs, World
+  Heritage sites and UNESCO intangible cultural heritage, with tiered sources.
 - `tools/fetch_images.py`: comply with Wikimedia robot policy (descriptive
   User-Agent), pace requests and retry on HTTP 429.
 
