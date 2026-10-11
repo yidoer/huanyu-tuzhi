@@ -266,7 +266,24 @@
       "name": "离岛区"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/810000-1.jpg",
+      "caption": "天坛大佛（香港特别行政区）",
+      "credit": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TIAN_TAN_BUDDHA_(5).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a5/TIAN_TAN_BUDDHA_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/810000-2.jpg",
+      "caption": "黄大仙祠（香港特别行政区）",
+      "credit": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sik_Sik_Yuen_Wong_Tai_Sin_Temple_(53629459189).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sik_Sik_Yuen_Wong_Tai_Sin_Temple_%2853629459189%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "香港 — 维基百科",

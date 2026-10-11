@@ -350,7 +350,24 @@
       "name": "胡杨河市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/650000-1.jpg",
+      "caption": "天山天池（新疆维吾尔自治区）",
+      "credit": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tianchi_Lake.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/86/Tianchi_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/650000-2.jpg",
+      "caption": "喀什老城（新疆维吾尔自治区）",
+      "credit": "Radosław Botev",
+      "license": "CC BY 3.0 pl",
+      "source": "https://commons.wikimedia.org/wiki/File:Kashgar_Old_City_(crop).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kashgar_Old_City_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "新疆维吾尔自治区 — 维基百科",

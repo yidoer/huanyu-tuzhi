@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-10-11
+
+### Added
+
+- **Province and country 实物图.** Two representative, freely-licensed photographs
+  for each of the 34 province-level divisions and for China (iconic landmarks —
+  mostly World Heritage sites and famous scenic areas), so every top-level page
+  is illustrated. Combined with the county images, the gazetteer now holds 272
+  image entries across 166 places, all localized under `assets/img/`.
+
 ## [1.4.0] - 2026-10-11
 
 ### Added

@@ -319,7 +319,24 @@
       "name": "琼中黎族苗族自治县"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/460000-1.jpg",
+      "caption": "三亚天涯海角海滨巨石（海南省）",
+      "credit": "Anna Frodesiak",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tianya_Haijiao_-_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/01/Tianya_Haijiao_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/460000-2.jpg",
+      "caption": "五指山（海南省）",
+      "credit": "Anna Frodesiak",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuzhi_Shan_Hainan_China.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Wuzhi_Shan_Hainan_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "海南省 — 维基百科",

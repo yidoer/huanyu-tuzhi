@@ -243,7 +243,24 @@
       "name": "甘南藏族自治州"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/620000-1.jpg",
+      "caption": "敦煌莫高窟（甘肃省）",
+      "credit": "Kunwang1990",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%95%A6%E7%85%8C%E8%8E%AB%E9%AB%98%E7%AA%9F.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%E6%95%A6%E7%85%8C%E8%8E%AB%E9%AB%98%E7%AA%9F.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/620000-2.jpg",
+      "caption": "嘉峪关城楼（甘肃省）",
+      "credit": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiayuguan_Gatetower_(20230919150124).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Jiayuguan_Gatetower_%2820230919150124%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "甘肃省 — 维基百科",

@@ -265,7 +265,24 @@
       "name": "阿拉善盟"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/150000-1.jpg",
+      "caption": "成吉思汗陵（内蒙古自治区）",
+      "credit": "ScareCriterion12",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E9%99%B52021.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E9%99%B52021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/150000-2.jpg",
+      "caption": "元上都遗址（内蒙古自治区）",
+      "credit": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xanadu_(54565544254).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Xanadu_%2854565544254%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "内蒙古自治区 — 维基百科",

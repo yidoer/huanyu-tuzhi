@@ -220,7 +220,24 @@
       "name": "延边朝鲜族自治州"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/220000-1.jpg",
+      "caption": "长白山天池（吉林省）",
+      "credit": "Antigng",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E9%95%BF%E7%99%BD%E5%B1%B1%E5%8C%97%E5%9D%A1%E7%9C%8B%E5%A4%A9%E6%B1%A0-2017-08-26_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%E4%BB%8E%E9%95%BF%E7%99%BD%E5%B1%B1%E5%8C%97%E5%9D%A1%E7%9C%8B%E5%A4%A9%E6%B1%A0-2017-08-26_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/220000-2.jpg",
+      "caption": "将军坟（吉林省）",
+      "credit": "Bart0278",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_General_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Tomb_of_the_General_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "吉林省 — 维基百科",

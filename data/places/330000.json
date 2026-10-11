@@ -407,7 +407,24 @@
       "name": "丽水市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/330000-1.jpg",
+      "caption": "西湖（浙江省）",
+      "credit": "HoweyYuan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:West_Lake_20240729.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/ab/West_Lake_20240729.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/330000-2.jpg",
+      "caption": "普陀山（浙江省）",
+      "credit": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Putuo_Mountain.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Putuo_Mountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "浙江省 — 维基百科",

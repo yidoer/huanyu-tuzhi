@@ -324,7 +324,24 @@
       "name": "湘西土家族苗族自治州"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/430000-1.jpg",
+      "caption": "张家界武陵源黄石寨石英砂岩峰林全景（湖南省）",
+      "credit": "chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/62/1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/430000-2.jpg",
+      "caption": "岳阳楼（湖南省）",
+      "credit": "Huangdan2060",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yueyang_Tower,_photographed_from_the_side.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Yueyang_Tower%2C_photographed_from_the_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "湖南省 — 维基百科",

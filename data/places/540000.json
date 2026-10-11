@@ -212,7 +212,24 @@
       "name": "阿里地区"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/540000-1.jpg",
+      "caption": "布达拉宫（西藏自治区）",
+      "credit": "Antoine Taveneaux",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Potala_Palace,_August_2009.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Potala_Palace%2C_August_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/540000-2.jpg",
+      "caption": "珠穆朗玛峰北壁（西藏自治区）",
+      "credit": "Luca Galuzzi (Lucag)",
+      "license": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "西藏自治区 — 维基百科",

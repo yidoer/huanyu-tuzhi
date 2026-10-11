@@ -284,7 +284,24 @@
       "name": "迪庆藏族自治州"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/530000-1.jpg",
+      "caption": "丽江古城（云南省）",
+      "credit": "chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_lijiang_old_town_2012a.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e2/1_lijiang_old_town_2012a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/530000-2.jpg",
+      "caption": "红河哈尼梯田（云南省）",
+      "credit": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hani_Rice_Terraces_(53695149067).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hani_Rice_Terraces_%2853695149067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "云南省 — 维基百科",
