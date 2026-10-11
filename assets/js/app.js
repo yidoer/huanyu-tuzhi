@@ -5,6 +5,8 @@
   const statusEl = document.getElementById("map-status");
   const breadcrumbEl = document.getElementById("breadcrumb");
   const panelEl = document.getElementById("panel");
+  const fabEl = document.getElementById("panel-fab");
+  const closePanelEl = document.getElementById("btn-close-panel");
 
   // adcode → 父级，用于面包屑。世界为根。
   // 中国省级父级统一为 100000；河南各市父级 410000（由数据可推，但这里显式列出便于离线）。
@@ -24,7 +26,17 @@
     statusEl.textContent = msg;
   }
   function hideStatus() { statusEl.hidden = true; }
-  function openPanel() { panelEl.classList.remove("collapsed"); }
+
+  // ---------- 条目浮窗 ----------
+  function openPanel() {
+    panelEl.classList.remove("closed");
+    fabEl.setAttribute("aria-expanded", "true");
+  }
+  function closePanel() {
+    panelEl.classList.add("closed");
+    fabEl.setAttribute("aria-expanded", "false");
+  }
+  function panelOpen() { return !panelEl.classList.contains("closed"); }
 
   function parentOf(id) {
     if (id === "world") return null;
@@ -93,6 +105,7 @@
         fallbackName: nameOf(id),
         onNavigate: (ad) => { location.hash = "#/" + ad; },
       });
+      if (self) openPanel(); else closePanel();
       return;
     }
 
@@ -134,7 +147,7 @@
         onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
       });
 
-      // 侧栏：显示当前区域自身的条目（若有）
+      // 浮窗：显示当前区域自身的条目（若有）
       const self = indexMap.has(id) ? await Store.place(id) : null;
       PlaceView.render(self, {
         adcode: id,
@@ -142,6 +155,8 @@
         children,
         onNavigate: (ad) => { location.hash = "#/" + ad; },
       });
+      // 仅当浮窗已经打开时才随导航刷新内容；默认保持关闭，地图不被遮挡
+      if (panelOpen()) openPanel(); else closePanel();
 
     } catch (err) {
       showStatus(`无法加载该区域的边界数据（${id}）。\n${err.message}`, true);
@@ -206,9 +221,16 @@
       `已收录 ${indexMap.size} 个条目`;
 
     document.getElementById("btn-reset").addEventListener("click", () => { location.hash = "#/"; });
-    document.getElementById("btn-toggle-panel").addEventListener("click", () => {
-      panelEl.classList.toggle("collapsed");
+
+    // 条目浮窗：地图旁按钮开合，关闭按钮收起，Esc 亦可关闭
+    fabEl.addEventListener("click", () => {
+      if (panelOpen()) closePanel(); else openPanel();
     });
+    closePanelEl.addEventListener("click", closePanel);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && panelOpen()) closePanel();
+    });
+
     window.addEventListener("hashchange", route);
 
     await route();

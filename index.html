@@ -36,30 +36,44 @@ if (location.protocol === "file:") {
     <nav class="breadcrumb" id="breadcrumb" aria-label="面包屑导航"></nav>
     <div class="header-actions">
       <button id="btn-reset" class="ghost-btn" title="回到世界地图">世界</button>
-      <button id="btn-toggle-panel" class="ghost-btn" title="显示/隐藏条目">条目</button>
     </div>
   </div>
 </header>
 
 <main class="site-main">
-  <!-- 地图区 -->
+  <!-- 地图区（条目浮窗叠在其上） -->
   <section class="map-stage">
     <div id="map" class="map-container" aria-label="地图"></div>
     <div id="map-tooltip" class="map-tooltip" hidden></div>
     <div id="map-status" class="map-status" hidden></div>
     <div class="map-hint" id="map-hint">点击区域下钻 · 滚轮缩放 · 拖拽平移</div>
-  </section>
 
-  <!-- 条目侧栏 -->
-  <aside id="panel" class="place-panel" aria-label="地点条目">
-    <div class="panel-head">
-      <h2 id="panel-title">地点条目</h2>
-      <span id="panel-status" class="status-chip"></span>
-    </div>
-    <div id="panel-body" class="panel-body">
-      <p class="empty-state">在地图上选择一个区域查看条目。</p>
-    </div>
-  </aside>
+    <!-- 地图旁的按钮：开合条目浮窗 -->
+    <button id="panel-fab" class="panel-fab" aria-controls="panel" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+           stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h10"/>
+      </svg>
+      <span>条目</span>
+    </button>
+
+    <!-- 条目浮窗 -->
+    <aside id="panel" class="place-panel closed" role="dialog" aria-label="地点条目" aria-modal="false">
+      <div class="panel-head">
+        <h2 id="panel-title">地点条目</h2>
+        <span id="panel-status" class="status-chip"></span>
+        <button id="btn-close-panel" class="panel-close" aria-label="关闭条目">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+               stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+      <div id="panel-body" class="panel-body">
+        <p class="empty-state">在地图上选择一个区域查看条目。</p>
+      </div>
+    </aside>
+  </section>
 </main>
 
 <footer class="site-footer">

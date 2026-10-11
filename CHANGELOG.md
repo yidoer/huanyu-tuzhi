@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-10-11
+
+### Changed
+
+- **Entry details are now a floating window, not a docked sidebar.** The map
+  fills the whole stage; a "条目" button beside the map opens the detail panel
+  as a glass card floating over the right edge, and it closes by the button, a
+  close control, or Esc. The panel stays closed by default so the map is never
+  squeezed; selecting a leaf region opens it with that region's entry.
+- Removed the header's panel toggle (the button now lives on the map) and the
+  two-column layout, so the map uses the full width.
+
 ## [1.6.0] - 2026-10-11
 
 ### Fixed
