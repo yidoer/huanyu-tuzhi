@@ -81,15 +81,41 @@ const Store = (() => {
     }
   }
 
-  /** 归一化：TopoJSON → GeoJSON FeatureCollection；GeoJSON 原样返回。 */
+  /**
+   * DataV 的 GeoJSON 环向（winding）与 d3-geo 的球面约定相反：
+   * d3 会把每个多边形当成「覆盖全球」，于是 fitExtent 缩到全世界、所有区域塌缩到中心、
+   * 标签重叠成一团。这里按 d3 约定重绕环向——若某多边形所围 > 半球则整组环反转
+   * （外环与孔洞一起反转，相对关系不变，故有孔洞也安全）。幂等。
+   * 注意：world-atlas 走 topojson.feature()，其环向本就正确，不经过这里。
+   */
+  function rewindFC(fc) {
+    const fixPoly = (coords) =>
+      d3.geoArea({ type: "Polygon", coordinates: coords }) > 2 * Math.PI
+        ? coords.map(r => r.slice().reverse())
+        : coords;
+    return {
+      ...fc,
+      features: (fc.features || []).map(f => {
+        const g = f.geometry;
+        if (!g || !g.coordinates) return f;
+        const coordinates =
+          g.type === "Polygon" ? fixPoly(g.coordinates)
+          : g.type === "MultiPolygon" ? g.coordinates.map(fixPoly)
+          : g.coordinates;
+        return { ...f, geometry: { ...g, coordinates } };
+      }),
+    };
+  }
+
+  /** 归一化：TopoJSON → GeoJSON FeatureCollection；GeoJSON 重绕环向后返回。 */
   function toFeatureCollection(data) {
     if (!data) return null;
     if (data.type === "Topology") {
       const key = Object.keys(data.objects)[0];
       return topojson.feature(data, data.objects[key]);
     }
-    if (data.type === "FeatureCollection") return data;
-    if (data.type === "Feature") return { type: "FeatureCollection", features: [data] };
+    if (data.type === "FeatureCollection") return rewindFC(data);
+    if (data.type === "Feature") return rewindFC({ type: "FeatureCollection", features: [data] });
     return null;
   }
 
