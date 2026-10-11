@@ -77,7 +77,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411421-1.jpg",
+      "caption": "民权白云寺（民权县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20230531_Baiyun_Temple,_Minquan_County_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5a/20230531_Baiyun_Temple%2C_Minquan_County_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/411421-2.jpg",
+      "caption": "民权县城鸟瞰（民权县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240805_Aerial_view_of_Minquan_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bd/20240805_Aerial_view_of_Minquan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "民权县 — 维基百科",

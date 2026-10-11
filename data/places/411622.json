@@ -91,7 +91,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411622-1.jpg",
+      "caption": "西华城隍庙（西华县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240826_City_God_Temple_of_Xihua_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3b/20240826_City_God_Temple_of_Xihua_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "西华县 — 维基百科",

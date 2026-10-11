@@ -93,7 +93,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410423-1.jpg",
+      "caption": "中原大佛（鲁山县）",
+      "credit": "Gary Todd",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spring_Temple_Buddha_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Spring_Temple_Buddha_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410423-2.jpg",
+      "caption": "尧山风景区山顶景色（鲁山县）",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B0%A7%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%E5%B1%B1%E9%A1%B6%E6%99%AF%E8%89%B2_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%E5%B0%A7%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%E5%B1%B1%E9%A1%B6%E6%99%AF%E8%89%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "鲁山县 — 维基百科",

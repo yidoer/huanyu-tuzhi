@@ -101,7 +101,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410724-1.jpg",
+      "caption": "获嘉县政府前广场（获嘉县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20210425_The_Square_before_the_Government_of_Huojia_County.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/38/20210425_The_Square_before_the_Government_of_Huojia_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "获嘉县 — 维基百科",

@@ -41,7 +41,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410505-1.jpg",
+      "caption": "殷墟博物苑（殷都区）",
+      "credit": "山海风",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%AE%B7%E5%A2%9F%E5%8D%9A%E7%89%A9%E8%8B%91_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/61/%E6%AE%B7%E5%A2%9F%E5%8D%9A%E7%89%A9%E8%8B%91_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410505-2.jpg",
+      "caption": "殷墟王陵遗址（殷都区）",
+      "credit": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yinxu_Royal_Tombs_(53565246028).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yinxu_Royal_Tombs_%2853565246028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "殷都区 — 维基百科",

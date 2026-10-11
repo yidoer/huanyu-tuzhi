@@ -74,7 +74,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411722-1.jpg",
+      "caption": "蔡侯望河楼（上蔡县）",
+      "credit": "王登高",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%94%A1%E4%BE%AF%E6%9C%9B%E6%B2%B3%E6%A5%BC_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/db/%E8%94%A1%E4%BE%AF%E6%9C%9B%E6%B2%B3%E6%A5%BC_-_panoramio.jpg"
+    },
+    {
+      "src": "assets/img/411722-2.jpg",
+      "caption": "上蔡县城夜景鸟瞰（上蔡县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20231209_Aerial_night_view_of_Shangcai_County.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/49/20231209_Aerial_night_view_of_Shangcai_County.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "上蔡县 — 维基百科",

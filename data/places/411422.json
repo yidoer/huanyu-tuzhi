@@ -198,7 +198,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411422-1.jpg",
+      "caption": "圣寿寺塔（睢县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20220727_Pagoda_of_Shengshou_Temple_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cb/20220727_Pagoda_of_Shengshou_Temple_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/411422-2.jpg",
+      "caption": "汤斌祠（睢县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20220310_Temple_of_Tang_Bin_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/ce/20220310_Temple_of_Tang_Bin_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "睢县 — 维基百科",

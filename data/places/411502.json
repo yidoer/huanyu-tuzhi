@@ -44,7 +44,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411502-1.jpg",
+      "caption": "鸡公山（浉河区）",
+      "credit": "hilloo",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%B8%A1%E5%85%AC%E5%B1%B1_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%E9%B8%A1%E5%85%AC%E5%B1%B1_-_panoramio.jpg"
+    },
+    {
+      "src": "assets/img/411502-2.jpg",
+      "caption": "南湾湖（浉河区）",
+      "credit": "Gary Lee Todd, Ph.D.",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nanwan_Lake.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Nanwan_Lake.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "浉河区 — 维基百科",

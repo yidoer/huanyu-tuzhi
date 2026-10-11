@@ -66,7 +66,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410822-1.jpg",
+      "caption": "月山寺寺门（博爱县月山镇）",
+      "credit": "Duane",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%88%E5%B1%B1%E5%AF%BA_%E5%AF%BA%E9%97%A8.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%E6%9C%88%E5%B1%B1%E5%AF%BA_%E5%AF%BA%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "博爱县 — 维基百科",

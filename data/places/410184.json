@@ -109,7 +109,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410184-1.jpg",
+      "caption": "黄帝故里（新郑市）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20241011_Hometown_of_Yellow_Emperor_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c6/20241011_Hometown_of_Yellow_Emperor_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410184-2.jpg",
+      "caption": "欧阳修墓（新郑市）",
+      "credit": "Gary Todd",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Ouyang_Xiu_-_10318594663.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tomb_of_Ouyang_Xiu_-_10318594663.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "新郑市 — 维基百科",

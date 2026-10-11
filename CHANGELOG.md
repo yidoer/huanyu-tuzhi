@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-10-11
+
+### Added
+
+- **County 实物图.** Freely-licensed photographs (Wikimedia Commons, CC0 / public
+  domain / CC BY / CC BY-SA) added to 95+ of Henan's 156 county-level entries,
+  204 image entries in total, each recording `caption` / `credit` / `license` /
+  `source`. Images are chosen for county relevance and verified against Commons
+  geodata; where no relevant free-licensed photo exists the array is left empty
+  rather than padded with an unrelated image.
+- `tools/commons_candidates.py`: helper that geosearches Wikimedia Commons around
+  an entry's coordinates and text-searches its sights, filtering to free-licensed,
+  ≥800px, non-document candidates. It only proposes candidates; a human/agent
+  picks the final image.
+
+### Changed
+
+- `tools/fetch_images.py`: download 960px thumbnails of Wikimedia Commons files
+  instead of full-resolution originals (keeps the repository lean), and pace
+  requests at 4s.
+
 ## [1.3.0] - 2026-10-11
 
 ### Added

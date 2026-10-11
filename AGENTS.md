@@ -62,6 +62,7 @@ $UV run python new_place.py --henan-counties  # skeletons for all Henan counties
 $UV run python build_index.py            # data/places/ → data/index.json
 $UV run python validate.py               # validate all entries (exit 1 on error)
 $UV run python fetch_images.py --all     # download images to assets/img/
+$UV run python commons_candidates.py --adcode X   # propose free-licensed Commons images for an entry
 ```
 
 Note: DataV returns HTTP 404 for adcodes with no sub-divisions (e.g. 710000 台湾省);

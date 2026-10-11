@@ -87,7 +87,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410183-1.jpg",
+      "caption": "打虎亭汉墓一号墓（新密市）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260221_Dahuting_No._1_Tomb_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d3/20260221_Dahuting_No._1_Tomb_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410183-2.jpg",
+      "caption": "密县县衙（新密市）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240812_Mi_County_Yamen_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/09/20240812_Mi_County_Yamen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "新密市 — 维基百科",

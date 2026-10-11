@@ -29,9 +29,27 @@ IMG = ROOT / "assets" / "img"
 UA = {"User-Agent": "huanyu-tuzhi/1.0 (https://github.com/yidoer; local gazetteer project) "
                     "python-urllib/3"}
 # Wikimedia's robot policy throttles rapid downloads; pace requests.
-PACE_SECONDS = 8.0
+PACE_SECONDS = 4.0
 EXT_BY_MIME = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp",
                "image/gif": ".gif", "image/svg+xml": ".svg"}
+
+# 维基共享资源原图往往数 MB；改抓 960px 缩略图，控制仓库体积（与既有实物图一致）。
+WIKI_FILE_RE = re.compile(
+    r"^https://upload\.wikimedia\.org/wikipedia/commons/(?:thumb/)?([0-9a-f])/([0-9a-f]{2})/([^/?]+)")
+THUMB_WIDTH = 960
+
+
+def to_thumb(url: str, width: int = THUMB_WIDTH) -> str:
+    """把共享资源原图 URL 改写为指定宽度的缩略图 URL；非共享资源或已是缩略图则原样返回。"""
+    if "/thumb/" in url:
+        return url
+    m = WIKI_FILE_RE.match(url.split("?")[0])
+    if not m:
+        return url
+    a, b, name = m.groups()
+    if name.lower().endswith(".svg"):
+        return url
+    return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{a}/{b}/{name}/{width}px-{name}"
 
 
 def download(url: str, dest_base: Path) -> str | None:
@@ -64,9 +82,10 @@ def process(path: Path, dry: bool) -> int:
         if not re.match(r"^https?://", src):
             continue
         name = None
+        dl = to_thumb(src)
         for attempt in range(4):
             try:
-                name = download(src, IMG / f"{o.get('adcode')}-{i}")
+                name = download(dl, IMG / f"{o.get('adcode')}-{i}")
                 break
             except Exception as e:
                 msg = str(e)

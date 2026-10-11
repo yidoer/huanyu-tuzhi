@@ -117,7 +117,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410223-1.jpg",
+      "caption": "尉氏兴国寺塔（尉氏县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20230602_Pagoda_of_Xingguo_Temple_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5d/20230602_Pagoda_of_Xingguo_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410223-2.jpg",
+      "caption": "刘青霞故居（尉氏县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20230602_Former_residence_of_Liu_Qingxia_in_Weishi_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a2/20230602_Former_residence_of_Liu_Qingxia_in_Weishi_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "尉氏县 — 维基百科",

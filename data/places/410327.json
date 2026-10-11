@@ -45,7 +45,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410327-1.jpg",
+      "caption": "兴宜街道办事处（宜阳县）",
+      "credit": "ヤンくん",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xingyi_Subdistrict_Office.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/27/Xingyi_Subdistrict_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "宜阳县 — 维基百科",

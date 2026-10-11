@@ -93,7 +93,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410621-1.jpg",
+      "caption": "大伾山大石佛（浚县）",
+      "credit": "山海风",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%BC%BE%E5%B1%B1%E7%9F%B3%E4%BD%9B_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/59/%E5%A4%A7%E4%BC%BE%E5%B1%B1%E7%9F%B3%E4%BD%9B_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410621-2.jpg",
+      "caption": "碧霞宫（浚县浮丘山）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20241201_Bixia_Gong_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3b/20241201_Bixia_Gong_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "浚县 — 维基百科",

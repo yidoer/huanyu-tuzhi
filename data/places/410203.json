@@ -57,7 +57,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410203-1.jpg",
+      "caption": "祐国寺塔（开封铁塔）（开封市顺河回族区）",
+      "credit": "Gisling",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E5%B0%81%E9%93%81%E5%A1%94.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/91/%E5%BC%80%E5%B0%81%E9%93%81%E5%A1%94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410203-2.jpg",
+      "caption": "开封东大寺（开封市顺河回族区）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250622_Kaifeng_East_Mosque_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/90/20250622_Kaifeng_East_Mosque_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "顺河回族区 — 维基百科",

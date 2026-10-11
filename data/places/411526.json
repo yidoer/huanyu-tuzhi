@@ -98,7 +98,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411526-1.jpg",
+      "caption": "潢川县城鸟瞰（潢川县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huangchuan_County_aerial_view.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Huangchuan_County_aerial_view.jpg"
+    },
+    {
+      "src": "assets/img/411526-2.jpg",
+      "caption": "潢河沿岸鸟瞰（潢川县）",
+      "credit": "Chaofan Li",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%BD%A2%E5%B7%9D%E6%B2%BF%E6%B2%B3%E9%B8%9F%E7%9E%B0_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/03/%E6%BD%A2%E5%B7%9D%E6%B2%BF%E6%B2%B3%E9%B8%9F%E7%9E%B0_-_panoramio.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "潢川县 — 维基百科",

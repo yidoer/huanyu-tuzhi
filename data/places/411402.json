@@ -34,7 +34,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411402-1.jpg",
+      "caption": "商丘站南站房（梁园区）",
+      "credit": "Wangziyu9",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shangqiuzhan.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/58/Shangqiuzhan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "梁园区 — 维基百科",

@@ -100,7 +100,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410482-1.jpg",
+      "caption": "风穴寺（汝州市）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240709_Fengxue_Temple_12.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7c/20240709_Fengxue_Temple_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410482-2.jpg",
+      "caption": "汝州文庙（汝州市）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240709_Ruzhou_Confucian_Temple_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c1/20240709_Ruzhou_Confucian_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "汝州市 — 维基百科",

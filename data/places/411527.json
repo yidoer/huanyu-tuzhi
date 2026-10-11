@@ -62,7 +62,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411527-1.png",
+      "caption": "淮河博物馆（淮滨县）",
+      "credit": "Zytpz",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huaihe_museum.png",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/47/Huaihe_museum.png"
+    }
+  ],
   "sources": [
     {
       "title": "淮滨县 — 维基百科",

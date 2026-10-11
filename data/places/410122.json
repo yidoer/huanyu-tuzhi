@@ -87,7 +87,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410122-1.jpg",
+      "caption": "寿圣寺双塔（中牟县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shousheng_Temple_Twin_Pagodas_2020102001.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Shousheng_Temple_Twin_Pagodas_2020102001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "中牟县 — 维基百科",

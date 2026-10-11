@@ -28,7 +28,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411602-1.jpg",
+      "caption": "周口关帝庙（川汇区）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260913_Zhoukou_Emperor_Guan_Temple_04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7a/20260913_Zhoukou_Emperor_Guan_Temple_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "川汇区 — 维基百科",

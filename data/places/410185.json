@@ -113,7 +113,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410185-1.jpg",
+      "caption": "嵩岳寺塔（登封市）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pagoda_of_Songyue_Temple,_2015-09-25_20.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Pagoda_of_Songyue_Temple%2C_2015-09-25_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410185-2.jpg",
+      "caption": "登封观星台（登封市）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250608_Gaocheng_Observatory_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a5/20250608_Gaocheng_Observatory_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "登封市 — 维基百科",

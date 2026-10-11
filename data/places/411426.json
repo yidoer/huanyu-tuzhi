@@ -56,7 +56,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411426-1.jpg",
+      "caption": "夏邑县境内铁路旁的雪景（夏邑县）",
+      "credit": "Fumikas Sagisavas",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Snow_beside_the_railway_tracks_in_Xiayi_County.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/af/Snow_beside_the_railway_tracks_in_Xiayi_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "夏邑县 — 维基百科",

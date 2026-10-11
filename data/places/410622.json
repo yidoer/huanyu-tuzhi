@@ -74,7 +74,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410622-1.jpg",
+      "caption": "比干摘心台（淇县）",
+      "credit": "山海风",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%AF%94%E5%B9%B2%E6%91%98%E5%BF%83%E5%8F%B0_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E6%AF%94%E5%B9%B2%E6%91%98%E5%BF%83%E5%8F%B0_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "淇县 — 维基百科",

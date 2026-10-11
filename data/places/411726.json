@@ -117,7 +117,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411726-1.jpg",
+      "caption": "铜山（泌阳县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260906_Mount_Tong.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/12/20260906_Mount_Tong.jpg"
+    },
+    {
+      "src": "assets/img/411726-2.jpg",
+      "caption": "下河湾冶铁遗址（泌阳县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20251003_Xiahewan_Iron-Smelting_Site_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/44/20251003_Xiahewan_Iron-Smelting_Site_01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "泌阳县 — 维基百科",

@@ -50,7 +50,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411702-1.jpg",
+      "caption": "驻马店西站（驿城区）",
+      "credit": "Rr3961",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhumadian_West_Station_2022.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Zhumadian_West_Station_2022.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "驿城区 — 维基百科",

@@ -79,7 +79,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410225-1.jpg",
+      "caption": "焦裕禄纪念园（兰考县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260129_Memorial_Park_of_Jiao_Yulu_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/71/20260129_Memorial_Park_of_Jiao_Yulu_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "兰考县 — 维基百科",

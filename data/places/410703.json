@@ -37,7 +37,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410703-1.jpg",
+      "caption": "卫河公园（卫滨区）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20230108_Weihe_Park.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/8a/20230108_Weihe_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "卫滨区 — 维基百科",

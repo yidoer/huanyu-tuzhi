@@ -78,7 +78,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411728-1.jpg",
+      "caption": "遂平县城一带的景色（遂平县）",
+      "credit": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_near_Suiping,_Zhumadian.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/95/View_near_Suiping%2C_Zhumadian.jpg"
+    },
+    {
+      "src": "assets/img/411728-2.jpg",
+      "caption": "嵖岈山（遂平县）",
+      "credit": "Gary Todd",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chaya_Shan_13.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Chaya_Shan_13.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "遂平县 — 维基百科",

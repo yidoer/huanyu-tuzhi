@@ -79,7 +79,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410927-1.jpg",
+      "caption": "刘邓大军强渡黄河纪念碑（台前县）",
+      "credit": "1969社论",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Memorial_Monument_to_Liu_Bocheng_and_Deng_Xiaoping%27s_Army%27s_Crossing_of_the_Yellow_River_20251218.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Memorial_Monument_to_Liu_Bocheng_and_Deng_Xiaoping%27s_Army%27s_Crossing_of_the_Yellow_River_20251218.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "台前县 — 维基百科",

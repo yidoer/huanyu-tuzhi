@@ -79,7 +79,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410108-1.jpg",
+      "caption": "郑州黄河风景名胜区黄河母亲像（惠济区）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20070818_Statue_of_Yellow_River_the_Mother_in_Zhengzhou.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/ce/20070818_Statue_of_Yellow_River_the_Mother_in_Zhengzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410108-2.jpg",
+      "caption": "古荥汉代冶铁遗址一号炉（惠济区）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260322_Site_of_the_No._1_Furnace_of_Guxing_Iron_Smelting_Site.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e7/20260322_Site_of_the_No._1_Furnace_of_Guxing_Iron_Smelting_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "惠济区 — 维基百科",

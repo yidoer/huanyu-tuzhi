@@ -82,7 +82,24 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410212-1.jpg",
+      "caption": "朱仙镇岳飞庙（开封市祥符区）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250615_Zhuxian_Yue_Fei_Temple_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/51/20250615_Zhuxian_Yue_Fei_Temple_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410212-2.jpg",
+      "caption": "启封故城遗址（开封市祥符区）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250615_Site_of_Ancient_Qifeng_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/4d/20250615_Site_of_Ancient_Qifeng_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "祥符区 — 维基百科",

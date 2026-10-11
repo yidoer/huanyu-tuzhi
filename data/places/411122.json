@@ -67,7 +67,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/411122-1.jpg",
+      "caption": "小商桥（临颍县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240818_Xiaoshang_Bridge_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/60/20240818_Xiaoshang_Bridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/411122-2.jpg",
+      "caption": "临颍谯楼（临颍县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240818_Linying_Qiaolou_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/61/20240818_Linying_Qiaolou_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "临颍县 — 维基百科",

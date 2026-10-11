@@ -114,7 +114,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410526-1.jpg",
+      "caption": "明福寺塔（滑县）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20261006_Mingfu_Temple_Pagoda_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/91/20261006_Mingfu_Temple_Pagoda_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "滑县 — 维基百科",

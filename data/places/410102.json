@@ -91,7 +91,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/410102-1.jpg",
+      "caption": "郑州博物馆（中原区）",
+      "credit": "rheins",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%83%91%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86_-_Zhengzhou_Museum_-_2014.03_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E9%83%91%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86_-_Zhengzhou_Museum_-_2014.03_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/410102-2.jpg",
+      "caption": "郑州美术馆新馆（中原区）",
+      "credit": "Hillocks",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhengzhou_Art_Museum.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Zhengzhou_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "中原区 (郑州市) — 维基百科",
