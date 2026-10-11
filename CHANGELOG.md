@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.2] - 2026-10-11
+
+### Fixed
+
+- **Map was not interactive (zoom / hover / click dead).** `.map-status` uses
+  `display: grid`, which overrides the `[hidden]` attribute's UA `display: none`,
+  so an invisible full-screen status layer sat on top of the map and swallowed
+  every pointer event. Restore `[hidden] { display: none }` for the status and
+  tooltip, and make the status `pointer-events: none` even while shown.
+- Selecting a leaf county no longer probes for a missing boundary file
+  (`geo/{adcode}.json`), removing a console 404; the index `level` field marks
+  counties as terminals, and direct county URLs skip the lookup too.
+
 ## [1.5.1] - 2026-10-11
 
 ### Added

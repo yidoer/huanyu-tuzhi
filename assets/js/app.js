@@ -74,9 +74,13 @@
     renderBreadcrumb(id);
 
     let raw = null;
-    try {
-      raw = await Store.childGeo(id === "world" ? "world" : id);
-    } catch (_) { raw = null; }
+    const selfItem = indexMap.get(id);
+    const isLeaf = id !== "world" && selfItem && selfItem.level === "county";
+    if (!isLeaf) {
+      try {
+        raw = await Store.childGeo(id === "world" ? "world" : id);
+      } catch (_) { raw = null; }
+    }
 
     // 无下级边界（未收录，或本身是末端区县）：只显示条目，不报错
     if (!raw) {
@@ -146,8 +150,13 @@
 
     const targetId = isWorld ? (Store.worldIdToAdcode(rid) || rid) : rid;
 
-    // 1) 推近放大该板块（世界地图上的非中国国家无下级，仅高亮）
-    const drill = isWorld ? !!Store.worldIdToAdcode(rid) : !!(await Store.childGeo(rid));
+    // 是否可下钻：区县已是末端（无下级边界），直接跳过网络探测，
+    // 避免每次点选都产生一次 404。
+    const it = indexMap.get(targetId);
+    let drill;
+    if (isWorld) drill = !!Store.worldIdToAdcode(rid);
+    else if (it && it.level === "county") drill = false;
+    else drill = !!(await Store.childGeo(rid));
     if (feature && drill) {
       navigating = true;
       await MapView.flyToRegion(feature);

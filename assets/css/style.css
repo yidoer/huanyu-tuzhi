@@ -191,7 +191,10 @@ body::before {
 .map-status {
   position: absolute; inset: 0; display: grid; place-items: center;
   color: var(--ink-dim); font-size: 14px; text-align: center; padding: 24px;
+  pointer-events: none;   /* 即便显示也不遮挡地图交互 */
 }
+/* 注意：display:grid 会覆盖 [hidden] 的 UA 规则，必须显式恢复 */
+.map-status[hidden], .map-tooltip[hidden] { display: none; }
 .map-status.error { color: var(--danger); }
 .map-hint {
   position: absolute; left: 14px; bottom: 14px; z-index: 10;
