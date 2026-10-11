@@ -1,71 +1,43 @@
-/* 寰宇图志 — 全站样式（液态玻璃 · 光影）
+/* 寰宇图志 — 全站样式（Claude 浅色系 · 液态玻璃）
  *
- * 设计基调：温润的浅色底 + 半透明磨砂玻璃面板，光影层次分明、界面干净。
- * 板块（地图区域）以玻璃质感呈现，悬停轻抬、选中亮起。
+ * 配色取 Claude 的暖调浅色：奶油底 + 墨色文字 + Claude 橙点缀。
+ * 半透明磨砂玻璃面板，光影层次分明、界面干净。
  * 仅用 transform / opacity 做过渡，遵守 prefers-reduced-motion。
  */
 
 :root {
-  /* 底色与文字 */
-  --bg:          #e9eef6;
-  --bg-deep:     #dbe3ef;
-  --ink:         #1b2430;
-  --ink-dim:     #5a6a7d;
-  --ink-faint:   #8a99ab;
+  /* 底色与文字（Claude 暖白） */
+  --bg:          #FAF9F5;
+  --bg-deep:     #F0EEE6;
+  --ink:         #1F1E1D;
+  --ink-dim:     #6B6862;
+  --ink-faint:   #9A968D;
 
   /* 玻璃 */
-  --glass:       rgba(255, 255, 255, .58);
-  --glass-2:     rgba(255, 255, 255, .78);
-  --glass-line:  rgba(255, 255, 255, .85);
-  --edge:        rgba(120, 142, 172, .22);
-  --edge-soft:   rgba(120, 142, 172, .13);
+  --glass:       rgba(255, 255, 255, .62);
+  --glass-2:     rgba(255, 255, 255, .84);
+  --glass-line:  rgba(255, 255, 255, .92);
+  --edge:        rgba(31, 30, 29, .13);
+  --edge-soft:   rgba(31, 30, 29, .075);
 
-  /* 主题色：中原土金 / 山水青 */
-  --accent:      #b0812a;
-  --accent-soft: rgba(176, 129, 42, .14);
-  --accent-2:    #2f7d68;
-  --accent-2-soft: rgba(47, 125, 104, .14);
-  --danger:      #b4573f;
+  /* 主题色：Claude 橙 / 柔和橄榄 */
+  --accent:      #D97757;
+  --accent-soft: rgba(217, 119, 87, .14);
+  --accent-2:    #7C8B6F;
+  --accent-2-soft: rgba(124, 139, 111, .16);
+  --danger:      #B4573F;
 
   /* 板块 */
-  --region:      rgba(146, 166, 198, .28);
-  --region-hi:   rgba(255, 255, 255, .9);
-  --region-on:   rgba(176, 129, 42, .9);
+  --region:      rgba(186, 176, 158, .30);
+  --region-hi:   rgba(255, 255, 255, .95);
+  --region-on:   rgba(217, 119, 87, .9);
 
-  /* 形状与阴影 */
+  /* 形状与阴影（暖调阴影） */
   --radius:      16px;
   --radius-sm:   10px;
-  --shadow-lg:   0 18px 48px -18px rgba(40, 60, 95, .45), 0 2px 8px rgba(40, 60, 95, .06);
-  --shadow-sm:   0 6px 18px -8px rgba(40, 60, 95, .35);
-  --ring:        0 0 0 3px rgba(176, 129, 42, .35);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg:          #0e131a;
-    --bg-deep:     #131a24;
-    --ink:         #e6ecf4;
-    --ink-dim:     #97a6b8;
-    --ink-faint:   #6c7b8d;
-
-    --glass:       rgba(38, 48, 62, .55);
-    --glass-2:     rgba(48, 60, 76, .72);
-    --glass-line:  rgba(255, 255, 255, .10);
-    --edge:        rgba(150, 172, 200, .16);
-    --edge-soft:   rgba(150, 172, 200, .09);
-
-    --accent:      #d9ae52;
-    --accent-soft: rgba(217, 174, 82, .16);
-    --accent-2:    #58b79c;
-    --accent-2-soft: rgba(88, 183, 156, .16);
-
-    --region:      rgba(120, 150, 190, .20);
-    --region-hi:   rgba(120, 160, 210, .42);
-    --region-on:   rgba(217, 174, 82, .85);
-
-    --shadow-lg:   0 20px 52px -18px rgba(0, 0, 0, .7), 0 2px 8px rgba(0, 0, 0, .3);
-    --shadow-sm:   0 8px 20px -10px rgba(0, 0, 0, .6);
-  }
+  --shadow-lg:   0 20px 50px -20px rgba(60, 50, 40, .38), 0 2px 8px rgba(60, 50, 40, .05);
+  --shadow-sm:   0 6px 18px -8px rgba(60, 50, 40, .28);
+  --ring:        0 0 0 3px rgba(217, 119, 87, .35);
 }
 
 * { box-sizing: border-box; }
@@ -87,8 +59,8 @@ body::before {
   content: "";
   position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background:
-    radial-gradient(58% 46% at 16% 12%, rgba(176, 129, 42, .10), transparent 62%),
-    radial-gradient(52% 48% at 88% 82%, rgba(47, 125, 104, .10), transparent 60%),
+    radial-gradient(58% 46% at 16% 12%, rgba(217, 119, 87, .12), transparent 62%),
+    radial-gradient(52% 48% at 88% 82%, rgba(124, 139, 111, .12), transparent 60%),
     linear-gradient(160deg, var(--bg), var(--bg-deep));
 }
 
@@ -116,10 +88,10 @@ body::before {
 }
 .logo-mark {
   width: 30px; height: 30px; border-radius: 9px;
-  background: linear-gradient(145deg, #d9b969, var(--accent));
-  color: #2a1c00;
+  background: linear-gradient(145deg, #E08E6E, var(--accent));
+  color: #FFF7F2;
   display: grid; place-items: center; font-size: 17px; font-weight: 900;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), 0 4px 10px -3px rgba(176, 129, 42, .6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55), 0 4px 10px -3px rgba(217, 119, 87, .55);
 }
 .breadcrumb { flex: 1; display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--ink-dim); overflow-x: auto; white-space: nowrap; }
 .breadcrumb::-webkit-scrollbar { display: none; }
@@ -135,7 +107,7 @@ body::before {
   color: var(--ink-dim);
   border: 1px solid var(--glass-line); border-radius: 10px;
   padding: 6px 14px; font-size: 13px; cursor: pointer; font-family: inherit;
-  box-shadow: 0 1px 2px rgba(40, 60, 95, .05);
+  box-shadow: 0 1px 2px rgba(60, 50, 40, .05);
   transition: color .18s, border-color .18s, transform .18s, box-shadow .18s;
 }
 .ghost-btn:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); box-shadow: var(--shadow-sm); }
@@ -170,7 +142,7 @@ body::before {
   stroke: var(--edge);
   stroke-width: .8px;
   transform: translateY(-2px);
-  filter: drop-shadow(0 8px 16px rgba(40, 60, 95, .28));
+  filter: drop-shadow(0 8px 16px rgba(60, 50, 40, .24));
 }
 .region.active {
   fill: var(--region-on);
@@ -209,31 +181,41 @@ body::before {
   text-anchor: middle; paint-order: stroke;
   stroke: rgba(255, 255, 255, .9); stroke-width: 2.6px; stroke-linejoin: round;
 }
-@media (prefers-color-scheme: dark) {
-  .map-label { stroke: rgba(14, 19, 26, .85); }
-}
 
-/* ---------- 条目浮窗 + 地图旁按钮 ---------- */
+/* ---------- 条目浮窗（居中）+ 背景虚化 + 地图旁按钮 ---------- */
+/* 背景虚化层：浮窗打开时遮住并模糊地图 */
+.panel-scrim {
+  position: absolute; inset: 0; z-index: 24;
+  background: color-mix(in srgb, var(--bg) 34%, transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(1.15);
+  backdrop-filter: blur(14px) saturate(1.15);
+  opacity: 0; pointer-events: none;
+  transition: opacity .3s ease;
+}
+.panel-scrim.show { opacity: 1; pointer-events: auto; }
+
+/* 居中浮窗：上下左右留白，内容超高时自身滚动 */
 .place-panel {
   position: absolute;
-  top: 16px; right: 16px; bottom: 16px;
-  width: min(392px, calc(100% - 32px));
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(720px, calc(100% - 40px));
+  max-height: calc(100% - 48px);
   z-index: 25;
-  background: var(--glass);
-  -webkit-backdrop-filter: blur(26px) saturate(1.6);
-  backdrop-filter: blur(26px) saturate(1.6);
+  background: var(--glass-2);
+  -webkit-backdrop-filter: blur(30px) saturate(1.7);
+  backdrop-filter: blur(30px) saturate(1.7);
   border: 1px solid var(--glass-line);
   border-radius: var(--radius);
   box-shadow: var(--shadow-lg);
   display: flex; flex-direction: column;
   overflow: hidden;
-  transform-origin: top right;
-  transition: opacity .28s cubic-bezier(.22, .61, .36, 1),
-              transform .28s cubic-bezier(.22, .61, .36, 1);
+  transition: opacity .3s cubic-bezier(.22, .61, .36, 1),
+              transform .3s cubic-bezier(.22, .61, .36, 1);
 }
 .place-panel.closed {
   opacity: 0;
-  transform: translateX(16px) scale(.97);
+  transform: translate(-50%, -50%) scale(.96);
   pointer-events: none;
 }
 
@@ -321,7 +303,7 @@ body::before {
   font-size: 12px; padding: 4px 11px; border-radius: 9px;
   background: var(--glass-2); border: 1px solid var(--glass-line);
   color: var(--ink); text-decoration: none; cursor: pointer;
-  box-shadow: 0 1px 2px rgba(40, 60, 95, .05);
+  box-shadow: 0 1px 2px rgba(60, 50, 40, .05);
   transition: color .18s, border-color .18s, transform .18s, box-shadow .18s;
 }
 .child-chip:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); box-shadow: var(--shadow-sm); }
@@ -347,7 +329,7 @@ body::before {
 .sight-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .badge {
   font-size: 10px; padding: 1px 8px; border-radius: 5px;
-  background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(176, 129, 42, .35);
+  background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(217, 119, 87, .35);
 }
 
 /* 键值列表（名人/非遗/饮食） */
@@ -411,10 +393,7 @@ body::before {
 @media (max-width: 900px) {
   .site-main { height: auto; }
   .map-stage { height: 76vh; min-height: 420px; }
-  .place-panel {
-    top: 12px; right: 12px; bottom: 12px;
-    width: calc(100% - 24px);
-  }
+  .place-panel { width: calc(100% - 24px); max-height: calc(100% - 24px); }
   .panel-fab { right: 12px; top: 12px; }
   .site-footer { flex-direction: column; height: auto; padding: 10px 18px; gap: 4px; }
 }

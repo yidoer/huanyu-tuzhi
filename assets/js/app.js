@@ -7,6 +7,7 @@
   const panelEl = document.getElementById("panel");
   const fabEl = document.getElementById("panel-fab");
   const closePanelEl = document.getElementById("btn-close-panel");
+  const scrimEl = document.getElementById("panel-scrim");
 
   // adcode → 父级，用于面包屑。世界为根。
   // 中国省级父级统一为 100000；河南各市父级 410000（由数据可推，但这里显式列出便于离线）。
@@ -30,10 +31,12 @@
   // ---------- 条目浮窗 ----------
   function openPanel() {
     panelEl.classList.remove("closed");
+    scrimEl.classList.add("show");
     fabEl.setAttribute("aria-expanded", "true");
   }
   function closePanel() {
     panelEl.classList.add("closed");
+    scrimEl.classList.remove("show");
     fabEl.setAttribute("aria-expanded", "false");
   }
   function panelOpen() { return !panelEl.classList.contains("closed"); }
@@ -227,6 +230,7 @@
       if (panelOpen()) closePanel(); else openPanel();
     });
     closePanelEl.addEventListener("click", closePanel);
+    scrimEl.addEventListener("click", closePanel);
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && panelOpen()) closePanel();
     });

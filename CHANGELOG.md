@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.2] - 2026-10-11
+
+### Changed
+
+- **Entry details are a centered modal with a blurred backdrop.** The floating
+  card is now centred (max 720px, symmetric), and opening it dims and blurs the
+  map behind a scrim (click the scrim, the close control, or press Esc to
+  dismiss). It scrolls internally when the entry is long.
+- **Claude light palette across the whole page.** Replaced the blue-grey theme
+  with Claude's warm cream background (`#FAF9F5`), ink text, and Claude orange
+  (`#D97757`) accents, with warm-tinted shadows and a warm tan map fill. The
+  dark-mode variant was removed in favour of a single light theme.
+
 ## [1.6.1] - 2026-10-11
 
 ### Changed
