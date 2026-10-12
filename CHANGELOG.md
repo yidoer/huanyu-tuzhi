@@ -16,6 +16,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Anhui (34) completed.** All 121 city/county entries across the 16
+  prefecture-level cities moved from `待补充` to `草稿`, built from 中文维基百科
+  (S2) plus the 全国重点文物保护单位 register (S1, 安徽省文化和旅游厅) and the
+  国家级非遗名录 (S1, ihchina.cn); `sights` and `heritage` come from those
+  registers, every item carrying its own source URL. Seventeen entries carry
+  freely licensed Wikimedia Commons photographs, localized into `assets/img/`.
+  Fields with no verifiable source were left empty.
+- **Hubei 宜昌市 (4205) and 襄阳市 (4206) enriched.** All 24 city/county
+  entries — 宜昌市, 西陵区, 伍家岗区, 点军区, 猇亭区, 夷陵区, 远安县, 兴山县,
+  秭归县, 长阳土家族自治县, 五峰土家族自治县, 宜都市, 当阳市, 枝江市;
+  襄阳市, 襄城区, 樊城区, 襄州区, 南漳县, 谷城县, 保康县, 老河口市, 枣阳市,
+  宜城市 — moved from `待补充` to `草稿`, built by
+  `tools/_corpus/build_4205_4206.py` from the corpus and the tiered indexes.
+  `sights` comes from the 湖北省 1—8 批次全国重点文物保护单位名录 (S1);
+  `heritage` from the 国家级非遗名录 (S1), which the county index was missing
+  for several places (宜昌丝竹, 下堡坪民间故事, 都镇湾故事, 越调 at 谷城县,
+  老河口锣鼓架子, and the fourth-batch 撒叶儿嗬 extension at 五峰) — those
+  are now recorded. Three freely licensed Commons photographs (三峡大坝船闸
+  at 宜昌市, 点军区, 三峡人家 at 夷陵区) were added and localized. Fields
+  with no verifiable source were left empty.
+- **Hubei 黄石市 (4202) and 十堰市 (4203) enriched.** All 16 city/county
+  entries — 黄石市, 黄石港区, 西塞山区, 下陆区, 铁山区, 阳新县, 大冶市;
+  十堰市, 茅箭区, 张湾区, 郧阳区, 郧西县, 竹山县, 竹溪县, 房县, 丹江口市 —
+  moved from `待补充` to `草稿`, built by `tools/_corpus/build_4202_4203.py`
+  from the corpus and the tiered indexes. `sights` comes from the 湖北省
+  1—8 批次全国重点文物保护单位名录 (S1) plus provincial lists; `heritage`
+  from the 国家级非遗名录 (S1). 武当山古建筑群 (UNESCO, ref. 705, 1994) is
+  recorded at both 十堰市 and 丹江口市. Eight freely licensed Commons images
+  were added and localized. Fields with no verifiable source were left empty.
 - **Henan city and county entries enriched from tiered sources.** The
   city/county layer was filled in from official and secondary sources, every
   substantive item carrying its own source URL. Coverage across the 174

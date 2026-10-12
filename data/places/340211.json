@@ -1,0 +1,87 @@
+{
+  "alias": "",
+  "summary": "繁昌区位于安徽省南部、长江南岸，2020 年撤县设区；境内有繁昌窑遗址、人字洞遗址等。区域总面积约 584 平方公里，常住人口约 24 万。区人民政府驻繁阳镇。",
+  "stats": {
+    "面积": "584.28 平方公里（区划表）；约 584 平方公里",
+    "常住人口": "243,907 人（2020 年第七次全国人口普查）；约 24 万",
+    "行政区划": "6 个镇",
+    "政府驻地": "繁阳镇繁阳大道1号",
+    "GDP": "298.5 亿元（2019 年）"
+  },
+  "climate": {},
+  "admin": "繁昌区下辖繁阳镇、荻港镇、孙村镇、平铺镇、新港镇、峨山镇 6 个镇。",
+  "history": "东晋侨置繁昌县；隋开皇九年（589 年）废入当涂；南唐升元年间（937—943 年）复置，属江宁府；北宋太平兴国二年（977 年）与芜湖县同属太平州；明清隶太平府；1983 年划入芜湖市；2020 年撤县设繁昌区。",
+  "timeline": [
+    {
+      "period": "937—943年",
+      "event": "南唐升元年间复置繁昌县，属江宁府。",
+      "source": "https://zh.wikipedia.org/wiki/繁昌区"
+    },
+    {
+      "period": "1983年",
+      "event": "繁昌县划入芜湖市。",
+      "source": "https://zh.wikipedia.org/wiki/繁昌区"
+    },
+    {
+      "period": "2020年7月",
+      "event": "撤销繁昌县，设立芜湖市繁昌区。",
+      "source": "https://zh.wikipedia.org/wiki/繁昌区"
+    }
+  ],
+  "layout": "位于安徽省南部、长江南岸；宁铜铁路（繁昌站）、宁安客专（繁昌西站），沪渝高速、巢黄高速过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "繁昌窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "繁昌区",
+      "desc": "宋代瓷窑遗址。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "人字洞遗址",
+      "level": "全国重点文物保护单位",
+      "where": "繁昌区",
+      "desc": "早更新世早期古人类活动遗址，年代约 200 万—240 万年前。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "马仁奇峰",
+      "level": "",
+      "where": "繁昌区",
+      "desc": "自然风景区。",
+      "source": "https://zh.wikipedia.org/wiki/繁昌区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "sources": [
+    {
+      "title": "繁昌区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/繁昌区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名录",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅（文物局）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "adcode": "340211",
+  "name": "繁昌区",
+  "level": "county",
+  "parent": "340200",
+  "center": [
+    118.201349,
+    31.080896
+  ],
+  "districts": [],
+  "status": "草稿",
+  "updated": "2026-10-13",
+  "images": []
+}

@@ -1,0 +1,74 @@
+{
+  "adcode": "420505",
+  "name": "猇亭区",
+  "alias": "",
+  "level": "county",
+  "parent": "420500",
+  "center": [
+    111.427642,
+    30.530744
+  ],
+  "status": "草稿",
+  "summary": "猇亭区，宜昌市市辖区，1995 年 3 月设立，位于长江北岸，是宜昌市面积最小的市辖区之一。三国时期著名的夷陵之战（又称猇亭之战）即发生于这一带，区名即源出三国古战场猇亭。",
+  "stats": {
+    "面积": "127 平方千米",
+    "常住人口": "68,728 人（2020 年第七次全国人口普查）",
+    "政府驻地": "正大路 55 号",
+    "所属": "湖北省宜昌市",
+    "行政区划": "3 个街道办事处"
+  },
+  "climate": {},
+  "admin": "猇亭区下辖古老背街道、虎牙街道、云池街道 3 个街道办事处。",
+  "history": "1995 年 3 月 21 日，国务院批准成立宜昌市猇亭区。区名「猇亭」源出三国古战场猇亭：221 年七月刘备称帝三个月后以替关羽报仇为由挥兵东征，吴王孙权以陆逊率军应战，222 年八月陆逊在夷陵一带以火攻打败蜀汉军，此役又称猇亭之战。",
+  "timeline": [
+    {
+      "period": "222 年（三国·吴）",
+      "event": "陆逊在夷陵一带以火攻打败蜀汉军，史称夷陵之战或猇亭之战。",
+      "source": "https://zh.wikipedia.org/wiki/夷陵之战"
+    },
+    {
+      "period": "1995 年 3 月 21 日",
+      "event": "国务院批准成立宜昌市猇亭区。",
+      "source": "https://zh.wikipedia.org/wiki/宜昌市"
+    }
+  ],
+  "layout": "猇亭区位于长江北岸，东与枝江市相邻，西连伍家岗区，为宜昌市城区东出三峡的门户地带。318 国道过境，宜昌三峡机场（旧名黄龙寺机场）地处猇亭区东部，是湖北省第二大航空港。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "猇亭区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/猇亭区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "夷陵之战 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/夷陵之战",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "宜昌市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宜昌市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "猇亭区行政区划边界（DataV.GeoAtlas，见420500）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-12"
+}

@@ -1,0 +1,131 @@
+{
+  "adcode": "340722",
+  "name": "枞阳县",
+  "alias": "",
+  "level": "county",
+  "parent": "340700",
+  "center": [
+    117.222027,
+    30.700615
+  ],
+  "status": "草稿",
+  "summary": "枞阳县，铜陵市辖县，位于安徽省中南部、长江北岸，境内有浮山等名胜。区域总面积1,470.45 平方公里，常住人口约 46.9 万人（2020 年第七次全国人口普查）。2015 年经国务院批准由安庆市划归铜陵市管辖。",
+  "stats": {
+    "面积": "1,470.45 平方公里",
+    "常住人口": "469,051 人（2020 年第七次全国人口普查）",
+    "行政区划": "15 个镇、4 个乡",
+    "政府驻地": "枞阳镇",
+    "所属": "安徽省铜陵市（2015 年前属安庆市）"
+  },
+  "climate": {
+    "气候类型": "北亚热带湿润气候区",
+    "年平均气温": "16.5℃",
+    "年降水量": "1,326.5 毫米",
+    "无霜期": "251 天",
+    "年日照时数": "2,065.9 小时"
+  },
+  "admin": "枞阳县下辖横埠镇、项铺镇、钱桥镇、麒麟镇、义津镇、浮山镇、会宫镇、官埠桥镇、钱铺镇、金社镇、白柳镇、雨坛镇、枞阳镇、𠙶山镇、汤沟镇 15 个镇，白梅乡 1 个乡，及枞阳经济开发区。",
+  "history": "西周时为宗子国；汉武帝元封五年（前 106 年）置枞阳县，属庐江郡；隋开皇十八年（598 年）改同安县；唐至德二年（757 年）改桐城县。1949 年析桐城等地设桐庐县，1951 年更名湖东县，1955 年改称枞阳县，先后属安庆专区、安庆地区、安庆市。2015 年国务院批复将枞阳县由安庆市划归铜陵市管辖。",
+  "timeline": [
+    {
+      "period": "汉武帝元封五年（前106年）",
+      "event": "置枞阳县，属庐江郡。",
+      "source": "https://zh.wikipedia.org/wiki/枞阳县"
+    },
+    {
+      "period": "唐至德二年（757年）",
+      "event": "改同安县为桐城县。",
+      "source": "https://zh.wikipedia.org/wiki/枞阳县"
+    },
+    {
+      "period": "1955年7月1日",
+      "event": "更名为枞阳县。",
+      "source": "https://zh.wikipedia.org/wiki/枞阳县"
+    },
+    {
+      "period": "2015年",
+      "event": "枞阳县由安庆市划归铜陵市管辖。",
+      "source": "https://zh.wikipedia.org/wiki/枞阳县"
+    }
+  ],
+  "layout": "枞阳县位于安徽省中南部、长江北岸，属庐（江）枞（阳）火山岩盆地。地势北高南低，低山丘陵岗冲相间，滨江环湖；长江绕县境自西南至东北环行，境内有陈瑶湖、白荡湖、菜子湖等湖泊。",
+  "customs": "枞阳方言属江淮官话黄孝片（安庆话）。枞阳为桐城派故里，方苞、刘大櫆、姚鼐等桐城派代表人物皆出于此。",
+  "sights": [
+    {
+      "name": "浮山摩崖石刻",
+      "level": "全国重点文物保护单位",
+      "where": "枞阳县浮山镇",
+      "desc": "唐至民国摩崖石刻，分布于浮山。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "汤家墩遗址",
+      "level": "全国重点文物保护单位",
+      "where": "枞阳县",
+      "desc": "商周时期古遗址。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "阮鹗墓石刻",
+      "level": "全国重点文物保护单位",
+      "where": "枞阳县",
+      "desc": "明代墓葬石刻。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "浮山风景名胜区",
+      "level": "国家地质公园、国家森林公园",
+      "where": "枞阳县浮山镇",
+      "desc": "火山岩地貌山水名胜，林壑幽静。",
+      "source": "https://zh.wikipedia.org/wiki/枞阳县"
+    }
+  ],
+  "people": [
+    {
+      "name": "方苞",
+      "era": "清",
+      "note": "桐城派创始人之一，枞阳人。",
+      "source": "https://zh.wikipedia.org/wiki/枞阳县"
+    },
+    {
+      "name": "刘大櫆",
+      "era": "清",
+      "note": "桐城派代表人物，枞阳人。",
+      "source": "https://zh.wikipedia.org/wiki/枞阳县"
+    },
+    {
+      "name": "姚鼐",
+      "era": "清",
+      "note": "桐城派集大成者，枞阳人。",
+      "source": "https://zh.wikipedia.org/wiki/枞阳县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "枞阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/枞阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名录",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    },
+    {
+      "title": "铜陵市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/340700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

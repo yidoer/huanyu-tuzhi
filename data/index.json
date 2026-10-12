@@ -1,5 +1,5 @@
 {
-  "count": 209,
+  "count": 445,
   "places": [
     {
       "adcode": "100000",
@@ -282,6 +282,134 @@
       "has_content": true
     },
     {
+      "adcode": "340100",
+      "name": "合肥市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340200",
+      "name": "芜湖市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340300",
+      "name": "蚌埠市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340400",
+      "name": "淮南市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340500",
+      "name": "马鞍山市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340600",
+      "name": "淮北市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340700",
+      "name": "铜陵市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340800",
+      "name": "安庆市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341000",
+      "name": "黄山市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341100",
+      "name": "滁州市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341200",
+      "name": "阜阳市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341300",
+      "name": "宿州市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341500",
+      "name": "六安市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341600",
+      "name": "亳州市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341700",
+      "name": "池州市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341800",
+      "name": "宣城市",
+      "level": "city",
+      "parent": "340000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
       "adcode": "410100",
       "name": "郑州市",
       "level": "city",
@@ -422,6 +550,974 @@
       "name": "济源市",
       "level": "city",
       "parent": "410000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420100",
+      "name": "武汉市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420200",
+      "name": "黄石市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420300",
+      "name": "十堰市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420500",
+      "name": "宜昌市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420600",
+      "name": "襄阳市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420700",
+      "name": "鄂州市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420800",
+      "name": "荆门市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420900",
+      "name": "孝感市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421000",
+      "name": "荆州市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421100",
+      "name": "黄冈市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421200",
+      "name": "咸宁市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421300",
+      "name": "随州市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "422800",
+      "name": "恩施土家族苗族自治州",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "429004",
+      "name": "仙桃市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "429005",
+      "name": "潜江市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "429006",
+      "name": "天门市",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "429021",
+      "name": "神农架林区",
+      "level": "city",
+      "parent": "420000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340102",
+      "name": "瑶海区",
+      "level": "county",
+      "parent": "340100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340103",
+      "name": "庐阳区",
+      "level": "county",
+      "parent": "340100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340104",
+      "name": "蜀山区",
+      "level": "county",
+      "parent": "340100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340111",
+      "name": "包河区",
+      "level": "county",
+      "parent": "340100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340121",
+      "name": "长丰县",
+      "level": "county",
+      "parent": "340100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340122",
+      "name": "肥东县",
+      "level": "county",
+      "parent": "340100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340123",
+      "name": "肥西县",
+      "level": "county",
+      "parent": "340100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340124",
+      "name": "庐江县",
+      "level": "county",
+      "parent": "340100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340181",
+      "name": "巢湖市",
+      "level": "county",
+      "parent": "340100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340202",
+      "name": "镜湖区",
+      "level": "county",
+      "parent": "340200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340207",
+      "name": "鸠江区",
+      "level": "county",
+      "parent": "340200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340209",
+      "name": "弋江区",
+      "level": "county",
+      "parent": "340200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340210",
+      "name": "湾沚区",
+      "level": "county",
+      "parent": "340200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340211",
+      "name": "繁昌区",
+      "level": "county",
+      "parent": "340200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340223",
+      "name": "南陵县",
+      "level": "county",
+      "parent": "340200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340281",
+      "name": "无为市",
+      "level": "county",
+      "parent": "340200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340302",
+      "name": "龙子湖区",
+      "level": "county",
+      "parent": "340300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340303",
+      "name": "蚌山区",
+      "level": "county",
+      "parent": "340300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340304",
+      "name": "禹会区",
+      "level": "county",
+      "parent": "340300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340311",
+      "name": "淮上区",
+      "level": "county",
+      "parent": "340300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340321",
+      "name": "怀远县",
+      "level": "county",
+      "parent": "340300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340322",
+      "name": "五河县",
+      "level": "county",
+      "parent": "340300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340323",
+      "name": "固镇县",
+      "level": "county",
+      "parent": "340300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340402",
+      "name": "大通区",
+      "level": "county",
+      "parent": "340400",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340403",
+      "name": "田家庵区",
+      "level": "county",
+      "parent": "340400",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340404",
+      "name": "谢家集区",
+      "level": "county",
+      "parent": "340400",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340405",
+      "name": "八公山区",
+      "level": "county",
+      "parent": "340400",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340406",
+      "name": "潘集区",
+      "level": "county",
+      "parent": "340400",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340421",
+      "name": "凤台县",
+      "level": "county",
+      "parent": "340400",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340422",
+      "name": "寿县",
+      "level": "county",
+      "parent": "340400",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340503",
+      "name": "花山区",
+      "level": "county",
+      "parent": "340500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340504",
+      "name": "雨山区",
+      "level": "county",
+      "parent": "340500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340506",
+      "name": "博望区",
+      "level": "county",
+      "parent": "340500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340521",
+      "name": "当涂县",
+      "level": "county",
+      "parent": "340500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340522",
+      "name": "含山县",
+      "level": "county",
+      "parent": "340500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340523",
+      "name": "和县",
+      "level": "county",
+      "parent": "340500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340602",
+      "name": "杜集区",
+      "level": "county",
+      "parent": "340600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340603",
+      "name": "相山区",
+      "level": "county",
+      "parent": "340600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340604",
+      "name": "烈山区",
+      "level": "county",
+      "parent": "340600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340621",
+      "name": "濉溪县",
+      "level": "county",
+      "parent": "340600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340705",
+      "name": "铜官区",
+      "level": "county",
+      "parent": "340700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340706",
+      "name": "义安区",
+      "level": "county",
+      "parent": "340700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340711",
+      "name": "郊区",
+      "level": "county",
+      "parent": "340700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340722",
+      "name": "枞阳县",
+      "level": "county",
+      "parent": "340700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340802",
+      "name": "迎江区",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340803",
+      "name": "大观区",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340811",
+      "name": "宜秀区",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340822",
+      "name": "怀宁县",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340825",
+      "name": "太湖县",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340826",
+      "name": "宿松县",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340827",
+      "name": "望江县",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340828",
+      "name": "岳西县",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340881",
+      "name": "桐城市",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "340882",
+      "name": "潜山市",
+      "level": "county",
+      "parent": "340800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341002",
+      "name": "屯溪区",
+      "level": "county",
+      "parent": "341000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341003",
+      "name": "黄山区",
+      "level": "county",
+      "parent": "341000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341004",
+      "name": "徽州区",
+      "level": "county",
+      "parent": "341000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341021",
+      "name": "歙县",
+      "level": "county",
+      "parent": "341000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341022",
+      "name": "休宁县",
+      "level": "county",
+      "parent": "341000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341023",
+      "name": "黟县",
+      "level": "county",
+      "parent": "341000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341024",
+      "name": "祁门县",
+      "level": "county",
+      "parent": "341000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341102",
+      "name": "琅琊区",
+      "level": "county",
+      "parent": "341100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341103",
+      "name": "南谯区",
+      "level": "county",
+      "parent": "341100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341122",
+      "name": "来安县",
+      "level": "county",
+      "parent": "341100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341124",
+      "name": "全椒县",
+      "level": "county",
+      "parent": "341100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341125",
+      "name": "定远县",
+      "level": "county",
+      "parent": "341100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341126",
+      "name": "凤阳县",
+      "level": "county",
+      "parent": "341100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341181",
+      "name": "天长市",
+      "level": "county",
+      "parent": "341100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341182",
+      "name": "明光市",
+      "level": "county",
+      "parent": "341100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341202",
+      "name": "颍州区",
+      "level": "county",
+      "parent": "341200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341203",
+      "name": "颍东区",
+      "level": "county",
+      "parent": "341200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341204",
+      "name": "颍泉区",
+      "level": "county",
+      "parent": "341200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341221",
+      "name": "临泉县",
+      "level": "county",
+      "parent": "341200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341222",
+      "name": "太和县",
+      "level": "county",
+      "parent": "341200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341225",
+      "name": "阜南县",
+      "level": "county",
+      "parent": "341200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341226",
+      "name": "颍上县",
+      "level": "county",
+      "parent": "341200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341282",
+      "name": "界首市",
+      "level": "county",
+      "parent": "341200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341302",
+      "name": "埇桥区",
+      "level": "county",
+      "parent": "341300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341321",
+      "name": "砀山县",
+      "level": "county",
+      "parent": "341300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341322",
+      "name": "萧县",
+      "level": "county",
+      "parent": "341300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341323",
+      "name": "灵璧县",
+      "level": "county",
+      "parent": "341300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341324",
+      "name": "泗县",
+      "level": "county",
+      "parent": "341300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341502",
+      "name": "金安区",
+      "level": "county",
+      "parent": "341500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341503",
+      "name": "裕安区",
+      "level": "county",
+      "parent": "341500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341504",
+      "name": "叶集区",
+      "level": "county",
+      "parent": "341500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341522",
+      "name": "霍邱县",
+      "level": "county",
+      "parent": "341500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341523",
+      "name": "舒城县",
+      "level": "county",
+      "parent": "341500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341524",
+      "name": "金寨县",
+      "level": "county",
+      "parent": "341500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341525",
+      "name": "霍山县",
+      "level": "county",
+      "parent": "341500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341602",
+      "name": "谯城区",
+      "level": "county",
+      "parent": "341600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341621",
+      "name": "涡阳县",
+      "level": "county",
+      "parent": "341600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341622",
+      "name": "蒙城县",
+      "level": "county",
+      "parent": "341600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341623",
+      "name": "利辛县",
+      "level": "county",
+      "parent": "341600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341702",
+      "name": "贵池区",
+      "level": "county",
+      "parent": "341700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341721",
+      "name": "东至县",
+      "level": "county",
+      "parent": "341700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341722",
+      "name": "石台县",
+      "level": "county",
+      "parent": "341700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341723",
+      "name": "青阳县",
+      "level": "county",
+      "parent": "341700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341802",
+      "name": "宣州区",
+      "level": "county",
+      "parent": "341800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341821",
+      "name": "郎溪县",
+      "level": "county",
+      "parent": "341800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341823",
+      "name": "泾县",
+      "level": "county",
+      "parent": "341800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341824",
+      "name": "绩溪县",
+      "level": "county",
+      "parent": "341800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341825",
+      "name": "旌德县",
+      "level": "county",
+      "parent": "341800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341881",
+      "name": "宁国市",
+      "level": "county",
+      "parent": "341800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "341882",
+      "name": "广德市",
+      "level": "county",
+      "parent": "341800",
       "status": "草稿",
       "has_content": true
     },
@@ -1670,6 +2766,798 @@
       "name": "新蔡县",
       "level": "county",
       "parent": "411700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420102",
+      "name": "江岸区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420103",
+      "name": "江汉区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420104",
+      "name": "硚口区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420105",
+      "name": "汉阳区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420106",
+      "name": "武昌区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420107",
+      "name": "青山区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420111",
+      "name": "洪山区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420112",
+      "name": "东西湖区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420113",
+      "name": "汉南区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420114",
+      "name": "蔡甸区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420115",
+      "name": "江夏区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420116",
+      "name": "黄陂区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420117",
+      "name": "新洲区",
+      "level": "county",
+      "parent": "420100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420202",
+      "name": "黄石港区",
+      "level": "county",
+      "parent": "420200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420203",
+      "name": "西塞山区",
+      "level": "county",
+      "parent": "420200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420204",
+      "name": "下陆区",
+      "level": "county",
+      "parent": "420200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420205",
+      "name": "铁山区",
+      "level": "county",
+      "parent": "420200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420222",
+      "name": "阳新县",
+      "level": "county",
+      "parent": "420200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420281",
+      "name": "大冶市",
+      "level": "county",
+      "parent": "420200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420302",
+      "name": "茅箭区",
+      "level": "county",
+      "parent": "420300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420303",
+      "name": "张湾区",
+      "level": "county",
+      "parent": "420300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420304",
+      "name": "郧阳区",
+      "level": "county",
+      "parent": "420300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420322",
+      "name": "郧西县",
+      "level": "county",
+      "parent": "420300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420323",
+      "name": "竹山县",
+      "level": "county",
+      "parent": "420300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420324",
+      "name": "竹溪县",
+      "level": "county",
+      "parent": "420300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420325",
+      "name": "房县",
+      "level": "county",
+      "parent": "420300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420381",
+      "name": "丹江口市",
+      "level": "county",
+      "parent": "420300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420502",
+      "name": "西陵区",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420503",
+      "name": "伍家岗区",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420504",
+      "name": "点军区",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420505",
+      "name": "猇亭区",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420506",
+      "name": "夷陵区",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420525",
+      "name": "远安县",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420526",
+      "name": "兴山县",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420527",
+      "name": "秭归县",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420528",
+      "name": "长阳土家族自治县",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420529",
+      "name": "五峰土家族自治县",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420581",
+      "name": "宜都市",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420582",
+      "name": "当阳市",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420583",
+      "name": "枝江市",
+      "level": "county",
+      "parent": "420500",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420602",
+      "name": "襄城区",
+      "level": "county",
+      "parent": "420600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420606",
+      "name": "樊城区",
+      "level": "county",
+      "parent": "420600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420607",
+      "name": "襄州区",
+      "level": "county",
+      "parent": "420600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420624",
+      "name": "南漳县",
+      "level": "county",
+      "parent": "420600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420625",
+      "name": "谷城县",
+      "level": "county",
+      "parent": "420600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420626",
+      "name": "保康县",
+      "level": "county",
+      "parent": "420600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420682",
+      "name": "老河口市",
+      "level": "county",
+      "parent": "420600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420683",
+      "name": "枣阳市",
+      "level": "county",
+      "parent": "420600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420684",
+      "name": "宜城市",
+      "level": "county",
+      "parent": "420600",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420702",
+      "name": "梁子湖区",
+      "level": "county",
+      "parent": "420700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420703",
+      "name": "华容区",
+      "level": "county",
+      "parent": "420700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420704",
+      "name": "鄂城区",
+      "level": "county",
+      "parent": "420700",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420802",
+      "name": "东宝区",
+      "level": "county",
+      "parent": "420800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420804",
+      "name": "掇刀区",
+      "level": "county",
+      "parent": "420800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420822",
+      "name": "沙洋县",
+      "level": "county",
+      "parent": "420800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420881",
+      "name": "钟祥市",
+      "level": "county",
+      "parent": "420800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420882",
+      "name": "京山市",
+      "level": "county",
+      "parent": "420800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420902",
+      "name": "孝南区",
+      "level": "county",
+      "parent": "420900",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420921",
+      "name": "孝昌县",
+      "level": "county",
+      "parent": "420900",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420922",
+      "name": "大悟县",
+      "level": "county",
+      "parent": "420900",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420923",
+      "name": "云梦县",
+      "level": "county",
+      "parent": "420900",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420981",
+      "name": "应城市",
+      "level": "county",
+      "parent": "420900",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420982",
+      "name": "安陆市",
+      "level": "county",
+      "parent": "420900",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "420984",
+      "name": "汉川市",
+      "level": "county",
+      "parent": "420900",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421002",
+      "name": "沙市区",
+      "level": "county",
+      "parent": "421000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421003",
+      "name": "荆州区",
+      "level": "county",
+      "parent": "421000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421022",
+      "name": "公安县",
+      "level": "county",
+      "parent": "421000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421023",
+      "name": "监利市",
+      "level": "county",
+      "parent": "421000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421024",
+      "name": "江陵县",
+      "level": "county",
+      "parent": "421000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421081",
+      "name": "石首市",
+      "level": "county",
+      "parent": "421000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421083",
+      "name": "洪湖市",
+      "level": "county",
+      "parent": "421000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421087",
+      "name": "松滋市",
+      "level": "county",
+      "parent": "421000",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421102",
+      "name": "黄州区",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421121",
+      "name": "团风县",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421122",
+      "name": "红安县",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421123",
+      "name": "罗田县",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421124",
+      "name": "英山县",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421125",
+      "name": "浠水县",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421126",
+      "name": "蕲春县",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421127",
+      "name": "黄梅县",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421181",
+      "name": "麻城市",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421182",
+      "name": "武穴市",
+      "level": "county",
+      "parent": "421100",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421202",
+      "name": "咸安区",
+      "level": "county",
+      "parent": "421200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421221",
+      "name": "嘉鱼县",
+      "level": "county",
+      "parent": "421200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421222",
+      "name": "通城县",
+      "level": "county",
+      "parent": "421200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421223",
+      "name": "崇阳县",
+      "level": "county",
+      "parent": "421200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421224",
+      "name": "通山县",
+      "level": "county",
+      "parent": "421200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421281",
+      "name": "赤壁市",
+      "level": "county",
+      "parent": "421200",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421303",
+      "name": "曾都区",
+      "level": "county",
+      "parent": "421300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421321",
+      "name": "随县",
+      "level": "county",
+      "parent": "421300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "421381",
+      "name": "广水市",
+      "level": "county",
+      "parent": "421300",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "422801",
+      "name": "恩施市",
+      "level": "county",
+      "parent": "422800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "422802",
+      "name": "利川市",
+      "level": "county",
+      "parent": "422800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "422822",
+      "name": "建始县",
+      "level": "county",
+      "parent": "422800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "422823",
+      "name": "巴东县",
+      "level": "county",
+      "parent": "422800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "422825",
+      "name": "宣恩县",
+      "level": "county",
+      "parent": "422800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "422826",
+      "name": "咸丰县",
+      "level": "county",
+      "parent": "422800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "422827",
+      "name": "来凤县",
+      "level": "county",
+      "parent": "422800",
+      "status": "草稿",
+      "has_content": true
+    },
+    {
+      "adcode": "422828",
+      "name": "鹤峰县",
+      "level": "county",
+      "parent": "422800",
       "status": "草稿",
       "has_content": true
     }

@@ -1,0 +1,99 @@
+{
+  "adcode": "340504",
+  "name": "雨山区",
+  "alias": "",
+  "level": "county",
+  "parent": "340500",
+  "center": [
+    118.493104,
+    31.685912
+  ],
+  "status": "草稿",
+  "summary": "雨山区，马鞍山市市辖区，位于马鞍山市西部、长江南岸，为马鞍山市人民政府驻地所在。区域总面积 130 平方公里，区政府驻雨山街道红旗中路 1456 号。境内的采石矶为长江三矶之一，太白楼（谪仙楼）为长江三大名楼之一。",
+  "stats": {
+    "总面积": "130 平方千米",
+    "常住人口": "355,986 人（第七次全国人口普查）；约 36 万人",
+    "行政区划": "4 个街道办事处、2 个镇、1 个乡",
+    "政府驻地": "雨山街道红旗中路 1456 号",
+    "人口性别比": "男性占 51.16%，女性占 48.84%（第七次全国人口普查）"
+  },
+  "climate": {},
+  "admin": "雨山区下辖 4 个街道办事处、2 个镇、1 个乡：平湖街道、雨山街道、安民街道、采石街道、向山镇、银塘镇、佳山乡，以及雨山经济开发区。",
+  "history": "雨山区是 1975 年 9 月分拆马鞍山区所设的四区之一（四新、花山、雨山、向山）。2001 年 7 月向山区撤销。区名取自境内的雨山。境内采石矶扼长江要冲，东晋永和元年（345 年）曾侨置豫州于此，南朝梁天监元年（502 年）置南丹阳郡，治采石。",
+  "timeline": [
+    {
+      "period": "东晋永和元年（345 年）",
+      "event": "侨置豫州于牛渚（今采石）。",
+      "source": "https://zh.wikipedia.org/wiki/雨山区"
+    },
+    {
+      "period": "南朝梁天监元年（502 年）",
+      "event": "置南丹阳郡，治采石。",
+      "source": "https://zh.wikipedia.org/wiki/雨山区"
+    },
+    {
+      "period": "1975 年 9 月",
+      "event": "分拆马鞍山区为四新、花山、雨山、向山 4 区，雨山区始设。",
+      "source": "https://zh.wikipedia.org/wiki/雨山区"
+    },
+    {
+      "period": "2001 年 7 月",
+      "event": "撤销向山区。",
+      "source": "https://zh.wikipedia.org/wiki/雨山区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "朱然家族墓地",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "马鞍山市雨山区",
+      "desc": "三国，古墓葬。三国东吴大将朱然及其家族的墓地。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "太白楼",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "马鞍山市雨山区采石",
+      "desc": "清，古建筑。又名谪仙楼，位于采石矶，为纪念李白而建。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "雨山区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/雨山区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名单",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "安徽省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "马鞍山市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/340500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-12"
+}

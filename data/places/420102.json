@@ -1,0 +1,304 @@
+{
+  "adcode": "420102",
+  "name": "江岸区",
+  "alias": "",
+  "level": "county",
+  "parent": "420100",
+  "center": [
+    114.30304,
+    30.594911
+  ],
+  "status": "草稿",
+  "summary": "江岸区，湖北省武汉市市辖区，地处汉口东部，东濒长江，与武昌区、青山区、洪山区隔江相望，是武汉市历史上唯一存在过租界的城区。1861 年汉口开埠后，英、法、俄、德、日五国相继在此设立租界，留下大量近代建筑。中共武汉市委、武汉市人民政府、市人大、市政协及大部分市级行政职能部门均设在区内，是武汉市的政治、经济、文化中心之一。区内有八七会议会址、汉口近代建筑群、古德寺等全国重点文物保护单位，汉口江滩沿江岸线长 16.2 公里。",
+  "stats": {
+    "面积": "70.25 平方千米（其中农村面积 33.54 平方千米）",
+    "常住人口": "965,260 人（2020 年第七次全国人口普查）",
+    "政府驻地": "塔子湖街道兴业路 145 号",
+    "所属": "湖北省武汉市",
+    "行政区划": "汉口片区，武汉市中心城区之一"
+  },
+  "climate": {},
+  "admin": "江岸区为武汉市汉口片区市辖区，区人民政府驻塔子湖街道兴业路 145 号。中共武汉市委、市人民政府等市级机关驻于区内。区内主干道有沿江大道、中山大道、江汉路步行街、香港路、解放公园路等。",
+  "history": "江岸区在 1861 年以前是汉口镇下游的一片旷地。自 1861 年开埠通商，到 1943 年的80 多年间，英、法、俄、德、日五国先后在江岸区设立租界，各国商人、传教士在此开办洋行、银行、工厂、码头、教堂和学校；租界内外有美国花旗银行、日本上金银行等 20 余家外国银行和 40 家本地钱庄，是华中地区物资集散地和全国外贸转口中心之一，也是武汉城市近代化的起点。\n\n20 世纪初京汉铁路建成后，辖区北部刘家庙以东的长江北岸设汉口江岸火车站及江岸码头，供铁路与长江航运实行水铁联运，「江岸」一词即指长江北岸，并逐渐指代刘家庙以东一带。20 世纪上半叶，这里爆发过辛亥革命中最为惨烈的阳夏保卫战；1923 年江岸铁路工人在江岸站拉响宣告二七大罢工开始的汽笛，区名亦含纪念之意。1926 年至 1927 年国民政府迁都武汉，中共中央许多重要部门迁到辖区办公，1927 年初通过群众运动收回英租界；同年 8 月 7 日，中共中央在江岸区召开「八七会议」。",
+  "timeline": [
+    {
+      "period": "1861 年",
+      "event": "汉口开埠通商，此后英、法、俄、德、日五国在江岸区设立租界。",
+      "source": "https://zh.wikipedia.org/wiki/江岸区"
+    },
+    {
+      "period": "1911 年",
+      "event": "辛亥革命阳夏保卫战在汉口一带展开，江岸一带为主要战场之一。",
+      "source": "https://zh.wikipedia.org/wiki/江岸区"
+    },
+    {
+      "period": "1923 年",
+      "event": "江岸铁路工人在江岸站拉响汽笛，二七大罢工（京汉铁路大罢工）由此发端。",
+      "source": "https://zh.wikipedia.org/wiki/江岸区"
+    },
+    {
+      "period": "1927 年初",
+      "event": "汉口群众运动收回英租界。",
+      "source": "https://zh.wikipedia.org/wiki/江岸区"
+    },
+    {
+      "period": "1927 年 8 月 7 日",
+      "event": "中共中央在江岸区召开「八七会议」。",
+      "source": "https://zh.wikipedia.org/wiki/八七会议"
+    }
+  ],
+  "layout": "江岸区位于长江北岸的汉口东部，全部辖区面积 70.25 平方公里。区内沿江岸线长 16.2 公里，汉口江滩整治后形成滨江亲水岸线。区内有武汉长江二桥、天兴洲长江大桥、武汉二环线、金桥大道、武汉客运港、新荣村客运中心及武汉地铁 1 号线等交通设施。",
+  "customs": "江岸区保留有五国租界时期的大量异国情调历史建筑，如原首善堂、原巴公大楼、原美国领事馆、原法国领事馆、宋庆龄故居等，黎黄陂路已整旧复旧。区内宗教场所包括黄石路基督教荣光堂、上海路天主教堂、二七街清真寺和佛教古德寺。江岸区也是中共早期活动遗迹的集中地，有鄱阳街「八七」会址、友益街中华全国总工会旧址、长春街八路军办事处、解放大道二七纪念馆等。",
+  "sights": [
+    {
+      "name": "八七会议会址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1927 年 8 月 7 日中共中央在此召开紧急会议，确定土地革命和武装反抗国民党反动派的总方针。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "武汉国民政府旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1926—1927 年武汉国民政府办公地。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "大智门火车站",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1903 年（一说 1902 年 6 月建成）建成的京汉铁路南端大型车站，站房由法国工程师设计。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "江汉关大楼",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1924 年落成的汉口海关大楼，由英资思九生洋行设计，为武汉标志性近代建筑之一。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "詹天佑故居",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1913 年建成，詹天佑自行设计的二层西洋式砖混住宅，他居此至 1919 年去世。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口近代建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "清至民国汉口租界及通商口岸建筑群，含江汉关大楼、大智门火车站等。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口中华全国总工会旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1926—1927 年中华全国总工会在汉口的办公地。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "古德寺",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1877 年隆希和尚创建，原名古德茅蓬，为武汉四大丛林之一；1911 年僧众曾救护武昌起义伤员。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "京汉铁路总工会旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1923 年京汉铁路总工会成立及二七大罢工相关旧址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口中共中央宣传部旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1927 年中共中央宣传部在汉口的办公旧址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "武汉中共中央机关旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1927 年中共中央机关在汉口的办公旧址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "中共中央领导人汉口住地旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1927 年中共中央领导人在汉口的住地。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "八路军武汉办事处旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1937—1938 年八路军驻武汉办事处所在地。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口新四军军部旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1937—1938 年新四军军部在汉口的所在地。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "苏联空军志愿队烈士墓",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1956 年建成，安葬抗日战争初期援华苏联空军志愿队烈士。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口新泰大楼旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1924 年建成，第八批公布时并入第六批全国重点文物保护单位汉口近代建筑群。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口华俄道胜银行旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1896 年建成，第八批公布时并入第六批全国重点文物保护单位汉口近代建筑群。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口英商电灯公司旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1905 年建成，第八批公布时并入第六批全国重点文物保护单位汉口近代建筑群。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口花旗银行大楼旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1921 年建成，第八批公布时并入第六批全国重点文物保护单位汉口近代建筑群。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口景明大楼旧址",
+      "level": "全国重点文物保护单位",
+      "where": "江岸区",
+      "desc": "1921 年建成，第八批公布时并入第六批全国重点文物保护单位汉口近代建筑群。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "汉口江滩",
+      "level": "",
+      "where": "江岸区沿江大道",
+      "desc": "长江北岸的滨江公园，江岸区沿江岸线长 16.2 公里，设有防洪纪念碑等。",
+      "source": "https://zh.wikipedia.org/wiki/江岸区"
+    },
+    {
+      "name": "黎黄陂路街头博物馆",
+      "level": "",
+      "where": "江岸区黎黄陂路",
+      "desc": "原汉口俄租界街区，沿街保留大量租界时期历史建筑，经整旧复旧后辟为街头博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/江岸区"
+    }
+  ],
+  "people": [
+    {
+      "name": "詹天佑",
+      "era": "清末民初",
+      "note": "中国近代铁路工程专家，1912 年任汉粤川铁路督办总公所会办，在汉口俄租界自建住所（今江岸区洞庭街 51 号詹天佑故居），居此至 1919 年去世。",
+      "source": "https://zh.wikipedia.org/wiki/詹天佑故居"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/420102-1.jpg",
+      "caption": "八七会议会址（江岸区）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240622_Site_of_the_August_7_Conference_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6e/20240622_Site_of_the_August_7_Conference_01.jpg"
+    },
+    {
+      "src": "assets/img/420102-2.jpg",
+      "caption": "大智门火车站旧址（江岸区）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240622_Dazhimen_Railway_Station_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/88/20240622_Dazhimen_Railway_Station_01.jpg"
+    },
+    {
+      "src": "assets/img/420102-3.jpg",
+      "caption": "詹天佑故居（江岸区洞庭街）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240622_Former_Residence_of_Jeme_Tien_Yow_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5f/20240622_Former_Residence_of_Jeme_Tien_Yow_01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "江岸区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江岸区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "武汉市行政区划边界（DataV.GeoAtlas，见武汉市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "八七会议 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/八七会议",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "詹天佑故居 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/詹天佑故居",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "大智门火车站 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大智门火车站",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "江汉关大楼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江汉关大楼",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "古德寺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/古德寺",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

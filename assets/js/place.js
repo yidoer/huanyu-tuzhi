@@ -51,8 +51,9 @@ const PlaceView = (() => {
       html += `<div class="meta-row"><span>代码 <code>${esc(ctx.adcode || "—")}</code></span></div>`;
     }
 
-    // 下级导航
-    if (ctx.children && ctx.children.length) {
+    // 下级导航。仅当这级地图没画出来（如直接深链到某个市/省）时才列清单——
+    // 否则与下面「行政区划」一节完全重复。
+    if (ctx.children && ctx.children.length && !ctx.mapShowsChildren) {
       html += `<div class="section"><h3>下辖区域 <span class="cnt">${ctx.children.length}</span></h3><div class="child-grid">`;
       html += ctx.children.map(c =>
         `<a class="child-chip" data-adcode="${esc(c.adcode)}">${esc(c.name)}</a>`
@@ -60,58 +61,67 @@ const PlaceView = (() => {
       html += `</div></div>`;
     }
 
-    // 概况
-    if (place && (place.summary || place.admin)) {
-      html += `<div class="section"><h3>概况</h3>`;
-      html += para(place.summary);
-      if (place.admin) html += `<p class="admin-line"><span class="lbl">行政区划</span>${esc(place.admin)}</p>`;
+    // 骨架条目（status 待补充，且无任何实质内容）：只显示标题与一条说明，
+    // 不要铺满「历史文化 / 城市布局 / 风土人情 / 名胜」四段「待补充」噪声。
+    const bare = place && place.status === "待补充"
+      && !place.summary && !place.history && !place.layout && !place.customs
+      && !(place.sights || []).length && !(place.timeline || []).length
+      && !Object.keys(place.stats || {}).length && !Object.keys(place.climate || {}).length;
+
+    if (!bare) {
+      // 概况
+      if (place && (place.summary || place.admin)) {
+        html += `<div class="section"><h3>概况</h3>`;
+        html += para(place.summary);
+        if (place.admin) html += `<p class="admin-line"><span class="lbl">行政区划</span>${esc(place.admin)}</p>`;
+        html += `</div>`;
+      }
+
+      // 气候
+      if (place && place.climate && Object.keys(place.climate).length) {
+        html += `<div class="section"><h3>气候</h3><div class="stat-grid">` +
+          Object.entries(place.climate).map(([k, v]) =>
+            `<div class="stat"><span class="stat-k">${esc(k)}</span><span class="stat-v">${esc(v)}</span></div>`
+          ).join("") + `</div></div>`;
+      }
+
+      // 历史文化（综述）
+      html += `<div class="section"><h3>历史文化</h3>${para(place && place.history)}</div>`;
+
+      // 历史变迁时间轴
+      if (place && (place.timeline || []).length) {
+        html += `<div class="section"><h3>历史变迁</h3><ol class="timeline">` +
+          place.timeline.map(t => `
+            <li>
+              <span class="tl-period">${esc(t.period || "")}</span>
+              <span class="tl-event">${esc(t.event || "")}</span>
+              ${t.source ? `<a class="tl-src" href="${esc(safeUrl(t.source))}" target="_blank" rel="noopener">源</a>` : ""}
+            </li>`).join("") + `</ol></div>`;
+      }
+
+      // 城市布局 / 风土人情
+      for (const [label, key] of [["城市布局", "layout"], ["风土人情", "customs"]]) {
+        html += `<div class="section"><h3>${label}</h3>${para(place && place[key])}</div>`;
+      }
+
+      // 名胜
+      html += `<div class="section"><h3>名胜 <span class="cnt">${(place && place.sights || []).length || ""}</span></h3>`;
+      if (place && (place.sights || []).length) {
+        html += `<ul class="sight-list">` + place.sights.map(s => `
+          <li>
+            <div class="sight-head">
+              <span class="sight-name">${esc(s.name)}</span>
+              ${s.level ? `<span class="badge">${esc(s.level)}</span>` : ""}
+            </div>
+            ${s.where ? `<span class="sight-where">${esc(s.where)}</span>` : ""}
+            ${s.desc ? `<p class="sight-desc">${esc(s.desc)}</p>` : ""}
+            ${s.source ? `<p class="sight-src"><a href="${esc(safeUrl(s.source))}" target="_blank" rel="noopener">来源</a></p>` : ""}
+          </li>`).join("") + `</ul>`;
+      } else {
+        html += `<p class="blank">待补充</p>`;
+      }
       html += `</div>`;
     }
-
-    // 气候
-    if (place && place.climate && Object.keys(place.climate).length) {
-      html += `<div class="section"><h3>气候</h3><div class="stat-grid">` +
-        Object.entries(place.climate).map(([k, v]) =>
-          `<div class="stat"><span class="stat-k">${esc(k)}</span><span class="stat-v">${esc(v)}</span></div>`
-        ).join("") + `</div></div>`;
-    }
-
-    // 历史文化（综述）
-    html += `<div class="section"><h3>历史文化</h3>${para(place && place.history)}</div>`;
-
-    // 历史变迁时间轴
-    if (place && (place.timeline || []).length) {
-      html += `<div class="section"><h3>历史变迁</h3><ol class="timeline">` +
-        place.timeline.map(t => `
-          <li>
-            <span class="tl-period">${esc(t.period || "")}</span>
-            <span class="tl-event">${esc(t.event || "")}</span>
-            ${t.source ? `<a class="tl-src" href="${esc(safeUrl(t.source))}" target="_blank" rel="noopener">源</a>` : ""}
-          </li>`).join("") + `</ol></div>`;
-    }
-
-    // 城市布局 / 风土人情
-    for (const [label, key] of [["城市布局", "layout"], ["风土人情", "customs"]]) {
-      html += `<div class="section"><h3>${label}</h3>${para(place && place[key])}</div>`;
-    }
-
-    // 名胜
-    html += `<div class="section"><h3>名胜 <span class="cnt">${(place && place.sights || []).length || ""}</span></h3>`;
-    if (place && (place.sights || []).length) {
-      html += `<ul class="sight-list">` + place.sights.map(s => `
-        <li>
-          <div class="sight-head">
-            <span class="sight-name">${esc(s.name)}</span>
-            ${s.level ? `<span class="badge">${esc(s.level)}</span>` : ""}
-          </div>
-          ${s.where ? `<span class="sight-where">${esc(s.where)}</span>` : ""}
-          ${s.desc ? `<p class="sight-desc">${esc(s.desc)}</p>` : ""}
-          ${s.source ? `<p class="sight-src"><a href="${esc(safeUrl(s.source))}" target="_blank" rel="noopener">来源</a></p>` : ""}
-        </li>`).join("") + `</ul>`;
-    } else {
-      html += `<p class="blank">待补充</p>`;
-    }
-    html += `</div>`;
 
     // 名人
     if (place && (place.people || []).length) {
@@ -134,10 +144,16 @@ const PlaceView = (() => {
         `</ul></div>`;
     }
 
-    // 下辖（结构化）
+    // 行政区划（结构化）。地图上已有可点板块时，这里就是唯一的清单；
+    // 有对应条目的项做成可点，直接跳转。
     if (place && (place.districts || []).length) {
-      html += `<div class="section"><h3>行政区划</h3><div class="child-grid">` +
-        place.districts.map(d => `<span class="child-chip static">${esc(d.name)}</span>`).join("") +
+      html += `<div class="section"><h3>行政区划 <span class="cnt">${place.districts.length}</span></h3><div class="child-grid">` +
+        place.districts.map(d => {
+          const clickable = ctx.knownAdcodes && ctx.knownAdcodes.has(String(d.adcode));
+          return clickable
+            ? `<a class="child-chip" data-adcode="${esc(d.adcode)}">${esc(d.name)}</a>`
+            : `<span class="child-chip static">${esc(d.name)}</span>`;
+        }).join("") +
         `</div></div>`;
     }
 
@@ -166,14 +182,9 @@ const PlaceView = (() => {
 
     // 占位说明
     if (!place) {
-      html += `<div class="placeholder-note">
-        此处尚未建立条目。可运行
-        <code>tools/new_place.py --adcode ${esc(ctx.adcode || "")}</code> 生成骨架后填写。
-      </div>`;
+      html += `<div class="placeholder-note">此处尚未建立条目，内容待补充。</div>`;
     } else if (place.status === "待补充") {
-      html += `<div class="placeholder-note">
-        该条目为骨架，内容待补充。填写 <code>data/places/${esc(place.adcode)}.json</code> 后刷新即可。
-      </div>`;
+      html += `<div class="placeholder-note">该条目为骨架，内容待补充。</div>`;
     }
 
     body.innerHTML = html;

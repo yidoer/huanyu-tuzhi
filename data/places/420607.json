@@ -1,0 +1,84 @@
+{
+  "adcode": "420607",
+  "name": "襄州区",
+  "alias": "原名襄阳区",
+  "level": "county",
+  "parent": "420600",
+  "center": [
+    112.197378,
+    32.085517
+  ],
+  "status": "草稿",
+  "summary": "襄州区，襄阳市市辖区，原名襄阳区，2010 年 12 月改为现名。位于襄阳市区东北部，是襄阳市面积最大的市辖区。境内李曾伯纪功铭、凤凰咀遗址为全国重点文物保护单位。",
+  "stats": {
+    "面积": "2576 平方千米",
+    "常住人口": "766,561 人（2020 年第七次全国人口普查）",
+    "政府驻地": "肖湾街道航空路 187 号",
+    "所属": "湖北省襄阳市",
+    "行政区划": "4 个街道办事处、13 个镇"
+  },
+  "climate": {},
+  "admin": "襄州区下辖张湾街道、刘集街道、肖湾街道、六两河街道 4 个街道办事处和龙王镇、石桥镇、黄集镇、伙牌镇、古驿镇、朱集镇、程河镇、双沟镇、张家集镇、黄龙镇、峪山镇、东津镇、米庄镇 13 个镇。",
+  "history": "襄州区原名襄阳区。2010 年 12 月 9 日襄樊市更名为襄阳市，原襄阳市襄阳区随之更名为襄阳市襄州区。区内回族主要分布在襄州区东北部 5 个镇。",
+  "timeline": [
+    {
+      "period": "2010 年 12 月",
+      "event": "襄樊市更名为襄阳市，原襄阳区更名为襄州区。",
+      "source": "https://zh.wikipedia.org/wiki/襄阳市"
+    }
+  ],
+  "layout": "襄州区位于襄阳市区东北部，汉江与唐白河流经区境。316 国道过境，汉十高速铁路、郑渝高速铁路在区境设襄阳东津站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "李曾伯纪功铭",
+      "level": "全国重点文物保护单位",
+      "where": "襄州区",
+      "desc": "南宋石窟寺及石刻，第七批全国重点文物保护单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "凤凰咀遗址",
+      "level": "全国重点文物保护单位",
+      "where": "襄州区",
+      "desc": "新石器时代古遗址，第八批全国重点文物保护单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "襄州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/襄州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "襄阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/襄阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "全国重点文物保护单位名录（湖北省 1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "襄州区行政区划边界（DataV.GeoAtlas，见420600）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-12"
+}

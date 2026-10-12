@@ -1,0 +1,212 @@
+{
+  "adcode": "420506",
+  "name": "夷陵区",
+  "alias": "古称夷陵、彝陵，曾为宜昌县",
+  "level": "county",
+  "parent": "420500",
+  "center": [
+    111.326747,
+    30.770199
+  ],
+  "status": "草稿",
+  "summary": "夷陵区，宜昌市市辖区，位于宜昌市中部、长江两岸，区政府驻小溪塔街道，是宜昌市面积最大、人口最多的县市区。境内建有三峡水利枢纽（三峡大坝）和葛洲坝水利枢纽两座巨型水电站，黄陵庙、杨家湾老屋、南边民居为全国重点文物保护单位。",
+  "stats": {
+    "面积": "3423.9 平方千米（2020 年区划调整后修正为 3438.99 平方千米）",
+    "常住人口": "560,383 人（2020 年第七次全国人口普查）",
+    "政府驻地": "小溪塔街道夷兴大道 65 号",
+    "所属": "湖北省宜昌市",
+    "行政区划": "1 个街道办事处、9 个镇、2 个乡"
+  },
+  "climate": {},
+  "admin": "夷陵区下辖小溪塔街道 1 个街道办事处，樟村坪镇、雾渡河镇、分乡镇、太平溪镇、三斗坪镇、乐天溪镇、龙泉镇、鸦鹊岭镇、黄花镇 9 个镇，下堡坪乡、邓村乡 2 个乡，另有三峡坝区和夷陵经济开发区 2 个乡级单位。",
+  "history": "此地在战国时代属楚国，称夷陵，属于楚国先王们的墓葬区。秦始皇二十六年始置巫县；刘邦的汉政权改置夷陵县。西晋时夷陵分为西陵、宜昌两县，隋废宜昌、合称夷陵，唐宋一直沿用夷陵之称。明洪武九年（1376 年）升为夷陵州，清顺治五年（1648 年）改称彝陵，雍正十三年（1735 年）升彝陵州为宜昌府、置东湖县为附郭县。民国元年（1912 年）废宜昌府、改东湖县为宜昌县。1949 年县城及城郊被划出设宜昌市，宜昌县隶属宜昌专区、县直机关仍设宜昌市内。1970 年 7 月因兴建葛洲坝水利枢纽，县城迁至小溪塔。2001 年 7 月 28 日撤县设宜昌市夷陵区，长江以南的土城乡、桥边镇、艾家镇划归宜昌市点军区管辖。",
+  "timeline": [
+    {
+      "period": "战国",
+      "event": "此地属楚国，称夷陵，为楚国先王墓葬区。",
+      "source": "https://zh.wikipedia.org/wiki/夷陵区"
+    },
+    {
+      "period": "秦始皇二十六年",
+      "event": "始置巫县；汉改置夷陵县。",
+      "source": "https://zh.wikipedia.org/wiki/夷陵区"
+    },
+    {
+      "period": "明洪武九年（1376）",
+      "event": "升为夷陵州。",
+      "source": "https://zh.wikipedia.org/wiki/夷陵区"
+    },
+    {
+      "period": "清雍正十三年（1735）",
+      "event": "升彝陵州为宜昌府，置东湖县为附郭县。",
+      "source": "https://zh.wikipedia.org/wiki/夷陵区"
+    },
+    {
+      "period": "民国元年（1912）",
+      "event": "废宜昌府，改东湖县为宜昌县。",
+      "source": "https://zh.wikipedia.org/wiki/夷陵区"
+    },
+    {
+      "period": "1970 年 7 月",
+      "event": "因兴建葛洲坝水利枢纽，宜昌县城迁至小溪塔。",
+      "source": "https://zh.wikipedia.org/wiki/夷陵区"
+    },
+    {
+      "period": "2001 年 7 月 28 日",
+      "event": "撤宜昌县设宜昌市夷陵区，长江以南三乡镇划归点军区。",
+      "source": "https://zh.wikipedia.org/wiki/夷陵区"
+    },
+    {
+      "period": "2020 年 7 月",
+      "event": "西陵区「三村一社区」划归夷陵区小溪塔街道管辖，国土面积修正为3438.99 平方千米。",
+      "source": "https://zh.wikipedia.org/wiki/夷陵区"
+    }
+  ],
+  "layout": "夷陵区地处长江中上游结合部，区境兼有长江两岸的山地与丘陵。境内建有三峡水利枢纽和葛洲坝水利枢纽，三峡大坝位于三斗坪镇。磷矿集中分布在夷陵区、兴山县、远安县北部，石墨集中分布在夷陵区宰金坪村及周围，硅石集中分布在夷陵区官庄。",
+  "customs": "夷陵区下堡坪乡的民间故事列入国家级非物质文化遗产名录（下堡坪民间故事），宜昌丝竹亦以夷陵区为申报地区。区境通行宜昌话，属西南官话成渝片。",
+  "sights": [
+    {
+      "name": "三峡水利枢纽（三峡大坝）",
+      "level": "国家 5A 级旅游景区",
+      "where": "夷陵区三斗坪镇",
+      "desc": "世界上规模最大的水电站，大坝位于长江三峡西陵峡内，与下游 38 公里的葛洲坝水电站形成梯级调度电站。",
+      "source": "https://zh.wikipedia.org/wiki/三峡大坝"
+    },
+    {
+      "name": "三峡人家风景区",
+      "level": "国家 5A 级旅游景区",
+      "where": "夷陵区",
+      "desc": "2011 年 5 月列入国家 5A 级旅游景区。",
+      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+    },
+    {
+      "name": "三峡大瀑布景区",
+      "level": "国家 5A 级旅游景区",
+      "where": "夷陵区",
+      "desc": "2022 年 7 月列入国家 5A 级旅游景区。",
+      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+    },
+    {
+      "name": "黄陵庙",
+      "level": "全国重点文物保护单位",
+      "where": "夷陵区三斗坪镇",
+      "desc": "原名黄牛祠、黄牛庙，位于三峡大坝下游长江南岸，明古建筑，第六批全国重点文物保护单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "杨家湾老屋",
+      "level": "全国重点文物保护单位",
+      "where": "夷陵区",
+      "desc": "清代古建筑，第七批全国重点文物保护单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "南边民居",
+      "level": "全国重点文物保护单位",
+      "where": "夷陵区黄花镇张家口村南边",
+      "desc": "又称南边古民居，清代古建筑群，第八批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/南边民居"
+    },
+    {
+      "name": "大老岭国家森林公园",
+      "level": "国家级自然保护区",
+      "where": "夷陵区邓村乡一带",
+      "desc": "主峰天柱山又称「三峡云顶」，海拔 2008 米；1992 年成为国家森林公园，2017 年成为国家级自然保护区，森林覆盖率 98%。",
+      "source": "https://zh.wikipedia.org/wiki/大老岭"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "下堡坪民间故事",
+      "level": "国家级（第一批，2006）",
+      "note": "民间文学，项目编号 Ⅰ―16，申报地区宜昌市夷陵区。"
+    },
+    {
+      "name": "宜昌丝竹",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐，项目编号 Ⅱ―47，申报地区宜昌市夷陵区。"
+    },
+    {
+      "name": "江河号子（长江峡江号子）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐，项目编号 Ⅱ-98，申报地区宜昌市夷陵区、宜昌市伍家岗区、巴东县、秭归县。"
+    },
+    {
+      "name": "薅草锣鼓（宜昌薅草锣鼓）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐，项目编号 Ⅱ-27，申报地区宜昌市等。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/420506-1.jpg",
+      "caption": "三峡人家（夷陵区）",
+      "credit": "Fxqf",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sanxiarenjia.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sanxiarenjia.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "夷陵区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/夷陵区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "三峡大坝 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/三峡大坝",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "国家5A级旅游景区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/国家5A级旅游景区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "南边民居 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南边民居",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "大老岭 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大老岭",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（湖北省）",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "全国重点文物保护单位名录（湖北省 1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "夷陵区行政区划边界（DataV.GeoAtlas，见420500）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-12"
+}

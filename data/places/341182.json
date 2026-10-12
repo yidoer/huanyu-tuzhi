@@ -1,0 +1,102 @@
+{
+  "adcode": "341182",
+  "name": "明光市",
+  "alias": "",
+  "level": "county",
+  "parent": "341100",
+  "center": [
+    117.998048,
+    32.781206
+  ],
+  "status": "草稿",
+  "summary": "明光市，安徽省滁州市代管的县级市，位于安徽省东部，原名嘉山县。民国 21 年（1932 年）11 月，安徽省增领嘉山县；滁县地区撤地设市后，嘉山县设立明光市，由地级滁州市代管。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "明光市原名嘉山县。民国 21 年（1932 年）11 月，安徽省增领嘉山县。中华人民共和国成立后属滁县专区，后随滁县地区撤地设市，嘉山县相继设立明光市，由地级滁州市代管。",
+  "timeline": [
+    {
+      "period": "民国 21 年（1932 年）11 月",
+      "event": "安徽省增领嘉山县（今明光市）。",
+      "source": "https://zh.wikipedia.org/wiki/滁州市"
+    },
+    {
+      "period": "1990 年代",
+      "event": "滁县地区撤地设市，嘉山县设立明光市，由滁州市代管。",
+      "source": "https://zh.wikipedia.org/wiki/滁州市"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "法华禅庵塔",
+      "level": "安徽省文物保护单位（第二批，1986）",
+      "where": "明光市",
+      "desc": "古代佛塔。省保编号 2-16。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "古戏台、火神庙、嘉佑院古建筑群",
+      "level": "安徽省文物保护单位（第五批，2004）",
+      "where": "明光市",
+      "desc": "明清古建筑群。省保编号 5-84。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "辛氏庄园",
+      "level": "安徽省文物保护单位（第七批，2012）",
+      "where": "明光市",
+      "desc": "清代庄园建筑。省保编号 7-70。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "嘉山县抗日民主政府旧址",
+      "level": "安徽省文物保护单位（第八批，2019）",
+      "where": "明光市",
+      "desc": "抗日战争时期嘉山县抗日民主政府驻地，明光市原名嘉山县。省保编号 8-201。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "明光酒",
+      "note": "滁州地方名酒，产自明光市。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "滁州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/滁州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 滁州市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/341100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-12"
+}

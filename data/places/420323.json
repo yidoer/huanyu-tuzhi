@@ -1,0 +1,154 @@
+{
+  "adcode": "420323",
+  "name": "竹山县",
+  "alias": "",
+  "level": "county",
+  "parent": "420300",
+  "center": [
+    110.2296,
+    32.22586
+  ],
+  "status": "草稿",
+  "summary": "竹山县，十堰市辖县，总面积 3590 平方公里，县人民政府驻城关镇。汉江最大支流堵河位于县境，三国时代竹山被称为上庸，也是汉末将领申耽、申仪兄弟的籍贯。",
+  "stats": {
+    "总面积": "3590 平方千米",
+    "常住人口": "346,069 人（2020 年第七次全国人口普查）；约 35 万人",
+    "行政区划": "9 个镇、8 个乡",
+    "所属": "湖北省十堰市",
+    "政府驻地": "城关镇",
+    "气候": "年平均降水量 824.9 毫米，年平均气温 15.6℃",
+    "主要河流": "汉江最大支流堵河",
+    "民族": "有汉族、回族、壮族、蒙古族、满族等 8 个民族"
+  },
+  "climate": {
+    "年平均气温": "15.6℃",
+    "年降水量": "824.9 毫米"
+  },
+  "admin": "竹山县下辖 9 个镇、8 个乡：城关镇、溢水镇、麻家渡镇、宝丰镇、擂鼓镇、秦古镇、得胜镇、上庸镇、官渡镇；潘口乡、竹坪乡、大庙乡、双台乡、楼台乡、文峰乡、深河乡、柳林乡。",
+  "history": "竹山县三国时代被称为上庸，是汉末（接近三国）时期将领申耽和申仪兄弟的籍贯，在《三国演义》中是廖化求援被拒的地方。南朝梁时于境内设竹山县，此后历代相沿，明、清属郧阳府。",
+  "timeline": [
+    {
+      "period": "三国",
+      "event": "竹山被称为上庸，为汉末将领申耽、申仪兄弟的籍贯。",
+      "source": "https://zh.wikipedia.org/wiki/竹山县"
+    }
+  ],
+  "layout": "竹山县位于十堰市南部山区，汉江最大支流堵河位于该县境内，346 国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "高家花屋",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "竹山县",
+      "desc": "清代古建筑，2014 年第六批省保；国保编号 8-0381-3-184。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "竹山文庙大成殿",
+      "level": "湖北省文物保护单位（第四批，2002）",
+      "where": "竹山县",
+      "desc": "清代古建筑，省保编号 4-39。",
+      "source": "https://zh.wikipedia.org/wiki/竹山县各级文物保护单位列表"
+    },
+    {
+      "name": "张振武故居",
+      "level": "湖北省文物保护单位（第四批，2002）",
+      "where": "竹山县",
+      "desc": "近现代重要史迹及代表性建筑，时代 1877—1912 年，省保编号 4-82。",
+      "source": "https://zh.wikipedia.org/wiki/竹山县各级文物保护单位列表"
+    },
+    {
+      "name": "上庸古建筑",
+      "level": "湖北省文物保护单位（第六批，2014）",
+      "where": "竹山县",
+      "desc": "清代古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/竹山县各级文物保护单位列表"
+    },
+    {
+      "name": "施洋烈士故居",
+      "level": "湖北省文物保护单位（第七批，2019）",
+      "where": "竹山县",
+      "desc": "民国时期近现代重要史迹，省保编号 7-14。",
+      "source": "https://zh.wikipedia.org/wiki/竹山县各级文物保护单位列表"
+    },
+    {
+      "name": "堵河",
+      "level": "自然景观",
+      "where": "竹山县",
+      "desc": "汉江最大支流，流经竹山县境。",
+      "source": "https://zh.wikipedia.org/wiki/竹山县"
+    }
+  ],
+  "people": [
+    {
+      "name": "施洋",
+      "era": "清末民国",
+      "note": "竹山县人，1889 年生，律师，1923 年 2 月 15 日就义，世称施洋烈士；故居为湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/施洋"
+    },
+    {
+      "name": "张振武",
+      "era": "清末民国",
+      "note": "湖北罗田人，居竹山县，又名竹山；武昌起义首义者之一，与孙武、蒋翊武并称「辛亥三武」，1912 年 8 月在北京遇害；故居为湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/张振武"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/420323-1.jpg",
+      "caption": "堵河（竹山县）",
+      "credit": "再1次私奔",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A0%B5%E6%B2%B3%E6%B0%B4_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E5%A0%B5%E6%B2%B3%E6%B0%B4_-_panoramio.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "竹山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/竹山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "竹山县各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/竹山县各级文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "施洋 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/施洋",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "张振武 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/张振武",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 十堰市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "湖北省 1—8 批次全国重点文物保护单位名录",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-12"
+}

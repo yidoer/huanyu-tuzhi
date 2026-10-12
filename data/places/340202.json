@@ -1,0 +1,124 @@
+{
+  "alias": "",
+  "summary": "镜湖区是芜湖市中心城区，东接鸠江区，西濒长江，南与弋江区隔青弋江相望，北邻芜湖经济开发区；境内有镜湖、鸠兹广场、广济寺、芜湖古城等。区域面积约 16.2 平方公里，常住人口约 47.9 万。",
+  "stats": {
+    "面积": "114.82 平方公里（区划表）；中心城区约 16.2 平方公里",
+    "常住人口": "478,658 人（2020 年第七次全国人口普查）",
+    "行政区划": "10 个街道办事处",
+    "政府驻地": "张家山街道文化路35号"
+  },
+  "climate": {
+    "气候类型": "北亚热带季风气候",
+    "年平均气温": "16℃",
+    "年降水量": "1,200 毫米",
+    "无霜期": "220 天以上",
+    "年日照时数": "1,860.6 小时"
+  },
+  "admin": "镜湖区下辖 10 个街道办事处，区人民政府驻张家山街道文化路35号。",
+  "history": "镜湖区为芜湖市中心城区；2005 年 9 月国务院批复撤销新芜区、镜湖区，设立新的镜湖区（合并原新芜区、镜湖区及鸠江区部分街道）。区内芜湖古城历史悠久，广济寺、城隍庙等古迹荟萃。",
+  "timeline": [
+    {
+      "period": "2005年9月",
+      "event": "国务院批复撤销新芜区、镜湖区，设立新的镜湖区。",
+      "source": "https://zh.wikipedia.org/wiki/镜湖区"
+    }
+  ],
+  "layout": "北亚热带季风气候，地势北高南低，平均海拔约 9 米，属平原地貌；湖塘有镜湖、九莲塘、西洋湖，山丘有神山、赤铸山、马鞍山等；境内有芜湖火车站。",
+  "customs": "镜湖区为芜湖话（江淮官话）通行区，与老南京话相近。",
+  "sights": [
+    {
+      "name": "芜湖广济寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "镜湖区",
+      "desc": "北宋砖塔，位于广济寺内。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "老芜湖海关旧址",
+      "level": "全国重点文物保护单位",
+      "where": "镜湖区",
+      "desc": "1919 年建，近现代重要史迹。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "芜湖内思高级工业职业学校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "镜湖区",
+      "desc": "1934 年建，近现代重要史迹。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "镜湖风景区",
+      "level": "",
+      "where": "镜湖区",
+      "desc": "中心城区湖泊公园。",
+      "source": "https://zh.wikipedia.org/wiki/镜湖区"
+    },
+    {
+      "name": "芜湖古城",
+      "level": "",
+      "where": "镜湖区",
+      "desc": "含长虹门、城隍庙、大成殿等历史街巷与古迹。",
+      "source": "https://zh.wikipedia.org/wiki/镜湖区"
+    },
+    {
+      "name": "广济寺",
+      "level": "",
+      "where": "镜湖区",
+      "desc": "号称「小九华」。",
+      "source": "https://zh.wikipedia.org/wiki/镜湖区"
+    },
+    {
+      "name": "鸠兹广场",
+      "level": "",
+      "where": "镜湖区",
+      "desc": "市中心城市广场。",
+      "source": "https://zh.wikipedia.org/wiki/镜湖区"
+    },
+    {
+      "name": "中山路步行街",
+      "level": "",
+      "where": "镜湖区",
+      "desc": "市中心商业步行街。",
+      "source": "https://zh.wikipedia.org/wiki/镜湖区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "sources": [
+    {
+      "title": "镜湖区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/镜湖区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "芜湖市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/芜湖市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名录",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅（文物局）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "adcode": "340202",
+  "name": "镜湖区",
+  "level": "county",
+  "parent": "340200",
+  "center": [
+    118.376343,
+    31.32559
+  ],
+  "districts": [],
+  "status": "草稿",
+  "updated": "2026-10-13",
+  "images": []
+}

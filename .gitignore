@@ -11,6 +11,7 @@ tools/uv.lock
 # scratch files from tools / one-off fetch scripts
 tools/*.json
 tools/*.txt
+tools/_corpus/
 
 # OS
 .DS_Store

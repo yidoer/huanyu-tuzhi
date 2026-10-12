@@ -1,0 +1,102 @@
+{
+  "alias": "鸠兹",
+  "summary": "湾沚区原名芜湖县，2020 年撤县设区，位于安徽省东南部，古称鸠兹；地处青弋江畔，是徽商贩运货物的重要通道。区域总面积约 650 平方公里，常住人口约 34 万。区人民政府驻湾沚镇。",
+  "stats": {
+    "面积": "649.53 平方公里（区划表）；约 650 平方公里",
+    "常住人口": "344,016 人（2020 年第七次全国人口普查）；约 35 万",
+    "行政区划": "5 个镇",
+    "政府驻地": "湾沚镇芜湖南路"
+  },
+  "climate": {},
+  "admin": "湾沚区下辖湾沚镇、六郎镇、陶辛镇、红杨镇、花桥镇 5 个镇。",
+  "history": "古称鸠兹，春秋吴国命名鸠兹邑；汉因湖泊芜草丛生得名芜湖；1971 年芜湖县迁驻湾沚镇；2004—2006 年清水、火龙岗、方村等镇街道陆续划出；2020 年撤销芜湖县，设立湾沚区。",
+  "timeline": [
+    {
+      "period": "1971年3月",
+      "event": "芜湖县迁驻湾沚镇。",
+      "source": "https://zh.wikipedia.org/wiki/芜湖市"
+    },
+    {
+      "period": "2020年",
+      "event": "撤销芜湖县，设立芜湖市湾沚区。",
+      "source": "https://zh.wikipedia.org/wiki/湾沚区"
+    }
+  ],
+  "layout": "地处青弋江畔，水阳江、青弋江下通长江；芜申运河通往太湖、上海；沪渝高速、溧芜高速、皖赣铁路、商杭客专（湾沚南站）及芜湖宣州机场在境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "楚王城遗迹",
+      "level": "",
+      "where": "湾沚区",
+      "desc": "古城遗迹。",
+      "source": "https://zh.wikipedia.org/wiki/湾沚区"
+    },
+    {
+      "name": "南唐九十殿",
+      "level": "",
+      "where": "湾沚区",
+      "desc": "南唐时期建筑遗存。",
+      "source": "https://zh.wikipedia.org/wiki/湾沚区"
+    },
+    {
+      "name": "东门渡官窑",
+      "level": "",
+      "where": "湾沚区",
+      "desc": "古代官窑遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湾沚区"
+    },
+    {
+      "name": "宋代珩琅宝塔",
+      "level": "",
+      "where": "湾沚区",
+      "desc": "宋代古塔。",
+      "source": "https://zh.wikipedia.org/wiki/湾沚区"
+    },
+    {
+      "name": "陶辛水韵",
+      "level": "芜湖十景",
+      "where": "湾沚区陶辛镇",
+      "desc": "水乡圩田风光，芜湖十景之一。",
+      "source": "https://zh.wikipedia.org/wiki/湾沚区"
+    },
+    {
+      "name": "和平生态公园",
+      "level": "",
+      "where": "湾沚区",
+      "desc": "生态休闲公园。",
+      "source": "https://zh.wikipedia.org/wiki/湾沚区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "sources": [
+    {
+      "title": "湾沚区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湾沚区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "芜湖市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/芜湖市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "adcode": "340210",
+  "name": "湾沚区",
+  "level": "county",
+  "parent": "340200",
+  "center": [
+    118.572301,
+    31.145262
+  ],
+  "districts": [],
+  "status": "草稿",
+  "updated": "2026-10-13",
+  "images": []
+}

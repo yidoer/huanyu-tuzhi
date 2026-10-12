@@ -1,0 +1,212 @@
+{
+  "adcode": "421181",
+  "name": "麻城市",
+  "alias": "柏举（春秋）",
+  "level": "county",
+  "parent": "421100",
+  "center": [
+    115.02541,
+    31.177906
+  ],
+  "status": "草稿",
+  "summary": "麻城市，湖北省黄冈市代管的县级市，位于湖北省东北部、大别山中段南麓、举水上游，鄂、豫、皖三省交界处。市人民政府驻龙池桥街道金桥大道特 1 号。\n\n麻城历史悠久，七千年前已有人群在举水流域生活。春秋时期为楚地，名柏举，因吴楚在此大战（柏举之战）闻名。麻城是明代「湖广填四川」的集散地，也是鄂豫皖苏区重要组成部分，是红四军、红二十八军、新四军五大队的大本营。麻城龟峰山有连片 10 万亩古杜鹃群落，被评定为「中国面积最大的古杜鹃（映山红）群落」。",
+  "stats": {
+    "常住人口": "893,654 人（2020 年第七次全国人口普查）",
+    "政府驻地": "龙池桥街道金桥大道特 1 号",
+    "行政区划": "3 个街道办事处、15 个镇、1 个乡",
+    "气候类型": "亚热带大陆性湿润季风气候，江淮小气候区"
+  },
+  "climate": {
+    "气候类型": "亚热带大陆性湿润季风气候，江淮小气候区，光照充足，热量丰富，降水充沛，无霜期长，四季分明",
+    "年均气温": "13.0—16.1℃",
+    "年均降水量": "1111.2—1688.7 毫米",
+    "年日照": "2153 小时",
+    "年无霜期": "250—270 天"
+  },
+  "admin": "麻城市下辖 3 个街道办事处、15 个镇、1 个乡：龙池桥街道、鼓楼街道、南湖街道，中馆驿镇、宋埠镇、歧亭镇、白果镇、夫子河镇、阎家河镇、盐田河镇、张家畈镇、木子店镇、三河口镇、黄土岗镇、福田河镇、乘马岗镇、龟山镇、顺河镇，铁门岗乡，另有麻城浮桥河水库、宋埠良种场、麻城明山水库、麻城三河水库、狮子峰林场、麻城林店茶场、铁路生活区、湖北省麻城开发区、龟山风景区管理处和五脑山林场。",
+  "history": "麻城历史悠久，七千年前已有人群在举水流域生活。春秋时期为楚地，名柏举，因吴楚在此大战（柏举之战）闻名。秦灭楚后属秦朝南郡，汉朝为西陵。后赵高祖石勒部下麻秋筑城以守，始有麻城之名。南朝梁分西阳置信安县；隋开皇十八年（598 年）改信安县为麻城县，属黄州。唐宋以后历代相袭至今，明清时属黄州府。明嘉靖时，以麻城县、黄冈县和黄陂县置黄安县。\n\n麻城是明代湖广填四川的集散地，根据对重庆、合川、南溪、广安的 58 份族谱的研究，清以前入川的 118 户中湖广籍占 85 户，其中又有 65 户为麻城籍。麻城是鄂豫皖苏区重要组成部分，亦是红四军、红二十八军、新四军五大队的大本营；全县不足 60 万人口，战争殉难达 14.3 万人，先后有 7.63 万人参加红军、7260 人参加长征，在册烈士 12546 人。1986 年麻城撤县建市设立麻城市。",
+  "timeline": [
+    {
+      "period": "七千年前",
+      "event": "已有人群在举水流域生活。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "period": "春秋",
+      "event": "为楚地，名柏举，因吴楚在此大战（柏举之战）闻名。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "period": "秦",
+      "event": "灭楚后属秦朝南郡。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "period": "汉",
+      "event": "为西陵。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "period": "十六国·后赵",
+      "event": "后赵高祖石勒部下麻秋筑城以守，始有麻城之名。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "period": "南朝梁",
+      "event": "分西阳置信安县。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "period": "598 年（隋开皇十八年）",
+      "event": "改信安县为麻城县，属黄州。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "period": "明嘉靖",
+      "event": "以麻城县、黄冈县和黄陂县置黄安县。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "period": "1986 年",
+      "event": "麻城撤县建市，设立麻城市。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    }
+  ],
+  "layout": "麻城市位于湖北省东北部、大别山中段南麓、长江中游北岸，北与河南省新县、商城县以山脊为界，东北同安徽省金寨县依界岭分水，省内东邻罗田县，南接武汉市新洲区、团风县，西与红安县毗连；西南距湖北省会武汉 113 千米，距黄州 110 千米。\n\n举水河是麻城市境内第一大河流，长江一级支流，发源于福田河镇两路口村，于岐亭镇荣家洲村流入武汉市新洲区，麻城段全长 122.5 千米，主要支流有白塔河、白果河、跳石河、阎家河。巴河发源于鄂皖交界大别山脉的雪峰山，自北向南流经麻城、罗田、浠水、团风、黄州五县市（区），于浠水县巴河镇下巴河处注入长江，干流总长 148 千米。浮桥河水库总库容 45490 万立方米，水面面积达 30.32 平方千米，是麻城市规模最大的大型水库。\n\n交通方面，106 国道、346 国道与大广高速、沪蓉高速、麻竹高速、麻安高速过境，京九铁路、京港高速铁路、沪蓉铁路、沪渝蓉高速铁路、武麻铁路贯通，并设武汉天河国际机场城市候机楼。",
+  "customs": "麻城市处于郑州、合肥、武汉三大城市合围的中心位置，受周边方言影响，再加上历史上特别是明清以后麻城一度成为人口大迁移（湖广填四川）的重要集散地，麻城及黄冈市包括孝感市的方言归属就存在争议。赵元任等将包括麻城在内的黄冈、鄂州等地孝感方言放在一起统称「楚语」，袁家骅将黄冈方言划归西南官话区，而学术界最具倾向性的做法是将其划归为江淮官话区。麻城话有 ʯ 类韵母，如「猪」读 [tʂʯ212]（部分乡镇读 [kʯ212]）。",
+  "sights": [
+    {
+      "name": "柏子塔",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "麻城市",
+      "desc": "唐代古塔。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "麻城雷氏祠",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "麻城市",
+      "desc": "清至民国宗祠建筑。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "龟峰山景区",
+      "level": "国家 5A 级旅游景区",
+      "where": "麻城市龟山镇",
+      "desc": "有连片的 10 万亩古杜鹃群落，被上海大世界基尼斯总部评定为「中国面积最大的古杜鹃（映山红）群落」；全市共有 100 万亩杜鹃林。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "name": "五脑山国家森林公园",
+      "level": "",
+      "where": "麻城市",
+      "desc": "麻城景区之一。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "name": "九龙山国家地质公园",
+      "level": "",
+      "where": "麻城市",
+      "desc": "麻城景区之一。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "name": "杏花村",
+      "level": "历史文化名村",
+      "where": "麻城市",
+      "desc": "麻城历史文化名村。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "name": "孝感乡文化园",
+      "level": "",
+      "where": "麻城市",
+      "desc": "纪念「湖广填四川」移民历史的主题文化园。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    }
+  ],
+  "people": [
+    {
+      "name": "麻秋",
+      "era": "十六国·后赵",
+      "note": "后赵高祖石勒部下，筑城以守，始有麻城之名。",
+      "source": "https://zh.wikipedia.org/wiki/麻城市"
+    },
+    {
+      "name": "李贽",
+      "era": "明",
+      "note": "在麻城形成其独具个性的哲学思想，在黄安、麻城两地讲学、著书达 18 年。",
+      "source": "https://zh.wikipedia.org/wiki/黄冈市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "花鼓戏",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧，项目编号 Ⅳ-112，申报地区随州市、麻城市。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "麻城福白菊",
+      "note": "麻城市特产菊花，麻城特色农业产品之一。"
+    },
+    {
+      "name": "麻城板栗",
+      "note": "麻城市大宗农产品之一。"
+    },
+    {
+      "name": "麻城黑山羊",
+      "note": "麻城特色农产品之一。"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/421181-1.jpg",
+      "caption": "阎家河（麻城市）",
+      "credit": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Yanjiahe_River_in_Macheng,_Huanggang,_Hubei.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c4/View_of_Yanjiahe_River_in_Macheng%2C_Huanggang%2C_Hubei.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见黄冈市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/421100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "麻城市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/麻城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "黄冈市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黄冈市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "File:View_of_Yanjiahe_River_in_Macheng,_Huanggang,_Hubei.jpg — 维基共享资源",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Yanjiahe_River_in_Macheng,_Huanggang,_Hubei.jpg",
+      "publisher": "维基共享资源",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

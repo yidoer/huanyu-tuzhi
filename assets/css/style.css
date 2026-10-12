@@ -149,8 +149,11 @@ body::before {
   stroke: var(--accent);
   stroke-width: 1.1px;
 }
-.region.no-entry { cursor: default; opacity: .5; }
-.region.no-entry:hover { transform: none; filter: none; }
+/* 未收录条目：降饱和到「纸面」层级，与可点击区域明确区分。
+ * 只调 fill，不调 opacity——opacity 由入场动画内联控制，
+ * 且 .region:hover 的 fill 需要能盖回来（同属性、后者优先）。 */
+.region.no-entry { cursor: default; fill: rgba(186, 176, 158, .13); stroke: var(--edge-soft); }
+.region.no-entry:hover { transform: none; filter: none; fill: rgba(186, 176, 158, .13); }
 
 .map-tooltip {
   position: absolute; pointer-events: none; z-index: 20;
@@ -170,16 +173,155 @@ body::before {
 .map-status[hidden], .map-tooltip[hidden] { display: none; }
 .map-status.error { color: var(--danger); }
 .map-hint {
-  position: absolute; left: 14px; bottom: 14px; z-index: 10;
+  position: absolute; right: 14px; bottom: 14px; z-index: 10;
   font-size: 12px; color: var(--ink-dim);
   background: var(--glass); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
   border: 1px solid var(--glass-line); border-radius: 10px; padding: 4px 12px;
   box-shadow: var(--shadow-sm);
 }
+/* 昼夜按钮在左下角、提示在右下角，二者不再相叠；窄屏面板会铺满，
+ * 故窄屏下隐藏提示。 */
+@media (max-width: 900px) {
+  .map-container.is-globe ~ .map-hint { display: none; }
+}
 .map-label {
   fill: var(--ink); font-size: 11px; pointer-events: none;
   text-anchor: middle; paint-order: stroke;
   stroke: rgba(255, 255, 255, .9); stroke-width: 2.6px; stroke-linejoin: round;
+}
+
+/* ---------- 昼夜图层 ---------- */
+/* 夜色与晨昏蒙影叠在陆块之上、标注之下。用深蓝墨色而非纯黑，
+ * 与暖白底子调和，读起来像「入夜」而不是「蒙了一层灰」。 */
+.daylight { pointer-events: none; }
+.dl-night { fill: #16233C; opacity: calc(var(--dl-strength, .55) * 1); }
+/* 蒙影三层：从昼夜界线向内逐层加深，交界处因此有柔和的过渡带。 */
+.dl-band { fill: #16233C; }
+.dl-band-0 { opacity: calc(var(--dl-strength, .55) * 0.28); }
+.dl-band-1 { opacity: calc(var(--dl-strength, .55) * 0.48); }
+.dl-band-2 { opacity: calc(var(--dl-strength, .55) * 0.70); }
+
+/* ---------- 球体视图 ---------- */
+.globe-sphere { fill: #DDE7F3; stroke: var(--edge); stroke-width: .8px; }
+.globe-graticule { fill: none; stroke: rgba(31, 30, 29, .10); stroke-width: .4px; }
+/* 球体上陆海对比要更明显：平面图靠 stroke 分辨区域，球体上没有边框可依。
+ * 未收录的国家也画成陆地色——它们是地图的一部分，不该因为「本站还没有它的
+ * 条目」而显得像空白。但「有条目、可点进去」的国家要更暖更深一档，
+ * 否则读者无从知道哪里能点（球体上只有中国等极少数国家有条目）。 */
+.map-container.is-globe .region { fill: rgba(150, 136, 112, .50); stroke: rgba(31, 30, 29, .22); }
+.map-container.is-globe .region:not(.no-entry) { fill: rgba(198, 150, 106, .78); stroke: rgba(140, 92, 56, .45); }
+.map-container.is-globe .region:hover { fill: rgba(217, 119, 87, .72); }
+.map-container.is-globe .region.no-entry { fill: rgba(150, 136, 112, .50); cursor: default; }
+.map-container.is-globe .region.no-entry:hover { fill: rgba(150, 136, 112, .50); }
+.map-container.is-globe .region.active { fill: var(--region-on); }
+
+/* ---------- 昼夜控制（可伸缩）---------- */
+/* 收起时只剩左下角一枚小按钮；展开后才铺开面板。
+ * 仅在球体视图出现（由 app.js 控制 hidden），不常驻、不挡图。 */
+.dl-dock {
+  position: absolute; left: 14px; bottom: 14px; z-index: 14;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+}
+/* 注意：[hidden] 的 UA 规则（display:none）与这里的 display:flex 同权重，
+ * 后写的样式会盖掉它，于是 hidden 属性形同虚设——面板收起时仍显示在画面上。
+ * 本文件 .map-status 处已踩过同一个坑，这里显式恢复。
+ * （.dl-dock 收 `hidden` 是整体隐藏，.daylight-bar 收 `hidden` 是收起面板。） */
+.dl-dock[hidden], .daylight-bar[hidden] { display: none; }
+.dl-toggle {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 13px; font-size: 12px; font-family: inherit; cursor: pointer;
+  color: var(--ink); background: var(--glass-2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.5);
+  backdrop-filter: blur(14px) saturate(1.5);
+  border: 1px solid var(--glass-line); border-radius: 11px;
+  box-shadow: var(--shadow-sm);
+  transition: color .18s, border-color .18s, transform .18s;
+}
+.dl-toggle:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); }
+.dl-toggle[aria-expanded="true"] { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+
+.daylight-bar {
+  width: min(430px, calc(100vw - 28px));
+  display: flex; flex-direction: column; gap: 7px;
+  padding: 11px 13px;
+  background: var(--glass-2);
+  -webkit-backdrop-filter: blur(18px) saturate(1.6);
+  backdrop-filter: blur(18px) saturate(1.6);
+  border: 1px solid var(--glass-line); border-radius: 14px;
+  box-shadow: var(--shadow-lg);
+  transform-origin: left bottom;
+  animation: dl-in .22s cubic-bezier(.22, .61, .36, 1);
+}
+@keyframes dl-in {
+  from { opacity: 0; transform: translateY(6px) scale(.97); }
+  to   { opacity: 1; transform: none; }
+}
+.dl-head { display: flex; align-items: center; }
+.dl-title { font-size: 12px; font-weight: 600; color: var(--ink); letter-spacing: .04em; }
+.dl-close {
+  margin-left: auto; width: 22px; height: 22px; display: grid; place-items: center;
+  background: transparent; color: var(--ink-dim); font-size: 12px;
+  border: 1px solid transparent; border-radius: 7px; cursor: pointer;
+  transition: color .18s, background .18s, border-color .18s;
+}
+.dl-close:hover { color: var(--ink); background: var(--glass-2); border-color: var(--glass-line); }
+
+.dl-row { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+.dl-row-2 { gap: 7px 12px; }
+.dl-presets { gap: 6px; }
+
+.dl-btn {
+  flex-shrink: 0; width: 28px; height: 28px; display: grid; place-items: center;
+  color: var(--ink); background: var(--glass-2);
+  border: 1px solid var(--glass-line); border-radius: 9px; cursor: pointer;
+  transition: color .18s, border-color .18s, transform .18s;
+}
+.dl-btn:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); }
+
+.dl-time { flex: 1; min-width: 110px; }
+.dl-clock {
+  font-variant-numeric: tabular-nums; font-size: 14px; font-weight: 600;
+  color: var(--ink); min-width: 50px; text-align: right;
+}
+
+.dl-field { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--ink-dim); }
+.dl-k { white-space: nowrap; }
+.dl-date, .dl-term {
+  font-family: inherit; font-size: 12px; color: var(--ink);
+  background: var(--glass-2); border: 1px solid var(--glass-line);
+  border-radius: 8px; padding: 3px 6px;
+}
+.dl-strength { width: 68px; }
+
+.dl-chip {
+  font-family: inherit; font-size: 12px; color: var(--ink);
+  background: var(--glass-2); border: 1px solid var(--glass-line);
+  border-radius: 9px; padding: 4px 11px; cursor: pointer;
+  transition: color .18s, border-color .18s, background .18s, transform .18s;
+}
+.dl-chip:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); }
+.dl-chip.on { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+
+.dl-readout {
+  font-size: 11px; color: var(--ink-dim); line-height: 1.6;
+  border-top: 1px solid var(--edge-soft); padding-top: 6px;
+}
+.dl-readout b { color: var(--ink); font-weight: 600; }
+
+/* 滑杆统一观感（Claude 橙） */
+.dl-time, .dl-strength {
+  -webkit-appearance: none; appearance: none; height: 4px; border-radius: 3px;
+  background: var(--edge); outline: none; cursor: pointer;
+}
+.dl-time::-webkit-slider-thumb, .dl-strength::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--accent); border: 2px solid #FFF7F2;
+  box-shadow: 0 1px 4px rgba(60, 50, 40, .3);
+}
+.dl-time::-moz-range-thumb, .dl-strength::-moz-range-thumb {
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--accent); border: 2px solid #FFF7F2;
 }
 
 /* ---------- 条目浮窗（居中）+ 背景虚化 + 地图旁按钮 ---------- */
@@ -392,10 +534,42 @@ body::before {
 /* ---------- 响应式 ---------- */
 @media (max-width: 900px) {
   .site-main { height: auto; }
-  .map-stage { height: 76vh; min-height: 420px; }
-  .place-panel { width: calc(100% - 24px); max-height: calc(100% - 24px); }
+  /* 地图多为宽扁形（省/市图 aspect ≈ 1.7）。竖屏下若让容器占满 76vh，
+   * 图会在中间缩成一条、上下留出几百像素空白。这里让地图区按内容宽高比
+   * 收拢（--map-aspect 由 map.js 写入），图幅即容器。 */
+  .map-stage { height: auto; }
+  .map-container {
+    aspect-ratio: var(--map-aspect, 1.6);
+    height: auto; max-height: 62vh; min-height: 240px;
+  }
+  /* 浮窗与背景虚化层脱离地图区，改为占满视口——
+   * 否则地图区收窄后，对话框会被压在一条很矮的区域里。 */
+  .place-panel {
+    position: fixed;
+    width: calc(100% - 24px); max-height: calc(100% - 24px);
+  }
+  .panel-scrim { position: fixed; }
   .panel-fab { right: 12px; top: 12px; }
   .site-footer { flex-direction: column; height: auto; padding: 10px 18px; gap: 4px; }
+  /* 手机上图幅变小，标注相应缩小，减少相互压盖 */
+  .map-label { font-size: 10px; stroke-width: 2.2px; }
+  /* 昼夜面板在窄屏改为贴底浮层——与 .place-panel 同样的处理。
+   * 竖屏下地图区只有约 390px 高，而面板本身约 200px，放在地图区内
+   * 会把地球压掉一半。固定到视口底部、自身可滚动，收起时仍只是地图上那枚小按钮。
+   * z-index 取 23：低于背景虚化层（24）与条目浮窗（25），
+   * 这样打开条目浮窗时它会被正常盖住，不会压在对话框上面。 */
+  .daylight-bar {
+    position: fixed; left: 8px; right: 8px; bottom: 8px;
+    width: auto; max-height: calc(100vh - 24px); overflow-y: auto;
+    z-index: 23; padding: 9px 11px; border-radius: 12px;
+  }
+  .dl-dock { left: 8px; bottom: 8px; right: 8px; }
+  /* 面板固定到视口底部后会盖住那枚小按钮，展开时把它收起（同 .panel-fab 的做法），
+   * 关闭仍走面板自己的 ✕。 */
+  .dl-toggle[aria-expanded="true"] { display: none; }
+  .dl-row-2 { gap: 6px 10px; }
+  .dl-readout { font-size: 10px; }
+  .dl-chip { padding: 3px 9px; }
 }
 
 /* ---------- 动效偏好 ---------- */

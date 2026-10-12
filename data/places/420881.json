@@ -1,0 +1,256 @@
+{
+  "adcode": "420881",
+  "name": "钟祥市",
+  "alias": "石城、长寿之乡",
+  "level": "county",
+  "parent": "420800",
+  "center": [
+    112.587267,
+    31.165573
+  ],
+  "status": "草稿",
+  "summary": "钟祥市，湖北省荆门市代管县级市，位于湖北省中部、汉水中游、江汉平原北部，面积 4488 平方千米，是国家历史文化名城。钟祥是楚文化的发祥地和传播中心之一，古兰台位于钟祥郢中，为楚王行宫，楚国辞赋家宋玉、屈原均在此有佳作传世，著名楚国歌舞家莫愁女亦出自钟祥。\n\n明世宗嘉靖帝曾为这里的藩王，称兴王；他因堂兄正德帝驾崩且无子嗣而承继大统，即位后按皇陵规制为其父兴献王修建显陵，这是明代规模最大的单体帝陵，2000 年作为明清皇家陵寝的组成部分列入世界遗产名录。钟祥城区内还有元佑宫、兴王府等多处与嘉靖有关的古迹，1994 年被授予国家历史文化名城称号。钟祥也是中国驰名的长寿之乡，为国家公布的全国几大长寿地区之一。",
+  "stats": {
+    "总面积": "4488 平方千米",
+    "常住人口": "868,897 人（2020 年第七次全国人口普查）",
+    "行政区划": "2 个街道办事处、15 个镇、1 个民族乡",
+    "政府驻地": "郢中街道",
+    "城市称号": "国家历史文化名城（1994）/ 中国长寿之乡",
+    "地势": "山地、平原、丘陵兼有"
+  },
+  "climate": {
+    "气候类型": "亚热带季风气候",
+    "年平均气温": "16.9℃",
+    "年降水量": "983 毫米"
+  },
+  "admin": "钟祥市下辖 2 个街道办事处、15 个镇、1 个民族乡：郢中街道；洋梓镇、长寿镇、丰乐镇、胡集镇、双河镇、磷矿镇、文集镇、冷水镇、石牌镇、旧口镇、柴湖镇、长滩镇、东桥镇、客店镇、张集镇；九里回族乡。此外还有湖北钟祥经济开发区、钟祥市官庄湖管理区、南湖原种场、罗汉寺种畜场、双桥原种场、东岳种畜场、康桥湖农场、大口林场、盘石岭林场、温峡水库、石门水库、黄坡水库和湖北钟祥胡集经济技术开发区。",
+  "history": "春秋战国时期，钟祥为楚国别邑，称郊郢，系楚国陪都。西汉汉太祖时改郊郢为郢县。三国时期孙吴置牙门戍筑城，名为石城。西晋元康九年（299 年）分江夏郡置竟陵郡，治石城。刘宋泰始六年置苌寿县；西魏大统十七年改苌寿县为长寿县，置郢州，治长寿；北周改名石城郡。隋大业三年（607 年）改为竟陵郡；唐武德四年（621 年）复置郢州；元代升郢州为安陆府，仍治长寿。\n\n明代洪武九年（1376 年）降安陆府为安陆州，废长寿县并入安陆州。明嘉靖十年，升安陆州为承天府，为中央三大直辖府（顺天府——今北京、应天府——今南京、承天府——今钟祥）之一，复立县，因嘉靖皇帝生养发迹于此，御赐县名为「钟祥」，取「祥瑞钟聚」之意；八年后加设兴都留守司。清顺治三年（1646 年）改承天府为安陆府，民国废府。\n\n中华人民共和国成立后，县名仍为钟祥。1964 年汉字简化方案将「鍾祥」简化为「钟祥」。1992 年 5 月撤县设钟祥市。1996 年 12 月 2 日国务院批复（国函 111 号），将荆州市代管的钟祥市划归荆门市代管。",
+  "timeline": [
+    {
+      "period": "春秋战国",
+      "event": "钟祥为楚国别邑，称郊郢，系楚国陪都；古兰台为楚王行宫。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "period": "西汉",
+      "event": "改郊郢为郢县。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "period": "三国·吴",
+      "event": "孙吴置牙门戍筑城，名为石城。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "period": "299 年（西晋元康九年）",
+      "event": "分江夏郡置竟陵郡，治石城。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "period": "西魏大统十七年",
+      "event": "改苌寿县为长寿县，置郢州，治长寿。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "period": "1531 年（明嘉靖十年）",
+      "event": "升安陆州为承天府，为中央三大直辖府之一，复立县并御赐县名「钟祥」，取「祥瑞钟聚」之意。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "period": "1646 年（清顺治三年）",
+      "event": "改承天府为安陆府。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "period": "1992 年 5 月",
+      "event": "撤县设钟祥市。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "period": "1996 年 12 月 2 日",
+      "event": "国务院批复将荆州市代管的钟祥市划归荆门市代管。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    }
+  ],
+  "layout": "钟祥位于汉水中游、江汉平原北部，跨东经 112°07′—113°00′、北纬 30°42′—31°36′，面积 4488 平方千米。境内山地、平原、丘陵兼有，主要农产品有稻谷、小麦、棉花、芝麻等。矿产资源丰富，已探明的有磷矿石、累托石、硫铁矿、铝、硅、重晶石等 8 类 31 种，其中磷矿石储量居全国第二。交通方面，234 国道过境。",
+  "customs": "钟祥是中国驰名的长寿之乡，为国家公布的全国几大长寿地区之一。据 2000 年第五次人口普查资料，钟祥市人均寿命 75.88 岁，高于全国平均水平 4.48 岁；全市有 90 岁以上老人 766 人，百岁老人 26 人。2000 年初，钟祥与广西巴马、江苏如皋、四川乐山等地一起，首次被正式列为中国六大长寿之乡。",
+  "sights": [
+    {
+      "name": "显陵（明显陵）",
+      "level": "世界文化遗产 / 全国重点文物保护单位（第三批，1988）",
+      "where": "钟祥市",
+      "desc": "明世宗嘉靖帝生父兴献王之陵，明代规模最大的单体帝陵；2000 年作为「明清皇家陵寝」的组成部分列入世界遗产名录。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "钟祥文风塔",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "钟祥市",
+      "desc": "明代古塔，第六批全国重点文物保护单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "元佑宫",
+      "level": "全国重点文物保护单位（第六批，2006，归入「显陵」）",
+      "where": "钟祥市",
+      "desc": "明代建筑群，城区内与嘉靖有关的古迹之一。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "兴王府凤翔宫",
+      "level": "湖北省文物保护单位（第三批）",
+      "where": "钟祥市",
+      "desc": "明代王府建筑遗存，第三批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "郢靖王墓",
+      "level": "湖北省文物保护单位（第四批）",
+      "where": "钟祥市",
+      "desc": "明代藩王墓，第四批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "梁庄王墓",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "钟祥市",
+      "desc": "明代藩王墓，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "少司马坊",
+      "level": "湖北省文物保护单位（第四批）",
+      "where": "钟祥市",
+      "desc": "明代牌坊，第四批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "宋玉井",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "钟祥市",
+      "desc": "与楚国辞赋家宋玉有关的古井，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "兰台书院",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "钟祥市",
+      "desc": "书院建筑，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "石牌戏楼",
+      "level": "湖北省文物保护单位（第三批）",
+      "where": "钟祥市石牌镇",
+      "desc": "古戏楼，第三批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "大洪山景区",
+      "level": "国家重点风景名胜区",
+      "where": "钟祥市",
+      "desc": "钟祥境内的国家重点风景名胜区。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "name": "大口森林公园",
+      "level": "国家重点风景名胜区",
+      "where": "钟祥市",
+      "desc": "钟祥境内的国家重点风景名胜区。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    }
+  ],
+  "people": [
+    {
+      "name": "宋玉",
+      "era": "战国·楚",
+      "note": "楚国辞赋家，古兰台位于钟祥郢中，为楚王行宫，宋玉在此作《风赋》《答楚王问》等名篇；钟祥今存宋玉井。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "name": "莫愁女",
+      "era": "战国·楚",
+      "note": "著名楚国歌舞家，出自钟祥。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    },
+    {
+      "name": "朱厚熜（明世宗嘉靖帝）",
+      "era": "明",
+      "note": "曾为钟祥一带的藩王，称兴王；即位后按皇陵规制为其父兴献王修建显陵，并升安陆州为承天府，御赐县名「钟祥」。",
+      "source": "https://zh.wikipedia.org/wiki/钟祥市"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/420881-1.jpg",
+      "caption": "明显陵明楼与宝顶（钟祥市）",
+      "credit": "Kallgan",
+      "license": "公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Mingxianling_minglou.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Mingxianling_minglou.jpg"
+    },
+    {
+      "src": "assets/img/420881-2.jpg",
+      "caption": "钟祥文风塔（钟祥市）",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%92%9F%E7%A5%A5%E6%96%87%E5%B3%B0%E5%A1%94.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/38/%E9%92%9F%E7%A5%A5%E6%96%87%E5%B3%B0%E5%A1%94.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "钟祥市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/钟祥市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "钟祥市行政区划边界（DataV.GeoAtlas，见420800）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（第 1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "湖北省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖北省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "Imperial Tombs of the Ming and Qing Dynasties",
+      "url": "https://whc.unesco.org/en/list/1004/",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "Wikimedia Commons 文件页",
+      "url": "https://commons.wikimedia.org/wiki/File:Mingxianling_minglou.jpg",
+      "publisher": "维基共享资源",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "Wikimedia Commons 文件页",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%92%9F%E7%A5%A5%E6%96%87%E5%B3%B0%E5%A1%94.jpg",
+      "publisher": "维基共享资源",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

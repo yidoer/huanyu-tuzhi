@@ -1,0 +1,141 @@
+{
+  "adcode": "420923",
+  "name": "云梦县",
+  "alias": "",
+  "level": "county",
+  "parent": "420900",
+  "center": [
+    113.750616,
+    31.021691
+  ],
+  "status": "草稿",
+  "summary": "云梦县，湖北省孝感市辖县，位于湖北省中部偏东、江汉平原东北部。县境北接安陆市，西连应城市，南望汉川市，东邻孝南区。面积 604 平方千米，为湖北省面积最小的县。1975 年 12 月于云梦县城关睡虎地 11 号墓出土了睡虎地秦简（又称云梦秦简），是关于战国晚期至秦朝历史的珍贵史料；2021 年 3 月于云梦县郑家湖墓地 274 号墓出土的长文木觚，觚文记载谋士筡游说秦王寝兵立义，该事迹史书文献没有记载，具有重大历史价值。",
+  "stats": {
+    "总面积": "604 平方千米（湖北省面积最小的县）",
+    "常住人口": "434,124 人（2020 年第七次全国人口普查）",
+    "行政区划": "9 个镇、3 个乡",
+    "政府驻地": "城关镇"
+  },
+  "climate": {},
+  "admin": "云梦县下辖 9 个镇、3 个乡：城关镇、义堂镇、曾店镇、吴铺镇、伍洛镇、下辛店镇、道桥镇、隔蒲潭镇、胡金店镇；倒店乡、沙河乡、清明河乡，另有云梦经济开发区。",
+  "history": "建县时，因汉时在江夏郡西陵县建行宫名「云梦宫」，故以名县。《周礼·职方》云，荆州「其泽薮曰云梦」；《尔雅·释地》云「楚有云梦」；《禹贡》亦有「云梦土作乂」一语。张守节《正义》：「云梦泽，在安州安陆县东南五十里。」云梦古城在云梦泽滨，故以为名。《太平寰宇记》卷 132 安州云梦县载：「西魏大统十六年（550 年）于云梦古城置云梦县，因以为名。」\n\n1975 年 12 月，云梦县城关睡虎地 11 号墓出土睡虎地秦简，是研究战国晚期至秦朝历史的珍贵史料；2021 年 3 月，云梦县郑家湖墓地 274 号墓出土长文木觚。境内云梦楚王城遗址为湖北省文物保护单位。",
+  "timeline": [
+    {
+      "period": "550 年（西魏大统十六年）",
+      "event": "于云梦古城置云梦县，因以为名。",
+      "source": "https://zh.wikipedia.org/wiki/云梦县"
+    },
+    {
+      "period": "1975 年 12 月",
+      "event": "城关睡虎地 11 号墓出土睡虎地秦简（云梦秦简），为战国晚期至秦朝历史的珍贵史料。",
+      "source": "https://zh.wikipedia.org/wiki/云梦县"
+    },
+    {
+      "period": "2021 年 3 月",
+      "event": "郑家湖墓地 274 号墓出土长文木觚，觚文记载谋士筡游说秦王寝兵立义之事，为史书文献所未载。",
+      "source": "https://zh.wikipedia.org/wiki/云梦县"
+    }
+  ],
+  "layout": "云梦县位于湖北省中部偏东、江汉平原东北部，北接安陆市，西连应城市，南望汉川市，东邻孝南区，面积 604 平方千米，为湖北省面积最小的县。交通方面，316 国道、347 国道和福银高速公路过境；汉十城际铁路设云梦东站。",
+  "customs": "云梦因古云梦泽得名，境内云梦楚王城遗址与睡虎地秦墓、郑家湖墓地等构成楚秦汉文化遗存序列。民间艺术方面，云梦皮影戏与「三节龙、地龙灯」龙舞均列入国家级非物质文化遗产名录。",
+  "sights": [
+    {
+      "name": "睡虎地秦墓（睡虎地秦简出土地）",
+      "level": "",
+      "where": "云梦县城关镇睡虎地",
+      "desc": "1975 年 12 月 11 号墓出土睡虎地秦简（云梦秦简），为研究战国晚期至秦朝历史的珍贵史料。",
+      "source": "https://zh.wikipedia.org/wiki/云梦县"
+    },
+    {
+      "name": "郑家湖墓地",
+      "level": "",
+      "where": "云梦县",
+      "desc": "2021 年 3 月 274 号墓出土长文木觚，觚文记载谋士筡游说秦王寝兵立义之事。",
+      "source": "https://zh.wikipedia.org/wiki/云梦县"
+    },
+    {
+      "name": "云梦楚王城遗址",
+      "level": "湖北省文物保护单位（第三批）",
+      "where": "云梦县",
+      "desc": "古遗址，第三批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "泗洲寺",
+      "level": "湖北省文物保护单位（第三批）",
+      "where": "云梦县",
+      "desc": "古建筑，第三批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "好石桥古城遗址",
+      "level": "湖北省文物保护单位（第三批）",
+      "where": "云梦县",
+      "desc": "古遗址，第三批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "龙舞（三节龙、地龙灯）",
+      "level": "国家级（第三批，2011）",
+      "note": "传统舞蹈，项目编号 Ⅲ-4，申报地区云梦县、来凤县。"
+    },
+    {
+      "name": "皮影戏（云梦皮影戏）",
+      "level": "国家级（第三批，2011）",
+      "note": "传统戏剧，项目编号 Ⅳ-91，申报地区云梦县。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/420923-1.jpg",
+      "caption": "云梦睡虎地出土的秦代竹简（《效律》）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Slips_of_Qin_Dynasty_Unearthed_from_Shuihudi_2013-01.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bamboo_Slips_of_Qin_Dynasty_Unearthed_from_Shuihudi_2013-01.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "title": "云梦县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云梦县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "云梦县行政区划边界（DataV.GeoAtlas，见420900）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "湖北省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖北省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省国家级非物质文化遗产代表性项目名录",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "Wikimedia Commons 文件页",
+      "url": "https://commons.wikimedia.org/wiki/File:Bamboo_Slips_of_Qin_Dynasty_Unearthed_from_Shuihudi_2013-01.JPG",
+      "publisher": "维基共享资源",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

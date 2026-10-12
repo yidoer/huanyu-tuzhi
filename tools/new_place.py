@@ -23,6 +23,21 @@ HENAN_CITIES = [
     "411300", "411400", "411500", "411600", "411700", "419001",
 ]
 
+# 湖北 12 地级市 + 1 自治州 + 4 省直辖县级行政区（与 geo/420000.json 一致）
+HUBEI_CITIES = [
+    "420100", "420200", "420300", "420500", "420600", "420700",
+    "420800", "420900", "421000", "421100", "421200", "421300",
+    "422800", "429004", "429005", "429006", "429021",
+]
+
+# 安徽 16 个地级市（与 geo/340000.json 一致；无省直辖县级行政区，
+# 巢湖市 2011 年撤销并入合肥等市，故无 341400）
+ANHUI_CITIES = [
+    "340100", "340200", "340300", "340400", "340500", "340600",
+    "340700", "340800", "341000", "341100", "341200", "341300",
+    "341500", "341600", "341700", "341800",
+]
+
 # 全国 34 个省级行政区（与 fetch_geo.PROVINCES 保持一致）
 PROVINCES = [
     "110000", "120000", "130000", "140000", "150000",
@@ -59,18 +74,27 @@ def find_feature(adcode: str):
     return None
 
 
+def is_province_direct(adcode: str) -> bool:
+    """省直辖县级行政区：第 3–4 位为 90–99，如 419001 济源市、429004 仙桃市。
+
+    它们与地级市同级（`level: city`），但直接隶属省，没有中间的「市」层。
+    """
+    return (len(adcode) == 6 and not adcode.endswith("0000")
+            and not adcode.endswith("00") and adcode[2:4] >= "90")
+
+
 def level_of(adcode: str) -> str:
     if adcode.endswith("0000"):
         return "province"
-    if adcode.endswith("00"):
+    if adcode.endswith("00") or is_province_direct(adcode):
         return "city"
     return "county"
 
 
-def henan_county_adcodes() -> list[str]:
-    """从 geo/{city}.json 收集河南 17 市下辖的全部区县 adcode。"""
+def county_adcodes(cities: list[str]) -> list[str]:
+    """从 geo/{city}.json 收集各市下辖的全部区县 adcode。"""
     codes: list[str] = []
-    for city in HENAN_CITIES:
+    for city in cities:
         f = GEO / f"{city}.json"
         if not f.exists():
             continue
@@ -88,9 +112,31 @@ def henan_county_adcodes() -> list[str]:
 def parent_of(adcode: str) -> str:
     if adcode.endswith("0000"):
         return "100000"
-    if adcode.endswith("00"):
+    if adcode.endswith("00") or is_province_direct(adcode):
         return adcode[:2] + "0000"
     return adcode[:4] + "00"
+
+
+def direct_children(adcode: str) -> list[dict]:
+    """从 geo/{adcode}.json 取直接下级，作为 districts。
+
+    市/省的 districts 是它的直接下级（区县 / 地级市）。区县自己没有 geo 文件
+    （DataV 对无下级者返回 404），返回空表。
+    """
+    f = GEO / f"{adcode}.json"
+    if not f.exists():
+        return []
+    try:
+        obj = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out = []
+    for feat in obj.get("features", []):
+        p = feat.get("properties", {})
+        ad = str(p.get("adcode", "")).strip()
+        if ad:
+            out.append({"adcode": ad, "name": p.get("name", ad)})
+    return out
 
 
 def make_skeleton(adcode: str, force: bool) -> bool:
@@ -122,7 +168,7 @@ def make_skeleton(adcode: str, force: bool) -> bool:
         "people": [],
         "heritage": [],
         "foods": [],
-        "districts": [],
+        "districts": direct_children(adcode),
         "images": [],
         "sources": [],
         "updated": date.today().isoformat(),
@@ -137,17 +183,29 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="生成地点条目骨架")
     ap.add_argument("--adcode")
     ap.add_argument("--all-henan", action="store_true")
+    ap.add_argument("--all-hubei", action="store_true", help="为湖北 17 市/州/省直辖县级行政区生成骨架")
+    ap.add_argument("--all-anhui", action="store_true", help="为安徽 16 市生成骨架")
     ap.add_argument("--all-provinces", action="store_true", help="为全国 34 个省级行政区生成骨架")
     ap.add_argument("--henan-counties", action="store_true", help="为河南 17 市下辖的全部区县生成骨架")
+    ap.add_argument("--hubei-counties", action="store_true", help="为湖北 17 市/州下辖的全部区县生成骨架")
+    ap.add_argument("--anhui-counties", action="store_true", help="为安徽 16 市下辖的全部区县生成骨架")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
     if args.all_henan:
         targets = ["410000"] + HENAN_CITIES
+    elif args.all_hubei:
+        targets = ["420000"] + HUBEI_CITIES
+    elif args.all_anhui:
+        targets = ["340000"] + ANHUI_CITIES
     elif args.all_provinces:
         targets = PROVINCES
     elif args.henan_counties:
-        targets = henan_county_adcodes()
+        targets = county_adcodes(HENAN_CITIES)
+    elif args.hubei_counties:
+        targets = county_adcodes(HUBEI_CITIES)
+    elif args.anhui_counties:
+        targets = county_adcodes(ANHUI_CITIES)
     elif args.adcode:
         targets = [args.adcode]
     else:

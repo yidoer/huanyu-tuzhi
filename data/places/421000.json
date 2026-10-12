@@ -1,0 +1,403 @@
+{
+  "adcode": "421000",
+  "name": "荆州市",
+  "alias": "郢、江陵、南郡",
+  "level": "city",
+  "parent": "420000",
+  "center": [
+    112.23813,
+    30.326857
+  ],
+  "status": "草稿",
+  "summary": "荆州市，简称「荆」，古称郢、江陵、南郡，湖北省下辖地级市，位于湖北省中南部、江汉平原腹地。市境西达宜昌，北接荆门、潜江、仙桃，东临武汉、咸宁，南界湖南省岳阳、益阳、常德。长江自西向东横贯全境，松滋河、沮漳河、东荆河、内荆河等支流汇入；湖泊众多，洪湖为全省第一大湖，长湖次之。\n\n荆州得名于《禹贡》九州之一，建城史始于战国时期楚国的都城纪南城，至今三千余年。市区（荆州区）保存有古代荆州城，是中国延续时间最长的古城之一。荆州是楚文化的中心，也是三国争夺的要地，「大意失荆州」的典故即出于此。",
+  "stats": {
+    "总面积": "14,099 平方千米（正文另作 14.09 万公顷）",
+    "常住人口": "523.12 万人（2020 年第七次全国人口普查）；513.51 万人（2022 年末）",
+    "行政区划": "2 个市辖区、2 个县，代管 4 个县级市",
+    "政府驻地": "沙市区江津西路 262 号",
+    "方言": "西南官话",
+    "别称": "江陵、郢"
+  },
+  "climate": {
+    "气候类型": "亚热带季风气候",
+    "年平均气温": "15.9—16.6℃",
+    "年降水量": "1100—1300 毫米（多数年份）",
+    "无霜期": "242—263 天",
+    "年日照时数": "1800—2000 小时",
+    "太阳年辐射总量": "104—110 千卡/平方厘米",
+    "四季特征": "光能充足、热量丰富、无霜期长；4—10 月降水量占全年 80%，≥10℃ 积温占全年 80%，水热同步与农业生产季一致"
+  },
+  "admin": "荆州市下辖 2 个市辖区（沙市区、荆州区）、2 个县（公安县、江陵县），代管 4 个县级市（石首市、洪湖市、松滋市、监利市）。另设国家级荆州经济技术开发区、国家级荆州高新技术产业开发区、湖北省荆州城南经济开发区。",
+  "history": "荆州得名于境内的荆山。前 9 世纪初叶周夷王年间，楚国君熊渠封长子熊毋康为句亶王，句亶国即后来的郢都一带（今荆州城北五千米外的纪南城）。公元前 278 年秦将白起拔郢置江陵。荆州是古代传说的九州之一，也是东汉十三州之一，辖南阳、南郡、江夏、长沙、武陵、零陵、桂阳等郡。三国时期地处交界，水陆可通，为兵家必争之地，赤壁之战、樊城之战均在此一带爆发；关羽失荆州、败走麦城的故事即发生于此。\n\n晋朝时荆州刺史治江陵，江陵城作为荆州州城由此有「荆州城」之别称。南北朝齐中兴元年（501 年）齐和帝萧宝融在江陵建都，552 年梁元帝一度在江陵建都。明清江陵故城在中华人民共和国成立后属江陵县荆州镇管辖。1994 年 9 月 29 日国务院批准撤销荆州地区、沙市市、江陵县，设立荆沙市（地级）；1996 年 11 月 20 日更名为荆州市。",
+  "timeline": [
+    {
+      "period": "前 9 世纪初叶（周夷王年间）",
+      "event": "楚国君熊渠封长子熊毋康为句亶王，句亶国即后来的郢都一带（今纪南城）。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "前 278 年（秦）",
+      "event": "秦将白起拔郢，置江陵。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "东汉末—三国",
+      "event": "荆州为魏、蜀、吴交界要地，赤壁之战、樊城之战在此一带爆发；关羽失荆州、败走麦城。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "晋",
+      "event": "荆州刺史治江陵，江陵城由此有「荆州城」之别称。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "501 年（齐中兴元年）",
+      "event": "齐和帝萧宝融在江陵建都，自立为帝，史称西齐，后被梁武帝所灭。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "552 年（梁）",
+      "event": "梁元帝一度在江陵建都。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "1994 年 9 月 29 日",
+      "event": "国务院批准撤销荆州地区、沙市市、江陵县，设立荆沙市（地级）。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "1995 年 12 月 29 日",
+      "event": "撤销松滋县，设立松滋市（县级）。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "1996 年 11 月 20 日",
+      "event": "荆沙市更名为荆州市。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "1998 年 7 月 2 日",
+      "event": "撤销江陵区，设立江陵县。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "period": "2020 年 6 月 12 日",
+      "event": "撤销监利县，设立监利市（县级）。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    }
+  ],
+  "layout": "荆州市地处江汉平原腹地，主要为平原地貌，低山丘陵集中在西部。长江自西向东蜿蜒横贯，有松滋河、沮漳河、东荆河、内荆河等支流。全市有大小河流近百条，均属长江水系，主要有长江干流及其支流松滋河、虎渡河、藕池河、调弦河等。\n\n荆州湖泊众多，全市千亩以上湖泊 30 多个，总面积 8 万公顷，其中洪湖为湖北省第一大湖（总面积 3.5 万公顷），长湖次之（1.2 万公顷）；以洲滩、湖泊为主的湿地资源独具地域特色。土壤由近代河流冲积物和新生代第四纪粘土沉积物形成，以水稻土、潮土、黄棕壤为主体，土层深厚肥沃。交通方面，沪渝高速、二广高速、沙公高速与 318、207 国道过境，沪蓉铁路、荆荆高速铁路贯通；市区东有荆州沙市机场，2021 年正式通航。",
+  "customs": "荆州市通行西南官话。荆州是楚文化的中心，楚式漆器髹饰技艺、荆河戏、鼓盆歌等国家级非物质文化遗产均申报于此。荆州也是长江中下游血吸虫病（俗称「大肚子病」）的源头和重疫区，全市所有县市区及 97% 的乡镇流行该病，湖北省 9 个县级「重疫区」中荆州占 6 个。",
+  "sights": [
+    {
+      "name": "楚纪南故城",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "荆州区",
+      "desc": "东周楚国都城遗址，即纪南城，荆州建城史之始；雨台山墓群（荆州区）、天星观墓群（沙市区）两处第六批国保均归入此单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "荆州城墙",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "荆州区",
+      "desc": "明、清古城墙，江陵城遗址所在，是中国延续时间最长的古城之一。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "八岭山古墓群",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "荆州区",
+      "desc": "东周至明代大型墓葬群，楚国贵族墓区。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "鸡公山遗址",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "荆州区",
+      "desc": "旧石器时代遗址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "阴湘城遗址",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "荆州区",
+      "desc": "新石器时代城址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "荆州三观",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "荆州区",
+      "desc": "明—清道教建筑群，即开元观、太晖观、玄妙观。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "郢城遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "荆州区",
+      "desc": "秦汉城址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "马山墓群",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "荆州区",
+      "desc": "东周墓葬群，以出土战国丝织品闻名。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "荆州万寿宝塔",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "沙市区",
+      "desc": "明代古塔，立于长江边。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "湘鄂西革命根据地旧址",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "洪湖市、监利市（名录作监利县）",
+      "desc": "1930—1932 年湘鄂西苏区旧址群，跨洪湖、监利两地。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "鸡鸣城遗址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "公安县",
+      "desc": "新石器时代城址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "荆江分洪闸",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "公安县",
+      "desc": "1953 年建成的荆江分洪工程进洪闸（北闸）。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "青山遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "江陵县",
+      "desc": "东周遗址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "走马岭遗址",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "石首市",
+      "desc": "新石器时代城址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "桂花树遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "松滋市",
+      "desc": "新石器时代遗址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "荆州古城",
+      "level": "国家历史文化名城（第一批，名录作「江陵」）",
+      "where": "荆州区",
+      "desc": "中国南方保存最为完好的古城之一，现存城墙为明清所修，城内有关帝庙、荆州博物馆、张居正故居等。",
+      "source": "https://zh.wikipedia.org/wiki/国家历史文化名城"
+    },
+    {
+      "name": "楚王车马阵（熊家冢）",
+      "level": "",
+      "where": "荆州区",
+      "desc": "楚国高等级贵族墓地，以车马坑著称，为荆州重要景区之一。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    },
+    {
+      "name": "洪湖",
+      "level": "",
+      "where": "洪湖市",
+      "desc": "湖北省第一大湖、中国第七大淡水湖，为通江湖泊，现有面积 348.33 平方公里，建有洪湖湿地国家级自然保护区。",
+      "source": "https://zh.wikipedia.org/wiki/洪湖市"
+    }
+  ],
+  "people": [
+    {
+      "name": "屈原",
+      "era": "战国·楚",
+      "note": "楚国爱国主义诗人，据传曾居沙市区江渎宫（原址已拆）。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "name": "孙叔敖",
+      "era": "春秋·楚",
+      "note": "楚国名相，其墓冢今位于沙市区中山公园内。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "name": "张居正",
+      "era": "明",
+      "note": "明代首辅，湖广荆州府江陵县人，今荆州区存张居正故居。",
+      "source": "https://zh.wikipedia.org/wiki/张居正"
+    },
+    {
+      "name": "袁宗道",
+      "era": "明",
+      "note": "公安县人，与弟袁宏道、袁中道并称「三袁」，公安派文学创始人。",
+      "source": "https://zh.wikipedia.org/wiki/公安县"
+    },
+    {
+      "name": "袁宏道",
+      "era": "明",
+      "note": "公安县人，「三袁」之一，公安派代表人物。",
+      "source": "https://zh.wikipedia.org/wiki/公安县"
+    },
+    {
+      "name": "袁中道",
+      "era": "明",
+      "note": "公安县人，「三袁」之一。",
+      "source": "https://zh.wikipedia.org/wiki/公安县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "鼓盆歌",
+      "level": "国家级（第一批，2006）",
+      "note": "曲艺，项目编号 Ⅴ―32，申报地区荆州市。"
+    },
+    {
+      "name": "荆河戏",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧，项目编号 Ⅳ-35，申报地区荆州市。"
+    },
+    {
+      "name": "铅锡刻镂技艺",
+      "level": "国家级（第三批，2011）",
+      "note": "传统技艺，项目编号 Ⅷ-194，申报地区荆州市。"
+    },
+    {
+      "name": "漆器髹饰技艺（楚式漆器髹饰技艺）",
+      "level": "国家级（第三批，2011）",
+      "note": "传统技艺，项目编号 Ⅷ-127，申报地区荆州市。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "荆州鱼糕",
+      "note": "荆州传统名菜，以鱼肉斩茸蒸制而成，是江汉平原席面常见菜。"
+    },
+    {
+      "name": "洪湖莲藕",
+      "note": "洪湖地理标志产品，湖区水生植物，年产量居湖北省首位。"
+    },
+    {
+      "name": "公安牛肉",
+      "note": "公安县特产，中国地理标志产品。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "421002",
+      "name": "沙市区"
+    },
+    {
+      "adcode": "421003",
+      "name": "荆州区"
+    },
+    {
+      "adcode": "421022",
+      "name": "公安县"
+    },
+    {
+      "adcode": "421023",
+      "name": "监利市"
+    },
+    {
+      "adcode": "421024",
+      "name": "江陵县"
+    },
+    {
+      "adcode": "421081",
+      "name": "石首市"
+    },
+    {
+      "adcode": "421083",
+      "name": "洪湖市"
+    },
+    {
+      "adcode": "421087",
+      "name": "松滋市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/421000-1.jpg",
+      "caption": "荆州古城东门",
+      "credit": "Popolon",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jingzhou_dongmen.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/39/Jingzhou_dongmen.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/421000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "荆州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/荆州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "国家历史文化名城 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/国家历史文化名城",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "洪湖市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/洪湖市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "沙市区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沙市区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "张居正 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/张居正",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "公安县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/公安县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "File:Jingzhou_dongmen.jpg — 维基共享资源",
+      "url": "https://commons.wikimedia.org/wiki/File:Jingzhou_dongmen.jpg",
+      "publisher": "维基共享资源",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

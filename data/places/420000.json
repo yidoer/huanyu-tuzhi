@@ -189,6 +189,16 @@
       "name": "汉剧",
       "level": "",
       "note": "流行于湖北，对京剧及周边省份戏曲有显著影响。"
+    },
+    {
+      "name": "楚剧",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧，项目编号 Ⅳ-58，申报地区湖北省。"
+    },
+    {
+      "name": "三国传说",
+      "level": "国家级（第四批，2014）",
+      "note": "民间文学，项目编号 Ⅰ-137，申报地区湖北省。"
     }
   ],
   "foods": [
@@ -329,6 +339,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "湖北省国家级非物质文化遗产代表性项目名录",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
     }
   ],
   "updated": "2026-10-11"

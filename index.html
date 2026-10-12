@@ -35,6 +35,7 @@ if (location.protocol === "file:") {
     </a>
     <nav class="breadcrumb" id="breadcrumb" aria-label="面包屑导航"></nav>
     <div class="header-actions">
+      <button id="btn-globe" class="ghost-btn" title="在世界图上切换球体 / 平面" hidden>球体</button>
       <button id="btn-reset" class="ghost-btn" title="回到世界地图">世界</button>
     </div>
   </div>
@@ -47,6 +48,58 @@ if (location.protocol === "file:") {
     <div id="map-tooltip" class="map-tooltip" hidden></div>
     <div id="map-status" class="map-status" hidden></div>
     <div class="map-hint" id="map-hint">点击区域下钻 · 滚轮缩放 · 拖拽平移</div>
+
+    <!-- 昼夜控制：只在「面向地球」的球体视图里出现，且默认收起，
+         由左下角的小按钮展开——不让它常驻画面影响观感。 -->
+    <div id="dl-dock" class="dl-dock" hidden>
+      <div id="daylight-bar" class="daylight-bar" hidden>
+        <div class="dl-head">
+          <span class="dl-title">昼夜与晨昏</span>
+          <button id="dl-close" class="dl-close" aria-label="收起">✕</button>
+        </div>
+        <div class="dl-row">
+          <button id="dl-play" class="dl-btn dl-play" aria-label="播放/暂停">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+              <path class="dl-ico-play" d="M8 5v14l11-7z"/>
+              <path class="dl-ico-pause" d="M7 5h4v14H7zM13 5h4v14h-4z" hidden/>
+            </svg>
+          </button>
+          <input id="dl-time" class="dl-time" type="range" min="0" max="1439" step="1"
+                 value="0" aria-label="时刻（北京时间）">
+          <span id="dl-clock" class="dl-clock">00:00</span>
+        </div>
+        <div class="dl-row dl-row-2">
+          <label class="dl-field">
+            <span class="dl-k">日期</span>
+            <input id="dl-date" class="dl-date" type="date">
+          </label>
+          <label class="dl-field">
+            <span class="dl-k">夜色</span>
+            <input id="dl-strength" class="dl-strength" type="range" min="0" max="100" step="1"
+                   value="55" aria-label="夜色浓度">
+          </label>
+          <label class="dl-field">
+            <span class="dl-k">节气</span>
+            <select id="dl-term" class="dl-term" aria-label="二十四节气"></select>
+          </label>
+        </div>
+        <div class="dl-row dl-presets">
+          <button class="dl-chip" data-preset="now">此刻</button>
+          <button class="dl-chip" data-preset="terminator">晨昏线</button>
+          <button class="dl-chip" data-preset="summer">夏至</button>
+          <button class="dl-chip" data-preset="winter">冬至</button>
+        </div>
+        <div id="dl-readout" class="dl-readout"></div>
+      </div>
+      <button id="dl-toggle" class="dl-toggle" aria-expanded="false" aria-controls="daylight-bar">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor"
+             stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+        </svg>
+        <span>昼夜</span>
+      </button>
+    </div>
 
     <!-- 地图旁的按钮：开合条目浮窗 -->
     <button id="panel-fab" class="panel-fab" aria-controls="panel" aria-expanded="false">
@@ -88,6 +141,8 @@ if (location.protocol === "file:") {
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 
+<script src="assets/js/sun.js"></script>
+<script src="assets/js/daylight.js"></script>
 <script src="assets/js/store.js"></script>
 <script src="assets/js/map.js"></script>
 <script src="assets/js/place.js"></script>

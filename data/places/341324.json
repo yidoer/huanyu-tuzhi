@@ -1,0 +1,125 @@
+{
+  "adcode": "341324",
+  "name": "泗县",
+  "alias": "古称夏邱（夏丘）、虹县",
+  "level": "county",
+  "parent": "341300",
+  "center": [
+    117.885443,
+    33.47758
+  ],
+  "status": "草稿",
+  "summary": "泗县位于中国安徽省东北部、濉河下游，是宿州市下辖的一个县。区域总面积 1,787 平方公里，2020 年常住人口 763,310 人，县人民政府驻汴河大道 124 号。泗县古称夏邱、虹县，辛亥革命后废府州厅改县，于 1912 年 4 月改称泗县。",
+  "stats": {
+    "总面积": "1,787 平方千米（宿州市行政区划表作 1,856.96 平方千米）",
+    "常住人口": "763,310 人（2020 年第七次全国人口普查）；约 77 万",
+    "行政区划": "3 个街道、14 个镇，另设泗县经济开发区",
+    "所属": "安徽省宿州市",
+    "政府驻地": "汴河大道 124 号"
+  },
+  "climate": {},
+  "admin": "泗县下辖 3 个街道、14 个镇，另设泗县经济开发区（类似乡级单位）。街道为运河街道、泗水街道、虹城街道；镇为泗城镇、墩集镇、丁湖镇、草沟镇、长沟镇、黄圩镇、大庄镇、山头镇、刘圩镇、黑塔镇、草庙镇、屏山镇、大路口镇、瓦坊镇。",
+  "history": "泗县西汉置夏邱县，属沛郡；唐朝武德四年（621 年）置虹县。清朝顺治二年（1645 年）属江南省凤阳府泗州，后泗州改泗州直隶州，虹县废。辛亥革命后，全国废府州厅改县，于 1912 年 4 月改称泗县。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置夏邱县，属沛郡。",
+      "source": "https://zh.wikipedia.org/wiki/泗县"
+    },
+    {
+      "period": "唐武德四年（621 年）",
+      "event": "置虹县。",
+      "source": "https://zh.wikipedia.org/wiki/泗县"
+    },
+    {
+      "period": "清顺治二年（1645 年）",
+      "event": "属江南省凤阳府泗州。",
+      "source": "https://zh.wikipedia.org/wiki/泗县"
+    },
+    {
+      "period": "清",
+      "event": "后泗州改泗州直隶州，虹县废。",
+      "source": "https://zh.wikipedia.org/wiki/泗县"
+    },
+    {
+      "period": "1912 年 4 月",
+      "event": "辛亥革命后废府州厅改县，改称泗县。",
+      "source": "https://zh.wikipedia.org/wiki/泗县"
+    }
+  ],
+  "layout": "泗县位于中国安徽省东北部、濉河下游。\n\n交通方面，宿淮铁路设泗县站，合新高速铁路设泗县东站；104、343 国道及 303、329 省道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大运河（运河故道泗县段）",
+      "level": "全国重点文物保护单位",
+      "where": "泗县",
+      "desc": "古建筑，时代为春秋至中华人民共和国；为跨省区市全国重点文物保护单位，安徽省境内 3 处分属淮北市濉溪县、宿州市泗县与灵璧县，泗县境内为运河故道泗县段。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "泗县文庙大成殿",
+      "level": "安徽省文物保护单位（第二批，1986）",
+      "where": "泗县",
+      "desc": "古建筑，省保编号 2-31。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "通济渠故道泗县段",
+      "level": "安徽省文物保护单位（第六批，2012）",
+      "where": "泗县",
+      "desc": "古遗址；即隋唐大运河通济渠泗县段故道。省保编号 6-166。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "墩集霸王城遗址",
+      "level": "安徽省文物保护单位（第七批，2012）",
+      "where": "泗县",
+      "desc": "古遗址，省保编号 7-5。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "泗县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泗县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "宿州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宿州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名单",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 宿州市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/341300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

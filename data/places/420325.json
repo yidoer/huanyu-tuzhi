@@ -1,0 +1,191 @@
+{
+  "adcode": "420325",
+  "name": "房县",
+  "alias": "",
+  "level": "county",
+  "parent": "420300",
+  "center": [
+    110.741966,
+    32.055002
+  ],
+  "status": "草稿",
+  "summary": "房县，十堰市辖县，位于湖北省西北部、南河上源，面积 5110 平方公里，素有「千里房县」之称。县人民政府驻城关镇。县境东连保康、谷城县，南临神农架林区，西与竹山县毗邻，县城距省会武汉市 582 公里、距十堰市政府 102 公里。",
+  "stats": {
+    "总面积": "5110 平方千米",
+    "常住人口": "369,776 人（2020 年第七次全国人口普查）；约 36.98 万人",
+    "行政区划": "12 个镇、8 个乡",
+    "所属": "湖北省十堰市",
+    "政府驻地": "城关镇",
+    "县境尺度": "东西长 300 千米，南北宽 131 千米，素有「千里房县」之称",
+    "气候": "北亚热带季风气候"
+  },
+  "climate": {
+    "气候类型": "北亚热带季风气候"
+  },
+  "admin": "房县下辖 12 个镇、8 个乡：城关镇、军店镇、化龙堰镇、土城镇、大木厂镇、青峰镇、门古寺镇、白鹤镇、野人谷镇、红塔镇、窑淮镇、尹吉甫镇；姚坪乡、沙河乡、万峪河乡、上龛乡、中坝乡、九道乡、回龙乡、五台乡。",
+  "history": "秦置房陵县，唐为房州治，元废县入房州，明改房县。县名由来有三种说法：一说周朝时房县被称为「防渚」（房竹），「防」是「房」的谐音；二说「其形若房」，即以四周的山为墙、天为顶、中间的平地为室，因此称房；三说公元前 529 年楚国灭房子国，流房子国贵族于防渚，此后「防渚」的「防」变为此「房」，才有房陵的说法。房县是《诗经》相关传说的重要流传地，境内尹吉甫镇有尹吉甫宗庙宝堂寺，2014 年「尹吉甫传说」列入第四批国家级非物质文化遗产名录。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "置房陵县。",
+      "source": "https://zh.wikipedia.org/wiki/房县"
+    },
+    {
+      "period": "唐",
+      "event": "为房州治。",
+      "source": "https://zh.wikipedia.org/wiki/房县"
+    },
+    {
+      "period": "元",
+      "event": "废县入房州。",
+      "source": "https://zh.wikipedia.org/wiki/房县"
+    },
+    {
+      "period": "明",
+      "event": "改房州为房县。",
+      "source": "https://zh.wikipedia.org/wiki/房县"
+    },
+    {
+      "period": "2014 年",
+      "event": "「尹吉甫传说」（项目编号 Ⅰ-139）列入第四批国家级非物质文化遗产名录，申报地区为湖北省房县。",
+      "source": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml"
+    },
+    {
+      "period": "2021 年 4 月",
+      "event": "房县神农大峡谷景区正式晋升为国家 4A 级景区。",
+      "source": "https://zh.wikipedia.org/wiki/房县"
+    }
+  ],
+  "layout": "房县位于湖北省西北部、十堰市南部，东连保康、谷城县，南临神农架林区，西与竹山县毗邻，县境东西长 300 公里、南北宽 131 公里。209 国道、346 国道过境，房五国家高速已列入规划。",
+  "customs": "房县是《诗经》采集与编撰传说的重要流传地，境内有尹吉甫镇、宝堂寺（尹吉甫宗庙）等与尹吉甫相关的遗迹与传说。",
+  "sights": [
+    {
+      "name": "七里河遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "房县",
+      "desc": "新石器时代、周、汉遗址，2008 年第五批省保（5-12）。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "宝堂寺",
+      "level": "湖北省文物保护单位（第五批，2008）",
+      "where": "房县尹吉甫镇",
+      "desc": "明代石窟寺及石刻，省保编号 5-270，为尹吉甫宗庙，是尹吉甫传说的重要载体。",
+      "source": "https://zh.wikipedia.org/wiki/房县各级文物保护单位列表"
+    },
+    {
+      "name": "显圣殿",
+      "level": "湖北省文物保护单位（第三批，1992）",
+      "where": "房县",
+      "desc": "清代古建筑及历史纪念建筑物，省保编号 3-69。",
+      "source": "https://zh.wikipedia.org/wiki/房县各级文物保护单位列表"
+    },
+    {
+      "name": "房县苏维埃政府旧址",
+      "level": "湖北省文物保护单位（第三批，1992）",
+      "where": "房县",
+      "desc": "1931 年革命遗址及革命纪念建筑物，省保编号 3-22。",
+      "source": "https://zh.wikipedia.org/wiki/房县各级文物保护单位列表"
+    },
+    {
+      "name": "观音洞古建筑",
+      "level": "湖北省文物保护单位（第四批，2002）",
+      "where": "房县",
+      "desc": "清代古建筑，省保编号 4-40。",
+      "source": "https://zh.wikipedia.org/wiki/房县各级文物保护单位列表"
+    },
+    {
+      "name": "神农大峡谷景区",
+      "level": "国家 4A 级旅游景区",
+      "where": "房县",
+      "desc": "2021 年 4 月正式晋升为国家 4A 级景区。",
+      "source": "https://zh.wikipedia.org/wiki/房县"
+    },
+    {
+      "name": "温泉寺",
+      "level": "",
+      "where": "房县",
+      "desc": "始建于清康熙四十八年（1709 年）。",
+      "source": "https://zh.wikipedia.org/wiki/十堰市"
+    }
+  ],
+  "people": [
+    {
+      "name": "尹吉甫",
+      "era": "西周",
+      "note": "西周尹国国君，辅助周宣王中兴周朝，据传为《诗经》的主要采集者和编纂者，被尊称为「中华诗祖」。南宋《方舆胜览》记其为房陵（今房县）人，房县境内有以他命名的尹吉甫镇、宝堂寺（尹吉甫宗庙）及墓葬等传说遗迹，2014 年「尹吉甫传说」列入国家级非物质文化遗产名录。",
+      "source": "https://zh.wikipedia.org/wiki/尹吉甫"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "尹吉甫传说",
+      "level": "国家级（第四批，2014）",
+      "note": "民间文学类，项目编号 Ⅰ-139，申报地区湖北省房县。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/420325-1.jpg",
+      "caption": "野人洞入口摩崖题刻（房县）",
+      "credit": "Rolf Müller (Rolfmueller)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yerencave.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Yerencave.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "房县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/房县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "房县各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/房县各级文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "尹吉甫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/尹吉甫",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "十堰市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/十堰市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 十堰市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "湖北省 1—8 批次全国重点文物保护单位名录",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（湖北省文化和旅游厅）",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-12"
+}

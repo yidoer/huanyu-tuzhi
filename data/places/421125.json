@@ -1,0 +1,116 @@
+{
+  "adcode": "421125",
+  "name": "浠水县",
+  "alias": "蕲水",
+  "level": "county",
+  "parent": "421100",
+  "center": [
+    115.26344,
+    30.454837
+  ],
+  "status": "草稿",
+  "summary": "浠水县，湖北省黄冈市辖县，位于大别山南麓、湖北东部、长江中游北岸，地处九江市、黄石市、武汉市的长江开放开发区内。总面积 1949.3 平方公里，县人民政府驻清泉镇。\n\n浠水原名蕲水县，为免与蕲春县县名相混，民国二十二年（1933 年）改为浠水县。诗人、学者闻一多是浠水人，县内建有闻一多纪念馆。",
+  "stats": {
+    "总面积": "1949.3 平方千米",
+    "常住人口": "716,273 人（2020 年第七次全国人口普查）",
+    "政府驻地": "清泉镇",
+    "行政区划": "12 个镇、1 个乡"
+  },
+  "climate": {},
+  "admin": "浠水县下辖 12 个镇、1 个乡：清泉镇、巴河镇、竹瓦镇、汪岗镇、团陂镇、关口镇、白莲镇、蔡河镇、洗马镇、丁司垱镇、散花镇、兰溪镇，绿杨乡，另有策湖养殖场、三角山林场和浠水经济开发区。",
+  "history": "浠水原名蕲水县，为免与蕲春县县名相混，民国二十二年（1933 年）改为浠水县。清咸丰五年（1855 年）十一月，太平军在蕲水县云路口筑新城，城门上的石碑刻有「潮陽门」三个字，此碑藏于太平天国博物馆。",
+  "timeline": [
+    {
+      "period": "1855 年（清咸丰五年）十一月",
+      "event": "太平军在蕲水县云路口筑新城，城门石碑刻有「潮陽门」三字。",
+      "source": "https://zh.wikipedia.org/wiki/浠水县"
+    },
+    {
+      "period": "1933 年（民国二十二年）",
+      "event": "蕲水县改名浠水县，以免与蕲春县相混。",
+      "source": "https://zh.wikipedia.org/wiki/浠水县"
+    }
+  ],
+  "layout": "浠水县位于大别山南麓、湖北东部、长江中游北岸，总面积 1949.3 平方公里。220 国道、347 国道过境，京九铁路、沪蓉高速、大广高速、沪武高速过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "万年台戏台",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "浠水县",
+      "desc": "清代戏台。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "闻一多纪念馆",
+      "level": "",
+      "where": "浠水县",
+      "desc": "纪念浠水籍诗人、学者闻一多的纪念馆。",
+      "source": "https://zh.wikipedia.org/wiki/浠水县"
+    },
+    {
+      "name": "三角山国家森林公园",
+      "level": "",
+      "where": "浠水县",
+      "desc": "浠水景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/浠水县"
+    },
+    {
+      "name": "斗方山禅寺",
+      "level": "",
+      "where": "浠水县",
+      "desc": "浠水景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/浠水县"
+    },
+    {
+      "name": "白莲河风景区",
+      "level": "",
+      "where": "浠水县",
+      "desc": "浠水景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/浠水县"
+    },
+    {
+      "name": "浠水文庙",
+      "level": "",
+      "where": "浠水县",
+      "desc": "浠水景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/浠水县"
+    }
+  ],
+  "people": [
+    {
+      "name": "闻一多",
+      "era": "近现代",
+      "note": "浠水人，诗人、学者，浠水县建有闻一多纪念馆。",
+      "source": "https://zh.wikipedia.org/wiki/浠水县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见黄冈市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/421100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "浠水县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浠水县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-12"
+}

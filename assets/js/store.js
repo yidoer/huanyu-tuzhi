@@ -23,6 +23,10 @@ const Store = (() => {
   const NO_CHILD = new Set([
     "710000",   // 台湾省（无下级区划）
     "419001",   // 济源市（省直辖县级市，无下级）
+    "429004",   // 仙桃市（省直辖县级行政区，无下级）
+    "429005",   // 潜江市
+    "429006",   // 天门市
+    "429021",   // 神农架林区
   ]);
 
   const geoCache = new Map();
@@ -99,6 +103,18 @@ const Store = (() => {
   }
 
   /**
+   * 该条目是否还能往下钻。用于「点选即下钻」与「渲染成地图还是纯条目」两处，
+   * 保证二者判断一致：
+   *  - 只有 world/country/province/city 才可能有下级（county 一定是末端）；
+   *  - 已确认无边界文件的（台湾省、济源、湖北 4 个省直辖县级行政区）视为末端，
+   *    这样点它不会去请求一个必然 404 的 geo 文件、也不会清空地图。
+   */
+  function canDrill(adcode, item) {
+    if (!item || item.level === "county") return false;
+    return !isTerminal(adcode);
+  }
+
+  /**
    * DataV 的 GeoJSON 环向（winding）与 d3-geo 的球面约定相反：
    * d3 会把每个多边形当成「覆盖全球」，于是 fitExtent 缩到全世界、所有区域塌缩到中心、
    * 标签重叠成一团。这里按 d3 约定重绕环向——若某多边形所围 > 半球则整组环反转
@@ -141,5 +157,5 @@ const Store = (() => {
     return WORLD_TO_ADCODE[String(id)] || null;
   }
 
-  return { geo, hasGeo, getIndex, place, childGeo, isTerminal, toFeatureCollection, worldIdToAdcode, getJSON };
+  return { geo, hasGeo, getIndex, place, childGeo, isTerminal, canDrill, toFeatureCollection, worldIdToAdcode, getJSON };
 })();

@@ -88,6 +88,28 @@ $UV run python qa_sources.py 4106     # 只看某市（adcode 前缀）
 `qa_sources.py` 比 `validate.py` 更严：它要求每条 `sights` / `people` /
 `timeline` 都带自己的 `source` URL，并打印各字段覆盖率，便于衡量补全进度。
 
+The `tools/_corpus/` audits check the province data against the S1 registers. They need the
+cached source pages under `tools/_corpus/_corpus/` (gitignored); without them they cannot run.
+
+```bash
+cd tools/_corpus
+$UV run --project .. python build_index.py        # 从 S1 名录重建共享索引
+$UV run --project .. python audit_ich_coverage.py # 名录里的国家级非遗是否都落到了条目上
+$UV run --project .. python audit_heritage.py     # 条目里的国家级非遗是否都真在名录里
+$UV run --project .. python verify_images.py      # 图片是否存在、授权是否确实自由
+```
+
+`audit_ich_coverage.py` 查**漏**（名录有、条目无），`audit_heritage.py` 查**错**
+（条目有、名录无或年份不符）。两者方向相反，缺一不可——只查一个方向时，
+漏掉的项目看起来和一个本来就没有项目的县一模一样。
+
+`check_sun.cjs` 是 `assets/js/sun.js` 的回归检查（纯数学，不需要浏览器），
+用公开的日出日落、二分二至与二十四节气时刻做基准：
+
+```bash
+node tools/check_sun.cjs    # 不符即退出码 1
+```
+
 Then serve locally and check the drill-down:
 
 ```bash
@@ -98,6 +120,38 @@ python -m http.server 8777   # from repo root
 `file://` will not work: `fetch()` of local JSON is blocked by CORS. For humans,
 `启动.bat` starts the server and opens the browser in one step; opening
 `index.html` directly shows an explanatory message instead of a blank page.
+
+## Verification discipline
+
+Finishing a task is not the same as verifying it. After every change, before reporting it done,
+run a **divergent** check: look for what else the change touches, and try to *falsify* your own
+claim instead of confirming it. Think one or several steps past the immediate result.
+
+Required steps:
+
+1. **Verify the user-visible outcome, not the internal flag.** A property can be correct while
+   the screen is wrong. This repository has been bitten twice by the same trap: a panel with
+   `element.hidden = true` still rendered, because a later `.foo { display: flex }` rule
+   out-specifies the UA's `[hidden] { display: none }` — and the check that read `.hidden`
+   passed while the panel stayed on screen. Assert on `getComputedStyle(el).display`, or on a
+   screenshot, never on the attribute alone.
+2. **Check the inverse and the boundary.** If it shows when X, check it hides when not X.
+   If a drag rotates one way, check the other way. If a layer draws on the globe, check it is
+   gone on the flat map and on province/city views. If a value is right for one input, check
+   the extreme (pole, solstice, empty, single element).
+3. **Ask what else depends on it.** Grep every consumer of a value, class or state you changed.
+   A new `hidden` state or a renamed class may leave other readers disagreeing with it.
+4. **Prefer a real browser for anything visual.** `python -m http.server 8777` plus Playwright
+   (write the script as `.cjs` — ESM `https:` imports fail under Node) for DOM assertions and
+   screenshots. Node's `new Function(src)` only proves a file *parses*; it proves nothing about
+   behaviour. Also check the browser console and `pageerror` — a silent exception can leave a
+   half-drawn screen that still looks plausible.
+5. **State what you did not verify.** If a check was skipped, or a case untested, say so plainly
+   rather than implying full coverage.
+
+Anything assertable belongs in `tools/` as a repeatable check (`validate.py`, `qa_sources.py`,
+and the `tools/_corpus/` audits); a one-off manual look is the fallback, not the goal. When a
+manual check finds a defect, that is the signal to add the automated one.
 
 ## Changelog
 

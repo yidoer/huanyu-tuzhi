@@ -1,0 +1,195 @@
+{
+  "adcode": "340181",
+  "name": "巢湖市",
+  "alias": "",
+  "level": "county",
+  "parent": "340100",
+  "center": [
+    117.874155,
+    31.600518
+  ],
+  "status": "草稿",
+  "summary": "巢湖市，安徽省辖县级市，由合肥市代管，位于安徽省中部、巢湖（湖泊）之滨。2011 年8 月 22 日安徽省撤销地级巢湖市，在原县级巢湖市（居巢区）基础上设立县级巢湖市，由安徽省直辖、合肥市代管。境内有银山智人遗址、冯玉祥旧居等全国重点文物保护单位，以及中庙、姥山塔等名胜。",
+  "stats": {
+    "所属": "安徽省合肥市（代管）",
+    "设市时间": "2011 年 8 月 22 日（撤销地级巢湖市，于原居巢区基础上设县级巢湖市）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "巢湖市的前身为原地级巢湖市所辖的居巢区。2011 年 8 月 22 日，安徽省宣布撤销地级巢湖市，并对原地级巢湖市所辖的一区四县行政区划进行相应调整，分别划归合肥、芜湖、马鞍山三市管辖；其中在原地级巢湖市居巢区基础上设立的县级巢湖市由安徽省直辖、由合肥市代管，原地级巢湖市管辖的庐江县划归合肥市管辖。调整后合肥市辖 4 区 1 市 4 县。",
+  "timeline": [
+    {
+      "period": "2011 年 8 月 22 日",
+      "event": "安徽省撤销地级巢湖市，在原居巢区基础上设立县级巢湖市，由安徽省直辖、合肥市代管；庐江县划归合肥市。",
+      "source": "https://zh.wikipedia.org/wiki/合肥市"
+    }
+  ],
+  "layout": "巢湖市位于安徽省中部、巢湖之滨。境内有巢湖（湖泊）水域及中庙、姥山等湖中与湖畔名胜；巢湖国家级风景名胜区跨巢湖市、庐江县与包河区一带。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "冯玉祥旧居",
+      "level": "全国重点文物保护单位",
+      "where": "巢湖市",
+      "desc": "近现代重要史迹及代表性建筑。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "银山智人遗址",
+      "level": "全国重点文物保护单位",
+      "where": "巢湖市",
+      "desc": "古遗址；年代：旧石器时代。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "姥山塔",
+      "level": "全国重点文物保护单位",
+      "where": "巢湖市",
+      "desc": "古建筑；年代：明清。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "张治中故居",
+      "level": "全国重点文物保护单位",
+      "where": "巢湖市",
+      "desc": "近现代重要史迹及代表性建筑；年代：1890年。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "王乔洞石窑造像",
+      "level": "安徽省文物保护单位（第一批（1981））",
+      "where": "巢湖市",
+      "desc": "省保编号 1-26。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "放王岗古墓群",
+      "level": "安徽省文物保护单位（第四批（1998））",
+      "where": "巢湖市",
+      "desc": "省保编号 4-27。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "中庙",
+      "level": "安徽省文物保护单位（第四批（1998））",
+      "where": "巢湖市（巢湖北岸）",
+      "desc": "省保编号 4-77。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "李克农故居",
+      "level": "安徽省文物保护单位（第五批（2004））",
+      "where": "巢湖市",
+      "desc": "省保编号 5-116。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "巢湖李家大院",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "巢湖市",
+      "desc": "省保编号 6-144。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "普仁医院旧址",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "巢湖市",
+      "desc": "省保编号 6-150。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "烔炀李氏当铺",
+      "level": "安徽省文物保护单位（第八批（2019））",
+      "where": "巢湖市烔炀镇",
+      "desc": "省保编号 8-105。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "柘皋李氏当铺",
+      "level": "安徽省文物保护单位（第八批（2019））",
+      "where": "巢湖市柘皋镇",
+      "desc": "省保编号 8-106。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "冯玉祥",
+      "era": "民国",
+      "note": "民国时期军事将领；巢湖市存其旧居（冯玉祥故居），为全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "张治中",
+      "era": "民国",
+      "note": "民国时期军事将领；巢湖市存其故居，为全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "李克农",
+      "era": "民国",
+      "note": "中国人民解放军高级将领；巢湖市存其故居，为安徽省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "巢湖民歌",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐，项目编号 Ⅱ-6，申报地区安徽省巢湖市，保护单位巢湖市文化馆。"
+    },
+    {
+      "name": "纸笺加工技艺",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺，项目编号 Ⅷ-129，申报地区安徽省巢湖市，保护单位安徽省掇英轩书画用品有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "巢湖市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巢湖市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "合肥市行政区划边界（DataV.GeoAtlas，见合肥市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/340100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名单",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "安徽省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "合肥市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/合肥市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "安徽省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-12"
+}

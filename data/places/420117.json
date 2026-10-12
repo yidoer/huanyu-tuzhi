@@ -1,0 +1,137 @@
+{
+  "adcode": "420117",
+  "name": "新洲区",
+  "alias": "",
+  "level": "county",
+  "parent": "420100",
+  "center": [
+    114.802108,
+    30.842149
+  ],
+  "status": "草稿",
+  "summary": "新洲区，湖北省武汉市市辖区，是武汉市远城区之一，位于武汉市区东北部。1951 年 6 月建立新洲县，隶于黄冈地区；1983 年 8 月划归武汉市管辖，1998 年 9 月撤县设区。区境东南部的阳逻为长江中游重要港口和武汉阳逻经济开发区所在地，区内还有道观河风景旅游管理处、涨渡湖等。",
+  "stats": {
+    "常住人口": "860,377 人（2020 年第七次全国人口普查）",
+    "政府驻地": "邾城街道红旗街 14 号",
+    "所属": "湖北省武汉市",
+    "行政区划": "12 个街道办事处、1 个镇，另有道观河风景旅游管理处、武汉阳逻经济开发区、新洲原种场"
+  },
+  "climate": {},
+  "admin": "新洲区下辖 12 个街道办事处、1 个镇：邾城街道、阳逻街道、仓埠街道、汪集街道、李集街道、三店街道、潘塘街道、旧街街道、双柳街道、涨渡湖街道、辛冲街道、徐古街道、凤凰镇，另有道观河风景旅游管理处、武汉阳逻经济开发区和新洲原种场。区人民政府驻邾城街道红旗街 14 号。",
+  "history": "1951 年 6 月建立新洲县，隶于黄冈地区。1983 年 8 月划归武汉市管辖，1998 年 9 月撤县设区，设立武汉市新洲区。",
+  "timeline": [
+    {
+      "period": "1951 年 6 月",
+      "event": "建立新洲县，隶于黄冈地区。",
+      "source": "https://zh.wikipedia.org/wiki/新洲区"
+    },
+    {
+      "period": "1983 年 8 月",
+      "event": "新洲县划归武汉市管辖。",
+      "source": "https://zh.wikipedia.org/wiki/新洲区"
+    },
+    {
+      "period": "1998 年 9 月",
+      "event": "撤县设区，设立武汉市新洲区。",
+      "source": "https://zh.wikipedia.org/wiki/新洲区"
+    }
+  ],
+  "layout": "新洲区位于武汉市区东北部，为武汉市远城区之一。区内有 106 国道、318 国道及 109 省道、112 省道过境；东南部阳逻设有武汉阳逻经济开发区，临长江，为武汉新港重要港区。区境北部的道观河风景旅游管理处和涨渡湖为区内重要的自然与旅游区域。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "道观河风景旅游区",
+      "level": "",
+      "where": "新洲区东部",
+      "desc": "距武汉市区 68 公里、新洲邾城街办 19.12 公里，东与黄冈接壤，是平原向山区的过渡带；景区以 1956 年兴建的道观河水库（水面约 5 平方公里）为核心，湖中有中华奇石馆。",
+      "source": "https://zh.wikipedia.org/wiki/道观河"
+    },
+    {
+      "name": "报恩禅寺",
+      "level": "",
+      "where": "新洲区道观河风景旅游区",
+      "desc": "由本焕大师修建，正面临湖，寺中有一尊从缅甸运来的大佛像，被誉为「荆楚第一卧佛」。",
+      "source": "https://zh.wikipedia.org/wiki/道观河"
+    },
+    {
+      "name": "将军山",
+      "level": "",
+      "where": "新洲区道观河风景旅游区东北部",
+      "desc": "海拔 675 米；道观河景区资料称其为武汉最高点（按武汉市条目，全市最高点为黄陂区与孝感交界处海拔 872.5 米的双尖峰，两说并存）。",
+      "source": "https://zh.wikipedia.org/wiki/道观河"
+    },
+    {
+      "name": "涨渡湖",
+      "level": "",
+      "where": "新洲区",
+      "desc": "位于武汉市新洲区的淡水湖，面积约 35.8 平方千米，一级流域为长江流域，设有涨渡湖街道。",
+      "source": "https://zh.wikipedia.org/wiki/涨渡湖"
+    },
+    {
+      "name": "问津书院",
+      "level": "湖北省文物保护单位",
+      "where": "新洲区旧街街道孔子河村",
+      "desc": "又名孔庙，传说春秋末孔子适楚经孔子河山南麓，使子路问津于此；自汉代以来孔庙得到官府拜谒和修缮，唐代杜牧、宋代朱熹、元代龙仁夫、明代王阳明、清代于成龙等曾在此讲学；2002 年 11 月 7 日列为第四批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/问津书院"
+    },
+    {
+      "name": "阳逻",
+      "level": "",
+      "where": "新洲区阳逻街道",
+      "desc": "长江中游重要港口城镇，武汉阳逻经济开发区所在地。",
+      "source": "https://zh.wikipedia.org/wiki/新洲区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/420117-1.jpg",
+      "caption": "阳逻长江大桥（新洲区阳逻）",
+      "credit": "Bighandking",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_perspective_of_the_twin_towers_of_Yangluo_Bridge.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d2/A_perspective_of_the_twin_towers_of_Yangluo_Bridge.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "新洲区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新洲区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "武汉市行政区划边界（DataV.GeoAtlas，见武汉市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "道观河风景旅游区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/道观河",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "涨渡湖 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/涨渡湖",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "问津书院 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/问津书院",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

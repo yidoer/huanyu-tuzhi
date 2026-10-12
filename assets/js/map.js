@@ -2,37 +2,90 @@
  *
  * 同一套代码渲染世界 / 中国 / 省 / 市，因为：
  *  - 数据先归一化为 GeoJSON FeatureCollection（TopoJSON 由 Store 转换）
- *  - 投影按 level 选择（世界用 Natural Earth，其余用 Mercator）
+ *  - 投影按层级与视图选择：世界可用**球体**（正射）或平面（等距圆柱），
+ *    其余层级一律用 Mercator
  *  - 每个区域绑定一个「标识」：中国行政区的 adcode，世界的 ISO 数字码
  *
+ * 为什么世界图默认球体：昼夜界线是球面上的大圆，投影到平面图上会被
+ * 拉成一条横贯全图的波浪带，既不好看也不直观；放在球上，它就是
+ * 光照半球与阴影半球之间那条干净的圆。拖动旋转也符合对地球的直觉。
+ *
  * 动效（遵循 prefers-reduced-motion，仅用 transform / opacity）：
- *  - 每个区域是一块独立「板块」，进入时自左而右依次轻抬翻起、微缩放，
- *    像一叠纸页被风翻过——丝滑连贯，而非一次性的整页翻动。
- *  - 选中某板块：地图平滑推近，把它放大充满画面；板块悬停时轻抬。
+ *  - 平面视图：每个区域是一块独立「板块」，进入时自左而右依次轻抬翻起，
+ *    像一叠纸页被风翻过。
+ *  - 球体视图：整球淡入，缓慢自转；一旦交互即停。
  */
 
 const MapView = (() => {
   const state = {
-    svg: null, root: null, plates: null, labels: null,
-    path: null, zoom: null, el: null, currentKey: null, w: 0, h: 0,
+    svg: null, root: null, plates: null, labels: null, daylight: null,
+    sphere: null, grat: null, gratData: null,
+    path: null, proj: null, zoom: null, drag: null, el: null,
+    currentKey: null, w: 0, h: 0,
+    globe: true,                 // 世界图是否用球体
+    // 初始朝向中国（本站以中国为起点）。注意 geoOrthographic 的 rotate([λ,φ])
+    // 把可见半球的中心放在 **(-λ,-φ)**：想正对东经 105°、北纬 35°，
+    // 就要 rotate([-105,-35])，写成正数会转到美洲那一面去。
+    rotation: [-105, -35, 0],
+    globeZoom: 1,                // 球体缩放倍率
+    spin: null,                  // 自转 timer
+    spun: false,                 // 是否已因交互停转
+    level: null,
+    visibleFn: null,
   };
 
   const WORLD_LEVEL = "world";
 
-  // 世界地图取「平坦矩形」：等距圆柱（plate carrée），并裁到 ±62° 纬度，
+  // 平面世界图取「平坦矩形」：等距圆柱（plate carrée），并裁到 ±62° 纬度，
   // 使画面干净、与省/市级平面图一致，而不是似球非球的椭圆。
   const WORLD_FRAME = { type: "MultiPoint", coordinates: [[-180, 78], [180, -58]] };
 
-  // 动效参数（毫秒）——单块 ≤400ms，整体错峰后仍在一拍之内
-  const PLATE_MS     = 380;   // 单块板块翻起
-  const STAGGER_MAX  = 26;    // 相邻板块最大间隔
-  const STAGGER_SPAN = 620;   // 全部板块错峰铺开的总跨度
-  const ROOT_FADE    = 300;   // 整图淡入
-  const FLY_MS       = 620;   // 推近放大
+  // 动效参数（毫秒）
+  const PLATE_MS     = 380;
+  const STAGGER_MAX  = 26;
+  const STAGGER_SPAN = 620;
+  const ROOT_FADE    = 300;
+  const FLY_MS       = 620;
+  const GLOBE_PAD    = 10;     // 球体外缘留白（像素）
+  const SPIN_DEG_PER_SEC = 3;  // 自转角速度
 
   const prefersReduce = () =>
     window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  /* ---------- versor：把屏幕上的拖动换算成球体旋转（Mike Bostock 的标准解法） ---------- */
+  const D2R = Math.PI / 180, R2D = 180 / Math.PI;
+  const cross = (a, b) => [a[1]*b[2] - a[2]*b[1], a[2]*b[0] - a[0]*b[2], a[0]*b[1] - a[1]*b[0]];
+  const dot = (a, b) => a[0]*b[0] + a[1]*b[1] + a[2]*b[2];
+
+  function versor(e) {
+    const l = e[0] * D2R / 2, sl = Math.sin(l), cl = Math.cos(l);
+    const p = e[1] * D2R / 2, sp = Math.sin(p), cp = Math.cos(p);
+    const h = e[2] * D2R / 2, sh = Math.sin(h), ch = Math.cos(h);
+    return [cl*cp*ch + sl*sp*sh, sl*cp*ch - cl*sp*sh, cl*sp*ch + sl*cp*sh, cl*cp*sh - sl*sp*ch];
+  }
+  versor.cartesian = (e) => {
+    const l = e[0] * D2R, p = e[1] * D2R;
+    return [Math.cos(l)*Math.cos(p), Math.sin(l)*Math.cos(p), Math.sin(p)];
+  };
+  versor.rotation = (q) => [
+    Math.atan2(2*(q[0]*q[1] + q[2]*q[3]), 1 - 2*(q[1]*q[1] + q[2]*q[2])) * R2D,
+    Math.asin(Math.max(-1, Math.min(1, 2*(q[0]*q[2] - q[3]*q[1])))) * R2D,
+    Math.atan2(2*(q[0]*q[3] + q[1]*q[2]), 1 - 2*(q[2]*q[2] + q[3]*q[3])) * R2D,
+  ];
+  versor.delta = (v0, v1) => {
+    const w = cross(v0, v1), l = Math.sqrt(dot(w, w));
+    if (l < 1e-6) return [1, 0, 0, 0];
+    const t = Math.acos(Math.max(-1, Math.min(1, dot(v0, v1)))) / 2, s = Math.sin(t) / l;
+    return [Math.cos(t), w[2]*s, -w[1]*s, w[0]*s];
+  };
+  versor.multiply = (q0, q1) => [
+    q0[0]*q1[0] - q0[1]*q1[1] - q0[2]*q1[2] - q0[3]*q1[3],
+    q0[0]*q1[1] + q0[1]*q1[0] + q0[2]*q1[3] - q0[3]*q1[2],
+    q0[0]*q1[2] - q0[1]*q1[3] + q0[2]*q1[0] + q0[3]*q1[1],
+    q0[0]*q1[3] + q0[1]*q1[2] - q0[2]*q1[1] + q0[3]*q1[0],
+  ];
+
+  /* ---------- 画布骨架 ---------- */
   function ensureSvg(el) {
     if (state.svg && state.el === el) return;
     d3.select(el).selectAll("*").remove();
@@ -42,16 +95,113 @@ const MapView = (() => {
       .attr("preserveAspectRatio", "xMidYMid meet");
 
     const root = svg.append("g").attr("class", "map-root");
+    // 顺序即层序：球面 → 经纬网 → 陆块 → 昼夜 → 标注
+    const sphere = root.append("path").attr("class", "globe-sphere");
+    const grat = root.append("path").attr("class", "globe-graticule");
     const plates = root.append("g").attr("class", "map-plates");
+    const daylight = root.append("g").attr("class", "map-daylight");
     const labels = root.append("g").attr("class", "map-labels");
 
+    // 平面视图用 zoom（平移+缩放）；球体视图改用 drag 旋转 + wheel 缩放，
+    // 二者按 mode 在 bindInteraction() 里切换。
     const zoom = d3.zoom()
       .scaleExtent([1, 16])
-      .on("zoom", (e) => root.attr("transform", e.transform));
+      .on("zoom", (e) => { if (!state.globe) root.attr("transform", e.transform); });
+
+    const drag = d3.drag()
+      .on("start", dragStart)
+      .on("drag", dragMove);
 
     svg.call(zoom).on("dblclick.zoom", null);
 
-    Object.assign(state, { svg, root, plates, labels, zoom, el });
+    Object.assign(state, {
+      svg, root, sphere, grat, plates, daylight, labels, zoom, drag, el,
+      gratData: d3.geoGraticule10(),
+    });
+  }
+
+  /* ---------- 球体拖动 ---------- */
+  let v0 = null, q0 = null, r0 = null;
+
+  /**
+   * 把鼠标的屏幕坐标换算成 SVG 的 viewBox 坐标。
+   * d3.drag 的 event.x/y 是相对元素的**屏幕像素**，而投影用的是 viewBox 单位，
+   * 两者差一个缩放系数（viewBox 会随内容收窄）。不换算的话旋转会明显跟不上手。
+   */
+  function toLocal(event) {
+    const node = state.svg.node();
+    const src = event.sourceEvent || event;
+    const pt = node.createSVGPoint();
+    pt.x = src.clientX; pt.y = src.clientY;
+    const m = node.getScreenCTM();
+    if (!m) return [event.x, event.y];
+    const p = pt.matrixTransform(m.inverse());
+    return [p.x, p.y];
+  }
+
+  function dragStart(event) {
+    if (!state.globe) return;
+    stopSpin();
+    v0 = versor.cartesian(state.proj.invert(toLocal(event)));
+    r0 = state.proj.rotate();
+    q0 = versor(r0);
+  }
+  function dragMove(event) {
+    if (!state.globe || !v0) return;
+    const v1 = versor.cartesian(state.proj.rotate(r0).invert(toLocal(event)));
+    const q1 = versor.multiply(q0, versor.delta(v0, v1));
+    state.proj.rotate(versor.rotation(q1));
+    state.rotation = state.proj.rotate();
+    redraw();
+  }
+
+  function onWheel(event) {
+    if (!state.globe) return;
+    event.preventDefault();
+    stopSpin();
+    const k = Math.pow(1.0016, -event.deltaY);
+    state.globeZoom = Math.max(0.7, Math.min(9, state.globeZoom * k));
+    applyProjection();
+    redraw();
+  }
+  /** 按当前模式绑定/解绑交互。
+   *
+   * 注意：解绑 zoom 必须用 `.on(".zoom", null)`，不能用 `.on("zoom", null)`。
+   * 后者只摘掉 zoom 的**事件回调**，d3-zoom 自己的 `mousedown.zoom` 监听仍在，
+   * 而它会 stopImmediatePropagation —— 于是 drag 的 mousedown 永远收不到事件，
+   * 球体就完全拖不动了。必须把 zoom 那一族监听整体摘掉。
+   */
+  function bindInteraction() {
+    const svg = state.svg;
+    if (state.globe) {
+      svg.on(".zoom", null);                          // 摘掉 zoom 的全部监听（含 mousedown.zoom）
+      svg.call(state.drag);
+      svg.on("wheel", onWheel, { passive: false });
+      svg.style("cursor", "grab");
+    } else {
+      svg.on(".drag", null);                          // 同理，摘掉 drag 的全部监听
+      svg.on("wheel", null);
+      svg.call(state.zoom);
+      svg.style("cursor", null);
+    }
+  }
+
+  /* ---------- 投影 ---------- */
+  function applyProjection() {
+    if (state.globe) {
+      const r = Math.min(state.w, state.h) / 2 - GLOBE_PAD;
+      state.proj
+        .rotate(state.rotation)
+        .scale(Math.max(r, 1) * state.globeZoom)
+        .translate([state.w / 2, state.h / 2]);
+    }
+  }
+
+  /** 该点当前是否在球体可见半球上（平面视图恒为真）。 */
+  function isVisible(lonlat) {
+    if (!state.globe) return true;
+    const c = state.proj.rotate();
+    return d3.geoDistance(lonlat, [-c[0], -c[1]]) < Math.PI / 2 - 0.02;
   }
 
   /** 板块进入次序：自左而右扫过（像翻页），同列内自上而下。 */
@@ -69,7 +219,7 @@ const MapView = (() => {
   /**
    * 渲染地图。
    * @param {HTMLElement} el 容器
-   * @param {object} opts { fc, level, idOf, labelOf, onSelect, activeId, hasEntryOf }
+   * @param {object} opts { fc, level, globe, idOf, labelOf, onSelect, activeId, hasEntryOf }
    */
   function render(el, opts) {
     ensureSvg(el);
@@ -78,24 +228,65 @@ const MapView = (() => {
     const w = Math.max(rect.width, 320);
     const h = Math.max(rect.height, 320);
 
-    state.svg.attr("viewBox", [0, 0, w, h]);
+    // 世界图可用球体；其余层级一律平面
+    state.globe = !!opts.globe && opts.level === WORLD_LEVEL;
+    state.level = opts.level || null;
+    // 让样式能区分球体/平面（球体上陆地需要更高的对比度才看得清）
+    el.classList.toggle("is-globe", state.globe);
 
-    const projection = (opts.level === WORLD_LEVEL
-      ? d3.geoEquirectangular()
-      : d3.geoMercator()
-    ).fitExtent([[20, 20], [w - 20, h - 20]], opts.level === WORLD_LEVEL ? WORLD_FRAME : fc);
+    let projection;
+    if (state.globe) {
+      projection = d3.geoOrthographic().clipAngle(90).precision(0.5);
+    } else if (opts.level === WORLD_LEVEL) {
+      projection = d3.geoEquirectangular()
+        .fitExtent([[20, 20], [w - 20, h - 20]], WORLD_FRAME);
+    } else {
+      projection = d3.geoMercator()
+        .fitExtent([[20, 20], [w - 20, h - 20]], fc);
+    }
+    state.proj = projection;
 
     const path = d3.geoPath(projection);
     state.path = path;
-    state.w = w; state.h = h;
+
+    // 球体视图：先按容器尺寸把投影摆好（半径取短边的一半），再据实算 viewBox。
+    // 顺序很要紧——若先取 bounds 再定投影，viewBox 会按投影的默认
+    // translate([480,250]) 落位，球心却已被移到 [w/2,h/2]，球就偏出画面。
+    if (state.globe) {
+      state.w = w; state.h = h;
+      applyProjection();
+    }
+
+    // 把 viewBox 收到内容外框（+内边距），使 SVG 自身的宽高比等于图形本身的宽高比。
+    // 否则 preserveAspectRatio 会在图内留出大片信箱式空白：手机上尤其明显。
+    // 球体视图以正球的外接方形为准，图幅恒为 1:1。
+    const PAD = state.globe ? 2 : 20;
+    const bounds = state.globe
+      ? path.bounds({ type: "Sphere" })
+      : path.bounds(fc);
+    const vx = bounds[0][0] - PAD;
+    const vy = bounds[0][1] - PAD;
+    const vw = Math.max(bounds[1][0] - bounds[0][0] + PAD * 2, 1);
+    const vh = Math.max(bounds[1][1] - bounds[0][1] + PAD * 2, 1);
+    state.svg.attr("viewBox", [vx, vy, vw, vh]);
+    state.vb = [vx, vy, vw, vh];
+    el.style.setProperty("--map-aspect", String(vw / vh));
+    // 平面视图的 w/h 供 flyToRegion 用；球体视图仍以容器尺寸为准
+    if (!state.globe) { state.w = vw; state.h = vh; }
 
     const idOf = opts.idOf || (f => String(f.properties.adcode || f.id));
     const labelOf = opts.labelOf || (f => f.properties.name || "");
 
-    const order = plateOrder(fc.features, path);
-    const n = fc.features.length;
-    const stagger = Math.min(STAGGER_MAX, STAGGER_SPAN / Math.max(n, 1));
+    // 预存球面重心，供球体旋转时重排标注
+    fc.features.forEach(f => { f.__c = d3.geoCentroid(f); });
+
     const reduce = prefersReduce();
+
+    // ---- 球面 / 经纬网 ----
+    state.sphere.style("display", state.globe ? "" : "none")
+      .attr("d", state.globe ? path({ type: "Sphere" }) : null);
+    state.grat.style("display", state.globe ? "" : "none")
+      .attr("d", state.globe ? path(state.gratData) : null);
 
     // ---- 板块 ----
     const sel = state.plates.selectAll("path.region")
@@ -129,10 +320,13 @@ const MapView = (() => {
 
     sel.interrupt("plate-in");
 
-    if (reduce) {
-      sel.style("opacity", 1).style("transform", null);
+    if (reduce || state.globe) {
+      // 球体视图不做逐块翻页：那套隐喻属于平面纸页
+      sel.style("opacity", null).style("transform", null);
     } else {
-      // 翻页感：从左向右依次「抬起—落下」，起点带轻微透视与模糊
+      const order = plateOrder(fc.features, path);
+      const n = fc.features.length;
+      const stagger = Math.min(STAGGER_MAX, STAGGER_SPAN / Math.max(n, 1));
       sel
         .style("opacity", 0)
         .style("transform", "translateY(10px) scale(.972)")
@@ -144,37 +338,17 @@ const MapView = (() => {
         .ease(d3.easeCubicOut)
         .style("opacity", 1)
         .style("transform", "translateY(0px) scale(1)")
-        // 动画结束后交还给 CSS，悬停「轻抬」由样式表接管
-        .on("end", function () { d3.select(this).style("transform", null); });
-    }
-
-    // ---- 标注：仅区域较少时显示，随板块稍后浮现 ----
-    state.labels.selectAll("text.map-label").remove();
-    if (n <= 40) {
-      const labs = state.labels.selectAll("text.map-label")
-        .data(fc.features)
-        .join("text")
-        .attr("class", "map-label")
-        .attr("x", d => path.centroid(d)[0])
-        .attr("y", d => path.centroid(d)[1])
-        .text(d => {
-          const name = labelOf(d);
-          return name.length > 6 ? name.slice(0, 6) : name;
+        // 动画结束后交还给 CSS：transform 交给悬停「轻抬」，
+        // opacity 必须一并清掉——否则内联的 1 会盖住 .region.no-entry 的 .13。
+        .on("end", function () {
+          d3.select(this).style("transform", null).style("opacity", null);
         });
-
-      if (reduce) {
-        labs.style("opacity", 1);
-      } else {
-        labs.style("opacity", 0)
-          .transition("label-in")
-          .delay((d, i) => 160 + order[i] * stagger)
-          .duration(320)
-          .ease(d3.easeCubicOut)
-          .style("opacity", 1);
-      }
     }
 
-    // 整图淡入（换页时的「揭晓」）
+    // ---- 标注 ----
+    drawLabels(fc, labelOf, reduce, opts.hasEntryOf, idOf);
+
+    // 整图淡入
     if (!reduce) {
       state.root.interrupt("root-in")
         .style("opacity", 0)
@@ -184,18 +358,158 @@ const MapView = (() => {
       state.root.style("opacity", 1);
     }
 
-    // 重置缩放
-    state.svg.call(state.zoom.transform, d3.zoomIdentity);
+    bindInteraction();
+
+    // 平面视图重置缩放；球体视图按需启动自转
+    if (state.globe) {
+      state.globeZoom = 1;
+      applyProjection();
+      maybeSpin();
+    } else {
+      state.svg.call(state.zoom.transform, d3.zoomIdentity);
+      stopSpin();
+    }
     state.currentKey = opts.key || null;
   }
 
+  /** 画/更新标注。
+   *
+   * 平面图上区域少，全部标注并做去重叠。
+   * 球体上国家有 177 个，全标会糊成一团，所以只标「本站有条目」的少数几个——
+   * 读者才知道哪里可以点进去；其余靠悬停 tooltip 提示。
+   */
+  function drawLabels(fc, labelOf, reduce, hasEntry, idOf) {
+    state.labels.selectAll("text.map-label").remove();
+    const n = fc.features.length;
+
+    let feats = fc.features;
+    if (n > 40) {
+      if (!state.globe) return;                 // 平面图区域太多时干脆不标，保持干净
+      // hasEntryOf 收的是**标识**（adcode / ISO 码），不是 feature，这里要转一次
+      feats = fc.features.filter(f => hasEntry && idOf && hasEntry(idOf(f)));
+      if (!feats.length) return;
+    }
+
+    const labs = state.labels.selectAll("text.map-label")
+      .data(feats)
+      .join("text")
+      .attr("class", "map-label")
+      .attr("x", d => labelPos(d)[0])
+      .attr("y", d => labelPos(d)[1])
+      // 只压缩「自治县/自治州」这类长后缀，不要从中间截断
+      .text(d => labelOf(d).replace(/土家族苗族自治州$/, "州")
+                             .replace(/土家族自治县$/, "县")
+                             .replace(/自治县$/, "县"));
+
+    if (state.globe) {
+      labs.style("opacity", reduce ? 1 : 0)
+        .style("display", d => isVisible(d.__c || d3.geoCentroid(d)) ? null : "none");
+      if (!reduce) {
+        labs.transition("label-in").duration(320).ease(d3.easeCubicOut).style("opacity", 1);
+      }
+    } else if (reduce) {
+      labs.style("opacity", 1);
+    } else {
+      const order = plateOrder(feats, state.path);
+      const stagger = Math.min(STAGGER_MAX, STAGGER_SPAN / Math.max(feats.length, 1));
+      labs.style("opacity", 0)
+        .transition("label-in")
+        .delay((d, i) => 160 + order[i] * stagger)
+        .duration(320)
+        .ease(d3.easeCubicOut)
+        .style("opacity", 1);
+    }
+
+    // 标注去重叠：按区域面积从大到小依次落位，与已落位者相撞的隐藏。
+    const nodes = labs.nodes();
+    const byArea = feats
+      .map((f, i) => ({ i, a: state.path.area(f) }))
+      .sort((x, y) => y.a - x.a);
+    const placed = [];
+    for (const { i } of byArea) {
+      const node = nodes[i];
+      if (!node) continue;
+      if (state.globe && node.style.display === "none") continue;   // 背面已隐藏
+      const bb = node.getBBox();
+      const gap = 2;
+      const clash = placed.some(p =>
+        !(bb.x + bb.width + gap < p.x || p.x + p.width + gap < bb.x ||
+          bb.y + bb.height + gap < p.y || p.y + p.height + gap < bb.y));
+      if (clash) node.style.display = "none";
+      else placed.push(bb);
+    }
+  }
+
+  /** 标注的屏幕位置（平面用 path.centroid，球体用投影重心）。 */
+  function labelPos(d) {
+    if (state.globe) {
+      const p = state.proj(d.__c || d3.geoCentroid(d));
+      return p || [-9999, -9999];
+    }
+    return state.path.centroid(d);
+  }
+
+  /** 球体旋转/缩放后重绘所有依赖投影的图元。 */
+  function redraw() {
+    if (!state.path) return;
+    state.sphere.attr("d", state.path({ type: "Sphere" }));
+    state.grat.attr("d", state.path(state.gratData));
+    state.plates.selectAll("path.region").attr("d", state.path);
+    state.labels.selectAll("text.map-label")
+      .attr("x", d => labelPos(d)[0])
+      .attr("y", d => labelPos(d)[1])
+      .style("display", d => isVisible(d.__c || d3.geoCentroid(d)) ? null : "none");
+    // 昼夜层跟着一起转（由 app.js 通过 daylightHost 提供的回调重画）
+    if (state.redrawDaylight) state.redrawDaylight();
+  }
+
+  /* ---------- 自转 ---------- */
+  function maybeSpin() {
+    if (state.spun || prefersReduce() || state.spin) return;
+    let last = null;
+    state.spin = d3.timer((t) => {
+      if (!state.globe) { stopSpin(); return; }
+      if (last == null) { last = t; return; }
+      const dt = (t - last) / 1000; last = t;
+      state.rotation = [state.rotation[0] + SPIN_DEG_PER_SEC * dt, state.rotation[1], state.rotation[2]];
+      state.proj.rotate(state.rotation);
+      redraw();
+    });
+  }
+  function stopSpin() {
+    state.spun = true;
+    if (state.spin) { state.spin.stop(); state.spin = null; }
+  }
+
+  /* ---------- 聚焦 ---------- */
   /**
-   * 聚焦放大某个板块：把它平移到视口中心并放大到充满画面，
-   * 像从地图上「抽出」一块板块细看。返回的 Promise 在动画结束时兑现。
+   * 聚焦某区域：平面视图平移放大把它充满画面；球体视图旋转到正对。
+   * 返回的 Promise 在动画结束时兑现。
    */
   function flyToRegion(feature, duration = FLY_MS) {
     if (!state.svg || !state.path || !feature) return Promise.resolve();
     if (prefersReduce()) return Promise.resolve();
+
+    if (state.globe) {
+      stopSpin();
+      const c = d3.geoCentroid(feature);
+      const from = state.proj.rotate();
+      const fromCenter = [-from[0], -from[1]];
+      const interp = d3.geoInterpolate(fromCenter, c);
+      return new Promise((resolve) => {
+        const t0 = performance.now();
+        const tick = (now) => {
+          const k = Math.min(1, (now - t0) / duration);
+          const e = d3.easeCubicInOut(k);
+          const p = interp(e);
+          state.rotation = [-p[0], -p[1], 0];
+          state.proj.rotate(state.rotation);
+          redraw();
+          if (k < 1) requestAnimationFrame(tick); else resolve();
+        };
+        requestAnimationFrame(tick);
+      });
+    }
 
     const b = state.path.bounds(feature);
     const x0 = b[0][0], y0 = b[0][1], x1 = b[1][0], y1 = b[1][1];
@@ -203,7 +517,8 @@ const MapView = (() => {
     const bh = Math.max(y1 - y0, 1);
     const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
     const pad = 0.84;
-    const k = Math.max(1, Math.min(8, Math.min(state.w / bw, state.h / bh) * pad));
+    const [vx, vy, vw, vh] = state.vb || [0, 0, state.w, state.h];
+    const k = Math.max(1, Math.min(8, Math.min(vw / bw, vh / bh) * pad));
 
     return new Promise((resolve) => {
       state.svg.transition("fly")
@@ -211,7 +526,7 @@ const MapView = (() => {
         .ease(d3.easeCubicInOut)
         .call(
           state.zoom.transform,
-          d3.zoomIdentity.translate(state.w / 2 - k * cx, state.h / 2 - k * cy).scale(k)
+          d3.zoomIdentity.translate(vx + vw / 2 - k * cx, vy + vh / 2 - k * cy).scale(k)
         )
         .on("end interrupt", () => resolve());
     });
@@ -240,9 +555,31 @@ const MapView = (() => {
 
   /** 清空当前图面内容（保留 svg / 分组结构）。 */
   function clear() {
+    stopSpin();
     if (state.plates) state.plates.selectAll("*").interrupt().remove();
     if (state.labels) state.labels.selectAll("*").interrupt().remove();
+    if (state.daylight) state.daylight.selectAll("*").remove();
+    if (state.sphere) state.sphere.attr("d", null).style("display", "none");
+    if (state.grat) state.grat.attr("d", null).style("display", "none");
   }
 
-  return { render, flyToRegion, markActive, clear };
+  /**
+   * 昼夜图层的接入点。返回投影与放置图层的 <g>，
+   * 并登记一个重绘回调，供球体旋转时刷新光罩。
+   */
+  function daylightHost(onRedraw) {
+    if (!state.daylight) return null;
+    state.redrawDaylight = onRedraw || null;
+    return { parent: state.daylight.node(), path: state.path, globe: state.globe };
+  }
+
+  /** 图面上是否已有板块。 */
+  function hasContent() {
+    return !!(state.plates && state.plates.selectAll("path.region").size());
+  }
+
+  /** 当前是否为球体视图（供 UI 同步按钮状态）。 */
+  function isGlobe() { return !!state.globe; }
+
+  return { render, flyToRegion, markActive, clear, hasContent, daylightHost, isGlobe };
 })();

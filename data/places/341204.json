@@ -1,0 +1,91 @@
+{
+  "adcode": "341204",
+  "name": "颍泉区",
+  "alias": "",
+  "level": "county",
+  "parent": "341200",
+  "center": [
+    115.804525,
+    32.924797
+  ],
+  "status": "草稿",
+  "summary": "颍泉区是中国安徽省阜阳市下辖的一个市辖区，区域总面积 643 平方公里，常住总人口约 60 万，区人民政府驻人民东路。",
+  "stats": {
+    "总面积": "643 平方千米",
+    "常住人口": "598,004 人（2020 年第七次全国人口普查）；约 60 万人",
+    "行政区划": "2 个街道办事处、4 个镇",
+    "所属": "安徽省阜阳市",
+    "政府驻地": "人民东路"
+  },
+  "climate": {},
+  "admin": "颍泉区下辖 2 个街道办事处、4 个镇：中市街道、周棚街道；伍明镇、宁老庄镇、闻集镇、行流镇。",
+  "history": "1996 年 2 月 26 日，撤销阜阳地区和县级阜阳市，设立地级阜阳市，同时撤销县级阜阳市，设立颍州、颍东、颍泉三个市辖区，颍泉区自此设立。区境原为颍州、阜阳故地。",
+  "timeline": [
+    {
+      "period": "1996 年 2 月 26 日",
+      "event": "撤销阜阳地区和县级阜阳市，设立地级阜阳市，同时设立颍泉区。",
+      "source": "https://zh.wikipedia.org/wiki/阜阳市"
+    }
+  ],
+  "layout": "颍泉区位于阜阳市区北部。京九铁路、青阜铁路、漯阜铁路、阜淮铁路在区内设阜阳北站，京九铁路另设伍明站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "「四·九」暴动旧址",
+      "level": "安徽省文物保护单位（第一批，1981）",
+      "where": "颍泉区",
+      "desc": "革命旧址，省保编号 1-7。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "会老堂",
+      "level": "安徽省文物保护单位（第七批，2012）",
+      "where": "颍泉区（阜阳）",
+      "desc": "古建筑，省保编号 7-43。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "葛大桥",
+      "level": "安徽省文物保护单位（第八批，2019）",
+      "where": "颍泉区",
+      "desc": "古建筑，省保编号 8-103。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "颍泉区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/颍泉区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "阜阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阜阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 阜阳市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/341200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-12"
+}

@@ -1,0 +1,116 @@
+{
+  "adcode": "420324",
+  "name": "竹溪县",
+  "alias": "",
+  "level": "county",
+  "parent": "420300",
+  "center": [
+    109.717196,
+    32.315342
+  ],
+  "status": "草稿",
+  "summary": "竹溪县，十堰市辖县，总面积 3307.6 平方公里，县人民政府驻城关镇北大街 41 号。县境地处鄂西北山地，346 国道、麻安高速过境。",
+  "stats": {
+    "总面积": "3307.6 平方千米",
+    "常住人口": "283,578 人（2020 年第七次全国人口普查）；户籍人口约 36 万人",
+    "行政区划": "11 个镇、4 个乡，另设龙王垭茶场等场圃",
+    "所属": "湖北省十堰市",
+    "政府驻地": "城关镇北大街 41 号"
+  },
+  "climate": {},
+  "admin": "竹溪县下辖 11 个镇、4 个乡：城关镇、蒋家堰镇、中峰镇、水坪镇、县河镇、泉溪镇、丰溪镇、龙坝镇、兵营镇、汇湾镇、新洲镇；鄂坪乡、天宝乡、桃源乡、向坝乡。另设龙王垭茶场、国营竹溪综合农场、原种场、渔种场、种畜场、王家山茶场、标湖林场、双竹林场等。",
+  "history": "竹溪县地处鄂陕交界的秦巴山区。境内慈孝沟「采皇木」摩崖为明代石刻，记载了明代在此采办皇木之事；甘氏宗祠为清代宗祠建筑。竹溪是汉调二黄的流行地区之一，2008 年汉调二黄以竹溪县为申报地区列入国家级非物质文化遗产名录（第一批扩展项目）。",
+  "timeline": [
+    {
+      "period": "明代",
+      "event": "境内慈孝沟留有「采皇木」摩崖石刻，记载采办皇木之事。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "period": "2008 年",
+      "event": "汉调二黄（项目编号 Ⅳ-31）以竹溪县为申报地区列入国家级非物质文化遗产名录。",
+      "source": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml"
+    }
+  ],
+  "layout": "竹溪县位于十堰市西南部秦巴山区，346 国道过境，麻安高速过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "慈孝沟「采皇木」摩崖",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "竹溪县",
+      "desc": "明代石窟寺及石刻，1992 年第三批省保（作「采皇木摩崖题刻」）。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "甘氏宗祠",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "竹溪县",
+      "desc": "清代古建筑，2008 年第五批省保。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "关垭遗址",
+      "level": "湖北省文物保护单位（第五批，2008）",
+      "where": "竹溪县",
+      "desc": "明、清古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/竹溪县各级文物保护单位列表"
+    },
+    {
+      "name": "敖宗祠",
+      "level": "湖北省文物保护单位（第六批，2014）",
+      "where": "竹溪县",
+      "desc": "清代古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/竹溪县各级文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "汉调二黄",
+      "level": "国家级（第一批扩展项目，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-31，申报地区竹溪县。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "竹溪县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/竹溪县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "竹溪县各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/竹溪县各级文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 十堰市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "湖北省 1—8 批次全国重点文物保护单位名录",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（湖北省文化和旅游厅）",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-12"
+}

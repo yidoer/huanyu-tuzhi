@@ -1,0 +1,64 @@
+{
+  "adcode": "340711",
+  "name": "郊区",
+  "alias": "",
+  "level": "county",
+  "parent": "340700",
+  "center": [
+    117.80707,
+    30.908927
+  ],
+  "status": "草稿",
+  "summary": "郊区，铜陵市市辖区，位于铜陵市南部、长江南岸，区人民政府驻大通镇。下辖 2 个街道、5 个镇、1 个乡。区域面积约 587 平方公里，常住人口约 16.4 万人（2020 年第七次全国人口普查）。境内长江中有和悦洲、老洲、胥坝等沙洲。",
+  "stats": {
+    "面积": "586.80 平方公里（第二次全国土地调查）",
+    "常住人口": "164,233 人（2020 年第七次全国人口普查）",
+    "行政区划": "2 个街道、5 个镇、1 个乡",
+    "政府驻地": "大通镇",
+    "所属": "安徽省铜陵市"
+  },
+  "climate": {},
+  "admin": "郊区下辖 2 个街道、5 个镇、1 个乡，区人民政府驻大通镇。",
+  "history": "郊区是铜陵市下辖的市辖区，位于市境南部长江南岸，区人民政府驻大通镇；长江中的和悦洲、老洲、胥坝等沙洲属本区。",
+  "timeline": [],
+  "layout": "郊区位于铜陵市南部、长江南岸，江中有和悦洲、老洲、胥坝等沙洲，属长江冲积洲圩地貌。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大通古镇",
+      "level": "",
+      "where": "郊区大通镇",
+      "desc": "长江沿岸历史古镇，曾为长江重要商埠。",
+      "source": "https://zh.wikipedia.org/wiki/铜陵市"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "铜陵市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/铜陵市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "郊区（铜陵市）— 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/郊区_(铜陵市)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "铜陵市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/340700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

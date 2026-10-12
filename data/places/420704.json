@@ -1,0 +1,178 @@
+{
+  "adcode": "420704",
+  "name": "鄂城区",
+  "alias": "武昌（古称）",
+  "level": "county",
+  "parent": "420700",
+  "center": [
+    114.890012,
+    30.39669
+  ],
+  "status": "草稿",
+  "summary": "鄂城区，湖北省鄂州市市辖区，为鄂州市人民政府驻地。位于鄂州市中部、长江南岸。三国时期孙权在此建城并改名武昌，至今城内仍有「吴王城」遗迹。鄂城区是鄂州三国古迹最集中的区域，市区西山有吴王避暑宫、吴王试剑石，城内有吴王城遗址、护城河等遗迹。",
+  "stats": {
+    "常住人口": "695,697 人（2020 年第七次全国人口普查）",
+    "行政区划": "4 个街道、9 个镇、1 个乡",
+    "政府驻地": "鄂州市鄂城区（凤凰街道等 3 个街道由鄂州市直接管理）"
+  },
+  "climate": {},
+  "admin": "鄂城区辖 4 个街道、9 个镇、1 个乡：凤凰街道、古楼街道、西山街道、樊口街道；泽林镇、杜山镇、新庙镇、碧石渡镇、汀祖镇、燕矶镇、杨叶镇、花湖镇、长港镇和沙窝乡。其中凤凰街道、古楼街道、西山街道由鄂州市直接管理。",
+  "history": "鄂城区古称武昌。三国时期孙权在此建城并改名武昌，为吴国都城，至今城内仍有「吴王城」遗迹。鄂州市为湖北省不辖县的地级市，湖北简称「鄂」即由此得名。\n\n樊口位于市区西 3 公里，为三国赤壁之战时关羽驻水军之地；樊口由樊川得名，樊川为沟通梁子湖与长江的小河，又名长港，入江口现存樊口大闸，为二十世纪七十年代所建，附近另有民信闸，为民国时期军阀吴佩孚于二十年代所建。",
+  "timeline": [
+    {
+      "period": "221 年（魏黄初二年）",
+      "event": "孙权自公安迁鄂县，改名武昌县并在此建都，筑武昌城，即今吴王城遗址。",
+      "source": "https://zh.wikipedia.org/wiki/鄂州市"
+    },
+    {
+      "period": "1987 年",
+      "event": "鄂州市撤销派出区，设立鄂城区。",
+      "source": "https://zh.wikipedia.org/wiki/鄂州市"
+    }
+  ],
+  "layout": "鄂城区位于鄂州市中部、长江南岸，为鄂州市人民政府驻地。市区西侧的樊口是樊川（长港）入长江之口，樊川沟通梁子湖与长江。市区内有西山，山上存吴王避暑宫、吴王试剑石等三国遗迹。交通方面，武九客运专线在区内设鄂州站、鄂州东站、花湖站。",
+  "customs": "鄂城区为吴都故地，三国文化氛围浓厚，市区西山及城内保留吴王避暑宫、吴王试剑石、吴王城遗址、护城河等遗迹。樊口一带的樊口大闸、民信闸见证了长港与长江的水利变迁。",
+  "sights": [
+    {
+      "name": "怡亭铭摩崖石刻",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "鄂城区",
+      "desc": "唐代摩崖石刻，第三批全国重点文物保护单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "鄂州观音阁",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "鄂城区",
+      "desc": "元代至清代建筑，建于长江中龙蟠矶上，俗称「万里长江第一阁」。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "吴王城遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "鄂城区",
+      "desc": "魏晋南北朝城址，即孙权所筑武昌城，城内今存护城河等遗迹。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "西山吴王避暑宫与吴王试剑石",
+      "level": "",
+      "where": "鄂城区西山",
+      "desc": "三国时期吴国遗迹，市区西山存吴王避暑宫、试剑石。",
+      "source": "https://zh.wikipedia.org/wiki/鄂城区"
+    },
+    {
+      "name": "庾亮楼",
+      "level": "湖北省文物保护单位（第四批）",
+      "where": "鄂城区",
+      "desc": "又称庾楼，第四批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "张裕钊墓",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "鄂城区",
+      "desc": "清代学者张裕钊之墓，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "四眼井",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "鄂城区",
+      "desc": "古井，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "吴氏祠堂",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "鄂城区",
+      "desc": "古祠堂建筑，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "北伐军二十军军部旧址",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "鄂城区",
+      "desc": "近现代重要史迹，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "七窑山遗址",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "鄂城区",
+      "desc": "古遗址，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "彭楚藩烈士墓",
+      "level": "湖北省文物保护单位（第一批）",
+      "where": "鄂城区",
+      "desc": "辛亥革命志士彭楚藩之墓，第一批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "彭楚藩",
+      "era": "清末",
+      "note": "辛亥革命志士，鄂城区有其墓（第一批湖北省文物保护单位）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "武昌鱼",
+      "note": "鄂州为武昌鱼原产地，市区餐馆常见，为湖北名菜代表食材。"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/420704-1.jpg",
+      "caption": "唐永泰元年（765）《怡亭铭》摩崖石刻拓本（鄂城区）",
+      "credit": "李阳冰、裴虬、李莒（拓本）",
+      "license": "公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Yiting_Inscription.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Yiting_Inscription.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "鄂城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鄂城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "鄂城区行政区划边界（DataV.GeoAtlas，见420700）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（第 1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "湖北省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖北省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "Wikimedia Commons 文件页",
+      "url": "https://commons.wikimedia.org/wiki/File:Yiting_Inscription.jpg",
+      "publisher": "维基共享资源",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

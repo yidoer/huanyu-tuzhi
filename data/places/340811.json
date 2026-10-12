@@ -1,0 +1,72 @@
+{
+  "adcode": "340811",
+  "name": "宜秀区",
+  "alias": "原名郊区",
+  "level": "county",
+  "parent": "340800",
+  "center": [
+    117.070003,
+    30.541323
+  ],
+  "status": "草稿",
+  "summary": "宜秀区，安徽省安庆市市辖区，原名郊区。区域总面积 445 平方千米，2020 年第七次全国人口普查常住人口 196,672 人，其中非农人口 10.1 万人。下辖 2 个街道办事处、3 个镇、2 个乡，区境北郊有大龙山，区内有菜子湖国家湿地公园。",
+  "stats": {
+    "总面积": "445 平方千米",
+    "常住人口": "196,672 人（2020 年第七次全国人口普查）",
+    "非农业人口": "10.1 万人",
+    "行政区划": "2 个街道办事处、3 个镇、2 个乡",
+    "所属": "安徽省安庆市",
+    "原名": "郊区"
+  },
+  "climate": {},
+  "admin": "宜秀区下辖 2 个街道办事处、3 个镇、2 个乡：大桥街道、菱北街道、大龙山镇、杨桥镇、罗岭镇、白泽湖乡、五横乡。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大龙山",
+      "level": "国家级森林公园",
+      "where": "安庆市宜秀区",
+      "desc": "国家级森林公园，位于安庆市北郊，因秀峰叠峙、蜿蜒似龙而得名。",
+      "source": "https://zh.wikipedia.org/wiki/安庆市"
+    },
+    {
+      "name": "菜子湖国家湿地公园",
+      "level": "国家湿地公园",
+      "where": "安庆市宜秀区",
+      "desc": "宜秀区境内的国家湿地公园。",
+      "source": "https://zh.wikipedia.org/wiki/宜秀区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "宜秀区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宜秀区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安庆市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安庆市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 安庆市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/340800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

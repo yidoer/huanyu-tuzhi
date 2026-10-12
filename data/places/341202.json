@@ -1,0 +1,151 @@
+{
+  "adcode": "341202",
+  "name": "颍州区",
+  "alias": "",
+  "level": "county",
+  "parent": "341200",
+  "center": [
+    115.813914,
+    32.891238
+  ],
+  "status": "草稿",
+  "summary": "颍州区是安徽省阜阳市下辖的一个市辖区，1996 年成立，区人民政府驻颍南大道，区域总面积 622.89 平方公里。区内为阜阳市中心城区之一，商杭客运专线阜阳西站设于境内。",
+  "stats": {
+    "总面积": "622.89 平方千米",
+    "常住人口": "992,347 人（2020 年第七次全国人口普查；含阜合园区 40,352 人、阜阳经开区 123,468 人），占全市常住人口 12.10%",
+    "行政区划": "6 个街道办事处、8 个镇、1 个乡",
+    "所属": "安徽省阜阳市",
+    "政府驻地": "颍南大道",
+    "成立时间": "1996 年"
+  },
+  "climate": {},
+  "admin": "颍州区下辖 6 个街道办事处、8 个镇、1 个乡：鼓楼街道、文峰街道、清河街道、颍西街道、西湖景区街道、京九街道；王店镇、程集镇、三合镇、西湖镇、九龙镇、三十里铺镇、袁集镇、三塔集镇；马寨乡。",
+  "history": "颍州区于 1996 年成立。其地历史上长期为颍州、颍州府治所：北魏孝昌四年（523 年）置颍州，隋设汝阴郡，宋设顺昌府，清雍正十三年（1735 年）颍州升为颍州府并设附郭县阜阳县；1913 年废州为县。1996 年 2 月 26 日撤销阜阳地区和县级阜阳市，设立地级阜阳市，同时设立颍州、颍东、颍泉三个市辖区。",
+  "timeline": [
+    {
+      "period": "北魏孝昌四年（523 年）",
+      "event": "置颍州，州治即在今区境。",
+      "source": "https://zh.wikipedia.org/wiki/阜阳市"
+    },
+    {
+      "period": "清雍正十三年（1735 年）",
+      "event": "颍州升为颍州府，设附郭县阜阳县。",
+      "source": "https://zh.wikipedia.org/wiki/阜阳市"
+    },
+    {
+      "period": "1996 年 2 月 26 日",
+      "event": "撤销阜阳地区和县级阜阳市，设立地级阜阳市，同时设立颍州区。",
+      "source": "https://zh.wikipedia.org/wiki/阜阳市"
+    }
+  ],
+  "layout": "颍州区地处淮北平原，颍河自西北往东南流经市区。区内为阜阳市中心城区之一，商杭客运专线阜阳西站设于境内，阜阳奎星楼、文峰塔等古迹均在区内。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "阜阳文峰塔",
+      "level": "安徽省文物保护单位（第四批，1998）",
+      "where": "颍州区",
+      "desc": "古建筑，省保编号 4-71。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "颍州奎星楼",
+      "level": "安徽省文物保护单位（第六批，2012）",
+      "where": "颍州区",
+      "desc": "古建筑，省保编号 6-44。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "颍州府城隍庙",
+      "level": "安徽省文物保护单位（第六批，2012）",
+      "where": "颍州区",
+      "desc": "古建筑，省保编号 6-74。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "资福寺",
+      "level": "安徽省文物保护单位（第三批，1989）",
+      "where": "颍州区",
+      "desc": "古建筑，省保编号 3-24。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "金种子酿酒老窖池遗址",
+      "level": "安徽省文物保护单位（第七批，2012）",
+      "where": "颍州区",
+      "desc": "古遗址，省保编号 7-19。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "颍州古城墙",
+      "level": "安徽省文物保护单位（第七批，2012）",
+      "where": "颍州区",
+      "desc": "古建筑，省保编号 7-31。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "颍州义仓",
+      "level": "安徽省文物保护单位（第七批，2012）",
+      "where": "颍州区",
+      "desc": "古建筑，省保编号 7-45。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "颍州卫所",
+      "level": "安徽省文物保护单位（第七批，2012）",
+      "where": "颍州区",
+      "desc": "古建筑，省保编号 7-46。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "潘氏公馆",
+      "level": "安徽省文物保护单位（第七批，2012）",
+      "where": "颍州区",
+      "desc": "古建筑，省保编号 7-47。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "颍州西湖",
+      "level": "",
+      "where": "颍州区",
+      "desc": "见阜阳市条目「名胜古迹」节所列；区内设有西湖景区街道、西湖镇。",
+      "source": "https://zh.wikipedia.org/wiki/阜阳市"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "颍州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/颍州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "阜阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阜阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 阜阳市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/341200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-12"
+}

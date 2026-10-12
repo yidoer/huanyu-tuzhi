@@ -1,0 +1,166 @@
+{
+  "adcode": "421102",
+  "name": "黄州区",
+  "alias": "黄州",
+  "level": "county",
+  "parent": "421100",
+  "center": [
+    114.878934,
+    30.447435
+  ],
+  "status": "草稿",
+  "summary": "黄州区，湖北省黄冈市市辖区，黄冈市政府驻地，位于湖北省东部、长江北岸。是黄冈市政治、文化、经济中心，鄂东北重要的物资集散地。\n\n黄州名胜古迹众多，有东坡赤壁、月波楼、古城墙、遗爱湖等。北宋元丰年间苏轼谪居黄州，在此写下前后《赤壁赋》与《念奴娇·赤壁怀古》，黄州赤壁因此成为中国人文胜地。",
+  "stats": {
+    "常住人口": "456,862 人（黄冈市第七次全国人口普查公报）",
+    "行政区划": "5 个街道办事处、3 个镇、1 个乡"
+  },
+  "climate": {
+    "气候类型": "亚热带湿润季风气候",
+    "年均气温": "16.3℃",
+    "年均降水量": "1280 毫米",
+    "无霜期": "264 天"
+  },
+  "admin": "黄州区下辖 5 个街道办事处、3 个镇、1 个乡：赤壁街道、东湖街道、禹王街道、南湖街道、西湖街道，路口镇、堵城镇、陈策楼镇，陶店乡，另有火车站开发区。",
+  "history": "黄州历史悠久。楚汉之际项羽以衡山郡立衡山国，国都邾城（今黄州禹王城）。唐末之前，豫州、黄州、衡州、黄州府等历代州、府、郡、县的治所均在旧「黄州」城（即今武汉市新洲区邾城）；唐末黄州、黄冈县治所东迁女王城，宋初治所再迁至今黄冈市北。1983 年 10 月划鄂城县、鄂城市及黄冈县的黄州镇建立地级鄂州市；1987 年撤销鄂州市黄州区，恢复为黄州镇，复归黄冈县。1990 年撤销黄冈县，设县级黄州市；1995 年 12 月 23 日国务院批准撤销黄冈地区和黄州市，设立地级黄冈市，以原黄州市南境建置黄州区。",
+  "timeline": [
+    {
+      "period": "楚汉之际",
+      "event": "项羽以衡山郡立衡山国，国都邾城（今黄州禹王城）。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    },
+    {
+      "period": "唐末",
+      "event": "黄州、黄冈县治所东迁女王城。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    },
+    {
+      "period": "1983 年 10 月",
+      "event": "划鄂城县、鄂城市及黄冈县的黄州镇，建立地级鄂州市。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    },
+    {
+      "period": "1987 年",
+      "event": "撤销鄂州市黄州区，恢复为黄州镇，复归黄冈县。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    },
+    {
+      "period": "1990 年",
+      "event": "撤销黄冈县，设县级黄州市。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    },
+    {
+      "period": "1995 年 12 月 23 日",
+      "event": "撤销黄冈地区和黄州市，设立地级黄冈市，以原黄州市南境建置黄州区。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    }
+  ],
+  "layout": "黄州区位于湖北省东部、长江北岸。106 国道穿过城区，京九铁路从东北角穿过，有位于王家店的黄州火车站；武冈城际铁路连接武汉都市圈，设黄冈西站、黄冈站和黄冈东站；黄州港是国家二类开放口岸。鄂黄长江大桥已建成通车；黄冈长江大桥位于黄州区唐家渡上游，集城铁、国铁、高速公路三位为一体，2010 年 2 月开建，2014 年建成通车。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "东坡赤壁",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "黄州区",
+      "desc": "又名文赤壁，明—民国石窟寺及石刻；苏轼（东坡）谪居黄州时在此写下前后《赤壁赋》和《念奴娇·赤壁怀古》。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "黄冈宝塔（青云塔）",
+      "level": "",
+      "where": "黄州区",
+      "desc": "又名南塔、文峰塔，俗称宝塔，为黄冈古迹之一。",
+      "source": "https://zh.wikipedia.org/wiki/黄冈市"
+    },
+    {
+      "name": "月波楼",
+      "level": "",
+      "where": "黄州区",
+      "desc": "黄州名胜古迹之一。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    },
+    {
+      "name": "黄州古城墙",
+      "level": "",
+      "where": "黄州区",
+      "desc": "黄州名胜古迹之一。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    },
+    {
+      "name": "遗爱湖",
+      "level": "",
+      "where": "黄州区",
+      "desc": "黄州名胜古迹之一。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    }
+  ],
+  "people": [
+    {
+      "name": "苏轼（东坡）",
+      "era": "北宋",
+      "note": "谪居黄州，在此写下前后《赤壁赋》与《念奴娇·赤壁怀古》。",
+      "source": "https://zh.wikipedia.org/wiki/黄州区"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "苏东坡传说",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "民间文学，项目编号 Ⅰ-99，申报地区湖北省黄冈市。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "黄州萝卜",
+      "note": "黄州区特产，黄冈地理标志保护产品之一。"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/421102-1.jpg",
+      "caption": "东坡赤壁建筑群（黄州区）",
+      "credit": "北纬向南",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:东坡赤壁建筑群.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E4%B8%9C%E5%9D%A1%E8%B5%A4%E5%A3%81%E5%BB%BA%E7%AD%91%E7%BE%A4.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见黄冈市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/421100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "黄州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黄州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "黄冈市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黄冈市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "File:东坡赤壁建筑群.JPG — 维基共享资源",
+      "url": "https://commons.wikimedia.org/wiki/File:东坡赤壁建筑群.JPG",
+      "publisher": "维基共享资源",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

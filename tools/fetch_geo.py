@@ -24,8 +24,15 @@ HENAN_CITIES = [
     "410700", "410800", "410900", "411000", "411100", "411200",
     "411300", "411400", "411500", "411600", "411700", "419001",
 ]
+# 安徽 16 个地级市（无省直辖县级行政区；巢湖市 2011 年撤销，故无 341400）
+ANHUI_CITIES = [
+    "340100", "340200", "340300", "340400", "340500", "340600",
+    "340700", "340800", "341000", "341100", "341200", "341300",
+    "341500", "341600", "341700", "341800",
+]
 CHINA = "100000"
 HENAN = "410000"
+ANHUI = "340000"
 
 # 全国 34 个省级行政区（23 省、5 自治区、4 直辖市、2 特别行政区）
 PROVINCES = [
@@ -65,6 +72,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="抓取行政区边界到 geo/")
     ap.add_argument("--adcode", nargs="*", default=[], help="要抓取的 adcode")
     ap.add_argument("--henan", action="store_true", help="抓取河南全省及 18 市")
+    ap.add_argument("--anhui", action="store_true", help="抓取安徽全省及 16 市")
     ap.add_argument("--provinces", action="store_true", help="抓取全国 34 个省级行政区边界")
     ap.add_argument("--china", action="store_true",
                     help="抓取中国 + 34 省 + 河南各市（全国下钻骨架）")
@@ -73,6 +81,8 @@ def main() -> int:
     targets = list(args.adcode)
     if args.henan:
         targets = [CHINA, HENAN] + HENAN_CITIES
+    if args.anhui:
+        targets = [CHINA, ANHUI] + ANHUI_CITIES
     if args.provinces:
         targets = [CHINA] + PROVINCES
     if args.china:

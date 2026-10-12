@@ -1,0 +1,73 @@
+{
+  "adcode": "341102",
+  "name": "琅琊区",
+  "alias": "",
+  "level": "county",
+  "parent": "341100",
+  "center": [
+    118.316475,
+    32.303797
+  ],
+  "status": "草稿",
+  "summary": "琅琊区是中国安徽省滁州市下辖的一个市辖区，区域总面积 126 平方公里，常住总人口约 27 万；区人民政府驻西涧路 699 号。区名取自境内的琅琊山。",
+  "stats": {
+    "总面积": "126 平方千米",
+    "常住人口": "268,430 人（2020 年 11 月 1 日第七次全国人口普查）；约 27 万人",
+    "行政区划": "10 个街道",
+    "政府驻地": "西涧路 699 号",
+    "所属": "安徽省滁州市"
+  },
+  "climate": {},
+  "admin": "琅琊区下辖 10 个街道办事处：琅琊街道、丰山街道、清流街道、扬子街道、西涧街道、遵阳街道、滁阳街道、三官街道、安徽滁州琅琊经济开发区、凤凰街道和紫薇街道。",
+  "history": "",
+  "timeline": [],
+  "layout": "104 国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "滁州无梁殿",
+      "level": "全国重点文物保护单位",
+      "where": "滁州市琅琊区",
+      "desc": "明代古建筑，位于琅琊山，即琅琊寺无梁殿，为无梁砖砌殿宇。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "era": "明",
+      "category": "古建筑"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "琅琊区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/琅琊区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "滁州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/滁州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名单",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "安徽省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

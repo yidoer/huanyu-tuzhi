@@ -1,0 +1,203 @@
+{
+  "adcode": "341723",
+  "name": "青阳县",
+  "alias": "临城、定陵（古县名）",
+  "level": "county",
+  "parent": "341700",
+  "center": [
+    117.857395,
+    30.63818
+  ],
+  "status": "草稿",
+  "summary": "青阳县，安徽省池州市辖县，位于安徽省南部、长江下游南岸。全县面积 1,196 平方千米，户籍人口约 27 万人，县人民政府驻蓉城镇九华西路 248 号。青阳县原为南陵县、秋浦县、泾县属地，唐天宝元年（742 年）自三县析出部分地域成立青阳县，建制延续至今，以在青山之阳得名。青阳县以旅游立县，旅游业和新材料产业为其支柱产业，是安徽省「两山一湖」旅游经济圈的重要组成部分；中国四大佛教名山之一、地藏王菩萨道场九华山就在该县境内。",
+  "stats": {
+    "面积": "1,196 平方千米（区划表）",
+    "常住人口": "248,464 人（2020 年，第七次全国人口普查）",
+    "户籍人口": "约 27 万人",
+    "政府驻地": "蓉城镇九华西路 248 号",
+    "建县时间": "唐天宝元年（742 年）",
+    "行政区划": "10 个镇、3 个乡和 1 个类似乡级单位",
+    "备注": "青阳县数字包含九华山风景区所辖九华镇及九华乡",
+    "所属": "安徽省池州市"
+  },
+  "climate": {},
+  "admin": "截至 2024 年 12 月，青阳县下辖 10 个镇、3 个乡和 1 个类似乡级单位：蓉城镇、木镇镇、庙前镇、陵阳镇、新河镇、丁桥镇、朱备镇、杨田镇、九华镇、酉华镇；乔木乡、杜村乡、九华乡和青阳县开发区。其中九华镇和九华乡为九华山风景区代管。",
+  "history": "三国吴赤乌中置临城县，县治于城子山东（今蓉城镇东南 5 里），历时 372 年；东晋置定陵县，县治定陵（在今陵阳镇境内），历时 200 余年。唐天宝元年（742 年）置青阳县至今，以在青山之阳得名，县治蓉城镇。青阳县原为南陵县、秋浦县、泾县属地，自三县析出部分地域成立青阳县后，建制延续至今。",
+  "timeline": [
+    {
+      "period": "三国吴赤乌年间",
+      "event": "置临城县，县治于城子山东（今蓉城镇东南 5 里），历时 372 年。",
+      "source": "https://zh.wikipedia.org/wiki/青阳县"
+    },
+    {
+      "period": "东晋",
+      "event": "置定陵县，县治定陵（在今陵阳镇境内），历时 200 余年。",
+      "source": "https://zh.wikipedia.org/wiki/青阳县"
+    },
+    {
+      "period": "唐天宝元年（742 年）",
+      "event": "自南陵、秋浦、泾县三县析出部分地域置青阳县，以在青山之阳得名，县治蓉城镇，建制延续至今。",
+      "source": "https://zh.wikipedia.org/wiki/青阳县"
+    }
+  ],
+  "layout": "青阳县位于安徽省南部、长江下游南岸，东接泾县、南陵县，南邻黄山市黄山区，西连贵池区，北与铜陵市接壤；中国四大佛教名山之一的九华山位于县境南部。交通方面，京台高速、318 国道、合铜黄公路穿境，池黄高铁（武杭高铁）经过县境并设九华山站。",
+  "customs": "青阳县是地藏王菩萨道场九华山所在，佛教文化深厚，九华山为中国四大佛教名山之一、国家级风景名胜区、国家 5A 级旅游景区。地方戏曲青阳腔 2006 年列入第一批国家级非物质文化遗产名录；九华山庙会于 2011 年以扩展项目列入第三批国家级非物质文化遗产名录（申报地区安徽省池州市九华山风景区，保护单位安徽省九华山文化馆）。",
+  "sights": [
+    {
+      "name": "太平山房",
+      "level": "全国重点文物保护单位",
+      "where": "青阳县",
+      "desc": "明至清古建筑，为全国重点文物保护单位。",
+      "era": "明至清",
+      "category": "古建筑",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "九华山祇园寺",
+      "level": "全国重点文物保护单位",
+      "where": "青阳县",
+      "desc": "九华山四大丛林之一，明至民国古建筑，为全国重点文物保护单位。",
+      "era": "明至民国",
+      "category": "古建筑",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "九华山化城寺",
+      "level": "全国重点文物保护单位",
+      "where": "青阳县",
+      "desc": "九华山开山祖寺、丛林之首，清代古建筑，为全国重点文物保护单位。",
+      "era": "清",
+      "category": "古建筑",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "九华山月身殿",
+      "level": "全国重点文物保护单位",
+      "where": "青阳县",
+      "desc": "俗称肉身宝殿，供地藏菩萨肉身，清代古建筑，为全国重点文物保护单位。",
+      "era": "清",
+      "category": "古建筑",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "济阳曹氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "青阳县",
+      "desc": "清代宗祠建筑，为全国重点文物保护单位。",
+      "era": "清",
+      "category": "古建筑",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "上章李氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "青阳县",
+      "desc": "清代宗祠建筑，为全国重点文物保护单位。",
+      "era": "清",
+      "category": "古建筑",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "九华山百岁宫",
+      "level": "全国重点文物保护单位",
+      "where": "青阳县",
+      "desc": "九华山著名寺院，清代古建筑，为全国重点文物保护单位。",
+      "era": "清",
+      "category": "古建筑",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "九华山",
+      "level": "国家级风景名胜区、国家 5A 级旅游景区",
+      "where": "青阳县（九华山风景区，含九华镇、九华乡）",
+      "desc": "中国四大佛教名山之一、地藏王菩萨道场，青阳县以旅游立县的支柱。",
+      "source": "https://zh.wikipedia.org/wiki/青阳县"
+    },
+    {
+      "name": "九子岩风景区",
+      "level": "国家 4A 级旅游景区",
+      "where": "青阳县朱备镇",
+      "desc": "九华山后山景区，为国家 4A 级旅游景区。",
+      "source": "https://zh.wikipedia.org/wiki/青阳县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "青阳腔",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-6，新增项目，申报地区安徽省青阳县，保护单位青阳县文化馆。"
+    },
+    {
+      "name": "庙会（九华山庙会）",
+      "level": "国家级（第三批，2011，扩展项目）",
+      "note": "民俗类，项目编号 Ⅹ-84，申报地区安徽省池州市九华山风景区，保护单位安徽省九华山文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/341723-1.jpg",
+      "caption": "九华山祇园寺（全国重点文物保护单位）",
+      "credit": "Xiaoding413",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiuhuashan_zhiyuansi.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Jiuhuashan_zhiyuansi.jpg"
+    },
+    {
+      "src": "assets/img/341723-2.jpg",
+      "caption": "九华山化城寺大雄宝殿（全国重点文物保护单位）",
+      "credit": "WQL",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huacheng_Temple_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Huacheng_Temple_01.jpg"
+    },
+    {
+      "src": "assets/img/341723-3.jpg",
+      "caption": "九华山月身殿（全国重点文物保护单位）",
+      "credit": "WQL",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roushen_Hall_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Roushen_Hall_01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "青阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "池州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/池州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名单",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "文化和旅游部·中国非物质文化遗产网",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 池州市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/341700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,120 @@
+{
+  "adcode": "421121",
+  "name": "团风县",
+  "alias": "",
+  "level": "county",
+  "parent": "421100",
+  "center": [
+    114.872029,
+    30.63569
+  ],
+  "status": "草稿",
+  "summary": "团风县，湖北省黄冈市辖县，原属黄冈县。1990 年黄冈县撤县置黄州市，1995 年撤销黄冈地区和县级黄州市，黄州市北部划离，经国务院批准于 1995 年 12 月成立团风县。县人民政府驻团风镇人民路 1 号。\n\n团风出了数位将军和著名学者，林彪、李四光、熊十力、王亚南、包惠僧、殷海光、秦兆阳、林育英、林育南等均为团风人。",
+  "stats": {
+    "常住人口": "266,218 人（黄冈市第七次全国人口普查公报）",
+    "政府驻地": "团风镇人民路 1 号",
+    "行政区划": "8 个镇、2 个乡",
+    "地区生产总值": "101.71 亿元（2017 年，按可比价计算比上年增长 7.5%）"
+  },
+  "climate": {},
+  "admin": "团风县下辖 8 个镇、2 个乡：团风镇、淋山河镇、方高坪镇、回龙山镇、马曹庙镇、上巴河镇、总路咀镇、但店镇，贾庙乡、杜皮乡，另有黄湖农场和金锣港农场。",
+  "history": "团风原属黄冈县。1990 年黄冈县撤县置黄州市；1995 年撤销黄冈地区和县级黄州市，黄州市北部划离，经国务院批准于 1995 年 12 月成立团风县。",
+  "timeline": [
+    {
+      "period": "1990 年",
+      "event": "黄冈县撤县置黄州市。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    },
+    {
+      "period": "1995 年 12 月",
+      "event": "撤销黄冈地区和县级黄州市，黄州市北部划离，成立团风县。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    }
+  ],
+  "layout": "团风县城南依长江，江中罗霍洲上建有武汉新港团风港区罗霍洲通用码头，为团风主要的水上货运码头。347 国道、318 国道和 106 国道过境团风，其中 347 国道为团风县城主干道之一；沪武高速及大广高速两条高速公路亦过境团风。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "林彪",
+      "era": "近现代",
+      "note": "团风县回龙山镇林家大湾人，军事家、中华人民共和国元帅。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    },
+    {
+      "name": "李四光",
+      "era": "近现代",
+      "note": "团风县回龙山镇香炉山人，地质学家。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    },
+    {
+      "name": "熊十力",
+      "era": "近现代",
+      "note": "团风县上巴河镇张家湾人，现代新儒家代表人物。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    },
+    {
+      "name": "王亚南",
+      "era": "近现代",
+      "note": "团风县团风镇王家坊人，经济学家。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    },
+    {
+      "name": "包惠僧",
+      "era": "近现代",
+      "note": "团风县上巴河镇包家畈人，中共一大代表。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    },
+    {
+      "name": "殷海光",
+      "era": "近现代",
+      "note": "团风县回龙山镇殷家楼人，逻辑学家。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    },
+    {
+      "name": "秦兆阳",
+      "era": "近现代",
+      "note": "团风县回龙山镇枣树店人，作家。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    },
+    {
+      "name": "林育英",
+      "era": "近现代",
+      "note": "团风县回龙山镇林家大湾人，中共早期领导人。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    },
+    {
+      "name": "林育南",
+      "era": "近现代",
+      "note": "团风县回龙山镇林家大湾人，中共早期领导人。",
+      "source": "https://zh.wikipedia.org/wiki/团风县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "湖北大鼓",
+      "level": "国家级（第二批，2008）",
+      "note": "曲艺，项目编号 Ⅴ-61，申报地区武汉市、团风县。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见黄冈市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/421100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "团风县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/团风县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

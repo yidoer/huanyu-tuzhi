@@ -1,0 +1,203 @@
+{
+  "adcode": "420882",
+  "name": "京山市",
+  "alias": "",
+  "level": "county",
+  "parent": "420800",
+  "center": [
+    113.114595,
+    31.022457
+  ],
+  "status": "草稿",
+  "summary": "京山市，湖北省辖县级市，由荆门市代管，地处湖北省中部、大洪山南麓、江汉平原北端，东临安陆市、应城市，西接钟祥市，南连天门市、沙洋县，北倚随州市。版图总面积 3520 平方千米（含屈家岭管理区在京山境内的部分 173 平方千米、太子山林场 75 平方千米）。境内有屈家岭遗址——屈家岭文化的命名地，还有绿林古寨（古时绿林起义的屯集练兵之地）、虎爪山国家森林公园等名胜。2018 年 2 月 24 日经国务院批准撤县设市。",
+  "stats": {
+    "总面积": "3520 平方千米（含屈家岭管理区在京山境内部分 173 平方千米、太子山林场 75 平方千米）",
+    "户籍人口": "71 万人（2017 年末）",
+    "常住人口": "492,843 人（2020 年第七次全国人口普查）",
+    "地区生产总值": "373 亿元（2017 年）",
+    "行政区划": "3 个街道办事处、12 个镇",
+    "政府驻地": "新市街道"
+  },
+  "climate": {},
+  "admin": "京山市下辖 3 个街道办事处、12 个镇：新市街道、永兴街道、温泉街道；曹武镇、罗店镇、宋河镇、坪坝镇、三阳镇、绿林镇、杨集镇、孙桥镇、石龙镇、永漋镇、雁门口镇、钱场镇。此外还有湖北京山经济开发区、太子山林场、罗汉寺办事处、长滩办事处、何集办事处、屈家岭办事处和易家岭办事处。",
+  "history": "京山为屈家岭文化的命名地，屈家岭遗址位于境内（今屈家岭管理区）。2018 年 2 月 24 日经国务院批准撤县设市，由京山县改为京山市，仍由荆门市代管。境内的绿林古寨为古时「绿林起义」的屯集练兵之地。",
+  "timeline": [
+    {
+      "period": "新石器时代",
+      "event": "屈家岭遗址形成，该文化后因首次发现于京山屈家岭而得名屈家岭文化。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    },
+    {
+      "period": "绿林起义时期",
+      "event": "京山绿林古寨为绿林起义的屯集练兵之地。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    },
+    {
+      "period": "2018 年 2 月 24 日",
+      "event": "经国务院批准撤县设市，京山县改为京山市。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    }
+  ],
+  "layout": "京山市地处湖北省中部、大洪山南麓、江汉平原北端，东临安陆市、应城市，西接钟祥市，南连天门市、沙洋县，北倚随州市，版图总面积 3520 平方千米。交通方面，240 国道过境。境内有虎爪山国家森林公园、汤堰温泉（含氟硫酸钙型温泉）、空山洞等自然景观，以及鸳鸯溪漂流、美人谷等景区，鸳鸯溪、美人谷与绿林古寨同位于绿林镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "屈家岭遗址",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "京山市",
+      "desc": "新石器时代遗址，屈家岭文化的命名地；自 1954 年以来共进行了三次大规模发掘，出土大量新石器时代生产生活用具。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "苏家垄墓群",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "京山市",
+      "desc": "东周墓葬群，第七批全国重点文物保护单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "中共鄂豫边区委员会旧址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "京山市",
+      "desc": "1940—1942 年革命史迹，第七批全国重点文物保护单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "绿林古寨",
+      "level": "",
+      "where": "京山市绿林镇",
+      "desc": "古时「绿林起义」的屯集练兵之地，与鸳鸯溪漂流、美人谷同处绿林镇。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    },
+    {
+      "name": "虎爪山国家森林公园",
+      "level": "国家森林公园",
+      "where": "京山市西南部",
+      "desc": "位于京山市西南部的国家森林公园。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    },
+    {
+      "name": "汤堰温泉",
+      "level": "",
+      "where": "京山市",
+      "desc": "含氟硫酸钙型温泉。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    },
+    {
+      "name": "文笔峰塔",
+      "level": "湖北省文物保护单位（第四批）",
+      "where": "京山市",
+      "desc": "古塔，第四批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "三王城遗址",
+      "level": "湖北省文物保护单位（第三批）",
+      "where": "京山市",
+      "desc": "古遗址，第三批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "绿林寨城址",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "京山市",
+      "desc": "古遗址，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "新四军豫鄂挺进纵队司令部旧址",
+      "level": "湖北省文物保护单位（第三批）",
+      "where": "京山市",
+      "desc": "革命旧址，第三批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "豫鄂边区第一届人民代表大会会址",
+      "level": "湖北省文物保护单位（第三批）",
+      "where": "京山市",
+      "desc": "革命旧址，第三批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "郝敬墓",
+      "level": "湖北省文物保护单位（第五批）",
+      "where": "京山市",
+      "desc": "明代儒学家的墓葬，第五批湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "郝敬",
+      "era": "明",
+      "note": "明代儒学（经学）家，京山有其墓（第五批湖北省文物保护单位）。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    },
+    {
+      "name": "李维桢",
+      "era": "明",
+      "note": "明代文人。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    },
+    {
+      "name": "高岱",
+      "era": "明",
+      "note": "明代官员、学者。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    },
+    {
+      "name": "聂绀弩",
+      "era": "现代",
+      "note": "现代杂文家、诗人。",
+      "source": "https://zh.wikipedia.org/wiki/京山市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "中医传统制剂方法（夏氏丹药制作技艺）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统医药，项目编号 Ⅸ-4，申报地区或单位含京山县（名录公布时名，今京山市）。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "京山市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/京山市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "京山市行政区划边界（DataV.GeoAtlas，见420800）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（第 1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "湖北省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖北省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省国家级非物质文化遗产代表性项目名录",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-12"
+}

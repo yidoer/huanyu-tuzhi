@@ -1,0 +1,200 @@
+{
+  "adcode": "422823",
+  "name": "巴东县",
+  "alias": "",
+  "level": "county",
+  "parent": "422800",
+  "center": [
+    110.336665,
+    31.041403
+  ],
+  "status": "草稿",
+  "summary": "巴东县，湖北省恩施土家族苗族自治州辖县，位于长江三峡地区，总面积 3,354 平方千米。隋开皇十八年（598 年）置巴东县。县境地处长江三峡中的巫峡与西陵峡之间，属亚热带季风气候，长江、清江过境，是三峡库区的重要县份。境内神农溪纤夫文化旅游区为国家 5A 级旅游景区，链子溪风景区为国家 4A 级旅游景区。",
+  "stats": {
+    "面积": "3,354 平方千米",
+    "常住人口": "395,376 人（2020 年第七次全国人口普查）",
+    "行政区划": "10 个镇、2 个乡",
+    "政府驻地": "信陵镇西壤坡巫峡路 1 号",
+    "所属": "湖北省恩施土家族苗族自治州"
+  },
+  "climate": {
+    "气候类型": "亚热带季风气候",
+    "地形影响": "位于长江三峡地区，山高谷深"
+  },
+  "admin": "巴东县下辖 10 个镇、2 个乡：信陵镇、东瀼口镇、沿渡河镇、官渡口镇、茶店子镇、绿葱坡镇、大支坪镇、野三关镇、水布垭镇、清太坪镇；溪丘湾乡、金果坪乡。县人民政府驻信陵镇西壤坡巫峡路 1 号。",
+  "history": "隋开皇十八年（598 年）置巴东县。1949 年属恩施专区，1970 年属恩施地区，1983 年属鄂西土家族苗族自治州，1993 年属恩施土家族苗族自治州。恩施州从唐代至宋代实行羁縻州县制，从元代至雍正十三年实行土司制度，雍正十三年（1735 年）「改土归流」后设立施南府。",
+  "timeline": [
+    {
+      "period": "598 年（隋开皇十八年）",
+      "event": "置巴东县。",
+      "source": "https://zh.wikipedia.org/wiki/巴东县"
+    },
+    {
+      "period": "1949 年",
+      "event": "属恩施专区。",
+      "source": "https://zh.wikipedia.org/wiki/巴东县"
+    },
+    {
+      "period": "1970 年",
+      "event": "属恩施地区。",
+      "source": "https://zh.wikipedia.org/wiki/巴东县"
+    },
+    {
+      "period": "1983 年",
+      "event": "属鄂西土家族苗族自治州。",
+      "source": "https://zh.wikipedia.org/wiki/巴东县"
+    },
+    {
+      "period": "1993 年",
+      "event": "属恩施土家族苗族自治州。",
+      "source": "https://zh.wikipedia.org/wiki/巴东县"
+    }
+  ],
+  "layout": "巴东县位于长江三峡地区，恩施土家族苗族自治州东北部，长江流经县境北部。公路有 209 国道、318 国道、348 国道与沪蓉高速、沪渝高速，汉渝高速已列入国家规划；铁路有沪汉蓉快速客运通道、郑渝高速铁路；水运依托长江、清江。水布垭镇建有清江干流上的水布垭水利枢纽。",
+  "customs": "巴东县是土家族聚居区，土家族撒叶儿嗬为巴东县与五峰土家族自治县共同申报的国家级非物质文化遗产（传统舞蹈，项目编号 Ⅲ-18，第四批扩展项目）。长江峡江号子（江河号子）亦以巴东县为申报地区之一，反映了三峡船工的行船生活。",
+  "sights": [
+    {
+      "name": "神农溪纤夫文化旅游区",
+      "level": "国家 5A 级旅游景区",
+      "where": "巴东县",
+      "desc": "神农溪发源于神农架主峰，是典型的峡谷溪流，流经棉竹峡、鹦鹉峡、龙昌洞峡，最狭处两岸相距仅 7 米，沿溪漂流刺激惊险。",
+      "source": "https://zh.wikipedia.org/wiki/巴东县"
+    },
+    {
+      "name": "链子溪风景区",
+      "level": "国家 4A 级旅游景区",
+      "where": "巴东县",
+      "desc": "巴东县主要景区之一。",
+      "source": "https://zh.wikipedia.org/wiki/巴东县"
+    },
+    {
+      "name": "秋风亭",
+      "level": "湖北省文物保护单位",
+      "where": "巴东县",
+      "desc": "第三批湖北省文物保护单位（3-89）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "治理西陵峡航道摩崖题刻",
+      "level": "湖北省文物保护单位",
+      "where": "巴东县",
+      "desc": "第三批湖北省文物保护单位（3-127）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "狮子包古建筑群",
+      "level": "湖北省文物保护单位",
+      "where": "巴东县",
+      "desc": "第四批湖北省文物保护单位（4-36）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "段德昌殉难处及墓",
+      "level": "湖北省文物保护单位",
+      "where": "巴东县",
+      "desc": "第五批湖北省文物保护单位（5-357）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "邓玉麟将军故居及墓",
+      "level": "湖北省文物保护单位",
+      "where": "巴东县",
+      "desc": "第五批湖北省文物保护单位（5-358）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "巴东红旗渠",
+      "level": "湖北省文物保护单位",
+      "where": "巴东县",
+      "desc": "第七批湖北省文物保护单位（7-19）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "段德昌",
+      "era": "民国",
+      "note": "红军将领，1933 年在巴东县殉难，今巴东县存段德昌殉难处及墓（湖北省文物保护单位）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "邓玉麟",
+      "era": "民国",
+      "note": "辛亥革命志士，今巴东县存邓玉麟将军故居及墓（湖北省文物保护单位）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "江河号子（长江峡江号子）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐，项目编号 Ⅱ-98，申报地区宜昌市夷陵区、宜昌市伍家岗区、巴东县、秭归县。"
+    },
+    {
+      "name": "土家族撒叶儿嗬",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统舞蹈，项目编号 Ⅲ-18，申报地区湖北省五峰土家族自治县、巴东县。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "三峡柑橘",
+      "note": "长江三峡地区盛产柑橘，巴东为产区之一。"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Badong-Shennong-Xi-bridge-5056.jpg",
+      "caption": "巴东县神农溪上的桥梁",
+      "credit": "Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Badong-Shennong-Xi-bridge-5056.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "巴东县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴东县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "恩施土家族苗族自治州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/恩施土家族苗族自治州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "巴东县行政区划边界（DataV.GeoAtlas，见 422800）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/422800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（湖北省）",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "湖北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖北省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

@@ -1,0 +1,214 @@
+{
+  "adcode": "421003",
+  "name": "荆州区",
+  "alias": "江陵（古城）",
+  "level": "county",
+  "parent": "421000",
+  "center": [
+    112.195354,
+    30.350674
+  ],
+  "status": "草稿",
+  "summary": "荆州区，湖北省荆州市市辖区，总面积 937 平方公里，区人民政府驻荆州中路 80 号。区名来自荆州古城。\n\n荆州区是荆州古城（明代江陵城）所在，城址是中国延续时间最长的古城之一，也是南方保存最为完好的古城之一。境内有楚纪南故城、八岭山古墓群、荆州城墙、鸡公山遗址等多处全国重点文物保护单位。1990 年代江陵城改属荆州市荆州区，而原江陵县东的一小部分成为今江陵县（县政府驻郝穴镇），因此有「荆州区有实无名、江陵县有名无实」之说。",
+  "stats": {
+    "面积": "937 平方千米",
+    "常住人口": "563,398 人（2020 年第七次全国人口普查）",
+    "政府驻地": "荆州中路 80 号",
+    "行政区划": "5 个街道办事处、7 个镇"
+  },
+  "climate": {},
+  "admin": "荆州区下辖 5 个街道办事处、7 个镇：西城街道、东城街道、城南街道、凤凰街道、纪南镇、川店镇、马山镇、八岭山镇、李埠镇、弥市镇、郢城镇，另有太湖港管理区和菱角湖管理区。",
+  "history": "荆州区是荆州古城（江陵城）所在。1994 年国务院批准撤销荆州地区、沙市市及江陵县，设立荆沙市（1996 年更名荆州市）及荆州区、沙市区和江陵区，原江陵县一分为三，荆州镇撤镇设东城、西城、城南、荆北 4 个街道。1998 年 7 月江陵撤区置县，县城仍为郝穴。",
+  "timeline": [
+    {
+      "period": "前 278 年（秦）",
+      "event": "秦将白起拔郢置江陵，江陵之名自此。",
+      "source": "https://zh.wikipedia.org/wiki/荆州区"
+    },
+    {
+      "period": "1994 年",
+      "event": "原江陵县一分为三，设荆州区、沙市区和江陵区；荆州镇撤镇设 4 个街道。",
+      "source": "https://zh.wikipedia.org/wiki/荆州区"
+    },
+    {
+      "period": "1998 年 7 月",
+      "event": "江陵撤区置县，县城仍为郝穴。",
+      "source": "https://zh.wikipedia.org/wiki/荆州区"
+    }
+  ],
+  "layout": "荆州区位于荆州市区西部，总面积 937 平方公里，318 国道过境。区内有荆州古城，城北五千米外为楚纪南故城（纪南城）遗址。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "楚纪南故城",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "荆州区",
+      "desc": "东周楚国都城遗址，即纪南城，荆州建城史之始；雨台山墓群归入此单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "荆州城墙",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "荆州区",
+      "desc": "明、清古城墙，江陵城遗址所在。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "八岭山古墓群",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "荆州区",
+      "desc": "东周至明代大型墓葬群，楚国贵族墓区。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "鸡公山遗址",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "荆州区",
+      "desc": "旧石器时代遗址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "阴湘城遗址",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "荆州区",
+      "desc": "新石器时代城址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "雨台山墓群",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "荆州区",
+      "desc": "周代墓群，第六批国保，归入第一批国保单位「楚纪南故城」。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "荆州三观",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "荆州区",
+      "desc": "明—清道教建筑群，即开元观、太晖观、玄妙观。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "郢城遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "荆州区",
+      "desc": "秦汉城址。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "马山墓群",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "荆州区",
+      "desc": "东周墓葬群，以出土战国丝织品闻名。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "荆州古城",
+      "level": "国家历史文化名城（第一批，名录作「江陵」）",
+      "where": "荆州区",
+      "desc": "现存城墙为明清所修，城内有荆州博物馆、关帝庙、张居正故居、春秋阁等。",
+      "source": "https://zh.wikipedia.org/wiki/国家历史文化名城"
+    },
+    {
+      "name": "楚王车马阵（熊家冢）",
+      "level": "",
+      "where": "荆州区",
+      "desc": "楚国高等级贵族墓地，以车马坑著称。",
+      "source": "https://zh.wikipedia.org/wiki/荆州市"
+    }
+  ],
+  "people": [
+    {
+      "name": "张居正",
+      "era": "明",
+      "note": "明代首辅，湖广荆州府江陵县人，今荆州区存张居正故居。",
+      "source": "https://zh.wikipedia.org/wiki/张居正"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "马山民歌",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐，项目编号 Ⅱ-81，申报地区荆州市荆州区。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/421003-1.jpg",
+      "caption": "荆州古城墙东门宾阳楼",
+      "credit": "Fxqf",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:荆州古城宾阳楼.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/19/%E8%8D%86%E5%B7%9E%E5%8F%A4%E5%9F%8E%E5%AE%BE%E9%98%B3%E6%A5%BC.jpg"
+    },
+    {
+      "src": "assets/img/421003-2.jpg",
+      "caption": "张居正故居（荆州区）",
+      "credit": "Popolon",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jingzhou-Zhang_Juzheng_guju.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Jingzhou-Zhang_Juzheng_guju.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见荆州市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/421000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "荆州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/荆州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "国家历史文化名城 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/国家历史文化名城",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "荆州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/荆州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "张居正 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/张居正",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "File:荆州古城宾阳楼.jpg — 维基共享资源",
+      "url": "https://commons.wikimedia.org/wiki/File:荆州古城宾阳楼.jpg",
+      "publisher": "维基共享资源",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "File:Jingzhou-Zhang_Juzheng_guju.jpg — 维基共享资源",
+      "url": "https://commons.wikimedia.org/wiki/File:Jingzhou-Zhang_Juzheng_guju.jpg",
+      "publisher": "维基共享资源",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

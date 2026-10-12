@@ -1,0 +1,154 @@
+{
+  "adcode": "421002",
+  "name": "沙市区",
+  "alias": "小汉口",
+  "level": "county",
+  "parent": "421000",
+  "center": [
+    112.257433,
+    30.315895
+  ],
+  "status": "草稿",
+  "summary": "沙市区，湖北省荆州市市辖区，位于荆州市区东部、长江北岸。1994 年前为湖北省省辖市（沙市市），1994 年荆州地区与沙市市合并后改设沙市区。全区总面积 492 平方公里，区人民政府驻文化宫路 8 号。\n\n沙市因一块名叫沙石的石头流落此地、取其谐音而得名，自古商业发达，民国时期有「小汉口」之誉，是江汉平原重要的工商业中心。区内有章华寺、万寿宝塔、周梁玉桥文化遗址等名胜。",
+  "stats": {
+    "面积": "492 平方千米",
+    "常住人口": "504,893 人（2020 年第七次全国人口普查）",
+    "政府驻地": "文化宫路 8 号",
+    "行政区划": "6 个街道办事处、4 个镇"
+  },
+  "climate": {},
+  "admin": "沙市区下辖 6 个街道办事处、4 个镇：解放路、崇文街、中山路、胜利街、朝阳路、立新 6 个街道，关沮镇、锣场镇、观音垱镇、岑河镇 4 个镇。乡镇街道下辖 45 个村民委员会、53 个社区居委会、1 个场。",
+  "history": "1994 年 10 月 22 日设立沙市区之初，辖朝阳、解放、崇文、中山、胜利 5 个街道办事处和立新、关沮、联合、锣场 4 个乡。1994 年 12 月 3 日，原江陵县所辖岑河镇、观音垱镇及岑河农场划归沙市区。2009 年 11 月关沮撤乡建镇。2012 年 3 月 27 日，岑河原种场和岑河镇 4 个村约 32.61 平方公里区域划归荆州市经济技术开发区托管。2018 年 12 月 18 日，立新乡撤乡设立新街道。",
+  "timeline": [
+    {
+      "period": "1949 年 7 月",
+      "event": "析江陵县民族、民生、民权三镇建沙市市（省辖市）。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "period": "1955 年 2 月 15 日",
+      "event": "沙市市划入荆州专区。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "period": "1979 年 6 月 21 日",
+      "event": "沙市市复升为省辖市。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "period": "1994 年 10 月 31 日",
+      "event": "撤销荆州地区、沙市市，合并设立荆沙市，原沙市市改设沙市区。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "period": "1994 年 12 月 3 日",
+      "event": "原江陵县所辖岑河镇、观音垱镇及岑河农场划归沙市区管理。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "period": "2009 年 11 月",
+      "event": "关沮撤乡建镇，更名关沮镇。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "period": "2018 年 12 月 18 日",
+      "event": "立新乡撤乡设立新街道。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    }
+  ],
+  "layout": "沙市区位于荆州市区东部、长江北岸，总面积 492 平方公里。区内江边有万寿宝塔，市区的古代遗迹有建于元朝的佛教圣地章华寺。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "荆州万寿宝塔",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "沙市区",
+      "desc": "明代古塔，立于长江边。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "天星观墓群",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "沙市区",
+      "desc": "周—汉墓群，第六批国保，归入第一批国保单位「楚纪南故城」。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "章华寺",
+      "level": "",
+      "where": "沙市区",
+      "desc": "建于元朝的佛教圣地，荆州名刹。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "name": "周梁玉桥文化遗址",
+      "level": "",
+      "where": "沙市区",
+      "desc": "商周时期文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "name": "江渎宫",
+      "level": "",
+      "where": "沙市区",
+      "desc": "相传春秋时期楚国诗人屈原曾居住于此，原址已被拆除。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "name": "文星楼",
+      "level": "",
+      "where": "沙市区",
+      "desc": "沙市名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "name": "春秋阁",
+      "level": "",
+      "where": "沙市区中山公园内",
+      "desc": "纪念关羽的建筑，位于市区中山公园内；园内并有春秋时期楚国名相孙叔敖墓冢。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    }
+  ],
+  "people": [
+    {
+      "name": "屈原",
+      "era": "战国·楚",
+      "note": "楚国爱国主义诗人，相传曾居沙市江渎宫。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    },
+    {
+      "name": "孙叔敖",
+      "era": "春秋·楚",
+      "note": "楚国名相，墓冢今位于沙市区中山公园内。",
+      "source": "https://zh.wikipedia.org/wiki/沙市区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见荆州市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/421000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "沙市区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沙市区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-12"
+}

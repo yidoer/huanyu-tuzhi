@@ -1,0 +1,162 @@
+{
+  "alias": "",
+  "summary": "南陵县位于安徽省东南部、皖南丘陵向沿江平原过渡地带，是通往「两山一湖」的重要门户；西周至唐宋为中国青铜文化发祥地之一。区域总面积约 1,263.7 平方公里，常住人口约 54 万。县人民政府驻籍山镇。",
+  "stats": {
+    "面积": "1,259.53 平方公里（区划表）；约 1,263.7 平方公里",
+    "常住人口": "431,148 人（2020 年第七次全国人口普查）；户籍约 54 万",
+    "行政区划": "8 个镇",
+    "政府驻地": "籍山镇"
+  },
+  "climate": {},
+  "admin": "南陵县下辖籍山镇、许镇镇、弋江镇、三里镇、何湾镇、工山镇、烟墩镇、家发镇 8 个镇。",
+  "history": "南朝梁武帝天监四年（525 年）始置南陵县，治今池州市贵池区西南；三国吴周瑜、黄盖、周泰曾任县令；唐移治今址。西周至唐宋为中国青铜文化发祥地之一，大工山古铜矿冶与千峰山土墩墓群为重要遗存。",
+  "timeline": [
+    {
+      "period": "525年",
+      "event": "南朝梁武帝始置南陵县，治今池州市贵池区西南。",
+      "source": "https://zh.wikipedia.org/wiki/南陵县"
+    },
+    {
+      "period": "唐",
+      "event": "南陵县移治今址。",
+      "source": "https://zh.wikipedia.org/wiki/南陵县"
+    }
+  ],
+  "layout": "地处皖南丘陵向沿江平原过渡地带；205 国道、318 国道、铜南宣高速、合福客专（南陵站）交汇，为皖南重要交通枢纽。",
+  "customs": "近郊及县内部分乡镇通行吴语宣州片；被誉为「江南鱼米之乡」，盛产优质大米、丹皮（丫山凤丹为国家地理标志产品）、蘑菇、莲藕。",
+  "sights": [
+    {
+      "name": "皖南土墩墓群",
+      "level": "全国重点文物保护单位",
+      "where": "南陵县",
+      "desc": "西周—春秋土墩墓群。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "牯牛山城址",
+      "level": "全国重点文物保护单位",
+      "where": "南陵县",
+      "desc": "西周至春秋城址。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html"
+    },
+    {
+      "name": "大工山",
+      "level": "",
+      "where": "南陵县",
+      "desc": "古铜矿冶遗址集中区，为中国青铜文化发祥地之一。",
+      "source": "https://zh.wikipedia.org/wiki/南陵县"
+    },
+    {
+      "name": "丫山花海石林旅游区",
+      "level": "国家4A级旅游景区、省级地质公园",
+      "where": "南陵县",
+      "desc": "喀斯特石林与花海景观。",
+      "source": "https://zh.wikipedia.org/wiki/南陵县"
+    },
+    {
+      "name": "小格里森林公园",
+      "level": "省级森林公园",
+      "where": "南陵县",
+      "desc": "省级森林公园。",
+      "source": "https://zh.wikipedia.org/wiki/南陵县"
+    },
+    {
+      "name": "乌霞寺",
+      "level": "省级重点保护寺庙",
+      "where": "南陵县",
+      "desc": "省级重点保护寺庙。",
+      "source": "https://zh.wikipedia.org/wiki/南陵县"
+    },
+    {
+      "name": "奎潭湖",
+      "level": "",
+      "where": "南陵县",
+      "desc": "境内湖泊。",
+      "source": "https://zh.wikipedia.org/wiki/南陵县"
+    },
+    {
+      "name": "西山风景区",
+      "level": "",
+      "where": "南陵县",
+      "desc": "自然风景区。",
+      "source": "https://zh.wikipedia.org/wiki/南陵县"
+    },
+    {
+      "name": "黄盖墓",
+      "level": "",
+      "where": "南陵县",
+      "desc": "三国吴将黄盖之墓。",
+      "source": "https://zh.wikipedia.org/wiki/南陵县"
+    }
+  ],
+  "people": [
+    {
+      "name": "李白",
+      "era": "唐",
+      "note": "唐代诗人，曾三度携家寓居南陵，遗有《南陵别儿童入京》等诗篇，「仰天大笑出门去，我辈岂是蓬蒿人」即作于此。",
+      "source": "https://zh.wikipedia.org/wiki/李白"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "目连戏（南陵目连戏）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统戏剧；编号 Ⅳ-87；申报地 安徽省芜湖市南陵县。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "丫山凤丹（凤丹皮）",
+      "note": "药用牡丹，南陵丫山特产，为国家地理标志产品。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "南陵县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南陵县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "芜湖市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/芜湖市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名录",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅（文物局）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    },
+    {
+      "title": "李白 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/李白",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "adcode": "340223",
+  "name": "南陵县",
+  "level": "county",
+  "parent": "340200",
+  "center": [
+    118.337104,
+    30.919638
+  ],
+  "districts": [],
+  "status": "草稿",
+  "updated": "2026-10-13",
+  "images": []
+}

@@ -1,0 +1,142 @@
+{
+  "adcode": "420624",
+  "name": "南漳县",
+  "alias": "",
+  "level": "county",
+  "parent": "420600",
+  "center": [
+    111.844424,
+    31.77692
+  ],
+  "status": "草稿",
+  "summary": "南漳县，襄阳市辖县，位于湖北省西北部、荆山与江汉平原的过渡地带，地势西高东低。南朝时设义请、思安二县，隋开皇十八年（598 年）改思安为南漳县。境内南漳山寨群、安乐堰墓群为全国重点文物保护单位。",
+  "stats": {
+    "面积": "3859 平方千米",
+    "常住人口": "54.64 万人（2020 年第七次全国人口普查）",
+    "所属": "湖北省襄阳市",
+    "行政区划": "10 个镇",
+    "地势": "最高海拔 1570 米，最低海拔 65 米",
+    "矿产": "已探明煤炭、磷矿石、硫铁矿、铝土矿、铜矿、瓷土矿等 27 种，为湖北省八大产煤县之一"
+  },
+  "climate": {},
+  "admin": "南漳县下辖城关镇、武安镇、九集镇、李庙镇、长坪镇、薛坪镇、板桥镇、巡检镇、东巩镇、肖堰镇 10 个镇，另有清河管理区。",
+  "history": "南朝时设义请、思安二县，隋开皇十八年（598 年）改思安为南漳县。元属襄阳路，明、清属襄阳府。1949 年后属襄阳专区，1983 年属襄樊市（今襄阳市）。南漳是三国时期司马徽（水镜先生）隐居与荐贤之地，徐庶亦与襄阳一带渊源甚深。",
+  "timeline": [
+    {
+      "period": "南朝",
+      "event": "设义请、思安二县。",
+      "source": "https://zh.wikipedia.org/wiki/南漳县"
+    },
+    {
+      "period": "隋开皇十八年（598）",
+      "event": "改思安为南漳县。",
+      "source": "https://zh.wikipedia.org/wiki/南漳县"
+    },
+    {
+      "period": "1983 年",
+      "event": "襄阳地区合并后属襄樊市（今襄阳市）。",
+      "source": "https://zh.wikipedia.org/wiki/南漳县"
+    }
+  ],
+  "layout": "南漳县地处荆山与江汉平原的过渡地带，地势西高东低，最高海拔 1570 米，最低海拔 65 米。主要河流有沮河、漳河及其支流麻城河、蛮河及其支流清凉河等，建有石门集水库、三道河水库、云台山水库等。工业有机械、建材、化工、轻纺等产业；已探明的矿产资源有煤炭、磷矿石、硫铁矿、铝土矿、铜矿、瓷土矿等 27 种，是湖北省八大产煤县之一。346 国道及多条省道过境。",
+  "customs": "南漳县是唢呐艺术（沮水呜音、呜音喇叭）的申报地区之一，该技艺列入国家级非物质文化遗产名录。",
+  "sights": [
+    {
+      "name": "南漳山寨群",
+      "level": "全国重点文物保护单位",
+      "where": "南漳县",
+      "desc": "明、清古遗址，含青龙、春秋、卧牛山等山寨，第七批全国重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/南漳山寨群"
+    },
+    {
+      "name": "安乐堰墓群",
+      "level": "全国重点文物保护单位",
+      "where": "南漳县",
+      "desc": "东周古墓葬，第七批全国重点文物保护单位。",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "水镜庄",
+      "level": "湖北省文物保护单位",
+      "where": "南漳县城南",
+      "desc": "东汉末年名士司马徽（水镜先生）隐居处，为湖北省文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/南漳县"
+    }
+  ],
+  "people": [
+    {
+      "name": "司马徽",
+      "era": "东汉末",
+      "note": "字德操，号水镜先生，颍川人，东汉末寓居襄阳一带，隐居南漳水镜庄；以善于识人著称，曾向刘备推荐诸葛亮、庞统。",
+      "source": "https://zh.wikipedia.org/wiki/司马徽"
+    },
+    {
+      "name": "徐庶",
+      "era": "东汉末",
+      "note": "字元直，颍川人，东汉末寓居襄阳，与司马徽、诸葛亮交游，曾向刘备推荐诸葛亮。",
+      "source": "https://zh.wikipedia.org/wiki/徐庶"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "唢呐艺术（沮水呜音、呜音喇叭、远安呜音）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐，项目编号 Ⅱ-37，申报地区保康县、南漳县、远安县。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "南漳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南漳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "南漳山寨群 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南漳山寨群",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "司马徽 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/司马徽",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "徐庶 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/徐庶",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（湖北省）",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "全国重点文物保护单位名录（湖北省 1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "南漳县行政区划边界（DataV.GeoAtlas，见420600）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-12"
+}

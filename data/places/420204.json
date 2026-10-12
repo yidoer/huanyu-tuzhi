@@ -1,0 +1,105 @@
+{
+  "adcode": "420204",
+  "name": "下陆区",
+  "alias": "",
+  "level": "county",
+  "parent": "420200",
+  "center": [
+    114.975755,
+    30.177845
+  ],
+  "status": "草稿",
+  "summary": "下陆区，黄石市市辖区，总面积 75 平方公里。黄石市人民政府驻本区，是黄石市的新城区和主要机关所在地之一；境内有东方山等风景名胜。",
+  "stats": {
+    "面积": "75 平方千米",
+    "常住人口": "215,181 人（2020 年第七次全国人口普查）",
+    "行政区划": "4 个街道办事处（团城山、新下陆、老下陆、东方山）",
+    "所属": "湖北省黄石市",
+    "政府驻地": "黄石市人民政府驻下陆区"
+  },
+  "climate": {},
+  "admin": "下陆区下辖 4 个街道办事处：团城山街道、新下陆街道、老下陆街道、东方山街道，另设长乐山工业园管理委员会。",
+  "history": "1979 年 4 月 7 日，经湖北省革命委员会批准，将新老下陆地区连同附近几个矿区合并，组成下陆区，为县级行政单位。黄石市人民政府现驻本区。",
+  "timeline": [
+    {
+      "period": "1979 年 4 月 7 日",
+      "event": "新老下陆地区加附近几个矿区合并组成下陆区，为县级行政单位。",
+      "source": "https://zh.wikipedia.org/wiki/黄石市"
+    }
+  ],
+  "layout": "下陆区位于黄石市区西部，境内有东方山，为黄石市区西部的佛教名山；武九客运专线在区内设有黄石北站，是黄石市区的高速城际铁路客运站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "东方山",
+      "level": "自然景观",
+      "where": "下陆区",
+      "desc": "黄石市区西部的佛教名山，山中有弘化禅寺，为市内主要旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/黄石市"
+    },
+    {
+      "name": "汪家巷遗址",
+      "level": "湖北省文物保护单位（第一批，1956）",
+      "where": "下陆区",
+      "desc": "新石器时代古文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/下陆区各级文物保护单位列表"
+    },
+    {
+      "name": "老鹳庙遗址",
+      "level": "湖北省文物保护单位（第一批，1956）",
+      "where": "下陆区",
+      "desc": "新石器时代古文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/下陆区各级文物保护单位列表"
+    },
+    {
+      "name": "艾家宇遗址",
+      "level": "湖北省文物保护单位（第一批，1956）",
+      "where": "下陆区",
+      "desc": "西周古文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/下陆区各级文物保护单位列表"
+    },
+    {
+      "name": "陆氏宗祠",
+      "level": "湖北省文物保护单位（第五批，2008）",
+      "where": "下陆区",
+      "desc": "宋、清古建筑，省保编号 5-139。",
+      "source": "https://zh.wikipedia.org/wiki/下陆区各级文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "下陆区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/下陆区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "下陆区各级文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/下陆区各级文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "黄石市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黄石市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "行政区划边界（DataV.GeoAtlas，见 黄石市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-12"
+}

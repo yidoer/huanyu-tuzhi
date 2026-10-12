@@ -1,0 +1,192 @@
+{
+  "adcode": "422802",
+  "name": "利川市",
+  "alias": "水杉之乡、莼菜之乡、坝漆之乡、黄连之乡",
+  "level": "county",
+  "parent": "422800",
+  "center": [
+    108.943491,
+    30.294247
+  ],
+  "status": "草稿",
+  "summary": "利川市，湖北省县级市，由恩施土家族苗族自治州代管，位于湖北省西南部。著名民歌《龙船调》诞生在利川市，恩施州因此又被称为「龙船调的故乡」。利川市被誉为水杉之乡、莼菜之乡、薇菜之乡、坝漆之乡和黄连之乡，忠路花台米和谋道支罗米古为皇家贡米。境内有世界最大单体溶洞腾龙洞、全国重点文物保护单位大水井古建筑群与鱼木寨，以及有「天下第一杉」之称的水杉王。",
+  "stats": {
+    "所属": "湖北省恩施土家族苗族自治州（代管）",
+    "别称": "水杉之乡、莼菜之乡、坝漆之乡、黄连之乡",
+    "特产": "水杉、莼菜、坝漆、黄连；忠路花台米与谋道支罗米古为皇家贡米"
+  },
+  "climate": {},
+  "admin": "利川市由恩施土家族苗族自治州代管，为恩施州下辖的 2 个县级市之一。",
+  "history": "恩施州一带从元代至雍正十三年实行土司制度，雍正十三年（1735 年）鄂西实行「改土归流」，改土司制度为流官制，设立施南府，辖六县。利川境内的大水井古建筑群为清代李氏宗祠与李氏庄园，鱼木寨为明—清时期三面绝壁、地势险要的土司皇城，二者均为全国重点文物保护单位。",
+  "timeline": [],
+  "layout": "利川市位于湖北省西南部，恩施土家族苗族自治州西部，西部与重庆市相邻。境内多山地，岩溶地貌发育；谋道镇有树龄达 600 余年的水杉王，有「天下第一杉」之称，树高 35 米，胸径 2.4 米。忠路花台米和谋道支罗米古为皇家贡米。",
+  "customs": "利川是《龙船调》的诞生地，恩施州因此被称为「龙船调的故乡」。境内鱼木寨堪称土家文化遗留的中心，景区内城堡寨墙、雄关栈道、古墓石雕都保存完好。利川灯歌与肉连响均为利川市申报的国家级非物质文化遗产。",
+  "sights": [
+    {
+      "name": "腾龙洞",
+      "level": "国家 5A 级旅游景区",
+      "where": "利川市",
+      "desc": "世界最大单体溶洞，长 52.5 千米，由水洞、旱洞、鲶鱼洞、凉风洞、独家寨以及三个龙门、化仙坑等景区组成。",
+      "source": "https://zh.wikipedia.org/wiki/恩施土家族苗族自治州"
+    },
+    {
+      "name": "大水井古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "利川市柏杨坝镇",
+      "desc": "由李氏宗祠和李氏庄园两部分组成，属清朝建筑，其规模在湖北古建民居中首屈一指。（清，第五批（2001））",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "鱼木寨",
+      "level": "全国重点文物保护单位",
+      "where": "利川市谋道镇",
+      "desc": "三面绝壁、地势险要的土司皇城，堪称土家文化遗留的中心；景区内城堡寨墙、雄关栈道、古墓石雕都保存完好。（明—清，第六批（2006））",
+      "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
+    },
+    {
+      "name": "水杉王",
+      "level": "自然景观",
+      "where": "利川市谋道镇",
+      "desc": "有「天下第一杉」之称，树龄达 600 余年，树高 35 米，胸径 2.4 米；利川被誉为水杉之乡。",
+      "source": "https://zh.wikipedia.org/wiki/恩施土家族苗族自治州"
+    },
+    {
+      "name": "石龙寺",
+      "level": "湖北省文物保护单位",
+      "where": "利川市",
+      "desc": "第四批湖北省文物保护单位（4-61）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "如膏书院",
+      "level": "湖北省文物保护单位",
+      "where": "利川市",
+      "desc": "第四批湖北省文物保护单位（4-62）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "三元堂",
+      "level": "湖北省文物保护单位",
+      "where": "利川市",
+      "desc": "第四批湖北省文物保护单位（4-63）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "花犁岭天主教堂",
+      "level": "湖北省文物保护单位",
+      "where": "利川市",
+      "desc": "第四批湖北省文物保护单位（4-90）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "建南崖墓群",
+      "level": "湖北省文物保护单位",
+      "where": "利川市",
+      "desc": "第五批湖北省文物保护单位（5-131）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "利川三塔",
+      "level": "湖北省文物保护单位",
+      "where": "利川市",
+      "desc": "第五批湖北省文物保护单位（5-246）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "龙水文庙",
+      "level": "湖北省文物保护单位",
+      "where": "利川市",
+      "desc": "第五批湖北省文物保护单位（5-247）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    },
+    {
+      "name": "范家老屋",
+      "level": "湖北省文物保护单位",
+      "where": "利川市",
+      "desc": "第五批湖北省文物保护单位（5-250）。",
+      "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "肉连响",
+      "level": "国家级（第二批，2008）",
+      "note": "传统舞蹈，项目编号 Ⅲ-52，申报地区利川市。"
+    },
+    {
+      "name": "利川灯歌",
+      "level": "国家级（第三批，2011）",
+      "note": "传统音乐，项目编号 Ⅱ-142，申报地区利川市。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "利川莼菜",
+      "note": "利川被誉为莼菜之乡，莼菜为当地特色山野菜。"
+    },
+    {
+      "name": "利川黄连",
+      "note": "利川被誉为黄连之乡，为当地名贵药材。"
+    },
+    {
+      "name": "忠路雾洞茶",
+      "note": "古为皇家贡茶，为恩施州富硒茶之一。"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tenglong_Cave.jpg",
+      "caption": "腾龙洞洞口（利川市）",
+      "credit": "Whisper of the heart",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tenglong Cave.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "恩施土家族苗族自治州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/恩施土家族苗族自治州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "利川市行政区划边界（DataV.GeoAtlas，见 422800）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/422800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-12",
+      "tier": "S0"
+    },
+    {
+      "title": "湖北省全国重点文物保护单位名录（1—8 批）",
+      "url": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（湖北省）",
+      "url": "https://wlt.hubei.gov.cn/bsfw/bmcxfw/fwzwhyc/dbxxm/dbxxmgjj/201911/t20191121_1363879.shtml",
+      "publisher": "湖北省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "湖北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "湖北省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖北省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}

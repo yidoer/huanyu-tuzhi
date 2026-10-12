@@ -1,0 +1,97 @@
+{
+  "adcode": "341122",
+  "name": "来安县",
+  "alias": "",
+  "level": "county",
+  "parent": "341100",
+  "center": [
+    118.433293,
+    32.450231
+  ],
+  "status": "草稿",
+  "summary": "来安县，滁州市辖县，位于安徽省东部。清代为滁州直隶州所辖三地（州城、来安县、全椒县）之一；境内有来安河，为滁河支流。1978 年前后，来安县与肥西县一同试验包产到户，是安徽农村改革的先行地之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "清代滁州直隶州辖州城、来安县、全椒县。民国初年废府州厅改县，来安县属安徽省；1932 年至 1936 年与滁县、凤阳等同隶第四区，1936 年改隶第五区，专署初驻滁县，民国 27 年（1938 年）2 月改驻含山县，辖滁县、天长、来安、全椒、和县、含山等 6 县。抗日战争期间，该区域先后为汪精卫政权、中共苏皖边区政府控制。中华人民共和国成立后，来安县属滁县专区，后随滁县地区撤地设市，为地级滁州市所辖。",
+  "timeline": [
+    {
+      "period": "清",
+      "event": "为滁州直隶州所辖三地之一（州城、来安县、全椒县），属安徽省。",
+      "source": "https://zh.wikipedia.org/wiki/滁州市"
+    },
+    {
+      "period": "民国 21—25 年（1932—1936 年）",
+      "event": "来安县与滁县、凤阳等同隶安徽省第四区。",
+      "source": "https://zh.wikipedia.org/wiki/滁州市"
+    },
+    {
+      "period": "1978 年前后",
+      "event": "安徽省肥西县、来安县开始试验包产到户，先于家庭联产承包责任制的全国推广。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "半塔保卫战旧址",
+      "level": "全国重点文物保护单位",
+      "where": "来安县",
+      "desc": "近现代重要史迹及代表性建筑；原为安徽省文物保护单位（1-19），后升为全国重点文物保护单位。",
+      "source": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "era": "",
+      "category": "近现代重要史迹及代表性建筑"
+    },
+    {
+      "name": "尊胜禅院旧址",
+      "level": "安徽省文物保护单位（第五批，2004）",
+      "where": "来安县",
+      "desc": "古代佛教寺院遗址。省保编号 5-85。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "滁州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/滁州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省全国重点文物保护单位名单",
+      "url": "https://ct.ah.gov.cn/gzhd/wdzsk/8450772.html",
+      "publisher": "安徽省文化和旅游厅",
+      "accessed": "2026-10-12",
+      "tier": "S1"
+    },
+    {
+      "title": "安徽省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "安徽省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安徽省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-12",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-12"
+}
