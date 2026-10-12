@@ -53,7 +53,7 @@
     }
   ],
   "layout": "睢县地处豫东平原、黄河下游冲积扇，地势平坦，西北略高、东南略低，高差 9 米。有惠济河、通惠渠等河道。城内有北湖及五个卫星湖，湿地面积 2112 公顷，被称为「中原水城」。",
-  "customs": "",
+  "customs": "睢县方言属中原官话。县城北湖及五个卫星湖环绕旧城，形成「中原水城」格局；城关回族镇回族聚居，存有东关清真寺。地方戏曲、庙会等民俗活动依托旧城与湖区展开，地方名酒有睢酒。",
   "sights": [
     {
       "name": "圣寿寺塔",
@@ -195,8 +195,19 @@
       "source": "https://zh.wikipedia.org/wiki/睢县"
     }
   ],
-  "heritage": [],
-  "foods": [],
+  "heritage": [
+    {
+      "name": "麒麟舞（睢县麒麟舞）",
+      "level": "国家级（第三批，2011）",
+      "note": "传统舞蹈类扩展项目，申报地区为河南省睢县，保护单位睢县人民文化馆（中国非物质文化遗产网，项目编号 Ⅲ-043）。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "睢酒",
+      "note": "睢县地方名酒。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -230,6 +241,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "商丘市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/商丘市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录 — 中国非物质文化遗产网",
+      "url": "https://www.ihchina.cn/Article/Index/getProject.html?province=410000&p=3",
+      "publisher": "中国非物质文化遗产网",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     }
   ],
   "updated": "2026-10-11"

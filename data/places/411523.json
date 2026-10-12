@@ -98,7 +98,23 @@
       "source": "https://zh.wikipedia.org/wiki/李德生"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "新县刺绣",
+      "level": "省级",
+      "note": "传统美术类，河南省省级非物质文化遗产代表性项目。"
+    },
+    {
+      "name": "三壁吹打乐",
+      "level": "省级",
+      "note": "传统音乐类，河南省省级非物质文化遗产代表性项目。"
+    },
+    {
+      "name": "地灯戏",
+      "level": "省级",
+      "note": "传统戏剧类，河南省省级非物质文化遗产代表性项目。"
+    }
+  ],
   "foods": [
     {
       "name": "淮南猪",
@@ -157,6 +173,13 @@
       "title": "鄂豫皖革命根据地旧址 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/鄂豫皖革命根据地旧址",
       "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "信阳市2021年省级以上非物质文化遗产名录（信阳学院地方民俗文化研究中心）",
+      "url": "https://mszx.xyu.edu.cn/info/1060/1039.htm",
+      "publisher": "信阳学院",
       "accessed": "2026-10-11",
       "tier": "S2"
     }

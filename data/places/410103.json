@@ -1,7 +1,7 @@
 {
   "adcode": "410103",
   "name": "二七区",
-  "alias": "",
+  "alias": "旧称郑州市第二区",
   "level": "county",
   "parent": "410100",
   "center": [
@@ -83,7 +83,13 @@
     }
   ],
   "people": [],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "香包",
+      "level": "省级",
+      "note": "传统美术类，2009 年列入第二批河南省省级非物质文化遗产名录（编号Ⅱ-21），申报地区郑州市二七区。"
+    }
+  ],
   "foods": [
     {
       "name": "郑州烩面",
@@ -138,6 +144,13 @@
       "title": "烩面 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/烩面",
       "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省第二批省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140829_1524784.html",
+      "publisher": "映象网（河南广播电视台）",
       "accessed": "2026-10-11",
       "tier": "S2"
     }

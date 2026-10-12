@@ -109,8 +109,26 @@
       "source": "https://zh.wikipedia.org/wiki/郑州市境内的河南省文物保护单位列表"
     }
   ],
-  "people": [],
-  "heritage": [],
+  "people": [
+    {
+      "name": "纪信",
+      "era": "楚汉",
+      "note": "汉王刘邦部将，前 204 年荥阳被围时冒充刘邦诈降，使刘邦脱险，被项羽火刑处死；明代追封荥阳侯，今惠济区古荥镇建有纪公庙。",
+      "source": "https://zh.wikipedia.org/wiki/纪信"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "黄河澄泥砚",
+      "level": "省级",
+      "note": "传统美术类，2007 年列入第一批河南省省级非物质文化遗产名录（编号Ⅱ-2），申报地区含郑州市惠济区。"
+    },
+    {
+      "name": "中原古荥汉族丧葬习俗",
+      "level": "省级",
+      "note": "民俗类，2009 年列入第二批河南省省级非物质文化遗产名录（编号Ⅹ-5），申报地区郑州市惠济区。"
+    }
+  ],
   "foods": [
     {
       "name": "郑州烩面",
@@ -172,6 +190,27 @@
     {
       "title": "郑州市境内的河南省文物保护单位列表 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/郑州市境内的河南省文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省第一批省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140829_1524783.html",
+      "publisher": "映象网（河南广播电视台）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省第二批省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140829_1524784.html",
+      "publisher": "映象网（河南广播电视台）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "纪信 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/纪信",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

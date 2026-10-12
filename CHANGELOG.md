@@ -19,13 +19,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Henan city and county entries enriched from tiered sources.** The
   city/county layer was filled in from official and secondary sources, every
   substantive item carrying its own source URL. Coverage across the 174
-  Henan city/county entries now stands at: sights 100%, history 99%, timeline
-  98%, layout 97%, climate 91%, images 89%, customs 85%, people 84%, foods
-  77%, heritage 72%, alias 52%. Gaps are deliberate — a field with no
+  Henan city/county entries now stands at: sights 100%, layout 99%, history
+  99%, climate 98%, timeline 98%, customs 95%, people 90%, images 90%, foods
+  87%, heritage 85%, alias 62%. Gaps are deliberate — a field with no
   verifiable source is left empty rather than guessed.
 
 ### Fixed
 
+- **平舆县 cited an image file that was never downloaded.** `411723.json`
+  declared `assets/img/411723-1.jpg` while the file did not exist, so
+  `validate.py` failed on it. The entry had already been rewritten to the
+  in-site path, which made `fetch_images.py` skip it as "already local"; the
+  file has now been fetched from the `origin` the entry recorded.
 - **安阳县 double-counted two grottoes that are 龙安区's.** Both the 安阳县
   and 龙安区 entries listed 灵泉寺石窟 and 小南海石窟. 善应镇 and 马家乡 were
   transferred 整建制 from 安阳县 to 龙安区 in November 2017 (豫民行批〔2017〕

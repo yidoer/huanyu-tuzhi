@@ -52,7 +52,14 @@
       "source": "https://zh.wikipedia.org/wiki/史官遗址"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "一行",
+      "era": "唐代",
+      "note": "唐代高僧、天文学家（本名张遂），魏州昌乐（今河南省濮阳市南乐县）人。",
+      "source": "https://zh.wikipedia.org/wiki/一行"
+    }
+  ],
   "heritage": [
     {
       "name": "南乐目连戏",
@@ -88,6 +95,13 @@
     {
       "title": "史官遗址 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/史官遗址",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "一行（僧一行） — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/一行",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

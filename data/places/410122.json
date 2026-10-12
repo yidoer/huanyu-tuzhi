@@ -1,7 +1,7 @@
 {
   "adcode": "410122",
   "name": "中牟县",
-  "alias": "",
+  "alias": "古称圃田、牟州",
   "level": "county",
   "parent": "410100",
   "center": [
@@ -94,7 +94,18 @@
       "source": "https://zh.wikipedia.org/wiki/任峻"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "潘安的传说",
+      "level": "省级",
+      "note": "民间文学类，2009 年列入第二批河南省省级非物质文化遗产名录（编号Ⅰ-21），申报地区中牟县。"
+    },
+    {
+      "name": "列子传说",
+      "level": "省级",
+      "note": "民间文学类，2011 年列入第三批河南省省级非物质文化遗产名录（编号Ⅰ—37），申报地区含郑州市管城区、中牟县等。"
+    }
+  ],
   "foods": [
     {
       "name": "中牟大蒜",
@@ -156,6 +167,20 @@
       "title": "任峻 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/任峻",
       "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省第二批省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140829_1524784.html",
+      "publisher": "映象网（河南广播电视台）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "第三批河南省省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140828_1518523.html",
+      "publisher": "映象网（河南广播电视台）",
       "accessed": "2026-10-11",
       "tier": "S2"
     }

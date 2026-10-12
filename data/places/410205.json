@@ -92,7 +92,16 @@
     }
   ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "开封灌汤包",
+      "note": "开封名吃，皮薄馅大、汤汁丰富，有「提起像灯笼，放下像菊花」之说。"
+    },
+    {
+      "name": "桶子鸡",
+      "note": "开封传统名菜，形似圆桶，皮脆肉嫩，马豫兴老字号为代表。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -147,6 +156,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "灌汤包 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/灌汤包",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "桶子鸡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/桶子鸡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

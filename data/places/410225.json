@@ -1,7 +1,7 @@
 {
   "adcode": "410225",
   "name": "兰考县",
-  "alias": "",
+  "alias": "旧称兰封县、考城县",
   "level": "county",
   "parent": "410200",
   "center": [
@@ -98,8 +98,24 @@
       "source": "https://zh.wikipedia.org/wiki/焦裕禄"
     }
   ],
-  "heritage": [],
-  "foods": [],
+  "heritage": [
+    {
+      "name": "麒麟舞",
+      "level": "国家级",
+      "note": "传统舞蹈类，2008 年列入第二批国家级非物质文化遗产名录（序号 640、编号Ⅲ-43），申报地区河南省兰考县。"
+    },
+    {
+      "name": "许氏屋兽与砖雕",
+      "level": "省级",
+      "note": "传统美术类，2011 年列入第三批河南省省级非物质文化遗产名录（编号Ⅱ—40），申报地区兰考县。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "秋油腐乳",
+      "note": "兰考传统腐乳，秋油腐乳制作技艺列入第二批河南省省级非物质文化遗产名录。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -132,6 +148,27 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "国务院关于公布第二批国家级非物质文化遗产名录和第一批国家级非物质文化遗产扩展项目名录的通知",
+      "url": "http://www.gov.cn/zwgk/2008-06/14/content_1016331.htm",
+      "publisher": "中国政府网",
+      "accessed": "2026-10-11",
+      "tier": "S1"
+    },
+    {
+      "title": "河南省第二批省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140829_1524784.html",
+      "publisher": "映象网（河南广播电视台）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "第三批河南省省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140828_1518523.html",
+      "publisher": "映象网（河南广播电视台）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

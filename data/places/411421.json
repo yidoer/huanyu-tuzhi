@@ -1,7 +1,7 @@
 {
   "adcode": "411421",
   "name": "民权县",
-  "alias": "",
+  "alias": "戴邑、外黄",
   "level": "county",
   "parent": "411400",
   "center": [
@@ -49,7 +49,7 @@
     }
   ],
   "layout": "民权县位于河南省商丘市西北部，地处黄河冲积扇南翼，地势西北向东南倾斜，海拔约 70 米至 60 米。以黄河故道为界，北为高滩地，南多沙碱地。属淮河水系，主要河流有黄河故道、小堤河、通惠河等。",
-  "customs": "",
+  "customs": "民权县方言属中原官话郑开片。境内有伯党、胡集两个回族乡，清真寺等建筑较多。民权自 20 世纪 50 年代引种葡萄，1958 年建葡萄酒厂，形成葡萄种植与葡萄酒产业；王公庄村民以画虎闻名，有「中国画虎第一村」之称。",
   "sights": [
     {
       "name": "庄周墓（含庄周故里）",
@@ -142,6 +142,20 @@
       "title": "河南省文物保护单位 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
       "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "商丘市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/商丘市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "Minquan County — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Minquan_County",
+      "publisher": "Wikipedia (English)",
       "accessed": "2026-10-11",
       "tier": "S2"
     }

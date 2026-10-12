@@ -49,8 +49,8 @@
       "source": "https://zh.wikipedia.org/wiki/夏邑县"
     }
   ],
-  "layout": "",
-  "customs": "",
+  "layout": "夏邑县地处豫东黄淮平原，地势平坦；陇海铁路设夏邑县站，343 国道过境。",
+  "customs": "夏邑县古称栗城，相传为孔子祖籍地，有孔子还乡祠，民间崇文重教。地方饮食以面食为主，会亭镇小吃种类繁多，远近闻名。",
   "sights": [
     {
       "name": "孔子还乡祠",
@@ -83,7 +83,12 @@
     }
   ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "会亭小吃",
+      "note": "夏邑县会亭镇小吃种类繁多，为当地著名饮食。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -113,6 +118,13 @@
     {
       "title": "河南省文物保护单位 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/河南省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "商丘市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/商丘市",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

@@ -69,7 +69,14 @@
       "source": "https://zh.wikipedia.org/wiki/河南省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "何景明",
+      "era": "明代",
+      "note": "明代文学家，「前七子」之一，河南汝宁府信阳州（今信阳市区）人。",
+      "source": "https://zh.wikipedia.org/wiki/何景明"
+    }
+  ],
   "heritage": [
     {
       "name": "绿茶制作技艺（信阳毛尖茶制作技艺）",
@@ -127,6 +134,13 @@
     {
       "title": "河南省境内的全国重点文物保护单位列表 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/河南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "何景明 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/何景明",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-11",
       "tier": "S2"

@@ -100,7 +100,18 @@
       "source": "https://zh.wikipedia.org/wiki/李诫_(北宋)"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "猴加官",
+      "level": "省级",
+      "note": "传统美术类，2009 年列入第二批河南省省级非物质文化遗产名录（编号Ⅱ-20），申报地区郑州市管城区。"
+    },
+    {
+      "name": "太乙拳",
+      "level": "省级",
+      "note": "传统体育、游艺与竞技类，2011 年列入第三批河南省省级非物质文化遗产名录（编号Ⅶ—27），申报地区郑州市管城区。"
+    }
+  ],
   "foods": [
     {
       "name": "清真牛羊肉",
@@ -163,6 +174,20 @@
       "title": "郑州市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/郑州市",
       "publisher": "维基百科（中文）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "河南省第二批省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140829_1524784.html",
+      "publisher": "映象网（河南广播电视台）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "第三批河南省省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140828_1518523.html",
+      "publisher": "映象网（河南广播电视台）",
       "accessed": "2026-10-11",
       "tier": "S2"
     }

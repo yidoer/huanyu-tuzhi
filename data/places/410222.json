@@ -1,7 +1,7 @@
 {
   "adcode": "410222",
   "name": "通许县",
-  "alias": "",
+  "alias": "古称咸平县",
   "level": "county",
   "parent": "410200",
   "center": [
@@ -74,7 +74,18 @@
       "source": "https://zh.wikipedia.org/wiki/王拱辰"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "罗卷戏",
+      "level": "省级",
+      "note": "传统戏剧类，2007 年列入第一批河南省省级非物质文化遗产名录（编号Ⅴ-5），申报地区含通许县等。"
+    },
+    {
+      "name": "李氏眼药",
+      "level": "省级",
+      "note": "传统医药类，2011 年列入第三批河南省省级非物质文化遗产名录（编号Ⅸ—14），申报地区通许县。"
+    }
+  ],
   "foods": [],
   "districts": [],
   "images": [],
@@ -106,6 +117,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "河南省第一批省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140829_1524783.html",
+      "publisher": "映象网（河南广播电视台）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
+    },
+    {
+      "title": "第三批河南省省级非物质文化遗产名录",
+      "url": "http://www.hnr.cn/news/xwzt/fy/ml/201408/t20140828_1518523.html",
+      "publisher": "映象网（河南广播电视台）",
+      "accessed": "2026-10-11",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-11"

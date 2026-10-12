@@ -102,7 +102,13 @@
       "source": "https://zh.wikipedia.org/wiki/韩亿"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "杞人忧天传说",
+      "level": "国家级",
+      "note": "民间文学类，2014 年列入第四批国家级非物质文化遗产代表性项目名录（序号 1230、编号Ⅰ-136），申报地区河南省杞县。"
+    }
+  ],
   "foods": [
     {
       "name": "杞县大蒜",
@@ -191,6 +197,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "杞人忧天传说 — 中国非物质文化遗产网",
+      "url": "https://www.ihchina.cn/art/detail/id/12387.html",
+      "publisher": "中国非物质文化遗产网",
+      "accessed": "2026-10-11",
+      "tier": "S1"
     }
   ],
   "updated": "2026-10-11"
