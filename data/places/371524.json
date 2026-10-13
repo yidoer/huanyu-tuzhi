@@ -1,7 +1,7 @@
 {
   "adcode": "371524",
   "name": "东阿县",
-  "alias": "",
+  "alias": "春秋时名柯，战国改称阿，秦始称东阿",
   "level": "county",
   "parent": "371500",
   "center": [
@@ -152,7 +152,12 @@
       "source": "https://www.ihchina.cn/project.html"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "东阿阿胶",
+      "note": "中医药文化的代表，以独特的医药保健价值及浓厚的文化底蕴闻名，汉唐至明清一直为贡品；李时珍《本草纲目》载「阿胶，本经上品，弘景曰出东阿故名阿胶」。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

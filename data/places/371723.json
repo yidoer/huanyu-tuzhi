@@ -1,7 +1,7 @@
 {
   "adcode": "371723",
   "name": "成武县",
-  "alias": "",
+  "alias": "周武王封异母弟于此，为郜国；秦始皇时设置成武为县",
   "level": "county",
   "parent": "371700",
   "center": [
@@ -194,13 +194,19 @@
       "name": "伯乐",
       "era": "春秋",
       "note": "原名孙阳，春秋时期郜国人，在秦国得到秦穆公重用，因相马技术出众被以伯乐称呼；晚年回乡后将相马之术汇编进《伯乐相马经》，去世后葬于今成武县伯乐集镇伯乐村。",
-      "source": "https://zh.wikipedia.org/wiki/伯乐"
+      "source": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E6%A8%82"
     },
     {
       "name": "周自齐",
       "era": "清—民国",
       "note": "山东单县人（今属成武县），清华学堂创办者之一，民国时期曾任山东省都督、国务总理、代总统等重要职务。",
       "source": "https://zh.wikipedia.org/wiki/周自齐"
+    },
+    {
+      "name": "孙期",
+      "era": "东汉",
+      "note": "字仲彧，济阴郡成武县（今山东省成武县）人，东汉经学传述人；成武县条目载其为汉朝名贤。",
+      "source": "https://zh.wikipedia.org/wiki/孙期"
     }
   ],
   "heritage": [

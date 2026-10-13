@@ -1,7 +1,7 @@
 {
   "adcode": "371422",
   "name": "宁津县",
-  "alias": "",
+  "alias": "古称胡苏、临津；金天会六年改名宁津，取「安宁」之意",
   "level": "county",
   "parent": "371400",
   "center": [
@@ -81,7 +81,20 @@
       "source": "https://www.ihchina.cn/project.html"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "大柳面",
+      "note": "宁津县传统面食，德城区条目《饮食》一节所列。"
+    },
+    {
+      "name": "长官包子",
+      "note": "宁津县长官镇的回民特色小吃，德城区条目《饮食》一节所列。"
+    },
+    {
+      "name": "保店驴肉",
+      "note": "宁津县保店镇名产，清嘉庆年间即被列为贡品，德城区条目《饮食》一节所列。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

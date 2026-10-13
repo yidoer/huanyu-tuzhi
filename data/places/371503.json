@@ -1,7 +1,7 @@
 {
   "adcode": "371503",
   "name": "茌平区",
-  "alias": "",
+  "alias": "因区境在茌山之平陆，故名茌平；秦置茌平县",
   "level": "county",
   "parent": "371500",
   "center": [
@@ -107,9 +107,63 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "马周",
+      "era": "唐",
+      "note": "字宾王，博州茌平人（今属山东），唐朝初年大臣，进士。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%91%A8"
+    },
+    {
+      "name": "贾铉",
+      "era": "金",
+      "note": "字鼎臣。博州博平县（今山东省聊城市东北茌平县西）人，金朝历史学家、大臣，金章宗时参知政事。 贾铉性纯厚，好学。金世宗大定十三年（1173年）进士，调为滕州（今山东省滕州市）军事判官，入补尚书省令史。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%B3%88%E9%89%89"
+    },
+    {
+      "name": "耿端义",
+      "era": "金",
+      "note": "字忠嗣。博州博平县（今山东省聊城市东北茌平县西）人，金朝大臣，完颜永济、金宣宗时参知政事。 金世宗大定二十八年（1188年）耿端义中进士，调为滑州（今河南省滑县）军事判官，入补尚书省令史。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%80%BF%E7%AB%AF%E7%BE%A9"
+    },
+    {
+      "name": "马载",
+      "era": "唐",
+      "note": "字元休，唐朝大臣，博州茌平（今山东省茌平县）人，马周的儿子。 唐高宗咸亨年间为司列少常伯（吏部侍郎），与裴行俭分掌选事，最为称职，吏部时称裴、马。马载称赞苏颋：“古称一日千里，苏生是已。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E8%BC%89"
+    },
+    {
+      "name": "吴峦",
+      "era": "唐",
+      "note": "五代将领。字宝川，卢县（今山东省茌平县西南）人。 唐末帝李从珂时担任大同节度判官。石敬瑭割让幽云十六州时，他在云州关城拒命，契丹军攻城七月不下。不久被石敬瑭召回，担任复州防御使。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%B3%E5%B7%92"
+    },
+    {
+      "name": "张维翰",
+      "era": "明",
+      "note": "字邦桢，号忠庵，山东东昌府茌平县人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E7%B6%AD%E7%BF%B0%20%28%E9%9A%86%E6%85%B6%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "孟秋",
+      "era": "明",
+      "note": "字子成，号我疆，山东茌平人，民籍，明朝政治人物、心学家。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E7%A7%8B%20%28%E9%9A%86%E6%85%B6%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "乌从善",
+      "era": "明",
+      "note": "字汝登，号龙江，山东东昌府博平（今茌平）人，明朝政治人物，同进士出身。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%BE%9E%E5%96%84"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "茌平圆铃大枣",
+      "note": "地理标志产品（2006年认定）。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -137,6 +191,20 @@
     {
       "title": "聊城市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/聊城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国地理标志产品保护列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国地理标志产品保护列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

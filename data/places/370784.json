@@ -1,7 +1,7 @@
 {
   "adcode": "370784",
   "name": "安丘市",
-  "alias": "旧称安丘县",
+  "alias": "旧称安丘县；汉景帝中元二年以侯国名为县名正式置县",
   "level": "county",
   "parent": "370700",
   "center": [
@@ -163,7 +163,56 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "刘正宗",
+      "era": "明",
+      "note": "字可宗，号宪石，赐号中轩，山东青州府安丘县人，军籍，明末清初政治人物。明崇祯元年进士，官至翰林院编修。明亡仕清，在翰林院多年，官至礼部尚书、文华殿大学士。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E6%AD%A3%E5%AE%97"
+    },
+    {
+      "name": "刘大同",
+      "era": "清",
+      "note": "原名刘建封，字桐阶，又字石荪，号芝叟道人、芝里老人、天池钓叟等，男，山东安丘（原属诸城县）人。近代中国民主革命家。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%88%98%E5%A4%A7%E5%90%8C"
+    },
+    {
+      "name": "曹申吉",
+      "era": "清",
+      "note": "字锡余，别号澹余，山东安丘县城东关人，清初大臣。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9B%B9%E7%94%B3%E5%90%89"
+    },
+    {
+      "name": "黄祯",
+      "era": "明",
+      "note": "字德兆，号北海野人，山东青州府安丘县宿家里人。明朝政治人物、诗人。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BB%83%E7%A6%8E%20%28%E5%98%89%E9%9D%96%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "孟昶",
+      "era": "晋",
+      "note": "字彦远，平昌安丘人。东晋末年人物。曾与刘裕一同起兵讨伐桓玄，后在东晋官至尚书左仆射。卢循之乱时因奉帝北渡长江的建议不被刘裕采纳而自杀。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E6%98%B6%20%28%E4%B8%9C%E6%99%8B%29"
+    },
+    {
+      "name": "伏曼容",
+      "era": "宋",
+      "note": "字公仪。平昌安丘（今山东省安丘县西南）人。南朝文学家。 伏曼容早年丧父，与母、兄客居南海（今广州市）。年轻时刻苦攻读，精通《老子》、《周易》，聚徒教授为业。",
+      "source": "https://zh.wikipedia.org/wiki/%E4%BC%8F%E6%9B%BC%E5%AE%B9"
+    },
+    {
+      "name": "徐苗",
+      "era": "晋",
+      "note": "西晋学者。字叔胄。高密郡淳于县（今山东省安丘县东北）人。 徐苗年轻时家贫好学。白天耕作，夜则吟诵。弱冠时向博士济南宋钧学习，遂为一代儒宗。作《五经同异评》，又依道家著《玄微论》，儒、道兼综。前后所造数万言，皆有义味。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BE%90%E8%8B%97"
+    },
+    {
+      "name": "陈规",
+      "era": "宋",
+      "note": "字元则，密州安丘（今属山东）人。南宋兵家文臣，兼有文韬武略。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%99%B3%E8%A6%8F"
+    }
+  ],
   "heritage": [
     {
       "name": "孙膑拳",
@@ -182,6 +231,14 @@
     {
       "name": "景芝绿豆糕",
       "note": "安丘景芝所产绿豆糕，为潍坊一带传统小吃。"
+    },
+    {
+      "name": "安丘大姜",
+      "note": "地理标志产品（2006年认定）。"
+    },
+    {
+      "name": "柘山花生",
+      "note": "地理标志产品。"
     }
   ],
   "districts": [],
@@ -221,6 +278,27 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国地理标志产品保护列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国地理标志产品保护列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国农产品地理标志登记列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国农产品地理标志登记列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

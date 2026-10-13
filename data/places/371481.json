@@ -178,6 +178,10 @@
     {
       "name": "黄面鸡",
       "note": "乐陵本地特色鸡肉菜品，春节时常吃，也有用同样工艺制作的黄面羊肉等。"
+    },
+    {
+      "name": "马蹄烧饼",
+      "note": "马蹄烧饼是流行于中国北方，尤其是山东省乐陵市、滨州市以及北京市等地区的一种小吃。"
     }
   ],
   "districts": [],
@@ -209,6 +213,13 @@
     {
       "title": "德州市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/德州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:山东小吃、Category:鲁菜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东小吃",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

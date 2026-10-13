@@ -1,7 +1,7 @@
 {
   "adcode": "370685",
   "name": "招远市",
-  "alias": "中国金都",
+  "alias": "中国金都；以出产黄金闻名",
   "level": "county",
   "parent": "370600",
   "center": [
@@ -78,7 +78,14 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "李澍",
+      "era": "清",
+      "note": "山东登州府招远县人，清朝政治人物。康熙5年第3名举人，康熙11年任掖县教谕，在掖先德行而后文艺，士风大振，修庙庭，道宪丁蕙勒碑记之。27年任灵璧知县，时灵璧邑被水荒，户口流窜。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%BE%8D"
+    }
+  ],
   "heritage": [
     {
       "name": "黄金溜槽堆石砌灶冶炼技艺",
@@ -136,6 +143,13 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

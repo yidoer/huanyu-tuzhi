@@ -1,7 +1,7 @@
 {
   "adcode": "370200",
   "name": "青岛市",
-  "alias": "",
+  "alias": "胶澳、琴岛、岛城",
   "level": "city",
   "parent": "370000",
   "center": [
@@ -148,6 +148,96 @@
       "era": "近现代",
       "note": "生物学家，1930 年代在青岛任教、从事海洋科研，为青岛科学文化名城的代表人物之一。",
       "source": "https://zh.wikipedia.org/wiki/童第周"
+    },
+    {
+      "name": "郑玄",
+      "era": "东汉",
+      "note": "经学家，东汉末年在不其山下创办青岛最早的学府康成书院，从学者上千。",
+      "source": "https://zh.wikipedia.org/wiki/郑玄"
+    },
+    {
+      "name": "曾呈奎",
+      "era": "近现代",
+      "note": "海洋生物学家，1930 年代起在青岛从事海洋科研，青岛海洋科学奠基人之一。",
+      "source": "https://zh.wikipedia.org/wiki/曾呈奎"
+    },
+    {
+      "name": "王淦昌",
+      "era": "近现代",
+      "note": "物理学家，1930 年代在青岛任教，为青岛科学文化名城的代表人物之一。",
+      "source": "https://zh.wikipedia.org/wiki/王淦昌"
+    },
+    {
+      "name": "邹承鲁",
+      "era": "近现代",
+      "note": "生物化学家，青岛籍院士（语料「著名人物」节所列）。",
+      "source": "https://zh.wikipedia.org/wiki/邹承鲁"
+    },
+    {
+      "name": "谢立信",
+      "era": "近现代",
+      "note": "眼科学家，中国工程院院士，青岛籍（语料「著名人物」节所列）。",
+      "source": "https://zh.wikipedia.org/wiki/谢立信"
+    },
+    {
+      "name": "张继科",
+      "era": "近现代",
+      "note": "乒乓球运动员，青岛人，奥运会冠军。",
+      "source": "https://zh.wikipedia.org/wiki/张继科"
+    },
+    {
+      "name": "陈梦",
+      "era": "近现代",
+      "note": "乒乓球运动员，青岛人，奥运会冠军。",
+      "source": "https://zh.wikipedia.org/wiki/陈梦"
+    },
+    {
+      "name": "郭川",
+      "era": "近现代",
+      "note": "航海家，青岛人，中国帆船环球航行第一人。",
+      "source": "https://zh.wikipedia.org/wiki/郭川_(航海家)"
+    },
+    {
+      "name": "吕思清",
+      "era": "近现代",
+      "note": "小提琴演奏家，青岛人。",
+      "source": "https://zh.wikipedia.org/wiki/吕思清"
+    },
+    {
+      "name": "唐国强",
+      "era": "近现代",
+      "note": "演员，青岛人。",
+      "source": "https://zh.wikipedia.org/wiki/唐国强"
+    },
+    {
+      "name": "倪萍",
+      "era": "近现代",
+      "note": "主持人、演员，青岛人。",
+      "source": "https://zh.wikipedia.org/wiki/倪萍"
+    },
+    {
+      "name": "黄渤",
+      "era": "近现代",
+      "note": "演员，青岛人。",
+      "source": "https://zh.wikipedia.org/wiki/黄渤"
+    },
+    {
+      "name": "黄晓明",
+      "era": "近现代",
+      "note": "演员，青岛人。",
+      "source": "https://zh.wikipedia.org/wiki/黄晓明"
+    },
+    {
+      "name": "范冰冰",
+      "era": "近现代",
+      "note": "演员，青岛人。",
+      "source": "https://zh.wikipedia.org/wiki/范冰冰"
+    },
+    {
+      "name": "宋茜",
+      "era": "近现代",
+      "note": "歌手、演员，青岛人。",
+      "source": "https://zh.wikipedia.org/wiki/宋茜"
     }
   ],
   "heritage": [
@@ -216,6 +306,54 @@
     {
       "name": "即墨老酒",
       "note": "即墨所产黄酒，有「黄酒北宗」之称。"
+    },
+    {
+      "name": "高粱饴",
+      "note": "高粱饴是中国山东省的一种特产糖果，通常以包装糖果的形式出售。"
+    },
+    {
+      "name": "烤肉串",
+      "note": "青岛十大特色小吃之一，多以鱿鱼等海产烤制。"
+    },
+    {
+      "name": "酱猪蹄",
+      "note": "青岛十大特色小吃之一。"
+    },
+    {
+      "name": "白菜肉包",
+      "note": "青岛十大特色小吃之一。"
+    },
+    {
+      "name": "鸡汤馄饨",
+      "note": "青岛十大特色小吃之一。"
+    },
+    {
+      "name": "流亭猪蹄",
+      "note": "青岛流亭一带传统名吃，酱制猪蹄。"
+    },
+    {
+      "name": "黄鱼炖豆腐",
+      "note": "青岛传统家常菜，以本地黄鱼与豆腐同炖。"
+    },
+    {
+      "name": "酸辣鱼丸",
+      "note": "青岛创新菜品，借鉴川菜技法、以本地原料制成。"
+    },
+    {
+      "name": "崂山可乐",
+      "note": "1953 年由科研人员在青岛开发的中国第一种碳酸饮料。"
+    },
+    {
+      "name": "崂山白花蛇草水",
+      "note": "以白花蛇舌草为成分的饮料，畅销东南亚多年。"
+    },
+    {
+      "name": "琅琊台酒",
+      "note": "青岛琅琊台所产浓香型白酒，酿造历史逾两千年。"
+    },
+    {
+      "name": "华东葡萄酒",
+      "note": "青岛所产葡萄酒，采用欧洲引进的酿酒葡萄品种酿制。"
     }
   ],
   "districts": [
@@ -307,6 +445,13 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东小吃、Category:鲁菜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东小吃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

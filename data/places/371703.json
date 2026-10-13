@@ -1,7 +1,7 @@
 {
   "adcode": "371703",
   "name": "定陶区",
-  "alias": "",
+  "alias": "春秋末期范蠡定居于陶，死后葬于陶，定陶之名由此而始",
   "level": "county",
   "parent": "371700",
   "center": [
@@ -166,7 +166,7 @@
       "source": "https://zh.wikipedia.org/wiki/范蠡"
     },
     {
-      "name": "曹叔振鐸",
+      "name": "曹叔振铎",
       "era": "西周",
       "note": "周武王六弟，受封于曹（仍称曹国），传位二十六代共 558 年。",
       "source": "https://zh.wikipedia.org/wiki/曹叔振鐸"
@@ -176,6 +176,18 @@
       "era": "西汉",
       "note": "汉王五年（前 202）十月在定陶氾水之阳的堌堆上登基称帝，该堌堆因而被称为官堌堆。",
       "source": "https://zh.wikipedia.org/wiki/刘邦"
+    },
+    {
+      "name": "孟海公",
+      "era": "唐",
+      "note": "隋末曹州济阴（今山东省菏泽市定陶区孟海村）人，隋末农民起义领袖之一。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E6%B5%B7%E5%85%AC"
+    },
+    {
+      "name": "鹿裕",
+      "era": "唐",
+      "note": "字法藏，兖州定陶县（今山东省菏泽市定陶区）人，北周、隋朝、唐朝官员。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E8%A3%95"
     }
   ],
   "heritage": [
@@ -236,6 +248,13 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

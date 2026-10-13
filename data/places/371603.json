@@ -1,7 +1,7 @@
 {
   "adcode": "371603",
   "name": "沾化区",
-  "alias": "",
+  "alias": "金明昌六年招安县更名，取《汉书·龚遂传》渤海太守龚遂治郡故事，定名「沾化」",
   "level": "county",
   "parent": "371600",
   "center": [
@@ -98,7 +98,38 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "苏兆登",
+      "era": "清",
+      "note": "字宴林，号朴园，山东沾化人，嘉庆四年一甲第二名进士（榜眼），官至福建按察使；沾化区条目《历代名人》一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/苏兆登"
+    },
+    {
+      "name": "苏敬衡",
+      "era": "清",
+      "note": "字心舆，号蕉林，山东沾化人，榜眼苏兆登之子，道光十六年一甲第三名进士（探花）；沾化区条目《历代名人》一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/苏敬衡"
+    },
+    {
+      "name": "张衍鲁",
+      "era": "清",
+      "note": "字步曾，山东沾化县大高镇河沟张村人，道光九年中式武进士；沾化区条目《历代名人》一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E8%A1%8D%E9%AD%AF"
+    },
+    {
+      "name": "张衍熙",
+      "era": "清",
+      "note": "字如皞，山东沾化县大高镇河沟张村人，道光二十年中式武进士；沾化区条目《历代名人》一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E8%A1%8D%E7%86%99"
+    },
+    {
+      "name": "丁汝夔",
+      "era": "明",
+      "note": "字大章，号沧源，山东沾化县（今古城镇管家庄）人，明嘉靖年间政治人物，官至兵部尚书；沾化区条目《历代名人》一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/丁汝夔"
+    }
+  ],
   "heritage": [
     {
       "name": "道情戏（沾化渔鼓戏）",

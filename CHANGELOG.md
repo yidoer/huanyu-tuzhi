@@ -16,6 +16,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Shandong (37) enriched from four further sources.** The corpus-only pass left
+  `people` 30%, `foods` 35%, `alias` 36%, `customs` 50%, because a Shandong county
+  article's 名人 section is usually a bare `{{Category see also}}` stub. Four
+  additional sources were brought in, each item keeping its own provenance:
+  - **`Category:<地名>人` (Wikipedia category API).** The category a place's own
+    article points at, resolved to its members; each person is admitted only when
+    their *own* article's lead names that place and they are pre-1912, not a
+    寄居/祖籍-elsewhere case. This is what makes 郑玄 (高密), 王羲之 (临沂),
+    晏婴 (高密), 罗贯中 (东平), 程咬金 (东平), 鲍照 (郯城), 鲁仲连 (茌平) and
+    ~270 others defensible where the city article lists nobody. Records are kept
+    in `_index/shandong_people_by_category.json`.
+  - **《中国地理标志产品保护列表》(国家知识产权局) and 《中国农产品地理标志登记列表》
+    (农业部)** — the two official registers of protected regional products, each
+    naming its place of origin; 20 and 16 Shandong products respectively were
+    anchored to their county (龙口粉丝, 莱阳梨, 烟台苹果, 峄城石榴, 章丘大葱, 苍山辣椒 …).
+  - **`Category:山东小吃` / `Category:鲁菜`** — dish articles whose lead states
+    their origin (周村烧饼, 滕州菜煎饼, 潍坊朝天锅, 济南把子肉, 单县 …).
+  Coverage now stands at `alias` 75%, `customs` 67%, `people` 58%, `foods` 50%
+  (from 36 / 50 / 30 / 35). `audit_shandong_fabrication.py` gained the corresponding
+  traceability paths (category register, both GI registers, dish register) and a
+  wikitext-link normaliser — the corpus writes 泰山[[赤灵芝]], so a substring test on
+  「泰山赤灵芝」 missed a genuinely-sourced item. A new `audit_shandong_links.py`
+  resolves every `people` source URL through the Wikipedia API (13 pointed at
+  non-existent titles — several articles exist only under their traditional-script
+  name, which zh.wikipedia does not redirect from simplified), and it is now check
+  [6b] of `verify_shandong.py`. 房玄龄 was restored to 临淄区 — his own article
+  records 齐州临淄县, while 章丘区's corpus article mislists him; where a place's
+  article contradicts the person's own, the person's own wins. Every person and
+  food still carries a source, and `verify_shandong.py` stays green.
 - **Shandong (37) built out and enriched.** All 153 entries — the province, its
   16 prefecture-level cities and 136 districts/counties — moved from `待补充` to
   `草稿`. `sights` merges the two protected-site registers: 239 placements from

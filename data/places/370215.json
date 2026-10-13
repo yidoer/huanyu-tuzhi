@@ -171,7 +171,68 @@
       "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "黄嘉善",
+      "era": "明",
+      "note": "字惟尚，号梓山，山东省即墨县（今青岛市即墨区）人，明末大臣，万历初以进士入仕，长期在地方任职，曾任宁夏巡抚，休养生息，边境得以保障。万历末年，官至兵部尚书。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%98%89%E5%96%84"
+    },
+    {
+      "name": "蓝田",
+      "era": "明",
+      "note": "字玉甫，号北泉，山东省莱州府胶州即墨县（今青岛市即墨区）人。明朝诗人、政治人物。官至监察御史。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%97%8D%E7%94%B0%20%28%E5%98%89%E9%9D%96%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "黄宗庠",
+      "era": "明",
+      "note": "字我周，号仪庭，山东莱州府胶州即墨县人，明末政治人物。兵部尚书黄嘉善第三子。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BB%83%E5%AE%97%E5%BA%A0"
+    },
+    {
+      "name": "宋统殷",
+      "era": "明",
+      "note": "字献征，号瀛渚，山东莱州府即墨县（今青岛市即墨区）人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E7%B5%B1%E6%AE%B7"
+    },
+    {
+      "name": "蓝章",
+      "era": "明",
+      "note": "字文绣，号大劳山翁。山东即墨县（今山东省即墨市）人。明朝政治人物，官至陕西巡抚。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%97%8D%E7%AB%A0"
+    },
+    {
+      "name": "杜栋",
+      "era": "明",
+      "note": "字孔材，号戒庵、又号介庵，山东莱州府即墨县人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%A3%9F"
+    },
+    {
+      "name": "王禄兆",
+      "era": "明",
+      "note": "字惟功，号敏斋，山东莱州府即墨县人，军籍，明朝政治人物。同进士出身。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%A5%BF%E5%85%86"
+    },
+    {
+      "name": "李毓昌",
+      "era": "清",
+      "note": "字皋言，号荣轩，山东省莱州府即墨县人，嘉庆十三年（1808年）戊辰科进士，以候补知县任查赈委员到淮安查核赈灾款项，被山阳知县王伸汉勾结仆役而谋杀，史称淮安奇案，被列为清末四大奇案之一。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%AF%93%E6%98%8C"
+    },
+    {
+      "name": "田单",
+      "era": "战国",
+      "note": "齐国大将，战国时坚守即墨，以火牛阵大破燕军。",
+      "source": "https://zh.wikipedia.org/wiki/田单"
+    },
+    {
+      "name": "田横",
+      "era": "秦末",
+      "note": "齐国末裔，汉初不愿归降，率五百壮士困守即墨外海岛（今田横岛）。",
+      "source": "https://zh.wikipedia.org/wiki/田横"
+    }
+  ],
   "heritage": [
     {
       "name": "秃尾巴老李的传说",
@@ -195,6 +256,14 @@
   "foods": [
     {
       "name": "即墨老酒",
+      "note": "即墨所产黄酒，与绍兴酒齐名的黄酒品种。"
+    },
+    {
+      "name": "齐鲁老酒",
+      "note": "即墨所产黄酒，与即墨老酒、齐鲁春酒同为与绍兴酒齐名的黄酒品种。"
+    },
+    {
+      "name": "齐鲁春酒",
       "note": "即墨所产黄酒，与绍兴酒齐名的黄酒品种。"
     }
   ],
@@ -245,6 +314,13 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

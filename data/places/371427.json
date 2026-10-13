@@ -1,7 +1,7 @@
 {
   "adcode": "371427",
   "name": "夏津县",
-  "alias": "",
+  "alias": "因「齐晋会盟之要津」而得名",
   "level": "county",
   "parent": "371400",
   "center": [
@@ -39,9 +39,47 @@
       "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "栗祁",
+      "era": "明",
+      "note": "字子登，号东岩，山东东昌府高唐州夏津县人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A0%97%E7%A5%81"
+    },
+    {
+      "name": "朱应昌",
+      "era": "明",
+      "note": "字会期，号敬斋，山东东昌府夏津县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E6%87%89%E6%98%8C"
+    },
+    {
+      "name": "姜密",
+      "era": "明",
+      "note": "字一元，山东夏津县人。明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%A7%9C%E5%AF%86"
+    },
+    {
+      "name": "宋九嘉",
+      "era": "金",
+      "note": "字飞卿，金朝夏津人。 宋九嘉为人刚直豪迈。年少游学太学，擅长作赋，颇有声名。年长跟随李纯甫读书，文章气势雄奇，和雷渊、李经不相上下。至宁元年（1213年）考中进士。历任蓝田、高陵、扶风、三水四县县令，处处以能干著称。入朝任翰林应奉。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E4%B9%9D%E5%98%89"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "布袋鸡",
+      "note": "夏津县传统名吃，德城区条目《饮食》一节所列。"
+    },
+    {
+      "name": "宋楼火烧",
+      "note": "夏津县传统面食，德城区条目《饮食》一节所列。"
+    },
+    {
+      "name": "夏津老豆腐",
+      "note": "夏津县传统小吃，据称为高唐老豆腐变种，以棉籽油为特色，德城区条目《饮食》一节所列。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -62,6 +100,13 @@
     {
       "title": "德州市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/德州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

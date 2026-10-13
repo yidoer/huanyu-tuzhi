@@ -1,7 +1,7 @@
 {
   "adcode": "371423",
   "name": "庆云县",
-  "alias": "",
+  "alias": "隋置无棣县，元分置西无棣县，明洪武六年改庆云县",
   "level": "county",
   "parent": "371400",
   "center": [
@@ -99,7 +99,26 @@
       "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "崔炳炎",
+      "era": "清",
+      "note": "字兰西，号祝农，直隶盐山县崔程赵村（今庆云县崔口镇前程赵村）人，清末官员，学者。同进士出身。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%B4%94%E7%82%B3%E7%82%8E"
+    },
+    {
+      "name": "张问之",
+      "era": "明",
+      "note": "字子审，直隶河间府沧州庆云县人，民籍。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E5%95%8F%E4%B9%8B"
+    },
+    {
+      "name": "刘梦楫",
+      "era": "清",
+      "note": "刘梦楫，直隶庆云县（今山东庆云县）人，清朝政治人物。举人出身。 刘梦楫曾于1729年接替陆廷枢任华亭县知县一职，1732年由朱元丰接任。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%88%98%E6%A2%A6%E6%A5%AB"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -122,6 +141,13 @@
     {
       "title": "德州市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/德州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

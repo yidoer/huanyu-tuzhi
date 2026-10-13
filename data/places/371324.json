@@ -143,7 +143,7 @@
       "name": "王鼎钧",
       "era": "现代（1925 年— ）",
       "note": "台湾作家、散文家，现居纽约；兰陵县维基条目列为本县名人。",
-      "source": "https://zh.wikipedia.org/wiki/王鼎钧"
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E9%BC%8E%E9%88%9E"
     },
     {
       "name": "韦唯",
@@ -153,7 +153,12 @@
     }
   ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "苍山辣椒",
+      "note": "地理标志产品。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -184,6 +189,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "中国农产品地理标志登记列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国农产品地理标志登记列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

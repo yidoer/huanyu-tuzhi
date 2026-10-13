@@ -1,7 +1,7 @@
 {
   "adcode": "371482",
   "name": "禹城市",
-  "alias": "",
+  "alias": "秦置祝柯县，汉改祝阿县；唐天宝元年取城南禹息故城之意改禹城县",
   "level": "county",
   "parent": "371400",
   "center": [
@@ -120,7 +120,12 @@
   ],
   "people": [],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "功能糖",
+      "note": "禹城市制糖产业发展态势良好，被誉为「中国功能糖城」。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

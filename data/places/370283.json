@@ -153,7 +153,20 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "郑道昭",
+      "era": "北魏",
+      "note": "北魏书法家，与子郑述祖手书天柱山摩崖石刻，其中「荥阳郑文公之碑」备受推崇。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%84%AD%E9%81%93%E6%98%AD"
+    },
+    {
+      "name": "郑述祖",
+      "era": "北魏",
+      "note": "郑道昭之子，与其父同书天柱山摩崖石刻。",
+      "source": "https://zh.wikipedia.org/wiki/郑述祖"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
@@ -167,6 +180,10 @@
     {
       "name": "大黄埠西瓜",
       "note": "平度大黄埠所产西瓜，全国农产品地理标志产品。"
+    },
+    {
+      "name": "平度大花生",
+      "note": "地理标志产品（2010年认定）。"
     }
   ],
   "districts": [],
@@ -205,6 +222,13 @@
     {
       "title": "青岛市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/青岛市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国地理标志产品保护列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国地理标志产品保护列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

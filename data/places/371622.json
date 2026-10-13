@@ -1,7 +1,7 @@
 {
   "adcode": "371622",
   "name": "阳信县",
-  "alias": "",
+  "alias": "因汉代名将韩信自燕伐齐屯兵古笃河之阳而得名",
   "level": "county",
   "parent": "371600",
   "center": [
@@ -91,10 +91,46 @@
   ],
   "people": [
     {
-      "name": "邵續",
+      "name": "邵续",
       "era": "晋",
       "note": "晋朝官员，永嘉之乱后北方大部分国土丧失，仍长时间据守位于阳信县境内的厌次城。",
       "source": "https://zh.wikipedia.org/wiki/邵續"
+    },
+    {
+      "name": "张令铎",
+      "era": "唐",
+      "note": "原名张铎，后周太祖赐名令铎，五代十国到宋朝初年将领。棣州厌次（今山东阳信）人。陈桥兵变的六功臣之一。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%BB%A4%E9%93%8E"
+    },
+    {
+      "name": "高开道",
+      "era": "唐",
+      "note": "高开道（？—624年），赐姓李时为李开道，隋末农民起义领袖，在怀戎（今河北张家口）依附突厥称燕王。高开道是沧州阳信人，年轻时，煮海水贩卖私盐。有勇力，跑起来像奔马一样。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%AB%98%E5%BC%80%E9%81%93"
+    },
+    {
+      "name": "齐君荣",
+      "era": "明",
+      "note": "字龙宠、又字锡之，号葵心，山东济南府武定州阳信县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BD%8A%E5%90%9B%E6%A6%AE"
+    },
+    {
+      "name": "董琦",
+      "era": "明",
+      "note": "字天粹，号东楼，明朝官员，山东阳信县大董家庄（今商店镇大董村）人。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%91%A3%E7%90%A6"
+    },
+    {
+      "name": "朱周业",
+      "era": "明",
+      "note": "字心印，号溯源，山东济南府阳信县人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%91%A8%E6%A5%AD"
+    },
+    {
+      "name": "董邦政",
+      "era": "明",
+      "note": "明朝山东阳信人，字克平。担任六合县知县。 倭寇侵扰时，他官居按察司佥事，驻防上海。嘉靖三十三年（1554年）萧显引导倭寇侵犯上海县城，他将其击退。第二年在川沙、苏州大败倭寇，后来被赵文华排斥降职，之后称病辞官。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%91%A3%E9%82%A6%E6%94%BF"
     }
   ],
   "heritage": [
@@ -141,6 +177,13 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

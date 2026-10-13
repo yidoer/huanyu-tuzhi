@@ -166,9 +166,21 @@
       "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "匡衡",
+      "era": "西汉",
+      "note": "「凿壁偷光」典故主人公，官至丞相，境内有匡衡墓。",
+      "source": "https://zh.wikipedia.org/wiki/匡衡"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "峄城石榴",
+      "note": "地理标志产品（2008年认定）。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -189,6 +201,13 @@
     {
       "title": "枣庄市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/枣庄市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国地理标志产品保护列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国地理标志产品保护列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

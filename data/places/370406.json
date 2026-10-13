@@ -193,7 +193,32 @@
       "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "伏羲",
+      "era": "上古",
+      "note": "山亭（古小邾国地）为伏羲故里之一（山亭语料首段所载）。",
+      "source": "https://zh.wikipedia.org/wiki/伏羲"
+    },
+    {
+      "name": "左丘明",
+      "era": "春秋",
+      "note": "山亭为左丘明故里（山亭语料首段所载）。",
+      "source": "https://zh.wikipedia.org/wiki/左丘明"
+    },
+    {
+      "name": "墨子",
+      "era": "春秋战国",
+      "note": "墨家学派创始人，山亭为其故里之一（山亭语料首段所载）。",
+      "source": "https://zh.wikipedia.org/wiki/墨子"
+    },
+    {
+      "name": "罗荣桓",
+      "era": "近现代",
+      "note": "八路军 115 师政委，1939 年在今山亭区凫城乡王家湾村出席峄县抗日民主政府成立大会并讲话。",
+      "source": "https://zh.wikipedia.org/wiki/罗荣桓"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],

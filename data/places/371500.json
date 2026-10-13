@@ -123,7 +123,56 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "张镐",
+      "era": "唐",
+      "note": "字从周，博州（今山东聊城）人。唐朝宰相。 少有大志，师事吴兢，吴兢很器重他。后游京师，好饮酒，以鼓琴自娱。天宝末年，官至左拾遗，“居身廉洁，不殖私产”。安史之乱爆发，追随从唐玄宗入蜀。唐肃宗登基后，玄宗派遣张镐至肃宗行在所在。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E9%95%90"
+    },
+    {
+      "name": "任克溥",
+      "era": "清",
+      "note": "字海眉，山东聊城人，清朝大臣。",
+      "source": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E5%85%8B%E6%BA%A5"
+    },
+    {
+      "name": "齐荣显",
+      "era": "元",
+      "note": "字仁卿，蒙古帝国将领，聊城（今山东聊城市）人。金朝同知山东西路兵马都总管齐旺之子。 齐荣显九岁，代父齐旺在金朝担任千户。后来跟随岳父严实归附蒙古铁木真。跟随察罕攻南宋濠州，屡立战功，所向披靡。进克五河口，升权行军万户，镇守宿州。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BD%8A%E6%A6%AE%E9%A1%AF"
+    },
+    {
+      "name": "傅学易",
+      "era": "明",
+      "note": "字汝时，号肖岩，山东东昌府聊城县人，军籍，明朝学者。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%82%85%E5%AD%B8%E6%98%93"
+    },
+    {
+      "name": "魏颢",
+      "era": "唐",
+      "note": "原名魏万，后改名魏炎、魏颢；博州聊城县人，隐居王屋山，自号“王屋山人”，唐朝诗人。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%AD%8F%E9%A2%A2"
+    },
+    {
+      "name": "杨以增",
+      "era": "清",
+      "note": "字益之，号至堂，别号东樵，山东聊城人。清朝政治人物、藏书家。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E4%BB%A5%E5%A2%9E"
+    },
+    {
+      "name": "朱延禧",
+      "era": "明",
+      "note": "字允修，号蓼水，山东东昌府聊城县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%BB%B6%E7%A6%A7"
+    },
+    {
+      "name": "傅绳勋",
+      "era": "清",
+      "note": "字接武，号秋坪，山东东昌府聊城县人，清朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%82%85%E7%B9%A9%E5%8B%9B"
+    }
+  ],
   "heritage": [
     {
       "name": "聊城杂技",
@@ -201,6 +250,13 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

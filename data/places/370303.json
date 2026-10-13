@@ -1,7 +1,7 @@
 {
   "adcode": "370303",
   "name": "张店区",
-  "alias": "黄桑店",
+  "alias": "黄桑店、昌国县、逄山",
   "level": "county",
   "parent": "370300",
   "center": [
@@ -128,7 +128,14 @@
       "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "乐毅",
+      "era": "战国",
+      "note": "燕国名将，公元前 284 年因伐齐有功被燕昭王封为「昌国君」，昌国城在今张店境内。",
+      "source": "https://zh.wikipedia.org/wiki/乐毅"
+    }
+  ],
   "heritage": [
     {
       "name": "内画（鲁派内画）",

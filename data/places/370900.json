@@ -1,7 +1,7 @@
 {
   "adcode": "370900",
   "name": "泰安市",
-  "alias": "取「国泰民安」之意",
+  "alias": "因东岳泰山而得名；古称奉符、博县、博阳",
   "level": "city",
   "parent": "370000",
   "center": [
@@ -138,7 +138,56 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "毕𫍯",
+      "era": "唐",
+      "note": "字存之，郓州须昌（今山东省泰安市）人。是唐朝的官员，懿宗朝宰相，仕至中书侍郎兼兵部尚书、同平章事。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%95%A2%E8%AB%B4"
+    },
+    {
+      "name": "赵国麟",
+      "era": "清",
+      "note": "字仁圃，山东泰安人。中国清朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%B6%99%E5%9C%8B%E9%BA%9F"
+    },
+    {
+      "name": "王楫",
+      "era": "明",
+      "note": "字济川，又字梦符，号利川，山东济南府泰安州静封堡人。明末政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%A5%AB%20%28%E8%90%AC%E6%9B%86%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "赵弘文",
+      "era": "清",
+      "note": "字东渊，号朴庵，山东济南府泰安州人，明末清初政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%B6%99%E5%BC%98%E6%96%87"
+    },
+    {
+      "name": "张忠",
+      "era": "明",
+      "note": "字行恕，山东济南府泰安州人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E5%BF%A0%20%28%E5%BC%98%E6%B2%BB%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "程灿策",
+      "era": "清",
+      "note": "泰安旧县人，清朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%A8%8B%E7%87%A6%E7%AD%96"
+    },
+    {
+      "name": "聂剑光",
+      "era": "清",
+      "note": "名鈫，泰安（山东省泰安市）人。 早年曾任泰安府吏，不久离去。剑光刻意史乘，“有泉石癖，摩挲金石，穷老不倦”。乾隆二十五年（1760年）参与《泰安县志》的编纂工作。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%81%82%E5%89%91%E5%85%89"
+    },
+    {
+      "name": "胡毋谦之",
+      "era": "晋",
+      "note": "字子光，晋朝泰山郡奉高县（今山东省泰安市）人。胡毋辅之之子。 胡毋谦之才学不及胡毋辅之，但是傲诞不羁超过其父。不拘小节，嗜酒沉醉终日，常常称呼其父的表字，胡毋辅之不介意，谈论的人以为他狂放。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%AF%8B%E8%AC%99%E4%B9%8B"
+    }
+  ],
   "heritage": [
     {
       "name": "泰山传说",
@@ -211,6 +260,14 @@
     {
       "name": "河岔山鸭蛋",
       "note": "泰安著名特产。"
+    },
+    {
+      "name": "莱芜黄姜",
+      "note": "泰安特产之一（条目《物产》节所列）。"
+    },
+    {
+      "name": "汶河花生",
+      "note": "泰安特产之一（条目《物产》节所列）。"
     }
   ],
   "districts": [
@@ -278,6 +335,13 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

@@ -130,7 +130,12 @@
     }
   ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "平原老豆腐",
+      "note": "平原县风味小吃，颇具特色，以面筋熬制卤汤。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

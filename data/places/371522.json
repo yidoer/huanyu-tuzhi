@@ -1,7 +1,7 @@
 {
   "adcode": "371522",
   "name": "莘县",
-  "alias": "",
+  "alias": "春秋时为卫国莘邑；隋大业二年始称莘县",
   "level": "county",
   "parent": "371500",
   "center": [
@@ -174,8 +174,38 @@
     {
       "name": "马本斋",
       "era": "民国",
-      "note": "抗日将领，莘县张鲁镇有其烈士陵园（条目所引为其陵园，非其人物条目）。",
-      "source": "https://zh.wikipedia.org/wiki/马本斋烈士陵园"
+      "note": "回族，山东莘县是其战斗与牺牲地（马本斋烈士陵园在莘县），八路军回民支队司令员。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%9C%AC%E6%96%8B"
+    },
+    {
+      "name": "王震",
+      "era": "宋",
+      "note": "字子发，北宋大名莘县人，王旦曾孙，王素的从孙。 王震由于父亲恩荫，试铨优等，赐进士及第。预修条例，加馆阁校勘。检正孔目吏房。元丰年间，授尚书右司员外郎，奉诏修《市易敕》。上奏诸路学制，宋神宗称道其才。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E9%9C%87%20%28%E5%8C%97%E5%AE%8B%29"
+    },
+    {
+      "name": "王旭",
+      "era": "宋",
+      "note": "字仲明，北宋大名府莘县人，王祐第三子。 王旭为人严于治内，宽以待人，笃于友谊。以恩荫补任太祝，知缑氏县，有政绩。民谣说“永宁三，缑氏一镰”。又知雍丘县。宋真宗担任开封府尹时，听说过他的名气。真宗即位后，任命他为殿中丞。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%97%AD%20%28%E5%AE%8B%E6%9C%9D%29"
+    },
+    {
+      "name": "杨居宽",
+      "era": "元",
+      "note": "元朝大臣，表字子裕，东昌莘县（今山东省莘县）人，元顺帝时中书参知政事。 杨居宽开始被辟为中书省掾，擢升为左右司郎中，至元十三年（1276年），由吏部侍郎出为同知浙东西宣慰司事、江浙行省参议。至元二十二年（1285年），为龙兴行省参政。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E5%B1%85%E5%AF%AC"
+    },
+    {
+      "name": "王旦",
+      "era": "宋",
+      "note": "因生于凌晨，取名旦，字子明，大名府莘县人，北宋政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%97%A6"
+    },
+    {
+      "name": "王祐",
+      "era": "宋",
+      "note": "王祐，又名王祜，字景叔，大名府莘县（今山东莘县）人，北宋政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%A5%90%20%28%E5%AE%8B%E6%9C%9D%29"
     }
   ],
   "heritage": [],
@@ -207,6 +237,13 @@
     {
       "title": "聊城市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/聊城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

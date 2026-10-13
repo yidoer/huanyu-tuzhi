@@ -84,20 +84,73 @@
   ],
   "people": [
     {
-      "name": "孙瑛",
+      "name": "孙大石",
       "era": "当代",
-      "note": "当代书画家。高唐县条目正文载该县「诞生了包括孙瑛、李燕在内的当代书画家」，并设李苦禅纪念馆、孙大石美术馆。",
-      "source": "https://zh.wikipedia.org/wiki/孙瑛"
+      "note": "又名孙瑛，山东高唐人，中国国画家，中央文史研究馆馆员。",
+      "source": "https://zh.wikipedia.org/wiki/孙大石"
     },
     {
       "name": "李燕",
       "era": "当代",
-      "note": "当代书画家。同上，高唐县条目正文点名。",
-      "source": "https://zh.wikipedia.org/wiki/李燕"
+      "note": "字壮北，中国画家，李苦禅之子；祖籍山东高唐。",
+      "source": "https://zh.wikipedia.org/wiki/李燕_(画家)"
+    },
+    {
+      "name": "昝居润",
+      "era": "唐",
+      "note": "五代十国至北宋将领，博州高唐人。 昝居润擅长会计。后唐长兴年间，隶属枢密院为小吏，以谨慎诚实著称。后晋初年，出京掌管滑州粮仓，于是补授官职。恰逢景延广留守西洛，任命他为重要属官。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%98%9D%E5%B1%85%E6%BD%A4"
+    },
+    {
+      "name": "朱昌祚",
+      "era": "清",
+      "note": "字云门，中国山东高唐人，清朝初年名臣。 朱昌祚于1638年在皇太极入侵山东时被掳往辽东，入汉军镶白旗。清朝在全国建立统治后，被任命为宗人府启心郎，后又担任工部侍郎。顺治十八年（1661年），出任浙江巡抚，多有善政。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E6%98%8C%E7%A5%9A"
+    },
+    {
+      "name": "李天祐",
+      "era": "元",
+      "note": "《蒙兀儿史记》作李天祜，字吉甫，元朝将领，清平（今山东省高唐县西南）人。 李天祐开始担任湖广行省掾。元世祖至元二十四年（1287年），他以湖广行省都事作为樊楫的部将南征安南。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%A4%A9%E7%A5%90%20%28%E5%B1%B1%E4%B8%9C%29"
+    },
+    {
+      "name": "王瑶",
+      "era": "明",
+      "note": "王瑶（16世纪—16世纪），山东东昌府高唐州人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%91%A4%20%28%E5%98%89%E9%9D%96%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "杜潜",
+      "era": "明",
+      "note": "杜潜（1548年—1607年），字孔昭，号见田，山东东昌府高唐州人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%BD%9B%20%28%E8%90%AC%E6%9B%86%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "李用荧",
+      "era": "明",
+      "note": "字汝明，号养虚，山东东昌府高唐州人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%94%A8%E7%86%92"
+    },
+    {
+      "name": "杨巨鲸",
+      "era": "明",
+      "note": "字文澜，号霁屿，山东东昌府高唐州人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E5%B7%A8%E9%AF%A8"
+    },
+    {
+      "name": "孙天正",
+      "era": "元",
+      "note": "字梦符，元朝官员，祖先益都寿光人，后迁居高唐州。 父亲孙居仁，由新昌县丞起家，以治盗知名，官至中奉大夫、河东山西道宣慰使。起初，孙居仁两次梦见神人授白麻说：“宣付孙天正。”不久生子，因此取名天正。孙天正幼年好学，宿卫爱育黎拔力八达潜邸。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%AD%99%E5%A4%A9%E6%AD%A3"
     }
   ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "高唐老豆腐",
+      "note": "高唐县传统小吃，夏津老豆腐据称为其变种。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -125,6 +178,13 @@
     {
       "title": "聊城市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/聊城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

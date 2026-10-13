@@ -1,7 +1,7 @@
 {
   "adcode": "370400",
   "name": "枣庄市",
-  "alias": "兰陵",
+  "alias": "兰陵、峄州、承州、峄县、承县",
   "level": "city",
   "parent": "370000",
   "center": [
@@ -122,7 +122,26 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "贾三近",
+      "era": "明",
+      "note": "字德修，号石葵，别号石屋山人、太史氏、兰陵散客、宁鸠子、贞忠居士等，山东峄县（今枣庄市峄城区）人，明朝政治人物，进士出身，历经嘉靖、隆庆、万历三朝，工诗词碑记，明朝文学家。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E4%B8%89%E8%BF%91"
+    },
+    {
+      "name": "匡衡",
+      "era": "汉",
+      "note": "字稚圭，东海郡承县（今天的山东省兰陵县西南、枣庄一带）人。西汉经学家，元帝时位至丞相。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8C%A1%E8%A1%A1"
+    },
+    {
+      "name": "刘平生",
+      "era": "清",
+      "note": "原名刘平生，别名刘平先、刘三平，山东兖州府峄县侯孟社侯孟村（今山东省枣庄市台儿庄区侯孟村）人，清末太平天国起义时期幅军首领。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E5%B9%B3%E7%94%9F"
+    }
+  ],
   "heritage": [
     {
       "name": "柳琴戏",
@@ -139,6 +158,14 @@
     {
       "name": "菜煎饼",
       "note": "枣庄地方传统小吃。"
+    },
+    {
+      "name": "滕州菜煎饼",
+      "note": "滕州菜煎饼，是流行于中华人民共和国山东省枣庄市滕州市及鲁南地区的一种菜煎饼小吃。"
+    },
+    {
+      "name": "辣汤",
+      "note": "辣汤，是流行于山东南部枣庄、临沂，江苏徐州等地的一种早点，它与流行于河南、陕西等地的胡辣汤完全不同。"
     }
   ],
   "districts": [
@@ -189,6 +216,20 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:山东小吃、Category:鲁菜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东小吃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

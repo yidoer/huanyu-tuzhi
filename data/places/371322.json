@@ -142,7 +142,50 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "何承天",
+      "era": "宋",
+      "note": "东海郡郯县（今山东郯城西北）人，南北朝数学家、天文学家、史学家、思想家。刘秀之的岳父。",
+      "source": "https://zh.wikipedia.org/wiki/%E4%BD%95%E6%89%BF%E5%A4%A9%20%28%E5%8D%97%E6%9C%9D%29"
+    },
+    {
+      "name": "刘虞",
+      "era": "汉",
+      "note": "字伯安，东海郯（今山东省郯城县）人，汉光武帝刘秀之子东海恭王刘彊的五世孙。先后为幽州刺史、甘陵国相、宗正、大司马、襄贲侯、太傅。 刘虞与公孙瓒日渐不和，多次与乌桓联手制衡公孙瓒，在军事上却屡屡不敌公孙瓒。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E8%99%9E"
+    },
+    {
+      "name": "周举",
+      "era": "明",
+      "note": "字尚宾，号西庶，山东兖州府沂州郯城县高册社人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%91%A8%E8%88%89%20%28%E5%BC%98%E6%B2%BB%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "任文献",
+      "era": "明",
+      "note": "字国光，山东兖州府沂州郯城县人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E6%96%87%E7%8D%BB"
+    },
+    {
+      "name": "李骥",
+      "era": "明",
+      "note": "字尚德，中书省兖州郯城县（今山东临沂市郯城县）人，明朝政治人物、进士出身。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%A9%A5%20%28%E6%B4%AA%E6%AD%A6%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "王恒",
+      "era": "清",
+      "note": "字立斋，号方湖，山东省沂州府郯城县池东社（今属临沂市）人，清朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%81%92%20%28%E4%B9%BE%E9%9A%86%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "徐文远",
+      "era": "唐",
+      "note": "名旷，字文远，以字行，东海郡郯县（今郯城）人隋朝、唐代初年经学家。后来定居洛州偃师（今河南省偃师）。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BE%90%E6%96%87%E8%BF%9C%20%28%E5%94%90%E6%9C%9D%29"
+    }
+  ],
   "heritage": [
     {
       "name": "鲁南五大调",
@@ -169,6 +212,10 @@
     {
       "name": "糁",
       "note": "郯城县特色小吃，以肉汤冲入麦米等熬制的鲁南传统早餐。"
+    },
+    {
+      "name": "新村银杏",
+      "note": "地理标志产品。"
     }
   ],
   "districts": [],
@@ -208,6 +255,20 @@
       "publisher": "文化和旅游部·中国非物质文化遗产网",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国农产品地理标志登记列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国农产品地理标志登记列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

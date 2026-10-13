@@ -1,7 +1,7 @@
 {
   "adcode": "370725",
   "name": "昌乐县",
-  "alias": "",
+  "alias": "因「昌盛安乐」而得名；汉称营陵，隋改营丘，北宋建隆三年始置昌乐县",
   "level": "county",
   "parent": "370700",
   "center": [
@@ -166,12 +166,25 @@
       "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "王永",
+      "era": "晋",
+      "note": "十六国时北海郡剧县（今山东省昌乐县西）人。前秦大臣王猛子。前秦苻丕时司徒、左丞相。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%B0%B8%20%28%E5%89%8D%E7%A7%A6%29"
+    },
+    {
+      "name": "卢士宗",
+      "era": "宋",
+      "note": "字公彦，潍州昌乐（今山东昌乐县）人，北宋文臣。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%9B%A7%E5%A3%AB%E5%AE%97"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
       "name": "昌乐西瓜",
-      "note": "昌乐县特产之一。"
+      "note": "该条目《特产》节所列（蓝宝石、西瓜、木鱼石）。"
     }
   ],
   "districts": [],
@@ -194,6 +207,13 @@
     {
       "title": "潍坊市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/潍坊市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

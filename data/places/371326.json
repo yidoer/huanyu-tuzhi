@@ -184,7 +184,20 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "左宝贵",
+      "era": "清",
+      "note": "字冠廷，回族，山东省费县地方镇（今属山东省平邑县）人，清末将领。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%B7%A6%E5%AE%9D%E8%B4%B5"
+    },
+    {
+      "name": "羊戎",
+      "era": "宋",
+      "note": "泰山郡南城县（今山东省平邑县南武城故城遗址）人，刘宋官员，羊玄保的儿子。 羊戎年轻时有才华，但品行轻薄、不拘礼法，说话喜欢用双声叠韵的辞藻。江夏王刘义恭曾设斋宴，让羊戎布置坐榻，不久刘义恭出来，觉得坐榻太窄，就亲自把榻拉开一些。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%BE%8A%E6%88%8E"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -226,6 +239,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

@@ -1,7 +1,7 @@
 {
   "adcode": "371323",
   "name": "沂水县",
-  "alias": "",
+  "alias": "汉置东莞县，隋改沂水县",
   "level": "county",
   "parent": "371300",
   "center": [
@@ -33,7 +33,7 @@
     }
   ],
   "layout": "沂水县位于山东省东南部、沂河上游，地处沂蒙山区，地标建筑为东皋公园中的文峰塔。",
-  "customs": "",
+  "customs": "2017 年当地率先实施殡葬费全免，往生者获政府分配的基本款火葬墓地、墓碑与礼仪服务，领先全国，引起社会关注。",
   "sights": [
     {
       "name": "中共中央山东分局旧址",
@@ -155,7 +155,56 @@
       "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "江孔燧",
+      "era": "明",
+      "note": "字心一，号湛如，山东兖州府沂州沂水县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%AD%94%E7%87%A7"
+    },
+    {
+      "name": "刘应宾",
+      "era": "明",
+      "note": "字元祯，号思皇，山东青州府沂水县人，明末清初政治人物，万历朝进士。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E6%87%89%E8%B3%93"
+    },
+    {
+      "name": "杨东野",
+      "era": "明",
+      "note": "字启明，号云楼，山东青州府沂水人，明朝政治人物。进士出身。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E4%B8%9C%E9%87%8E"
+    },
+    {
+      "name": "武衢",
+      "era": "明",
+      "note": "武衢，字廷亨，山东沂水人，明朝官员，同进士出身。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E8%A1%A2"
+    },
+    {
+      "name": "刘振基",
+      "era": "明",
+      "note": "字克成，号少峰，山东青州府莒州沂水县人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E6%8C%AF%E5%9F%BA"
+    },
+    {
+      "name": "杨光溥",
+      "era": "明",
+      "note": "字文卿，号沂川，山东青州府莒州沂水县人，军籍。明朝政治人物。进士出身。闰四月二十五日生。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E5%85%89%E6%BA%A5"
+    },
+    {
+      "name": "武卫",
+      "era": "明",
+      "note": "字廷修，山东青州府莒州沂水县人，军籍，明朝政治人物。进士出身。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E8%A1%9E%20%28%E6%88%90%E5%8C%96%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "邢干",
+      "era": "明",
+      "note": "字秉中，云南临安卫官籍，山东沂水县人，明朝政治人物，天顺甲申进士。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%82%A2%E5%B9%B9"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -188,6 +237,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:山东各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:山东人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"
