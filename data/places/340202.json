@@ -120,5 +120,30 @@
   "districts": [],
   "status": "草稿",
   "updated": "2026-10-13",
-  "images": []
+  "images": [
+    {
+      "src": "assets/img/340202-1.jpg",
+      "caption": "芜湖广济寺塔",
+      "credit": "西安兵马俑",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8A%9C%E6%B9%96%E5%B9%BF%E6%B5%8E%E5%AF%BA%E5%A1%9420230125_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E8%8A%9C%E6%B9%96%E5%B9%BF%E6%B5%8E%E5%AF%BA%E5%A1%9420230125_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340202-2.jpg",
+      "caption": "老芜湖海关旧址",
+      "credit": "源義信",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2026-09-12_Former_Customhouse_of_Wuhu_%E8%80%81%E8%8A%9C%E6%B9%96%E6%B5%B7%E5%85%B3%E6%97%A7%E5%9D%80_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/83/2026-09-12_Former_Customhouse_of_Wuhu_%E8%80%81%E8%8A%9C%E6%B9%96%E6%B5%B7%E5%85%B3%E6%97%A7%E5%9D%80_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340202-3.jpg",
+      "caption": "中山路步行街",
+      "credit": "fish4fish",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8A%9C%E6%B9%96%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%E7%89%8C%E5%A4%9C%E8%89%B220111218_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E8%8A%9C%E6%B9%96%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%E7%89%8C%E5%A4%9C%E8%89%B220111218_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ]
 }

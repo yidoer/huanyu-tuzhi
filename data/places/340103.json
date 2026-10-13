@@ -109,7 +109,32 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340103-1.jpg",
+      "caption": "李鸿章故居",
+      "credit": "rheins",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E9%B8%BF%E7%AB%A0%E6%95%85%E5%B1%85_-_Former_Residence_of_Li_Hongzhang_-_2014.11_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%E6%9D%8E%E9%B8%BF%E7%AB%A0%E6%95%85%E5%B1%85_-_Former_Residence_of_Li_Hongzhang_-_2014.11_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340103-2.jpg",
+      "caption": "逍遥津公园",
+      "credit": "rheins",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%80%8D%E9%81%A5%E6%B4%A5%E5%85%AC%E5%9B%AD%E5%BC%A0%E8%BE%BD%E5%83%8F_-_Zhang_Liao_Statue_-_2014.11_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/17/%E9%80%8D%E9%81%A5%E6%B4%A5%E5%85%AC%E5%9B%AD%E5%BC%A0%E8%BE%BD%E5%83%8F_-_Zhang_Liao_Statue_-_2014.11_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340103-3.jpg",
+      "caption": "三国新城遗址公园",
+      "credit": "Tianyamm2",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E4%B8%89%E5%9B%BD%E6%96%B0%E5%9F%8E%E9%81%97%E5%9D%80%E5%85%AC%E5%9B%AD.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/82/%E5%90%88%E8%82%A5%E4%B8%89%E5%9B%BD%E6%96%B0%E5%9F%8E%E9%81%97%E5%9D%80%E5%85%AC%E5%9B%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "庐阳区 — 维基百科",

@@ -158,5 +158,14 @@
   "districts": [],
   "status": "草稿",
   "updated": "2026-10-13",
-  "images": []
+  "images": [
+    {
+      "src": "assets/img/340223-1.jpg",
+      "caption": "乌霞寺",
+      "credit": "fish4fish",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20120318%E5%8D%97%E9%99%B5%E5%8E%BF%E4%B9%8C%E9%9C%9E%E5%AF%BA_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/12/20120318%E5%8D%97%E9%99%B5%E5%8E%BF%E4%B9%8C%E9%9C%9E%E5%AF%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ]
 }

@@ -185,57 +185,57 @@
   "people": [
     {
       "name": "郭宪",
-      "era": "",
-      "note": "见太和县条目「名人」节所列。",
-      "source": "https://zh.wikipedia.org/wiki/太和县"
+      "era": "东汉",
+      "note": "东汉大臣，官至光禄勋；《后汉书》记为汝南宋人，宋县即今太和一带。",
+      "source": "https://zh.wikipedia.org/wiki/郭宪"
     },
     {
       "name": "范滂",
-      "era": "",
-      "note": "见太和县条目「名人」节所列。",
-      "source": "https://zh.wikipedia.org/wiki/太和县"
+      "era": "东汉",
+      "note": "东汉名士，以刚正不阿、反对宦官专权著称。",
+      "source": "https://zh.wikipedia.org/wiki/范滂"
     },
     {
       "name": "吕范",
-      "era": "",
-      "note": "见太和县条目「名人」节所列。",
-      "source": "https://zh.wikipedia.org/wiki/太和县"
+      "era": "东汉末三国",
+      "note": "东汉末至三国时期东吴大臣、将领；史载为汝南细阳人，细阳即太和古名。",
+      "source": "https://zh.wikipedia.org/wiki/吕范"
     },
     {
       "name": "刘之协",
-      "era": "",
-      "note": "见太和县条目「名人」节所列。",
-      "source": "https://zh.wikipedia.org/wiki/太和县"
+      "era": "清",
+      "note": "清代白莲教首领。",
+      "source": "https://zh.wikipedia.org/wiki/刘之协"
     },
     {
       "name": "徐广缙",
-      "era": "",
-      "note": "见太和县条目「名人」节所列。",
-      "source": "https://zh.wikipedia.org/wiki/太和县"
+      "era": "清",
+      "note": "清代大臣，官至两广总督、两江总督。",
+      "source": "https://zh.wikipedia.org/wiki/徐广缙"
     },
     {
       "name": "王童",
-      "era": "",
-      "note": "见太和县条目「名人」节所列。",
+      "era": "待考",
+      "note": "见太和县条目「名人」节；本地语料仅列姓名，朝代与事迹待考。",
       "source": "https://zh.wikipedia.org/wiki/太和县"
     },
     {
       "name": "张名阳",
-      "era": "",
-      "note": "见太和县条目「名人」节所列。",
+      "era": "待考",
+      "note": "见太和县条目「名人」节；本地语料仅列姓名，朝代与事迹待考。",
       "source": "https://zh.wikipedia.org/wiki/太和县"
     },
     {
       "name": "宋振",
-      "era": "",
-      "note": "见太和县条目「名人」节所列。",
+      "era": "待考",
+      "note": "见太和县条目「名人」节；本地语料仅列姓名，朝代与事迹待考。",
       "source": "https://zh.wikipedia.org/wiki/太和县"
     },
     {
       "name": "郭汝霖",
-      "era": "",
-      "note": "见太和县条目「名人」节所列；界首市条目亦列为该市名人。",
-      "source": "https://zh.wikipedia.org/wiki/太和县"
+      "era": "近现代（待考）",
+      "note": "太和县条目「名人」节所列；界首市条目另有郭汝霖（1920—2010，空军总司令），二者是否同人待考。",
+      "source": "https://zh.wikipedia.org/wiki/界首市"
     }
   ],
   "heritage": [],
@@ -280,7 +280,49 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "郭宪 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/郭宪",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "范滂 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/范滂",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "吕范 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吕范",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "刘之协 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/刘之协",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "徐广缙 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/徐广缙",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "郭汝霖 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/界首市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-13"
 }

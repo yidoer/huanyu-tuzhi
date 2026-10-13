@@ -179,7 +179,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340825-1.jpg",
+      "caption": "花亭湖",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E6%B9%96%E5%8E%BF%E8%8A%B1%E4%BA%AD%E6%B9%96%E6%B0%B4%E9%9D%A2_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E5%A4%AA%E6%B9%96%E5%8E%BF%E8%8A%B1%E4%BA%AD%E6%B9%96%E6%B0%B4%E9%9D%A2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "太湖县 — 维基百科",

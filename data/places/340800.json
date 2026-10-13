@@ -336,7 +336,24 @@
       "name": "潜山市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340800-1.jpg",
+      "caption": "振风塔",
+      "credit": "local photographer",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:AnkingZhenfengPagoda_%E5%AE%89%E5%BA%86%E5%B8%82%E6%8C%AF%E9%A3%8E%E5%A1%94_1929.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bc/AnkingZhenfengPagoda_%E5%AE%89%E5%BA%86%E5%B8%82%E6%8C%AF%E9%A3%8E%E5%A1%94_1929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340800-2.jpg",
+      "caption": "安庆天主堂",
+      "credit": "ScareCriterion12",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BA%86%E5%A4%A9%E4%B8%BB%E5%A0%82%E5%86%85%E9%83%A82025.12_(1).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E5%AE%89%E5%BA%86%E5%A4%A9%E4%B8%BB%E5%A0%82%E5%86%85%E9%83%A82025.12_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "安庆市 — 维基百科",

@@ -177,5 +177,14 @@
   "districts": [],
   "status": "草稿",
   "updated": "2026-10-13",
-  "images": []
+  "images": [
+    {
+      "src": "assets/img/340422-1.jpg",
+      "caption": "寿县古城墙",
+      "credit": "Zhou Guanhuai",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AF%BF%E5%8E%BF%E5%8F%A4%E5%9F%8E%E5%A2%99.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/14/%E5%AF%BF%E5%8E%BF%E5%8F%A4%E5%9F%8E%E5%A2%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "adcode": "341182",
   "name": "明光市",
-  "alias": "",
+  "alias": "嘉山（旧县名）、睢陵（古称）",
   "level": "county",
   "parent": "341100",
   "center": [
@@ -27,7 +27,7 @@
     }
   ],
   "layout": "",
-  "customs": "",
+  "customs": "明光市通行江淮官话洪巢片南京小片。有「明皇故里、生态酒乡」的美誉，被认为是明太祖朱元璋可能的出生地之一（存疑）。",
   "sights": [
     {
       "name": "法华禅庵塔",
@@ -64,6 +64,10 @@
     {
       "name": "明光酒",
       "note": "滁州地方名酒，产自明光市。"
+    },
+    {
+      "name": "女山湖大闸蟹",
+      "note": "中国地理标志产品，产于境内女山湖。"
     }
   ],
   "districts": [],
@@ -96,7 +100,14 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "明光市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/明光市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-13"
 }

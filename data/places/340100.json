@@ -261,7 +261,32 @@
       "name": "巢湖市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340100-1.jpg",
+      "caption": "安徽省博物馆陈列展览大楼",
+      "credit": "Zhou Guanhuai",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%E9%99%88%E5%88%97%E5%B1%95%E8%A7%88%E5%A4%A7%E6%A5%BC.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/37/%E5%AE%89%E5%BE%BD%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%E9%99%88%E5%88%97%E5%B1%95%E8%A7%88%E5%A4%A7%E6%A5%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340100-2.jpg",
+      "caption": "逍遥津公园",
+      "credit": "rheins",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%80%8D%E9%81%A5%E6%B4%A5%E5%85%AC%E5%9B%AD_-_Xiaoyaojin_Park_-_2014.11_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E9%80%8D%E9%81%A5%E6%B4%A5%E5%85%AC%E5%9B%AD_-_Xiaoyaojin_Park_-_2014.11_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340100-3.jpg",
+      "caption": "明教寺",
+      "credit": "源義信",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2026-08-09_Mingjiao_Temple,_Hefei_%E5%90%88%E8%82%A5%E6%98%8E%E6%95%99%E5%AF%BA_04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2026-08-09_Mingjiao_Temple%2C_Hefei_%E5%90%88%E8%82%A5%E6%98%8E%E6%95%99%E5%AF%BA_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "合肥市 — 维基百科",

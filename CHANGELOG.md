@@ -23,6 +23,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   registers, every item carrying its own source URL. Seventeen entries carry
   freely licensed Wikimedia Commons photographs, localized into `assets/img/`.
   Fields with no verifiable source were left empty.
+- **Anhui (34) enrichment pass — images and weak fields.** A conservative
+  Commons pass (`anhui_images.py`, which attaches a file only when its title
+  contains the full sight name) raised Anhui photographs from 17 entries to 43
+  (33 to 72 files); every file was downloaded into `assets/img/` and re-verified
+  against Commons for a free licence matching the one declared. Per-file review
+  caught and dropped three title/caption mismatches: 安庆's 天柱山 had matched
+  天柱山机场, 蜀山区's 大蜀山 had matched a metro-station mural, and 巢湖市's
+  冯玉祥旧居 had matched the Chongqing namesake. 铜陵 and 淮北 carry no image:
+  their sights are register full names that no free file title matches.
+  Content: `alias`, `climate`, `customs`, `foods` and `people` were filled from
+  the Chinese Wikipedia corpus for 六安市 (3415), 宿州市 (3413), 阜阳市 (3412)
+  — 18 entries — and 黄山市 (3410), 滁州市 (3411) — 8 entries. Where a district's
+  own article records no figures, the parent city's published values are reused
+  and labelled 「（X阳市域值）」 rather than presented as the district's own, and
+  inedible local products (灵璧石, 霍邱柳编) were kept out of `foods`. Coverage
+  now stands at climate 50%, alias 48%, customs 72%, foods 60%, people 35%,
+  images 35%; fields with no source stay empty.
 - **Hubei 宜昌市 (4205) and 襄阳市 (4206) enriched.** All 24 city/county
   entries — 宜昌市, 西陵区, 伍家岗区, 点军区, 猇亭区, 夷陵区, 远安县, 兴山县,
   秭归县, 长阳土家族自治县, 五峰土家族自治县, 宜都市, 当阳市, 枝江市;

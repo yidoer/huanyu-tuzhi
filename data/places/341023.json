@@ -194,7 +194,14 @@
       "source": "https://zh.wikipedia.org/wiki/黟县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "俞正燮",
+      "era": "清",
+      "note": "清代学者，有《黟山竹枝词》吟咏黟县风土民情与山川形胜，如垦山与山居之状。",
+      "source": "https://zh.wikipedia.org/wiki/俞正燮"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
@@ -211,7 +218,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341023-1.jpg",
+      "caption": "屏山舒氏祠堂",
+      "credit": "Yanyonghua7",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B1%8F%E5%B1%B1%E8%88%92%E6%B0%8F%E7%A5%A0%E5%A0%82,_2011-10-30.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%E5%B1%8F%E5%B1%B1%E8%88%92%E6%B0%8F%E7%A5%A0%E5%A0%82%2C_2011-10-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "黟县 — 维基百科",
@@ -240,6 +256,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "俞正燮 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/俞正燮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

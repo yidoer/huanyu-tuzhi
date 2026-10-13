@@ -132,7 +132,20 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "朱元璋",
+      "era": "明",
+      "note": "明太祖，出身凤阳（今滁州市凤阳县）。",
+      "source": "https://zh.wikipedia.org/wiki/朱元璋"
+    },
+    {
+      "name": "吴敬梓",
+      "era": "清",
+      "note": "《儒林外史》作者，全椒人。",
+      "source": "https://zh.wikipedia.org/wiki/吴敬梓"
+    }
+  ],
   "heritage": [
     {
       "name": "凤阳民歌",
@@ -148,6 +161,10 @@
     {
       "name": "明光酒",
       "note": "滁州地方名酒，产自明光市。"
+    },
+    {
+      "name": "小龙虾",
+      "note": "滁州盛产螯虾，俗称小龙虾。"
     }
   ],
   "districts": [
@@ -184,7 +201,16 @@
       "name": "明光市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341100-1.jpg",
+      "caption": "醉翁亭",
+      "credit": "Zhou Guanhuai",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E7%9C%81%E6%BB%81%E5%B7%9E%E5%B8%82%E9%86%89%E7%BF%81%E4%BA%AD.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%E5%AE%89%E5%BE%BD%E7%9C%81%E6%BB%81%E5%B7%9E%E5%B8%82%E9%86%89%E7%BF%81%E4%BA%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "滁州市 — 维基百科",
@@ -234,7 +260,35 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "凤阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/凤阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "全椒县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/全椒县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "朱元璋 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/朱元璋",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "吴敬梓 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吴敬梓",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-13"
 }

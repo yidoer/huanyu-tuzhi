@@ -129,7 +129,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341022-1.jpg",
+      "caption": "齐云山石刻",
+      "credit": "Poorjohnny",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%BD%90%E4%BA%91%E5%B1%B1%E7%9F%B3%E5%88%BB.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%E9%BD%90%E4%BA%91%E5%B1%B1%E7%9F%B3%E5%88%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "休宁县 — 维基百科",

@@ -245,7 +245,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341524-1.jpg",
+      "caption": "响洪甸水库",
+      "credit": "《人民画报》",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:1964-08_1964%E5%B9%B4_%E6%B7%AE%E6%B2%B3%E5%93%8D%E6%B4%AA%E7%94%B8%E6%B0%B4%E5%BA%93.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/91/1964-08_1964%E5%B9%B4_%E6%B7%AE%E6%B2%B3%E5%93%8D%E6%B4%AA%E7%94%B8%E6%B0%B4%E5%BA%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "金寨县 — 维基百科",

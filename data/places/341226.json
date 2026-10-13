@@ -61,32 +61,32 @@
   "people": [
     {
       "name": "管仲",
-      "era": "",
-      "note": "见颍上县条目「名人」节所列；境内管鲍祠即祀管仲、鲍叔牙。",
-      "source": "https://zh.wikipedia.org/wiki/颍上县"
+      "era": "春秋",
+      "note": "颍上人，春秋时期齐国政治家，辅佐齐桓公成为春秋首霸；境内管鲍祠即祀管仲与鲍叔牙。",
+      "source": "https://zh.wikipedia.org/wiki/管仲"
     },
     {
       "name": "鲍叔牙",
-      "era": "",
-      "note": "见颍上县条目「名人」节所列；境内管鲍祠即祀管仲、鲍叔牙。",
-      "source": "https://zh.wikipedia.org/wiki/颍上县"
+      "era": "春秋",
+      "note": "颍上人，春秋时期齐国大夫，以知人荐贤著称。",
+      "source": "https://zh.wikipedia.org/wiki/鲍叔牙"
     },
     {
       "name": "甘茂",
-      "era": "",
-      "note": "见颍上县条目「名人」节所列。",
-      "source": "https://zh.wikipedia.org/wiki/颍上县"
+      "era": "战国",
+      "note": "颍上人，战国时期秦国名将、丞相。",
+      "source": "https://zh.wikipedia.org/wiki/甘茂"
     },
     {
       "name": "甘罗",
-      "era": "",
-      "note": "见颍上县条目「名人」节所列。",
-      "source": "https://zh.wikipedia.org/wiki/颍上县"
+      "era": "战国",
+      "note": "颍上人，甘茂之孙，相传十二岁出使赵国有功，被秦封为上卿。",
+      "source": "https://zh.wikipedia.org/wiki/甘罗"
     },
     {
       "name": "官俊亭",
-      "era": "",
-      "note": "见颍上县条目「名人」节所列。",
+      "era": "近现代",
+      "note": "颍上人，中国人民解放军将领，见条目「名人」节。",
       "source": "https://zh.wikipedia.org/wiki/颍上县"
     }
   ],
@@ -135,7 +135,35 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "管仲 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/管仲",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "鲍叔牙 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鲍叔牙",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "甘茂 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/甘茂",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "甘罗 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/甘罗",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-13"
 }
