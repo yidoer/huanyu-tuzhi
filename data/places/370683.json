@@ -1,0 +1,183 @@
+{
+  "adcode": "370683",
+  "name": "莱州市",
+  "alias": "旧名掖县",
+  "level": "county",
+  "parent": "370600",
+  "center": [
+    119.942135,
+    37.182725
+  ],
+  "status": "草稿",
+  "summary": "莱州市，旧名掖县，中华人民共和国山东省县级市，由烟台市代管，位于渤海莱州湾东岸，总面积 1,878 平方公里。史上属于过国、莱侯国、莱子国、掖邑等国，西汉初年即置掖县，1988 年掖县改县级莱州市。",
+  "stats": {
+    "面积": "1,878 平方千米",
+    "常住人口": "824,708 人（2020 年第七次全国人口普查）",
+    "政府驻地": "文昌路街道府前街 96 号",
+    "所属": "山东省烟台市",
+    "行政区划": "6 个街道、11 个镇",
+    "民族": "有汉、满、回、朝鲜等 10 个民族"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（烟台市域值）",
+    "年平均气温": "11.8℃（烟台市域值）",
+    "年降水量": "651.9 毫米（烟台市域值）"
+  },
+  "admin": "莱州市下辖 6 个街道办事处、11 个镇，市人民政府驻文昌路街道府前街 96 号。",
+  "history": "莱州史上属于过国、莱侯国、莱子国、掖邑等国；西汉初年即置掖县，属东莱郡、光州、莱州、莱州府；1988 年掖县改县级莱州市。",
+  "timeline": [
+    {
+      "period": "西汉初年",
+      "event": "置掖县，属东莱郡。",
+      "source": "https://zh.wikipedia.org/wiki/莱州市"
+    },
+    {
+      "period": "1988年",
+      "event": "掖县改县级莱州市。",
+      "source": "https://zh.wikipedia.org/wiki/莱州市"
+    }
+  ],
+  "layout": "莱州市位于胶东半岛的西北部，濒临莱州湾，东面分别和招远市、莱西市接壤，东北与龙口市接壤，南面与平度市为邻，西南面隔胶莱河与昌邑市隔河相望。境内有云峰山、道士谷、三山岛、芙蓉岛等名胜。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "神仙洞石窟造像",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "蒜园子遗址",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "当利故城址",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "毛纪、毛敏墓",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "盖平山摩崖石造像",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "刘子山旧宅",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "四角埠古墓群",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "曲松龄旧居",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "玉皇顶烈士陵园",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "汇昶商号旧址",
+      "level": "山东省文物保护单位",
+      "where": "莱州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "云峰山、天柱山摩崖石刻",
+      "level": "全国重点文物保护单位",
+      "where": "莱州市",
+      "desc": "北魏；石刻及其他。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "道情戏（蓝关戏）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-71，新增项目，申报地区山东省莱州市，保护单位莱州市文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "草编（莱州草辫）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-54，新增项目，申报地区山东省莱州市，保护单位莱州市文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "石雕（掖县滑石雕刻）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-56，新增项目，申报地区山东省莱州市，保护单位莱州市文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "莱州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莱州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "烟台市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/烟台市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,303 @@
+{
+  "adcode": "370786",
+  "name": "昌邑市",
+  "alias": "古称鄑邑、都昌",
+  "level": "county",
+  "parent": "370700",
+  "center": [
+    119.394502,
+    36.854937
+  ],
+  "status": "草稿",
+  "summary": "昌邑市，古称鄑邑、都昌，是潍坊市下辖的一个县级市，在中国山东省北部偏东，东与莱州市、平度市以胶莱河为界，南与高密市毗连，西与潍坊市坊子区、寒亭区为邻，北濒莱州湾。境内属龙山文化和大汶口文化，迄今已有 2200 多年的建制历史。",
+  "stats": {
+    "面积": "1,627.5 平方千米",
+    "常住人口": "53.71 万人（2022 年末）",
+    "所属": "山东省潍坊市",
+    "行政区划": "3 个街道、6 个镇",
+    "方言": "胶辽官话青州片莱昌小片",
+    "地区生产总值": "297.95 亿元"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候",
+    "年平均气温": "12.3℃（潍坊市域值）",
+    "年降水量": "655.8 毫米（潍坊市域值）",
+    "四季特征": "季节变化明显，雨热同期"
+  },
+  "admin": "昌邑市下辖柳疃、卜庄、北孟、饮马、龙池、下营 6 个镇和奎聚、都昌、围子 3 个街道办事处，市政府驻奎聚街道。",
+  "history": "昌邑属龙山文化和大汶口文化，古称密乡、都昌。秦始皇二十六年（前 221 年）灭齐归秦，置都昌县，属胶东郡（又说齐郡）；北宋建隆三年（962 年）经青州北海县建为北海军，置昌邑县；1994 年 6 月 10 日撤销昌邑县，设立县级昌邑市，迄今已有 2200 多年的建制历史。行政区划上，1990 年代各乡镇先后撤乡设镇；2007 年原岞山、丈岭等地划归潍坊市峡山经济发展区；2010 年 5 月撤销围子镇，设立围子街道办事处。",
+  "timeline": [
+    {
+      "period": "前221年",
+      "event": "秦始皇二十六年灭齐归秦，置都昌县，属胶东郡（又说齐郡）。",
+      "source": "https://zh.wikipedia.org/wiki/昌邑市"
+    },
+    {
+      "period": "962年",
+      "event": "北宋建隆三年经青州北海县建为北海军，置昌邑县。",
+      "source": "https://zh.wikipedia.org/wiki/昌邑市"
+    },
+    {
+      "period": "1994年6月10日",
+      "event": "撤销昌邑县，设立县级昌邑市。",
+      "source": "https://zh.wikipedia.org/wiki/昌邑市"
+    },
+    {
+      "period": "2010年5月",
+      "event": "撤销围子镇，设立围子街道办事处。",
+      "source": "https://zh.wikipedia.org/wiki/昌邑市"
+    }
+  ],
+  "layout": "昌邑市位于莱州湾南岸，西临寒亭区、坊子区，南临峡山生态经济开发区，东南靠高密市，东与青岛市平度市、烟台市莱州市交界；南北狭长。地势自南而北逐渐降低：南部为低山丘陵区，中部为平原区，北部为洼地海滩，北部因受盐碱侵蚀多盐田、渔业养殖场。潍河纵贯南北，是昌邑的母亲河；丰产河、漩河等小河沟独流入海；虞河、胶莱河作为与寒亭区、青岛平度市等的界河；峡山水库灌区各级灌渠遍布全境，引黄济青、济烟干渠横贯东西。山峦主要分布在南部，有博陆山、青龙山、青山等，市区东部有文山；北部油气资源和地下卤水资源丰富。",
+  "customs": "昌邑丝绸为当地传统名产；昌邑丝绸、昌邑大对虾、昌邑梭子蟹均为中国地理标志产品。",
+  "sights": [
+    {
+      "name": "姜氏祠堂",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东利渔盐业遗址群",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "都昌故城",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "火道—廒里盐业遗址群",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "山阳遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "下营海关衙署及下营古港",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "鄑邑故城遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "黄福家族墓",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "黄元御墓",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "辛置墓群",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "兴福墓群",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东白塔陈氏家庙",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "傅振邦故居（含墓园）",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西金台李氏民居",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小南孟刘氏家庙",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "昌邑峡山灌区工程",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "陈干故居（含墓园）",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "姜泊民居",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "齐西民居",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "潍河碉堡群",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西黄埠天主教堂",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "夏店民居",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "徐长庚故居",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "新河桥遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "董家庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "李福泽故居",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "史家庄大屋",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马渠村革命旧址",
+      "level": "山东省文物保护单位",
+      "where": "昌邑市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "昌邑县抗日殉国烈士祠",
+      "level": "全国重点文物保护单位",
+      "where": "昌邑市",
+      "desc": "1945年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "昌邑大对虾",
+      "note": "中国地理标志产品。"
+    },
+    {
+      "name": "昌邑梭子蟹",
+      "note": "中国地理标志产品。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "昌邑市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/昌邑市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "潍坊市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/潍坊市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

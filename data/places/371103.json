@@ -1,0 +1,79 @@
+{
+  "adcode": "371103",
+  "name": "岚山区",
+  "alias": "",
+  "level": "county",
+  "parent": "371100",
+  "center": [
+    119.315844,
+    35.119794
+  ],
+  "status": "草稿",
+  "summary": "岚山区是中国山东省日照市所辖市辖区，地处鲁东南，东临黄海。总面积为 759 平方公里，区人民政府驻岚山路 1 号。2021 年户籍总人口 43.62 万人，2020 年第七次全国人口普查常住人口 379,308 人。",
+  "stats": {
+    "面积": "759 平方公里（信息框另作 408 平方公里）",
+    "户籍人口": "43.62 万人（2021 年）",
+    "常住人口": "379,308 人（2020 年第七次全国人口普查）",
+    "行政区划": "2 个街道办事处、6 个镇、1 个乡",
+    "政府驻地": "岚山路 1 号",
+    "所属": "山东省日照市"
+  },
+  "climate": {},
+  "admin": "岚山区下辖 2 个街道办事处、6 个镇、1 个乡。前三岛乡为边界未决地区，由江苏省连云港市连云区实际控制。",
+  "history": "",
+  "timeline": [],
+  "layout": "岚山区地处鲁东南，东临黄海，区人民政府驻岚山路 1 号。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "海上碑",
+      "level": "山东省文物保护单位",
+      "where": "岚山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "山东军区机关驻地旧址",
+      "level": "山东省文物保护单位",
+      "where": "岚山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "相林墓",
+      "level": "山东省文物保护单位",
+      "where": "岚山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "岚山区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/岚山区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "日照市行政区划边界（DataV.GeoAtlas，见日照市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/371100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

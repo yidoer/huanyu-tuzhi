@@ -33,6 +33,12 @@ ANHUI_CITIES = [
 CHINA = "100000"
 HENAN = "410000"
 ANHUI = "340000"
+SHANDONG = "370000"
+SHANDONG_CITIES = [
+    "370100", "370200", "370300", "370400", "370500", "370600",
+    "370700", "370800", "370900", "371000", "371100", "371300",
+    "371400", "371500", "371600", "371700",
+]
 
 # 全国 34 个省级行政区（23 省、5 自治区、4 直辖市、2 特别行政区）
 PROVINCES = [
@@ -73,6 +79,7 @@ def main() -> int:
     ap.add_argument("--adcode", nargs="*", default=[], help="要抓取的 adcode")
     ap.add_argument("--henan", action="store_true", help="抓取河南全省及 18 市")
     ap.add_argument("--anhui", action="store_true", help="抓取安徽全省及 16 市")
+    ap.add_argument("--shandong", action="store_true", help="抓取山东全省及 16 市")
     ap.add_argument("--provinces", action="store_true", help="抓取全国 34 个省级行政区边界")
     ap.add_argument("--china", action="store_true",
                     help="抓取中国 + 34 省 + 河南各市（全国下钻骨架）")
@@ -83,6 +90,8 @@ def main() -> int:
         targets = [CHINA, HENAN] + HENAN_CITIES
     if args.anhui:
         targets = [CHINA, ANHUI] + ANHUI_CITIES
+    if args.shandong:
+        targets = [CHINA, SHANDONG] + SHANDONG_CITIES
     if args.provinces:
         targets = [CHINA] + PROVINCES
     if args.china:

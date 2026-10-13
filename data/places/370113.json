@@ -1,0 +1,226 @@
+{
+  "adcode": "370113",
+  "name": "长清区",
+  "alias": "",
+  "level": "county",
+  "parent": "370100",
+  "center": [
+    116.74588,
+    36.561049
+  ],
+  "status": "草稿",
+  "summary": "长清区是山东省济南市下辖的市辖区，以境内齐长城和清水命名。隋朝设长清县属济北郡，2001 年撤销长清县设立济南市长清区。区内有旅游文物景点 47 处、重点文物保护单位 52 处（全国重点文物保护单位 4 处、省级 6 处、市级 16 处），灵岩寺在其境内。",
+  "stats": {
+    "面积": "1,178 平方千米（正文）／1,208.59 平方千米（济南市行政区划表）",
+    "常住人口": "595,549 人（2020 年第七次全国人口普查）",
+    "政府驻地": "文昌街道清河街 2517 号",
+    "所属": "山东省济南市",
+    "行政区划": "4 个街道、5 个镇（正文）／7 个街道、3 个镇（济南市行政区划表）",
+    "地区生产总值": "456.0 亿元（2024 年，占全市 3.37%）",
+    "文物": "旅游文物景点 47 处，重点文物保护单位 52 处（全国重点 4 处、省级 6 处、市级 16 处）"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（济南市域值）",
+    "年平均气温": "13.6℃（济南市域值）",
+    "年降水量": "614.0 毫米（济南市域值）",
+    "无霜期": "235 天（济南市域值）"
+  },
+  "admin": "长清区下辖 4 个街道、5 个镇（37/01/13）；济南市行政区划表列为 7 个街道、3 个镇。",
+  "history": "长清区原为长清县，得名于过境的小清河。秦朝时这一带隶属东郡；西汉设卢县，其管辖范围包含长清全境；隋朝时卢县部分被划出，始设长清县，同属济北郡；唐初从长清县中分出山茌县（唐玄宗时改为丰齐县，唐宪宗时又重新并入长清县），此时长清归郓州管辖；北宋至金时隶属济南府。2001 年 6 月国务院批示同意撤销长清县，设立济南市长清区。济南地铁 1 号线途经长清区，在长清东部的大学城、创新谷等片区设站。《明史》誉为「西南大将之冠」的魯欽与王學德均为长清人物。",
+  "timeline": [
+    {
+      "period": "隋朝",
+      "event": "卢县部分划出，始设长清县，属济北郡。",
+      "source": "https://zh.wikipedia.org/wiki/长清区"
+    },
+    {
+      "period": "北宋至金",
+      "event": "长清县隶属济南府。",
+      "source": "https://zh.wikipedia.org/wiki/长清区"
+    },
+    {
+      "period": "2001 年 6 月",
+      "event": "国务院批示同意撤销长清县，设立济南市长清区。",
+      "source": "https://zh.wikipedia.org/wiki/长清区"
+    }
+  ],
+  "layout": "长清区位于济南市西南部，区境有旅游文物景点 47 处、重点文物保护单位 52 处，全国重点文物保护单位 4 处。引黄河水的玉清湖水库位于槐荫区与长清区交界处。济南地铁 1 号线自长清东部的大学城、创新谷等片区通往市区。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "小屯遗址",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张官遗址",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大柳杭遗址",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "月庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "石佛堂",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "五峰山洞真观",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "长清县学文庙大成殿",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大峰山古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小娄峪古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "陈庄龙兴寺丈九佛",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王泉摩崖造像",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "万德西南遗址",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张营遗址",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "方峪建筑群",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "津浦铁路万德火车站旧址",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "史元厚烈士纪念堂",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大峰山革命旧址",
+      "level": "山东省文物保护单位",
+      "where": "长清区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "汉济北王墓",
+      "level": "全国重点文物保护单位",
+      "where": "济南市长清区",
+      "desc": "西汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "魯欽",
+      "era": "明",
+      "note": "长清人，《明史》誉为西南大将之冠。",
+      "source": "https://zh.wikipedia.org/wiki/魯欽"
+    },
+    {
+      "name": "王學德",
+      "era": "近现代",
+      "note": "长清人，见长清区人物志。",
+      "source": "https://zh.wikipedia.org/wiki/王學德"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "长清区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/长清区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济南市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济南市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,150 @@
+{
+  "adcode": "370402",
+  "name": "市中区",
+  "alias": "",
+  "level": "county",
+  "parent": "370400",
+  "center": [
+    117.557281,
+    34.856651
+  ],
+  "status": "草稿",
+  "summary": "市中区是山东省枣庄市下辖的市辖区，为枣庄老城区之一，1976 年 7 月 12 日设立。1878 年中兴煤矿公司成立时矿厂即位于峄县北部的枣庄镇，即今枣庄市市中区。2004 年枣庄市政府由市中区迁至薛城区。",
+  "stats": {
+    "面积": "373.86 平方千米（枣庄市行政区划表）",
+    "常住人口": "613,015 人（枣庄市行政区划表，2020 年第七次全国人口普查）",
+    "政府驻地": "龙山路街道",
+    "邮政编码": "277101",
+    "所属": "山东省枣庄市",
+    "行政区划": "6 个街道、5 个镇",
+    "方言": "中原官话郑曹片、蔡鲁片"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（枣庄市域值）",
+    "四季特征": "冬季寒冷干燥，夏季高温多雨（枣庄市域值）"
+  },
+  "admin": "市中区下辖 6 个街道、5 个镇。区人民政府驻龙山路街道，邮政编码 277101。",
+  "history": "1976 年 7 月 12 日设立市中区，将齐村区所辖部分划归市中区。1878 年中兴煤矿公司成立，矿厂位于山东峄县北部的枣庄镇（今枣庄市市中区）；中兴煤矿是中国近代最早完全由中国人自办民族资本独立经营的大型煤矿，旧中国唯一由民族资本经营的最大私营煤矿，中国历史上第一家股份制企业、第一家机械化采煤企业。20 世纪末 21 世纪初枣庄城市发展中心逐步向西部发展，2004 年枣庄市政府从市中区搬迁至薛城区。枣庄新城区包括薛城区、高新区，与东部的市中区、峄城区共同形成「中心城区」。区内有枣庄东湖公园和温泉小镇。",
+  "timeline": [
+    {
+      "period": "1878 年",
+      "event": "中兴煤矿公司成立，矿厂位于山东峄县北部的枣庄镇（今市中区）。",
+      "source": "https://zh.wikipedia.org/wiki/枣庄市"
+    },
+    {
+      "period": "1976 年 7 月 12 日",
+      "event": "设立市中区，将齐村区所辖部分划归市中区。",
+      "source": "https://zh.wikipedia.org/wiki/枣庄市"
+    },
+    {
+      "period": "2004 年",
+      "event": "枣庄市政府由市中区搬迁至薛城区。",
+      "source": "https://zh.wikipedia.org/wiki/枣庄市"
+    }
+  ],
+  "layout": "市中区地处枣庄市中部，与薛城区、高新区共同构成枣庄新城区景观，并与峄城区共同形成「中心城区」。区内有枣庄东湖公园和温泉小镇（均为国家 4A 级景区）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "苏鲁豫皖边区特工委旧址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "国际洋行旧址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "铁道游击队旧址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南大堰遗址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王鼎铭墓地",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "白骨塔",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王沟石桥",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "电光楼",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中兴煤矿公司旧址",
+      "level": "全国重点文物保护单位",
+      "where": "枣庄市市中区",
+      "desc": "1899年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370402-1.jpg",
+      "caption": "铁道游击队旧址",
+      "credit": "Huanokinhejo",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%93%81%E9%81%93%E6%B8%B8%E5%87%BB%E9%98%9F%E7%AE%97%E7%9B%98.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E9%93%81%E9%81%93%E6%B8%B8%E5%87%BB%E9%98%9F%E7%AE%97%E7%9B%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "枣庄市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/枣庄市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

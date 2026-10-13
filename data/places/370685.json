@@ -1,0 +1,142 @@
+{
+  "adcode": "370685",
+  "name": "招远市",
+  "alias": "中国金都",
+  "level": "county",
+  "parent": "370600",
+  "center": [
+    120.403142,
+    37.364919
+  ],
+  "status": "草稿",
+  "summary": "招远市是中国山东省烟台市所辖的一个县级市，以出产黄金闻名，被誉为「中国金都」。市人民政府驻罗峰街道，1992 年 3 月撤县设市。",
+  "stats": {
+    "面积": "1,432.32 平方千米",
+    "常住人口": "543,127 人（2020 年第七次全国人口普查）",
+    "政府驻地": "罗峰街道",
+    "所属": "山东省烟台市",
+    "行政区划": "5 个街道、9 个镇（正文；信息框另作 4 个街道、9 个镇）",
+    "地区生产总值": "682.16 亿元"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（烟台市域值）",
+    "年平均气温": "11.8℃（烟台市域值）",
+    "年降水量": "651.9 毫米（烟台市域值）"
+  },
+  "admin": "招远市下辖 5 个街道办事处、9 个镇（正文；信息框作 4 个街道、9 个镇），市人民政府驻罗峰街道。",
+  "history": "招远市以出产黄金闻名，被誉为「中国金都」。2018 年 10 月入选「综合实力百强县」、全国绿色发展百强县市、全国科技创新百强县市、全国新型城镇化质量百强县市；2018 年 11 月入选 2018 年工业百强县（市）、中国城市全面小康指数前 100 名。黄金、食品、橡胶、机械、电子是招远市的五大支柱产业。",
+  "timeline": [
+    {
+      "period": "2014年",
+      "event": "发生招远麦当劳杀人事件（条目《事件》节所列）。",
+      "source": "https://zh.wikipedia.org/wiki/招远市"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "辛庄墓群",
+      "level": "山东省文物保护单位",
+      "where": "招远市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "毕郭墓群",
+      "level": "山东省文物保护单位",
+      "where": "招远市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "招远金矿近代采掘基址群",
+      "level": "山东省文物保护单位",
+      "where": "招远市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "齐山抗战烈士陵园",
+      "level": "山东省文物保护单位",
+      "where": "招远市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "罗山班仙洞建筑群",
+      "level": "山东省文物保护单位",
+      "where": "招远市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "曲城故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "招远市",
+      "desc": "西周至北齐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "黄金溜槽堆石砌灶冶炼技艺",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-116，新增项目，申报地区山东省招远市，保护单位招远市阜山镇九曲蒋家村村民委员会。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "龙口粉丝传统制作技艺",
+      "level": "国家级（第四批，2014）",
+      "note": "传统技艺类，项目编号 Ⅷ-234，新增项目，申报地区山东省招远市，保护单位烟台双塔食品股份有限公司。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "龙口粉丝",
+      "note": "招远为主要产地之一，双塔食品为其龙口粉丝及豆制品生产企业。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "招远市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/招远市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "烟台市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/烟台市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

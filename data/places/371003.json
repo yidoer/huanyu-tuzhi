@@ -1,0 +1,238 @@
+{
+  "adcode": "371003",
+  "name": "文登区",
+  "alias": "原名文登市、文登县",
+  "level": "county",
+  "parent": "371000",
+  "center": [
+    122.057139,
+    37.196211
+  ],
+  "status": "草稿",
+  "summary": "文登区在中国山东省东部、南临黄海，是威海市下辖的市辖区。位于山东半岛东端，西阻于昆嵛山，与烟台市牟平区和乳山市相接，北连威海市环翠区，东邻荣成市，南濒黄海。文登海岸线 155.88 公里；距威海市区直线距离 36 公里，省会济南 450 公里，首都北京 802 公里。地形以低山丘陵为主，瓷土矿储量丰富。区境东部有威海机场。区境西部的昆嵛山上有世所仅有的老子《道德经》摩崖石刻，金代王重阳在此山中收徒「全真七子」，开创了道教的真道。",
+  "stats": {
+    "户籍人口": "524,255 人（2020 年第七次全国人口普查）；52.43 万人",
+    "行政区划": "3 个街道办事处、12 个镇",
+    "所属": "山东省威海市",
+    "建县": "568 年（北齐天统四年）",
+    "年平均气温": "11℃",
+    "年降水量": "827 毫米",
+    "海岸线长度": "155.88 公里"
+  },
+  "climate": {
+    "年平均气温": "11℃",
+    "年降水量": "827 毫米"
+  },
+  "admin": "",
+  "history": "周代这里先后属莱国、牟国、齐国地；汉代属不夜县、昌阳县地；三国魏时分属牟平县、观阳县。北齐天统四年（568 年），析两县地置文登县。「文登」一名源自境内的文登山，据《太平寰宇记》记载，秦始皇曾东巡至此，召集文人登城东之山为其论功颂德，自此山名文登，后来县亦以山名。北齐时文登县境面积最大，烟台市福山区以东均属文登县，现威海市尽属之，后辖区面积逐步缩小。唐朝武德四年（621 年）废东莱郡，置莱州、登州，文登县属登州；贞观元年（627 年）废登州，文登县属莱州；武周如意元年（692 年）割莱州之黄县、牟平、文登复置登州；天宝时改属东牟郡。明朝初年属莱州府，后属登州府。清朝雍正十三年（1735 年），以县东部置荣成县；光绪二十四年（1898 年）7 月 1 日，英国租借其境内的威海卫。1941 年 12 月，中共政权以文登县西部和牟平县东部置文西县（1945 年改为昆嵛县）。1956 年，文登县和昆嵛县合并。1987 年属威海市。1988 年撤文登县设文登市，为隶属于烟台市的县级市——条目原文如此；2014 年撤销文登市，设立威海市文登区。",
+  "timeline": [
+    {
+      "period": "北齐天统四年（568 年）",
+      "event": "析牟平、观阳两县地置文登县，县名源自境内的文登山。",
+      "source": "https://zh.wikipedia.org/wiki/文登区"
+    },
+    {
+      "period": "唐武德四年（621 年）",
+      "event": "废东莱郡，置莱州、登州，文登县属登州。",
+      "source": "https://zh.wikipedia.org/wiki/文登区"
+    },
+    {
+      "period": "武周如意元年（692 年）",
+      "event": "割莱州之黄县、牟平、文登复置登州。",
+      "source": "https://zh.wikipedia.org/wiki/文登区"
+    },
+    {
+      "period": "清雍正十三年（1735 年）",
+      "event": "以县东部置荣成县。",
+      "source": "https://zh.wikipedia.org/wiki/文登区"
+    },
+    {
+      "period": "光绪二十四年（1898 年）7 月 1 日",
+      "event": "英国租借其境内的威海卫。",
+      "source": "https://zh.wikipedia.org/wiki/文登区"
+    },
+    {
+      "period": "1988 年",
+      "event": "撤文登县，设文登市。",
+      "source": "https://zh.wikipedia.org/wiki/文登区"
+    },
+    {
+      "period": "2014 年",
+      "event": "撤销文登市，设立威海市文登区。",
+      "source": "https://zh.wikipedia.org/wiki/文登区"
+    }
+  ],
+  "layout": "文登区位于山东半岛东端，南临黄海，西阻于昆嵛山，与烟台市牟平区和乳山市相接，北连威海市环翠区，东邻荣成市。海岸线 155.88 公里；距威海市区直线距离 36 公里，省会济南 450 公里，首都北京 802 公里。地形以低山丘陵为主，瓷土矿储量丰富。区境东部有威海机场。",
+  "customs": "区境西部的昆嵛山上有世所仅有的老子《道德经》摩崖石刻，金代王重阳在此山中收徒「全真七子」，开创了道教的全真道，今存朝阳洞、东华洞等古迹。文登区为山东省实力最强的三个县级行政区之一，因濒临黄海渔业发达；农业以渔业和粮食、水果种植为主，主产小麦、玉米、花生、苹果、奶山羊、鱼类、对虾、贝类等。",
+  "sights": [
+    {
+      "name": "天福山革命遗址",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "沙里店遗址",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大宋家遗址",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "脉田遗址",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "石羊汉墓群",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "店子张氏宗祠",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "柳营丛氏宗祠",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "万家梁氏庄园",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "文登万字会旧址",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "昆嵛山长城遗址",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "旸里店古墓群",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "丛镜月旧居",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "天福山中学建筑群",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "软枣林宫氏古墓群",
+      "level": "山东省文物保护单位",
+      "where": "文登区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "圣经山摩崖",
+      "level": "全国重点文物保护单位",
+      "where": "文登市",
+      "desc": "金至元；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "王玄甫",
+      "era": "道教祖师",
+      "note": "道教全真道北宗所尊的始祖（东华帝君），文登区维基条目列为该区著名人物；全真道发祥地昆嵛山在区境西部。",
+      "source": "https://zh.wikipedia.org/wiki/文登区"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "秃尾巴老李的传说",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-46，新增项目，申报地区山东省文登市，保护单位威海市文登区文化馆（威海市文登区非物质文化遗产保护中心、威海市文登区美术馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "文登区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/文登区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "文登市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/文登市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "威海市行政区划边界（DataV.GeoAtlas，见威海市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/371000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "文化和旅游部·中国非物质文化遗产网",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

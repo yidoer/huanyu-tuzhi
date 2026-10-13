@@ -1,0 +1,113 @@
+{
+  "adcode": "370502",
+  "name": "东营区",
+  "alias": "",
+  "level": "county",
+  "parent": "370500",
+  "center": [
+    118.507543,
+    37.461567
+  ],
+  "status": "草稿",
+  "summary": "东营区是山东省东营市下辖的市辖区，为东营市中心城区、全市政治、经济、文化中心。面积 1,155 平方公里。",
+  "stats": {
+    "面积": "1,155 平方千米",
+    "常住人口": "547,643 人（2020 年第七次全国人口普查）",
+    "所属": "山东省东营市",
+    "行政区划": "6 个街道、4 个镇"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（东营市域值）",
+    "年平均气温": "13.1℃（东营市域值）",
+    "年降水量": "559.3 毫米（东营市域值）"
+  },
+  "admin": "东营区下辖 6 个街道办事处、4 个镇。",
+  "history": "东营区为东营市中心城区。1983 年 10 月 15 日东营市正式挂牌成立，辖东营、牛庄、河口 3 个区；1987 年 6 月牛庄区并入东营区。山东地方戏曲吕剧的发源地牛庄镇时家村现已划归东营区，东营区因此有「吕剧之乡」的渊源。",
+  "timeline": [
+    {
+      "period": "1983年10月15日",
+      "event": "东营市正式挂牌成立，辖东营、牛庄、河口 3 个区，东营区为其一。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    },
+    {
+      "period": "1987年6月",
+      "event": "牛庄区并入东营区。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    }
+  ],
+  "layout": "东营区地处黄河三角洲，为东营市中心城区。市境黄河以南属淮河流域，有小清河、支脉河、广利河等（东营市域）。",
+  "customs": "山东地方戏曲吕剧的发源地——牛庄镇时家村，现已划归东营区，东营区因此有「吕剧之乡」的称誉。",
+  "sights": [
+    {
+      "name": "牛庄烈士祠",
+      "level": "山东省文物保护单位",
+      "where": "东营区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "胜利油田功勋井",
+      "level": "山东省文物保护单位",
+      "where": "东营区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "刘集遗址",
+      "level": "山东省文物保护单位",
+      "where": "东营区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "吕剧",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-116，新增项目，申报地区山东省东营市东营区，保护单位东营市东营区文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "东营区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东营区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "东营市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东营市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "广饶县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广饶县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

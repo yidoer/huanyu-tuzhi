@@ -1,0 +1,301 @@
+{
+  "adcode": "370829",
+  "name": "嘉祥县",
+  "alias": "",
+  "level": "county",
+  "parent": "370800",
+  "center": [
+    116.342885,
+    35.398098
+  ],
+  "status": "草稿",
+  "summary": "嘉祥县是中国山东省济宁市所辖的一个县，位于山东省济宁市西部，属黄河冲积平原，总面积为 975 平方公里。相传春秋时期鲁哀公西取狩猎获一麒麟，取嘉美祥瑞之意而得名；嘉祥是古代儒家四圣（孔子、孟子、曾子、颜子）之一曾子的故里，境内有武氏墓群石刻、曾庙、青山寺等古迹。",
+  "stats": {
+    "面积": "975 平方千米",
+    "常住人口": "700,149 人（2020 年第七次全国人口普查）",
+    "政府驻地": "嘉祥街道",
+    "所属": "山东省济宁市",
+    "行政区划": "3 个街道、12 个镇"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（济宁市域值）",
+    "年平均气温": "14.4℃（济宁市域值）",
+    "年降水量": "667.9 毫米（济宁市域值）"
+  },
+  "admin": "嘉祥县下辖 3 个街道办事处、12 个镇，县人民政府驻嘉祥街道。",
+  "history": "从双凤村和长直集村发掘的石刀、石斧、石凿等文物验证，嘉祥县远在新石器时代就有人聚居。相传春秋时期鲁哀公西取狩猎，获一麒麟，取嘉美祥瑞之意，而得「嘉祥」之名。嘉祥是古代儒家四圣（孔子、孟子、曾子、颜回）之一曾子的故里，曾子弟子乐正子春、公明仪、公明宣、沈犹行、阳明夫、子襄等也是嘉祥人。西周时属兖州，春秋时属鲁国南武城，战国时属齐国，秦朝时属薛郡爱戚县；三国（曹魏）时属兖州山阳郡巨野县，公元 265 年（西晋泰始元年）属兖州高平国巨野县。",
+  "timeline": [
+    {
+      "period": "春秋时期",
+      "event": "鲁哀公西取狩猎获一麒麟，取嘉美祥瑞之意而得「嘉祥」之名。",
+      "source": "https://zh.wikipedia.org/wiki/嘉祥县"
+    },
+    {
+      "period": "265年",
+      "event": "西晋泰始元年属兖州高平国巨野县。",
+      "source": "https://zh.wikipedia.org/wiki/嘉祥县"
+    }
+  ],
+  "layout": "嘉祥县位於山东省济宁市西部，属黄河冲积平原，总面积为 975 平方公里。境内有嘉祥武氏墓群石刻（俗称武梁祠，第一批全国重点文物保护单位）、曾庙（又称曾子庙、宗圣庙，2006 年列为国家级文物保护单位）、青山寺等古迹。",
+  "customs": "嘉祥是曾子故里，儒家孝文化传统深厚；境内曾庙为历代祭祀孔子著名高足曾参的专庙，位于嘉祥县城南 23 公里的曾子故里南武山南麓，是一处极具代表性的古代官式建筑群体，保留了鲜明的明代建筑风格。",
+  "sights": [
+    {
+      "name": "尖山崖墓",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "茅家堌堆墓群",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "郗鉴墓",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "焦国故城遗址",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "曾子墓",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "曹氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "岳氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "韩垓韩氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "冉子祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "汤山玉皇庙",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王桥刘氏民居",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "戏楼街戏楼",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "先贤高子祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张垓张氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "武翟山武氏墓群",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "梁海梁氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "梁街玉皇阁",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前张庄张氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "楚营楚氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大靳靳氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "嘉祥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "嘉祥武氏墓群石刻",
+      "level": "全国重点文物保护单位",
+      "where": "济宁市嘉祥县",
+      "desc": "东汉；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "曾庙",
+      "level": "全国重点文物保护单位",
+      "where": "嘉祥县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "青山寺",
+      "level": "全国重点文物保护单位",
+      "where": "嘉祥县",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "曾参",
+      "era": "春秋",
+      "note": "即曾子，儒家四圣之一，孔子弟子；嘉祥为其故里，境内有曾庙。",
+      "source": "https://zh.wikipedia.org/wiki/曾参"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "麒麟传说",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-43，新增项目，申报地区山东省嘉祥县，保护单位嘉祥县公共文化服务中心（嘉祥县图书馆、嘉祥县文化馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "鲁西南鼓吹乐",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐类，项目编号 Ⅱ-45，新增项目，申报地区山东省嘉祥县，保护单位嘉祥县公共文化服务中心（嘉祥县图书馆、嘉祥县文化馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "山东梆子",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-118，新增项目，申报地区山东省嘉祥县，保护单位嘉祥县山东梆子保护传承中心（嘉祥县山东梆子剧团）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "石雕（嘉祥石雕）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-56，新增项目，申报地区山东省嘉祥县，保护单位嘉祥县公共文化服务中心（嘉祥县图书馆、嘉祥县文化馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "鲁锦织造技艺",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-103，新增项目，申报地区山东省嘉祥县，保护单位嘉祥县公共文化服务中心（嘉祥县图书馆、嘉祥县文化馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370829-1.jpg",
+      "caption": "冉子祠",
+      "credit": "Shengruoyu",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%A5%A5%E5%8E%BF%E9%BB%84%E5%9E%93%E9%95%87%E5%86%89%E5%AD%90%E7%A5%A0.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/55/%E5%98%89%E7%A5%A5%E5%8E%BF%E9%BB%84%E5%9E%93%E9%95%87%E5%86%89%E5%AD%90%E7%A5%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "嘉祥县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/嘉祥县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济宁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "曾参 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/曾参",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

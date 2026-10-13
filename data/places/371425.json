@@ -1,0 +1,138 @@
+{
+  "adcode": "371425",
+  "name": "齐河县",
+  "alias": "",
+  "level": "county",
+  "parent": "371400",
+  "center": [
+    116.758394,
+    36.795497
+  ],
+  "status": "草稿",
+  "summary": "齐河县是中华人民共和国山东省德州市下属的一个县，位于德州市最南端，与济南隔黄河相望，总面积 1,411 平方千米。县人民政府驻晏城街道齐心大街 33 号。",
+  "stats": {
+    "面积": "1,411 平方千米",
+    "常住人口": "57.63 万人（2020 年第七次全国人口普查）",
+    "政府驻地": "晏城街道齐心大街 33 号",
+    "邮政编码": "251100",
+    "电话区号": "534",
+    "所属": "山东省德州市",
+    "行政区划": "2 个街道办事处、11 个镇、2 个乡",
+    "车牌代码": "鲁N"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（德州市域值）",
+    "年平均气温": "13.2℃（德州市域值）",
+    "年降水量": "565.7 毫米（德州市域值）"
+  },
+  "admin": "齐河县下辖 2 个街道办事处、11 个镇、2 个乡（37/14/25）。县人民政府驻晏城街道齐心大街 33 号。境内有山东文化艺术职业学院。",
+  "history": "春秋时期这里曾是齐国的领土，由于黄河位于县南，整个地区被称为齐河。1168 年（金世宗大定八年），齐河县成立。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "此地为齐国领土，因黄河位于县南，整个地区被称为齐河。",
+      "source": "https://zh.wikipedia.org/wiki/齐河县"
+    },
+    {
+      "period": "1168 年",
+      "event": "金世宗大定八年，齐河县成立。",
+      "source": "https://zh.wikipedia.org/wiki/齐河县"
+    }
+  ],
+  "layout": "齐河县位于德州市最南端，与济南隔黄河相望。交通方面有京沪铁路晏城站、石济客运专线齐河站。境内有泉城欧乐堡梦幻世界、泉城极地海洋世界景区两处 AAAA 级景区。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "尹屯遗址",
+      "level": "山东省文物保护单位",
+      "where": "齐河县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "冯李汉墓",
+      "level": "山东省文物保护单位",
+      "where": "齐河县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "武庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "齐河县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "赵官孟氏民居",
+      "level": "山东省文物保护单位",
+      "where": "齐河县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "齐河革命烈士纪念碑",
+      "level": "山东省文物保护单位",
+      "where": "齐河县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "晏城侵华日军飞机场旧址",
+      "level": "山东省文物保护单位",
+      "where": "齐河县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "刘安遗址",
+      "level": "山东省文物保护单位",
+      "where": "齐河县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马官屯遗址",
+      "level": "山东省文物保护单位",
+      "where": "齐河县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "赵官孟氏祠堂",
+      "level": "山东省文物保护单位",
+      "where": "齐河县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "齐河县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/齐河县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "德州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

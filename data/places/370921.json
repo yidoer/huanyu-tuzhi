@@ -1,0 +1,196 @@
+{
+  "adcode": "370921",
+  "name": "宁阳县",
+  "alias": "",
+  "level": "county",
+  "parent": "370900",
+  "center": [
+    116.799297,
+    35.76754
+  ],
+  "status": "草稿",
+  "summary": "宁阳县在中国山东省中部偏南、大汶河南岸，是泰安市所辖的一个县，东邻新泰市，西连汶上县，南与兖州市交界，东南与曲阜市、泗水县接壤，北以大汶河为界与岱岳区、肥城市相望。县人民政府驻文庙街道府前街 99 号。",
+  "stats": {
+    "面积": "1,124 平方千米",
+    "常住人口": "668,520 人（2020 年第七次全国人口普查）",
+    "政府驻地": "文庙街道府前街 99 号",
+    "所属": "山东省泰安市",
+    "行政区划": "2 个街道、9 个镇、1 个乡",
+    "方言": "中原官话兖菏片宁阳话",
+    "地区生产总值": "355 亿元"
+  },
+  "climate": {
+    "气候类型": "暖温带湿润季节性气候区，一年四季分明",
+    "年平均气温": "12.8℃（泰安市域值）",
+    "年降水量": "681.2 毫米（泰安市域值）"
+  },
+  "admin": "宁阳县下辖 2 个街道办事处、9 个镇、1 个乡，县人民政府驻文庙街道府前街 99 号。",
+  "history": "汉朝置宁阳县，北齐设平原县，隋改龚丘县，金复改宁阳县。县境内磁窑镇堡头村有新石器时代末期文化遗址，属于大汶口文化，该处遗址为大汶口文化最早发掘的遗址。",
+  "timeline": [
+    {
+      "period": "汉朝",
+      "event": "置宁阳县。",
+      "source": "https://zh.wikipedia.org/wiki/宁阳县"
+    },
+    {
+      "period": "北齐",
+      "event": "设平原县。",
+      "source": "https://zh.wikipedia.org/wiki/宁阳县"
+    },
+    {
+      "period": "隋",
+      "event": "改龚丘县。",
+      "source": "https://zh.wikipedia.org/wiki/宁阳县"
+    },
+    {
+      "period": "金",
+      "event": "复改宁阳县。",
+      "source": "https://zh.wikipedia.org/wiki/宁阳县"
+    }
+  ],
+  "layout": "宁阳县位于鲁中偏西、泰安市南部，境内地势东高西低，东部多为低山、丘陵，西部多为平原，主要地貌类型有低山、丘陵、平原和水面。县城距泰山 56 千米、曲阜 25 千米、水泊梁山 40 千米，处于泰山、曲阜、水泊梁山旅游三角中心。",
+  "customs": "宁阳县的蟋蟀有「江北第一虫」之称；另有宁阳弦子戏、宁阳渔鼓、伏山剪纸等传统文化。",
+  "sights": [
+    {
+      "name": "古磁窑址",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "潘茂村汉墓",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "宁阳灵山寺",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "宁阳文庙",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "宁阳禹王庙",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南陈村北窑址",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西太平窑址",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "义和寨寨墙",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "神童山观音庵",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "神童山摩崖石刻",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "堽城坝（闸）遗址",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "郕城故城",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "关圣帝君庙碑",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大孔扬水站",
+      "level": "山东省文物保护单位",
+      "where": "宁阳县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "宁阳颜子庙和颜林",
+      "level": "全国重点文物保护单位",
+      "where": "宁阳县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "宁阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宁阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "泰安市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泰安市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

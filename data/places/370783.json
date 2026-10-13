@@ -1,0 +1,169 @@
+{
+  "adcode": "370783",
+  "name": "寿光市",
+  "alias": "",
+  "level": "county",
+  "parent": "370700",
+  "center": [
+    118.736451,
+    36.874411
+  ],
+  "status": "草稿",
+  "summary": "寿光市位于中国山东省中北部，是潍坊市下辖的一个县级市，位于渤海莱州湾西南岸，是首批国家生态园林城市，也是中国重要的蔬菜和原盐产地。市人民政府驻圣城街道金海路。",
+  "stats": {
+    "面积": "2,200 平方千米",
+    "常住人口": "1,163,364 人（2020 年第七次全国人口普查）",
+    "政府驻地": "圣城街道金海路",
+    "所属": "山东省潍坊市",
+    "行政区划": "5 个街道、9 个镇，1 处乡级行政管理区",
+    "年平均气温": "12℃",
+    "年降水量": "608 毫米",
+    "最高点": "静山，相对海平面海拔 48 米"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（潍坊市域值）",
+    "年平均气温": "12℃",
+    "年降水量": "608 毫米"
+  },
+  "admin": "寿光市下辖 5 个街道办事处、9 个镇、1 处乡级行政管理区，共有 968 个行政村、45 个城市社区。",
+  "history": "西汉置寿光县，名称来源于战国时当地老人向齐国君主乞寿的一篇文字，历来归北海郡、青州府管辖；1868 年 12 月捻军在此全军覆没；1993 年 6 月 1 日撤县设市，现隶属于山东省潍坊市。寿光工农业实力较强，农业极其发达，已连续多次入选全国综合实力百强县；市境北部沿海的羊口港（又名羊角沟）附近是中国最重要的原盐产区和盐碱化工基地之一，素有「盐都」之称。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置寿光县，名称来源于战国时当地老人向齐国君主乞寿的一篇文字。",
+      "source": "https://zh.wikipedia.org/wiki/寿光市"
+    },
+    {
+      "period": "1868年12月",
+      "event": "捻军在此全军覆没。",
+      "source": "https://zh.wikipedia.org/wiki/寿光市"
+    },
+    {
+      "period": "1993年6月1日",
+      "event": "撤销寿光县，设立县级市寿光市。",
+      "source": "https://zh.wikipedia.org/wiki/寿光市"
+    },
+    {
+      "period": "2018年",
+      "event": "寿光发生洪灾（条目设有「2018 年寿光洪灾」一节）。",
+      "source": "https://zh.wikipedia.org/wiki/寿光市"
+    }
+  ],
+  "layout": "寿光地处渤海之滨，境内几乎都是平原和滩涂，土地肥沃，河汊、沟渠纵横。寿光市的最高点位于静山，它相对海平面海拔 48 米。",
+  "customs": "寿光是中国重要的蔬菜产地，蔬菜产业发达；1980 年代以来寿光蔬菜博览会等节庆活动的举办，促进了潍坊的对外开放。",
+  "sights": [
+    {
+      "name": "纪国故城",
+      "level": "山东省文物保护单位",
+      "where": "寿光市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "赵旺铺遗址",
+      "level": "山东省文物保护单位",
+      "where": "寿光市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "边线王遗址",
+      "level": "山东省文物保护单位",
+      "where": "寿光市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大荒北央盐业遗址群",
+      "level": "山东省文物保护单位",
+      "where": "寿光市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王家庄子盐业遗址群",
+      "level": "山东省文物保护单位",
+      "where": "寿光市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "植庭学校旧址",
+      "level": "山东省文物保护单位",
+      "where": "寿光市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南台头遗址",
+      "level": "山东省文物保护单位",
+      "where": "寿光市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "双王城盐业遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "寿光市",
+      "desc": "新石器时代、商、西周、金、元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "呙宋台遗址",
+      "level": "全国重点文物保护单位",
+      "where": "寿光市",
+      "desc": "新石器时代、商周至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "晒盐技艺（卤水制盐技艺）",
+      "level": "国家级（第四批，2014）",
+      "note": "传统技艺类，项目编号 Ⅷ-153，扩展项目，申报地区山东省寿光市，保护单位山东夙沙生态发展有限公司。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "寿光市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/寿光市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "潍坊市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/潍坊市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,268 @@
+{
+  "adcode": "370811",
+  "name": "任城区",
+  "alias": "",
+  "level": "county",
+  "parent": "370800",
+  "center": [
+    116.595261,
+    35.414828
+  ],
+  "status": "草稿",
+  "summary": "任城区是中国山东省济宁市所辖的一个市辖区，位于鲁西南平原、南四湖北端，为济宁市政治、经济、文化中心，济宁市组群城市核心区。总面积 651 平方公里（信息框另作 881 平方公里）。2013 年 10 月 18 日国务院批复撤销济宁市市中区、任城区，设立新的济宁市任城区。",
+  "stats": {
+    "面积": "651 平方千米（正文；信息框另作 881 平方千米）",
+    "常住人口": "1,075,599 人（2020 年第七次全国人口普查）",
+    "政府驻地": "任城大道 89 号",
+    "所属": "山东省济宁市",
+    "行政区划": "17 个街道、3 个镇"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（济宁市域值）",
+    "年平均气温": "14.4℃（济宁市域值）",
+    "年降水量": "667.9 毫米（济宁市域值）"
+  },
+  "admin": "任城区下辖 17 个街道办事处、3 个镇，区人民政府驻任城大道 89 号。",
+  "history": "2013 年 10 月 18 日，国务院以国函〔2013〕115 号文批复撤销济宁市市中区、任城区，设立新的济宁市任城区，以原市中区、任城区的行政区域为新设任城区的行政区域。任城古为任国，《左传》载「任、宿、须句、颛臾，风姓也」；秦灭任国置任城县；元至正八年（1348 年）移济宁路治于任城，此后任城遂称济宁。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "秦灭任国，置任城县。",
+      "source": "https://zh.wikipedia.org/wiki/任城区"
+    },
+    {
+      "period": "1348年",
+      "event": "元至正八年移济宁路治于任城，此后任城遂称济宁。",
+      "source": "https://zh.wikipedia.org/wiki/任城区"
+    },
+    {
+      "period": "2013年10月18日",
+      "event": "国务院批复撤销济宁市市中区、任城区，设立新的济宁市任城区。",
+      "source": "https://zh.wikipedia.org/wiki/任城区"
+    }
+  ],
+  "layout": "任城区位於鲁西南平原、南四湖北端，为济宁市政治、经济、文化中心，济宁市组群城市核心区；总面积 651 平方公里。京杭运河纵贯市境并流经市区（济宁市域）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "汉碑群",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "寺堌堆遗址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "戴庄天主教堂",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "亢父故城址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "凤凰台遗址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "史海遗址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "任城城子崖遗址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "柳行东寺",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "吕家宅院",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "潘家大楼",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "牌坊街礼拜堂",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "葛亭遗址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "济州城墙遗址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前屯遗址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "天宝寺张氏家族墓",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "赵王堂墓群",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "黄家街教堂",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "济宁毛泽东思想胜利万岁展览馆",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "济宁太白楼",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大石桥",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "会通桥",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "天井闸遗址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "夏桥",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "辛店古闸坝遗址",
+      "level": "山东省文物保护单位",
+      "where": "任城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "中医传统制剂方法（二仙膏制作技艺）",
+      "level": "国家级（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-4，扩展项目，申报地区山东省济宁市任城区，保护单位山东广育堂国药有限公司。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370811-1.jpg",
+      "caption": "汉碑群",
+      "credit": "Acot一杯茶",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B5%8E%E5%AE%81%E6%B1%89%E7%A2%91%E7%BE%A4.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/94/%E6%B5%8E%E5%AE%81%E6%B1%89%E7%A2%91%E7%BE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "任城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/任城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济宁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

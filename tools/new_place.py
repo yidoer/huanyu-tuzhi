@@ -38,6 +38,18 @@ ANHUI_CITIES = [
     "341500", "341600", "341700", "341800",
 ]
 
+SHANDONG_CITIES = [
+    "370100", "370200", "370300", "370400", "370500", "370600",
+    "370700", "370800", "370900", "371000", "371100", "371300",
+    "371400", "371500", "371600", "371700",
+]
+
+# 山西 11 个地级市（与 geo/140000.json 一致；无省直辖县级行政区）
+SHANXI_CITIES = [
+    "140100", "140200", "140300", "140400", "140500", "140600",
+    "140700", "140800", "140900", "141000", "141100",
+]
+
 # 全国 34 个省级行政区（与 fetch_geo.PROVINCES 保持一致）
 PROVINCES = [
     "110000", "120000", "130000", "140000", "150000",
@@ -185,10 +197,14 @@ def main() -> int:
     ap.add_argument("--all-henan", action="store_true")
     ap.add_argument("--all-hubei", action="store_true", help="为湖北 17 市/州/省直辖县级行政区生成骨架")
     ap.add_argument("--all-anhui", action="store_true", help="为安徽 16 市生成骨架")
+    ap.add_argument("--all-shandong", action="store_true", help="为山东 16 市生成骨架")
+    ap.add_argument("--all-shanxi", action="store_true", help="为山西 11 市生成骨架")
     ap.add_argument("--all-provinces", action="store_true", help="为全国 34 个省级行政区生成骨架")
     ap.add_argument("--henan-counties", action="store_true", help="为河南 17 市下辖的全部区县生成骨架")
     ap.add_argument("--hubei-counties", action="store_true", help="为湖北 17 市/州下辖的全部区县生成骨架")
     ap.add_argument("--anhui-counties", action="store_true", help="为安徽 16 市下辖的全部区县生成骨架")
+    ap.add_argument("--shandong-counties", action="store_true", help="为山东 16 市下辖的全部区县生成骨架")
+    ap.add_argument("--shanxi-counties", action="store_true", help="为山西 11 市下辖的全部区县生成骨架")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
@@ -198,6 +214,10 @@ def main() -> int:
         targets = ["420000"] + HUBEI_CITIES
     elif args.all_anhui:
         targets = ["340000"] + ANHUI_CITIES
+    elif args.all_shandong:
+        targets = ["370000"] + SHANDONG_CITIES
+    elif args.all_shanxi:
+        targets = ["140000"] + SHANXI_CITIES
     elif args.all_provinces:
         targets = PROVINCES
     elif args.henan_counties:
@@ -206,6 +226,10 @@ def main() -> int:
         targets = county_adcodes(HUBEI_CITIES)
     elif args.anhui_counties:
         targets = county_adcodes(ANHUI_CITIES)
+    elif args.shandong_counties:
+        targets = county_adcodes(SHANDONG_CITIES)
+    elif args.shanxi_counties:
+        targets = county_adcodes(SHANXI_CITIES)
     elif args.adcode:
         targets = [args.adcode]
     else:

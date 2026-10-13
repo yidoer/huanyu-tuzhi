@@ -1,0 +1,149 @@
+{
+  "adcode": "370681",
+  "name": "龙口市",
+  "alias": "旧称黄县",
+  "level": "county",
+  "parent": "370600",
+  "center": [
+    120.528328,
+    37.648446
+  ],
+  "status": "草稿",
+  "summary": "龙口市，旧称黄县，为中华人民共和国山东省下辖县级市，由烟台市代管，因港口龙口港而得名。该市地处胶东半岛西北部、渤海湾南岸，综合竞争力 2021 年位列赛迪百强县排行榜第十位，成为山东省唯一进入榜单前十位的县市。",
+  "stats": {
+    "面积": "893 平方千米",
+    "常住人口": "72.98 万人（2020 年第七次全国人口普查）",
+    "政府驻地": "新嘉街道港城大道 1001 号",
+    "所属": "山东省烟台市",
+    "行政区划": "5 个街道、8 个镇"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（烟台市域值）",
+    "年平均气温": "11.7℃",
+    "年降水量": "651.9 毫米（烟台市域值）"
+  },
+  "admin": "龙口市下辖 5 个街道办事处、8 个镇，市人民政府驻新嘉街道港城大道 1001 号。",
+  "history": "龙口古为青州夷地，商末建莱国，秦设齐郡，始置黄县；1986 年撤销黄县，设立龙口市，因港口龙口港而得名。",
+  "timeline": [
+    {
+      "period": "商末",
+      "event": "境内建莱国。",
+      "source": "https://zh.wikipedia.org/wiki/龙口市"
+    },
+    {
+      "period": "秦",
+      "event": "秦设齐郡，始置黄县。",
+      "source": "https://zh.wikipedia.org/wiki/龙口市"
+    },
+    {
+      "period": "1986年",
+      "event": "撤销黄县，设立龙口市。",
+      "source": "https://zh.wikipedia.org/wiki/龙口市"
+    }
+  ],
+  "layout": "龙口市地处胶东半岛西北部、渤海湾南岸，南邻招远市、东邻蓬莱区、东南邻栖霞市。地势南高北低，东南部为低山丘陵，西北部为滨海平原，海啸偶发。境内煤炭资源丰富，农业以果品为主，山东梨、苹果、草莓、葡萄、大樱桃、桃、杏、李等皆有出产；水产盛产对虾、梭子蟹、海参、鲍鱼、扇贝等。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "庄头墓群",
+      "level": "山东省文物保护单位",
+      "where": "龙口市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "楼子庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "龙口市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "庙周家秦汉建筑遗址",
+      "level": "山东省文物保护单位",
+      "where": "龙口市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "崇实中学旧址",
+      "level": "山东省文物保护单位",
+      "where": "龙口市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "徐镜心故居",
+      "level": "山东省文物保护单位",
+      "where": "龙口市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "龙口港栈桥码头",
+      "level": "山东省文物保护单位",
+      "where": "龙口市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "丁氏故宅",
+      "level": "全国重点文物保护单位",
+      "where": "龙口市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "归城城址",
+      "level": "全国重点文物保护单位",
+      "where": "龙口市",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "龙口粉丝",
+      "note": "龙口名产，为当地传统特产。"
+    },
+    {
+      "name": "烟台苹果",
+      "note": "龙口所产果品之一，为当地传统特产。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "龙口市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/龙口市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "烟台市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/烟台市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

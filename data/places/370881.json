@@ -1,0 +1,736 @@
+{
+  "adcode": "370881",
+  "name": "曲阜市",
+  "alias": "古为鲁国国都；邹鲁之称之一；国家历史文化名城",
+  "level": "county",
+  "parent": "370800",
+  "center": [
+    116.991885,
+    35.592788
+  ],
+  "status": "草稿",
+  "summary": "曲阜市位于中国山东省南部，是济宁市代管的一个县级市，有 3000 多年的历史。春秋战国时期为鲁国国都，设县后亦曾长期称鲁县。曲阜是儒家学派创始人孔子的故乡，与南临的孟子故乡邹城市并称为「邹鲁」「孔孟桑梓之邦」，是中国首批国家历史文化名城，境内「三孔」（孔府、孔庙、孔林）于 1994 年列入世界遗产名录。市人民政府驻鲁城街道春秋路 1 号。",
+  "stats": {
+    "面积": "895.93 平方千米（信息框另作 896 平方千米）",
+    "常住人口": "621,971 人（2020 年第七次全国人口普查）",
+    "政府驻地": "鲁城街道春秋路 1 号",
+    "所属": "山东省济宁市",
+    "行政区划": "4 个街道、8 个镇",
+    "年平均气温": "13.6℃",
+    "最高点": "北部凤凰山，海拔 548.1 米",
+    "称号": "国家历史文化名城（1982 年）"
+  },
+  "climate": {
+    "气候类型": "温带季风气候",
+    "年平均气温": "13.6℃",
+    "1月平均气温": "−1.3℃",
+    "7月平均气温": "26.8℃",
+    "平均相对湿度": "68%",
+    "四季特征": "四季分明，温带季风影响显著，冬天干冷、夏天闷热，春秋季节短暂",
+    "极端气温": "极端最低 −18.1℃（1967 年 1 月 15 日），极端最高 41℃（2002 年 7 月 2 日）",
+    "降水特征": "平均最多降雨月份为 7 月；一天最大降水量 189.1 毫米（1991 年 7 月）"
+  },
+  "admin": "曲阜市下辖 4 个街道办事处、8 个镇，市人民政府驻鲁城街道春秋路 1 号。",
+  "history": "曲阜作为地名十分古老，据说由于《汉书》记载「鲁城东有阜，委曲长七八里」而得名。相传上古时炎帝、黄帝和少昊都曾在这里定都，故又称「少昊之墟」，现曲阜境内有寿丘（传为黄帝出生处）和少昊陵。周武王开创周朝时，将其弟、开国功臣周公旦分封在此称鲁公，但只由其子伯禽领国而周公本人留驻中央辅佐朝政，于是从周初起这里作为鲁国都城历经了八百七十三年历史，是周朝各诸侯国都中定都时间最长的，以「礼义之邦」著称于世。春秋时期孔子于此诞生，其儒家思想深刻影响中国达几千年之久；孔子逝世后仅一年鲁哀公就下令祭奠，到西汉时汉高祖刘邦更以祭天的仪式来祭孔子，孔子后人们世居于曲阜并接受历代朝廷的封赏。曲阜孔府孔庙孔林（「三孔」）已于 1994 年被联合国教科文组织列入世界遗产名录。战国末期鲁国被楚国灭亡后楚国设置了鲁县；秦朝置薛郡，鲁县为郡治；隋代易名为曲阜县，属兖州，曲阜首次从地名正式成为行政区划名；宋大中祥符五年（1012 年）改名仙源县；金朝天会七年（1129 年）改回曲阜之名；明朝正德六年（1511 年）山东爆发刘六、刘七民变，攻下曲阜县城并在孔庙内饲马驻军，朝廷遂于正德七年下令「移城就庙」，环绕孔庙和孔府修建新县城，即曲阜现址。1982 年曲阜被国务院定为国家历史文化名城，1986 年撤县设市，由地级济宁市代管。",
+  "timeline": [
+    {
+      "period": "周初",
+      "event": "周武王封周公旦于曲阜，称鲁公，曲阜自此作为鲁国都城历经 873 年。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    },
+    {
+      "period": "春秋时期",
+      "event": "孔子于曲阜诞生。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    },
+    {
+      "period": "隋代",
+      "event": "易名为曲阜县，属兖州，曲阜首次从地名正式成为行政区划名。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    },
+    {
+      "period": "1012年",
+      "event": "宋大中祥符五年闰十月改名为仙源县。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    },
+    {
+      "period": "1129年",
+      "event": "金朝天会七年改回曲阜之名。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    },
+    {
+      "period": "1512年",
+      "event": "明正德七年下令「移城就庙」，环绕孔庙和孔府修建新县城，即曲阜现址。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    },
+    {
+      "period": "1982年",
+      "event": "被国务院定为国家历史文化名城。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    },
+    {
+      "period": "1986年",
+      "event": "撤县设市，由地级济宁市代管。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    },
+    {
+      "period": "1994年",
+      "event": "曲阜孔府、孔庙、孔林（「三孔」）被联合国教科文组织列入世界遗产名录。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    },
+    {
+      "period": "2010年",
+      "event": "山东省曲阜市申报的「孔府菜烹饪技艺」入选第三批国家级非物质文化遗产名录。",
+      "source": "https://zh.wikipedia.org/wiki/曲阜市"
+    }
+  ],
+  "layout": "曲阜位于山东省中部偏西南，处在北京至上海的中间位置，北距省会济南 135 公里；北依泰山，南瞻凫峄，东连泗水，西抵兖州；南北长 35.8 公里，东西宽 25 公里，总面积 895.93 平方公里。境内百余座山头绵亘在东、北、南三面边境线上，群山内侧散布着几十个崮丘，中西部为大片的良田，山丘与平原之比约为 3:7，形成东北高、西南低的地势；最高点是北部凤凰山，海拔 548.1 米，最低点在西南部程庄，海拔 47 米，城区中心海拔 60.5 米。境内属淮河流域南四湖水系，共有大小河流 14 条，主要有泗河、沂河、蓼河、崄河 4 条河流；全市有水库塘坝 270 座，其中水库 62 座，主要有尼山水库、河夹店水库、梨园水库等。",
+  "customs": "曲阜的孔子文化节是中国曲阜国际孔子文化节，为国家旅游局推出的中国 14 大旅游节庆活动之一，举行时间为每年 9 月 26 日至 10 月 10 日，9 月 26 日举行隆重开幕式，9 月 28 日在孔庙大成殿前举行孔子诞辰纪念集会并进行规模宏大的祭孔活动；节庆期间开展孔子家乡修学游、寻根朝敬游、孔庙拜师游等专项旅游活动。曲阜的生物资源中，兰花为「市花」，桧柏为「市树」，鹭鸶为「市鸟」。境内宗教有佛教、道教、伊斯兰教、基督教等；城北石门山上有石门寺，李白曾到此游览并留下诗句，清初著名戏曲家孔尚任曾经一度居住在此。",
+  "sights": [
+    {
+      "name": "朱总司令召开军事会议会址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "韦家墓群",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "姜村古墓",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "安丘王墓群",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "洙泗书院",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "梁公林墓群",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "少昊陵遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "仙源县故城",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "林放墓",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东颜林",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "九仙山建筑群",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "曲阜明故城城楼",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "四基山观音庙",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "石门寺建筑群",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "九龙山摩崖造像石刻",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "白村遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "董大城古城址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "陵南遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马家遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南雪遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前瓦遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "宋家窑址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "万柳庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "息陬窑址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小南庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "宣村遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "杨辛庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东野林",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "孔继涑墓群",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "武文昌墓",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "保安古桥",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北阁山玉皇阁",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "凫村古村落",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南夏宋古井",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "慎修堂",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "迎坤桥",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "姓氏源流序碑",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大峪西渡槽",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "红旗闸",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "孔家村泗河桥",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "梁公林提水站",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "尼山水库水利设施",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "曲阜师范学院旧址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小雪影剧院",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "姚村火车站",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "九龙山遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "坡里遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "章枣遗址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "孔广森故居",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "曲阜县衙",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "四府故址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西五府故址",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "修治洙河碑",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "吴村火车站",
+      "level": "山东省文物保护单位",
+      "where": "曲阜市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "曲阜孔庙及孔府",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "金至清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "曲阜鲁国故城",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "周至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "孔林",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "东周；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "汉鲁王墓",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "西汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "颜庙",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "尼山孔庙和书院",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西夏侯遗址",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "新石器时代、商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "防山墓群",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "周、汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "孟母林墓群",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "东周至清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "周公庙",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "景灵宫碑",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "少昊陵及景灵宫遗址",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "宋至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "曲阜师范学校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "曲阜市",
+      "desc": "1905～1931年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "孔子",
+      "era": "春秋",
+      "note": "儒家学派创始人，曲阜为其故乡，境内有孔府、孔庙、孔林。",
+      "source": "https://zh.wikipedia.org/wiki/孔子"
+    },
+    {
+      "name": "颜回",
+      "era": "春秋",
+      "note": "孔子大弟子、「复圣」，曲阜人，境内有始建于西汉初年的颜庙。",
+      "source": "https://zh.wikipedia.org/wiki/颜回"
+    },
+    {
+      "name": "左丘明",
+      "era": "春秋",
+      "note": "史学家，曲阜人（条目正文所列）。",
+      "source": "https://zh.wikipedia.org/wiki/左丘明"
+    },
+    {
+      "name": "鲁班",
+      "era": "春秋战国",
+      "note": "工匠祖师，曲阜人（条目正文所列，境内有鲁班殿）。",
+      "source": "https://zh.wikipedia.org/wiki/鲁班"
+    },
+    {
+      "name": "孔尚任",
+      "era": "清初",
+      "note": "戏曲家，曲阜人，曾一度居住于城北石门山。",
+      "source": "https://zh.wikipedia.org/wiki/孔尚任"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "鲁班传说",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-44，新增项目，申报地区山东省曲阜市，保护单位曲阜市公共文化服务中心（曲阜市文化馆、曲阜市图书馆、曲阜市非物质文化遗产保护中心）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "木雕（曲阜楷木雕刻）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-58，新增项目，申报地区山东省曲阜市，保护单位曲阜市公共文化服务中心（曲阜市文化馆、曲阜市图书馆、曲阜市非物质文化遗产保护中心）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "琉璃烧制技艺",
+      "level": "国家级（第四批，2014）",
+      "note": "传统技艺类，项目编号 Ⅷ-90，扩展项目，申报地区山东省曲阜市，保护单位曲阜市琉璃瓦厂有限公司。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "孔府菜烹饪技艺",
+      "level": "国家级（第三批，2011）",
+      "note": "传统技艺类，项目编号 Ⅷ-206，新增项目，申报地区山东省曲阜市，保护单位曲阜市公共文化服务中心（曲阜市文化馆、曲阜市图书馆、曲阜市非物质文化遗产保护中心）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "祭孔大典",
+      "level": "国家级（第一批，2006）",
+      "note": "民俗类，项目编号 Ⅹ-35，新增项目，申报地区山东省曲阜市，保护单位曲阜市公共文化服务中心（曲阜市文化馆、曲阜市图书馆、曲阜市非物质文化遗产保护中心）。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "孔府宴",
+      "note": "当年孔府接待贵宾、袭爵、祭日、生辰、婚丧时特备的高级宴席，吸取全国各地烹调技艺逐渐形成，数百年来不断翻新并留传至今。"
+    },
+    {
+      "name": "孔府糕点",
+      "note": "源远流长、世代相传的孔府风味糕点，明、清两代比市面上出售的名点更胜一筹，讲究现吃现烤。"
+    },
+    {
+      "name": "曲阜香稻",
+      "note": "米质粘细油韧、清香醇口，有「一家煮饭，十里飘香」之誉，曾为进献皇帝的贡品。"
+    },
+    {
+      "name": "曲阜煎饼",
+      "note": "曲阜日常主食之一，常添加花生、芝麻、香葱等薄薄一层馅，香酥可口。"
+    },
+    {
+      "name": "粥泡羊肉",
+      "note": "曲阜特色小吃。"
+    },
+    {
+      "name": "孔府熏豆腐",
+      "note": "曲阜特色小吃。"
+    },
+    {
+      "name": "糁汤",
+      "note": "曲阜特色小吃。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "曲阜市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/曲阜市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济宁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "孔子 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/孔子",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "颜回 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/颜回",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "左丘明 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/左丘明",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "鲁班 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鲁班",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "孔尚任 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/孔尚任",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

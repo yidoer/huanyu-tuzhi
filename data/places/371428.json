@@ -1,0 +1,110 @@
+{
+  "adcode": "371428",
+  "name": "武城县",
+  "alias": "",
+  "level": "county",
+  "parent": "371400",
+  "center": [
+    116.078627,
+    37.209527
+  ],
+  "status": "草稿",
+  "summary": "武城县是中国山东省德州市所辖的一个县，位于山东省西北边陲、鲁西北平原、京杭大运河东岸。建置于春秋时期，西晋太康年间称谓武城，沿用至今。县人民政府驻广运街道。",
+  "stats": {
+    "面积": "748 平方千米",
+    "常住人口": "353,721 人（2020 年第七次全国人口普查，即 35.37 万人）",
+    "政府驻地": "广运街道",
+    "邮政编码": "253300",
+    "电话区号": "534",
+    "所属": "山东省德州市",
+    "行政区划": "1 个街道、7 个镇",
+    "车牌代码": "鲁N"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（德州市域值）",
+    "年平均气温": "13.2℃（德州市域值）",
+    "年降水量": "565.7 毫米（德州市域值）"
+  },
+  "admin": "武城县辖 1 个街道、7 个镇（37/14/28）。县人民政府驻广运街道。",
+  "history": "武城县建置于春秋时期，西晋太康年间称谓武城，沿用至今。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "武城之地建置。",
+      "source": "https://zh.wikipedia.org/wiki/武城县"
+    },
+    {
+      "period": "西晋太康年间",
+      "event": "称谓武城，沿用至今。",
+      "source": "https://zh.wikipedia.org/wiki/武城县"
+    }
+  ],
+  "layout": "武城县位于山东省西北边陲、鲁西北平原、京杭大运河东岸。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "达官营清真寺",
+      "level": "山东省文物保护单位",
+      "where": "武城县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "古贝春酒厂旧址",
+      "level": "山东省文物保护单位",
+      "where": "武城县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东屯王金铭墓",
+      "level": "山东省文物保护单位",
+      "where": "武城县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "运河武城大桥",
+      "level": "山东省文物保护单位",
+      "where": "武城县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "王道",
+      "era": "明",
+      "note": "明朝心学家、政治人物，官至吏部侍郎（维基条目作「王道_(正德進士)」）。",
+      "source": "https://zh.wikipedia.org/wiki/王道_(正德進士)"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "武城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/武城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "德州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

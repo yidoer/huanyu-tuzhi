@@ -1,0 +1,232 @@
+{
+  "adcode": "371326",
+  "name": "平邑县",
+  "alias": "",
+  "level": "county",
+  "parent": "371300",
+  "center": [
+    117.631884,
+    35.511519
+  ],
+  "status": "草稿",
+  "summary": "平邑县位于中国山东省南部，是临沂市所辖县，县人民政府驻平邑街道。面积 1,824.79 平方公里，2020 年第七次全国人口普查常住人口 892,276 人。县境内蒙山风景区为国家 5A 级旅游景区，主峰龟蒙顶海拔 1,156 米，为山东省第二高峰。",
+  "stats": {
+    "面积": "1,824.79 平方公里",
+    "常住人口": "892,276 人（2020 年第七次全国人口普查，男性占 50.82%、女性占 49.18%）",
+    "行政区划": "1 个街道办事处、13 个镇",
+    "政府驻地": "平邑街道",
+    "所属": "山东省临沂市"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西汉置南武阳县、南城县，分属泰山郡、东海郡，并一度置平邑侯国、南城侯国。新莽时废南城侯国复置南城县，废平邑侯国和南武阳县改置桓宣县。东汉撤桓宣县复称南武阳县。南朝宋改南武阳县为武阳县。北齐时撤南城县并入武阳县。隋开皇十八年（598 年）改武阳县为颛臾县。唐贞观元年（627 年）撤颛臾县并入费县。1940 年 6 月，中共山东分局以费县境内西部毗临公路为界，路南置费南县。1946 年 4 月 16 日改称平邑县，隶属鲁南行署第一专署。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置南武阳县、南城县，分属泰山郡、东海郡，并一度置平邑侯国、南城侯国。",
+      "source": "https://zh.wikipedia.org/wiki/平邑县"
+    },
+    {
+      "period": "隋开皇十八年（598 年）",
+      "event": "改武阳县为颛臾县。",
+      "source": "https://zh.wikipedia.org/wiki/平邑县"
+    },
+    {
+      "period": "唐贞观元年（627 年）",
+      "event": "撤颛臾县并入费县。",
+      "source": "https://zh.wikipedia.org/wiki/平邑县"
+    },
+    {
+      "period": "1940 年 6 月",
+      "event": "中共山东分局以费县境内西部毗临公路为界，路南置费南县。",
+      "source": "https://zh.wikipedia.org/wiki/平邑县"
+    },
+    {
+      "period": "1946 年 4 月 16 日",
+      "event": "费南县改称平邑县，隶属鲁南行署第一专署。",
+      "source": "https://zh.wikipedia.org/wiki/平邑县"
+    }
+  ],
+  "layout": "平邑县位于山东省南部、临沂市西北部，县人民政府驻平邑街道。兖石铁路设平邑站，日兰高速铁路设蒙山站。蒙山风景区古称东蒙、东山，位于该县卞桥镇，面积 1,125 平方公里，素有「九州之巨镇，巍然敦大观」之盛誉，现为国家 5A 级旅游景区；主峰龟蒙顶雄峙于平邑县境内，海拔 1,156 米，为山东省第二高峰，因状如神龟伏卧云端而得名。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "铜石遗址",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北池遗址",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "颛臾故城遗址",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "蔡庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "左宝贵衣冠冢",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南武阳故城",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "邱舆故城",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "富饶庄墓群",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "毓秀山鲁王墓",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "九间棚",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "平邑清真寺",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "苏家崮战斗烈士陵园",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "故县城址",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "九龙宫观音殿",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西张庄孟子祠",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北海银行鲁南印钞厂旧址",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "桃峪高干会议旧址",
+      "level": "山东省文物保护单位",
+      "where": "平邑县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南武城故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "平邑县",
+      "desc": "春秋至南北朝；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "皇圣卿阙、功曹阙",
+      "level": "全国重点文物保护单位",
+      "where": "平邑县",
+      "desc": "汉；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/371326-1.jpg",
+      "caption": "左宝贵衣冠冢",
+      "credit": "Cangminzho",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B7%A6%E5%AE%9D%E8%B4%B5%E8%A1%A3%E5%86%A0%E5%86%A20919.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E5%B7%A6%E5%AE%9D%E8%B4%B5%E8%A1%A3%E5%86%A0%E5%86%A20919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "平邑县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/平邑县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "临沂市行政区划边界（DataV.GeoAtlas，见临沂市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/371300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

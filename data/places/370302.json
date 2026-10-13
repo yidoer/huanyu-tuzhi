@@ -1,0 +1,429 @@
+{
+  "adcode": "370302",
+  "name": "淄川区",
+  "alias": "龟城",
+  "level": "county",
+  "parent": "370300",
+  "center": [
+    117.967696,
+    36.647272
+  ],
+  "status": "草稿",
+  "summary": "淄川区是山东省淄博市下辖的市辖区，淄川城又名龟城——明弘治十四年（1501）知县杨武按龟型规划建设，西南为首、四门为足、预备仓为腹，般水向北向西环城入孝水，东北隅为尾。区内有蒲松龄故居、聊斋城等；淄川为中国资源枯竭城市。",
+  "stats": {
+    "面积": "960 平方千米（正文）／960.06 平方千米（淄博市行政区划表）",
+    "常住人口": "614,158 人（2020 年，较 2010 年的 670,748 人减少 56,590 人，下降 8.44%，年均 −0.88%）",
+    "政府驻地": "般阳路街道般阳路 35 号",
+    "所属": "山东省淄博市",
+    "行政区划": "4 个街道、9 个镇，其中钟楼街道委托淄川经济技术开发区管理",
+    "交通": "205、309 国道（省道）"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润大陆性季风气候（淄博市域值）",
+    "年平均气温": "13.2℃（淄博市域值）",
+    "年降水量": "615.1 毫米（淄博市域值）"
+  },
+  "admin": "淄川区下辖 4 个街道、9 个镇，其中钟楼街道委托淄川经济技术开发区管理。区人民政府驻般阳路街道般阳路 35 号。",
+  "history": "淄川城又名龟城：明弘治十四年（1501）知县杨武按龟型规划建设；正德十四年知县鲁惠维修时挖出小乌龟数十个；留仙湖清淤曾挖出三只大龟。夏商为青州之域，秦属齐郡，西汉初建般阳县，南北朝元嘉五年（428）为贝丘县，隋开皇十八年（598）为淄川县，唐初置淄川郡，宋置淄川郡属京东东路，元设般阳路（治所在淄川城），明初设般阳府，洪武九年（1376）升淄川县为淄川州，洪武十年（1377）又改为淄川县属济南府，清沿明制。辛亥革命后废府设道属济南道，民国十七年（1928）撤道，民国二十年（1931）县辖十路改为九区；1948 年 3 月全境解放，辖 11 区；1955 年 4 月淄川县制撤销，建立杨寨、洪山、昆仑 3 区；1956 年 2 月撤销昆仑、杨寨两区，设淄川区；1958 年 4 月洪山区撤销归淄川区。区内民族以汉族居多，少数民族主要有回族、满族、蒙古族、黎族、佤族、壮族、苗族、朝鲜族、锡伯族等，其中回族最多，岭子镇为回族集中的聚居区。教育方面有市属淄博第四中学，区属淄川第一中学、般阳中学、淄川金城中学。",
+  "timeline": [
+    {
+      "period": "1501 年",
+      "event": "明弘治十四年，知县杨武按龟型规划建设淄川城。",
+      "source": "https://zh.wikipedia.org/wiki/淄川区"
+    },
+    {
+      "period": "428 年",
+      "event": "南北朝元嘉五年，置贝丘县。",
+      "source": "https://zh.wikipedia.org/wiki/淄川区"
+    },
+    {
+      "period": "598 年",
+      "event": "隋开皇十八年，为淄川县。",
+      "source": "https://zh.wikipedia.org/wiki/淄川区"
+    },
+    {
+      "period": "1376—1377 年",
+      "event": "明洪武九年升淄川县为淄川州，十年又改为淄川县属济南府。",
+      "source": "https://zh.wikipedia.org/wiki/淄川区"
+    },
+    {
+      "period": "1948 年 3 月",
+      "event": "淄川全境解放，辖 11 区。",
+      "source": "https://zh.wikipedia.org/wiki/淄川区"
+    },
+    {
+      "period": "1956 年 2 月",
+      "event": "撤销昆仑、杨寨两区，设淄川区。",
+      "source": "https://zh.wikipedia.org/wiki/淄川区"
+    },
+    {
+      "period": "1958 年 4 月",
+      "event": "洪山区撤销，归淄川区。",
+      "source": "https://zh.wikipedia.org/wiki/淄川区"
+    }
+  ],
+  "layout": "淄川区位于淄博市中部，般水向北向西环城入孝水；留仙湖为其城中水体。淄川城又名龟城，为明弘治十四年按龟型规划建设。交通有 205、309 国道（省道）过境。淄川为中国资源枯竭城市。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "马鞍山抗日遗址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "公孙遗址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前来遗址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "苏秦墓",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "蒲鲁浑墓",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "杨寨塔",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "青云寺",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "蒲家庄民俗建筑群",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "渭一窑址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西坡地窑址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "高汝登墓",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "忠亲王祠",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "河东惨案纪念地",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "罗圈八路军医院旧址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "杨寨惨案纪念地",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "巩家坞窑址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张庄石寨遗址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大窎桥建筑群",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "三教堂",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "上端士民居建筑群",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西股民居建筑群",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张李民居建筑群",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "土峪天主堂",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东石九龙寨遗址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "巩家坞豹岩观",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中坡地民居建筑群",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "洼子张氏老宅",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马家文昌阁",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "敦仁古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "康家坞张家老宅",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "罗村莲花庵",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "七里修真观",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "磁村华严寺",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大土屋文昌阁",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "沈家河沈润故居",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "池板碑刻群",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "洪山火车站旧址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "太河惨案纪念地",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "淄川矿北大楼",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东牛角中共淄川县委旧址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "赛龙引水渠",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "淄川煤矿北大井遗址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "河北村日伪遮断墙遗址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "洪山镇中共早期革命旧址",
+      "level": "山东省文物保护单位",
+      "where": "淄川区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "洄村古楼",
+      "level": "全国重点文物保护单位",
+      "where": "淄博市淄川区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370302-1.jpg",
+      "caption": "土峪天主堂",
+      "credit": "LXFY",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%9C%9F%E5%B3%AA%E5%A4%A9%E4%B8%BB%E5%A0%82.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E5%9C%9F%E5%B3%AA%E5%A4%A9%E4%B8%BB%E5%A0%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "淄川区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/淄川区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "淄博市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/淄博市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

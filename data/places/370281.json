@@ -1,0 +1,264 @@
+{
+  "adcode": "370281",
+  "name": "胶州市",
+  "alias": "",
+  "level": "county",
+  "parent": "370200",
+  "center": [
+    120.006202,
+    36.285878
+  ],
+  "status": "草稿",
+  "summary": "胶州市是山东省青岛市代管的县级市，1987 年撤县设市。地处胶莱河入口南部，属海淀平原，西高东低、南高北低。境内三里河文化遗址兼具大汶口、龙山文化特征；唐设板桥镇，北宋发展为全国五大商埠之一、长江以北唯一通商口岸。2021 年青岛胶东国际机场启用，胶州成为青岛的航空门户。",
+  "stats": {
+    "面积": "1,313 平方千米",
+    "常住人口": "103.36 万人（2022 年，比上年增长 1.14%），城镇化率 63.19%",
+    "政府驻地": "三里河街道北京路 1 号",
+    "所属": "山东省青岛市",
+    "行政区划": "8 个街道、4 个镇",
+    "地区生产总值": "2010 年综合实力列山东省县（市）第五位、全国第十七位",
+    "矿产": "萤石、重晶石、沸石、石墨、膨润土、珍珠岩、砂子、石材等",
+    "交通": "胶州站（胶济线、胶新线、胶黄线）、胶州北站（济青高速线、胶济客专线）、青岛机场站、营海站、洋河口站、蓝村西站、胶西站；地铁 8 号线"
+  },
+  "climate": {
+    "气候类型": "暖温带季风气候",
+    "年平均气温": "12.4℃",
+    "年降水量": "695.6 毫米"
+  },
+  "admin": "胶州市下辖 8 个街道、4 个镇。市人民政府驻三里河街道北京路 1 号。地铁 8 号线在胶州设胶州北站、胶东机场站、胶东站；青岛胶东国际机场 2021 年启用。",
+  "history": "胶州三里河文化遗址兼具大汶口、龙山文化特征；西周莒国都城介根在胶州西南；秦置黔陬县；西汉在里岔镇西置祓国；北魏置胶县；唐设板桥镇，北宋发展为全国五大商埠之一、长江以北唯一的通商口岸；1950 年 5 月属胶州专区，1956 年 2 月属昌潍专区，1978 年划归青岛市，1987 年改设胶州市（县级）。文化方面，胶州秧歌、茂腔、胶州剪纸、胶州八角鼓均流行于此。友好城市有韩国釜山广域市北区（1995 年 9 月）、奥地利康瑙依堡（2004 年）。",
+  "timeline": [
+    {
+      "period": "秦代",
+      "event": "置黔陬县。",
+      "source": "https://zh.wikipedia.org/wiki/胶州市"
+    },
+    {
+      "period": "西汉",
+      "event": "于里岔镇西置祓国。",
+      "source": "https://zh.wikipedia.org/wiki/胶州市"
+    },
+    {
+      "period": "唐代",
+      "event": "设板桥镇；北宋时发展为全国五大商埠之一、长江以北唯一通商口岸。",
+      "source": "https://zh.wikipedia.org/wiki/胶州市"
+    },
+    {
+      "period": "1950 年 5 月",
+      "event": "胶州专区设立。",
+      "source": "https://zh.wikipedia.org/wiki/胶州市"
+    },
+    {
+      "period": "1978 年",
+      "event": "胶县划归青岛市。",
+      "source": "https://zh.wikipedia.org/wiki/胶州市"
+    },
+    {
+      "period": "1987 年",
+      "event": "撤县改设胶州市（县级）。",
+      "source": "https://zh.wikipedia.org/wiki/胶州市"
+    },
+    {
+      "period": "2021 年",
+      "event": "青岛胶东国际机场启用。",
+      "source": "https://zh.wikipedia.org/wiki/胶州市"
+    }
+  ],
+  "layout": "胶州市地处胶莱河入口南部，属海淀平原，西高东低、南高北低。矿产有萤石、重晶石、沸石、石墨、膨润土、珍珠岩、砂子、石材等。旅游有艾山风景区、高凤翰纪念馆、三里河景区等。",
+  "customs": "胶州秧歌、茂腔、胶州剪纸、胶州八角鼓等民间艺术流行于此。",
+  "sights": [
+    {
+      "name": "罗家遗址",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "胶州城隍庙",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马店砖塔",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "店子桥",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "河南村桥",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "胶莱水闸大桥",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "三成桥",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "五龙桥",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "闸子集桥",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "坊子街逄氏故居",
+      "level": "山东省文物保护单位",
+      "where": "胶州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "三里河遗址",
+      "level": "全国重点文物保护单位",
+      "where": "胶州市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西皇姑庵遗址",
+      "level": "全国重点文物保护单位",
+      "where": "胶州市",
+      "desc": "新石器时代、西周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "赵家庄遗址",
+      "level": "全国重点文物保护单位",
+      "where": "胶州市",
+      "desc": "新石器时代、东周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "祓国都城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "胶州市",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "板桥镇遗址",
+      "level": "全国重点文物保护单位",
+      "where": "胶州市",
+      "desc": "宋至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "高凤翰",
+      "era": "清",
+      "note": "清代书画名家，生于胶州，胶州设有高凤翰纪念馆。",
+      "source": "https://zh.wikipedia.org/wiki/高凤翰"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "秧歌（胶州秧歌）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-2，新增项目，申报地区山东省胶州市，保护单位胶州市文化服务中心。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "茂腔",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-67，新增项目，申报地区山东省胶州市，保护单位胶州市文化服务中心。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "胶州大白菜",
+      "note": "俗称「胶白」「胶菜」，为胶州著名特产，2006 年注册为国家地理标志证明商标，2010 年获中国驰名商标。"
+    },
+    {
+      "name": "里岔黑猪",
+      "note": "中国优良地方猪种，1985 年被农业部列为重点推广的优良地方猪种，现为国家一类畜种资源重点保护。"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370281-1.jpg",
+      "caption": "胶州城隍庙",
+      "credit": "K.Y.K.Z.K.",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%83%B6%E5%B7%9E%E5%9F%8E%E9%9A%8D%E5%BA%99%E5%B1%B1%E9%97%A8.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%E8%83%B6%E5%B7%9E%E5%9F%8E%E9%9A%8D%E5%BA%99%E5%B1%B1%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "胶州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/胶州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "青岛市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青岛市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

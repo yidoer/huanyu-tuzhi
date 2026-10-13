@@ -1,0 +1,179 @@
+{
+  "adcode": "371502",
+  "name": "东昌府区",
+  "alias": "",
+  "level": "county",
+  "parent": "371500",
+  "center": [
+    115.980023,
+    36.45606
+  ],
+  "status": "草稿",
+  "summary": "东昌府区是中国山东省聊城市所辖的一个市辖区，西临京杭大运河，东依东阿县、茌平区，南接阳谷县，西连冠县、莘县，北靠临清。区人民政府驻柳园街道。",
+  "stats": {
+    "面积": "1,254 平方千米（信息框）／945 平方千米（正文）",
+    "常住人口": "1,008,594 人（2020 年第七次全国人口普查，即 100.86 万人）",
+    "政府驻地": "柳园街道",
+    "邮政编码": "252200",
+    "电话区号": "635",
+    "所属": "山东省聊城市",
+    "行政区划": "10 个街道办事处、13 个镇",
+    "车牌代码": "鲁P",
+    "数据差异": "面积信息框作 1,254 平方千米、正文作 945 平方千米；乡级行政区信息框记 20 个（10 街道、8 镇、2 乡），正文作「下辖 10 个街道办事处、13 个镇」，两处均不一致。"
+  },
+  "climate": {
+    "气候类型": "温带季风气候（聊城市域值）",
+    "年平均气温": "13.1℃（聊城市域值）",
+    "年降水量": "578.4 毫米（聊城市域值）"
+  },
+  "admin": "东昌府区下辖 10 个街道办事处、13 个镇（37/15/02）。区人民政府驻柳园街道。",
+  "history": "",
+  "timeline": [],
+  "layout": "东昌府区西临京杭大运河，东依东阿县、茌平区，南接阳谷县，西连冠县、莘县，北靠临清。交通方面有京九铁路聊城站，以及济郑高速铁路、京港高速铁路聊城西站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "张家楼抗日遗址",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "权寺遗址",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "堠堌汉墓",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "堂邑文庙",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "傅氏祠堂",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "海源阁",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "迟桥遗址",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "堌均店遗址",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "聊古庙遗址",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "傅氏家族墓",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "道署西街聊城粮库",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "梁水镇范公祠",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "运东地委旧址",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北杨集革命烈士纪念亭",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "孔繁森同志故居",
+      "level": "山东省文物保护单位",
+      "where": "东昌府区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/371502-1.jpg",
+      "caption": "傅氏家族墓",
+      "credit": "Uuongkinghe",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%82%85%E6%B0%8F%E5%AE%B6%E6%97%8F%E5%A2%93_2024012214.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/01/%E5%82%85%E6%B0%8F%E5%AE%B6%E6%97%8F%E5%A2%93_2024012214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "东昌府区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东昌府区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "聊城市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/聊城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,209 @@
+{
+  "adcode": "371621",
+  "name": "惠民县",
+  "alias": "",
+  "level": "county",
+  "parent": "371600",
+  "center": [
+    117.508941,
+    37.483876
+  ],
+  "status": "草稿",
+  "summary": "惠民县是山东省滨州市下辖的县，处黄河北岸，境内有徒骇河流经；县人民政府驻孙武街道府前街 1 号。春秋战国时期县境属齐国，汉置厌次县，明入武定州，清改惠民县，为武定府治所。惠民县是国家优质棉、商品粮基地县，工业有轻纺、化工、机械等产业。境内有全国重点文物保护单位魏氏庄园，以及孙子故园、孙子兵法城（每年 10 月国际孙子文化旅游节在此举办）、魁星阁、古城河水利风景区等。",
+  "stats": {
+    "面积": "1,363.42 平方千米（滨州市行政区划表，二调数据）／1,357 平方公里（信息框）",
+    "常住人口": "569,975 人（2020 年第七次全国人口普查，截至 2020 年 11 月 1 日零时；信息框作 56.99 万人）",
+    "政府驻地": "孙武街道府前街 1 号",
+    "所属": "山东省滨州市",
+    "行政区划": "3 个街道办事处、12 个镇（正文；滨州市行政区划表同）",
+    "邮政编码": "251700；电话区号 543；车牌 鲁M",
+    "经济": "国家优质棉、商品粮基地县；农产有小麦、玉米、大豆、谷子、高粱、薯类、棉花、花生等"
+  },
+  "climate": {
+    "气候类型": "温带季风气候（四季分明，雨热同季，季风气候明显）",
+    "年平均气温": "12.6℃",
+    "月均气温": "1 月平均气温 −3.3℃，7 月平均气温 26.5℃"
+  },
+  "admin": "惠民县下辖 3 个街道办事处、12 个镇。县人民政府驻孙武街道府前街 1 号。交通有 233、340 国道过境。",
+  "history": "春秋战国时期，县境属齐国；汉置厌次县；明入武定州；清改惠民县，为武定府治所。境内有全国重点文物保护单位魏氏庄园，山东省文物保护单位大商遗址、大盖遗址、路家遗址、郝家遗址，以及孙子故园、孙子兵法城、魁星阁、古城河水利风景区（国家水利风景区）等。",
+  "timeline": [
+    {
+      "period": "汉朝",
+      "event": "置厌次县，县境属之。",
+      "source": "https://zh.wikipedia.org/wiki/惠民县"
+    },
+    {
+      "period": "明朝",
+      "event": "厌次县入武定州。",
+      "source": "https://zh.wikipedia.org/wiki/惠民县"
+    },
+    {
+      "period": "清朝",
+      "event": "改置惠民县，为武定府治所。",
+      "source": "https://zh.wikipedia.org/wiki/惠民县"
+    }
+  ],
+  "layout": "惠民县处黄河北岸，境内有徒骇河流经。有 233、340 国道过境。风景名胜有全国重点文物保护单位魏氏庄园，山东省文物保护单位大商遗址、大盖遗址、路家遗址、郝家遗址，以及孙子故园、孙子兵法城、魁星阁、古城河水利风景区（国家水利风景区）。",
+  "customs": "惠民县每年 10 月在孙子兵法城举办国际孙子文化旅游节；境内有胡集书会（灯节书会）与惠民泥塑等民俗。",
+  "sights": [
+    {
+      "name": "大商遗址",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大盖遗址",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "路家遗址",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "郝家遗址",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "惠民故城",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "肖家遗址",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "省屯泰山行宫",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "丁河圈丁氏民居",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "惠民英国教会医院",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大商二遗址",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大商毛岸英旧居",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "牛茁廖容标旧居",
+      "level": "山东省文物保护单位",
+      "where": "惠民县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "魏氏庄园",
+      "level": "全国重点文物保护单位",
+      "where": "惠民县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "孙武",
+      "era": "春秋",
+      "note": "兵家鼻祖；惠民县内有孙武街道、孙子故园、孙子兵法城；滨州市条目载滨州为孙武故乡（乐安孙氏），惠民旧为武定府附郭县。",
+      "source": "https://zh.wikipedia.org/wiki/孙武"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "泥塑（惠民泥塑）",
+      "level": "国家级（第三批，2011）",
+      "note": "传统美术类，项目编号 Ⅶ-47，扩展项目，申报地区山东省惠民县，保护单位惠民县文化馆（惠民县非物质文化遗产保护中心）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "胡集书会",
+      "level": "国家级（第一批，2006）",
+      "note": "民俗类，项目编号 Ⅹ-59，新增项目，申报地区山东省惠民县，保护单位惠民县文化馆（惠民县非物质文化遗产保护中心）。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "惠民蜜桃",
+      "note": "滨州市条目「地方物产」所列，产地惠民县。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "惠民县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/惠民县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "滨州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/滨州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

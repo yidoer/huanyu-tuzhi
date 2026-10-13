@@ -1,0 +1,214 @@
+{
+  "adcode": "370283",
+  "name": "平度市",
+  "alias": "",
+  "level": "county",
+  "parent": "370200",
+  "center": [
+    119.959012,
+    36.788828
+  ],
+  "status": "草稿",
+  "summary": "平度市是山东省青岛市代管的县级市，面积 3,167 平方千米，是山东省面积最大的县级行政区。市境西周属莱国、东周属齐国，西汉置平度县（位于今市境北），东汉废；今市境南属即墨县地，并为宗室胶东王驻地，县治设于今平度城东南，是南北朝以前山东半岛上的最大城市。1989 年撤县设市。",
+  "stats": {
+    "面积": "3,167 平方千米（山东省面积最大的县级行政区）",
+    "常住人口": "118.78 万人（2021 年，城镇 53.47 万人、农村 65.31 万人，城镇化率 45.02%）",
+    "政府驻地": "北京路 379 号",
+    "所属": "山东省青岛市",
+    "行政区划": "5 个街道、12 个镇",
+    "称号": "中国肉类生产第六大县市、青岛市卫星城、全国综合实力百强县；「中国葡萄之乡」「中国花生之乡」",
+    "矿产": "黄金、石墨、滑石、大理石，其中滑石生产规模中国第一"
+  },
+  "climate": {
+    "气候类型": "暖温带季风气候",
+    "年平均气温": "11℃",
+    "年降水量": "677 毫米"
+  },
+  "admin": "平度市下辖 5 个街道、12 个镇。市人民政府驻北京路 379 号。交通有 206、309 国道及平度站；友好城市有澳大利亚亚拉兰奇斯市（1993 年）、韩国首尔特别市九老区（2001 年）。",
+  "history": "平度市境西周属莱国，东周属齐国；西汉置平度县（位于今市境北），东汉废；今市境南属即墨县地，为宗室胶东王驻地，县治设于今平度城东南，是南北朝以前山东半岛上的最大城市；北齐析置长广县；隋改称胶水县；明胶水县省入平度州；1913 年废州改县；1941—1944 年析置平南、平西、平东三县，1953—1956 年合并回；1989 年撤县设市。「两田制」起始于此。境内天柱山有北魏郑道昭、郑述祖父子摩崖石刻（「荥阳郑文公之碑」融合魏碑和楷书）；大泽山风景区与大泽山葡萄知名（玫瑰香栽培最多）；全国重点文物保护单位有即墨故城遗址、胶河战役旧址。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置平度县（位于今市境北）。",
+      "source": "https://zh.wikipedia.org/wiki/平度市"
+    },
+    {
+      "period": "东汉",
+      "event": "平度县废。",
+      "source": "https://zh.wikipedia.org/wiki/平度市"
+    },
+    {
+      "period": "北齐",
+      "event": "析置长广县。",
+      "source": "https://zh.wikipedia.org/wiki/平度市"
+    },
+    {
+      "period": "隋代",
+      "event": "长广县改称胶水县。",
+      "source": "https://zh.wikipedia.org/wiki/平度市"
+    },
+    {
+      "period": "1913 年",
+      "event": "废平度州改县。",
+      "source": "https://zh.wikipedia.org/wiki/平度市"
+    },
+    {
+      "period": "1989 年",
+      "event": "平度撤县设市。",
+      "source": "https://zh.wikipedia.org/wiki/平度市"
+    }
+  ],
+  "layout": "平度市境内地形以平原为主，东北部多低山丘陵，面积 3,167 平方千米，为山东省面积最大的县级行政区。矿产有黄金、石墨、滑石、大理石，其中滑石生产规模中国第一。农业以小麦、花生、玉米、棉花为主，是中国重要的油料、粮食、花生产区；旧店苹果、大黄埠西瓜为全国农产品地理标志。境内天柱山有北魏郑道昭、郑述祖父子摩崖石刻。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "高家民兵联防遗址",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "平度城隍庙",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "刘谦初故居",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马台花石桥",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南姚家水闸遗址",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东阁崇德宫大殿",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东阁千佛阁",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "沙梁文昌阁",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中共罗头村党支部旧址",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中共南海地委旧址",
+      "level": "山东省文物保护单位",
+      "where": "平度市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "即墨故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "平度市",
+      "desc": "东周至北齐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东岳石遗址",
+      "level": "全国重点文物保护单位",
+      "where": "平度市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大泽山石刻及智藏寺墓塔林",
+      "level": "全国重点文物保护单位",
+      "where": "平度市",
+      "desc": "宋至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "大泽山葡萄",
+      "note": "平度大泽山所产葡萄，以玫瑰香栽培最多。"
+    },
+    {
+      "name": "旧店苹果",
+      "note": "平度旧店所产苹果，全国农产品地理标志产品。"
+    },
+    {
+      "name": "大黄埠西瓜",
+      "note": "平度大黄埠所产西瓜，全国农产品地理标志产品。"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370283-1.jpg",
+      "caption": "平度城隍庙",
+      "credit": "Uuongkinghe",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E5%BA%A6%E5%9F%8E%E9%9A%8D%E5%BA%99_20230712.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/76/%E5%B9%B3%E5%BA%A6%E5%9F%8E%E9%9A%8D%E5%BA%99_20230712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "平度市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/平度市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "青岛市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青岛市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,253 @@
+{
+  "adcode": "370523",
+  "name": "广饶县",
+  "alias": "古称乐安、千乘、琅槐",
+  "level": "county",
+  "parent": "370500",
+  "center": [
+    118.407522,
+    37.05161
+  ],
+  "status": "草稿",
+  "summary": "广饶县是山东省东营市的一个县，位于山东省中部偏北、东营市南部，北连东营区，东与潍坊市寿光市接壤，东北部濒临渤海莱州湾。广饶自秦设县，是兵圣孙武故里、吕剧发祥地和齐笔原产地，被联合国地名组织评定为千年古县。",
+  "stats": {
+    "面积": "1,166 平方千米（正文；信息框另作 1,138 平方千米）",
+    "常住人口": "521,742 人（2020 年第七次全国人口普查）",
+    "政府驻地": "广饶街道",
+    "所属": "山东省东营市",
+    "行政区划": "9 个乡镇（街道），2 个省级经济开发区，553 个村（居）",
+    "称号": "千年古县（联合国地名组织评定）"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（东营市域值）",
+    "年平均气温": "13.1℃（东营市域值）",
+    "年降水量": "559.3 毫米（东营市域值）"
+  },
+  "admin": "广饶县辖 9 个乡镇（街道），2 个省级经济开发区，553 个村（居）。",
+  "history": "汉高祖六年（前 201 年）置广饶县，距今已经有两千多年。隋文帝开皇三年（583 年）移千乘于广饶，县名改为千乘；千乘之名始于战国，因齐景公有马千驷畋于青丘而得名。金熙宗天眷元年（1138 年）改千乘为乐安，属益都府。民国 3 年（1914 年）复名广饶县，隶属胶东道。1950 年 5 月隶属惠民专区，1983 年 8 月 30 日划归东营市。广饶县经济较发达，大王镇的造纸工业、稻庄镇的橡胶轮胎工业产量、产值在全国都位列前茅，新闻纸和橡胶轮胎出口量分别占到全国出口量的 50% 和 10%。",
+  "timeline": [
+    {
+      "period": "前201年",
+      "event": "汉高祖六年置广饶县。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    },
+    {
+      "period": "583年",
+      "event": "隋文帝开皇三年移千乘于广饶，县名改为千乘。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    },
+    {
+      "period": "1138年",
+      "event": "金熙宗天眷元年改千乘为乐安，属益都府。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    },
+    {
+      "period": "1914年",
+      "event": "民国 3 年复名广饶县，隶属胶东道。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    },
+    {
+      "period": "1983年8月30日",
+      "event": "广饶县划归东营市。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    }
+  ],
+  "layout": "广饶县位于山东省中部偏北、东营市南部，北连东营区，南靠淄博市临淄区朱台镇，东与潍坊市寿光市接壤，东南与青州市相接，西面和博兴县毗邻，东北部濒临渤海莱州湾，总面积 1,166 平方公里。",
+  "customs": "广饶县是山东地方戏曲吕剧的发源地（牛庄镇时家村，现已划归东营市东营区），有「吕剧之乡」的称誉；同时是齐笔的原产地。广饶自秦设县，古称乐安、千乘、琅槐，被联合国地名组织评定为千年古县。",
+  "sights": [
+    {
+      "name": "营子遗址",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "冢头墓群",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "柏寝台",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西辛张遗址",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中共刘集支部旧址",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "乐安故城",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "牛家遗址",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西十里遗址",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "寨村泉顺院",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东赵盐业遗址",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东北坞盐业遗址群",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "田门田氏祠堂",
+      "level": "山东省文物保护单位",
+      "where": "广饶县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "广饶关帝庙大殿",
+      "level": "全国重点文物保护单位",
+      "where": "广饶县",
+      "desc": "南宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "傅家遗址",
+      "level": "全国重点文物保护单位",
+      "where": "广饶县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "五村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "广饶县",
+      "desc": "新石器时代、战国、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南河崖盐业遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "广饶县",
+      "desc": "商周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "孙武",
+      "era": "春秋",
+      "note": "即孙子，兵圣，《孙子兵法》作者，广饶为其故里，境内有孙武祠。",
+      "source": "https://zh.wikipedia.org/wiki/孙武"
+    },
+    {
+      "name": "倪宽",
+      "era": "西汉",
+      "note": "西汉官员，广饶县条目《名人》节所列，境内有倪宽墓。",
+      "source": "https://zh.wikipedia.org/wiki/倪宽"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "鼓舞（陈官短穗花鼓）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-42，新增项目，申报地区山东省广饶县，保护单位广饶县文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "广饶肴驴肉",
+      "note": "东营一带传统名吃，以广饶所制最为著名。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "广饶县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广饶县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "东营市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东营市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "孙武 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/孙武",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "倪宽 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/倪宽",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

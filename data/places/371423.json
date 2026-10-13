@@ -1,0 +1,131 @@
+{
+  "adcode": "371423",
+  "name": "庆云县",
+  "alias": "",
+  "level": "county",
+  "parent": "371400",
+  "center": [
+    117.390507,
+    37.777724
+  ],
+  "status": "草稿",
+  "summary": "庆云县是中国山东省德州市所辖的一个县，北靠京津，南依济南，毗邻天津、黄骅、滨州三大海港，总面积 502 平方千米，县人民政府驻光明路 1288 号。",
+  "stats": {
+    "面积": "502 平方千米",
+    "常住人口": "318,105 人（2020 年第七次全国人口普查，即 31.81 万人）",
+    "政府驻地": "光明路 1288 号",
+    "邮政编码": "253700",
+    "电话区号": "534",
+    "所属": "山东省德州市",
+    "行政区划": "1 个街道、5 个镇、3 个乡",
+    "车牌代码": "鲁N",
+    "历史面积": "1938 年县域面积约 515.17 平方千米（中华民国内政部统计处数据）"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（德州市域值）",
+    "年平均气温": "13.2℃（德州市域值）",
+    "年降水量": "565.7 毫米（德州市域值）"
+  },
+  "admin": "庆云县辖 1 个街道、5 个镇、3 个乡（37/14/23）。县人民政府驻光明路 1288 号。",
+  "history": "隋开皇六年（586）置无棣县，县治在今常家镇于家店村北；元分置西无棣县，明洪武六年（1373）改庆云县，属河间府沧州。清朝雍正年间沧州为散州，庆云县与沧州同属天津府。中华民国初年全国废府，庆云县直属河北省。第二次国共内战期间为中共政权控制，属山东省渤海行署区沧南专区；1950 年随沧南专区并入德州专区；1952 年庆云县划归河北省沧县专区；1965 年划归山东省德州专区。",
+  "timeline": [
+    {
+      "period": "586 年",
+      "event": "隋开皇六年置无棣县，县治在今常家镇于家店村北。",
+      "source": "https://zh.wikipedia.org/wiki/庆云县"
+    },
+    {
+      "period": "1373 年",
+      "event": "明洪武六年改西无棣县为庆云县，属河间府沧州。",
+      "source": "https://zh.wikipedia.org/wiki/庆云县"
+    },
+    {
+      "period": "中华民国初年",
+      "event": "全国废府，庆云县直属河北省。",
+      "source": "https://zh.wikipedia.org/wiki/庆云县"
+    },
+    {
+      "period": "1950 年",
+      "event": "随沧南专区并入德州专区。",
+      "source": "https://zh.wikipedia.org/wiki/庆云县"
+    },
+    {
+      "period": "1952 年",
+      "event": "庆云县划归河北省沧县专区。",
+      "source": "https://zh.wikipedia.org/wiki/庆云县"
+    },
+    {
+      "period": "1965 年",
+      "event": "划归山东省德州专区。",
+      "source": "https://zh.wikipedia.org/wiki/庆云县"
+    }
+  ],
+  "layout": "庆云县位于山东省德州市北部，北靠京津，南依济南，毗邻天津、黄骅、滨州三大海港。境内庆云县海岛金山寺景区为国家 AAAA 级景区。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "于家店无棣故城",
+      "level": "山东省文物保护单位",
+      "where": "庆云县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大丁庙墓群",
+      "level": "山东省文物保护单位",
+      "where": "庆云县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "汾水王海岛金山寺遗址",
+      "level": "山东省文物保护单位",
+      "where": "庆云县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西郎坞古井",
+      "level": "山东省文物保护单位",
+      "where": "庆云县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东安务武大风墓",
+      "level": "山东省文物保护单位",
+      "where": "庆云县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "庆云县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/庆云县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "德州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

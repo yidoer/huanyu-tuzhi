@@ -1,0 +1,250 @@
+{
+  "adcode": "370812",
+  "name": "兖州区",
+  "alias": "古称瑕丘、嵫阳",
+  "level": "county",
+  "parent": "370800",
+  "center": [
+    116.828996,
+    35.556445
+  ],
+  "status": "草稿",
+  "summary": "兖州区是位于中华人民共和国山东省济宁市东北部的一个市辖区，北邻宁阳，西靠汶上，南、西分别与邹城、任城接壤，东隔泗河和孔子故里曲阜毗邻。前 21 世纪禹划天下为九州，兖州为其一；2013 年 10 月 18 日撤市设兖州区。区人民政府驻龙桥街道九州中路 99 号。",
+  "stats": {
+    "面积": "535 平方千米（正文；信息框另作 651 平方千米）",
+    "常住人口": "540,662 人（2020 年第七次全国人口普查）",
+    "政府驻地": "龙桥街道九州中路 99 号",
+    "所属": "山东省济宁市",
+    "行政区划": "6 个街道、6 个镇",
+    "方言": "中原官话兖菏片"
+  },
+  "climate": {
+    "气候类型": "气候温和，四季分明，季风影响显著，冬冷、夏闷热",
+    "年平均气温": "13.6℃",
+    "1月平均气温": "−1.3℃",
+    "7月平均气温": "26.8℃"
+  },
+  "admin": "兖州区下辖 6 个街道办事处、6 个镇，区人民政府驻龙桥街道九州中路 99 号。",
+  "history": "前 21 世纪，禹划天下为九州，兖州为其一。今兖州区古称瑕丘、嵫阳，在历史变迁中相继为郡、州、府所在地。三国时兖州区域属魏国，兖州初治昌邑（今山东金乡县），后移治廪丘。宋大中祥符元年（1008 年）兖州升为大都督府，政和八年（1118 年）改为袭庆府，治瑕县；金朝初置泰宁军，治嵫阳；元朝设兖州，治嵫阳，至元十六年（1279 年）隶济宁路，辖嵫阳、曲阜、泗水、宁阳四县；明代改兖州为兖州府，「嵫阳」改称「滋阳」；清朝因之。民国初废府存县；1958 年并入曲阜，1961 年重设，改称兖州县，隶属济宁；1992 年 3 月 1 日设立县级兖州市；2013 年 10 月 18 日撤市设兖州区。",
+  "timeline": [
+    {
+      "period": "1008年",
+      "event": "宋大中祥符元年兖州升为大都督府。",
+      "source": "https://zh.wikipedia.org/wiki/兖州区"
+    },
+    {
+      "period": "1118年",
+      "event": "宋政和八年改为袭庆府，治瑕县。",
+      "source": "https://zh.wikipedia.org/wiki/兖州区"
+    },
+    {
+      "period": "1279年",
+      "event": "元至元十六年兖州隶济宁路。",
+      "source": "https://zh.wikipedia.org/wiki/兖州区"
+    },
+    {
+      "period": "1992年3月1日",
+      "event": "设立县级兖州市。",
+      "source": "https://zh.wikipedia.org/wiki/兖州区"
+    },
+    {
+      "period": "2013年10月18日",
+      "event": "撤市设兖州区。",
+      "source": "https://zh.wikipedia.org/wiki/兖州区"
+    }
+  ],
+  "layout": "兖州区地处山东省西南部，北邻宁阳，西靠汶上，南、西分别与邹城、任城接壤，东隔泗河和孔子故里曲阜毗邻，总面积 535 平方公里。地下有丰富的煤炭资源，近期又在该区西部发现了大型赤铁矿，地下水资源丰富且没有大规模开发；土地肥沃，农业产业化。",
+  "customs": "兖州素有「端信、尚贤、兼容、乐善」的优良人文传统。",
+  "sights": [
+    {
+      "name": "西桑园遗址",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东顿村遗址",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "郑氏庄园",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "安家庙遗址",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "范家堂遗址",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "琉璃厂窑址",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "嵫阳山遗址",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "兖州南大桥",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "兖州机务段水塔",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "兖州毛泽东思想胜利展览馆",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "兖州侵华日军碉堡",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "兖州侵华日军观象台",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马楼遗址",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "贾凫西墓",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "酒仙桥",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "青莲阁",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "少陵台",
+      "level": "山东省文物保护单位",
+      "where": "兖州区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王因遗址",
+      "level": "全国重点文物保护单位",
+      "where": "兖州市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西吴寺遗址",
+      "level": "全国重点文物保护单位",
+      "where": "兖州市",
+      "desc": "新石器时代、周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金口坝",
+      "level": "全国重点文物保护单位",
+      "where": "兖州市",
+      "desc": "南北朝至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "兴隆塔",
+      "level": "全国重点文物保护单位",
+      "where": "兖州市",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "兖州天主教堂",
+      "level": "全国重点文物保护单位",
+      "where": "兖州市",
+      "desc": "1901年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "兖州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兖州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济宁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

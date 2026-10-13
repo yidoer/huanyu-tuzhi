@@ -1,0 +1,137 @@
+{
+  "adcode": "370705",
+  "name": "奎文区",
+  "alias": "",
+  "level": "county",
+  "parent": "370700",
+  "center": [
+    119.137357,
+    36.709494
+  ],
+  "status": "草稿",
+  "summary": "奎文区是山东省潍坊市下辖的一个市辖区，1994 年设立，位于潍坊市区东部，得名于古代潍县东关城门之一的奎文门，面积 189 平方公里。区人民政府驻广文街道胜利东街 4919 号，潍坊市人民政府驻奎文区胜利东街 99 号。",
+  "stats": {
+    "面积": "189 平方千米",
+    "常住人口": "475,103 人（2020 年第七次全国人口普查）",
+    "政府驻地": "广文街道胜利东街 4919 号",
+    "所属": "山东省潍坊市",
+    "行政区划": "10 个街道"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性半湿润季风气候",
+    "年平均气温": "12.3℃（潍坊市域值）",
+    "年降水量": "655.8 毫米（潍坊市域值）",
+    "四季特征": "四季分明"
+  },
+  "admin": "奎文区下辖 10 个街道办事处。奎文区名义上的辖区包括潍坊高新技术开发区，但高新区现在事实上已直接在潍坊市管辖下进行单独管理。",
+  "history": "奎文区古属东夷文化的发祥地，远在五千年前就有人类在此居住，记载有原始社会大汶口文化、龙山文化遗址。夏属三寿国，商属莱国，周为齐国属地，秦属胶东郡（一说齐郡），汉属青州北海郡胶东国，晋改属齐郡。隋开皇十六年（596 年）分北海郡置潍州；明洪武十年（1377 年）潍州降为县，属莱州府，潍县之名由此确定并一直沿用，县境被白浪河一分为二，以东为东关，即今奎文。1948 年潍县解放成立潍坊特别市，1983 年 10 月改设地级潍坊市，市区设潍城区、坊子区、寒亭区；1994 年以白浪河为界将原潍城区划分成两个区，河东设立奎文区。",
+  "timeline": [
+    {
+      "period": "596年",
+      "event": "隋开皇十六年分北海郡置潍州。",
+      "source": "https://zh.wikipedia.org/wiki/奎文区"
+    },
+    {
+      "period": "1377年",
+      "event": "明洪武十年潍州降为县，属莱州府，潍县之名由此确定。",
+      "source": "https://zh.wikipedia.org/wiki/奎文区"
+    },
+    {
+      "period": "1994年",
+      "event": "以白浪河为界将原潍城区划分成两个区，河东设立奎文区。",
+      "source": "https://zh.wikipedia.org/wiki/奎文区"
+    }
+  ],
+  "layout": "奎文区位于潍坊市中部偏北，地处东经 119 度、北纬 36 度左右；在北偏东方向与寒亭区相邻，西以白浪河为界与潍城区相望，南偏东方向与坊子区相连。地势南高北低，平均海拔 26 米。",
+  "customs": "奎文历史悠久，古代政治家晏婴、经学大师郑玄、农学家贾思勰、书画家张择端以及孔融、范仲淹、欧阳修、苏轼、郑板桥等都曾在此出仕游历。",
+  "sights": [
+    {
+      "name": "孙吕家古墓",
+      "level": "山东省文物保护单位",
+      "where": "奎文区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "潍县东关城墙",
+      "level": "山东省文物保护单位",
+      "where": "奎文区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大英烟公司旧址",
+      "level": "山东省文物保护单位",
+      "where": "奎文区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "廿里堡火车站",
+      "level": "山东省文物保护单位",
+      "where": "奎文区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "武家遗址",
+      "level": "山东省文物保护单位",
+      "where": "奎文区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "潍县西方侨民集中营旧址",
+      "level": "山东省文物保护单位",
+      "where": "奎文区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370705-1.jpg",
+      "caption": "大英烟公司旧址",
+      "credit": "Ngguls",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20210929_%E5%A4%A7%E8%8B%B1%E7%83%9F%E5%85%AC%E5%8F%B8%E6%97%A7%E5%9D%80_%E7%83%9F%E5%8F%B6%E5%A4%8D%E7%83%A4%E8%BD%A6%E9%97%B4.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/8d/20210929_%E5%A4%A7%E8%8B%B1%E7%83%9F%E5%85%AC%E5%8F%B8%E6%97%A7%E5%9D%80_%E7%83%9F%E5%8F%B6%E5%A4%8D%E7%83%A4%E8%BD%A6%E9%97%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/370705-2.jpg",
+      "caption": "廿里堡火车站",
+      "credit": "Ngguls",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20210929_%E5%BB%BF%E9%87%8C%E5%A0%A1%E7%81%AB%E8%BD%A6%E7%AB%99.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/40/20210929_%E5%BB%BF%E9%87%8C%E5%A0%A1%E7%81%AB%E8%BD%A6%E7%AB%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "奎文区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奎文区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "潍坊市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/潍坊市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

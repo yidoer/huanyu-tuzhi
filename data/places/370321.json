@@ -1,0 +1,166 @@
+{
+  "adcode": "370321",
+  "name": "桓台县",
+  "alias": "",
+  "level": "county",
+  "parent": "370300",
+  "center": [
+    118.101556,
+    36.959773
+  ],
+  "status": "草稿",
+  "summary": "桓台县是山东省淄博市下辖的县，位于山东省中部偏北、小清河南岸，地处鲁中山区和鲁北平原的结合地带。金哀宗正大五年（1228）置新城县，1914 年易名耏水县、旋改桓台县，因境内有齐桓公戏马台而名。2019 年因其膜材料产业被冠名为「中国膜谷」。",
+  "stats": {
+    "面积": "509 平方千米（正文）／508.97 平方千米（淄博市行政区划表）",
+    "常住人口": "489,479 人（2020 年）",
+    "政府驻地": "中心大街 766 号",
+    "所属": "山东省淄博市",
+    "行政区划": "2 个街道、7 个镇",
+    "地区生产总值": "249 亿元",
+    "交通": "205 国道（省道）",
+    "荣誉": "连续七届跻身中国百强县；中国科技进步先进县、中国文化先进县、中国生态示范县、中国文明县城"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润大陆性季风气候（淄博市域值）",
+    "年平均气温": "13.2℃（淄博市域值）",
+    "年降水量": "615.1 毫米（淄博市域值）"
+  },
+  "admin": "桓台县下辖 2 个街道、7 个镇。县人民政府驻中心大街 766 号。",
+  "history": "桓台县金哀宗正大五年（1228）置新城县，1914 年易名耏水县、旋改桓台县，因境内有齐桓公戏马台而名。2019 年因其膜材料产业被冠名为「中国膜谷」。桓台县是中国北方第一个「双千县」，连续七届跻身中国百强县，先后荣获中国科技进步先进县、中国文化先进县、中国生态示范县、中国文明县城等称号。",
+  "timeline": [
+    {
+      "period": "1228 年",
+      "event": "金哀宗正大五年置新城县。",
+      "source": "https://zh.wikipedia.org/wiki/桓台县"
+    },
+    {
+      "period": "1914 年",
+      "event": "新城县易名耏水县，旋改桓台县。",
+      "source": "https://zh.wikipedia.org/wiki/桓台县"
+    }
+  ],
+  "layout": "桓台县地处山东省中部偏北、小清河南岸，位于鲁中山区和鲁北平原的结合地带，面积 509 平方千米。县内有王渔洋故里景区（国家 4A 级旅游景区，为清朝刑部尚书王士禛的故居）与马踏湖国家湿地公园（国家 3A 级旅游景区）；205 国道（省道）过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "小庞遗址",
+      "level": "山东省文物保护单位",
+      "where": "桓台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王氏祠堂",
+      "level": "山东省文物保护单位",
+      "where": "桓台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前埠遗址",
+      "level": "山东省文物保护单位",
+      "where": "桓台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "唐山遗址",
+      "level": "山东省文物保护单位",
+      "where": "桓台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "李寨遗址",
+      "level": "山东省文物保护单位",
+      "where": "桓台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王渔洋墓葬",
+      "level": "山东省文物保护单位",
+      "where": "桓台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "耿家大院",
+      "level": "山东省文物保护单位",
+      "where": "桓台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "戏马台遗址",
+      "level": "山东省文物保护单位",
+      "where": "桓台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "史家遗址",
+      "level": "全国重点文物保护单位",
+      "where": "桓台县",
+      "desc": "新石器时代至商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "四世宫保坊",
+      "level": "全国重点文物保护单位",
+      "where": "桓台县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "王渔洋故居",
+      "level": "全国重点文物保护单位",
+      "where": "桓台县",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "王士禛",
+      "era": "清",
+      "note": "清代刑部尚书、诗人，桓台（新城）人，桓台县有王渔洋故里景区（其故居）。",
+      "source": "https://zh.wikipedia.org/wiki/王士禛"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "桓台县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/桓台县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "淄博市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/淄博市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,241 @@
+{
+  "adcode": "370612",
+  "name": "牟平区",
+  "alias": "",
+  "level": "county",
+  "parent": "370600",
+  "center": [
+    121.60151,
+    37.388356
+  ],
+  "status": "草稿",
+  "summary": "牟平区是中华人民共和国山东省烟台市的市辖区，因处牟山之阳平缓地而得名，区人民政府驻宁海街道。1994 年 7 月 2 日撤销牟平县设立牟平区，并将原牟平县的莱山、解甲庄两镇成建制划出设立莱山区。",
+  "stats": {
+    "面积": "1,588 平方千米",
+    "常住人口": "444,831 人（2020 年第七次全国人口普查）",
+    "政府驻地": "宁海街道",
+    "所属": "山东省烟台市",
+    "海拔": "约 300 米",
+    "地区生产总值": "153.9 亿元"
+  },
+  "climate": {
+    "气候类型": "温带季风气候",
+    "年平均气温": "11.8℃（烟台市域值）",
+    "年降水量": "651.9 毫米（烟台市域值）",
+    "四季特征": "四季分明；全年春夏季主要风向是南风和北风，冬季主要风向是北风和偏北风"
+  },
+  "admin": "牟平区人民政府驻宁海街道。1994 年 7 月 2 日撤销牟平县设立牟平区，将原牟平县的莱山、解甲庄两镇成建制划出后设立莱山区。",
+  "history": "商、西周属莱国领地；春秋为牟国领地；战国属齐国东境；秦属齐郡陲县。西汉初期在现在牟平所在地设置东牟县，隶属于青州东莱郡；新莽改称弘德县；东汉恢复为东牟县；三国曹魏时隶青州长广郡；晋初撤东牟县，其地并入治所在今福山区之牟平县。唐麟德二年（665 年）析文登县于东牟故城（今牟平城）置牟平县；1131 年于登州牟平县治别置宁海军；金大定二十二年（1182 年）升宁海军为宁海州，治所仍在牟平城，辖牟平、文登二县；明为登州府宁海州，清沿袭明制。1914 年称牟平县；1941 年 1 月牟平县抗日民主政府成立；1958 年 10 月并入烟台市；1959 年 11 月恢复建制，属烟台专区；1983 年 11 月改属烟台市；1994 年 7 月 2 日撤销牟平县，设立牟平区。",
+  "timeline": [
+    {
+      "period": "665年",
+      "event": "唐麟德二年析文登县于东牟故城（今牟平城）置牟平县。",
+      "source": "https://zh.wikipedia.org/wiki/牟平区"
+    },
+    {
+      "period": "1182年",
+      "event": "金大定二十二年升宁海军为宁海州，治所仍在牟平城。",
+      "source": "https://zh.wikipedia.org/wiki/牟平区"
+    },
+    {
+      "period": "1941年1月",
+      "event": "牟平县抗日民主政府成立。",
+      "source": "https://zh.wikipedia.org/wiki/牟平区"
+    },
+    {
+      "period": "1958年10月",
+      "event": "牟平县并入烟台市。",
+      "source": "https://zh.wikipedia.org/wiki/牟平区"
+    },
+    {
+      "period": "1959年11月",
+      "event": "恢复牟平县建制，属烟台专区。",
+      "source": "https://zh.wikipedia.org/wiki/牟平区"
+    },
+    {
+      "period": "1994年7月2日",
+      "event": "撤销牟平县，设立牟平区，同时将莱山、解甲庄两镇划出设立莱山区。",
+      "source": "https://zh.wikipedia.org/wiki/牟平区"
+    }
+  ],
+  "layout": "牟平区境内地势南高北低，南部为昆嵛山北麓，昆嵛山地区温泉较多，龙泉温泉位于昆嵛山北麓，历史悠久；城区位于北部平坦地区；主要河流有沁水河、鱼鸟河。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "雷神庙战斗遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "蛤堆顶遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "蛎碴塂遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张颜山旧宅",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "长行顶遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "店村遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东围子遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "金山寨城址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "渠崖遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王家疃遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "烟霞洞遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "艳阳塂遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "岳姑殿古庙群遗址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "于家垛岚墓群",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北头都氏宗祠",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "龙神祠和龙王庙",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "养马岛张氏宗祠",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "茶棚战斗殉难烈士墓",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "埠西头胶东军区四分所旧址",
+      "level": "山东省文物保护单位",
+      "where": "牟平区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "牟平恤养院旧址",
+      "level": "全国重点文物保护单位",
+      "where": "烟台市牟平区",
+      "desc": "1933年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "牟平区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/牟平区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "烟台市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/烟台市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

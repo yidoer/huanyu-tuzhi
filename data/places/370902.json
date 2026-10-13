@@ -1,0 +1,264 @@
+{
+  "adcode": "370902",
+  "name": "泰山区",
+  "alias": "",
+  "level": "county",
+  "parent": "370900",
+  "center": [
+    117.129984,
+    36.189313
+  ],
+  "status": "草稿",
+  "summary": "泰山区隶属中华人民共和国山东省泰安市，位于泰安市中部，北依泰山，东西南三面与泰安市岱岳区搭界，北部与济南市历城区、长清区毗连。泰山区因泰山而得名，是泰安市委、市政府驻地，泰安市政治、经济、科技、文化和旅游中心。截至 2025 年 1 月辖 5 个街道、2 个镇，总面积 336 平方公里。",
+  "stats": {
+    "面积": "336 平方千米",
+    "常住人口": "95.95 万人（2024 年末；其中城镇人口 76.58 万人）",
+    "政府驻地": "岱庙街道东岳大街 169 号",
+    "所属": "山东省泰安市",
+    "行政区划": "5 个街道、2 个镇",
+    "三次产业结构": "3.4∶27.7∶68.9（2024 年）",
+    "地区生产总值": "500.7 亿元（2025 年前三季度，同比增长 6.2%）"
+  },
+  "climate": {
+    "气候类型": "大陆性半湿润季风气候（地处暖温带）",
+    "多年平均降水量": "803.7 毫米",
+    "年平均气温": "12.8℃（泰安市域值）",
+    "年平均日照时数": "2,627.1 小时（泰安市域值）",
+    "四季特征": "四季分明，春季干旱少雨，夏季炎热多雨，秋季凉爽干燥，冬季寒冷少雪"
+  },
+  "admin": "截至 2025 年 1 月，泰山区辖 5 个街道、 2 个镇，区人民政府驻岱庙街道东岳大街 169 号。",
+  "history": "泰山区历史悠久，公元前五千年已进入大汶口文化的繁盛期。春秋战国时期，齐国在境内设博邑；秦代博邑改为博阳县；汉初改为博县，泰山郡治博县。清雍正十三年（公元 1735 年）升州为府，设泰安附郭县；民国二年（1913 年）裁府留泰安县。新中国建立后，泰城为泰安专署及泰安县驻地。1985 年撤销泰安地区设立地级泰安市，原县级泰安市改设泰山区。",
+  "timeline": [
+    {
+      "period": "春秋战国时期",
+      "event": "齐国在境内设博邑。",
+      "source": "https://www.baike.com/wikiid/7450177926476090593"
+    },
+    {
+      "period": "秦代",
+      "event": "博邑改为博阳县。",
+      "source": "https://www.baike.com/wikiid/7450177926476090593"
+    },
+    {
+      "period": "汉初",
+      "event": "改为博县，泰山郡治博县。",
+      "source": "https://www.baike.com/wikiid/7450177926476090593"
+    },
+    {
+      "period": "1735年",
+      "event": "清雍正十三年升州为府，设泰安附郭县。",
+      "source": "https://www.baike.com/wikiid/7450177926476090593"
+    },
+    {
+      "period": "1913年",
+      "event": "民国二年裁府留泰安县。",
+      "source": "https://www.baike.com/wikiid/7450177926476090593"
+    },
+    {
+      "period": "1985年",
+      "event": "撤销泰安地区设立地级泰安市，原县级泰安市改设泰山区。",
+      "source": "https://zh.wikipedia.org/wiki/泰安市"
+    }
+  ],
+  "layout": "泰山区位于泰安市中部，北依泰山，东西南三面与岱岳区搭界，北部与济南市历城区、长清区毗连；地处泰（安）莱（芜）向斜盆地的西部边缘，北依泰山、南濒大汶河，地势北高南低。",
+  "customs": "泰山区因泰山而得名。泰山被誉为「国山」「圣山」，是世界首例自然与文化「双遗产」，是中华文化的缩影和中华民族的精神家园，富有「泰山安·四海皆安」「国泰民安·稳如泰山」的美好寓意。",
+  "sights": [
+    {
+      "name": "范明枢墓",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰山盘路古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "博城故城",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "藏峰寺遗址",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "周明堂遗址",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "省庄清真寺",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰山区清真西大寺",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰山玉泉寺",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "桃花峪元君庙",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "杨家庄七圣堂",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中天门二虎庙",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "竹林寺",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "萃英中学建筑群",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "乐善桥",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰安火车站站房",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "總理奉安紀念碑",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰安侵华日军司令部旧址",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "汉明堂遗址",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "上高施氏牌坊",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰山革命烈士纪念碑",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "吴家庄范氏祠堂",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰山宋至清石刻",
+      "level": "山东省文物保护单位",
+      "where": "泰山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "豆腐传统制作技艺",
+      "level": "国家级（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-232，扩展项目，申报地区山东省泰安市泰山区，保护单位泰安市东岳泰山豆腐宴文化研究院。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "泰山区 — 快懂百科",
+      "url": "https://www.baike.com/wikiid/7450177926476090593",
+      "publisher": "快懂百科",
+      "accessed": "2026-10-13",
+      "tier": "S3"
+    },
+    {
+      "title": "泰安市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泰安市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

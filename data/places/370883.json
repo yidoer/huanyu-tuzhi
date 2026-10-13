@@ -1,0 +1,494 @@
+{
+  "adcode": "370883",
+  "name": "邹城市",
+  "alias": "古称驺县、邹县；孟子故里",
+  "level": "county",
+  "parent": "370800",
+  "center": [
+    116.96673,
+    35.405259
+  ],
+  "status": "草稿",
+  "summary": "邹城市是山东省下辖的一个县级市，由济宁市代管，全国经济综合实力百强（县）市，孟子诞生地，中国优秀旅游城市，全国文明城市。位于山东省南部，秦始置驺县，唐初改「驺」为「邹」称邹县，1992 年 10 月撤县设市。1994 年被定为国家历史文化名城。市人民政府驻千泉街道平阳东路 2699 号。",
+  "stats": {
+    "面积": "1,613 平方千米",
+    "常住人口": "1,166,559 人（2020 年第七次全国人口普查）",
+    "政府驻地": "千泉街道平阳东路 2699 号",
+    "所属": "山东省济宁市",
+    "行政区划": "3 个街道、13 个镇",
+    "年平均气温": "14℃",
+    "年降水量": "771 毫米",
+    "民族": "24 个（含汉族）"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候",
+    "年平均气温": "14℃",
+    "年降水量": "771 毫米",
+    "地形": "地势东高西低，北高南低"
+  },
+  "admin": "邹城市下辖 3 个街道办事处、13 个镇，市人民政府驻千泉街道平阳东路 2699 号。",
+  "history": "邹城有各类文物古迹 300 余处，其中国家级重点文物保护单位 5 处、10 个景点。西周时邾国建国于此，后改名为邹国。邹城市是思想家、教育家孟子的故里，1994 年被定为国家历史文化名城。这里文化气息浓厚，后来也出现了匡衡、王粲、仲长统等许多著名文人。邹城当前经济中占据主导地位的是以煤炭、电力为主的能源工业，境内藏煤面积 357 平方公里，地质储量 41 亿吨以上，由此诞生了中国煤炭行业中经济效益最佳的企业——兖矿集团（原兖州矿务局）。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "秦始置驺县。",
+      "source": "https://zh.wikipedia.org/wiki/邹城市"
+    },
+    {
+      "period": "唐初",
+      "event": "改「驺」为「邹」，称邹县。",
+      "source": "https://zh.wikipedia.org/wiki/邹城市"
+    },
+    {
+      "period": "1992年10月",
+      "event": "撤县设市，称邹城市。",
+      "source": "https://zh.wikipedia.org/wiki/邹城市"
+    },
+    {
+      "period": "1994年",
+      "event": "被定为国家历史文化名城。",
+      "source": "https://zh.wikipedia.org/wiki/邹城市"
+    }
+  ],
+  "layout": "邹城市位于山东省南部，北依曲阜、兖州、泗水，南靠滕州、微山，东靠临沂，西邻任城；地势东高西低、北高南低。境内有京沪铁路、京沪高速公路穿越市境，离日照港、连云港、京杭大运河等也很近；华电国际邹县电厂位于本市唐村镇，装机容量高达 420 万千瓦。境内有驰名中外的「四孟」（孟庙、孟府、孟林、孟母林）古建筑群、南北朝时期的「四山」（铁山、岗山、葛山、尖山）摩崖石刻、历史文化名山峄山、明鲁荒王陵、邾国故城等文物古迹。",
+  "customs": "邹城是孟子的故乡，孟子被后世尊称为「亚圣」，邹城与位于其北的曲阜被并称为「孔孟桑梓之邦」。境内有用于祭祀孟子和供孟子后裔居住的孟庙及孟府；南北朝时期的「四山」（铁山、岗山、葛山、尖山）摩崖石刻是中国书法艺术的瑰宝。",
+  "sights": [
+    {
+      "name": "漆女城遗址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "孟母三迁祠",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "凤凰山石窟造像",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "白莲教起义旧址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "城前遗址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "城子窝遗址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "斗鸡台遗址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "后峪遗址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "灰城子遗址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "栖驾峪遗址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "寿峰寺遗址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "刘宝墓群",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "万章墓",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大园戏楼",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东深井民居",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "高李李氏民居",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "龙山玉皇殿",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "庙东石拱桥",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "巷里清真寺",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "颜母祠",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "尹沟古桥",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "孔孟诞生圣地碑",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前楼曙光渠",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "双庆扬水站",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "水河渡槽",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "朱山庄扬水站",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "茹岚石棚",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "尼山区抗日烈士纪念碑",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "乌林答将军墓",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "凰翥文昌阁",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "上九山建筑群",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "峄山建筑群",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "越峰建筑群",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "桑庄渡槽",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "土旺防空洞",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "独山庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中唐潘氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "徐辟祠",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "鲁南人民抗日游击总队队部旧址",
+      "level": "山东省文物保护单位",
+      "where": "邹城市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "孟庙、孟府和孟林",
+      "level": "全国重点文物保护单位",
+      "where": "邹城市",
+      "desc": "明至清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "铁山、岗山摩崖石刻",
+      "level": "全国重点文物保护单位",
+      "where": "邹城市",
+      "desc": "北周；石刻及其他。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "邾国故城",
+      "level": "全国重点文物保护单位",
+      "where": "邹城市",
+      "desc": "周至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "明鲁王墓",
+      "level": "全国重点文物保护单位",
+      "where": "邹城市",
+      "desc": "明；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "野店遗址",
+      "level": "全国重点文物保护单位",
+      "where": "邹城市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "重兴塔",
+      "level": "全国重点文物保护单位",
+      "where": "邹城市",
+      "desc": "北宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "凫山羲皇庙遗址",
+      "level": "全国重点文物保护单位",
+      "where": "邹城市",
+      "desc": "宋至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "孟子",
+      "era": "战国",
+      "note": "儒家学派思想家，被后世尊称为「亚圣」，邹城为其故乡，境内有孟庙、孟府、孟林。",
+      "source": "https://zh.wikipedia.org/wiki/孟子"
+    },
+    {
+      "name": "匡衡",
+      "era": "西汉",
+      "note": "经学家，邹城条目列为本地著名文人。",
+      "source": "https://zh.wikipedia.org/wiki/匡衡"
+    },
+    {
+      "name": "王粲",
+      "era": "东汉末",
+      "note": "建安七子之一，邹城条目列为本地著名文人。",
+      "source": "https://zh.wikipedia.org/wiki/王粲"
+    },
+    {
+      "name": "仲长统",
+      "era": "东汉末",
+      "note": "思想家，邹城条目列为本地著名文人。",
+      "source": "https://zh.wikipedia.org/wiki/仲长统"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "孟母教子传说",
+      "level": "国家级（第四批，2014）",
+      "note": "民间文学类，项目编号 Ⅰ-134，新增项目，申报地区山东省邹城市，保护单位邹城市文化旅游公共服务中心（邹城市图书馆、邹城市文化馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "唢呐艺术（邹城平派鼓吹乐）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-37，扩展项目，申报地区山东省邹城市，保护单位邹城市文化旅游公共服务中心（邹城市图书馆、邹城市文化馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "阴阳板",
+      "level": "国家级（第五批，2021）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-136，新增项目，申报地区山东省济宁市邹城市，保护单位邹城市文化旅游公共服务中心（邹城市图书馆、邹城市文化馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "邹城市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/邹城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济宁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "孟子 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/孟子",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "匡衡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/匡衡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "王粲 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/王粲",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "仲长统 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/仲长统",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

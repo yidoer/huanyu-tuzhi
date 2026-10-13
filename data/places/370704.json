@@ -1,0 +1,163 @@
+{
+  "adcode": "370704",
+  "name": "坊子区",
+  "alias": "",
+  "level": "county",
+  "parent": "370700",
+  "center": [
+    119.166326,
+    36.654616
+  ],
+  "status": "草稿",
+  "summary": "坊子区是山东省潍坊市下辖的一个市辖区，位于潍坊市郊东南部、山东半岛中部，总面积 412 平方公里（信息框另作 336 平方公里）。「坊子」之名源于清末驿道旁刘起有父子所开的「坊子店」；1901 年德国人在此开凿煤井，因紧依坊子店而取名「坊子竖坑」，胶济铁路设「坊子站」，1904 年设坊子镇，「坊子」之名正式列入国家版图。",
+  "stats": {
+    "面积": "412 平方千米（正文；信息框另作 336 平方千米）",
+    "常住人口": "361,737 人（2020 年第七次全国人口普查）",
+    "政府驻地": "凤凰街道凤凰大街 75 号",
+    "所属": "山东省潍坊市",
+    "行政区划": "7 个街道"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（潍坊市域值）",
+    "年平均气温": "12.3℃（潍坊市域值）",
+    "年降水量": "655.8 毫米（潍坊市域值）"
+  },
+  "admin": "坊子区下辖 7 个街道办事处，区人民政府驻凤凰街道凤凰大街 75 号。",
+  "history": "据传古驿道一般自州县向外三十里作坊。唐代在潍县南往安丘、诸城驿道三十里处凿井一眼，井旁筑一方土堆以示标志。清末，前宁家沟刘起有父子在驿道边、土堆旁开一客店，以土方堆取名「坊子店」，因处南北驿站之间、买卖实在而生意兴隆、名声大扬。1899 年德国人侵占山东，1901 年在坊子店东 1 里处开凿第一眼煤井，因紧依坊子店而取名「坊子竖坑」；此后经过此地的胶济铁路设站「坊子站」；清光绪三十年（1904 年）政府在此设立地方行政管理机构，始称坊子镇，自此「坊子」之名正式列入国家版图。",
+  "timeline": [
+    {
+      "period": "1901年",
+      "event": "德国人在坊子店东 1 里处开凿第一眼煤井，取名「坊子竖坑」。",
+      "source": "https://zh.wikipedia.org/wiki/坊子区"
+    },
+    {
+      "period": "1904年",
+      "event": "清光绪三十年在坊子店设立地方行政管理机构，始称坊子镇。",
+      "source": "https://zh.wikipedia.org/wiki/坊子区"
+    }
+  ],
+  "layout": "坊子区位于潍坊市郊东南部，地处山东半岛中部，总面积 412 平方公里；胶济铁路经过此地并设坊子站，区人民政府驻凤凰街道凤凰大街 75 号。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "田家汶泮遗址",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "郑玄墓",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "范家庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "乐都故城",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "桑犊故城遗址",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "院上遗址",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "丁村孟家孟氏家庙",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东王松民居",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "穆村天齐庙",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "坊子牟山水库干支渠水利设施",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "凉台遗址",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "龙且冢",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "岞山火车站旧址",
+      "level": "山东省文物保护单位",
+      "where": "坊子区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "坊子区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/坊子区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "潍坊市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/潍坊市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

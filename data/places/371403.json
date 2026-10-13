@@ -1,0 +1,172 @@
+{
+  "adcode": "371403",
+  "name": "陵城区",
+  "alias": "陵县（旧称）",
+  "level": "county",
+  "parent": "371400",
+  "center": [
+    116.574929,
+    37.332848
+  ],
+  "status": "草稿",
+  "summary": "陵城区是中华人民共和国山东省德州市所辖的一个市辖区，地处鲁西北平原，位于北京、天津、济南之间，素有「京津门户，九达天衢」之称。区人民政府驻临齐街道中兴路 155 号。",
+  "stats": {
+    "面积": "1,213 平方千米",
+    "常住人口": "486,794 人（2020 年第七次全国人口普查，即 48.68 万人）",
+    "政府驻地": "临齐街道中兴路 155 号",
+    "邮政编码": "253500",
+    "电话区号": "534",
+    "所属": "山东省德州市",
+    "行政区划": "2 个街道办事处、10 个镇、1 个乡",
+    "车牌代码": "鲁N",
+    "数据差异": "信息框将乡级行政区数记为 12（含 9 镇、3 乡），与正文「下辖 2 个街道办事处、10 个镇、1 个乡」不一致。"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（德州市域值）",
+    "年平均气温": "13.2℃（德州市域值）",
+    "年降水量": "565.7 毫米（德州市域值）"
+  },
+  "admin": "陵城区下辖 2 个街道办事处、10 个镇、1 个乡（37/14/03）。区人民政府驻临齐街道中兴路 155 号。境内有德州科技职业学院（新校区）。",
+  "history": "元朝时为陵州，属河间路。明洪武元年（1368）降为陵县，属济宁府；二年七月改属德州，洪武七年七月省入德州；洪武十三年（1380）十一月复置陵县，属济南府。1943 年为纪念牺牲的陵县第一任抗日民主政府县长吴匡五，中共政权将之改为匡五县；1949 年复名陵县，属泺北专区。1950 年属德州专区；1952 年撤销陵县并入德县；1961 年恢复陵县；1967 年属德州地区；1994 年 12 月属德州市。2014 年 10 月 29 日撤陵县设立德州市陵城区。",
+  "timeline": [
+    {
+      "period": "元朝",
+      "event": "为陵州，属河间路。",
+      "source": "https://zh.wikipedia.org/wiki/陵城区"
+    },
+    {
+      "period": "1368 年",
+      "event": "明洪武元年降陵州为陵县，属济宁府。",
+      "source": "https://zh.wikipedia.org/wiki/陵城区"
+    },
+    {
+      "period": "1380 年",
+      "event": "明洪武十三年十一月复置陵县，属济南府。",
+      "source": "https://zh.wikipedia.org/wiki/陵城区"
+    },
+    {
+      "period": "1943 年",
+      "event": "为纪念牺牲的陵县第一任抗日民主政府县长吴匡五，中共政权将陵县改为匡五县。",
+      "source": "https://zh.wikipedia.org/wiki/陵城区"
+    },
+    {
+      "period": "1949 年",
+      "event": "复名陵县，属泺北专区。",
+      "source": "https://zh.wikipedia.org/wiki/陵城区"
+    },
+    {
+      "period": "1952 年",
+      "event": "撤销陵县，并入德县。",
+      "source": "https://zh.wikipedia.org/wiki/陵城区"
+    },
+    {
+      "period": "1961 年",
+      "event": "恢复陵县。",
+      "source": "https://zh.wikipedia.org/wiki/陵城区"
+    },
+    {
+      "period": "1994 年 12 月",
+      "event": "陵县属德州市。",
+      "source": "https://zh.wikipedia.org/wiki/陵城区"
+    },
+    {
+      "period": "2014 年 10 月 29 日",
+      "event": "撤陵县设立德州市陵城区。",
+      "source": "https://zh.wikipedia.org/wiki/陵城区"
+    }
+  ],
+  "layout": "陵城区地处鲁西北平原，位于北京、天津、济南之间，素有「京津门户，九达天衢」之称。境内有德州科技职业学院新校区。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "神头墓群",
+      "level": "山东省文物保护单位",
+      "where": "陵城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "平原郡故城",
+      "level": "山东省文物保护单位",
+      "where": "陵城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大宗家抗日战斗遗址",
+      "level": "山东省文物保护单位",
+      "where": "陵城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "厌次故城",
+      "level": "山东省文物保护单位",
+      "where": "陵城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "陵城棂星门",
+      "level": "山东省文物保护单位",
+      "where": "陵城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "徽王石桥",
+      "level": "山东省文物保护单位",
+      "where": "陵城区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "吴匡五",
+      "era": "民国",
+      "note": "陵县第一任抗日民主政府县长，1943 年牺牲后中共政权曾将陵县改称匡五县以纪念。",
+      "source": "https://zh.wikipedia.org/wiki/吴匡五"
+    },
+    {
+      "name": "孙清云",
+      "era": "当代",
+      "note": "中共陕西省委副书记，陵城区维基条目《名人》一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/孙清云"
+    },
+    {
+      "name": "李国辉",
+      "era": "当代",
+      "note": "中国人民解放军中将，陵城区维基条目《名人》一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/李国辉 (解放军)"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "陵城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陵城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "德州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

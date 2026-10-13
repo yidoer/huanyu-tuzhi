@@ -1,0 +1,306 @@
+{
+  "adcode": "370982",
+  "name": "新泰市",
+  "alias": "",
+  "level": "county",
+  "parent": "370900",
+  "center": [
+    117.766092,
+    35.910387
+  ],
+  "status": "草稿",
+  "summary": "新泰市位于中国山东省中部、泰沂山脉中段，是由泰安市代管的山东省辖县级市。新泰市是中国全国百强县，也是山东省县域实力 30 强之一的城市，是「中国优秀旅游城市」「国家园林城市」「齐鲁炒鸡之乡」，境内有 4A 级景区莲花山。古有柳下惠、羊祜、鲍叔牙。市人民政府驻青云街道府前大街 2 号。",
+  "stats": {
+    "面积": "1,933 平方千米",
+    "常住人口": "127.15 万人（2024 年末）",
+    "政府驻地": "青云街道府前大街 2 号",
+    "所属": "山东省泰安市",
+    "年平均气温": "13℃",
+    "煤炭地质储量": "16 亿吨",
+    "地区生产总值": "750.40 亿元（2025 年）"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润大陆性季风气候",
+    "年平均气温": "13℃",
+    "四季特征": "四季分明，雨热同季；春季干燥多风，夏季高温多雨，秋季天高气爽，冬季冷而少雪。2 月易有较强降雪，亦容易出现大幅升温；春末夏初（5 月至 6 月中旬）极易发生干旱与干热风；雨季一般 6 月下旬至 7 月上旬开始、9 月上旬结束；11、12 月易有寒潮，空气干燥。一般 3 月中下旬入春，5 月中下旬入夏，9 月下旬入秋，11 月下旬入冬"
+  },
+  "admin": "新泰市人民政府驻青云街道府前大街 2 号，另有一个省级经济开发区。",
+  "history": "1966 年，新泰市刘杜乌珠台村南丘陵山区凤凰山与玉皇山之间的沟壑中曾发现距今 5 万年前的智人牙齿，说明了早在 5 万年以前新泰就有人类在此生息、繁衍。春秋时杞国迁于此地，后为齐、鲁两国频繁争夺。曹魏设东平阳县，晋改称新泰县，地名沿用至今；1983 年撤县设市。新泰是山东省粮油、蔬菜重要产区，矿产资源以煤居多，已探明的煤炭地质储量 16 亿吨，其他矿产包括石英、石灰石和粘土等，全市形成能源、化工、机械、建材为主的工业体系。",
+  "timeline": [
+    {
+      "period": "1966年",
+      "event": "新泰市刘杜乌珠台村发现距今 5 万年前的智人牙齿。",
+      "source": "https://zh.wikipedia.org/wiki/新泰市"
+    },
+    {
+      "period": "春秋",
+      "event": "杞国迁于此地，后为齐、鲁两国频繁争夺。",
+      "source": "https://zh.wikipedia.org/wiki/新泰市"
+    },
+    {
+      "period": "曹魏",
+      "event": "设东平阳县。",
+      "source": "https://zh.wikipedia.org/wiki/新泰市"
+    },
+    {
+      "period": "晋",
+      "event": "改称新泰县，地名沿用至今。",
+      "source": "https://zh.wikipedia.org/wiki/新泰市"
+    },
+    {
+      "period": "1983年",
+      "event": "撤县设市。",
+      "source": "https://zh.wikipedia.org/wiki/新泰市"
+    }
+  ],
+  "layout": "新泰市位于中国山东省中部、泰沂山脉中段，京沪高速贯穿全境，交通发达；境内有 4A 级景区莲花山（现阳坡即新泰所辖区域复称新甫山），又称「新甫山」「小泰山」。市人民政府驻青云街道府前大街 2 号。",
+  "customs": "新泰历史悠久，物产丰富，古有柳下惠、羊祜、鲍叔牙；天宝的樱桃、果都的咸菜、楼德的煎饼都是远近驰名的；新泰也是「齐鲁炒鸡之乡」。",
+  "sights": [
+    {
+      "name": "徂徕山摩崖石刻",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "新泰智人化石地点",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "新泰市周家庄东周墓群",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "徐琛墓",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东街清真寺",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "光明东村正觉寺",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "莲花山云谷寺",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "青云山三官庙",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "阁老顶观音造像",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大协炮楼",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "山东省委旧址暨八路军山东抗日游击第四支队司令部旧址",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "抬头寺遗址",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "新泰羊氏墓地",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北单家庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "师旷墓",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "怀德书院北学堂",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西韩庄村王氏宗祠",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "寺山上清宫",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "八蜡庙",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "老寨山战斗遗址",
+      "level": "山东省文物保护单位",
+      "where": "新泰市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "柳下惠",
+      "era": "春秋",
+      "note": "鲁国大夫，以坐怀不乱的德行著称；新泰条目列为本地古代名人。",
+      "source": "https://zh.wikipedia.org/wiki/柳下惠"
+    },
+    {
+      "name": "羊祜",
+      "era": "西晋",
+      "note": "西晋名将；新泰条目列为本地古代名人。",
+      "source": "https://zh.wikipedia.org/wiki/羊祜"
+    },
+    {
+      "name": "鲍叔牙",
+      "era": "春秋",
+      "note": "齐国大夫，以举荐管仲著称；新泰条目列为本地古代名人。",
+      "source": "https://zh.wikipedia.org/wiki/鲍叔牙"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "徐家拳",
+      "level": "国家级（第四批，2014）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-79，新增项目，申报地区山东省新泰市，保护单位新泰市泰山徐家拳研究院。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "中医正骨疗法（新泰孟氏正骨疗法）",
+      "level": "国家级（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-6，扩展项目，申报地区山东省新泰市，保护单位新泰孟氏医院。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "天宝樱桃",
+      "note": "新泰天宝所产樱桃，远近驰名。"
+    },
+    {
+      "name": "果都咸菜",
+      "note": "新泰果都所产咸菜，远近驰名。"
+    },
+    {
+      "name": "楼德煎饼",
+      "note": "新泰楼德所产煎饼，远近驰名。"
+    },
+    {
+      "name": "炒鸡",
+      "note": "新泰以「齐鲁炒鸡之乡」著称。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "新泰市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新泰市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "泰安市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泰安市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "柳下惠 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/柳下惠",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "羊祜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/羊祜",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "鲍叔牙 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鲍叔牙",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

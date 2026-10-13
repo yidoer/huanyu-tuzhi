@@ -1,0 +1,300 @@
+{
+  "adcode": "370114",
+  "name": "章丘区",
+  "alias": "阳丘、高唐",
+  "level": "county",
+  "parent": "370100",
+  "center": [
+    117.54069,
+    36.71209
+  ],
+  "status": "草稿",
+  "summary": "章丘区是山东省济南市下辖的市辖区，位于泰山东北、黄河南岸，是宋代词人李清照的家乡。2016 年 9 月国务院批示同意章丘撤市划区。境内有城子崖遗址、东平陵故城等重要遗址，曾获「全国双拥模范城」「国家卫生城市」「中国黑陶之乡」等称号。",
+  "stats": {
+    "面积": "1,699 平方千米（正文）／1,719.09 平方千米（济南市行政区划表）",
+    "常住人口": "1,075,784 人（2020 年第七次全国人口普查，城镇人口 45.09 万人）",
+    "政府驻地": "开先大道 287 号龙泉大厦（正文）／双山街道（济南市行政区划表）",
+    "所属": "山东省济南市",
+    "行政区划": "20 个乡级行政区（6 个街道、14 个镇）／济南市行政区划表列 15 个街道、3 个镇",
+    "地区生产总值": "1,301.3 亿元（2024 年，占全市 9.61%）",
+    "荣誉": "2017 年 12 月当选中国工业百强县区"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（济南市域值）",
+    "年平均气温": "13.6℃（济南市域值）",
+    "年降水量": "614.0 毫米（济南市域值）",
+    "无霜期": "235 天（济南市域值）"
+  },
+  "admin": "章丘区下辖 20 个乡级行政区（6 个街道、14 个镇）；济南市行政区划表列为 15 个街道、3 个镇。",
+  "history": "汉景帝四年（前 153）置阳丘县；刘宋置高唐县；隋开皇十六年（596）改称章丘县；北宋至清朝章丘县属济南府。中华民国建立后全国废府，章丘县直属山东省；1945 年 8 月中共政权析置章历县；中华人民共和国建立初期章丘县、章历县属泰安专区、淄博专区；1953 年两县复归泰安专区，9 月章历县并入章丘县；撤销泰安专区后章丘县属济南市；1992 年撤县设市；2016 年 9 月国务院批示同意章丘撤市划区。1928 年在原历城县龙山镇（今章丘区龙山街道）城子崖首次发现龙山文化遗址。",
+  "timeline": [
+    {
+      "period": "前 153 年",
+      "event": "汉景帝四年置阳丘县。",
+      "source": "https://zh.wikipedia.org/wiki/章丘区"
+    },
+    {
+      "period": "596 年",
+      "event": "隋开皇十六年改称章丘县。",
+      "source": "https://zh.wikipedia.org/wiki/章丘区"
+    },
+    {
+      "period": "1928 年",
+      "event": "城子崖首次发现龙山文化遗址。",
+      "source": "https://zh.wikipedia.org/wiki/济南市"
+    },
+    {
+      "period": "1953 年 9 月",
+      "event": "章历县并入章丘县。",
+      "source": "https://zh.wikipedia.org/wiki/章丘区"
+    },
+    {
+      "period": "1992 年",
+      "event": "章丘撤县设市。",
+      "source": "https://zh.wikipedia.org/wiki/章丘区"
+    },
+    {
+      "period": "2016 年 9 月",
+      "event": "国务院批示同意章丘撤市划区。",
+      "source": "https://zh.wikipedia.org/wiki/章丘区"
+    }
+  ],
+  "layout": "章丘区位于泰山东北、黄河南岸，境内交通有胶济铁路和胶济客运专线（章丘站）、济青高速铁路（绣惠街道章丘北站）、济莱高速铁路（埠村街道章丘南站），济南地铁 8 号线自章丘西部清源大街连接济南东部城区。矿产资源主要有煤、铝土矿、石灰石、大理石、花岗岩、石英、铁（铁一般用于制造章丘铁锅）；野生动物主要有狐狸、山鸡、獾等；名胜古迹有城子崖遗址、东平陵故城、驺衍墓、百脉泉公园、齐长城遗址、古村朱家峪、明水古城等。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "王官遗址",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王推官庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "李开先墓",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "兴国寺",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "洛庄汉墓",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "危山汉墓",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "常道观",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "孟氏古楼",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "三德范玄帝阁、禹王庙",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "梭庄古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张舜臣碑楼",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "旧军古圩墙",
+      "level": "山东省文物保护单位",
+      "where": "章丘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "城子崖遗址",
+      "level": "全国重点文物保护单位",
+      "where": "章丘市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西河遗址",
+      "level": "全国重点文物保护单位",
+      "where": "章丘市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "齐长城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "济南市、章丘市、肥城市、泰安市、淄博市、沂源县、临朐县、安丘市、诸城市、沂水县、莒县、五莲县、青岛市",
+      "desc": "春秋、战国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小荆山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "章丘市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东平陵故城",
+      "level": "全国重点文物保护单位",
+      "where": "章丘市",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "焦家遗址",
+      "level": "全国重点文物保护单位",
+      "where": "济南市章丘区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "杜伏威",
+      "era": "隋唐",
+      "note": "章丘人，隋末江淮起义军首领。",
+      "source": "https://zh.wikipedia.org/wiki/杜伏威"
+    },
+    {
+      "name": "李清照",
+      "era": "宋",
+      "note": "号易安，宋代词人，章丘人，济南「二安」之一，创「易安体」。",
+      "source": "https://zh.wikipedia.org/wiki/李清照"
+    },
+    {
+      "name": "辛弃疾",
+      "era": "宋",
+      "note": "字幼安，宋代词人，章丘人，济南「二安」之一。",
+      "source": "https://zh.wikipedia.org/wiki/辛弃疾"
+    },
+    {
+      "name": "张养浩",
+      "era": "元",
+      "note": "章丘人，元代散曲家。",
+      "source": "https://zh.wikipedia.org/wiki/张养浩"
+    },
+    {
+      "name": "李开先",
+      "era": "明",
+      "note": "章丘人，明代文学家、戏曲家。",
+      "source": "https://zh.wikipedia.org/wiki/李开先"
+    },
+    {
+      "name": "孟洛川",
+      "era": "清",
+      "note": "章丘人，瑞蚨祥创始人，近代著名商人。",
+      "source": "https://zh.wikipedia.org/wiki/孟洛川"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "抬阁（芯子、铁枝、飘色）（章丘芯子）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-87，新增项目，申报地区山东省章丘市，保护单位济南市章丘区文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "章丘大葱",
+      "note": "章丘名产，以葱白长、味甜脆著称。"
+    },
+    {
+      "name": "明水香稻",
+      "note": "章丘明水一带所产香稻。"
+    },
+    {
+      "name": "龙山小米",
+      "note": "章丘龙山一带所产小米。"
+    },
+    {
+      "name": "黄家烤肉",
+      "note": "章丘传统名吃，整猪烤制。"
+    },
+    {
+      "name": "曹范薄皮核桃",
+      "note": "章丘曹范一带所产薄皮核桃。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "章丘区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/章丘区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济南市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济南市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

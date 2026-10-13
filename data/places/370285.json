@@ -1,0 +1,168 @@
+{
+  "adcode": "370285",
+  "name": "莱西市",
+  "alias": "",
+  "level": "county",
+  "parent": "370200",
+  "center": [
+    120.526226,
+    36.86509
+  ],
+  "status": "草稿",
+  "summary": "莱西市是山东省青岛市代管的县级市，1990 年撤县设市。地势自北向南倾斜，有丘陵、平原、洼地，平均海拔 65 米，烟河流经市境南北。境内石墨储量较大、品位较高，是中国最主要的石墨产地和出口地之一；花生总产量居中国第二位。",
+  "stats": {
+    "面积": "1,568 平方千米",
+    "常住人口": "720,103 人（2020 年）",
+    "政府驻地": "水集街道北京中路 105 号",
+    "所属": "山东省青岛市",
+    "行政区划": "3 个街道、8 个镇、1 个开发区",
+    "地区生产总值": "686.16 亿元（2023 年）",
+    "交通": "莱西南站（蓝烟线）、莱西站（青荣城际、潍莱高速线、莱荣高速线）、夏格庄站（青荣城际）；204、309、S16、S19、G15"
+  },
+  "climate": {
+    "气候类型": "暖温带季风气候",
+    "年平均气温": "11℃",
+    "年降水量": "699 毫米"
+  },
+  "admin": "莱西市下辖 3 个街道、8 个镇、1 个开发区。市人民政府驻水集街道北京中路 105 号。友好城市有日本和歌山县葛城町（1995 年 1 月）、韩国庆尚南道金海市（1997 年 8 月）。",
+  "history": "莱西夏商之际为莱夷地，汉代设邹卢县，北魏属长广县，隋置卢乡县，唐并入昌阳县，五代昌阳县更名为莱阳县，1941 年析莱阳县西部置莱西县，1990 年撤县设市。境内古迹有龙山文化古遗址、西周古遗址、西汉古墓群，均列为市级文物保护单位。境内有大沽河、小沽河、洙河等 61 条河流；产芝水库总库容 4.02 亿立方米，姜山湿地 25 平方千米。农产品以花生、水果、蔬菜为主，花生总产量居中国第二位，奶牛养殖规模较大，多次入选全国综合实力百强县（市）。",
+  "timeline": [
+    {
+      "period": "汉代",
+      "event": "设邹卢县。",
+      "source": "https://zh.wikipedia.org/wiki/莱西市"
+    },
+    {
+      "period": "隋代",
+      "event": "置卢乡县。",
+      "source": "https://zh.wikipedia.org/wiki/莱西市"
+    },
+    {
+      "period": "1941 年",
+      "event": "析莱阳县西部置莱西县。",
+      "source": "https://zh.wikipedia.org/wiki/莱西市"
+    },
+    {
+      "period": "1990 年",
+      "event": "莱西撤县设市。",
+      "source": "https://zh.wikipedia.org/wiki/莱西市"
+    }
+  ],
+  "layout": "莱西市地势自北向南倾斜，有丘陵、平原、洼地，平均海拔 65 米，烟河流经市境南北；境内有大沽河、小沽河、洙河等 61 条河流，产芝水库总库容 4.02 亿立方米，姜山湿地面积 25 平方千米。经济以石墨开采（中国最主要石墨产地和出口地之一）与农业为主。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "解文卿烈士就义处",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "店上遗址",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泥湾头遗址",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西朱毛遗址",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大架山墓群",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "萌山区殉国烈士纪念塔",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前保驾山党支部旧址",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "胶东行政公署旧址",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "福顺德故楼",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "双山小学旧址",
+      "level": "山东省文物保护单位",
+      "where": "莱西市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西沙埠遗址",
+      "level": "全国重点文物保护单位",
+      "where": "莱西市",
+      "desc": "战国至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "莱西市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莱西市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "青岛市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青岛市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

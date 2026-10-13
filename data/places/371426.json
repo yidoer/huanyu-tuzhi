@@ -1,0 +1,160 @@
+{
+  "adcode": "371426",
+  "name": "平原县",
+  "alias": "",
+  "level": "county",
+  "parent": "371400",
+  "center": [
+    116.433904,
+    37.164465
+  ],
+  "status": "草稿",
+  "summary": "平原县位于中国山东省西北部，是德州市下辖的一个县，东和东南与临邑县、禹城市交界，西和西南与武城、夏津毗连，南与高唐为邻，北与德城区、陵城区接壤。地处黄河下游的鲁西北平原，地势平坦。县人民政府驻龙门街道。",
+  "stats": {
+    "面积": "1,047 平方千米",
+    "常住人口": "419,088 人（2020 年第七次全国人口普查，即 41.91 万人）",
+    "政府驻地": "龙门街道",
+    "邮政编码": "253100",
+    "电话区号": "534",
+    "所属": "山东省德州市",
+    "行政区划": "3 个街道办事处、8 个镇、1 个乡",
+    "车牌代码": "鲁N"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（德州市域值）",
+    "年平均气温": "13.2℃（德州市域值）",
+    "年降水量": "565.7 毫米（德州市域值）"
+  },
+  "admin": "平原县下辖 3 个街道办事处、8 个镇、1 个乡（37/14/26）。县人民政府驻龙门街道。交通方面有京沪铁路平原站、石济客运专线平原东站。",
+  "history": "三国时期刘备曾为平原县令；唐时一代书法家颜真卿曾任平原郡太守，抗击安禄山叛军。清光绪二十五年（1899），山东义和团领袖朱红灯大败清军于此。2023 年 8 月 6 日，该县发生里氏震级 5.5 级的地震，震源深度 10 千米。",
+  "timeline": [
+    {
+      "period": "三国",
+      "event": "刘备曾为平原县令。",
+      "source": "https://zh.wikipedia.org/wiki/平原县"
+    },
+    {
+      "period": "唐",
+      "event": "书法家颜真卿曾任平原郡太守，抗击安禄山叛军。",
+      "source": "https://zh.wikipedia.org/wiki/平原县"
+    },
+    {
+      "period": "1899 年",
+      "event": "清光绪二十五年，山东义和团领袖朱红灯大败清军于此。",
+      "source": "https://zh.wikipedia.org/wiki/平原县"
+    },
+    {
+      "period": "2023 年 8 月 6 日",
+      "event": "该县发生里氏震级 5.5 级的地震，震源深度 10 千米。",
+      "source": "https://zh.wikipedia.org/wiki/平原县"
+    }
+  ],
+  "layout": "平原县地处黄河下游的鲁西北平原，地势平坦，东和东南与临邑县、禹城市交界，西和西南与武城、夏津毗连，南与高唐为邻，北与德城区、陵城区接壤。交通方面有京沪铁路平原站、石济客运专线平原东站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "朱庄墓群",
+      "level": "山东省文物保护单位",
+      "where": "平原县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "崔家庙千佛塔",
+      "level": "山东省文物保护单位",
+      "where": "平原县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "恩城文昌阁",
+      "level": "山东省文物保护单位",
+      "where": "平原县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "魏庄冢遗址",
+      "level": "山东省文物保护单位",
+      "where": "平原县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张官店古城遗址",
+      "level": "山东省文物保护单位",
+      "where": "平原县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "颊川石桥",
+      "level": "山东省文物保护单位",
+      "where": "平原县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王汉庄墓群",
+      "level": "山东省文物保护单位",
+      "where": "平原县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "甜中清真寺",
+      "level": "山东省文物保护单位",
+      "where": "平原县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "刘备",
+      "era": "三国",
+      "note": "三国时期曾任平原县令。",
+      "source": "https://zh.wikipedia.org/wiki/刘备"
+    },
+    {
+      "name": "颜真卿",
+      "era": "唐",
+      "note": "唐代书法家，曾任平原郡太守，抗击安禄山叛军。",
+      "source": "https://zh.wikipedia.org/wiki/颜真卿"
+    },
+    {
+      "name": "朱红灯",
+      "era": "清",
+      "note": "山东义和团领袖，清光绪二十五年（1899）大败清军于平原县境。",
+      "source": "https://zh.wikipedia.org/wiki/朱红灯"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "平原县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/平原县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "德州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

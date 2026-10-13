@@ -187,6 +187,13 @@
       "where": "德州市",
       "desc": "明代苏禄东王安葬处。",
       "source": "https://zh.wikipedia.org/wiki/山东省"
+    },
+    {
+      "name": "大运河",
+      "level": "全国重点文物保护单位",
+      "where": "(跨省区市)",
+      "desc": "春秋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
     }
   ],
   "people": [
@@ -266,43 +273,39 @@
   "heritage": [
     {
       "name": "山东大鼓",
-      "level": "国家级",
-      "note": "名列第一批国家级非物质文化遗产名录。"
+      "level": "国家级（第一批，2006）",
+      "note": "曲艺类，项目编号 Ⅴ-4，新增项目，申报地区山东省，保护单位山东省艺术研究院。",
+      "source": "https://www.ihchina.cn/project.html"
     },
     {
-      "name": "鲁西南鼓吹乐",
-      "level": "国家级",
-      "note": "名列第一批国家级非物质文化遗产名录。"
+      "name": "京剧",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-28，新增项目，申报地区山东省，保护单位山东省京剧院。",
+      "source": "https://www.ihchina.cn/project.html"
     },
     {
-      "name": "德州扒鸡制作技艺",
-      "level": "国家级",
-      "note": "国家级非物质文化遗产。"
+      "name": "柳子戏",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-43，新增项目，申报地区山东省，保护单位山东省柳子戏艺术保护传承中心（山东省柳子剧团）。",
+      "source": "https://www.ihchina.cn/project.html"
     },
     {
-      "name": "龙口粉丝传统手工生产技艺",
-      "level": "国家级",
-      "note": "国家级非物质文化遗产。"
+      "name": "山东琴书",
+      "level": "国家级（第一批，2006）",
+      "note": "曲艺类，项目编号 Ⅴ-21，新增项目，申报地区山东省，保护单位山东省艺术研究院。",
+      "source": "https://www.ihchina.cn/project.html"
     },
     {
-      "name": "孙膑拳",
-      "level": "国家级",
-      "note": "列入国家级非物质文化遗产列表。"
+      "name": "山东快书",
+      "level": "国家级（第一批，2006）",
+      "note": "曲艺类，项目编号 Ⅴ-39，新增项目，申报地区山东省，保护单位山东省艺术研究院。",
+      "source": "https://www.ihchina.cn/project.html"
     },
     {
-      "name": "螳螂拳",
-      "level": "国家级",
-      "note": "列入国家级非物质文化遗产列表。"
-    },
-    {
-      "name": "查拳",
-      "level": "国家级",
-      "note": "列入国家级非物质文化遗产列表。"
-    },
-    {
-      "name": "祭孔大典",
-      "level": "国家级",
-      "note": "于曲阜孔庙大成殿举行。"
+      "name": "鲁绣",
+      "level": "国家级（第五批，2021）",
+      "note": "传统美术类，项目编号 Ⅶ-129，新增项目，申报地区山东省，保护单位山东省工艺美术协会。",
+      "source": "https://www.ihchina.cn/project.html"
     }
   ],
   "foods": [
@@ -449,7 +452,21 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
     }
   ],
-  "updated": "2026-10-11"
+  "updated": "2026-10-13"
 }

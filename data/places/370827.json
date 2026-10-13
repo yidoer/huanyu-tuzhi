@@ -1,0 +1,103 @@
+{
+  "adcode": "370827",
+  "name": "鱼台县",
+  "alias": "",
+  "level": "county",
+  "parent": "370800",
+  "center": [
+    116.650023,
+    34.997706
+  ],
+  "status": "草稿",
+  "summary": "鱼台县是中华人民共和国山东省济宁市所辖的县，地处鲁西南、位于鲁苏两省交界处、微山湖西岸，因境内遗有鲁隐公观鱼处而得名，素有「鱼米之乡、孝贤故里、滨湖水城」之美誉，总面积为 654 平方公里。县人民政府驻滨湖街道观鱼大街。",
+  "stats": {
+    "面积": "654 平方千米",
+    "常住人口": "420,010 人（2020 年第七次全国人口普查）",
+    "政府驻地": "滨湖街道观鱼大街",
+    "所属": "山东省济宁市",
+    "行政区划": "2 个街道、9 个镇"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（济宁市域值）",
+    "年平均气温": "14.4℃（济宁市域值）",
+    "年降水量": "667.9 毫米（济宁市域值）"
+  },
+  "admin": "鱼台县下辖 2 个街道办事处、9 个镇，县人民政府驻滨湖街道观鱼大街。",
+  "history": "鱼台是「千年古县」，因境内遗有鲁隐公观鱼处而得名。地处鲁西南、鲁苏两省交界处、微山湖西岸，总面积 654 平方公里。",
+  "timeline": [],
+  "layout": "鱼台县地处鲁西南，位于鲁苏两省交界处、微山湖西岸，总面积 654 平方公里。",
+  "customs": "鱼台是儒家「孝贤文化」的特色文化区域，运河文化、湖西红色文化、湖渔文化、民俗文化等也独具特色。",
+  "sights": [
+    {
+      "name": "栖霞堌堆遗址",
+      "level": "山东省文物保护单位",
+      "where": "鱼台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "武棠亭遗址",
+      "level": "山东省文物保护单位",
+      "where": "鱼台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "樊迟墓",
+      "level": "山东省文物保护单位",
+      "where": "鱼台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "鱼台孔庙大殿",
+      "level": "山东省文物保护单位",
+      "where": "鱼台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "随集墓群",
+      "level": "山东省文物保护单位",
+      "where": "鱼台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "闵子祠",
+      "level": "山东省文物保护单位",
+      "where": "鱼台县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "鱼台县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鱼台县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济宁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

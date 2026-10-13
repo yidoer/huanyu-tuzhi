@@ -1,0 +1,147 @@
+{
+  "adcode": "371622",
+  "name": "阳信县",
+  "alias": "",
+  "level": "county",
+  "parent": "371600",
+  "center": [
+    117.581326,
+    37.640492
+  ],
+  "status": "草稿",
+  "summary": "阳信县是中华人民共和国山东省滨州市所辖的一个县，位于黄河三角洲平原开发中心地带。因汉代名将韩信自燕伐齐屯兵古笃河之阳而得名，以出产鸭梨而闻名；县人民政府驻信城街道城六路 567 号。蒲松龄《聊斋志异》中〈尸变〉一篇即以此地为背景。",
+  "stats": {
+    "面积": "798.47 平方千米（滨州市行政区划表，二调数据）／793 平方公里（信息框）",
+    "常住人口": "421,502 人（2020 年第七次全国人口普查，截至 2020 年 11 月 1 日零时；信息框作 42.15 万人）",
+    "政府驻地": "信城街道城六路 567 号",
+    "所属": "山东省滨州市",
+    "行政区划": "2 个街道办事处、7 个镇、1 个乡（正文；滨州市行政区划表同）；信息框作 6 镇、3 乡",
+    "邮政编码": "251800；电话区号 543；车牌 鲁M",
+    "数据差异": "信息框所填镇、乡数与正文及滨州市行政区划表不一致。"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（滨州市域值）"
+  },
+  "admin": "阳信县下辖 2 个街道办事处、7 个镇、1 个乡。县人民政府驻信城街道城六路 567 号。交通有 340 国道过境。",
+  "history": "阳信县因汉代名将韩信自燕伐齐屯兵古笃河之阳而得名。晋朝官员邵续在晋朝因永嘉之乱失去北方大部分国土后，仍长时间据守位于境内的厌次城。蒲松龄《聊斋志异》中〈尸变〉一篇即以此地为背景。",
+  "timeline": [
+    {
+      "period": "汉朝",
+      "event": "韩信自燕伐齐屯兵古笃河之阳，阳信因之得名。",
+      "source": "https://zh.wikipedia.org/wiki/阳信县"
+    },
+    {
+      "period": "晋朝（永嘉之乱后）",
+      "event": "晋朝官员邵续长期据守位于县境内的厌次城。",
+      "source": "https://zh.wikipedia.org/wiki/阳信县"
+    }
+  ],
+  "layout": "阳信县位于黄河三角洲平原开发中心地带，境内有 340 国道过境。以出产鸭梨闻名。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "张家集土改纪念室",
+      "level": "山东省文物保护单位",
+      "where": "阳信县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "牛王堂古墓",
+      "level": "山东省文物保护单位",
+      "where": "阳信县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小韩遗址",
+      "level": "山东省文物保护单位",
+      "where": "阳信县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "秦台遗址",
+      "level": "山东省文物保护单位",
+      "where": "阳信县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "棒槌刘遗址",
+      "level": "山东省文物保护单位",
+      "where": "阳信县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "劳店玉皇庙",
+      "level": "山东省文物保护单位",
+      "where": "阳信县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "豆腐店遗址",
+      "level": "山东省文物保护单位",
+      "where": "阳信县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [
+    {
+      "name": "邵續",
+      "era": "晋",
+      "note": "晋朝官员，永嘉之乱后北方大部分国土丧失，仍长时间据守位于阳信县境内的厌次城。",
+      "source": "https://zh.wikipedia.org/wiki/邵續"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "秧歌（阳信鼓子秧歌）",
+      "level": "国家级（第三批，2011）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-2，扩展项目，申报地区山东省阳信县，保护单位阳信县文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "阳信鸭梨",
+      "note": "阳信县名产，该县以出产鸭梨闻名。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "阳信县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阳信县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "滨州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/滨州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

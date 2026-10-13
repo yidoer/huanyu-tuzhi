@@ -1,0 +1,264 @@
+{
+  "adcode": "370306",
+  "name": "周村区",
+  "alias": "天下第一村",
+  "level": "county",
+  "parent": "370300",
+  "center": [
+    117.851036,
+    36.803699
+  ],
+  "status": "草稿",
+  "summary": "周村区是山东省淄博市下辖的市辖区，地势南高北低，孝妇河、范阳河、淦河、米沟河、水浊河流贯境内。周村之名可追溯至明朝嘉靖年间的「周村店」，清代因商业贸易而繁荣；是山东省重要的纺织工业基地，有「全国科普示范区」「天下第一村」等荣誉。周村古商城为中国古商业建筑博物馆群，国家 4A 级旅游景区。",
+  "stats": {
+    "面积": "263 平方千米（正文）／307 平方千米（2012 年）／307.29 平方千米（淄博市行政区划表，含文昌湖旅游度假区所辖 2 镇 90.55 平方千米）",
+    "常住人口": "353,840 人（2020 年，男 49.53%、女 50.47%）／398,733 人（淄博市行政区划表）",
+    "政府驻地": "青年路街道",
+    "所属": "山东省淄博市",
+    "行政区划": "5 个街道、5 个镇（2012 年辖 5 镇 5 街道）",
+    "矿产": "铝矾土、焦宝石、石英、耐火材料等",
+    "交通": "胶济铁路，309、308 国道过境"
+  },
+  "climate": {
+    "气候类型": "温带季风气候",
+    "年平均气温": "13.1℃",
+    "年降水量": "646.3 毫米"
+  },
+  "admin": "周村区下辖 5 个街道、5 个镇；区政府驻青年路街道。区境曾分属淄川县、长山县。",
+  "history": "周村之名可追溯至明朝嘉靖年间的「周村店」，清代因商业贸易而繁荣。清中期各地民变四起，咸丰十一年（1861）二月十一日和同治元年（1862）捻军两度攻克周村；1861 年开始修筑周村城墙，三年后筑成。1937 年 12 月中旬侵华日军迫近周村，24 日驻守的国民革命军第 22 师师长谷良民率部南逃，25 日日军侵占周村西北一带，26 日攻占周村。1945 年 8 月日本投降后国共争夺激烈，第二次国共内战期间周村四度易手；1948 年 3 月 12 日中国人民解放军华东野战军山东兵团第九纵队占领周村，李荆和获中共渤海区任命为中共周村市委书记兼市长。1950 年 3 月山东省人民政府撤销周村市建制、并入长山县；11 月 28 日依政务院批复设立淄博市（县级市）、张周市（县级市）属淄博专区，周村区和张店区为张周市下辖区，周村区为张周市机关驻地；1955 年 3 月山东省人民委员会撤销张周市建制，设立县级周村区。2008 年胶济铁路列车相撞事故（72 人死亡）发生在周村一带。",
+  "timeline": [
+    {
+      "period": "明嘉靖年间",
+      "event": "已有「周村店」之名。",
+      "source": "https://zh.wikipedia.org/wiki/周村区"
+    },
+    {
+      "period": "1861—1862 年",
+      "event": "捻军两度攻克周村。",
+      "source": "https://zh.wikipedia.org/wiki/周村区"
+    },
+    {
+      "period": "1861 年",
+      "event": "开始修筑周村城墙，三年后筑成。",
+      "source": "https://zh.wikipedia.org/wiki/周村区"
+    },
+    {
+      "period": "1937 年 12 月 26 日",
+      "event": "日军攻占周村。",
+      "source": "https://zh.wikipedia.org/wiki/周村区"
+    },
+    {
+      "period": "1948 年 3 月 12 日",
+      "event": "中国人民解放军华东野战军山东兵团第九纵队占领周村。",
+      "source": "https://zh.wikipedia.org/wiki/周村区"
+    },
+    {
+      "period": "1950 年 11 月 28 日",
+      "event": "设立张周市，周村区为其下辖区且为机关驻地。",
+      "source": "https://zh.wikipedia.org/wiki/周村区"
+    },
+    {
+      "period": "1955 年 3 月",
+      "event": "撤销张周市建制，设立县级周村区。",
+      "source": "https://zh.wikipedia.org/wiki/周村区"
+    }
+  ],
+  "layout": "周村区地势南高北低，孝妇河、范阳河、淦河、米沟河、水浊河流贯境内。矿产有铝矾土、焦宝石、石英、耐火材料等；是山东省重要的纺织工业基地，农业主产小麦、玉米、大豆；胶济铁路与 309、308 国道过境。主要旅游景点有周村古商城、蒲松龄书馆等，其中周村古商城为国家 4A 级旅游景区，被中国古建筑保护委员会的专家誉为「中国活着的古商业建筑博物馆群」；福王红木博物馆亦位于周村（4A）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "周村古商业街",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "毕自严故居",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "千佛阁古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "魁星阁古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "李家疃古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "光被中学旧址",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "淄博市革命烈士陵园",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "商家遗址",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "汇龙桥",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "沈古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "石氏庄园",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "顺河街民居建筑群",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "苏李村王氏祠堂",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "万家建筑群",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "燕翼堂建筑群",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "韩家窝明清石刻",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马耀南故居",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王村炳灵公庙",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北河东古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东铺古民居",
+      "level": "山东省文物保护单位",
+      "where": "周村区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "丝绸染织技艺（周村丝绸染织技艺）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-248，新增项目，申报地区山东省淄博市周村区，保护单位淄博凯利丝绸有限公司。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "抬阁（芯子、铁枝、飘色）（周村芯子）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-87，新增项目，申报地区山东省淄博市周村区，保护单位淄博市周村区文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "周村烧饼",
+      "note": "周村所产薄脆芝麻烧饼，制作技艺为国家级非物质文化遗产。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "周村区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/周村区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "淄博市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/淄博市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,190 @@
+{
+  "adcode": "371521",
+  "name": "阳谷县",
+  "alias": "",
+  "level": "county",
+  "parent": "371500",
+  "center": [
+    115.784287,
+    36.113708
+  ],
+  "status": "草稿",
+  "summary": "阳谷县是中华人民共和国山东省聊城市所辖的县，位于山东省西部、聊城市南端、黄河之北。县人民政府驻侨润街道。繁体作「陽穀」，「穀」为稻谷之「穀」，非山谷之「谷」；但《水浒传》中大部分地方写作「陽谷縣」，为山谷之「谷」。",
+  "stats": {
+    "面积": "1,065 平方千米",
+    "常住人口": "700,083 人（2020 年第七次全国人口普查，即 70 万人）",
+    "政府驻地": "侨润街道",
+    "电话区号": "635",
+    "所属": "山东省聊城市",
+    "行政区划": "3 个街道办事处、14 个镇、1 个乡",
+    "车牌代码": "鲁P",
+    "数据差异": "信息框记乡级行政区 21 个（3 街道、13 镇、5 乡），与正文「下辖 3 个街道办事处、14 个镇、1 个乡」不一致。"
+  },
+  "climate": {
+    "气候类型": "温带季风气候（聊城市域值）",
+    "年平均气温": "13.1℃（聊城市域值）",
+    "年降水量": "578.4 毫米（聊城市域值）"
+  },
+  "admin": "阳谷县下辖 3 个街道办事处、14 个镇、1 个乡（37/15/21）。县人民政府驻侨润街道。交通方面有京九铁路阳谷站、京港高速铁路阳谷东站。",
+  "history": "",
+  "timeline": [],
+  "layout": "阳谷县位于山东省西部、聊城市南端、黄河之北。交通方面有京九铁路阳谷站、京港高速铁路阳谷东站。",
+  "customs": "阳谷与《水浒传》关系密切：书中人物武松在阳谷县景阳冈先是不顾「三碗不过岗」的劝告狂饮，后打死老虎、为民除害，是为「武松打虎」，今日阳谷县有景阳冈旅游区。境内张秋镇的木版年画（张秋木版年画）为国家级非物质文化遗产。",
+  "sights": [
+    {
+      "name": "红堌堆遗址",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "皇姑冢遗址",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "阿城故城址",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "阳谷文庙",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "博济桥",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "海会寺",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "坡里教堂",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "陶城铺魏氏家族墓",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "吴楼墓群",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "七级运河古街",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张秋陈氏民居",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张秋山陕会馆",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "沙河崖刘邓大军渡黄河指挥部旧址",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "七级码头",
+      "level": "山东省文物保护单位",
+      "where": "阳谷县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "景阳岗遗址",
+      "level": "全国重点文物保护单位",
+      "where": "阳谷县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "木版年画（张秋木版年画）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-65，新增项目，申报地区山东省阳谷县，保护单位阳谷县文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "阳谷县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阳谷县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "聊城市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/聊城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

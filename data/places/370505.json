@@ -1,0 +1,117 @@
+{
+  "adcode": "370505",
+  "name": "垦利区",
+  "alias": "",
+  "level": "county",
+  "parent": "370500",
+  "center": [
+    118.551314,
+    37.588679
+  ],
+  "status": "草稿",
+  "summary": "垦利区是山东省东营市下辖的市辖区，面积 2,204 平方公里，区人民政府驻垦利街道。此地由黄河淤积退海形成，区域西半部在元末明初成形，东半部在 20 世纪成形。",
+  "stats": {
+    "面积": "2,204 平方千米",
+    "常住人口": "257,104 人（2020 年第七次全国人口普查）",
+    "政府驻地": "垦利街道",
+    "所属": "山东省东营市",
+    "行政区划": "2 个街道、5 个镇"
+  },
+  "climate": {
+    "气候类型": "温带季风气候",
+    "年平均气温": "13.1℃（东营市域值）",
+    "年降水量": "559.3 毫米（东营市域值）"
+  },
+  "admin": "2007 年垦利县辖垦利、胜坨、郝家、永安、黄河口 5 个镇，董集、西宋 2 个乡，垦东、红光 2 个办事处。2009 年撤销西宋乡、垦利镇，设立垦利街道办事处、兴隆街道办事处。现下辖 2 个街道办事处、5 个镇。",
+  "history": "垦利区由黄河淤积退海形成。区域西半部在元末明初成形，东半部在 20 世纪成形。1941 年 9 月，中共政权建立垦区抗日民主政权，为行政建置肇始。1943 年设垦利县，属清河区行政公署。2016 年改设垦利区。",
+  "timeline": [
+    {
+      "period": "1941年9月",
+      "event": "中共政权建立垦区抗日民主政权，为行政建置肇始。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    },
+    {
+      "period": "1943年",
+      "event": "设置垦利县，属清河区行政公署。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    },
+    {
+      "period": "2009年",
+      "event": "撤销西宋乡、垦利镇，设立垦利、兴隆两个街道办事处。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    },
+    {
+      "period": "2016年",
+      "event": "垦利撤县设区。",
+      "source": "https://zh.wikipedia.org/wiki/东营市"
+    }
+  ],
+  "layout": "垦利区由黄河淤积退海形成，区域西半部在元末明初成形，东半部在 20 世纪成形；黄河在垦利东北部注入渤海（东营市域）。区人民政府驻垦利街道，面积 2,204 平方公里。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "海北遗址",
+      "level": "山东省文物保护单位",
+      "where": "垦利区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "刘家遗址",
+      "level": "山东省文物保护单位",
+      "where": "垦利区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "渤海平原抗日根据地旧址",
+      "level": "山东省文物保护单位",
+      "where": "垦利区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "黄河口革命烈士陵园",
+      "level": "山东省文物保护单位",
+      "where": "垦利区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "胜利油田功勋井",
+      "level": "山东省文物保护单位",
+      "where": "垦利区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "垦利区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/垦利区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "东营市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东营市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

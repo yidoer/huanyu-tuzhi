@@ -1,0 +1,252 @@
+{
+  "adcode": "370103",
+  "name": "市中区",
+  "alias": "",
+  "level": "county",
+  "parent": "370100",
+  "center": [
+    116.99898,
+    36.657354
+  ],
+  "status": "草稿",
+  "summary": "市中区是山东省济南市下辖的市辖区，为济南市中心城区之一。面积 281.49 平方千米，2020 年第七次全国人口普查常住人口 903,714 人，区人民政府驻杆石桥街道。位于市中区礼拜寺街的礼拜寺为中国伊斯兰教早期著名的清真寺之一。",
+  "stats": {
+    "面积": "281.49 平方千米（济南市行政区划表，二调数据）",
+    "常住人口": "903,714 人（2020 年第七次全国人口普查）",
+    "政府驻地": "杆石桥街道",
+    "邮政编码": "250014",
+    "所属": "山东省济南市",
+    "行政区划": "17 个街道",
+    "方言": "冀鲁官话石济片聊泰小片"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（济南市域值）",
+    "年平均气温": "13.6℃（济南市域值）",
+    "年降水量": "614.0 毫米（济南市域值）",
+    "无霜期": "235 天（济南市域值）",
+    "四季特征": "季风明显，四季分明，春季干旱少雨，夏季温热多雨，秋季凉爽干燥，冬季寒冷少雪（济南市域值）"
+  },
+  "admin": "市中区下辖 17 个街道（37/01/03），区人民政府驻杆石桥街道。",
+  "history": "市中区因地处济南市区中部而得名。1959 年 12 月济南市市中区一度撤销，所辖普利门、西青龙街两个街道（7,879 户、32,352 人）划入历下区；1960 年 5 月历下区成立城市人民公社时，市中区的普利门、西青龙街分别改称共青团路、西青龙街分社；1961 年 10 月济南市恢复市中区，西青龙街分社和共青团路（原普利门）分社复归市中区。位于市中区礼拜寺街的礼拜寺为中国伊斯兰教早期著名的清真寺之一，文化大革命中遭严重破坏，改革开放后由济南社会各界斥资重修，其后殿两个巨型圆窗雕刻有《古兰经》经文，为罕见的中国伊斯兰古典艺术珍品。2012 年春节，济南市政府由经二路 193 号迁往龙奥大厦（位于历下区龙鼎大道 1 号），市中区不再为市政府驻地。",
+  "timeline": [
+    {
+      "period": "1959 年 12 月",
+      "event": "济南市市中区撤销，普利门、西青龙街两个街道（7,879 户、32,352 人）划入历下区。",
+      "source": "https://zh.wikipedia.org/wiki/历下区"
+    },
+    {
+      "period": "1961 年 10 月",
+      "event": "济南市恢复市中区，西青龙街分社和共青团路（原普利门）分社复归市中区。",
+      "source": "https://zh.wikipedia.org/wiki/历下区"
+    },
+    {
+      "period": "2012 年春节",
+      "event": "济南市政府由经二路 193 号迁往龙奥大厦。",
+      "source": "https://zh.wikipedia.org/wiki/济南市"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "英雄山革命烈士陵园",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中国社会主义青年团济南地方团成立会址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "济南南大寺",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "殷士儋墓",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "经四路英美烟草公司旧址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "经一路津浦铁道公司旧址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "隆祥布店西记",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "瑞蚨祥鸿记",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "山东红卍字会诊所旧址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小纬二路102号德式别墅",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小纬二路104号德式别墅",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小纬二路美国领事馆旧址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "梨花公馆旧址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "清真北大寺",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "德孚洋行旧址",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "经四路360-1号德式建筑",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "仁爱街近现代建筑群",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "纬二路原胶济铁路德国高级职员公寓",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "原胶济铁路普通职员公寓",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "朱桂山故居",
+      "level": "山东省文物保护单位",
+      "where": "市中区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "济南万竹园",
+      "level": "全国重点文物保护单位",
+      "where": "济南市市中区",
+      "desc": "1917年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370103-1.jpg",
+      "caption": "经四路英美烟草公司旧址",
+      "credit": "Steven Sun",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%BB%8F%E5%9B%9B%E8%B7%AF%E8%8B%B1%E7%BE%8E%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8%E6%97%A7%E5%9D%80_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%E7%BB%8F%E5%9B%9B%E8%B7%AF%E8%8B%B1%E7%BE%8E%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8%E6%97%A7%E5%9D%80_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/370103-2.jpg",
+      "caption": "瑞蚨祥鸿记",
+      "credit": "Xrdtj",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E7%91%9E%E8%9A%A8%E7%A5%A5%E9%B8%BF%E8%AE%B0.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%E5%A4%A9%E6%B4%A5%E7%91%9E%E8%9A%A8%E7%A5%A5%E9%B8%BF%E8%AE%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济南市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济南市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "历下区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/历下区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

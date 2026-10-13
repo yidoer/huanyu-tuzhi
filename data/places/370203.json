@@ -1,0 +1,142 @@
+{
+  "adcode": "370203",
+  "name": "市北区",
+  "alias": "",
+  "level": "county",
+  "parent": "370200",
+  "center": [
+    120.355026,
+    36.083819
+  ],
+  "status": "草稿",
+  "summary": "市北区是山东省青岛市下辖的市辖区，始置于 1946 年。1994 年 4 月原台东区并入，四方区一部和崂山区一部划归；2012 年 12 月原四方区并入，至此不再是青岛面积最小、人口密度最大的市辖区。区内有青岛馆陶路近代建筑、海云庵、广兴里里院、礼贤书院旧址等省级文物保护单位。",
+  "stats": {
+    "面积": "65.85 平方千米",
+    "常住人口": "1,096,879 人（2020 年，人口密度 16,657.24 人/平方千米）",
+    "政府驻地": "敦化路街道延吉路 80 号",
+    "所属": "山东省青岛市",
+    "行政区划": "22 个实际履职街道（部分合署）"
+  },
+  "climate": {
+    "气候类型": "暖温带季风气候（青岛市域值）",
+    "年平均气温": "12.7℃（市区，1898 年以来气象资料）（青岛市域值）",
+    "年降水量": "662.1 毫米（青岛市域值）",
+    "无霜期": "年平均无霜期 203 天（青岛市域值）",
+    "四季特征": "空气湿润、雨量充沛、温度适中、四季分明，四季特征为「春迟、夏凉、秋爽、冬长」（青岛市域值）"
+  },
+  "admin": "市北区下辖 22 个实际履职街道（大港与华阳路合署、即墨路与小港合署、辽宁路、兴隆路、湖岛、延安路、登州路、水清沟、台东、阜新路、四方、宁夏路、镇江路、海伦路、敦化路、洛阳路、开平路、辽源路、河西、双山、合肥路与洪山坡合署、浮山新区与同安路合署）。区人民政府驻敦化路街道延吉路 80 号。",
+  "history": "市北区始置于 1946 年；1962 年 12 月原台西区北部并入；1994 年 4 月原台东区并入，四方区一部和崂山区一部划归；2012 年 3 月部分街道合署，2012 年 12 月原四方区并入，至此市北区不再是青岛面积最小、人口密度最大的市辖区。友好合作城区有韩国大邱广域市达西区（1994 年 10 月）、光州广域市西区（1995 年 6 月）、仁川广域市西区（2004 年 4 月）、美国俄亥俄州阿克隆市（2011 年 3 月）、加利福尼亚州千橡市（2014 年 10 月）。",
+  "timeline": [
+    {
+      "period": "1946 年",
+      "event": "市北区始置。",
+      "source": "https://zh.wikipedia.org/wiki/市北区"
+    },
+    {
+      "period": "1962 年 12 月",
+      "event": "原台西区北部并入市北区。",
+      "source": "https://zh.wikipedia.org/wiki/市北区"
+    },
+    {
+      "period": "1994 年 4 月",
+      "event": "原台东区并入，四方区一部和崂山区一部划归市北区。",
+      "source": "https://zh.wikipedia.org/wiki/市北区"
+    },
+    {
+      "period": "2012 年 12 月",
+      "event": "原四方区并入市北区。",
+      "source": "https://zh.wikipedia.org/wiki/市北区"
+    }
+  ],
+  "layout": "市北区位于青岛市东岸城区中部，面积 65.85 平方千米，2012 年 12 月原四方区并入后不再为青岛面积最小、人口密度最大的市辖区。区内有青岛馆陶路近代建筑、中共青岛地方支部旧址、海云庵、广兴里里院、礼贤书院旧址等省级文物保护单位。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "青岛馆陶路近代建筑",
+      "level": "山东省文物保护单位",
+      "where": "市北区",
+      "desc": "含横滨正金银行青岛支店旧址、三菱洋行旧址、英国汇丰银行青岛分行旧址、朝鲜银行青岛支行旧址、齐燕会馆旧址、青岛取引所旧址、日本商工会议所旧址、丹麦驻青领事馆旧址、日本大连汽船株式会社青岛支店旧址、三井洋行旧址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中共青岛地方支部旧址",
+      "level": "山东省文物保护单位",
+      "where": "市北区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "海云庵",
+      "level": "山东省文物保护单位",
+      "where": "市北区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "广兴里里院",
+      "level": "山东省文物保护单位",
+      "where": "市北区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "礼贤书院旧址",
+      "level": "山东省文物保护单位",
+      "where": "市北区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "孙膑拳",
+      "level": "国家级（第三批，2011）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-60，新增项目，申报地区山东省青岛市市北区，保护单位青岛市武术文艺协会。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370203-1.jpg",
+      "caption": "中共青岛地方支部旧址",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%85%B1%E9%9D%92%E5%B2%9B%E5%9C%B0%E6%96%B9%E6%94%AF%E9%83%A8%E6%97%A7%E5%9D%80.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E4%B8%AD%E5%85%B1%E9%9D%92%E5%B2%9B%E5%9C%B0%E6%96%B9%E6%94%AF%E9%83%A8%E6%97%A7%E5%9D%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "市北区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/市北区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "青岛市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青岛市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,665 @@
+{
+  "adcode": "370481",
+  "name": "滕州市",
+  "alias": "",
+  "level": "county",
+  "parent": "370400",
+  "center": [
+    117.162098,
+    35.088498
+  ],
+  "status": "草稿",
+  "summary": "滕州市是山东省枣庄市代管的县级市，1988 年 3 月撤县设市，是山东省人口最多的县级市。市境上古及周为滕、薛、邾国之地，有「滕小国」之称，至今仍存有东周时遗迹薛国遗址；据传为墨家学派创始人墨子和工匠祖师爷鲁班的故里。市人民政府驻北辛街道北辛中路。",
+  "stats": {
+    "面积": "1,485 平方千米（正文信息框）／1,495.14 平方千米（枣庄市行政区划表）",
+    "常住人口": "1,574,648 人（2020 年，较 2010 年六普 1,603,659 人减少 29,011 人、下降 1.81%）",
+    "人口密度": "1,069 人/平方千米",
+    "城镇人口": "79.14 万人",
+    "政府驻地": "北辛街道北辛中路",
+    "所属": "山东省枣庄市",
+    "行政区划": "21 个乡级行政区（17 个镇、4 个街道）／枣庄市行政区划表列 5 个街道、16 个镇",
+    "地区生产总值": "728.1 亿元（2011 年）",
+    "海拔": "67 米",
+    "矿产": "煤炭资源丰富，储量高达 52.3 亿吨，居山东省之首"
+  },
+  "climate": {
+    "气候类型": "暖温带季风气候（地处暖温带南缘）",
+    "年平均气温": "14.5℃",
+    "年降水量": "695 毫米",
+    "月均气温": "最冷月（1 月）平均气温 −0.2℃",
+    "极端气温": "历史最低气温 −21.8℃（1957 年 1 月 18 日）",
+    "数据说明": "气候数据取自中国气象数据网（1981—2010 年，见条目气候表）。"
+  },
+  "admin": "滕州市下辖 21 个乡级行政区（17 个镇、4 个街道）；枣庄市行政区划表列为 5 个街道、16 个镇。市人民政府驻北辛街道北辛中路。",
+  "history": "滕州上古及周为滕、薛、邾国之地，有「滕小国」之称，至今仍存有东周时遗迹薛国遗址。约公元前 1046 年，周武王封其弟错叔绣于滕，传 31 世，于公元前 414 年为越国所灭，后复国。战国时期在滕文公当政时按孟子主张治理国家，行善政、施善教，政绩卓著，被誉为「善国」。秦始皇统一六国后滕县属薛郡；汉初刘邦撤小邾置蕃县，汉武帝时改滕县为公丘县；北魏撤销公丘县设立阳平县；北齐把阳平、薛、合乡、昌虑、永兴、永福 6 县并入蕃县，并将沛、高平、南武阳等县部分地区划归蕃县；隋开皇六年（586）蕃县改名为滕县，开皇十六年（596）改为滕郡，不久又将滕郡改为滕县；唐太宗李世民封其弟李元婴为滕王于此，其在滕期间无心政务、奢于游玩，被贬于洪州（今南昌），筑滕王阁；唐元和年间县城东移二里修筑新城，并在新城东建龙泉禅寺，并建龙泉塔用以镇压奔腾的泉水（仅存龙泉塔于龙泉广场）；金大定二十二年（1182）改滕阳军为滕阳州，大定二十四年改滕阳州为滕州（治滕县），辖滕、沛、邹 3 县和陶阳镇；明洪武二年（1369）撤销滕州；清乾隆年间将湖陵县部分地区划入滕县。徐州会战时期这里首先进行了滕县保卫战，从四川调出的川军（二十二集团军一二二师）受到重创，是役共击毙日军 2,000 余人，守军自师长王铭章以下伤亡近万人，一二二师师长王铭章于此牺牲。中华人民共和国建立后设置滕县专区、后改济宁专区；1979 年滕县改属枣庄市；1983 年 11 月滕县东部部分地区划归新成立的山亭区；1988 年 3 月 7 日撤销滕县，设立县级滕州市，由地级枣庄市管理。1988 年滕县由县改市，按国务院批复滕州市将成为山东省直辖县级市，但山东省又下发文件把这一系列权力收归枣庄，使滕州成为枣庄代管；2005 年至 2006 年甚至出现了由退休干部、人大代表和普通市民等民间力量主导的「独立」运动，通过发表公开信、提案、诉讼等方式争取滕州脱离枣庄代管、恢复山东省直辖身份，最终未能成功。",
+  "timeline": [
+    {
+      "period": "约前 1046 年",
+      "event": "周武王封其弟错叔绣于滕，传 31 世。",
+      "source": "https://zh.wikipedia.org/wiki/滕州市"
+    },
+    {
+      "period": "前 414 年",
+      "event": "滕国为越国所灭，后复国。",
+      "source": "https://zh.wikipedia.org/wiki/滕州市"
+    },
+    {
+      "period": "战国",
+      "event": "滕文公当政时按孟子主张治理国家，被誉为「善国」。",
+      "source": "https://zh.wikipedia.org/wiki/滕州市"
+    },
+    {
+      "period": "586 年",
+      "event": "隋开皇六年蕃县改名为滕县。",
+      "source": "https://zh.wikipedia.org/wiki/滕州市"
+    },
+    {
+      "period": "1182—1184 年",
+      "event": "金大定二十二年改滕阳军为滕阳州，二十四年改滕阳州为滕州（治滕县）。",
+      "source": "https://zh.wikipedia.org/wiki/滕州市"
+    },
+    {
+      "period": "1369 年",
+      "event": "明洪武二年撤销滕州。",
+      "source": "https://zh.wikipedia.org/wiki/滕州市"
+    },
+    {
+      "period": "1938 年",
+      "event": "徐州会战期间进行滕县保卫战，川军一二二师师长王铭章于此牺牲。",
+      "source": "https://zh.wikipedia.org/wiki/滕州市"
+    },
+    {
+      "period": "1979 年",
+      "event": "滕县改属枣庄市。",
+      "source": "https://zh.wikipedia.org/wiki/滕州市"
+    },
+    {
+      "period": "1988 年 3 月 7 日",
+      "event": "撤销滕县，设立县级滕州市，由地级枣庄市管理。",
+      "source": "https://zh.wikipedia.org/wiki/滕州市"
+    }
+  ],
+  "layout": "滕州市地处黄淮平原上，东接泰沂山脉、西临微山湖，全市地势比较平缓，海拔 67 米。是山东重要的粮食产区，主产小麦、玉米、土豆等；境内煤炭资源丰富，储量高达 52.3 亿吨，居山东省之首。交通方面，京沪铁路纵贯市境并设滕州站，京沪高速铁路在东部穿过并设滕州东站，京福高速公路（G3）和 104 国道穿越境内，有河道连通京杭大运河。全国重点文物保护单位有薛城遗址、北辛遗址；山东省文物保护单位有岗上遗址、滕国故城、薛国故城、北辛遗址、龙泉塔、滕州县衙、皇陵旧址、百寿坊、王家祠堂、刘氏家祠、张氏祠堂、唐代石雕群、庄里西遗址、西康留遗址、前掌大遗址；其他景点有毛遂墓、荆河公园、善国文公台、孟尝君陵园、汉画像石馆、滕州博物馆、王学仲艺术馆、中外酒瓶博物馆、滨湖万亩红荷湿地。教育方面有滕北、滕南、滕东、育才、尚贤中学；2004 年成立的科圣大学（枣庄科技职业学院）是滕州历史上的第一所高等专科院校；滕州一中为该市最好中学。",
+  "customs": "滕州与枣庄其他区县的关联并不大，全市没有「统一城区」：滕州作为县级市自立一城，薛城区凭借发达的交通和新城建设自立一城，市中区则由历史缘故保留一城。特色饮食方面，当地所讲烧饼特指吊炉烧饼，即一种蒲扇大小的白面薄饼，单面烘烤，初较香脆、久置则变软；另有一种类似黄桥烧饼者，当地称麻饼或麻火烧。",
+  "sights": [
+    {
+      "name": "滕国故城",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "庄里西遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西康留遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "滕州县衙",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "皇陵旧址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "百寿坊",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王家祠堂",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "刘氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张氏祠堂",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "唐代石雕群",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "坝上遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北台上遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北辛东北遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "昌虑故城",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "仇官庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大康留遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东曹东遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东于遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "后公桥遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "后黄庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "化里遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "化石沟遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "闵楼遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前荆沟遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "三清阁遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "上徐遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "时庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "史村北遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西王宫遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西祝陈遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "轩辕庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "薛岩前遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "党村墓群",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前莱东南墓群",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "柴胡店十间楼",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中共滕县县委旧址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "洪振海烈士墓",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "军门大院抗战旧址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "坝陵桥遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大巩庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "吕楼东北遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "吕坡遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前台遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "陶庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "官桥村南墓群",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "毛遂墓",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东曹西孟氏旧居",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "楼里吕氏家祠",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "美国基督教会滕县麻风病医院旧址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "渠村堂楼",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "滕州一中历史建筑",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大韩村遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西公桥遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "母祖山汉代采石场遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前毛堌遗址",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "后掌大墓群",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "圈里陈氏旧居",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "洪济桥",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "李天倪故居",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "后峄庄龙氏民居",
+      "level": "山东省文物保护单位",
+      "where": "滕州市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "薛城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "滕州市",
+      "desc": "东周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北辛遗址",
+      "level": "全国重点文物保护单位",
+      "where": "滕州市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "前掌大遗址",
+      "level": "全国重点文物保护单位",
+      "where": "滕州市",
+      "desc": "新石器时代、商至周、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙泉塔",
+      "level": "全国重点文物保护单位",
+      "where": "滕州市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "岗上遗址",
+      "level": "全国重点文物保护单位",
+      "where": "滕州市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "滕文公",
+      "era": "战国",
+      "note": "滕国国君，当政时按孟子主张治理国家，行善政、施善教，滕国被誉为「善国」。",
+      "source": "https://zh.wikipedia.org/wiki/滕文公"
+    },
+    {
+      "name": "墨子",
+      "era": "战国",
+      "note": "墨家学派创始人，据传为滕州（滕小国）故里。",
+      "source": "https://zh.wikipedia.org/wiki/墨子"
+    },
+    {
+      "name": "鲁班",
+      "era": "春秋战国",
+      "note": "工匠祖师爷，据传为滕州故里。",
+      "source": "https://zh.wikipedia.org/wiki/鲁班"
+    },
+    {
+      "name": "奚仲",
+      "era": "夏代",
+      "note": "传说中车的发明者，滕州古代人物。",
+      "source": "https://zh.wikipedia.org/wiki/奚仲"
+    },
+    {
+      "name": "毛遂",
+      "era": "战国",
+      "note": "赵国平原君门客，「毛遂自荐」典故主人公，毛遂墓在滕州境内。",
+      "source": "https://zh.wikipedia.org/wiki/毛遂"
+    },
+    {
+      "name": "孟尝君",
+      "era": "战国",
+      "note": "战国四公子之一，故里在滕州，其墓现在滕州境内。",
+      "source": "https://zh.wikipedia.org/wiki/孟尝君"
+    },
+    {
+      "name": "叔孙通",
+      "era": "西汉",
+      "note": "汉初儒生，为汉朝制定朝仪，滕州古代人物。",
+      "source": "https://zh.wikipedia.org/wiki/叔孙通"
+    },
+    {
+      "name": "公孙弘",
+      "era": "西汉",
+      "note": "汉武帝时丞相，滕州古代人物。",
+      "source": "https://zh.wikipedia.org/wiki/公孙弘"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "鲁班传说",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-44，新增项目，申报地区山东省滕州市，保护单位山东省滕州市文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "羊肉汤",
+      "note": "滕州特色食品。"
+    },
+    {
+      "name": "菜煎饼",
+      "note": "滕州特色食品。"
+    },
+    {
+      "name": "辣汤",
+      "note": "滕州特色食品。"
+    },
+    {
+      "name": "吊炉烧饼",
+      "note": "滕州当地所称烧饼特指吊炉烧饼，即一种蒲扇大小的白面薄饼，单面烘烤。"
+    },
+    {
+      "name": "张汪板鸭",
+      "note": "滕州张汪镇所产板鸭。"
+    },
+    {
+      "name": "王开猪头肉",
+      "note": "滕州王开一带所产猪头肉。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "滕州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/滕州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "枣庄市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/枣庄市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

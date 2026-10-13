@@ -1,0 +1,190 @@
+{
+  "adcode": "371324",
+  "name": "兰陵县",
+  "alias": "旧称苍山县",
+  "level": "county",
+  "parent": "371300",
+  "center": [
+    118.049968,
+    34.855573
+  ],
+  "status": "草稿",
+  "summary": "兰陵县，旧称苍山县，是中国山东省临沂市所辖县。总面积为 1,899.86 平方公里，2020 年第七次全国人口普查常住人口 1,104,391 人，县人民政府驻兰陵路东段。兰陵地处山东省西南部，东与罗庄区及郯城县接壤，南与江苏省邳州市毗邻，西与枣庄市市中区和峄城区为邻，北与费县交界。",
+  "stats": {
+    "面积": "1,899.86 平方公里",
+    "常住人口": "1,104,391 人（2020 年第七次全国人口普查，十年减少 57,541 人）",
+    "行政区划": "2 个街道办事处、14 个镇、1 个乡",
+    "政府驻地": "兰陵路东段",
+    "所属": "山东省临沂市",
+    "经纬度": "东经 117°41′—118°18′，北纬 34°37′—35°06′",
+    "年平均气温": "13.5℃",
+    "年降水量": "835.3 毫米，降雨集中在 5—9 月",
+    "主要矿产资源": "已探明矿产资源 25 种，其中铁矿储量约 10 亿吨、石膏已探明储量 11.26 亿吨、石英砂岩资源总量约 3 亿吨"
+  },
+  "climate": {
+    "气候类型": "暖温带季风区域大陆性气候",
+    "年平均气温": "13.5℃",
+    "年降水量": "835.3 毫米，降雨集中在 5—9 月"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "兰陵县位于东经 117°41′—118°18′、北纬 34°37′—35°06′ 之间，地处山东省西南部，东与罗庄区及郯城县接壤，南与江苏省邳州市毗邻，西与枣庄市市中区和峄城区为邻，北与费县交界。地势自西北高向东南低，海拔 40—580 米。属淮河流域，主要河流有吴坦河、西泇河、陶沟河、汶河、燕子河等 5 条，径流总量 6.1 亿立方米；境内最大河流西泇河长 39 千米、流域面积 640 平方千米。京沪高速、岚曹高速过境，枣临铁路过境并设有兰陵北站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "兰陵古墓",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "鲁南烈士陵园",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "向城遗址",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "于官庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小湖遗址",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东高尧遗址",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "柞城故城",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "金山汉墓群",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "庄坞牌坊",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "朗公寺遗址",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "萧望之墓地",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "银厂惨案纪念地",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "苍山暴动纪念地",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "大青山战斗遗址",
+      "level": "山东省文物保护单位",
+      "where": "兰陵县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "鄫国故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "苍山县",
+      "desc": "周、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "王鼎钧",
+      "era": "现代（1925 年— ）",
+      "note": "台湾作家、散文家，现居纽约；兰陵县维基条目列为本县名人。",
+      "source": "https://zh.wikipedia.org/wiki/王鼎钧"
+    },
+    {
+      "name": "韦唯",
+      "era": "现代（1963 年— ）",
+      "note": "中国内地女歌手、声乐表演艺术家、作曲人，国家一级演员；1989 年在央视春节联欢晚会上演唱《爱的奉献》后走红，1990 年与刘欢在第十一届北京亚运会开幕式上合唱《亚洲雄风》。兰陵县维基条目列为本县名人。",
+      "source": "https://zh.wikipedia.org/wiki/韦唯"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "兰陵县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兰陵县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "临沂市行政区划边界（DataV.GeoAtlas，见临沂市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/371300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

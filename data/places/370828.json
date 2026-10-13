@@ -1,0 +1,281 @@
+{
+  "adcode": "370828",
+  "name": "金乡县",
+  "alias": "古称东缗",
+  "level": "county",
+  "parent": "370800",
+  "center": [
+    116.310364,
+    35.06977
+  ],
+  "status": "草稿",
+  "summary": "金乡县，古称东缗，是中国山东省济宁市所辖的一个县，总面积为 885 平方公里。历史上的昌邑县就在境内，曾是兖州的州治；唐武德四年（公元 621 年）为金州州治。金乡大蒜产业近年发展迅速，被称为「大蒜之乡」。",
+  "stats": {
+    "面积": "885 平方千米",
+    "常住人口": "634,144 人（2020 年第七次全国人口普查）",
+    "政府驻地": "金乡街道",
+    "所属": "山东省济宁市",
+    "行政区划": "4 个街道、9 个镇",
+    "方言": "中原官话蔡鲁片",
+    "地区生产总值": "205.93 亿元"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（济宁市域值）",
+    "年平均气温": "14.4℃（济宁市域值）",
+    "年降水量": "667.9 毫米（济宁市域值）"
+  },
+  "admin": "金乡县下辖 4 个街道办事处、9 个镇，县人民政府驻金乡街道。",
+  "history": "金乡古称东缗。历史上的昌邑县就在境内，曾是兖州的州治；三国时兖州初治昌邑（今山东金乡县），后移治廪丘。唐武德四年（公元 621 年），是金州州治。金乡县大蒜产业近年发展迅速，被称为「大蒜之乡」。",
+  "timeline": [
+    {
+      "period": "621年",
+      "event": "唐武德四年，金乡为金州州治。",
+      "source": "https://zh.wikipedia.org/wiki/金乡县"
+    }
+  ],
+  "layout": "",
+  "customs": "金乡县大蒜产业近年发展迅速，被称为「大蒜之乡」。",
+  "sights": [
+    {
+      "name": "缗城堌堆遗址",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "鱼山堌堆遗址",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "金乡节孝坊",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "春城堌堆遗址",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "山阳故城",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "郭东藩墓",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "羊山墓群",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "奎星楼",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "满庄满氏民居",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小屯李氏民居",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王杰纪念馆",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "李堌堆遗址",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "杨官庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "靳楼古民居",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "周家堂楼",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "翟庄党支部旧址",
+      "level": "山东省文物保护单位",
+      "where": "金乡县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "光善寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "金乡县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "羊山战斗纪念地",
+      "level": "全国重点文物保护单位",
+      "where": "金乡县",
+      "desc": "1952年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "檀道济",
+      "era": "南朝宋",
+      "note": "南朝宋名将，官至司空，后被宋文帝所杀（条目《名人》节所列）。",
+      "source": "https://zh.wikipedia.org/wiki/檀道济"
+    },
+    {
+      "name": "范式",
+      "era": "东汉",
+      "note": "东汉名士，「范张鸡黍」守信典故的主人公。",
+      "source": "https://zh.wikipedia.org/wiki/范式_(汉朝)"
+    },
+    {
+      "name": "王杰",
+      "era": "现代",
+      "note": "中国人民解放军战士，以「一不怕苦、二不怕死」的精神著称，金乡人。",
+      "source": "https://zh.wikipedia.org/wiki/王杰_(解放军)"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "四平调",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-50，扩展项目，申报地区山东省金乡县，保护单位金乡县公共文化服务中心（金乡县文化馆、金乡县图书馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "山东落子",
+      "level": "国家级（第四批，2014）",
+      "note": "曲艺类，项目编号 Ⅴ-85，扩展项目，申报地区山东省金乡县，保护单位金乡县公共文化服务中心（金乡县文化馆、金乡县图书馆）。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "金乡大蒜",
+      "note": "金乡县大蒜产业发达，被称为「大蒜之乡」。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "金乡县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/金乡县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济宁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "兖州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兖州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "檀道济 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/檀道济",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "范式 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/范式_(汉朝)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "王杰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/王杰_(解放军)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "靳东 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/靳东",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

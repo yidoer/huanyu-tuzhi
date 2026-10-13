@@ -1,0 +1,192 @@
+{
+  "adcode": "370202",
+  "name": "市南区",
+  "alias": "",
+  "level": "county",
+  "parent": "370200",
+  "center": [
+    120.395966,
+    36.070892
+  ],
+  "status": "草稿",
+  "summary": "市南区是山东省青岛市下辖的市辖区，是青岛市政治、文化、金融中心，中共青岛市委、青岛市人民政府、栈桥、小青岛、五四广场所在地。区境海滨全部位于国家级「青岛海滨风景区」内并构成其主体，占据青岛市 53 个旅游景点中的 46 个，以「红瓦绿树」「欧陆风情」著称；1897 年德国占领后始形成城市，德国租借时期总督府设在沂水路、青岛路交汇处。",
+  "stats": {
+    "面积": "32.21 平方千米（东西长 12.7 千米，南北最宽 4.8 千米）",
+    "常住人口": "48.97 万人（2022 年，人口密度 15,123 人/平方千米）／486,643 人（2020 年第七次全国人口普查）",
+    "人口构成": "七普：男 48.71%、女 51.29%；0—14 岁 13.24%、15—59 岁 60.84%、60 岁及以上 25.92%、65 岁及以上 18.64%",
+    "政府驻地": "宁夏路 286 号",
+    "所属": "山东省青岛市",
+    "行政区划": "14 个街道（2004 年 6 月后合署、撤并，实际履职 11 个）",
+    "地区生产总值": "1,496.36 亿元（2022 年）"
+  },
+  "climate": {
+    "气候类型": "暖温带季风气候（青岛市域值）",
+    "年平均气温": "12.7℃（市区，1898 年以来气象资料）（青岛市域值）",
+    "年降水量": "662.1 毫米（青岛市域值）",
+    "无霜期": "年平均无霜期 203 天（青岛市域值）",
+    "四季特征": "空气湿润、雨量充沛、温度适中、四季分明，四季特征为「春迟、夏凉、秋爽、冬长」（青岛市域值）"
+  },
+  "admin": "市南区下辖 14 个街道（香港中路、八大峡、台西、云南路、中山路、观海路、江苏路、金口路、八大关、湛山、金湖路、八大湖、金门路、珠海路），2004 年 6 月后部分街道合署、撤并，实际履职 11 个；2017 年 12 月社区由 65 个调整为 50 个。区人民政府驻宁夏路 286 号。",
+  "history": "明洪武二十一年（1388）设浮山所，属鳌山卫，境内有青岛村、会前村等移民村落；1897 年德国占领胶州湾后始形成城市，德国租借时期总督府设在沂水路、青岛路交汇处。1992 年青岛市开发东部新城区，将市政府、中级人民法院等迁至市南区东部的香港中路以及崂山区西部附近，东部新城区范围为市南区太平角起向东至崂山区石老人。市南区是青岛市政治、文化、金融中心，区境海滨全部位于国家级「青岛海滨风景区」内并构成其主体。友好城区有德国巴登-符腾堡州弗莱堡（2012 年 10 月 29 日）、希腊色萨利大区沃洛斯（2019 年 9 月 17 日）；友好合作城区有韩国全州市德津区（2006 年 5 月 8 日）、仁川广域市中区（2006 年 8 月 18 日）、德国巴登-符腾堡州弗莱堡（2009 年 8 月 20 日）。",
+  "timeline": [
+    {
+      "period": "1388 年",
+      "event": "明洪武二十一年设浮山所，属鳌山卫。",
+      "source": "https://zh.wikipedia.org/wiki/市南区"
+    },
+    {
+      "period": "1897 年",
+      "event": "德国占领胶州湾后，市南一带始形成城市，总督府设在沂水路、青岛路交汇处。",
+      "source": "https://zh.wikipedia.org/wiki/市南区"
+    },
+    {
+      "period": "1992 年",
+      "event": "青岛市开发东部新城区，市政府、中级人民法院等迁至市南区东部的香港中路以及崂山区西部附近。",
+      "source": "https://zh.wikipedia.org/wiki/市南区"
+    },
+    {
+      "period": "2004 年 6 月",
+      "event": "区内街道合署、撤并，实际履职 11 个。",
+      "source": "https://zh.wikipedia.org/wiki/市南区"
+    },
+    {
+      "period": "2017 年 12 月",
+      "event": "社区由 65 个调整为 50 个。",
+      "source": "https://zh.wikipedia.org/wiki/市南区"
+    }
+  ],
+  "layout": "市南区东西长 12.7 千米，南北最宽 4.8 千米，面积 32.21 平方千米，区境海滨全部位于国家级「青岛海滨风景区」内并构成其主体，占据青岛市 53 个旅游景点中的 46 个，以「红瓦绿树」「欧陆风情」的城市风貌著称。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "青岛天后宫",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "栈桥及回澜阁",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "青岛中山路近代建筑",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "含中山路17号、中国银行青岛分行旧址、山左银行旧址、上海商业储蓄银行旧址、大陆银行旧址、义聚合钱庄旧址、交通银行青岛分行旧址、山东大戏院旧址、胶澳商埠电汽事务所旧址、中国实业银行旧址、青岛银行公会旧址、金城银行旧址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "康有为故居",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "青岛水族馆",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "老舍故居",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "湛山炮台旧址",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "德国胶州邮政局旧址",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "福柏医院旧址",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "闻一多故居",
+      "level": "山东省文物保护单位",
+      "where": "市南区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "螳螂拳",
+      "level": "国家级（第四批，2014）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-33，扩展项目，申报地区山东省青岛市市南区，保护单位青岛鸳鸯螳螂拳俱乐部。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370202-1.jpg",
+      "caption": "青岛天后宫",
+      "credit": "K.Y.K.Z.K.",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%A4%A9%E5%90%8E%E5%AE%AB_108-3-23.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E9%9D%92%E5%B2%9B%E5%A4%A9%E5%90%8E%E5%AE%AB_108-3-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/370202-2.jpg",
+      "caption": "青岛水族馆",
+      "credit": "Sprt98",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E6%B0%B4%E6%97%8F%E9%A6%86%E2%80%94%E2%80%94%E6%B7%A1%E6%B0%B4%E7%94%9F%E7%89%A9%E9%A6%86.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E9%9D%92%E5%B2%9B%E6%B0%B4%E6%97%8F%E9%A6%86%E2%80%94%E2%80%94%E6%B7%A1%E6%B0%B4%E7%94%9F%E7%89%A9%E9%A6%86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "市南区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/市南区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "青岛市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青岛市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

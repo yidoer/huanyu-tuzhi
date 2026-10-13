@@ -1,0 +1,296 @@
+{
+  "adcode": "370602",
+  "name": "芝罘区",
+  "alias": "旧称 Chefoo（芝罘）",
+  "level": "county",
+  "parent": "370600",
+  "center": [
+    121.385877,
+    37.540925
+  ],
+  "status": "草稿",
+  "summary": "芝罘区是山东省烟台市市辖区，为中国历史上最早的外洋通商口岸之一，也是烟台市的中心区，位于山东半岛东北部。全区面积 179.2 平方公里，海岸线长 55 公里，区人民政府驻向阳街道市府街 76 号。",
+  "stats": {
+    "面积": "179.2 平方千米（正文；信息框另作 174.43 平方千米）",
+    "常住人口": "877,237 人（2020 年第七次全国人口普查）",
+    "政府驻地": "向阳街道市府街 76 号",
+    "所属": "山东省烟台市",
+    "行政区划": "12 个街道",
+    "方言": "胶辽官话",
+    "地区生产总值": "1,301.34 亿元（2023 年）"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（烟台市域值）",
+    "年平均气温": "11.8℃（烟台市域值）",
+    "年降水量": "651.9 毫米（烟台市域值）",
+    "无霜期": "210 天（烟台市域值）",
+    "四季特征": "冬季降雪时芝罘区雪情往往较大，时有暴风雪，降雪多属冷流雪（烟台市域）"
+  },
+  "admin": "芝罘区下辖 12 个街道办事处，区人民政府驻向阳街道市府街 76 号。",
+  "history": "据白石村遗址考证，芝罘早在距今 7000 年左右的新石器时期就有人类居住，古为东夷族地；夏朝东夷族建过国，商、西周、春秋时为莱国地，战国属齐，秦代属齐郡，汉代为东莱郡，晋为东莱国，南北朝为东莱、长广郡，隋为莱州，唐置登州、莱州，宋、元因之，明、清为登州府。1861 年烟台开埠；1913 年至 1925 年芝罘先后属山东胶东道、山东东海道福山县地；1934 年春山东省政府建山东烟台特别行政区，直属山东省政府管辖；1938 年 2 月日伪政府改烟台特别行政区为烟台市；1945 年 8 月日本投降后划属胶东行政区；1950 年为烟台市；1983 年 11 月撤销烟台地区、组建地级烟台市，原烟台市改为芝罘区。",
+  "timeline": [
+    {
+      "period": "7000年前",
+      "event": "据白石村遗址考证，芝罘在新石器时期就有人类居住。",
+      "source": "https://zh.wikipedia.org/wiki/芝罘区"
+    },
+    {
+      "period": "1861年",
+      "event": "烟台开埠。",
+      "source": "https://zh.wikipedia.org/wiki/芝罘区"
+    },
+    {
+      "period": "1934年春",
+      "event": "山东省政府建山东烟台特别行政区，治所为现在的芝罘，直属山东省政府管辖。",
+      "source": "https://zh.wikipedia.org/wiki/芝罘区"
+    },
+    {
+      "period": "1938年2月",
+      "event": "日伪政府改烟台特别行政区为烟台市，隶属伪鲁东道。",
+      "source": "https://zh.wikipedia.org/wiki/芝罘区"
+    },
+    {
+      "period": "1983年11月",
+      "event": "撤销烟台地区、组建地级烟台市，原烟台市改为芝罘区。",
+      "source": "https://zh.wikipedia.org/wiki/芝罘区"
+    }
+  ],
+  "layout": "芝罘区位于山东半岛东北部，地处东经 121°16′—121°25′、北纬 37°24′—37°38′；东北和北部濒临黄海，北与辽宁省大连市隔海相对，东和东南与莱山区接壤，西、西南与福山区、西北与烟台经济技术开发区毗邻，海岸线长 55 公里。区域三面环山、一面临海，属低山丘陵区，呈现低山、丘陵、准平原、平原和海岸等多种地貌类型；南、西部地势较为平坦，北部沿海地带属山地港湾型海岸，岸线曲折，形成较大自然港湾 4 个；陆地北端的芝罘岛为全国最大、世界最典型的陆连岛。",
+  "customs": "芝罘区因华北最典型的陆连岛——芝罘岛而得名：「芝」即灵芝，芝罘岛形恰似一株巨大灵芝；「罘」即屏障。芝罘为中国历史上最早的外洋通商口岸之一，1861 年开埠后逐渐形成近代商埠文化，烟台山一带留有外国领事馆等近代建筑。",
+  "sights": [
+    {
+      "name": "烟台基督教长老会堂",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "崆峒岛灯塔",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "烟台东炮台",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "阳主庙遗址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "毓璜顶古建筑群",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "奇山所",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "俄国领事馆旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "启喑学馆旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中国内地会学校旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "宫家岛烽火台",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "太平庵遗址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北洋海军采办厅旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "崇正中学旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "基督教浸信会教堂旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "刘子琇旧居",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "生明电灯股份有限公司旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "烟台蚕丝专科学校旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "烟台东海关码头验货房旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "烟台市政府旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "烟台卍字会旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "烟台天后宫戏台",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "哈根旧宅",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "基督教奇山会教堂旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰生东染料行旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "协增昌绸缎百货店旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中华基督教堂旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中兴楼饭庄旧址",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "毓璜顶邓勒普旧宅",
+      "level": "山东省文物保护单位",
+      "where": "芝罘区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370602-1.jpg",
+      "caption": "俄国领事馆旧址",
+      "credit": "Amarespeco",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%BD%90%E9%BD%90%E5%93%88%E5%B0%94%E4%BF%84%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%802%E6%AD%A3%E9%9D%A2-2017.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/88/%E9%BD%90%E9%BD%90%E5%93%88%E5%B0%94%E4%BF%84%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%802%E6%AD%A3%E9%9D%A2-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "芝罘区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/芝罘区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "烟台市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/烟台市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

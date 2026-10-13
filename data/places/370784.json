@@ -1,0 +1,227 @@
+{
+  "adcode": "370784",
+  "name": "安丘市",
+  "alias": "旧称安丘县",
+  "level": "county",
+  "parent": "370700",
+  "center": [
+    119.206886,
+    36.427417
+  ],
+  "status": "草稿",
+  "summary": "安丘市是中华人民共和国山东省下辖的县级市，由潍坊市代管，位于山东半岛中部，是国务院批准的首批沿海对外开放县市之一。历史文化可溯至春秋莒国，汉景帝中元二年（前 148 年）以侯国名为县名正式置县。市人民政府驻青云大街政府路一号。",
+  "stats": {
+    "面积": "1,712 平方千米",
+    "常住人口": "82.81 万人（2024 年末）",
+    "政府驻地": "青云大街政府路一号",
+    "所属": "山东省潍坊市",
+    "行政区划": "3 个街道、9 个镇",
+    "市域": "南北长 64.5 公里，东西宽 65.3 公里"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（潍坊市域值）",
+    "年平均气温": "12.3℃（潍坊市域值）",
+    "年降水量": "655.8 毫米（潍坊市域值）"
+  },
+  "admin": "安丘市下辖 3 个街道办事处、9 个镇。2007 年 9 月将原 21 个镇、两个街道合并调整为 12 个镇、两个街道；2020 年凌河镇改为街道。",
+  "history": "安丘市历史文化可溯至春秋莒国，莒之渠丘父封邑。夏商时为斟鄩国，西周属淳于国，春秋时分属杞、莒、纪三国，战国时大部属齐国、少部属鲁国。汉高祖八年（前 199 年）以古渠丘地封将军张说为安丘侯；汉景帝中元二年（前 148 年）以侯国名为县名正式置县。安丘曾更名诛郅、牟山、辅唐、胶西等；公元 971 年改胶西为安丘，沿用至今；1994 年 1 月 18 日安丘撤县改市。2011 年安丘市被评为山东省级森林城市、国家级生态示范区。",
+  "timeline": [
+    {
+      "period": "前199年",
+      "event": "汉高祖八年以古渠丘地封将军张说为安丘侯。",
+      "source": "https://zh.wikipedia.org/wiki/安丘市"
+    },
+    {
+      "period": "前148年",
+      "event": "汉景帝中元二年以侯国名为县名正式置县。",
+      "source": "https://zh.wikipedia.org/wiki/安丘市"
+    },
+    {
+      "period": "971年",
+      "event": "公元 971 年改胶西为安丘，沿用至今。",
+      "source": "https://zh.wikipedia.org/wiki/安丘市"
+    },
+    {
+      "period": "1994年1月18日",
+      "event": "安丘撤县改市。",
+      "source": "https://zh.wikipedia.org/wiki/安丘市"
+    }
+  ],
+  "layout": "安丘市位于山东半岛中部，东、北与坊子区接壤，西连昌乐县、临朐县，南与诸城市、沂水县接壤。市域南北长 64.5 公里，东西宽 65.3 公里，地势西南高东北低，山区、丘陵、平原各占三分之一；市人民政府距潍坊市人民政府 29 公里车程。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "庵上石坊",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "田家楼遗址",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "郑家下庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "郚城遗址",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东笔墨庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "公冶长书院遗址",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "留山庙遗址",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南郚遗址",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "仉岗尧上遗址",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "黄石板坡战斗纪念地",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南校场烧锅遗址",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "管宁墓",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "召忽墓",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "刘鄩墓",
+      "level": "山东省文物保护单位",
+      "where": "安丘市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "齐长城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "济南市、章丘市、肥城市、泰安市、淄博市、沂源县、临朐县、安丘市、诸城市、沂水县、莒县、五莲县、青岛市",
+      "desc": "春秋、战国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "安丘董家庄汉画像石墓",
+      "level": "全国重点文物保护单位",
+      "where": "安丘市",
+      "desc": "东汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "孙膑拳",
+      "level": "国家级（第三批，2011）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-60，新增项目，申报地区山东省安丘市，保护单位安丘市青云山武术馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "蒸馏酒传统酿造技艺（景芝酒传统酿造技艺）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-144，扩展项目，申报地区山东省潍坊市安丘市，保护单位山东景芝白酒有限公司。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "景芝绿豆糕",
+      "note": "安丘景芝所产绿豆糕，为潍坊一带传统小吃。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安丘市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安丘市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "潍坊市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/潍坊市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

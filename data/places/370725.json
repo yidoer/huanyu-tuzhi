@@ -1,0 +1,203 @@
+{
+  "adcode": "370725",
+  "name": "昌乐县",
+  "alias": "",
+  "level": "county",
+  "parent": "370700",
+  "center": [
+    118.839995,
+    36.703253
+  ],
+  "status": "草稿",
+  "summary": "昌乐县在中国山东省中部，是潍坊市下辖的一个县，东距海滨城市青岛 150 公里，北离渤海 80 公里，是环渤海经济圈与山东半岛城市群的交汇点、内陆通往胶东沿海地区的咽喉地带。汉高祖十一年（前 195 年）封刘泽为营陵侯，从此称营陵；宋建隆三年（962 年）始置昌乐县。",
+  "stats": {
+    "面积": "1,101 平方千米",
+    "常住人口": "583,799 人（2020 年第七次全国人口普查）",
+    "政府驻地": "宝都街道",
+    "所属": "山东省潍坊市",
+    "行政区划": "4 个街道、4 个镇",
+    "方言": "胶辽官话",
+    "地区生产总值": "442.4 亿元（2024 年）"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（潍坊市域值）",
+    "年平均气温": "12.3℃（潍坊市域值）",
+    "年降水量": "655.8 毫米（潍坊市域值）"
+  },
+  "admin": "昌乐县下辖 4 个街道办事处、4 个镇（街道：宝都街道、宝城街道、朱刘街道、五图街道；镇：乔官镇、营丘镇、红河镇、鄌郚镇），另有 1 处省级经济开发区、1 处省级旅游度假区和 1 处水库管理区。",
+  "history": "汉高祖十一年（前 195 年）封从兄刘泽为营陵侯，从此称营陵；隋开皇十六年（596 年）置潍州，辖县营陵改称营丘；宋建隆三年（962 年）始置昌乐县。周初，武王封太公望于齐，都营丘（今昌乐境内）。",
+  "timeline": [
+    {
+      "period": "前195年",
+      "event": "汉高祖十一年封从兄刘泽为营陵侯，从此称营陵。",
+      "source": "https://zh.wikipedia.org/wiki/昌乐县"
+    },
+    {
+      "period": "596年",
+      "event": "隋开皇十六年置潍州，辖县营陵改称营丘。",
+      "source": "https://zh.wikipedia.org/wiki/昌乐县"
+    },
+    {
+      "period": "962年",
+      "event": "宋建隆三年始置昌乐县。",
+      "source": "https://zh.wikipedia.org/wiki/昌乐县"
+    }
+  ],
+  "layout": "昌乐县在中国山东省中部，东距青岛 150 公里，北离渤海 80 公里，是环渤海经济圈与山东半岛城市群交汇点、内陆通往胶东沿海地区的咽喉地带。县境内有北岩火山口等地质遗迹。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "西级遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "袁家庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "庞家庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "营丘遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "河西遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "营陵故城址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "秦家淳于遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "肖家庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泊庄墓群",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东肖汉画像石墓",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "方山庙",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "崇山祭祀遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "孤山墓",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "木梁台墓",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "邹家庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "东圈汉墓",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马家冢子墓群",
+      "level": "山东省文物保护单位",
+      "where": "昌乐县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "昌乐西瓜",
+      "note": "昌乐县特产之一。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "昌乐县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/昌乐县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "潍坊市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/潍坊市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

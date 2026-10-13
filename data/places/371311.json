@@ -1,0 +1,105 @@
+{
+  "adcode": "371311",
+  "name": "罗庄区",
+  "alias": "",
+  "level": "county",
+  "parent": "371300",
+  "center": [
+    118.284795,
+    34.997204
+  ],
+  "status": "草稿",
+  "summary": "罗庄区是中国山东省临沂市所辖市辖区。罗庄区北为兰山区，东连河东区，西连兰陵县，南连郯城县，区人民政府驻盛庄街道开元路 1 号。面积 500 平方公里 （信息框），2020 年第七次全国人口普查常住人口 679,333 人。区内有宝泉寺、双月湖公园、武河湿地公园等风景名胜。",
+  "stats": {
+    "面积": "500 平方公里（信息框）",
+    "常住人口": "679,333 人（2020 年第七次全国人口普查）",
+    "行政区划": "6 个街道办事处、3 个镇",
+    "政府驻地": "盛庄街道开元路 1 号",
+    "所属": "山东省临沂市"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1994 年设立罗庄区：撤销临沂地区和县级临沂市，设立地级临沂市、兰山区、罗庄区、河东区，隶属临沂市。",
+  "timeline": [
+    {
+      "period": "1994 年",
+      "event": "撤销临沂地区和县级临沂市，设立地级临沂市与兰山区、罗庄区、河东区，罗庄区隶属临沂市。",
+      "source": "https://zh.wikipedia.org/wiki/罗庄区"
+    }
+  ],
+  "layout": "罗庄区距临沂飞机场 10 公里，距临沂高铁站 25 公里，距世界第七大港口青岛港仅 150 公里，距日照、岚山、连云港三大港口仅百余公里。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "王家三岗遗址",
+      "level": "山东省文物保护单位",
+      "where": "罗庄区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "晏驾墩遗址",
+      "level": "山东省文物保护单位",
+      "where": "罗庄区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "朱陈古瓷窑址",
+      "level": "山东省文物保护单位",
+      "where": "罗庄区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "吴白庄画像石墓",
+      "level": "山东省文物保护单位",
+      "where": "罗庄区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "沂堂牌坊",
+      "level": "山东省文物保护单位",
+      "where": "罗庄区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "鲁南战役指挥部旧址",
+      "level": "山东省文物保护单位",
+      "where": "罗庄区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "罗庄区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/罗庄区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "临沂市行政区划边界（DataV.GeoAtlas，见临沂市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/371300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,173 @@
+{
+  "adcode": "370831",
+  "name": "泗水县",
+  "alias": "",
+  "level": "county",
+  "parent": "370800",
+  "center": [
+    117.273605,
+    35.653216
+  ],
+  "status": "草稿",
+  "summary": "泗水县在中国山东省中部偏南、泰沂山区南麓、泗河上游，是济宁市所辖的一个县，县人民政府驻泗河街道泉兴路。泗水是泗河文化的发祥地，商为卞明国，周秦为鲁卞邑，汉置卞县，隋改泗水县。孔子出生在尼山，当时属泗水，所以泗水叫圣源。",
+  "stats": {
+    "面积": "1,070 平方千米",
+    "常住人口": "542,895 人（2020 年第七次全国人口普查）",
+    "政府驻地": "泗河街道泉兴路",
+    "所属": "山东省济宁市",
+    "行政区划": "2 个街道、11 个镇"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（济宁市域值）",
+    "年平均气温": "14.4℃（济宁市域值）",
+    "年降水量": "667.9 毫米（济宁市域值）"
+  },
+  "admin": "泗水县下辖 2 个街道办事处、11 个镇，县人民政府驻泗河街道泉兴路。",
+  "history": "泗水是泗河文化的发祥地，历史悠久。商为卞明国，周秦为鲁卞邑，汉置卞县，隋改泗水县。据史籍记载，上古传说中的伏羲、神农、少昊、唐尧、虞舜、大禹等莫不与此地相关。《左传》曰「鲁有大庭氏之库，泗有居龙之宫」，《通鉴外记》云「太昊命大庭为居龙氏」。孔子出生在尼山（今曲阜南 28 里），当时属泗水，所以泗水叫圣源。",
+  "timeline": [],
+  "layout": "泗水县在中国山东省中部偏南、泰沂山区南麓、泗河上游，总面积 1,070 平方公里，县人民政府驻泗河街道泉兴路。",
+  "customs": "孔子曾发出「逝者如斯夫，不舍昼夜」的慨叹；唐代大诗人李白有「秋波落泗水，海色明徂徕」、宋代理学家朱熹有「胜日寻芳泗水滨，无边光景一时新」的佳句。泗水为泗河文化发祥地，上古传说中的伏羲、神农、少昊、唐尧、虞舜、大禹等莫不与此地相关。",
+  "sights": [
+    {
+      "name": "明鲁惠王、恭王、端王墓",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "天齐庙遗址",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "尹家城遗址",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泗水仲庙",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "苗馆桥",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张家庄换新天渡槽",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泗水泉林",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "卞一遗址",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "回龙桥",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "邓家庄主席台",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "愚公渡槽",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中共曲泗工作委员会旧址暨钱杰东烈士故居",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "茅家堌堆墓群",
+      "level": "山东省文物保护单位",
+      "where": "泗水县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "卞桥",
+      "level": "全国重点文物保护单位",
+      "where": "泗水县",
+      "desc": "唐至金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "卞国故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "泗水县",
+      "desc": "春秋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "泗水县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泗水县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济宁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

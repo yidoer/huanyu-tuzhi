@@ -16,6 +16,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Shandong (37) built out and enriched.** All 153 entries — the province, its
+  16 prefecture-level cities and 136 districts/counties — moved from `待补充` to
+  `草稿`. `sights` merges the two protected-site registers: 239 placements from
+  the 全国重点文物保护单位 list (S1) and 1745 from the 16
+  `Template_<市>境内的山东省文物保护单位` Navboxes (S2, the provincial register's
+  transcription) — unlike Anhui's list page these templates mostly *exclude*
+  national sites, so the two are complementary rather than overlapping.
+  `heritage` comes from the 国家级非遗名录 (S1, ihchina.cn): 186 placements across
+  83 entries, with the 2014–2020 撤县设区/撤市 adcode aliases resolved (莱芜市
+  371200 → 济南市, 章丘市 → 章丘区, 蓬莱市 + 长岛县 → 蓬莱区, …). The remaining
+  fields were written from the local 中文维基百科 corpus (S2). Coverage: `sights`
+  98%, `layout` 96%, `climate` 91%, `history` 91%, `timeline` 88%, `customs` 50%,
+  `alias` 36%, `foods` 35%, `people` 30% (`summary`/`stats` 100%); gaps are
+  deliberate — the corpus's 名人 sections are usually bare
+  `{{Category see also}}` stubs, and those were left empty rather than filled
+  from memory. Three fabrications were caught by `audit_shandong_fabrication.py`
+  and removed — a person attributed to 章丘区 who belongs to 临淄, and two
+  inedible/mis-attributed specialities (即墨葡萄, 商河老粗布) — and the same audit
+  found 青岛's 市南区/市北区/黄岛区 had 0 `sights` because their provincial list is
+  written inline (`{{middot}}`) rather than as bullets; that parser gap was fixed
+  and the 26 missing sites recovered. Freely licensed Commons photographs were
+  added and localized into `assets/img/`.
 - **Anhui (34) completed.** All 121 city/county entries across the 16
   prefecture-level cities moved from `待补充` to `草稿`, built from 中文维基百科
   (S2) plus the 全国重点文物保护单位 register (S1, 安徽省文化和旅游厅) and the

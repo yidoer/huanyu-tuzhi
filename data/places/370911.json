@@ -1,0 +1,203 @@
+{
+  "adcode": "370911",
+  "name": "岱岳区",
+  "alias": "",
+  "level": "county",
+  "parent": "370900",
+  "center": [
+    117.04353,
+    36.1841
+  ],
+  "status": "草稿",
+  "summary": "岱岳区是中国山东省泰安市所辖的一个市辖区，总面积为 1,750 平方公里。岱岳区东南西三面包围泰山区，并与新泰市、宁阳县、肥城市、济南市长清区、历城区、章丘区、莱芜区毗邻。区人民政府驻粥店街道岱岳南街 9 号。岱岳区是中华文明大汶口文化的发祥地，拥有 5000 多年的历史。",
+  "stats": {
+    "面积": "1,750 平方千米",
+    "常住人口": "675,161 人（2020 年第七次全国人口普查；城镇人口 52.78 万人，城镇化率 78.02%）",
+    "政府驻地": "粥店街道岱岳南街 9 号",
+    "所属": "山东省泰安市",
+    "行政区划": "3 个街道、14 个镇、1 个乡（正文；信息框另作 2 街道 16 镇）"
+  },
+  "climate": {
+    "气候类型": "暖温带湿润大陆性季风气候（泰安市域值）",
+    "年平均气温": "12.8℃（泰安市域值）",
+    "年降水量": "681.2 毫米（泰安市域值）",
+    "年平均日照时数": "2,627.1 小时（泰安市域值）"
+  },
+  "admin": "岱岳区下辖 3 个街道办事处、14 个镇、1 个乡（正文；信息框另作 2 街道 16 镇），区人民政府驻粥店街道岱岳南街 9 号。",
+  "history": "岱岳区是中华文明大汶口文化的发祥地，拥有 5000 多年的历史。在春秋战国时期就有「自古文明膏腴地，齐鲁必争汶阳田」的美誉；西汉时，淮南王刘安在此留下了「中央之美者，有岱岳」的咏叹。2000 年 4 月，泰安市郊区更名为岱岳区。",
+  "timeline": [
+    {
+      "period": "2000年4月",
+      "event": "泰安市郊区更名为岱岳区。",
+      "source": "https://zh.wikipedia.org/wiki/岱岳区"
+    }
+  ],
+  "layout": "岱岳区东南西三面包围泰山区，并与新泰市、宁阳县、肥城市、济南市长清区、历城区、章丘区、莱芜区毗邻，总面积 1,750 平方公里。区人民政府驻粥店街道岱岳南街 9 号。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "无梁殿",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "山西会馆",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西界清真寺",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "下旺清真寺",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰安抗日烈士公墓",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "泰西抗日武装起义旧址",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "夏张抗日武装起义纪念碑",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "文姜城遗址",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中淳于瓷窑址",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "山西街村建筑群",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "姚庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "石坞洞山山寨遗址",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "淳于意墓",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "角峪十字穿心阁",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "马庄村裴氏宗祠",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "粥店崇兴寺",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "阴佛寺造像",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "徂徕山抗日武装起义磨山峪旧址",
+      "level": "山东省文物保护单位",
+      "where": "岱岳区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370911-1.jpg",
+      "caption": "泰西抗日武装起义旧址",
+      "credit": "H2v5o68z",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%B0%E8%A5%BF%E6%8A%97%E6%97%A5%E6%AD%A6%E8%A3%85%E8%B5%B7%E4%B9%89%E7%BA%AA%E5%BF%B5%E7%A2%91_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/35/%E6%B3%B0%E8%A5%BF%E6%8A%97%E6%97%A5%E6%AD%A6%E8%A3%85%E8%B5%B7%E4%B9%89%E7%BA%AA%E5%BF%B5%E7%A2%91_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "岱岳区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/岱岳区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "泰安市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泰安市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

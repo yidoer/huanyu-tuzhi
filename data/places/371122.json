@@ -1,0 +1,229 @@
+{
+  "adcode": "371122",
+  "name": "莒县",
+  "alias": "",
+  "level": "county",
+  "parent": "371100",
+  "center": [
+    118.832859,
+    35.588115
+  ],
+  "status": "草稿",
+  "summary": "莒县是中华人民共和国山东省日照市所辖县，为春秋时代莒国都城所在地。县人民政府驻城阳街道振兴东路 489 号，总面积 1,952 平方公里。截至 2022 年末户籍人口 116.49 万人；2020 年第七次全国人口普查常住人口 973,252 人。县境内浮来山定林寺有树龄三千余年的古银杏，被誉为「天下银杏第一树」。",
+  "stats": {
+    "面积": "1,952 平方公里",
+    "户籍人口": "116.49 万人（2022 年末，较上年减少 0.3 万人）",
+    "常住人口": "973,252 人（2020 年第七次全国人口普查）",
+    "行政区划": "5 个街道办事处、14 个镇、1 个乡",
+    "政府驻地": "城阳街道振兴东路 489 号",
+    "所属": "山东省日照市",
+    "地区生产总值": "385 亿元（2020 年）",
+    "方言": "胶辽官话"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "莒县为春秋时代莒国都城所在地，战国时属齐国。公元前 284 年，燕昭王派乐毅攻齐，连下七十余城，仅剩莒、即墨顽强抵抗，之后齐将田单发动反攻而复国。南燕（398 年—410 年）时，徐州治所设在东莞，即今莒县东莞镇。金朝时分出日照县，即今日照市主城区。1668 年发生郯城大地震，震中附近地区的山东省沂州（今临沂）、莒州（今莒县）5 万余人死亡，其中莒州死亡 2 万余。中华人民共和国建国初期属滨海专区；1950 年撤销滨海专区后，莒县划入沂水专区；1952 年撤销沂水专区，划入临沂专区（1970 年改称临沂地区）；1992 年划入日照市。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "为莒国都城所在地。",
+      "source": "https://zh.wikipedia.org/wiki/莒县"
+    },
+    {
+      "period": "公元前 284 年",
+      "event": "燕昭王派乐毅攻齐，连下七十余城，仅剩莒、即墨顽强抵抗，后齐将田单发动反攻而复国。",
+      "source": "https://zh.wikipedia.org/wiki/莒县"
+    },
+    {
+      "period": "南燕（398 年—410 年）",
+      "event": "徐州治所设在东莞，即今莒县东莞镇。",
+      "source": "https://zh.wikipedia.org/wiki/莒县"
+    },
+    {
+      "period": "金朝",
+      "event": "从莒县分出日照县，即今日照市主城区。",
+      "source": "https://zh.wikipedia.org/wiki/莒县"
+    },
+    {
+      "period": "1668 年",
+      "event": "郯城大地震，震中附近沂州（今临沂）、莒州（今莒县）共 5 万余人死亡，其中莒州死亡 2 万余。",
+      "source": "https://zh.wikipedia.org/wiki/莒县"
+    },
+    {
+      "period": "1992 年",
+      "event": "莒县划入日照市。",
+      "source": "https://zh.wikipedia.org/wiki/莒县"
+    }
+  ],
+  "layout": "莒县位于山东省东南部、日照市西部，沭河纵贯县境。境内有浮来山，山上有刘勰出家的定林寺和编写校订《文心雕龙》的校经楼。胶新铁路过境并设莒县站。",
+  "customs": "毋忘在莒：中华民国政府迁台后，蒋中正长期坚守的重要政策。定林寺内一棵古银杏树，传说为东周春秋时期齐国和莒国国君会盟时栽下，已有三千多年历史，被誉为「天下银杏第一树」。",
+  "sights": [
+    {
+      "name": "刘勰故居",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "莒国故城",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "齐家庄墓群",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "陵阳河遗址",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "塘子遗址",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "天井汪墓群",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "城阳王墓",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "段家河薄板台遗址",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小朱家遗址",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "莒子墓",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前沟西墓群",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "鲁东南特委和北海银行革命旧址",
+      "level": "山东省文物保护单位",
+      "where": "莒县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "齐长城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "济南市、章丘市、肥城市、泰安市、淄博市、沂源县、临朐县、安丘市、诸城市、沂水县、莒县、五莲县、青岛市",
+      "desc": "春秋、战国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大朱家村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "莒县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杭头遗址",
+      "level": "全国重点文物保护单位",
+      "where": "莒县",
+      "desc": "新石器时代、春秋、战国、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "孟姜女传说",
+      "level": "国家级（第三批，2011）",
+      "note": "民间文学类，项目编号 Ⅰ-8，扩展项目，申报地区山东省莒县，保护单位莒县文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "秃尾巴老李的传说",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-46，新增项目，申报地区山东省莒县，保护单位莒县文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "剪纸（莒县过门笺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-16，扩展项目，申报地区山东省莒县，保护单位莒县文化馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "莒县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莒县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "日照市行政区划边界（DataV.GeoAtlas，见日照市）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/371100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "文化和旅游部·中国非物质文化遗产网",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

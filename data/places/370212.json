@@ -1,0 +1,177 @@
+{
+  "adcode": "370212",
+  "name": "崂山区",
+  "alias": "",
+  "level": "county",
+  "parent": "370200",
+  "center": [
+    120.467393,
+    36.102569
+  ],
+  "status": "草稿",
+  "summary": "崂山区是山东省青岛市下辖的市辖区，1988 年 11 月 17 日设立。境内崂山风景区为国家 5A 级风景区，被誉为「海上名山第一」，是中国道教发源地之一，唐宋以来道教兴盛，明代有「九宫八观七十二庵」之称。区境有石老人国家旅游度假区，海尔集团总部亦坐落于此。",
+  "stats": {
+    "面积": "395.76 平方千米，海域 3,700 平方千米",
+    "常住人口": "51.72 万人（2022 年，人口密度 1,306.85 人/平方千米）／502,370 人（2020 年第七次全国人口普查）",
+    "政府驻地": "金家岭街道仙霞岭路 18 号",
+    "所属": "山东省青岛市",
+    "行政区划": "金家岭、中韩、沙子口、王哥庄、北宅 5 个街道（2021 年：98 个社区、69 个村）",
+    "地区生产总值": "1,081.17 亿元（2022 年）",
+    "交通": "主要河流白沙河"
+  },
+  "climate": {
+    "气候类型": "温带季风气候",
+    "年平均气温": "14.8℃（本区自测的多年平均气温）",
+    "年降水量": "（无本区数值，青岛市域值 662.1 毫米）",
+    "无霜期": "年平均无霜期 203 天（青岛市域值）",
+    "四季特征": "空气湿润、雨量充沛、温度适中、四季分明，四季特征为「春迟、夏凉、秋爽、冬长」（青岛市域值）"
+  },
+  "admin": "崂山区下辖金家岭、中韩、沙子口、王哥庄、北宅 5 个街道；2021 年共有 98 个社区、69 个村。区人民政府驻金家岭街道仙霞岭路 18 号。",
+  "history": "隋代起崂山一带属即墨县；1898 年中德《胶澳租借条约》签订后大部划归胶州湾租借地；1961 年崂山置县；1988 年 11 月 17 日设区。中共在崂山的组织沿革为：1923 年 6 月青岛支部联合干事会在浮山后村建立中共浮山后支部；1946 年 3 月成立崂山工委；1948 年 1 月改为即东县崂山区委；1949 年 5 月重建；1951 年与李村区委合并；1961 年 10 月成立崂山县委；1988 年成立崂山区委。",
+  "timeline": [
+    {
+      "period": "1898 年",
+      "event": "中德《胶澳租借条约》签订后，崂山大部划归胶州湾租借地。",
+      "source": "https://zh.wikipedia.org/wiki/崂山区"
+    },
+    {
+      "period": "1923 年 6 月",
+      "event": "中共浮山后支部在浮山后村建立。",
+      "source": "https://zh.wikipedia.org/wiki/崂山区"
+    },
+    {
+      "period": "1961 年",
+      "event": "崂山置县。",
+      "source": "https://zh.wikipedia.org/wiki/崂山区"
+    },
+    {
+      "period": "1988 年 11 月 17 日",
+      "event": "崂山区设立。",
+      "source": "https://zh.wikipedia.org/wiki/崂山区"
+    }
+  ],
+  "layout": "崂山区位于青岛市东部，面积 395.76 平方千米，海域 3,700 平方千米，主要河流为白沙河。区内崂山风景区为国家 5A 级风景区，是中国道教发源地之一，唐宋以来道教兴盛，明代有「九宫八观七十二庵」之称；另有石老人国家旅游度假区。经济与科研机构方面，海尔集团总部坐落于海尔路北端，中国科学院青岛生物能源与过程研究所、国家海洋局第一海洋研究所均在该区，区政府大厦前轴线广场（地下部分）、海尔路两端及海尔路与辽阳西路交界处为青岛重要高档商圈之一。截至 2022 年底，区内共有 43 所中小学（40 所公办、3 所民办，在校生 3.7 万余人）、112 座幼儿园（在园幼儿 1.5 万余人），高中方面有 3 所公办高中、1 所公办中等职业学校及 3 所民办高中。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "石造像及碑刻",
+      "level": "山东省文物保护单位",
+      "where": "崂山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "康有为墓",
+      "level": "山东省文物保护单位",
+      "where": "崂山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "华严寺",
+      "level": "山东省文物保护单位",
+      "where": "崂山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "张村小学旧址",
+      "level": "山东省文物保护单位",
+      "where": "崂山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "崂山摩崖石刻群",
+      "level": "山东省文物保护单位",
+      "where": "崂山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "王献唐墓",
+      "level": "山东省文物保护单位",
+      "where": "崂山区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "青岛朝连岛灯塔",
+      "level": "全国重点文物保护单位",
+      "where": "青岛市崂山区",
+      "desc": "1903年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "崂山民间故事",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-55，新增项目，申报地区山东省青岛市崂山区，保护单位青岛市崂山区文化旅游产业协会。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "道教音乐（崂山道教音乐）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-139，新增项目，申报地区山东省青岛市崂山区，保护单位青岛崂山太清宫。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "螳螂拳",
+      "level": "国家级（第三批，2011）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-33，扩展项目，申报地区山东省青岛市崂山区，保护单位青岛市崂山区人民政府王哥庄街道办事处。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370212-1.jpg",
+      "caption": "青岛朝连岛灯塔",
+      "credit": "Hafenbau Amt Tsingtau",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E6%9C%9D%E8%BF%9E%E5%B2%9B%E7%81%AF%E5%A1%94%E8%AE%BE%E8%AE%A1%E5%9B%BE0.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%E9%9D%92%E5%B2%9B%E6%9C%9D%E8%BF%9E%E5%B2%9B%E7%81%AF%E5%A1%94%E8%AE%BE%E8%AE%A1%E5%9B%BE0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "崂山区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/崂山区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "青岛市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青岛市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

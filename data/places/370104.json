@@ -1,0 +1,193 @@
+{
+  "adcode": "370104",
+  "name": "槐荫区",
+  "alias": "大槐树庄",
+  "level": "county",
+  "parent": "370100",
+  "center": [
+    116.947921,
+    36.668205
+  ],
+  "status": "草稿",
+  "summary": "槐荫区是山东省济南市下辖的市辖区，位于济南市西部。明代以前为以盘龙庄为主的一片村落，明万历年间（1573）改称大槐树庄，清末 1904 年济南开辟商埠后逐步形成城市居民区，1955 年正式定名为槐荫区。境内田家庄遗址为济南地区发现最早的文化遗址。",
+  "stats": {
+    "面积": "151 平方千米（正文）／151.61 平方千米（济南市行政区划表）",
+    "常住人口": "675,048 人（2020 年第七次全国人口普查；与 2010 年六普 476,811 人相比十年共增加 198,237 人，增长 41.58%，年均 3.54%）",
+    "政府驻地": "兴福街道经十路 29851 号",
+    "所属": "山东省济南市",
+    "行政区划": "12 个街道、2 个镇（正文）／16 个街道（济南市行政区划表）",
+    "地区生产总值": "879.9 亿元（2024 年，占全市 6.50%）"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候（济南市域值）",
+    "年平均气温": "13.6℃（济南市域值）",
+    "年降水量": "614.0 毫米（济南市域值）",
+    "无霜期": "235 天（济南市域值）"
+  },
+  "admin": "槐荫区下辖 12 个街道、2 个镇（37/01/04）；济南市行政区划表列为 16 个街道。",
+  "history": "明代以前槐荫一带是以盘龙庄为主的一片村落，明万历年间（1573）改称大槐树庄；清末 1904 年济南开辟商埠后逐步形成城市居民区，1955 年正式定名为槐荫区。境内有田家庄遗址、祝阿古城遗址、彭家庄遗址、担山屯元代石刻等古遗址，其中田家庄遗址为济南地区发现最早的文化遗址。区境位于济南市西部，地貌分堆积平原和剥蚀丘陵两种类型，主要河流有黄河、小清河、五符河，属暖温带大陆性季风气候；1995 年实现工业生产总值 26.17 亿元。境内有槐荫公园、「四·五」烈士纪念碑、京台高速黄河大桥等。",
+  "timeline": [
+    {
+      "period": "1573 年",
+      "event": "明万历年间，盘龙庄一带改称大槐树庄。",
+      "source": "https://zh.wikipedia.org/wiki/槐荫区"
+    },
+    {
+      "period": "1904 年",
+      "event": "济南开辟商埠，槐荫一带逐步形成城市居民区。",
+      "source": "https://zh.wikipedia.org/wiki/槐荫区"
+    },
+    {
+      "period": "1955 年",
+      "event": "正式定名为槐荫区。",
+      "source": "https://zh.wikipedia.org/wiki/槐荫区"
+    }
+  ],
+  "layout": "槐荫区位于济南市西部，地貌分为堆积平原和剥蚀丘陵两种类型；主要河流有黄河、小清河、五符河。引黄河水的玉清湖水库位于槐荫区与长清区交界处。境内有田家庄遗址、祝阿古城遗址、彭家庄遗址、担山屯元代石刻等古遗址，以及槐荫公园、「四·五」烈士纪念碑、京台高速黄河大桥等。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "兴福寺",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "宏济堂西记",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "津浦铁路局济南机器厂旧址",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "经二路阜成信东记",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "经二路阜成信西记",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "经三路日本总领事馆旧址",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "经四路基督教堂",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "同仁会济南医院旧址",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "琵琶山万人坑遗址",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "侵华日军细菌部队原驻地",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "纬九路日本宪兵队旧址",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "明星电影院",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "纬六路原山东丰大银行",
+      "level": "山东省文物保护单位",
+      "where": "槐荫区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "五三惨案遗址",
+      "level": "全国重点文物保护单位",
+      "where": "济南市槐荫区",
+      "desc": "1928年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370104-1.jpg",
+      "caption": "经四路基督教堂",
+      "credit": "Suginami",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B5%8E%E5%8D%97%E7%BB%8F%E5%9B%9B%E8%B7%AF%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A0%82.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E6%B5%8E%E5%8D%97%E7%BB%8F%E5%9B%9B%E8%B7%AF%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A0%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "槐荫区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/槐荫区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "济南市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/济南市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

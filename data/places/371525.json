@@ -1,0 +1,188 @@
+{
+  "adcode": "371525",
+  "name": "冠县",
+  "alias": "",
+  "level": "county",
+  "parent": "371500",
+  "center": [
+    115.444808,
+    36.483753
+  ],
+  "status": "草稿",
+  "summary": "冠县位于中华人民共和国山东省西部，是聊城市所辖的一个县，地处冀、鲁、豫三省交界，面积 1,161 平方千米，其中耕地 113 万亩。县人民政府驻清泉街道红旗北路 109 号。",
+  "stats": {
+    "面积": "1,161 平方千米（其中耕地 113 万亩）",
+    "常住人口": "719,354 人（2020 年第七次全国人口普查，即 71.94 万人）",
+    "政府驻地": "清泉街道红旗北路 109 号",
+    "邮政编码": "252500",
+    "电话区号": "635",
+    "所属": "山东省聊城市",
+    "行政区划": "3 个街道办事处、12 个镇、3 个乡",
+    "车牌代码": "鲁P"
+  },
+  "climate": {
+    "气候类型": "温带季风气候（聊城市域值）",
+    "年平均气温": "13.1℃（聊城市域值）",
+    "年降水量": "578.4 毫米（聊城市域值）"
+  },
+  "admin": "冠县下辖 3 个街道办事处、12 个镇、3 个乡（37/15/25）。县人民政府驻清泉街道红旗北路 109 号。交通方面有邯济铁路冠县站。",
+  "history": "隋朝开皇六年（586）析馆陶县东部和清渊县南部置冠氏县，明朝改为冠县。清光绪十三年（1887）法国传教士在冠县梨园屯拆毁玉皇庙、改建天主堂，激起民愤；1889 年 10 月义和拳首领赵三多率拳民在冠县蒋家庄马场起事，攻打教堂，后被清军镇压。",
+  "timeline": [
+    {
+      "period": "586 年",
+      "event": "隋朝开皇六年析馆陶县东部和清渊县南部置冠氏县。",
+      "source": "https://zh.wikipedia.org/wiki/冠县"
+    },
+    {
+      "period": "明朝",
+      "event": "改冠氏县为冠县。",
+      "source": "https://zh.wikipedia.org/wiki/冠县"
+    },
+    {
+      "period": "1887 年",
+      "event": "清光绪十三年，法国传教士在冠县梨园屯拆毁玉皇庙、改建天主堂，激起民愤。",
+      "source": "https://zh.wikipedia.org/wiki/冠县"
+    },
+    {
+      "period": "1889 年 10 月",
+      "event": "义和拳首领赵三多率拳民在冠县蒋家庄马场起事，攻打教堂，后被清军镇压。",
+      "source": "https://zh.wikipedia.org/wiki/冠县"
+    }
+  ],
+  "layout": "冠县地处冀、鲁、豫三省交界，面积 1,161 平方千米，其中耕地 113 万亩。交通方面有邯济铁路冠县站。境内国家级非物质文化遗产有鼓舞（柳林花鼓）、查拳、面花（郎庄面塑）。",
+  "customs": "冠县查拳、柳林花鼓与郎庄面塑均为国家级非物质文化遗产（第二批，2008，申报地区山东省冠县，保护单位冠县文化图书馆）。",
+  "sights": [
+    {
+      "name": "武训墓及祠堂",
+      "level": "山东省文物保护单位",
+      "where": "冠县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "南街民居（张梦庚故居）",
+      "level": "山东省文物保护单位",
+      "where": "冠县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北馆陶故城",
+      "level": "山东省文物保护单位",
+      "where": "冠县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "辛庄遗址",
+      "level": "山东省文物保护单位",
+      "where": "冠县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "陈镛墓",
+      "level": "山东省文物保护单位",
+      "where": "冠县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "西街清真寺",
+      "level": "山东省文物保护单位",
+      "where": "冠县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "后田庄六十二烈士墓",
+      "level": "山东省文物保护单位",
+      "where": "冠县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "前李赵庄血水井",
+      "level": "山东省文物保护单位",
+      "where": "冠县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "萧城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "冠县",
+      "desc": "宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "赵三多",
+      "era": "清",
+      "note": "义和拳首领，1889 年 10 月率拳民在冠县蒋家庄马场起事，攻打教堂（见冠县维基条目《历史》一节）。",
+      "source": "https://zh.wikipedia.org/wiki/赵三多"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "鼓舞（柳林花鼓）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-42，新增项目，申报地区山东省冠县，保护单位冠县文化图书馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "查拳",
+      "level": "国家级（第二批，2008）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-32，新增项目，申报地区山东省冠县，保护单位冠县文化图书馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "面花（郎庄面塑）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-53，新增项目，申报地区山东省冠县，保护单位冠县文化图书馆。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "山东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "冠县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/冠县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "聊城市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/聊城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

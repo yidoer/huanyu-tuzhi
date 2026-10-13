@@ -1,0 +1,251 @@
+{
+  "adcode": "370215",
+  "name": "即墨区",
+  "alias": "",
+  "level": "county",
+  "parent": "370200",
+  "center": [
+    120.447352,
+    36.390847
+  ],
+  "status": "草稿",
+  "summary": "即墨区是山东省青岛市下辖的市辖区，2017 年 10 月 30 日正式挂牌。即墨南倚崂山，东临黄海，海岸线长 183 千米，地形以平原为主，东南部多低山丘陵。即墨之名最早见于《战国策》《国语》《史记》，秦代置县，汉初为胶东政治经济文化中心，隋朝建城于现址，已有 1,400 多年历史。境内有田单火牛阵、田横五百士（徐悲鸿油画《田横五百士》即取材于此）等史事。",
+  "stats": {
+    "面积": "1,920.90 平方千米，海岸线 183 千米",
+    "常住人口": "1,336,077 人（2020 年）",
+    "政府驻地": "通济街道振华街 140 号",
+    "所属": "山东省青岛市",
+    "行政区划": "1999 年 24 镇 3 乡 3 街道，后经多次调整",
+    "称号": "全国综合实力百强县；中国北方最大的小商品城",
+    "交通": "204、228、308 国道（省道）；即墨站、即墨北站、蓝村站、姜家坡站"
+  },
+  "climate": {
+    "气候类型": "暖温带季风气候",
+    "年平均气温": "12℃（年平均）",
+    "年降水量": "708 毫米"
+  },
+  "admin": "即墨区的行政区划沿革为：1949 年 15 区 3 镇；1951—1952 年 172 乡；1956 年即墨、即东合并为 18 区；1957 年 15 区 2 镇；1958 年 37 个公社后并为 30 个；1961 年城阳、棘洪滩、马戈庄、河套、阴岛五公社划归崂山，即墨余 24 公社；1963 年 26 个；1972 年 30 个；1984 年 10 镇 20 乡；1998 年 5 月白庙乡并入鳌山卫镇，撤销即墨镇、三里庄乡设环秀、潮海、通济三街道，9 月设即墨经济开发区；1999 年 24 镇 3 乡 3 街道；2001 年调整为 20 镇 2 街道，8 月设北安街道（原营上镇）；2002 年 5 月 17 日设龙山街道（原留村镇）；2012 年 8 月撤销王村镇并入田横镇。2017 年 7 月 18 日国函〔2017〕105 号、8 月 31 日鲁政字〔2017〕148 号批复撤市设区，10 月 27 日青岛市第十六届人大常委会第四次会议通过，10 月 30 日正式挂牌。区人民政府驻通济街道振华街 140 号。",
+  "history": "即墨之名最早见于《战国策》《国语》《史记》；秦代置县；汉初为胶东政治经济文化中心；隋朝建城于现址，已有 1,400 多年历史。战国时期有田单火牛阵破燕复齐之事；秦末田横与五百士的事迹亦发生于此（徐悲鸿有油画《田横五百士》）。2017 年 10 月 30 日即墨区正式挂牌。区内经济以农业（小麦、玉米）与纺织服装为主，服装品牌有「红领」「即发」「亨达」，即墨新服装批发市场面积 27 万平方米，并有中国北方最大的小商品城与西部国际商贸城（建成后预计为长江以北最大商贸集群）。物产方面，即墨老酒、齐鲁老酒、齐鲁春酒为与绍兴酒齐名的黄酒品种，干海产品、地瓜、花生也十分有名，即墨葡萄为山东省名产。特别节庆有祭海节、财神节（农历七月二十二）、龙王爷生日（农历六月十三）、半年（农历七月十五）。友好合作关系城区（市）有日本香川县观音寺市（2000 年 7 月）、澳大利亚新南威尔士州利物浦平原郡（2014 年 8 月）、韩国仁川广域市西区（2016 年 3 月）。",
+  "timeline": [
+    {
+      "period": "秦代",
+      "event": "即墨置县。",
+      "source": "https://zh.wikipedia.org/wiki/即墨区"
+    },
+    {
+      "period": "隋朝",
+      "event": "即墨建城于现址。",
+      "source": "https://zh.wikipedia.org/wiki/即墨区"
+    },
+    {
+      "period": "1992 年 8 月",
+      "event": "撤销王村镇并入田横镇（2012 年调整）。",
+      "source": "https://zh.wikipedia.org/wiki/即墨区"
+    },
+    {
+      "period": "2017 年 10 月 30 日",
+      "event": "即墨区正式挂牌成立。",
+      "source": "https://zh.wikipedia.org/wiki/即墨区"
+    }
+  ],
+  "layout": "即墨区南倚崂山、东临黄海，海岸线长 183 千米，地形主要是平原，东南部多低山丘陵。主要旅游点有田横岛旅游度假区、鳌山湾、马山公园、华山高尔夫俱乐部、温泉、灵山镇灵山旅游景区、港中旅（青岛）海泉湾度假区等。",
+  "customs": "区内特别节庆有祭海节、财神节（农历七月二十二）、龙王爷生日（农历六月十三）、半年（农历七月十五）。",
+  "sights": [
+    {
+      "name": "南阡遗址",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "徐家沟遗址",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "石源遗址",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "田横五百义士冢",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "小桥墓群",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "现子埠遗址",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "即墨县衙",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "雄崖所故城遗址",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "鹤山遇真宫",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "即墨天后宫",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "李秉和庄园",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "天井山龙王庙",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中间埠双塔",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "北阡遗址",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "即墨信义中学旧址",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "中共即墨县委成立旧址",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    },
+    {
+      "name": "即墨红万字会旧址",
+      "level": "山东省文物保护单位",
+      "where": "即墨区",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/山东省文物保护单位"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "秃尾巴老李的传说",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-46，新增项目，申报地区山东省即墨市，保护单位青岛圣龙山旅游开发有限公司。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "柳腔",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-117，新增项目，申报地区山东省即墨市，保护单位青岛市即墨区柳腔艺术中心（青岛市即墨区柳腔剧团）。",
+      "source": "https://www.ihchina.cn/project.html"
+    },
+    {
+      "name": "渔民开洋、谢洋节",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-72，新增项目，申报地区山东省即墨市，保护单位青岛市即墨区田横岛省级旅游度假区周戈庄村经济合作社。",
+      "source": "https://www.ihchina.cn/project.html"
+    }
+  ],
+  "foods": [
+    {
+      "name": "即墨老酒",
+      "note": "即墨所产黄酒，与绍兴酒齐名的黄酒品种。"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/370215-1.jpg",
+      "caption": "即墨县衙",
+      "credit": "Sprt98",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%B3%E5%A2%A8%E5%8F%A4%E5%9F%8E%E2%80%94%E2%80%94%E5%8D%B3%E5%A2%A8%E5%8E%BF%E8%A1%99.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/52/%E5%8D%B3%E5%A2%A8%E5%8F%A4%E5%9F%8E%E2%80%94%E2%80%94%E5%8D%B3%E5%A2%A8%E5%8E%BF%E8%A1%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/370215-2.jpg",
+      "caption": "天井山龙王庙",
+      "credit": "K.Y.K.Z.K.",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E4%BA%95%E5%B1%B1%E9%BE%99%E7%8E%8B%E5%BA%99.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%E5%A4%A9%E4%BA%95%E5%B1%B1%E9%BE%99%E7%8E%8B%E5%BA%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山东省文物保护单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山东省文物保护单位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "即墨区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/即墨区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "青岛市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青岛市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录（中国非物质文化遗产网）",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}
