@@ -14,7 +14,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   prints field-by-field coverage across the Henan city/county entries, so
   enrichment progress is measurable rather than anecdotal.
 
+- **National place-article corpus crawled (3,107/3,108).** Every
+  province/prefecture/county-level division of China (excluding Shanxi 14*,
+  being verified separately) now has its Chinese Wikipedia raw wikitext and
+  referenced-file list under `tools/_corpus/_corpus/wiki_cn/`, crawled by
+  `tools/_corpus/fetch_china_all.py` — a detached background process with
+  file-checkpoint resume (each output file is its own checkpoint), batched
+  API calls (20 titles/request, 1.5s between batches) and a 3-retry backoff,
+  surviving Claude session restarts. The 34 shortfalls were refetched with
+  `_cn_retry.py`: Hong Kong/Macau district titles disambiguate as
+  「中西區 (香港)」 not 「(香港特别行政区)」, several titles exist only in
+  traditional script (converttitles added), 米林县/错那县 were upgraded to
+  county-level cities in 2023, and the one true gap — DataV's
+  「海西蒙古族藏族自治州直辖」 placeholder row, which has no Wikipedia
+  article — is the only entry in `misses.log`. Both national GI registers
+  reused from the Shandong cache; DataV tree cached as
+  `_china_crawl/china_tree.json` (3,108 nodes).
+
+## [Unreleased]
+
 ### Changed
+
 
 - **Anhui (34) enriched from three further sources.** The corpus-only passes left
   `people` 35% and `foods` 60%; the same category/register method used for Hubei
