@@ -94,6 +94,48 @@
       "era": "三国·蜀",
       "note": "建安十五年（210 年）刘备改临江郡为宜都郡后，派张飞为宜都太守。",
       "source": "https://zh.wikipedia.org/wiki/宜都市"
+    },
+    {
+      "name": "张正谟",
+      "era": "清",
+      "note": "清代嘉庆年间湖北枝江农民起义军首领、川楚陕白莲教起义最早发起者。湖北宜都人，一说长阳人。 乾隆五十九年（1794年），拜房县白培相为师，参加白莲教，并积极传教。乾隆六十年（1795年）八月,由长阳至宜都，继续传教，并开始准备刀枪火药。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E6%AD%A3%E8%AC%A8%20%28%E7%99%BD%E8%93%AE%E6%95%99%29"
+    },
+    {
+      "name": "聂杰人",
+      "era": "清",
+      "note": "清代嘉庆年间湖北白莲教起义起义首领，湖北宜都人。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%81%B6%E5%82%91%E4%BA%BA"
+    },
+    {
+      "name": "刘汉",
+      "era": "明",
+      "note": "刘汉（？—？），号文石，湖广荆州府宜都县人。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E6%BC%A2%20%28%E6%98%8E%E6%9C%9D%29"
+    },
+    {
+      "name": "向文玺",
+      "era": "明",
+      "note": "字国信，湖广州府夷陵州宜都县人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%91%E6%96%87%E7%92%BD"
+    },
+    {
+      "name": "吴守",
+      "era": "明",
+      "note": "字化卿，号陆桥，湖广荆州府夷陵州宜都县人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%B3%E5%AE%88"
+    },
+    {
+      "name": "郑遇春",
+      "era": "明",
+      "note": "郑遇春（1528年—？），字子复，号少芹，湖广荆州府夷陵州宜都县人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%84%AD%E9%81%87%E6%98%A5%20%28%E5%98%89%E9%9D%96%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "余汝弼",
+      "era": "明",
+      "note": "字廷辅，湖广荆州府宜都县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E4%BD%99%E6%B1%9D%E5%BC%BC%20%28%E6%B0%B8%E6%A8%82%E8%88%89%E4%BA%BA%29"
     }
   ],
   "heritage": [
@@ -103,7 +145,12 @@
       "note": "民间文学，项目编号 Ⅰ―31，申报地区宜都市。"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "宜都蜜柑",
+      "note": "地理标志产品。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -141,6 +188,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国农产品地理标志登记列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国农产品地理标志登记列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-12"

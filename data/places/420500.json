@@ -246,6 +246,24 @@
       "era": "三国",
       "note": "东汉建安二十四年（220 年）失守荆州后退守当阳麦城，被孙权袭杀；当阳关陵为其身躯埋葬之处，今为全国重点文物保护单位。",
       "source": "https://zh.wikipedia.org/wiki/关陵"
+    },
+    {
+      "name": "雷思霈",
+      "era": "明",
+      "note": "字何思，号岁星主人，湖广荆州府夷陵州（今湖北宜昌）人。明朝文学家，公安派成员之一。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%9B%B7%E6%80%9D%E9%9C%88"
+    },
+    {
+      "name": "王篆",
+      "era": "明",
+      "note": "字汝文，改字绍芳，号少方，湖广荆州府夷陵州紫阳（今宜昌）人。民籍。明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%AF%86"
+    },
+    {
+      "name": "顾嘉蘅",
+      "era": "清",
+      "note": "顾嘉蘅，字湘坡。湖北宜昌府东湖县（今宜昌市）城内中书街人。清朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%A1%A7%E5%98%89%E8%98%85"
     }
   ],
   "heritage": [
@@ -364,6 +382,14 @@
     {
       "name": "宜昌柑橘",
       "note": "宜昌柑橘、茶叶、香菇、蚕茧等土特产品享誉海内外；三峡河谷及清江、香溪河谷地带是得天独厚的柑桔生产基地。"
+    },
+    {
+      "name": "榨广椒",
+      "note": "地方小吃。"
+    },
+    {
+      "name": "赤花籽",
+      "note": "地方小吃。"
     }
   ],
   "districts": [
@@ -570,6 +596,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:湖北小吃 / 鄂菜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北小吃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-12"

@@ -16,6 +16,49 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Hubei (42) enriched from three further sources.** Hubei's entries were built in
+  one pass and never enriched, leaving `people` 58% and `foods` 42%. The same
+  four-source method used for Shandong was applied, minus one: Hubei's corpus is
+  **far thinner** than Shandong's (median article 1132 chars vs 3084), so a county
+  article is usually just 行政区划 / 人口 / 交通 and often has no 名人 section at all.
+  - **`Category:<地名>人` (Wikipedia category API).** The category each entry's own
+    article points at, resolved to its members; a person is admitted only when their
+    *own* article's lead names that place and they are pre-1912, not a
+    寄居/祖籍-elsewhere case. This yields 熊廷弼 (江夏), 岑参 (荆州), 陈友谅 (洪湖),
+    戴凯之 (鄂州) and — because Hubei has 土司 — the 容美 chieftains of 鹤峰
+    (田舜年, 田玄 …) and the 忠建/散毛 chieftains of 宣恩/来凤. Register:
+    `_index/hubei_people_by_category.json`.
+  - **Admission was tightened past Shandong's.** A 科举 *寄籍* is a person whose
+    registration is local but whose native place is another county or province, and
+    the category API happily returns them: 「竹山縣籍，江西南昌府南昌縣塘東人」,
+    「四川夔州府萬縣人（建始縣籍）」. Ten such people were excluded (辜用琥, 陶仁明,
+    江公葉, 洪日旦, 劉大受, 王諍, 王凝, 鄭元, 萬一奇, 王應期). A first attempt at
+    the rule — "the place must appear immediately before 人" — was *too* strict and
+    dropped the 容美 土司, whose leads say 「湖廣容美（今湖北省鹤峰县容美镇）土司」,
+    i.e. the place is followed by 土司, not 人; the rule now keys on the
+    `<A>籍，<B>人` contrast instead.
+  - **《中国地理标志产品保护列表》(国家知识产权局) and 《中国农产品地理标志登记列表》
+    (农业部)** — the two national registers, each naming its place of origin; 30
+    Hubei products were anchored to their county (房县黑木耳, 房县香菇, 秭归脐橙,
+    罗田板栗, 恩施玉露, 利川黄连 …). The 农业部 register is nested (`*[[省]]` /
+    `**[[产品]]`), unlike the 知识产权局 one, so the section parser handles both.
+    绿松石 (turquoise) and 漆筷 (lacquer chopsticks) were excluded as non-food.
+  - **`Category:湖北小吃` / `鄂菜`** — dish articles whose lead states their origin
+    (早堂面 沙市, 顶顶糕 荆州, 萝卜饺子 宜昌, 土家酱香饼 恩施 …).
+  Coverage now `people` 70%, `foods` 50%. A dish is attributed only when the place is
+  its **origin**, not merely mentioned: 热干面's article says 「荊州沙市的熱乾麵芝麻醬
+  會和甜麵醬…」 — a *variant* — so 热干面 stays on 武汉 and is not hung on 荆州/沙市;
+  面窝's 「武汉人称它为面窝，而沙市则称"油香"」 is likewise a naming note, not an
+  origin; and 掉渣饼's 「祖籍…恩施的…姑娘于武汉发明」 is a 祖籍 + elsewhere-invention
+  case that goes to neither. `audit_hubei_fabrication.py` gained the corresponding
+  traceability paths, and — unlike Shandong's — treats "not in the local corpus but
+  carries its own http source" as *reference* rather than a hard failure, because
+  Hubei's thin corpus makes that the normal case; hard failures are only people with
+  neither corpus nor source. `audit_hubei_links.py` resolves all 264 distinct
+  `people` source titles through the Wikipedia API: 0 dead. 洪山区's GI 洪山菜薹 was
+  dropped as a duplicate of the existing 洪山菜苔 (same vegetable, 薹/苔).
+  `tools/check_hubei_render.cjs` asserts the user-visible result in a real browser,
+  including the negative cases (沙市 must not show 热干面, 竹山 must not show 辜用琥).
 - **Shandong (37) enriched from four further sources.** The corpus-only pass left
   `people` 30%, `foods` 35%, `alias` 36%, `customs` 50%, because a Shandong county
   article's 名人 section is usually a bare `{{Category see also}}` stub. Four

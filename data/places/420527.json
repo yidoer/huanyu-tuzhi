@@ -98,6 +98,14 @@
     {
       "name": "脐橙",
       "note": "秭归是中国著名的脐橙生产地之一。"
+    },
+    {
+      "name": "秭归脐橙",
+      "note": "地理标志产品（2006年认定）。"
+    },
+    {
+      "name": "秭归桃叶橙",
+      "note": "地理标志产品。"
     }
   ],
   "districts": [],
@@ -144,6 +152,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "中国地理标志产品保护列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国地理标志产品保护列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国农产品地理标志登记列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国农产品地理标志登记列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-12"

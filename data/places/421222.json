@@ -112,7 +112,32 @@
       "source": "https://zh.wikipedia.org/wiki/湖北省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "刘仕昌",
+      "era": "明",
+      "note": "字时亨，湖广武昌府通城县梓木里人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E4%BB%95%E6%98%8C"
+    },
+    {
+      "name": "吴应鹏",
+      "era": "明",
+      "note": "字图南，号胎簪，湖广武昌府通城县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%B3%E6%87%89%E9%B5%AC"
+    },
+    {
+      "name": "刘绍玄",
+      "era": "明",
+      "note": "清代避讳作刘绍元，字显之，湖广武昌府通城县修竹里人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E7%B4%B9%E7%8E%84"
+    },
+    {
+      "name": "罗公远",
+      "era": "唐",
+      "note": "唐玄宗道士。新唐书作罗思远，唐代传奇小说作罗公远。他的事迹被渲染为神话故事。 罗公远是鄂州唐年县（今湖北省咸宁市通城县）人，从小喜好道术。传奇小说记载，鄂州刺史春宴，罗公远斥退了化做人形的白龙，还让刺史见到白龙的原形。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%85%AC%E9%81%A0"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -151,6 +176,13 @@
       "url": "https://zh.wikipedia.org/wiki/湖北省文物保护单位",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
       "tier": "S2"
     }
   ],

@@ -97,7 +97,12 @@
       "note": "曲艺，项目编号 Ⅴ-61，申报地区武汉市、团风县。"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "团风荸荠",
+      "note": "地理标志产品（2009年认定）。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -113,6 +118,13 @@
       "url": "https://zh.wikipedia.org/wiki/团风县",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "中国地理标志产品保护列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国地理标志产品保护列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
       "tier": "S2"
     }
   ],

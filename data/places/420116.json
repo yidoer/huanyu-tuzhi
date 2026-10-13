@@ -81,7 +81,38 @@
       "source": "https://zh.wikipedia.org/wiki/武汉市"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "管如德",
+      "era": "元",
+      "note": "元朝黄州黄陂县（今湖北黄陂县）人。 在南宋担任江州都统制，至元十二年（1275年）以江州城降元。被元朝任命为湖北招讨使，总管本部军马。后跟随丞相阿术南攻南宋，为前锋，屡立战功。在扬州扬子桥，擒获宋将张都统。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%AE%A1%E5%A6%82%E5%BE%B7"
+    },
+    {
+      "name": "姚缔虞",
+      "era": "清",
+      "note": "字历升，号岱麓，湖广黄陂县（今湖北省武汉市黄陂区）人，清朝政治人物。官至四川巡抚。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%A7%9A%E7%B7%A0%E8%99%9E"
+    },
+    {
+      "name": "黄彦士",
+      "era": "明",
+      "note": "字抑美，号武皋，湖广黄州府黄陂县人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BB%83%E5%BD%A5%E5%A3%AB"
+    },
+    {
+      "name": "吴之皡",
+      "era": "明",
+      "note": "字尔德，别号北阳，湖广黄州府黄陂县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%B3%E4%B9%8B%E7%9A%A1"
+    },
+    {
+      "name": "胡宾臣",
+      "era": "明",
+      "note": "字仲容，号慕葵，湖广黄州府黄陂县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%83%A1%E8%B3%93%E8%87%A3"
+    }
+  ],
   "heritage": [
     {
       "name": "木兰传说",
@@ -142,6 +173,13 @@
       "url": "https://zh.wikipedia.org/wiki/木兰山",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
       "tier": "S2"
     }
   ],

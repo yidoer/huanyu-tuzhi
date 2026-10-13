@@ -132,7 +132,12 @@
       "note": "传统音乐，项目编号 Ⅱ-81，申报地区荆州市荆州区。"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "顶顶糕",
+      "note": "地方小吃。"
+    }
+  ],
   "districts": [],
   "images": [
     {
@@ -207,6 +212,13 @@
       "url": "https://commons.wikimedia.org/wiki/File:Jingzhou-Zhang_Juzheng_guju.jpg",
       "publisher": "维基共享资源",
       "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:湖北小吃 / 鄂菜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北小吃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
       "tier": "S2"
     }
   ],

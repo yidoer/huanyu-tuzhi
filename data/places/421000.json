@@ -252,6 +252,36 @@
       "era": "明",
       "note": "公安县人，「三袁」之一。",
       "source": "https://zh.wikipedia.org/wiki/公安县"
+    },
+    {
+      "name": "岑参",
+      "era": "唐",
+      "note": "岑（cén）参（shēn）（715年—770年），荆州江陵人，先世居南阳棘阳（今河南新野县），唐朝诗人、官员，宰相岑文本曾孙，边塞诗代表人物，与高适并称“高岑”，又与高适、王之涣、王昌龄合称“边塞四诗人”。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%B2%91%E5%8F%82"
+    },
+    {
+      "name": "刘孝孙",
+      "era": "唐",
+      "note": "荆州（治今湖北省荆州市）人，隋朝到唐朝初年学者。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%88%98%E5%AD%9D%E5%AD%99%20%28%E9%9A%8B%E6%9C%AB%E5%94%90%E5%88%9D%29"
+    },
+    {
+      "name": "凤全",
+      "era": "清",
+      "note": "字弗堂，噶勒达苏氏，荆州驻防满洲镶黄旗人。清朝驻西藏帮办大臣，1905年在巴塘事变中被杀。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%B3%B3%E5%85%A8"
+    },
+    {
+      "name": "陈万策",
+      "era": "明",
+      "note": "明朝末年湖广荆州府江陵县人。 天启年间，他与同乡人李开先，先后考中举人，两人在当时都十分有名气。崇祯十六年正月，李自成率领大军占据襄阳府，设立了政权，任命了各级官员。李自成麾下的吏政府侍郎喻上猷，原本是明朝的御史，后来投降了李自成。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E4%B8%87%E7%AD%96%20%28%E6%B1%9F%E9%99%B5%29"
+    },
+    {
+      "name": "崔鲁",
+      "era": "唐",
+      "note": "一作崔橹。荆南（今湖北荆州）人。 广明年间进士。仕至棣州（今山东惠民）司马。嗜酒如命，但无酒品，醉酒乱骂人。一日又醉骂郎中陆肱，酒醒后愧甚，作诗谢罪曰：“醉时颠蹶醒时羞，曲蘖催人不自由。叵耐一双穷相眼，不堪花卉在前头”。陆肱就原谅他。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%B4%94%E9%B2%81"
     }
   ],
   "heritage": [
@@ -288,6 +318,10 @@
     {
       "name": "公安牛肉",
       "note": "公安县特产，中国地理标志产品。"
+    },
+    {
+      "name": "顶顶糕",
+      "note": "地方小吃。"
     }
   ],
   "districts": [
@@ -396,6 +430,20 @@
       "url": "https://commons.wikimedia.org/wiki/File:Jingzhou_dongmen.jpg",
       "publisher": "维基共享资源",
       "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:湖北小吃 / 鄂菜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北小吃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
       "tier": "S2"
     }
   ],

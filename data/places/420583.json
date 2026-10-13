@@ -66,7 +66,26 @@
       "source": "http://wlt.hubei.gov.cn/bsfw/bmcxfw/wwbhdwml/202309/t20230928_4871978.shtml"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "霍弋",
+      "era": "晋",
+      "note": "字绍先，荆州南郡枝江人，三国时期蜀汉、曹魏及西晋将领。父亲为霍峻，同样是蜀汉将领。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E5%BC%8B"
+    },
+    {
+      "name": "杨毓贞",
+      "era": "清",
+      "note": "字完璞，号升谅，湖广荆州府枝江县百里洲人。清朝官员。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%AF%93%E8%B2%9E"
+    },
+    {
+      "name": "裴相",
+      "era": "明",
+      "note": "湖广荆州府枝江县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%A3%B4%E7%9B%B8"
+    }
+  ],
   "heritage": [
     {
       "name": "枝江民间吹打乐",
@@ -74,7 +93,12 @@
       "note": "传统音乐，项目编号 Ⅱ―48，申报地区枝江市。"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "枝江酒",
+      "note": "地理标志产品（2006年认定）。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -112,6 +136,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国地理标志产品保护列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国地理标志产品保护列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-12"

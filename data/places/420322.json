@@ -94,7 +94,20 @@
       "source": "https://zh.wikipedia.org/wiki/郧西县各级文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "朱裒",
+      "era": "明",
+      "note": "字崇晋，明朝郧阳府郧西县人。 朱裒在嘉靖年间考中举人，曾代理巩县教谕一职。后来升任武功县知县，在任期间，他抑制豪门大族的势力，革除多年积累的弊政，关中地区的百姓都称他为“铁汉”。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E8%A3%92"
+    },
+    {
+      "name": "范起凤",
+      "era": "清",
+      "note": "湖广郧西人，清朝政治人物。岁贡出身。 康熙二十九年，担任广东广州府永安县知县（现紫金县知县）。后由郑之琮接任。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%8C%83%E8%B5%B7%E9%B3%B3"
+    }
+  ],
   "heritage": [
     {
       "name": "七夕节（郧西七夕）",
@@ -156,6 +169,13 @@
       "publisher": "湖北省文化和旅游厅",
       "accessed": "2026-10-12",
       "tier": "S1"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-12"

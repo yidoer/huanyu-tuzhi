@@ -115,7 +115,50 @@
       "source": "https://zh.wikipedia.org/wiki/大老岭"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "文安之",
+      "era": "明",
+      "note": "字汝止，号铁庵，湖广荆州府夷陵州人，明末大臣。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%AE%89%E4%B9%8B"
+    },
+    {
+      "name": "刘一儒",
+      "era": "明",
+      "note": "字孟真、学孔，号小鲁，湖广承宣布政使司荆州府夷陵州（今湖北省宜昌市）人，明朝政治人物。嘉靖间进士，官至南京工部尚书。谥庄介。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E4%B8%80%E5%84%92"
+    },
+    {
+      "name": "黄灿",
+      "era": "明",
+      "note": "字中涵，湖广荆州府夷陵州人，明朝、南明政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BB%83%E7%87%A6"
+    },
+    {
+      "name": "王维章",
+      "era": "明",
+      "note": "字于大，号筐石，湖广荆州府夷陵州人。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%B6%AD%E7%AB%A0"
+    },
+    {
+      "name": "雷以仁",
+      "era": "明",
+      "note": "字育卿，号育吾，湖广荆州府夷陵州人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%9B%B7%E4%BB%A5%E4%BB%81"
+    },
+    {
+      "name": "何璋",
+      "era": "明",
+      "note": "字国珍，湖广荆州府夷陵州人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E4%BD%95%E7%92%8B"
+    },
+    {
+      "name": "易文简",
+      "era": "明",
+      "note": "湖广夷陵县（今湖北省宜昌市夷陵区）人。明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%98%93%E6%96%87%E7%B0%A1"
+    }
+  ],
   "heritage": [
     {
       "name": "下堡坪民间故事",
@@ -206,6 +249,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-12"

@@ -82,7 +82,56 @@
       "source": "https://zh.wikipedia.org/wiki/石首市"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "张璧",
+      "era": "明",
+      "note": "张璧（1474年—1545年），字崇象，号阳峰，湖广荆州府石首县（今湖北石首市高陵镇）人。明朝政治人物，正德辛未进士，嘉靖间官至礼部尚书兼东阁大学士。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E7%92%A7%20%28%E6%98%8E%E6%9C%9D%29"
+    },
+    {
+      "name": "袁宗皋",
+      "era": "明",
+      "note": "字仲德。湖广石首人。明代政治人物，官至礼部尚书兼文渊阁大学士。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%A2%81%E5%AE%97%E7%9A%8B"
+    },
+    {
+      "name": "王俊民",
+      "era": "明",
+      "note": "字用章，号南湖，湖广石首县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E4%BF%8A%E6%B0%91%20%28%E7%9F%B3%E9%A6%96%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "袁汝是",
+      "era": "明",
+      "note": "字公儒，号泽门，湖广荆州府石首县（今湖北石首市）人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%A2%81%E6%B1%9D%E6%98%AF"
+    },
+    {
+      "name": "袁汝萃",
+      "era": "明",
+      "note": "字天遇，号绿岩、又号禄厓，湖广荆州府石首县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%A2%81%E6%B1%9D%E8%90%83"
+    },
+    {
+      "name": "刘思贤",
+      "era": "明",
+      "note": "字用宾，号七峰，湖广荆州府石首县人，军籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E6%80%9D%E8%B3%A2"
+    },
+    {
+      "name": "刘惟忠",
+      "era": "明",
+      "note": "字赤生，号泰阶，湖广荆州府石首县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E6%83%9F%E5%BF%A0"
+    },
+    {
+      "name": "王莅",
+      "era": "明",
+      "note": "又作王莅，字季临，号敬轩、又号均墅，湖广荆州府石首县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E8%8E%85"
+    }
+  ],
   "heritage": [
     {
       "name": "跳三鼓",
@@ -127,6 +176,13 @@
       "publisher": "湖北省文化和旅游厅",
       "accessed": "2026-10-12",
       "tier": "S1"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-12"

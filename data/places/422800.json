@@ -150,7 +150,32 @@
       "source": "https://zh.wikipedia.org/wiki/恩施土家族苗族自治州"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "樊增祥",
+      "era": "清",
+      "note": "字嘉父，号云门，一号樊山，别署天琴老人，湖北省恩施六角亭西正街梓潼巷人，清代官员，文学家。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A8%8A%E5%A2%9E%E7%A5%A5"
+    },
+    {
+      "name": "向景仁",
+      "era": "元",
+      "note": "向景仁，名大望，字景仁，元朝末年四川等处行中书省夔州路施州（今湖北省恩施市）人。 他的父亲向绍荣曾召集乡民守卫本州。大将刘应宝上奏朝廷，让向绍荣代理元帅府事务。明玉珍占据重庆后，多次派人招降向绍荣，许诺授予他地方官爵，向绍荣没有答应。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%91%E6%99%AF%E4%BB%81"
+    },
+    {
+      "name": "尹寿衡",
+      "era": "清",
+      "note": "名克墨，字梦伯，号翰楼，男，湖北省施南府恩施县龙凤镇杉木坝人，清末政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%B0%B9%E5%A3%BD%E8%A1%A1"
+    },
+    {
+      "name": "樊燮",
+      "era": "清",
+      "note": "清代湖北恩施人，曾官湖南永州（今零陵县）镇总兵。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A8%8A%E7%87%AE"
+    }
+  ],
   "heritage": [
     {
       "name": "恩施扬琴",
@@ -315,6 +340,13 @@
       "url": "https://zh.wikipedia.org/wiki/湖北省文物保护单位",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:湖北各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
       "tier": "S2"
     }
   ],

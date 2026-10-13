@@ -272,6 +272,18 @@
     {
       "name": "鸭脖子",
       "note": "武汉夜宵代表，以卤制鸭颈为特色，吉庆街一带著名。"
+    },
+    {
+      "name": "武汉炒面",
+      "note": "地方小吃。"
+    },
+    {
+      "name": "糊汤粉",
+      "note": "地方小吃。"
+    },
+    {
+      "name": "鸡冠饺",
+      "note": "地方小吃。"
     }
   ],
   "districts": [
@@ -356,6 +368,13 @@
       "url": "https://zh.wikipedia.org/wiki/湖北省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-12",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:湖北小吃 / 鄂菜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:湖北小吃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
       "tier": "S2"
     }
   ],
