@@ -189,7 +189,56 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "程长庚",
+      "era": "清",
+      "note": "名椿，谱名闻檄，一名闻翰，字玉珊（一作玉山），自号四箴堂，长庚系乳名。安徽潜山（今潜山市）人，清朝京剧演员、戏剧活动家、教育家，工老生，与余三胜、张二奎齐名，并称“老生三杰”（或“前三鼎甲”）。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%A8%8B%E9%95%BF%E5%BA%9A"
+    },
+    {
+      "name": "吴棫",
+      "era": "宋",
+      "note": "字才老，两宋官员，音韵学家，舒州（今安徽省潜山市）人。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%B3%E6%A3%AB"
+    },
+    {
+      "name": "王扬基",
+      "era": "明",
+      "note": "字尔抑，南直隶安庆府潜山县军籍。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%8F%9A%E5%9F%BA"
+    },
+    {
+      "name": "朱翌",
+      "era": "宋",
+      "note": "字新仲，自号灊山道人、省事老人，舒州怀宁（今安徽潜山）人。 绍圣四年（1097年）生。徽宗政和八年（1118年），以太学生登进士第，赐同上舍出身。历官溧水县主簿、试起居舍人。绍兴八年（1138年），为秘书省正字。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E7%BF%8C"
+    },
+    {
+      "name": "黄文星",
+      "era": "明",
+      "note": "字鲜生，南直隶安庆府潜山县人。明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BB%83%E6%96%87%E6%98%9F%20%28%E6%98%8E%E6%9C%9D%29"
+    },
+    {
+      "name": "汪桂芬",
+      "era": "清",
+      "note": "名谦，字艳秋，号美仙，又号叔坪、晏亭，小名惠成。晚年信佛，自号德心大师，绰号汪大头、八不见。安徽潜山人。生于北京，清末京剧老生演员。 父汪年保（汪年宝）系春台班著名武生。汪桂芬因额广，人称“汪大头”。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E6%A1%82%E8%8A%AC"
+    },
+    {
+      "name": "张镇周",
+      "era": "唐",
+      "note": "一作张镇州，隋唐舒州同安（治今安徽省潜山县）人。 张镇周在隋朝任朝请大夫。隋炀帝大业五年（609年），隋炀帝派遣朱宽招抚流求被拒绝，张镇周受命与陈棱率东阳郡（治今浙江省金华市）万余军兵，从义安（今广东省潮州市）渡海作战，俘虏流求万余人回军。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E9%95%87%E5%91%A8"
+    },
+    {
+      "name": "程经邦",
+      "era": "清",
+      "note": "字济之，男，安徽潜山人。清朝翻译家。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%A8%8B%E7%BB%8F%E9%82%A6"
+    }
+  ],
   "heritage": [
     {
       "name": "孔雀东南飞传说",
@@ -271,6 +320,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

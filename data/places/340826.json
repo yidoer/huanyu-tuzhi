@@ -135,7 +135,56 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "朱书",
+      "era": "清",
+      "note": "又名世文、兴元，字字绿，一作字紫麓，号杜溪。安徽宿松人。清朝翰林、学者。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E6%9B%B8"
+    },
+    {
+      "name": "闾丘方远",
+      "era": "唐",
+      "note": "闾（lǘ）丘方远，唐末五代道士。复姓闾丘，字大方，号“玄同先生”。舒州宿松（今属安徽）人。是道教南岳天台宗的重要人物。三十四岁受法箓于天台山玉霄宫。闾丘方远辑录《太平经钞》，将一百七十卷之《太平经》精选节录为简明读本。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%97%BE%E4%B8%98%E6%96%B9%E8%BF%9C"
+    },
+    {
+      "name": "罗遵殿",
+      "era": "清",
+      "note": "字澹村，号问云，安徽宿松人。清朝政治人物，道光乙未进士，官至浙江巡抚。太平军破杭州时仰药自尽。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%81%B5%E6%AE%BF"
+    },
+    {
+      "name": "段光清",
+      "era": "清",
+      "note": "字明俊，号镜湖，安徽省宿松县仙田庄段家老屋人。清朝官员。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%AE%B5%E5%85%89%E6%B8%85"
+    },
+    {
+      "name": "张凤翥",
+      "era": "明",
+      "note": "张凤翥（zhù）（1598年—1643年），字威丹，号澹存、仪明，南直隶安庆府宿松县人，明朝、南明政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E9%B3%B3%E7%BF%A5%20%28%E5%B4%87%E7%A6%8E%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "田有年",
+      "era": "明",
+      "note": "字孙若，号孺俊，晚号迂叟，南直隶安庆府宿松县人，明朝、南明政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%94%B0%E6%9C%89%E5%B9%B4"
+    },
+    {
+      "name": "杨春芳",
+      "era": "明",
+      "note": "杨春芳（15世纪—16世纪），南直隶安庆府宿松县人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%98%A5%E8%8A%B3%20%28%E5%98%89%E9%9D%96%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "邓恂",
+      "era": "明",
+      "note": "字性善，南直隶安庆府宿松县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%84%A7%E6%81%82"
+    }
+  ],
   "heritage": [
     {
       "name": "文南词",
@@ -183,6 +232,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

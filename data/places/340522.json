@@ -214,7 +214,32 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "杨文",
+      "era": "明",
+      "note": "南直隶和州含山县（今安徽省马鞍山市含山县）人，明朝开国将领，官至左军都督府左都督，曾任广西、北平、辽东等地总兵官。洪武年间，两次率大军南下平乱有功。“靖难之役”时讨伐燕王，兵败被俘，燕王怜其开国老臣不杀，永乐四年（1406年）去世。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E6%96%87%20%28%E6%B4%AA%E6%AD%A6%E6%80%BB%E5%85%B5%29"
+    },
+    {
+      "name": "杨兴",
+      "era": "明",
+      "note": "祖居今安徽省含山县关镇乡杨府城，元末民变将领。 杨兴少年勇敢，有大志。初随赵普胜起兵反元，以智勇闻名，龙凤元年（元顺帝至正十五年，1355年）随廖永安、俞通海水军自巢县归附朱元璋。朱元璋授他为管军千户。六月，杨兴从朱元璋渡江克采石，取太平。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E5%85%B4%20%28%E6%98%8E%E6%9C%9D%29"
+    },
+    {
+      "name": "曹元",
+      "era": "明",
+      "note": "字以贞，大宁前卫官籍直隶含山县人，明朝政治人物。成化乙未进士，正德间官至大学士。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9B%B9%E5%85%83"
+    },
+    {
+      "name": "徐允平",
+      "era": "清",
+      "note": "江南含山人，清朝政治人物。进士出身。 雍正六年，担任广东广州府永安县知县（现紫金县知县）。后由蒋宗泌接任。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BE%90%E5%85%81%E5%B9%B3"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
@@ -281,6 +306,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-12"

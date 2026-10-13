@@ -122,7 +122,56 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "梅𬸦",
+      "era": "明",
+      "note": "字致斋，旌德七都（今属安徽旌桥乡梅家村）人。明代学者。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A2%85%E9%B7%9F"
+    },
+    {
+      "name": "吕贤基",
+      "era": "清",
+      "note": "吕贤基（1803年—1853年），字羲音，号鹤田，安徽旌德人。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%95%E8%B4%A4%E5%9F%BA"
+    },
+    {
+      "name": "吕凤岐",
+      "era": "清",
+      "note": "派名烈芝，字瑞田，号睡甜，别号石柱山农，安徽旌德人，清朝官员。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%91%82%E9%B3%B3%E5%B2%90"
+    },
+    {
+      "name": "江文敏",
+      "era": "明",
+      "note": "字克学，号狮山，直隶宁国府旌德县江村人，明朝政治人物，弘治乙丑进士，正德间官至兵备副使。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%96%87%E6%95%8F"
+    },
+    {
+      "name": "周希旦",
+      "era": "明",
+      "note": "字汝鲁，号毅轩，直隶宁国府旌德县人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%91%A8%E5%B8%8C%E6%97%A6"
+    },
+    {
+      "name": "汪坚",
+      "era": "明",
+      "note": "汪坚（1486年—？），字子固，直隶宁国府旌德县人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E5%A0%85%20%28%E6%AD%A3%E5%BE%B7%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "姚裕",
+      "era": "明",
+      "note": "字克宽，南直隶宁国府旌德县进坊人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%A7%9A%E8%A3%95%20%28%E6%98%8E%E6%9C%9D%29"
+    },
+    {
+      "name": "江廷寄",
+      "era": "明",
+      "note": "字时任，直隶宁国府旌德县江村人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%BB%B7%E5%AF%84"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -179,6 +228,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

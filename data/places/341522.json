@@ -160,7 +160,32 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "李杰",
+      "era": "明",
+      "note": "字茂实，元朝至顺二年出生于河南江北行省寿春府霍丘县（今安徽省六安市霍邱县），明朝开国将领之一。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%9D%B0%20%28%E6%98%8E%E6%9C%9D%E5%B0%86%E9%A2%86%29"
+    },
+    {
+      "name": "曾翀",
+      "era": "明",
+      "note": "字习之，号古邨，南京凤阳府霍丘县（今安徽省霍邱县）人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9B%BE%E7%BF%80"
+    },
+    {
+      "name": "朱点衣",
+      "era": "清",
+      "note": "字葆斋，号性园，清代安徽霍邱（今安徽省霍邱县）人，清末翰林。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E9%BB%9E%E8%A1%A3"
+    },
+    {
+      "name": "张旺舅",
+      "era": "元",
+      "note": "张旺舅，元朝安丰霍丘（今安徽省霍邱县）人。 张旺舅幼年丧父，母陈氏在贫苦中守节。张旺舅九岁，卖锡糖来养母亲。长大后，母亲得病，卧床数月，张旺舅无钱请医，只有日夜痛哭，祈祷上天求代，不久母亲病愈。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E6%97%BA%E8%88%85"
+    }
+  ],
   "heritage": [
     {
       "name": "柳编（霍邱柳编）",
@@ -222,6 +247,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-12",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

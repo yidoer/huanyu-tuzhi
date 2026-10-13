@@ -110,7 +110,14 @@
       "source": "https://zh.wikipedia.org/wiki/淮北市"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "伍徐",
+      "era": "秦",
+      "note": "又作伍逢，秦朝末年农民军将领，铚县（今安徽省淮北市濉溪县）人，陈胜、吴广属下。 秦末，吴广率领伍徐、邓说等，攻击三川郡，包围荥阳，邓说驻兵郏县，伍徐驻兵许县（今河南许昌）。后秦将章邯来救援，派部将攻击邓说，邓说部队溃逃到陈县。",
+      "source": "https://zh.wikipedia.org/wiki/%E4%BC%8D%E5%BE%90"
+    }
+  ],
   "heritage": [
     {
       "name": "花鼓戏",
@@ -175,6 +182,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

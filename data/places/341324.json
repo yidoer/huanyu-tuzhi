@@ -84,7 +84,20 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "李纪",
+      "era": "明",
+      "note": "李纪（1522年—？），字邦陈，号月渠，直隶凤阳府泗州人，民籍，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%B4%80%20%28%E5%98%89%E9%9D%96%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "冉兴让",
+      "era": "明",
+      "note": "字心淳，明朝南直隶虹县（今安徽省泗县）人。 明神宗的女婿。 万历三十七年（1609年），寿宁公主下嫁冉兴让，嫁妆丰厚，远胜其他公主。 万历四十一年（1613年），驸马冉兴让得罪公主，被宦官凌殴。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%86%89%E8%88%88%E8%AE%93"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -124,6 +137,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

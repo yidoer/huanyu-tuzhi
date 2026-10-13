@@ -217,7 +217,56 @@
       "desc": "古建筑，省保编号 4-74。"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "马公",
+      "era": "明",
+      "note": "元朝宿州符离县人，明朝外戚，是孝慈高皇后之父。 死后明太祖追封其为徐王。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%AC%20%28%E5%AD%9D%E6%85%88%E9%AB%98%E7%9A%87%E5%90%8E%E7%88%B6%29"
+    },
+    {
+      "name": "嵇绍",
+      "era": "晋",
+      "note": "字延祖，谯国铚县人（今安徽宿州），晋朝大臣，官至侍中，其父为竹林七贤之一的嵇康。因在八王之乱中舍身保卫晋惠帝而身亡，因而被晋朝作为忠臣颂扬，位列《晋书·忠义传》之首。然而因其经历的特殊性，对于他的评价却存在着褒贬不一的争议。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%B5%87%E7%B4%B9"
+    },
+    {
+      "name": "葛婴",
+      "era": "秦",
+      "note": "符离（今安徽省宿州市东北）人，秦末农民战争领袖陈胜的部将。 秦二世元年（前209年），葛婴参加陈胜、吴广的大泽之变，被任为将军。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%91%9B%E5%A9%B4"
+    },
+    {
+      "name": "周钺",
+      "era": "明",
+      "note": "周钺（1460年—16世纪），字仲威、又字仲瑛，南直隶凤阳府宿州闵孝乡人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%91%A8%E9%89%9E%20%28%E5%BC%98%E6%B2%BB%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "蒋应芝",
+      "era": "明",
+      "note": "号毓斋，南直隶凤阳府宿州人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%94%A3%E6%87%89%E8%8A%9D"
+    },
+    {
+      "name": "周藩",
+      "era": "明",
+      "note": "南直隶凤阳府宿州人，明朝军事人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%91%A8%E8%97%A9"
+    },
+    {
+      "name": "沈一元",
+      "era": "明",
+      "note": "字子仁，南直隶凤阳府宿州人，明朝军事人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E4%B8%80%E5%85%83"
+    },
+    {
+      "name": "武陔",
+      "era": "晋",
+      "note": "字元夏，西晋沛国竹邑（今安徽宿州市北）人。魏卫尉武周长子，次妹武氏为刘邠之妻。三弟武韶字叔夏、四弟武茂字季夏。 武陔年轻时好品评人物。魏明帝时任下邳郡太守。司马师为大将军时，官至司隶校尉，太仆卿。初封亭侯，五等侯制度建立后，改封薛县侯。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E9%99%94"
+    }
+  ],
   "heritage": [
     {
       "name": "唢呐艺术（砀山唢呐）",
@@ -261,6 +310,10 @@
     {
       "name": "夹沟香稻米",
       "note": "产于夹沟镇呵泉灌区，清代嘉庆年间被列为宫廷御用贡米，有「一家煮饭十家香，十家煮饭香满庄」之誉。"
+    },
+    {
+      "name": "萧县面皮",
+      "note": "地方小吃。"
     }
   ],
   "districts": [
@@ -321,6 +374,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:安徽小吃 / 徽菜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽小吃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

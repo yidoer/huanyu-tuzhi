@@ -214,7 +214,50 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "杨仁山",
+      "era": "清",
+      "note": "名文会，字仁山，安徽石埭（今安徽池州石台）人。清朝末年佛教居士，中国近代佛教复兴运动的奠基人，被尊称为“近代中国佛教复兴之父”。杨仁山孙女为杨步伟，中国语言学家赵元任妻。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E4%BB%81%E5%B1%B1"
+    },
+    {
+      "name": "毕锵",
+      "era": "明",
+      "note": "字廷鸣，号松坡，南京池州府石埭县（今安徽省石台县广阳镇）人，明朝政治人物。嘉靖甲辰进士，万历年间累官户部尚书，谥恭介。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%95%A2%E9%8F%98"
+    },
+    {
+      "name": "吴应箕",
+      "era": "明",
+      "note": "字次尾，号楼山，南直隶池州府贵池县大演（今安徽省池州市石台县大演乡）高田人，复社领袖，诗人、学者。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%B4%E5%BA%94%E7%AE%95"
+    },
+    {
+      "name": "杜荀鹤",
+      "era": "唐",
+      "note": "字彦之，号九华山人，池州石埭（今安徽省石台县贡溪乡杜村）人。晚唐诗人。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E8%8D%80%E9%B9%A4"
+    },
+    {
+      "name": "汤九州",
+      "era": "明",
+      "note": "石埭（今安徽省石台县）人，明朝末年将领。 崇祯年间，汤九州担任昌平副总兵。崇祯六年（1633年）夏天，变民军在河北、畿南一带攻略。朝廷命令汤九州协助围剿，他与左良玉等人多次击败变民军，变民军于是全部渡过黄河向南逃窜。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%B9%AF%E4%B9%9D%E5%B7%9E"
+    },
+    {
+      "name": "杨摛藻",
+      "era": "清",
+      "note": "号朴庵，安徽石埭县（今池州市石台县）人。清朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%91%9B%E8%97%BB"
+    },
+    {
+      "name": "汤文琼",
+      "era": "明",
+      "note": "字兆鳌，明朝末年池州府石埭县（今安徽省石台县东南）人。 汤文琼在北京以教书为生，眼见国家政事日益衰败，多次向朝廷上书献策，却始终没有得到回应。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%B9%AF%E6%96%87%E7%93%8A"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
@@ -261,6 +304,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

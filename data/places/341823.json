@@ -266,7 +266,26 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "包世臣",
+      "era": "清",
+      "note": "字慎伯，晚号倦翁，安徽泾县人，清朝书法家，此外，他也创作过《说储》等作品讨论当时的农业经济。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8C%85%E4%B8%96%E8%87%A3"
+    },
+    {
+      "name": "翟翼",
+      "era": "明",
+      "note": "字云若，号鉴碧，直隶宁国府泾县人，明末清初官员。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%BF%9F%E7%BF%BC"
+    },
+    {
+      "name": "郑相如",
+      "era": "清",
+      "note": "郑相如，字汉林，号愿廷，安徽泾县人，清朝文人。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%84%AD%E7%9B%B8%E5%A6%82"
+    }
+  ],
   "heritage": [
     {
       "name": "宣纸制作技艺",
@@ -367,6 +386,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

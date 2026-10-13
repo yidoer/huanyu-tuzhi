@@ -16,6 +16,47 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Anhui (34) enriched from three further sources.** The corpus-only passes left
+  `people` 35% and `foods` 60%; the same category/register method used for Hubei
+  and Shandong was applied to Anhui, each item keeping its own provenance.
+  - **`Category:<地名>人` (Wikipedia category API).** 58
+    `Category:<地名>人` categories resolved through the category API to 3,226
+    person articles; each is admitted only when their *own* article's lead names
+    that place, they are pre-1912, and they are not a 寄居/祖籍-elsewhere case.
+    The 科举寄籍 test keys on the `<本地>籍，<他处>人` contrast (both word orders)
+    rather than a "place immediately before 人" rule, which would drop local
+    officeholders whose leads give a military registration elsewhere (張一霽,
+    曹元, 王道增 — natives kept). 209 people were added across 46 entries
+    (包拯/刘铭传 at 合肥市, 曹操 at 亳州市, 胡雪岩 at 绩溪县 …).
+    Register: `_index/anhui_people_by_category.json`.
+  - **《中国地理标志产品保护列表》(国家知识产权局) and 《中国农产品地理标志
+    登记列表》(农业部)** — the two national registers' Anhui sections, parsed by
+    the same section() that handles both register layouts; 5 products were
+    anchored to their county (黄山贡菊 → 黄山市, 滁菊 → 滁州市, 涡阳苔干 → 涡阳县,
+    秋浦花鳜 → 池州市 …). 灵璧石 and 霍邱柳编 stay out of `foods` as non-food
+   地理标志; 天柱山瓜篓籽 is left unanchored — the registers and the corpus
+    never name a county, and 天柱山 → 潜山 is only an inference.
+  - **`Category:安徽小吃` / `徽菜`** — 9 dish articles whose leads state their
+    origin (臭鳜鱼/祁门红茶/蟹壳黄 → 黄山市, 神仙豆腐 → 岳西县, 萧县面皮 →
+    萧县/宿州市, 池州小粑 → 池州市 …). 徽菜 itself is a cuisine concept, not a
+    dish, and is excluded.
+  Coverage now stands at `people` 57% (from 35%), `foods` 61%. Two reader-facing
+  audits were added to the gate: `audit_anhui_links.py` resolves every people
+  source through the Wikipedia API — its first run falsely killed three live
+  articles that exist only under their traditional-script titles, fixed by
+  passing `converttitles=1` and mapping converted titles back (0 dead) — and
+  `audit_anhui_ich.py` checks Anhui's heritage claims against the ihchina
+  register. A read-only person-by-person audit of all 236 candidates caught
+  nine errors before they reached users — three era mislabels from the
+  substring fallback in `era_of` (刘宋→宋, 后唐→唐, and a 南宋 martyr labelled
+  元 via 元朝處決者), a lead's 「江苏宿松人」 (the source article's own error),
+  two notes whose 120-char cut fell inside an unclosed quotation, a
+  「濉溪市」 that never existed, and an unbalanced bracket — all fixed, with
+  范增/甘茂's 战国-era labels corrected too. `verify_anhui.py` now runs eight
+  checks; all pass, as does `tools/check_anhui_render.cjs` in a real browser
+  (24 assertions, including the negative cases: 蟹壳黄 appears at 黄山市/屯溪区
+  and nowhere else).
+
 - **Hubei (42) enriched from three further sources.** Hubei's entries were built in
   one pass and never enriched, leaving `people` 58% and `foods` 42%. The same
   four-source method used for Shandong was applied, minus one: Hubei's corpus is

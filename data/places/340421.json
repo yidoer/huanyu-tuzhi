@@ -80,7 +80,14 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "王孝迪",
+      "era": "宋",
+      "note": "宋朝寿州下蔡县（今安徽省凤台县）人，中国北宋大臣。 宋徽宗宣和七年（1125年），王孝迪知庐州，历任礼部尚书、吏部尚书、翰林学士。宋钦宗靖康元年（1126年）正月，担任中书侍郎，管理为金国犒军金银所，犒劳南下侵宋的金军。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AD%9D%E8%BF%AA"
+    }
+  ],
   "heritage": [
     {
       "name": "花鼓灯（凤台花鼓灯）",
@@ -115,6 +122,13 @@
       "publisher": "中国非物质文化遗产网（文化和旅游部）",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "adcode": "340421",

@@ -125,7 +125,26 @@
       "source": "https://zh.wikipedia.org/wiki/芜湖市"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "萧云从",
+      "era": "明",
+      "note": "字尺木，号默思，又号无闷道人、钟山老人等，安徽芜湖人。明末清初画家。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%95%AD%E9%9B%B2%E5%BE%9E"
+    },
+    {
+      "name": "崔淐",
+      "era": "明",
+      "note": "字熙明，号鹤汀，一作鹤楼，南直隶太平府芜湖县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%B4%94%E6%B7%90"
+    },
+    {
+      "name": "洪锡璜",
+      "era": "清",
+      "note": "洪锡璜（1838—1903），字松琴，安徽芜湖人，少年接受儒家教育。 十五岁，遇上洪杨之𠮓，太平军顺江而下，占领芜湖，洪锡璜逃到江南大营任职，做文书工作。清军主帅向荣、张国标欣赏他，积功被保举为县丞。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E9%94%A1%E7%92%9C"
+    }
+  ],
   "heritage": [
     {
       "name": "芜湖铁画锻制技艺",
@@ -160,6 +179,13 @@
       "publisher": "中国非物质文化遗产网",
       "accessed": "2026-10-13",
       "tier": "S1"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "adcode": "340200",

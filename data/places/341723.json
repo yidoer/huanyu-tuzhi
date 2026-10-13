@@ -219,7 +219,26 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "王宗诚",
+      "era": "清",
+      "note": "字中孚，号廉甫、莲府，安徽青阳人。清朝嘉庆、道光年间政治人物，官至兵部尚书，谥文僖。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%97%E8%AA%A0"
+    },
+    {
+      "name": "程松",
+      "era": "宋",
+      "note": "字冬老，池州青阳（今安徽省青阳县）人，南宋大臣。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%A8%8B%E6%9D%BE"
+    },
+    {
+      "name": "王懿修",
+      "era": "清",
+      "note": "字仲美，又字春敷，安徽青阳人。清朝乾隆、嘉庆年间政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%87%BF%E4%BF%AE"
+    }
+  ],
   "heritage": [
     {
       "name": "青阳腔",
@@ -295,6 +314,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

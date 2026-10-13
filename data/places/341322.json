@@ -153,6 +153,30 @@
       "era": "当代",
       "note": "著名画家，萧县人。",
       "source": "https://zh.wikipedia.org/wiki/萧县"
+    },
+    {
+      "name": "张朗",
+      "era": "唐",
+      "note": "唐朝末年至五代十国后梁、后唐、后晋官员，徐州萧县人。 父亲张楚，赠工部尚书。张朗十八岁时，善射，膂力过人，乡里对他又敬又怕。朱温听闻其名，让他补任萧县镇使。张朗充任吾县都游奕使时二十三岁。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E6%9C%97"
+    },
+    {
+      "name": "薛显",
+      "era": "明",
+      "note": "徐州萧县人，明初军事将领。 最初赵均用占领徐州，让薛显为元帅守卫泗州。赵均用死后，薛显率领泗州投降，被授予亲军指挥，跟从朱元璋征战。南昌平定后，命薛显跟从朱文正守卫。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%96%9B%E9%A1%AF"
+    },
+    {
+      "name": "芝麻李",
+      "era": "元",
+      "note": "李二（14世纪—1352年），又名李兴，人称芝麻李，萧县（今安徽省萧县）人，一说邳州（今江苏省邳州市）人，元朝末年淮北红巾军将领。 因遇灾荒，李二家只有芝麻一仓，尽以赈济灾民，因此得名芝麻李。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%8A%9D%E9%BA%BB%E6%9D%8E"
+    },
+    {
+      "name": "刘鼎",
+      "era": "五代",
+      "note": "刘鼎，字公度，徐州萧县人，五代十国政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E9%BC%8E%20%28%E4%BA%94%E4%BB%A3%29"
     }
   ],
   "heritage": [
@@ -166,6 +190,10 @@
     {
       "name": "萧县葡萄",
       "note": "中国地理标志产品，全国四大葡萄基地之一，约 100 多个品种，以「玫瑰香」为最佳。"
+    },
+    {
+      "name": "萧县面皮",
+      "note": "地方小吃。"
     }
   ],
   "districts": [],
@@ -212,6 +240,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:安徽小吃 / 徽菜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽小吃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

@@ -58,7 +58,14 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "吴棠",
+      "era": "清",
+      "note": "字仲宣，清代安徽省盱眙县人（今安徽明光市三界镇） ，晚清封疆大吏。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%90%B4%E6%A3%A0"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
@@ -104,6 +111,13 @@
     {
       "title": "明光市 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/明光市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

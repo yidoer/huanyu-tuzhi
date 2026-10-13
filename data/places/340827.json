@@ -106,7 +106,56 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "倪文蔚",
+      "era": "清",
+      "note": "字豹岑，号茂甫，清朝政治人物，安徽望江县人。官至河南巡抚。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%80%AA%E6%96%87%E8%94%9A"
+    },
+    {
+      "name": "余诚格",
+      "era": "清",
+      "note": "字寿平，号至斋，又字去非，号愧庵，安徽望江县桃岭乡人。清末官员。",
+      "source": "https://zh.wikipedia.org/wiki/%E4%BD%99%E8%AF%9A%E6%A0%BC"
+    },
+    {
+      "name": "陈树屏",
+      "era": "清",
+      "note": "字建侯，号介庵，晚年号戒安，安徽望江县凉泉乡陈家冲人。清朝政治人物。 光绪十七年（1891年），乡试中举人，次年登进士，五月改翰林院庶吉士。光绪二十年四月，散馆，著以知县即用，官江夏县知县，历任广西融县、罗田县知县。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%99%B3%E6%A8%B9%E5%B1%8F"
+    },
+    {
+      "name": "龙光",
+      "era": "清",
+      "note": "龙光（1638年—1727年），字二为，号茗山，别号凌波，江南安庆府望江县（今属安徽省）人，清朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BE%8D%E5%85%89%20%28%E5%BA%B7%E7%86%99%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "龙燮",
+      "era": "清",
+      "note": "字理侯，一字二为，号石楼、改庵、雷岸、桂崖，晚号琼花主人，江南望江县（今属安徽）人。",
+      "source": "https://zh.wikipedia.org/wiki/%E9%BE%8D%E7%87%AE"
+    },
+    {
+      "name": "王材",
+      "era": "明",
+      "note": "字天成，直隶安庆府望江县人，明朝政治人物。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%9D%90%20%28%E5%BC%98%E6%B2%BB%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "王瑞",
+      "era": "明",
+      "note": "字良璧，南直隶安庆府望江县人，医籍，治《诗经》。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%91%9E%20%28%E6%88%90%E5%8C%96%E9%80%B2%E5%A3%AB%29"
+    },
+    {
+      "name": "何俊",
+      "era": "清",
+      "note": "字晋孚，号亦民，嘉庆丁已（1797）年八月二十一日（卯）时生。今安徽省望江县吉水镇人。清朝政治人物、同进士出身。官至江苏布政使，署理江苏巡抚，从二品。咸丰八年（1858年）去世，享年六十二岁。著有《梦约轩诗文集》。",
+      "source": "https://zh.wikipedia.org/wiki/%E4%BD%95%E4%BF%8A%20%28%E9%81%93%E5%85%89%E9%80%B2%E5%A3%AB%29"
+    }
+  ],
   "heritage": [
     {
       "name": "挑花（望江挑花）",
@@ -138,6 +187,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "Category:安徽各地人物分类 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"
