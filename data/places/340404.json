@@ -20,7 +20,29 @@
   ],
   "layout": "谢家集区位于淮南市西部，东南邻长丰县，西北接寿县、凤台县，地处淮河沿岸平原。",
   "customs": "谢家集区通行江淮官话与中原官话。",
-  "sights": [],
+  "sights": [
+    {
+      "name": "李三孤堆墓群",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "谢家集区",
+      "desc": "省保编号 6-30。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "赖山清真寺",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "谢家集区",
+      "desc": "省保编号 6-76。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "马家孤堆",
+      "level": "安徽省文物保护单位（第七批（2012））",
+      "where": "谢家集区",
+      "desc": "省保编号 7-22。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],

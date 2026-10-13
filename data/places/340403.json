@@ -25,7 +25,29 @@
   ],
   "layout": "田家庵区位于淮南市中部、淮河以南，是全市政治文化中心，龙湖公园、洞山中路一带为城区核心。",
   "customs": "田家庵区通行江淮官话（洪巢片）与中原官话（信蚌片）。",
-  "sights": [],
+  "sights": [
+    {
+      "name": "武王墩",
+      "level": "安徽省文物保护单位（第一批（1956））",
+      "where": "田家庵区",
+      "desc": "省保编号 1-94。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "魏家古堆遗址",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "田家庵区",
+      "desc": "省保编号 6-9。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "大孤堆古墓葬",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "田家庵区",
+      "desc": "省保编号 6-31。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],

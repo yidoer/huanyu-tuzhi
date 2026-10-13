@@ -84,10 +84,10 @@
   "sights": [
     {
       "name": "天静宫",
-      "level": "安徽省文物保护单位",
+      "level": "安徽省文物保护单位（第四批（1998））",
       "where": "涡阳县涡河北岸郑店村",
-      "desc": "又名老君殿、太清宫，据《大明一统志》《中都志》等记载为老子所生之地；老君殿始建于东汉，唐宋时鼎盛，元代更名天静宫，元时殿宇百余间、占地三千亩；1985 年 5 月公布为安徽省重点文物保护单位，1993 年起在台胞马炳文捐赠支持下按宋代规制复建，现老君殿为全国道观第一殿，殿内老子铜像高 5.5 米、重 6 吨。",
-      "source": "https://www.bozhou.gov.cn/News/show/341771.html"
+      "desc": "省保编号 4-23。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     },
     {
       "name": "东太清宫",
@@ -123,6 +123,48 @@
       "where": "涡阳县",
       "desc": "纪念新四军烈士的陵园，位于涡阳县辉山，列入维基百科「涡阳县」古迹一览。",
       "source": "https://zh.wikipedia.org/wiki/涡阳县"
+    },
+    {
+      "name": "捻军会盟旧址",
+      "level": "安徽省文物保护单位（第一批（1956））",
+      "where": "涡阳县",
+      "desc": "省保编号 1-2。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "天静宫遗址",
+      "level": "安徽省文物保护单位（第四批（1998））",
+      "where": "涡阳县",
+      "desc": "省保编号 4-23。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "北平城遗址",
+      "level": "安徽省文物保护单位（第五批（2004））",
+      "where": "涡阳县",
+      "desc": "省保编号 5-5。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "高炉家酒酿酒古窖池",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "涡阳县",
+      "desc": "省保编号 6-26。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "峨眉山古墓葬",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "涡阳县",
+      "desc": "省保编号 6-28。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "义门清真寺",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "涡阳县",
+      "desc": "省保编号 6-72。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
     }
   ],
   "people": [

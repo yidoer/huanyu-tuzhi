@@ -25,7 +25,15 @@
   ],
   "layout": "潘集区地处黄淮平原南端，南濒淮河，地势平坦，345 国道过境。",
   "customs": "潘集区通行江淮官话与中原官话。特产潘集酥瓜为中国地理标志产品。",
-  "sights": [],
+  "sights": [
+    {
+      "name": "小孙岗遗址",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "潘集区",
+      "desc": "省保编号 6-4。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [

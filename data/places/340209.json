@@ -24,7 +24,22 @@
   ],
   "layout": "地处市区南部、青弋江畔；宁安、商杭客专经芜湖南站；原三山区临长江。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "红星神墩遗址",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "弋江区",
+      "desc": "省保编号 6-17。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "门村船墩遗址",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "弋江区",
+      "desc": "省保编号 6-22。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],

@@ -30,7 +30,29 @@
   ],
   "layout": "大通区位于淮南市东部，地处淮河沿岸，地势平坦，以平原为主。",
   "customs": "大通区通行江淮官话（洪巢片）与中原官话；民族以汉族为主，另有回、蒙古、维吾尔等少数民族。",
-  "sights": [],
+  "sights": [
+    {
+      "name": "九龙岗民国建筑群",
+      "level": "安徽省文物保护单位（第六批（2012））",
+      "where": "大通区",
+      "desc": "省保编号 6-135。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "欢灯遗址",
+      "level": "安徽省文物保护单位（第七批（2012））",
+      "where": "大通区",
+      "desc": "省保编号 7-4。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    },
+    {
+      "name": "九龙岗老火车站碉堡",
+      "level": "安徽省文物保护单位（第八批（2019））",
+      "where": "大通区",
+      "desc": "省保编号 8-188。",
+      "source": "https://zh.wikipedia.org/wiki/安徽省文物保护单位"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
