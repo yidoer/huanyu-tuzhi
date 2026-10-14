@@ -1,0 +1,47 @@
+{
+  "adcode": "140932",
+  "name": "偏关县",
+  "alias": "",
+  "level": "county",
+  "parent": "140900",
+  "center": [
+    111.500477,
+    39.442153
+  ],
+  "status": "草稿",
+  "summary": "偏关县是山西省忻州市所辖县，总面积1682平方公里，县人民政府驻新关镇。2020年11月第七次全国人口普查常住人口为73382人。",
+  "stats": {
+    "面积": "1682平方公里",
+    "人口": "73,382（2020年11月1日七普常住）",
+    "政府驻地": "新关镇"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "偏关县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/偏关县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "偏关县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

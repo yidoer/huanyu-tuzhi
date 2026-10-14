@@ -1,0 +1,297 @@
+{
+  "adcode": "140728",
+  "name": "平遥县",
+  "alias": "平陶（北魏太武帝时避讳改平遥）",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    112.174059,
+    37.195474
+  ],
+  "status": "草稿",
+  "summary": "中国山西省晋中市下辖县，地处汾河东岸、太原盆地西南端，面积1260平方公里，县人民政府驻古陶镇。平遥是国家历史文化名城，包括双林寺和镇国寺在内的平遥古城已被列为世界文化遗产，被《米其林旅游指南》评为「三星级旅游推荐」（最高级别），是中国重要的旅游城镇之一。",
+  "stats": {
+    "面积": "1,260 平方公里",
+    "人口": "44.28 万（2023 年）；七普 450,697 人（2020 年）",
+    "政府驻地": "古陶镇",
+    "下辖": "3 街道、5 镇、9 乡",
+    "友好城市": "法国普罗万（2005 年起）、俄罗斯恰克图（2019 年起）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "北魏太武帝时，将平陶县（原址在今文水县西南）东迁至今址，并因避太武帝拓跋焘名讳，改平陶为平遥，属介州。672年后属汾州。今平遥为国家历史文化名城，包括双林寺和镇国寺在内的平遥古城已被列为世界文化遗产。",
+  "timeline": [
+    {
+      "period": "北魏太武帝时",
+      "event": "平陶县东迁至今址，避太武帝拓跋焘名讳改平陶为平遥，属介州",
+      "source": "https://zh.wikipedia.org/wiki/平遥县"
+    },
+    {
+      "period": "672年",
+      "event": "属汾州",
+      "source": "https://zh.wikipedia.org/wiki/平遥县"
+    },
+    {
+      "period": "2005年",
+      "event": "与法国普罗万缔结友好城市关系",
+      "source": "https://zh.wikipedia.org/wiki/平遥县"
+    },
+    {
+      "period": "2019年2月",
+      "event": "与俄罗斯恰克图缔结友好城市关系",
+      "source": "https://zh.wikipedia.org/wiki/平遥县"
+    }
+  ],
+  "layout": "地处汾河东岸、太原盆地的西南端，与国家历史文化名城祁县相毗邻。大西高铁、同蒲铁路、G5、G2516高速公路纵贯县境，241、340国道过境。经济以旅游业和农业为主，主产粮食、棉花。",
+  "customs": "县内通行晋语平遥话。",
+  "sights": [
+    {
+      "name": "平遥城墙",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "平遥县",
+      "desc": "明；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "镇国寺",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "平遥县",
+      "desc": "五代—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "双林寺",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "平遥县",
+      "desc": "明；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "慈相寺",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "平遥县",
+      "desc": "北宋—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平遥文庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "平遥县",
+      "desc": "金—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "清虚观",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "平遥县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金庄文庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "平遥县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "利应侯庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "平遥县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平遥清凉寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "平遥县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平遥城隍庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "平遥县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "日昇昌旧址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "平遥县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "干坑南神庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平遥县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北依涧永福寺过殿",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平遥县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "梁家滩白云寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平遥县",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平遥惠济桥",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平遥县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "雷履泰旧居",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平遥县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平遥市楼",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平遥县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南政隆福寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平遥县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "长则普明寺",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "平遥县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平遥古城",
+      "level": "世界文化遗产",
+      "where": "",
+      "desc": "包括双林寺和镇国寺在内的平遥古城已被列为世界文化遗产；平遥被《米其林旅游指南》评为「三星级旅游推荐」（最高级别）",
+      "source": "https://zh.wikipedia.org/wiki/平遥县"
+    },
+    {
+      "name": "平遥县衙",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/平遥县"
+    },
+    {
+      "name": "梁村",
+      "level": "中国历史文化名村",
+      "where": "岳壁乡",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/平遥县"
+    },
+    {
+      "name": "段村",
+      "level": "中国历史文化名村",
+      "where": "段村镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/平遥县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "平遥纱阁戏人",
+      "level": "国家级（第三批，2011）",
+      "note": "传统美术类，项目编号 Ⅶ-101，申报地区或单位：山西省平遥县，保护单位：平遥县文化和旅游发展中心。"
+    },
+    {
+      "name": "平遥推光漆器髹饰技艺",
+      "level": "国家级（第一批，2006）",
+      "note": "传统技艺类，项目编号 Ⅷ-51，申报地区或单位：山西省平遥县，保护单位：平遥县文化和旅游发展中心。"
+    },
+    {
+      "name": "牛羊肉烹制技艺（冠云平遥牛肉传统加工技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-168，申报地区或单位：山西省冠云平遥牛肉集团有限公司，保护单位：山西省平遥牛肉集团有限公司。"
+    },
+    {
+      "name": "中医诊法（道虎壁王氏中医妇科）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统医药类，项目编号 Ⅸ-2，申报地区或单位：山西省平遥县，保护单位：平遥县道虎壁王氏妇科保护协会。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "平遥牛肉",
+      "note": "中国地理标志产品，名声颇大，有「平遥牛肉太谷饼」的民歌歌词"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140728-1.jpg",
+      "caption": "平遥古城墙",
+      "credit": "TAOZIlovewiki",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E9%81%A5%E5%9F%8E%E5%A2%99--CNSX-355-031.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%E5%B9%B3%E9%81%A5%E5%9F%8E%E5%A2%99--CNSX-355-031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140728-2.jpg",
+      "caption": "平遥镇国寺万佛殿",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pingyao_Zhenguo_Si_2013.08.26_15-26-20.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pingyao_Zhenguo_Si_2013.08.26_15-26-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140728-3.jpg",
+      "caption": "平遥双林寺罗汉殿殿内彩塑",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E9%81%A5%E5%8F%8C%E6%9E%97%E5%AF%BA%E7%BD%97%E6%B1%89%E6%AE%BF%E6%AE%BF%E5%86%85%E5%A1%91%E5%83%8F.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%E5%B9%B3%E9%81%A5%E5%8F%8C%E6%9E%97%E5%AF%BA%E7%BD%97%E6%B1%89%E6%AE%BF%E6%AE%BF%E5%86%85%E5%A1%91%E5%83%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "平遥县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/平遥县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "平遥县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

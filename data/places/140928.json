@@ -1,0 +1,46 @@
+{
+  "adcode": "140928",
+  "name": "五寨县",
+  "alias": "",
+  "level": "county",
+  "parent": "140900",
+  "center": [
+    111.841015,
+    38.912761
+  ],
+  "status": "草稿",
+  "summary": "五寨县是山西省忻州市所辖县，总面积1379平方公里。2011年人口约14万，2020年11月第七次全国人口普查常住人口为100220人。",
+  "stats": {
+    "面积": "1379平方公里",
+    "人口": "100,220（2020年11月1日七普常住）；约14万（2011年），其中外来人口约1万"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "五寨县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/五寨县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "五寨县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

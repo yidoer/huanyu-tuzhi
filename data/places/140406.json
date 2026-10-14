@@ -1,0 +1,201 @@
+{
+  "adcode": "140406",
+  "name": "潞城区",
+  "alias": "古为微子国、潞子国之地",
+  "level": "county",
+  "parent": "140400",
+  "center": [
+    113.223245,
+    36.332232
+  ],
+  "status": "草稿",
+  "summary": "潞城区位于山西东南部、浊漳河流域，是长治市市辖区，区人民政府驻潞华街道城内正街16号。面积612.5平方公里，常住人口21.93万（2020年七普）。古为微子封地与潞子国之地，1994年撤县设市改称潞城市，2018年11月23日改设潞城区并挂牌。",
+  "stats": {
+    "面积": "612.5 平方公里",
+    "人口": "21.93 万（2020 年七普）；22.69 万（2010 年六普）",
+    "人口密度": "370.41 人/平方公里",
+    "下辖": "2 个街道、5 个镇、2 个乡",
+    "GDP": "约 97.00 亿元（2012 年）",
+    "邮政编码": "047500",
+    "交通": "邯长铁路设潞城站、微子镇站；G22、G2201 长治绕城高速及 207、309、341 国道过境"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "殷商时微子封于微地建“微子国”，在今潞城东北部，今存微子镇，镇上有地名比干岭。西周时此地为潞子国，春秋时属潞子婴儿国，“潞”得名于当地河流潞水。秦置潞县，属上党郡；北魏太平真君十一年（450年）废潞县改置刈陵县。隋开皇十六年（596年）废刈陵县，始称潞城县，此后宋、元、明、清皆沿此名。1954年与长治县合并为潞安县，1958年撤销潞安县后分别划归长治市和黎城县，1962年恢复潞城县。1994年4月26日撤县设市改称潞城市，2018年11月23日撤销潞城市设立潞城区并正式挂牌。",
+  "timeline": [
+    {
+      "period": "殷商",
+      "event": "微子封于微地称“微子国”，今存微子镇",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    },
+    {
+      "period": "秦",
+      "event": "置潞县，属上党郡",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    },
+    {
+      "period": "450年",
+      "event": "北魏废潞县改置刈陵县",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    },
+    {
+      "period": "596年",
+      "event": "隋开皇十六年废刈陵县，始称潞城县",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    },
+    {
+      "period": "1962年",
+      "event": "恢复设置潞城县",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    },
+    {
+      "period": "1994年4月26日",
+      "event": "撤县设市，改称潞城市",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    },
+    {
+      "period": "2018年11月23日",
+      "event": "撤销潞城市，潞城区正式挂牌成立",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    }
+  ],
+  "layout": "全境地势较平，中部稍高，东西两侧稍低。",
+  "customs": "《聊斋志异》志怪故事《潞令》的故事背景即发生在潞城县。",
+  "sights": [
+    {
+      "name": "原起寺",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "潞城市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东邑龙王庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "潞城市",
+      "desc": "金至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李庄文庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "潞城市",
+      "desc": "金至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李庄武庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "潞城市",
+      "desc": "元、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潦河头关帝庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "长治市潞城区",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "合室遗址",
+      "level": "省级文物保护单位",
+      "where": "",
+      "desc": "山西省文物保护单位之一",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    },
+    {
+      "name": "潞城文庙",
+      "level": "省级文物保护单位",
+      "where": "",
+      "desc": "山西省文物保护单位之一",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    },
+    {
+      "name": "潞河古城及墓地",
+      "level": "省级文物保护单位",
+      "where": "",
+      "desc": "山西省文物保护单位之一",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    }
+  ],
+  "people": [
+    {
+      "name": "微子",
+      "era": "殷商",
+      "note": "封于微地称“微子国”，在今潞城东北部，今存微子镇",
+      "source": "https://zh.wikipedia.org/wiki/潞城区"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "上党落子",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-98，申报地区或单位：山西省潞城市，保护单位：潞城市红旗落子剧团。"
+    },
+    {
+      "name": "民间社火",
+      "level": "国家级（第一批，2006）",
+      "note": "民俗类，项目编号 Ⅹ-54，申报地区或单位：山西省潞城县，保护单位：长治市潞城区民间赛社文化研究会。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140406-1.jpg",
+      "caption": "潞城原起寺",
+      "credit": "Huang Xin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucheng_yuanqisi.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Lucheng_yuanqisi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140406-2.jpg",
+      "caption": "潞城李庄文庙",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260405_Lizhuang_Confucian_Temple_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9e/20260405_Lizhuang_Confucian_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140406-3.jpg",
+      "caption": "潞城李庄关帝庙",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260405_Lizhuang_Emperor_Guan_Temple_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f4/20260405_Lizhuang_Emperor_Guan_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "潞城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/潞城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "潞城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,265 @@
+{
+  "adcode": "140400",
+  "name": "长治市",
+  "alias": "上党、潞州、潞安府（明嘉靖八年以“长治久安”之义得名）",
+  "level": "city",
+  "parent": "140000",
+  "center": [
+    113.113556,
+    36.191112
+  ],
+  "status": "草稿",
+  "summary": "长治市是山西省东南部的地级市，地处晋冀豫三省交界、黄土高原东南缘，东倚太行山、西靠太岳山，中部为上党盆地，古称上党、潞州。总面积13,955.22平方千米，常住人口309.76万（2024年）。明清两代为潞安府治所，现为晋东南工商业中心，GDP长期居山西省第二（2024年2,593.40亿元）。",
+  "stats": {
+    "面积": "13,955.22 平方千米（第二次全国土地调查）；市辖区面积 2,631.3 平方千米（2018 年 11 月区划调整后）",
+    "人口": "309.76 万（2024 年）；3,180,884 人（2020 年七普）",
+    "GDP": "2,593.40 亿元（2024 年，居山西省第 2 位）",
+    "人均GDP": "35,029 元（2024 年）",
+    "邻接": "晋中市、临汾市、晋城市；河北省邯郸市；河南省安阳市、新乡市",
+    "方言": "晋语上党片",
+    "平均海拔": "约 1,000 米（最高点太岳山主峰 2,541 米）",
+    "市树": "国槐",
+    "市花": "月季",
+    "邮政编码": "046000",
+    "电话区号": "0355",
+    "车牌代码": "晋D"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候；年均气温 9.9℃，年降水量 533.9 毫米"
+  },
+  "admin": "下辖4区8县：潞州区、上党区、屯留区、潞城区，及襄垣县、平顺县、黎城县、壶关县、长子县、武乡县、沁县、沁源县",
+  "history": "长治古为上党、潞州地域，殷商时为黎国，春秋时为潞子婴儿国后并于晋国，战国时属韩，周显王二十一年（前348年）韩国于此设上党郡，后归于赵国。秦统一后上党郡为全国36郡之一，两汉属并州。北周建德七年（578年）分上党郡置潞州，为潞州建置之始。唐开元十七年（729年）因玄宗李隆基曾任潞州别驾而设大都督府；北宋元丰年间为隆德府。明嘉靖八年（1529年）升潞州为潞安府，清沿明制，1912年废府。1945年10月上党战役后建立县级长治市，1975年7月复由山西省直辖并设立地级市。1985年晋东南地区撤销，平顺、壶关、黎城、屯留、长子、武乡、沁源、襄垣、沁县九县划归长治市；2018年6月国务院批复撤销城区、郊区合并设潞州区，长治县、屯留县、潞城市分别改设上党区、屯留区、潞城区。",
+  "timeline": [
+    {
+      "period": "殷商",
+      "event": "长治地为黎国，属冀州",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    },
+    {
+      "period": "前348年",
+      "event": "韩国在此设上党郡，后归于赵国",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    },
+    {
+      "period": "前221年",
+      "event": "秦统一后上党郡为全国36郡之一",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    },
+    {
+      "period": "578年",
+      "event": "北周分上党郡置潞州，为潞州建置之始",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    },
+    {
+      "period": "729年",
+      "event": "唐以玄宗曾任潞州别驾之故设大都督府",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    },
+    {
+      "period": "1529年",
+      "event": "明嘉靖八年升潞州为潞安府",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    },
+    {
+      "period": "1945年10月",
+      "event": "上党战役后建立县级长治市",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    },
+    {
+      "period": "2018年",
+      "event": "城区、郊区合并设潞州区，长治县、屯留县、潞城市分别改设上党区、屯留区、潞城区",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    }
+  ],
+  "layout": "市人民政府驻潞州区英雄中路68号。市境处上党盆地，东倚太行山，西屏太岳山，东西长150千米，南北宽140千米，平均海拔约1000米；浊漳河北源、西源、南源于境内汇合后东流出境，沁河发源于市境西部。",
+  "customs": "上党梆子为山西四大梆子之一，上党落子、长治鼓书、八音会等艺术形式亦广泛流行。",
+  "sights": [
+    {
+      "name": "观音堂",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "长治市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潞安府城隍庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "长治市",
+      "desc": "元—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潞安府衙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "长治市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "马厂崇教寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长治市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "关村炎帝庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长治市",
+      "desc": "元、清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "老顶山",
+      "level": "",
+      "where": "城区",
+      "desc": "山上有炎帝像、百草堂",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    },
+    {
+      "name": "天下都城隍",
+      "level": "",
+      "where": "",
+      "desc": "全国唯一一个不在城市内的城隍庙",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    }
+  ],
+  "people": [
+    {
+      "name": "李隆基",
+      "era": "唐",
+      "note": "曾任潞州别驾，后为唐玄宗；开元十七年（729年）潞州因此设大都督府",
+      "source": "https://zh.wikipedia.org/wiki/长治市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "上党梆子",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-21，申报地区或单位：山西省长治市，保护单位：长治市上党梆子剧团。"
+    },
+    {
+      "name": "潞安大鼓",
+      "level": "国家级（第一批，2006）",
+      "note": "曲艺类，项目编号 Ⅴ-9，申报地区或单位：山西省长治市，保护单位：长治市上党区文旅发展中心。"
+    },
+    {
+      "name": "堆锦（上党堆锦）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-71，申报地区或单位：山西省长治市堆锦研究所，保护单位：山西省长治堆锦研究所。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "沁州黄小米",
+      "note": "长治特产，2018年长治获“山西优质小米强市”称号"
+    },
+    {
+      "name": "党参",
+      "note": "上党特产药材，亦列国家与省重点保护野生植物"
+    },
+    {
+      "name": "紫团参",
+      "note": "长治特产之一"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "140403",
+      "name": "潞州区"
+    },
+    {
+      "adcode": "140404",
+      "name": "上党区"
+    },
+    {
+      "adcode": "140405",
+      "name": "屯留区"
+    },
+    {
+      "adcode": "140406",
+      "name": "潞城区"
+    },
+    {
+      "adcode": "140423",
+      "name": "襄垣县"
+    },
+    {
+      "adcode": "140425",
+      "name": "平顺县"
+    },
+    {
+      "adcode": "140426",
+      "name": "黎城县"
+    },
+    {
+      "adcode": "140427",
+      "name": "壶关县"
+    },
+    {
+      "adcode": "140428",
+      "name": "长子县"
+    },
+    {
+      "adcode": "140429",
+      "name": "武乡县"
+    },
+    {
+      "adcode": "140430",
+      "name": "沁县"
+    },
+    {
+      "adcode": "140431",
+      "name": "沁源县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/140400-1.jpg",
+      "caption": "潞安府城隍庙（全国重点文物保护单位）",
+      "credit": "Antigng",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%BD%9E%E5%AE%89%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/05/%E6%BD%9E%E5%AE%89%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140400-2.jpg",
+      "caption": "关村炎帝庙",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260815_Guancun_Emperor_Yan_Temple_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/32/20260815_Guancun_Emperor_Yan_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "长治市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/长治市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "长治市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

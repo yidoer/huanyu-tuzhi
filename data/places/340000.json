@@ -213,7 +213,73 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "黄梅戏",
+      "level": "国家级",
+      "note": "传统戏剧，发源于安庆一带，安徽最具代表性的地方剧种，2006 年入选首批国家级非遗扩展项目。"
+    },
+    {
+      "name": "徽剧",
+      "level": "国家级",
+      "note": "传统戏剧，徽州地方剧种，京剧的重要渊源之一，2006 年入选首批国家级非遗名录。"
+    },
+    {
+      "name": "徽州三雕（木雕、石雕、砖雕）",
+      "level": "国家级",
+      "note": "传统美术，徽派建筑的重要装饰技艺，2006 年入选首批国家级非遗名录。"
+    },
+    {
+      "name": "宣纸制作技艺",
+      "level": "国家级",
+      "note": "传统技艺，泾县宣纸以青檀皮、沙田稻草为料，经百余道工序制成，2006 年入选首批国家级非遗名录，2009 年列入联合国教科文组织人类非遗名录。"
+    },
+    {
+      "name": "徽墨制作技艺",
+      "level": "国家级",
+      "note": "传统技艺，以松烟、油烟等制成的文房四宝之一，歙县、休宁为重要产地。"
+    },
+    {
+      "name": "歙砚制作技艺",
+      "level": "国家级",
+      "note": "传统技艺，以婺源龙尾石雕刻的文房四宝之一，2006 年入选首批国家级非遗名录。"
+    },
+    {
+      "name": "凤阳花鼓",
+      "level": "国家级",
+      "note": "传统戏剧/民间舞蹈，起源于凤阳县，融说唱、舞蹈、器乐于一体。"
+    },
+    {
+      "name": "花鼓灯",
+      "level": "国家级",
+      "note": "传统舞蹈，流传于蚌埠、阜阳等淮河流域，被誉为「东方芭蕾」。"
+    },
+    {
+      "name": "池州傩戏",
+      "level": "国家级",
+      "note": "传统戏剧，贵池一带古老的面具祭祀戏剧，被称为「戏曲活化石」。"
+    },
+    {
+      "name": "青阳腔",
+      "level": "国家级",
+      "note": "传统戏剧，青阳县一带古老声腔，对徽剧、赣剧等有重要影响。"
+    },
+    {
+      "name": "徽派传统民居营造技艺",
+      "level": "国家级",
+      "note": "传统技艺，徽派建筑穿斗式木构架、马头墙、小青瓦等营造法，2008 年入选第二批国家级非遗名录。"
+    },
+    {
+      "name": "万安罗盘制作技艺",
+      "level": "国家级",
+      "note": "传统技艺，休宁县万安镇所产传统罗盘，用于风水测定，2008 年入选第二批国家级非遗名录。"
+    },
+    {
+      "name": "徽菜烹饪技艺",
+      "level": "国家级（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-270，新增项目，申报地区安徽省，保护单位安徽省文化馆。"
+    }
+  ],
   "foods": [
     {
       "name": "徽菜",
@@ -358,6 +424,38 @@
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:South_Lake_of_Hongcun_20141110.JPG",
       "origin": "https://upload.wikimedia.org/wikipedia/commons/2/28/South_Lake_of_Hongcun_20141110.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340000-3.jpg",
+      "caption": "九华山云海",
+      "credit": "佚名",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiuhuashan_yunhai.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Jiuhuashan_yunhai.JPG"
+    },
+    {
+      "src": "assets/img/340000-4.jpg",
+      "caption": "天柱山主峰",
+      "credit": "Brookqi",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Tianzhushan.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Tianzhushan.JPG"
+    },
+    {
+      "src": "assets/img/340000-5.jpg",
+      "caption": "齐云山全景",
+      "credit": "Julienfuchs",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Qiyun_Shan_panorama.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/50/Qiyun_Shan_panorama.JPG"
+    },
+    {
+      "src": "assets/img/340000-6.jpg",
+      "caption": "齐云山玉虚宫",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yuxu_Palace_in_Mount_Qiyun_01_2015-05.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Yuxu_Palace_in_Mount_Qiyun_01_2015-05.JPG"
     }
   ],
   "sources": [
@@ -397,5 +495,5 @@
       "tier": "S1"
     }
   ],
-  "updated": "2026-10-11"
+  "updated": "2026-10-13"
 }

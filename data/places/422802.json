@@ -141,11 +141,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tenglong_Cave.jpg",
+      "src": "assets/img/422802-1.jpg",
       "caption": "腾龙洞洞口（利川市）",
       "credit": "Whisper of the heart",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Tenglong Cave.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Tenglong Cave.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tenglong_Cave.jpg"
     }
   ],
   "sources": [

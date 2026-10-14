@@ -1,0 +1,203 @@
+{
+  "adcode": "140724",
+  "name": "昔阳县",
+  "alias": "乐平（古称，民国三年因重名改称昔阳）",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    113.706166,
+    37.60437
+  ],
+  "status": "草稿",
+  "summary": "中国山西省中部、太行山西麓的县，隶属晋中市，县人民政府驻乐平镇。面积1954平方公里，2023年末常住人口18.51万。东与河北省接壤，古称乐平，最出名的村庄是大寨村，因毛泽东1964年「农业学大寨」指示闻名中外。",
+  "stats": {
+    "面积": "1,954 平方公里",
+    "人口": "18.51 万（2023 年末，常住人口）",
+    "户籍人口": "231,748 人（2022—2023）",
+    "GDP": "163.0 亿元（2023 年，比 2022 年增长 5.1%）",
+    "人均GDP": "8.82 万元（2022—2023）",
+    "政府驻地": "乐平镇",
+    "下辖": "5 镇、5 乡、1 个城区，共 231 个行政村、19 个社区",
+    "邻接": "东与河北省赞皇县、内丘县、井陉县、邢台市接壤，西邻寿阳县，北接阳泉市平定县，南连和顺县",
+    "方言": "晋语大包片（一说并州片平辽小片或晋阳小片）"
+  },
+  "climate": {
+    "气候类型": "温带大陆性季风气候，年平均气温 9.3℃，年降水量 500—550 毫米，无霜期较长。"
+  },
+  "admin": "",
+  "history": "昔阳县早在旧石器时代就有人类开拓耕耘，夏属河西，商属微，周属肥子国，春秋时为东山皋落氏之国。秦朝西部设沾县属上党郡，东部属太原郡平艾县。东汉建安末年（219年）为乐平郡，隋大业初年改为乐平县。唐武德三年（620年）境内重置辽州，此后历五代、宋（曾短暂升平晋军）、金（曾升皋州）、元、明、清，基本以乐平县为名，元至元二年与清嘉庆元年两度降县为乡直隶平定州。民国三年（1914年）4月因与江西省乐平县重名，更名为昔阳县。抗日战争时期以平辽公路为界分设昔东、昔西两县，1945年9月合并为昔阳县。此后属榆次专区、晋中专区、晋中地区，1993年起属地级晋中市。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "为东山皋落氏之国，周代属肥子国",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "period": "东汉建安末年（219年）",
+      "event": "置乐平郡，隋大业初改为乐平县",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "period": "金兴定四年（1220年）",
+      "event": "升乐平县为皋州，元初废州复县",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "period": "民国三年（1914年）",
+      "event": "因与江西省乐平县重名，更名昔阳县",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "period": "1938年",
+      "event": "以平辽公路为界分为昔东、昔西两部，分设抗日政权",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "period": "1945年9月",
+      "event": "昔东、昔西合并为昔阳县",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "period": "1958年12月",
+      "event": "一度划归阳泉市，1959年7月分出恢复县制归晋中专区",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "period": "1964年",
+      "event": "毛泽东发出「农业学大寨」指示，大寨成为全国农业战线一面旗帜",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    }
+  ],
+  "layout": "位于山西省中部、太行山西麓。207、339国道与S45、S60高速公路过境，阳涉铁路、阳大铁路过境。主要农作物是谷子、玉米、豆类，上世纪七十年代玉米种植面积曾扩大到总播面积半数以上。",
+  "customs": "昔阳方言一般属晋语大包片，也有属并州片平辽小片或晋阳小片之说，共25个声母、36个韵母、5个单字调，有部分连续变调与文白异读现象。昔阳从唐至清共考取举人、进士137名，二十世纪五十年代成为全国文化先进县。",
+  "sights": [
+    {
+      "name": "昔阳崇教寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "昔阳县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石马寺石窟",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "昔阳县",
+      "desc": "南北朝至唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大寨人民公社旧址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "昔阳县",
+      "desc": "1966年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "昔阳离相寺",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "昔阳县",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大寨",
+      "level": "",
+      "where": "大寨镇",
+      "desc": "昔阳最有名的村庄，因1964年毛泽东「农业学大寨」指示闻名中外，大寨人以「自力更生，艰苦奋斗」精神在「七沟八梁一面坡」的土地上树立起全国农业战线一面旗帜",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "name": "龙岩大峡谷",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    }
+  ],
+  "people": [
+    {
+      "name": "陈永贵",
+      "era": "二十世纪六七十年代",
+      "note": "文章名人一节所列昔阳名人，大寨「农业学大寨」时期人物",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "name": "郭凤莲",
+      "era": "",
+      "note": "文章名人一节所列昔阳名人，仅列其名",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "name": "史掌元",
+      "era": "二十世纪五十年代",
+      "note": "全国农民作曲家，创作的歌曲《唱得幸福落满坡》在大江南北引发热潮",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "name": "二月河",
+      "era": "当代",
+      "note": "著名帝王作家，祖籍昔阳",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    },
+    {
+      "name": "邢质斌",
+      "era": "",
+      "note": "文章名人一节所列昔阳名人，仅列其名",
+      "source": "https://zh.wikipedia.org/wiki/昔阳县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "昔阳小米",
+      "note": "地方特产"
+    },
+    {
+      "name": "杏鲍菇",
+      "note": "地方特产"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140724-1.jpg",
+      "caption": "昔阳大寨村街景（2025 年春节）",
+      "credit": "HerryCFPL",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dazhai_2025.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dazhai_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140724-2.jpg",
+      "caption": "大寨窑洞（1977 年）",
+      "credit": "Bärtschi, Hans-Peter",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dazhai_Yaodong_1977_(SIK_01-008072-Print).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/28/Dazhai_Yaodong_1977_%28SIK_01-008072-Print%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "昔阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/昔阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "昔阳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -165,11 +165,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%E4%B9%9D%E5%AE%AB%E5%B1%B1%E4%BA%91%E4%B8%AD%E6%B9%96%E6%99%AF%E5%8C%BA.jpg",
+      "src": "assets/img/421224-1.jpg",
       "caption": "九宫山云中湖景区（通山县）",
       "credit": "Ddayzzz",
       "license": "CC BY 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:九宫山云中湖景区.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:九宫山云中湖景区.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%E4%B9%9D%E5%AE%AB%E5%B1%B1%E4%BA%91%E4%B8%AD%E6%B9%96%E6%99%AF%E5%8C%BA.jpg"
     }
   ],
   "sources": [

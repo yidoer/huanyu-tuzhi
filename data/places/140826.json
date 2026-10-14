@@ -1,0 +1,200 @@
+{
+  "adcode": "140826",
+  "name": "绛县",
+  "alias": "绛邑",
+  "level": "county",
+  "parent": "140800",
+  "center": [
+    111.576182,
+    35.49045
+  ],
+  "status": "草稿",
+  "summary": "绛县位于山西省南部、涑水河上游，是运城市所辖县，总面积993.49平方公里，县人民政府驻古绛镇。绛县古称绛邑，西周、春秋时为晋国京畿之地，是晋国早期都城所在。",
+  "stats": {
+    "面积": "993.49 平方公里",
+    "人口": "226871 人（2020 年第七次全国人口普查，较 2010 年下降 19.45%）",
+    "下辖": "8 镇、2 乡",
+    "邻接": "翼城县、闻喜县、垣曲县、曲沃县、侯马市",
+    "交通": "国道 342 过境"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "早在新石器时期绛县就有人类居住，虞、夏、商时为冀州之域的甸服。西周、春秋为晋国京畿之地，晋穆侯徙都于绛，曾称绛邑，晋武公、晋献公复都于此。三家分晋后属魏，秦统一后属河东郡。西汉周勃封侯于绛，东汉改称绛邑县，曹魏、西晋、十六国时改属平阳郡。北魏太和十八年（494年）置南绛县，县城在车厢城（今绛县南城村）；西魏大统五年（539年）去“南”字直称绛县，沿用至今。唐武德元年（618年）县城从车厢城迁至今治。1942年属太岳行署管辖，1950年属运城专区，1954年属晋南专区，1970年复设运城地区后归其管辖。",
+  "timeline": [
+    {
+      "period": "西周—春秋",
+      "event": "为晋国京畿之地，晋穆侯徙都于绛，晋武公、晋献公复都于此，曾称绛邑",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    },
+    {
+      "period": "战国",
+      "event": "三家分晋后属魏国",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    },
+    {
+      "period": "秦",
+      "event": "实行郡县制，属河东郡",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    },
+    {
+      "period": "西汉",
+      "event": "周勃封侯于绛",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    },
+    {
+      "period": "东汉",
+      "event": "改绛县为绛邑县，仍属河东郡",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    },
+    {
+      "period": "北魏太和十八年（494年）",
+      "event": "置南绛县，县城在车厢城（今绛县南城村）",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    },
+    {
+      "period": "西魏大统五年（539年）",
+      "event": "去“南”字直称绛县，至今未变",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    },
+    {
+      "period": "唐武德元年（618年）",
+      "event": "县城从车厢城迁至今治",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "太阴寺",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "绛县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "景云宫玉皇殿",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "绛县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "董封戏台",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "绛县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "周家庄遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "绛县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "横北倗国墓地",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "绛县",
+      "desc": "西周；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "长春观",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "绛县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南柳泰山庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "绛县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南樊石牌坊及碑亭",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "绛县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乔寺碑楼",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "绛县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "晋穆侯",
+      "era": "西周",
+      "note": "晋国国君，徙都于绛",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    },
+    {
+      "name": "周勃",
+      "era": "西汉",
+      "note": "封侯于绛",
+      "source": "https://zh.wikipedia.org/wiki/绛县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "尧的传说",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-35，申报地区或单位：山西省绛县，保护单位：绛县文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "核桃",
+      "note": "经济作物"
+    },
+    {
+      "name": "柿子",
+      "note": "经济作物"
+    },
+    {
+      "name": "山楂",
+      "note": "经济作物"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "绛县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/绛县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "绛县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,428 @@
+{
+  "adcode": "141000",
+  "name": "临汾市",
+  "alias": "尧都、卧牛城、花果城（古称平阳、晋州）",
+  "level": "city",
+  "parent": "140000",
+  "center": [
+    111.517973,
+    36.08415
+  ],
+  "status": "草稿",
+  "summary": "临汾市是山西省西南部的地级市，位于黄河东岸，因濒临汾河而得名，市人民政府驻尧都区。全市面积20,302.16平方公里，2024年常住人口385.53万，居山西省第2位；2024年GDP2,438.70亿元。临汾古称平阳，因“尧都”传说和陶寺遗址的发现被视为华夏文明的直接发祥地，有“华夏第一都”之称；同时是华北重要的粮棉生产基地（“棉麦之乡”），也是中国三大优质主焦煤基地之一。",
+  "stats": {
+    "面积": "20,302.16 平方公里（全省第 3 位）",
+    "人口": "385.53 万（2024 年，全省第 2 位）；2022 年末常住 390.66 万，城镇化率 54.78%；2020 年七普 3,976,481 人",
+    "GDP": "2,438.70 亿元（2024 年，全省第 6 位）",
+    "邻接": "南接运城市，东南邻晋城市，东北界长治市，北达晋中市、吕梁市，西隔黄河与陕西省延安市、渭南市相望",
+    "方言": "中原官话汾河片",
+    "地形": "地处黄土高原东南部，山地占 29.2%、丘陵占 51.4%、盆地占 19.4%",
+    "最高点": "霍山，海拔 2,346 米",
+    "车牌": "晋L"
+  },
+  "climate": {
+    "气候类型": "温带大陆季风性半干旱气候（信息框作“暖温带半湿润季风气候”）",
+    "年均气温": "12.6℃",
+    "1月均温": "-2.7℃",
+    "7月均温": "26.1℃",
+    "年降水量": "470 毫米，主要集中在六至九月",
+    "无霜期": "约 190 天",
+    "备注": "近年气温普遍升高，夏天最高气温时常在 35℃ 以上，春秋季比较短暂"
+  },
+  "admin": "现辖1个市辖区（尧都区）、14个县，代管侯马、霍州2个县级市",
+  "history": "临汾古称平阳、晋州，相传为尧都，因“尧都平阳”之说和陶寺遗址的发现被视为华夏文明的直接发祥地。西周时周成王封弟叔虞于唐（顾炎武考证唐国在今翼城县），叔虞之子燮父改唐为晋；春秋时晋国中心在今曲沃、侯马、襄汾一带，晋文公北方称霸。秦灭六国后置平阳县，属河东郡；三国魏正始八年（247年）置平阳郡，北魏孝昌中置唐州，隋开皇三年（583年）置临汾郡，平河县改称临汾县，其名沿用至今。唐武德初年（618年）为晋州，北宋政和六年（1116年）始置平阳府，元为晋宁路治所，明清平阳府统领35州县。民国3年（1914年）废府设道，临汾等17县属河东道；1937年11月山西省政府一度迁驻吉县。1948年中国人民解放军发起临汾战役，同年5月17日攻占临汾县城。1949年成立晋南区后改属山西省，1950年设临汾专区，1954年与运城专区合并为晋南专区（驻临汾），1970年复分为临汾、运城两地区。1983年临汾县与临汾市合并，2000年11月撤地设市成立地级临汾市。",
+  "timeline": [
+    {
+      "period": "上古",
+      "event": "相传尧都平阳；陶寺遗址的发现使临汾被视为华夏文明直接发祥地，有“华夏第一都”之称",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "period": "西周—春秋",
+      "event": "周成王封弟叔虞于唐，其子燮父改唐为晋；晋文公北方称霸，晋国中心在今曲沃、侯马、襄汾一带",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "period": "战国",
+      "event": "三家分晋后韩建都平阳，后属赵国；平阳邑为方足布铸造中心",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "period": "309年",
+      "event": "西晋永嘉三年，刘渊建汉，定都平阳（今尧都区金殿镇）",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "period": "583年",
+      "event": "隋开皇三年置临汾郡，平河县改称临汾县，其名沿用至今",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "period": "1695年",
+      "event": "临汾发生7.5～8级大地震",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "period": "1948年",
+      "event": "临汾战役后，5月17日中国人民解放军攻占临汾县城",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "period": "2000年",
+      "event": "撤临汾地区设立地级临汾市",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    }
+  ],
+  "layout": "市人民政府驻尧都区解放路市府街。市境东部为太岳山、中条山，中部为汾河盆地，西部为吕梁山，汾河自北向南纵贯全境；临汾地处太原、郑州、西安三个省会城市连接中点，自古为兵家必争之地。城区坐落于临汾盆地，四面环山，山风易将污染物集中吹向城市。大中楼为临汾城市地标之一；2010年临汾获中国人居环境范例奖，临汾公厕建设2012年获迪拜国际改善居住环境最佳范例奖。",
+  "customs": "临汾非物质文化种类繁多，有蒲州梆子、威风锣鼓等多种民间艺术形式，被誉为“梅花之乡”“剪纸之乡”“锣鼓之乡”，非物质文化遗产数量居山西省第一位。市政府将旅游划为黄河、根祖、太行三大板块，城市口号为“中国根，黄河魂”。",
+  "sights": [
+    {
+      "name": "牛王庙戏台",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "临汾市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东羊后土庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "临汾市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "王曲东岳庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "临汾市",
+      "desc": "元至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "尧陵",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "临汾市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "铁佛寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "临汾市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "壶口瀑布",
+      "level": "",
+      "where": "",
+      "desc": "临汾主要自然景观与城市地标之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "乾坤湾",
+      "level": "",
+      "where": "永和县",
+      "desc": "黄河上的乾坤湾，临汾主要自然景观之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "洪洞大槐树寻根祭祖园",
+      "level": "国家5A级旅游景区",
+      "where": "洪洞县",
+      "desc": "山西南部首个国家5A级旅游景区",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "尧庙",
+      "level": "",
+      "where": "尧都区",
+      "desc": "临汾人文旅游景点与城市地标之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "华门",
+      "level": "",
+      "where": "尧都区",
+      "desc": "在尧庙广场一带修建的50米高建筑",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "大中楼",
+      "level": "",
+      "where": "",
+      "desc": "临汾城市地标之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "临汾博物馆",
+      "level": "",
+      "where": "",
+      "desc": "临汾人文旅游景点之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "晋国博物馆",
+      "level": "",
+      "where": "",
+      "desc": "临汾人文旅游景点之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "彭真故居",
+      "level": "",
+      "where": "",
+      "desc": "临汾人文旅游景点之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "云丘山",
+      "level": "",
+      "where": "",
+      "desc": "临汾主要自然景观之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "人祖山",
+      "level": "",
+      "where": "",
+      "desc": "临汾主要自然景观之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "仙洞沟",
+      "level": "",
+      "where": "",
+      "desc": "临汾主要自然景观之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "七里峪",
+      "level": "",
+      "where": "",
+      "desc": "临汾主要自然景观之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "陶唐峪",
+      "level": "",
+      "where": "",
+      "desc": "临汾主要自然景观之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "舜王坪",
+      "level": "",
+      "where": "",
+      "desc": "临汾主要自然景观之一",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    }
+  ],
+  "people": [
+    {
+      "name": "尧",
+      "era": "传说时代",
+      "note": "三皇五帝之一，相传其都城平阳即今临汾，学界流行“尧都平阳”之说",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "唐叔虞",
+      "era": "西周",
+      "note": "周成王封之于唐（顾炎武考证在今翼城县），其子燮父改唐为晋",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "晋文公",
+      "era": "春秋",
+      "note": "北方称霸，其时晋国中心在今曲沃、侯马、襄汾一带",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "刘渊",
+      "era": "西晋末",
+      "note": "永嘉三年（309年）建汉，定都平阳（今尧都区金殿镇）",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    },
+    {
+      "name": "彭真",
+      "era": "现代",
+      "note": "其故居为临汾人文旅游景点",
+      "source": "https://zh.wikipedia.org/wiki/临汾市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "晋南威风锣鼓",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐类，项目编号 Ⅱ-56，申报地区或单位：山西省临汾市，保护单位：临汾市群众艺术馆。"
+    },
+    {
+      "name": "蒲州梆子",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-19，申报地区或单位：山西省临汾市，保护单位：临汾蒲剧院。"
+    },
+    {
+      "name": "眉户（晋南眉户）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统戏剧类，项目编号 Ⅳ-99，申报地区或单位：山西省临汾市，保护单位：临汾市眉户剧艺术研究中心。"
+    },
+    {
+      "name": "木版年画（平阳木版年画）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-65，申报地区或单位：山西省临汾市，保护单位：临汾市平阳木版年画博物馆。"
+    },
+    {
+      "name": "家具制作技艺（晋作家具制作技艺）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统技艺类，项目编号 Ⅷ-45，申报地区或单位：山西省临汾市，保护单位：山西唐人居古典家居文化有限公司。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "小麦",
+      "note": "大宗农作物，临汾素称“棉麦之乡”“膏腴之地”"
+    },
+    {
+      "name": "玉米",
+      "note": "与小麦同为临汾大宗农作物"
+    },
+    {
+      "name": "苹果",
+      "note": "临汾盛产的水果之一"
+    },
+    {
+      "name": "红枣",
+      "note": "临汾盛产的果品之一"
+    },
+    {
+      "name": "核桃",
+      "note": "临汾盛产的果品之一"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "141002",
+      "name": "尧都区"
+    },
+    {
+      "adcode": "141021",
+      "name": "曲沃县"
+    },
+    {
+      "adcode": "141022",
+      "name": "翼城县"
+    },
+    {
+      "adcode": "141023",
+      "name": "襄汾县"
+    },
+    {
+      "adcode": "141024",
+      "name": "洪洞县"
+    },
+    {
+      "adcode": "141025",
+      "name": "古县"
+    },
+    {
+      "adcode": "141026",
+      "name": "安泽县"
+    },
+    {
+      "adcode": "141027",
+      "name": "浮山县"
+    },
+    {
+      "adcode": "141028",
+      "name": "吉县"
+    },
+    {
+      "adcode": "141029",
+      "name": "乡宁县"
+    },
+    {
+      "adcode": "141030",
+      "name": "大宁县"
+    },
+    {
+      "adcode": "141031",
+      "name": "隰县"
+    },
+    {
+      "adcode": "141032",
+      "name": "永和县"
+    },
+    {
+      "adcode": "141033",
+      "name": "蒲县"
+    },
+    {
+      "adcode": "141034",
+      "name": "汾西县"
+    },
+    {
+      "adcode": "141081",
+      "name": "侯马市"
+    },
+    {
+      "adcode": "141082",
+      "name": "霍州市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/141000-1.jpg",
+      "caption": "临汾牛王庙元代戏台",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%89%9B%E7%8E%8B%E5%BA%99%E6%88%8F%E5%8F%B01.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E7%89%9B%E7%8E%8B%E5%BA%99%E6%88%8F%E5%8F%B01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/141000-2.jpg",
+      "caption": "临汾铁佛寺金顶宝塔",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%93%81%E4%BD%9B%E5%AF%BA%E9%87%91%E9%A1%B6%E5%AE%9D%E5%A1%944.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/85/%E9%93%81%E4%BD%9B%E5%AF%BA%E9%87%91%E9%A1%B6%E5%AE%9D%E5%A1%944.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/141000-3.jpg",
+      "caption": "东羊后土庙",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E7%BE%8A%E5%90%8E%E5%9C%9F%E5%BA%99.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bd/%E4%B8%9C%E7%BE%8A%E5%90%8E%E5%9C%9F%E5%BA%99.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "临汾市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/临汾市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "临汾市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

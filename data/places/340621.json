@@ -160,7 +160,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340621-1.jpg",
+      "caption": "柳孜运河码头遗址（隋唐大运河）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260131_Canal_Site_at_Liuzi_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2f/20260131_Canal_Site_at_Liuzi_03.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "濉溪县 — 维基百科",

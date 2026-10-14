@@ -1,0 +1,111 @@
+{
+  "adcode": "141026",
+  "name": "安泽县",
+  "alias": "隋至民国初曾称岳阳县",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    112.251372,
+    36.146032
+  ],
+  "status": "草稿",
+  "summary": "安泽县在山西省南部、黄河支流沁河中上游，是临汾市下辖的县，县人民政府驻府城镇。安泽古为春秋时期荀子的故乡，煤炭与森林资源丰富，是有名的生态县，全球79%的连翘产于此地。",
+  "stats": {
+    "人口": "75,574（2020年11月1日七普常住人口）",
+    "驻地": "府城镇",
+    "行政区划": "4镇、3乡",
+    "资源": "煤矿、森林资源丰富，为有名的生态县",
+    "特产": "安泽连翘（中国地理标志产品），全球79%的连翘产于此地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "安泽古为春秋时期荀子的故乡。北魏置安泽县，隋改岳阳县。元朝时属晋宁路，其间猗氏县曾并入岳阳县，后岳阳县与和川县合并仍称岳阳县。明朝时属平阳府，清朝仍属平阳府，考评为“简”。民国初年废府州厅改县后，属河东道；1914年6月因与湖南岳阳县同名，复名安泽县。1949年前属山西省第十二行政督察区，1949年后历属临汾专区、晋南专区、临汾地区、临汾市。1971年，划出古县。",
+  "timeline": [
+    {
+      "period": "北魏",
+      "event": "置安泽县",
+      "source": "https://zh.wikipedia.org/wiki/安泽县"
+    },
+    {
+      "period": "隋",
+      "event": "改称岳阳县",
+      "source": "https://zh.wikipedia.org/wiki/安泽县"
+    },
+    {
+      "period": "元",
+      "event": "属晋宁路，县境与猗氏县、和川县分合",
+      "source": "https://zh.wikipedia.org/wiki/安泽县"
+    },
+    {
+      "period": "1914年6月",
+      "event": "因与湖南岳阳县同名，复名安泽县",
+      "source": "https://zh.wikipedia.org/wiki/安泽县"
+    },
+    {
+      "period": "1971年",
+      "event": "划出古县",
+      "source": "https://zh.wikipedia.org/wiki/安泽县"
+    }
+  ],
+  "layout": "县境处黄河支流沁河中上游；瓦日铁路设安泽站，309国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "郎寨砖塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "安泽县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "麻衣寺砖塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "安泽县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小李村太岳行署旧址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "安泽县",
+      "desc": "1942～1944年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "荀子",
+      "note": "文称安泽古为春秋时期荀子的故乡",
+      "era": "",
+      "source": "https://zh.wikipedia.org/wiki/安泽县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "安泽县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安泽县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "安泽县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

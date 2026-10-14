@@ -1,0 +1,237 @@
+{
+  "adcode": "140702",
+  "name": "榆次区",
+  "alias": "魏榆、中都、涂水",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    112.740056,
+    37.6976
+  ],
+  "status": "草稿",
+  "summary": "山西省晋中市市辖区，晋中市人民政府驻地，位于山西省中部、太行山西麓晋中盆地边缘，距省城太原25公里。全区面积约1318平方公里，2024年末常住人口94.80万。境内有常家庄园、榆次老城、后沟古村落等名胜。",
+  "stats": {
+    "面积": "约 1,318 平方公里",
+    "人口": "94.80 万（2024 年末）",
+    "GDP": "479.5 亿元（2024 年）",
+    "古称": "魏榆、中都、涂水",
+    "下辖": "9 街道、5 镇、4 乡（2021 年）"
+  },
+  "climate": {
+    "气候类型": "温带大陆性干旱气候，年平均气温 9.8℃，降雨量 418—483 毫米，年日照时数 2662 小时，无霜期 158 天。"
+  },
+  "admin": "",
+  "history": "榆次之地依《禹贡》为冀州之域，上古为榆州国。春秋时为晋国祁地七县之涂水邑，曾先后属中行氏、智氏；战国时智伯灭后属魏，称魏榆，后又入赵。秦庄襄王攻赵后置太原郡，榆次属之，此后历代多属太原郡（太原府）。北齐曾更名中都县；唐属北京太原府，又称南赵；北宋太平兴国四年至七年曾为并州府治。1954年5月改为榆次市，1957年城区设榆次市、城区以外设榆次县，1958年3月撤销榆次县并入榆次市。1963年榆次市恢复为榆次县，1971年8月复设榆次市，1983年撤销榆次县并入榆次市。1999年晋中地区改为晋中市，榆次市改称晋中市榆次区。2021年撤销什贴镇，整建制并入乌金山镇。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "为晋国祁地七县之涂水邑，曾先后属中行氏、智氏",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "period": "北齐",
+      "event": "更名中都县",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "period": "北宋",
+      "event": "太平兴国四年至七年为并州府治",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "period": "1954年5月",
+      "event": "改为榆次市",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "period": "1958年3月",
+      "event": "撤销榆次县，并入榆次市",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "period": "1983年",
+      "event": "撤销榆次县，并入榆次市",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "period": "1999年",
+      "event": "晋中地区改为晋中市，榆次市改称晋中市榆次区",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "period": "2021年",
+      "event": "撤销什贴镇，整建制并入乌金山镇",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    }
+  ],
+  "layout": "地处太行山西麓、晋中盆地边缘，境内主要河流有潇河、涂河、涧河。距省城太原25公里、距太原飞机场14公里；石太、同蒲、太焦、太中银铁路与太旧高速公路、108国道过境，区内主要客运车站有榆次站和晋中站。",
+  "customs": "榆次庙会百姓俗称「赶会」，与传统市集相比规模较大、日期较固定，一般在神庙搭台唱戏，有一日小会与三五日大会之别；传统最大庙会为每年旧历五月的城隍庙会，时长可持续月余，今已失传。榆次话属晋语并州片，有平、上、去、阴入、阳入五个声调，境内口音从北到南、从东到西均有较明显差异，但基本可顺畅通话。",
+  "sights": [
+    {
+      "name": "常家庄园",
+      "level": "",
+      "where": "车辋村",
+      "desc": "清代晋商常氏家族在故乡所建城堡式民间建筑群，经200余年修建，现有房屋1500余间、楼房50余座、园林13处",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "name": "榆次老城",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "name": "乌金山森林公园",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "name": "后沟古村落",
+      "level": "",
+      "where": "榆次区东部",
+      "desc": "保存完整的原生态村落，历史最早可追溯到1000多年前的唐代，全村90多户、270余居住人口",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "name": "榆次县衙",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    }
+  ],
+  "people": [
+    {
+      "name": "夸父（榆罔氏）",
+      "era": "上古神话",
+      "note": "《山海经》所载追赶太阳的巨人，「夸父追日」典故原型，文章人物一节将其系于榆次",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "name": "盖聂",
+      "era": "",
+      "note": "文章人物一节所列榆次历史人物，仅列其名",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "name": "刘知远",
+      "era": "五代（895—948）",
+      "note": "后汉高祖、五代后汉开国皇帝，榆次西左付村人",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "name": "张彪",
+      "era": "清末民初（1860—1927）",
+      "note": "清末湖北提督兼驻武昌新建陆军第八镇统制，山西榆次人，张之洞亲信",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    },
+    {
+      "name": "王平格",
+      "era": "晚清",
+      "note": "晚清官员、学者",
+      "source": "https://zh.wikipedia.org/wiki/榆次区"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "民间社火（南庄无根架火）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "民俗类，项目编号 Ⅹ-54，申报地区或单位：山西省晋中市榆次区，保护单位：榆次南庄宏义架火美术工艺厂。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "怀仁陈醋",
+      "note": "特产陈醋"
+    },
+    {
+      "name": "灌肠",
+      "note": "特产小吃"
+    },
+    {
+      "name": "三郝瓜",
+      "note": "特产瓜果"
+    },
+    {
+      "name": "长凝蒜",
+      "note": "特产大蒜"
+    },
+    {
+      "name": "上戈小白梨",
+      "note": "特产梨"
+    },
+    {
+      "name": "峪头南瓜",
+      "note": "特产南瓜"
+    },
+    {
+      "name": "什贴小米",
+      "note": "特产小米"
+    },
+    {
+      "name": "剔羹",
+      "note": "特产小吃"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140702-1.jpg",
+      "caption": "榆次常家庄园常氏宗祠",
+      "credit": "颐园新居",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B8%B8%E5%AE%B6%E5%BA%84%E5%9B%AD%E7%A5%A0%E5%A0%82_20130212.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%E5%B8%B8%E5%AE%B6%E5%BA%84%E5%9B%AD%E7%A5%A0%E5%A0%82_20130212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140702-2.jpg",
+      "caption": "常家庄园街景",
+      "credit": "颐园新居",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B8%B8%E5%AE%B6%E5%BA%84%E5%9B%AD%E8%A1%97%E6%99%AF_20130212.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/49/%E5%B8%B8%E5%AE%B6%E5%BA%84%E5%9B%AD%E8%A1%97%E6%99%AF_20130212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140702-3.jpg",
+      "caption": "常家庄园静园（听雨轩与观稼阁）",
+      "credit": "颐园新居",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B8%B8%E5%AE%B6%E5%BA%84%E5%9B%AD%E9%9D%99%E5%9B%AD_20130212.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E5%B8%B8%E5%AE%B6%E5%BA%84%E5%9B%AD%E9%9D%99%E5%9B%AD_20130212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "榆次区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/榆次区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "榆次区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

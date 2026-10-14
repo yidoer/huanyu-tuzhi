@@ -1,0 +1,157 @@
+{
+  "adcode": "141021",
+  "name": "曲沃县",
+  "alias": "",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    111.475529,
+    35.641387
+  ],
+  "status": "草稿",
+  "summary": "曲沃县位于山西省南部，是临汾市下辖的县，县政府驻乐昌镇，人口约22万人。境内有丰富的铁矿资源和大量地下文物。古时为晋国要地，晋昭侯封公子成师于此，其后代武公发动“曲沃代翼”成为晋武公。",
+  "stats": {
+    "人口": "约22万（文中概数）；216,595（2020年11月1日七普常住人口）",
+    "驻地": "乐昌镇",
+    "行政区划": "5镇、2乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "曲沃古时为晋国的要地，晋昭侯封公子成师（曲沃桓叔）于此，成师的后人武公发动“曲沃代翼”，代晋为国君，成为晋武公。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "晋昭侯封公子成师于曲沃，其后人武公发动“曲沃代翼”，成为晋武公",
+      "source": "https://zh.wikipedia.org/wiki/曲沃县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "曲村—天马遗址",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "曲沃县、翼城县",
+      "desc": "商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大悲院",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "曲沃县",
+      "desc": "宋、金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "羊舌墓地",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "曲沃县",
+      "desc": "西周至春秋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东许三清庙献殿",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "曲沃县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南林交龙泉寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "曲沃县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "曲沃薛家大院",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "曲沃县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "晋献公",
+      "note": "晋国国君",
+      "era": "",
+      "source": "https://zh.wikipedia.org/wiki/曲沃县"
+    },
+    {
+      "name": "晋文公",
+      "note": "晋国国君",
+      "era": "",
+      "source": "https://zh.wikipedia.org/wiki/曲沃县"
+    },
+    {
+      "name": "尸佼",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/曲沃县"
+    },
+    {
+      "name": "师旷",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/曲沃县"
+    },
+    {
+      "name": "卫周祚",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/曲沃县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "碗碗腔（曲沃碗碗腔）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统戏剧类，项目编号 Ⅳ-49，申报地区或单位：山西省曲沃县，保护单位：曲沃县晋韵碗碗腔演艺有限责任公司。"
+    },
+    {
+      "name": "傩戏（任庄扇鼓傩戏）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统戏剧类，项目编号 Ⅳ-89，申报地区或单位：山西省曲沃县，保护单位：曲沃县文化馆。"
+    },
+    {
+      "name": "曲沃琴书",
+      "level": "国家级（第三批，2011）",
+      "note": "曲艺类，项目编号 Ⅴ-100，申报地区或单位：山西省曲沃县，保护单位：曲沃县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "曲沃县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/曲沃县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "曲沃县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

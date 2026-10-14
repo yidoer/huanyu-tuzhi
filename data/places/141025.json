@@ -1,0 +1,137 @@
+{
+  "adcode": "141025",
+  "name": "古县",
+  "alias": "",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    111.920207,
+    36.26855
+  ],
+  "status": "草稿",
+  "summary": "古县是山西省临汾市辖下的县，位于临汾市东北部、霍山南麓，处汾河、洪安涧河中上游，面积1206平方公里，县政府驻岳阳镇。1971年由安泽、浮山两县部分乡镇析置设县。",
+  "stats": {
+    "面积": "1,206 平方公里",
+    "人口": "91,798（2010年六普）；79,816（2020年11月1日七普常住人口）",
+    "GDP": "62.45亿元（2012年）",
+    "驻地": "岳阳镇",
+    "行政区划": "4镇、3乡",
+    "邻接": "东邻安泽，西接洪洞，南接尧都、浮山，北交霍州、沁源",
+    "海拔": "平均663米",
+    "邮政编码": "042400",
+    "电话区号": "0357"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "北魏建义元年（528年）境内建县，取安吉、泽泉两村名之首字定名安泽县，治古岳村（今古阳镇古阳村），属义宁郡。隋大业二年（606年）改称岳阳县，以地处太岳山（霍山）南麓而得名，属临汾郡。唐贞观六年（632年）移治岳阳城（今岳阳镇城关村），属晋州；北宋政和六年（1116年）改晋州为平阳府。元至正二年（1342年）冀氏、和川两县并入岳阳县，至正四年（1344年）一度改称冀氏县，至正十三年（1353年）复名岳阳县。明、清时岳阳县治岳阳城，属平阳府。民国三年（1914年）因与湖南岳阳重名，岳阳县改称安泽县。抗日战争时期（1938—1941年）分设安泽、岳阳、冀氏三县，1942年4月合并为安泽县；1971年8月从安泽县划出七乡、浮山县划出三乡另设古县，建治于岳阳。1973年在老县城南部建成新县城。",
+  "timeline": [
+    {
+      "period": "北魏建义元年（528年）",
+      "event": "境内建安泽县，治古岳村，属义宁郡",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    },
+    {
+      "period": "隋大业二年（606年）",
+      "event": "改称岳阳县，以地处太岳山南麓得名",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    },
+    {
+      "period": "唐贞观六年（632年）",
+      "event": "移治岳阳城（今岳阳镇城关村）",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    },
+    {
+      "period": "元至正二年（1342年）",
+      "event": "冀氏县、和川县并入岳阳县",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    },
+    {
+      "period": "1914年",
+      "event": "因与湖南岳阳重名，岳阳县改称安泽县",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    },
+    {
+      "period": "1942年4月",
+      "event": "安泽、岳阳、冀氏三县合并为安泽县，治义井村",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    },
+    {
+      "period": "1971年8月",
+      "event": "从安泽县划出七乡、浮山县划出三乡另设古县，建治于岳阳",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    },
+    {
+      "period": "1973年",
+      "event": "在老县城南部建成新县城",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    }
+  ],
+  "layout": "县境位于临汾市东北部、霍山南麓，处汾河、洪安涧河中上游，洪安涧河由东北至西南汇入汾河；309国道、341国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "热留关帝庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "古县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三合牡丹",
+      "level": "",
+      "where": "",
+      "desc": "誉为“天下第一牡丹”",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    },
+    {
+      "name": "蔺相如墓",
+      "level": "",
+      "where": "",
+      "desc": "文列古县风景名胜",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    },
+    {
+      "name": "延庆观",
+      "level": "",
+      "where": "",
+      "desc": "文列古县风景名胜",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    }
+  ],
+  "people": [
+    {
+      "name": "蔺相如",
+      "note": "文列古县名人，境内有蔺相如墓",
+      "era": "",
+      "source": "https://zh.wikipedia.org/wiki/古县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "古县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/古县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "古县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

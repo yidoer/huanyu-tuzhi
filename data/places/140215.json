@@ -1,0 +1,160 @@
+{
+  "adcode": "140215",
+  "name": "云州区",
+  "alias": "",
+  "level": "county",
+  "parent": "140200",
+  "center": [
+    113.61244,
+    40.040295
+  ],
+  "status": "草稿",
+  "summary": "云州区位于山西省北部、大同盆地东北、桑干河上游，是大同市所辖的一个市辖区，区人民政府驻西坪镇坪邑东街1号。总面积1,501平方公里。第七次全国人口普查常住人口151,087人（2020年11月）。前身为大同县，2018年2月撤县设区；境内有大同火山群、大同土林等旅游资源。",
+  "stats": {
+    "面积": "1,501 平方公里",
+    "人口": "151,087 人（2020 年 11 月 1 日零时，第七次人口普查常住人口）",
+    "政府驻地": "西坪镇坪邑东街 1 号",
+    "行政区划": "3 个镇、6 个乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "汉朝置平城县；唐代为云中县。辽重熙十七年（1048年），析云中县地置大同县。1954年与怀仁县合并，称大仁县。1959年11月划为古城区，后改为大同县，归大同市管辖。1965年8月划归雁北地区，1993年复归大同市管辖。2018年2月9日，国务院批复撤销大同县，设立大同市云州区，以原大同县的行政区域为云州区的行政区域。",
+  "timeline": [
+    {
+      "period": "汉朝",
+      "event": "置平城县。",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "period": "唐代",
+      "event": "为云中县。",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "period": "辽重熙十七年（1048年）",
+      "event": "析云中县地置大同县。",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "period": "1954年",
+      "event": "与怀仁县合并，称大仁县。",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "period": "1959年",
+      "event": "11月划为古城区，后改为大同县，归大同市管辖。",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "period": "1965年",
+      "event": "8月划归雁北地区。",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "period": "1993年",
+      "event": "复归大同市管辖。",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "period": "2018年2月",
+      "event": "国务院批复撤销大同县、设立大同市云州区。",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大同火山群",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "name": "大同土林",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "name": "吕家大院",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "name": "册田水库",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "name": "许堡古城",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "name": "昊天寺",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "name": "大同睡佛",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    },
+    {
+      "name": "采凉山",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    }
+  ],
+  "people": [
+    {
+      "name": "李殿林",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/云州区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "云州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "云州区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

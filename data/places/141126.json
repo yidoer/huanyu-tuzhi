@@ -1,0 +1,139 @@
+{
+  "adcode": "141126",
+  "name": "石楼县",
+  "alias": "",
+  "level": "county",
+  "parent": "141100",
+  "center": [
+    110.837119,
+    36.999426
+  ],
+  "status": "草稿",
+  "summary": "石楼县是山西省吕梁市所辖县，位于吕梁山西麓、黄河东岸，县人民政府驻灵泉镇，因县东有通天山石叠如楼而得名。第七次人口普查常住人口96,808人（2020年）。县有「红枣之乡」「文物大县」之称，「天下黄河第一湾」被誉为山西十大景之一。",
+  "stats": {
+    "面积": "1,808 平方公里（信息框作 1,736 平方公里）",
+    "人口": "96,808 人（2020 年，第七次全国人口普查常住人口）",
+    "人口（2010 年）": "111,814 人（第六次全国人口普查常住人口）",
+    "别称": "红枣之乡、文物大县",
+    "邻接": "东以黄云山、石楼山为界与交口县相邻，南与隰县、永和县接壤，北与中阳县、柳林县毗连，西隔黄河与陕西省清涧县相望",
+    "政府驻地": "灵泉镇",
+    "行政区划": "4 个镇、5 个乡",
+    "交通": "瓦日铁路设石楼县站；340 国道、省道 321 过境",
+    "邮政编码": "032500",
+    "电话区号": "0358"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "汉高祖十一年（前196年）封宣义为土军侯，武帝元朔三年（前127年）封代共王子郢客为土军侯，后置土军县，属西河郡，东汉废。北魏太平真君九年（448年）置岭西县，为吐京郡治；太和二十一年（497年）改名吐京县。隋开皇十八年（598年）改名石楼县，以县东南有石楼山得名。曾为国家级贫困县（已退出）。",
+  "timeline": [
+    {
+      "period": "汉高祖十一年（前196年）",
+      "event": "封宣义为土军侯，后置土军县，属西河郡",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    },
+    {
+      "period": "汉武帝元朔三年（前127年）",
+      "event": "封代共王子郢客为土军侯",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    },
+    {
+      "period": "东汉",
+      "event": "土军县废",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    },
+    {
+      "period": "北魏太平真君九年（448年）",
+      "event": "置岭西县，为吐京郡治",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    },
+    {
+      "period": "北魏太和二十一年（497年）",
+      "event": "改名吐京县",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    },
+    {
+      "period": "隋开皇十八年（598年）",
+      "event": "改名石楼县，以县东南有石楼山得名",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "兴东垣东岳庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "石楼县",
+      "desc": "金—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天下黄河第一湾",
+      "level": "山西十大景之一",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    },
+    {
+      "name": "仁泉寺",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    },
+    {
+      "name": "凤山寺",
+      "level": "石楼县文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    }
+  ],
+  "people": [
+    {
+      "name": "高富有",
+      "era": "",
+      "note": "中华人民共和国官员",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    },
+    {
+      "name": "宋彬",
+      "era": "",
+      "note": "文章名人栏所列，未详注事迹",
+      "source": "https://zh.wikipedia.org/wiki/石楼县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "石楼红枣",
+      "note": "石楼县有「红枣之乡」之称"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "石楼县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/石楼县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "石楼县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

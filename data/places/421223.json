@@ -125,11 +125,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%E5%B4%87%E9%98%B3%E9%93%9C%E9%BC%9305187.jpg",
+      "src": "assets/img/421223-1.jpg",
       "caption": "崇阳铜鼓（1977 年崇阳县出土，现藏湖北省博物馆）",
       "credit": "Augusthaiho",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:崇阳铜鼓05187.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:崇阳铜鼓05187.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%E5%B4%87%E9%98%B3%E9%93%9C%E9%BC%9305187.jpg"
     }
   ],
   "sources": [

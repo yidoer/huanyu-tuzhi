@@ -189,7 +189,32 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340124-1.jpg",
+      "caption": "安徽省庐江中学逸夫教学楼 01",
+      "credit": "W1174773931",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E7%9C%81%E5%BA%90%E6%B1%9F%E4%B8%AD%E5%AD%A6%E9%80%B8%E5%A4%AB%E6%95%99%E5%AD%A6%E6%A5%BC_01.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/26/%E5%AE%89%E5%BE%BD%E7%9C%81%E5%BA%90%E6%B1%9F%E4%B8%AD%E5%AD%A6%E9%80%B8%E5%A4%AB%E6%95%99%E5%AD%A6%E6%A5%BC_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340124-2.jpg",
+      "caption": "庐江县新渡乡青阳七队斗门荡【青阳下荡】 - panoramio",
+      "credit": "Meditation",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BA%90%E6%B1%9F%E5%8E%BF%E6%96%B0%E6%B8%A1%E4%B9%A1%E9%9D%92%E9%98%B3%E4%B8%83%E9%98%9F%E6%96%97%E9%97%A8%E8%8D%A1%E3%80%90%E9%9D%92%E9%98%B3%E4%B8%8B%E8%8D%A1%E3%80%91_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E5%BA%90%E6%B1%9F%E5%8E%BF%E6%96%B0%E6%B8%A1%E4%B9%A1%E9%9D%92%E9%98%B3%E4%B8%83%E9%98%9F%E6%96%97%E9%97%A8%E8%8D%A1%E3%80%90%E9%9D%92%E9%98%B3%E4%B8%8B%E8%8D%A1%E3%80%91_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340124-3.jpg",
+      "caption": "安徽庐江县 青阳4队村路 - panoramio",
+      "credit": "Meditation",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E5%BA%90%E6%B1%9F%E5%8E%BF_%E9%9D%92%E9%98%B34%E9%98%9F%E6%9D%91%E8%B7%AF_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E5%AE%89%E5%BE%BD%E5%BA%90%E6%B1%9F%E5%8E%BF_%E9%9D%92%E9%98%B34%E9%98%9F%E6%9D%91%E8%B7%AF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "庐江县 — 维基百科",
@@ -213,5 +238,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-14"
 }

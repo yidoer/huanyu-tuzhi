@@ -1,0 +1,102 @@
+{
+  "adcode": "141002",
+  "name": "尧都区",
+  "alias": "",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    111.522945,
+    36.080366
+  ],
+  "status": "草稿",
+  "summary": "尧都区是山西省临汾市所辖的一个市辖区，总面积1307平方公里，区人民政府驻华州路1号。相传是尧都所在，也是尧禅让天下给舜的地方；区内金殿镇为古代平阳县治所，历代为平阳郡（今临汾市及周围）郡治。",
+  "stats": {
+    "面积": "1307 平方公里",
+    "人口": "959,198 人（2020 年七普，11 月 1 日零时）",
+    "下辖": "10 个街道、10 个镇、6 个乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "尧都区相传是尧都，也是尧禅让天下给舜的地方。区内金殿镇是古代平阳县所在地，历代是平阳郡（今临汾市及周围）的郡治。",
+  "timeline": [
+    {
+      "period": "上古",
+      "event": "相传尧都在此，尧在此禅让天下给舜",
+      "source": "https://zh.wikipedia.org/wiki/尧都区"
+    },
+    {
+      "period": "古代",
+      "event": "今金殿镇为平阳县治所，历代为平阳郡郡治",
+      "source": "https://zh.wikipedia.org/wiki/尧都区"
+    }
+  ],
+  "layout": "区人民政府驻华州路1号。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "华门",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/尧都区"
+    },
+    {
+      "name": "龙子祠",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/尧都区"
+    }
+  ],
+  "people": [
+    {
+      "name": "尧",
+      "era": "传说时代",
+      "note": "相传尧都所在，并在此禅让天下给舜",
+      "source": "https://zh.wikipedia.org/wiki/尧都区"
+    },
+    {
+      "name": "舜",
+      "era": "传说时代",
+      "note": "相传在此受尧禅让",
+      "source": "https://zh.wikipedia.org/wiki/尧都区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/141002-1.jpg",
+      "caption": "尧都区华门",
+      "credit": "Yanxutong1215",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E9%97%A8.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/42/%E5%8D%8E%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "尧都区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/尧都区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "尧都区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

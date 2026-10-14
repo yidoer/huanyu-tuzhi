@@ -1,0 +1,192 @@
+{
+  "adcode": "140923",
+  "name": "代县",
+  "alias": "古称广武县、雁门县",
+  "level": "county",
+  "parent": "140900",
+  "center": [
+    112.962519,
+    39.065138
+  ],
+  "status": "草稿",
+  "summary": "代县是山西省忻州市下辖的县，位于山西省东北部、长城雁门关脚下，1994年被定为国家历史文化名城。县境多为山地，地势险要，是中国古代史上最重要的军事要塞之一，两千多年来共发生了一百五十多起战争，李牧、薛仁贵、郭子仪、杨业等历代名将都曾镇守代州。2020年第七次人口普查常住人口178,870人；李白、陈子昂、王昌龄、范仲淹等历代文人骚士曾在此登临怀古，留下不少著名诗篇。",
+  "stats": {
+    "人口": "178,870 人（2020 年七普）",
+    "政府驻地": "雁门关镇",
+    "行政区划": "7 个镇、4 个乡",
+    "军事地位": "历来为中国北方军事重镇，中国古代史上最重要的军事要塞之一；两千多年来共发生 150 多起战争",
+    "经济": "以农业和采矿业为主：滹沱河沿岸盆地土地较肥沃，主产小麦、谷子、高粱、玉米；盛产辣椒干，为中国四大辣椒产地之一；铁矿含铁量较高，采矿业为支柱产业",
+    "交通": "京原铁路设代县站，大西高速铁路设雁门关站；G55 高速公路与 108 国道过境"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西汉置广武县，东汉时为雁门郡治。隋雁门郡改为代州，广武县改名为雁门县。金后期为蒙古占领，省雁门县入代州。清雍正年间升为代州直隶州，1912年废州改称代县，现隶属忻州市管辖。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置广武县",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    },
+    {
+      "period": "东汉",
+      "event": "为雁门郡治",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    },
+    {
+      "period": "隋",
+      "event": "雁门郡改为代州，广武县改名为雁门县",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    },
+    {
+      "period": "金后期",
+      "event": "为蒙古占领，省雁门县入代州",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    },
+    {
+      "period": "清雍正年间",
+      "event": "升为代州直隶州",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    },
+    {
+      "period": "1912年",
+      "event": "废州改称代县",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    }
+  ],
+  "layout": "县境多为山地，地势险要；县境中部滹沱河沿岸有一片盆地，土地较为肥沃。",
+  "customs": "当地民间艺术如剪纸、绘画等亦颇有特色",
+  "sights": [
+    {
+      "name": "阿育王塔",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "代县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "边靖楼",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "代县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "长城—雁门关",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "代县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "代县文庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "代县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "代州城墙",
+      "level": "",
+      "where": "代州城",
+      "desc": "现存城墙修建于明朝初期，墙体基本保存完整",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    }
+  ],
+  "people": [
+    {
+      "name": "李牧",
+      "era": "",
+      "note": "曾镇守代州的历代名将（文章所列）",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    },
+    {
+      "name": "薛仁贵",
+      "era": "",
+      "note": "曾镇守代州的历代名将（文章所列）",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    },
+    {
+      "name": "郭子仪",
+      "era": "",
+      "note": "曾镇守代州的历代名将（文章所列）",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    },
+    {
+      "name": "杨业",
+      "era": "",
+      "note": "曾镇守代州的历代名将（文章所列）",
+      "source": "https://zh.wikipedia.org/wiki/代县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "抬阁（芯子、铁枝、飘色）（峨口挠阁）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-87，申报地区或单位：山西省代县，保护单位：代县文化艺术馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "辣椒干",
+      "note": "代县盛产辣椒干，是中国四大辣椒产地之一"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140923-1.jpg",
+      "caption": "代县雁门关长城",
+      "credit": "wanghongliu",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9B%81%E9%97%A8%E5%85%B3%E9%99%84%E8%BF%91%E7%9A%84%E9%95%BF%E5%9F%8E_great_wall,_Yan_Men_Guan_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%E9%9B%81%E9%97%A8%E5%85%B3%E9%99%84%E8%BF%91%E7%9A%84%E9%95%BF%E5%9F%8E_great_wall%2C_Yan_Men_Guan_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140923-2.jpg",
+      "caption": "代县边靖楼（全国重点文物保护单位）",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BE%B9%E9%9D%96%E6%A5%BC%E5%8D%97%E9%9D%A2.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E8%BE%B9%E9%9D%96%E6%A5%BC%E5%8D%97%E9%9D%A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140923-3.jpg",
+      "caption": "代县文庙大成殿",
+      "credit": "冲之",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E8%A5%BF%E4%BB%A3%E5%8E%BF%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E6%AE%BF.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%E5%B1%B1%E8%A5%BF%E4%BB%A3%E5%8E%BF%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E6%AE%BF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "代县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/代县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "代县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

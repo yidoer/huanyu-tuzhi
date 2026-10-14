@@ -1,0 +1,253 @@
+{
+  "adcode": "140825",
+  "name": "新绛县",
+  "alias": "古称绛州；州城因形似一头牛而被称为卧牛城",
+  "level": "county",
+  "parent": "140800",
+  "center": [
+    111.225205,
+    35.613697
+  ],
+  "status": "草稿",
+  "summary": "新绛县古称绛州，位于山西省中部偏南、汾河下游，西倚吕梁山脉，隶属运城市，县人民政府驻龙兴镇。1994年被授予国家历史文化名城称号，是历史上著名的手工业和戏曲之城。2020年第七次人口普查常住人口226,871人。",
+  "stats": {
+    "人口": "226,871 人（2020 年七普）",
+    "政府驻地": "龙兴镇",
+    "行政区划": "下辖 9 个镇",
+    "历史文化名城": "国家历史文化名城（1994年授予）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "新绛古称绛州。春秋时这里称“绛”，是与晋阳（太原）、平阳（临汾）齐名的晋国重要都市；晋景公在位期间晋国从绛迁都于新田，此后称原都城为故绛、新迁都城为新绛，是为“新绛”一名的最初由来（当时的新绛主要在今侯马境内，只是部分地区与今新绛东部接壤）。战国时属魏国，名汾城；北魏始置东雍州，北周改名为绛州；隋唐时设正平县，属绛州总管府；明初正平县省入绛州；1912年废州置县，因当时已有绛县，故定名新绛。古代新绛为汾河和驿道交汇之所，是北方重要的水陆码头，以先进的铸造业和多种手工业闻名于世，有“七十二行，行行皆兴”之誉。唐朝时这里是朝廷的铸钱重地，产能约占全国的三成并设有钱监；宋代当地铸有三口万斤大铁钟，现存绛州大堂钟楼内。唐至清代绛州所产纱布一直是宫廷贡品，文房器具、漆器、刺绣、皮革、雕版印刷、制药等行业也非常发达，民间有“南绛北代（代县），忻州不赖”的说法，至今经济仍以手工业为主。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "称“绛”，为与晋阳、平阳齐名的晋国重要都市；晋迁都新田后，原都城称故绛、新田称新绛",
+      "source": "https://zh.wikipedia.org/wiki/新绛县"
+    },
+    {
+      "period": "战国",
+      "event": "属魏国，名汾城",
+      "source": "https://zh.wikipedia.org/wiki/新绛县"
+    },
+    {
+      "period": "北魏",
+      "event": "始置东雍州",
+      "source": "https://zh.wikipedia.org/wiki/新绛县"
+    },
+    {
+      "period": "北周",
+      "event": "改名为绛州",
+      "source": "https://zh.wikipedia.org/wiki/新绛县"
+    },
+    {
+      "period": "隋唐",
+      "event": "设正平县，属绛州总管府；唐代为朝廷铸钱重地，产能约占全国三成",
+      "source": "https://zh.wikipedia.org/wiki/新绛县"
+    },
+    {
+      "period": "明初",
+      "event": "正平县省入绛州",
+      "source": "https://zh.wikipedia.org/wiki/新绛县"
+    },
+    {
+      "period": "1912年",
+      "event": "废州置县，因当时已有绛县，故定名新绛",
+      "source": "https://zh.wikipedia.org/wiki/新绛县"
+    },
+    {
+      "period": "1994年",
+      "event": "被授予国家历史文化名城称号",
+      "source": "https://zh.wikipedia.org/wiki/新绛县"
+    }
+  ],
+  "layout": "县城龙兴镇即古绛州城，因形似一头牛而被称为卧牛城：纵贯南北的大街为牛脊梁骨，两边的几十条街巷为牛肋骨，城东西各有一大片水池为牛眼，北部的唐塔为牛尾。现城池为元代重建，但城内依然有大片历史街区和古建筑留有唐代风貌；城西北有绛守居园池。",
+  "customs": "绛州历史上戏曲演出极其繁盛，1950年时城内就有戏台16座，全县达500多座。从唐代流传下来的绛州鼓乐民俗色彩浓郁，天下闻名：相传唐初李世民击败刘武周后，当地居民擂大鼓、奏《秦王破阵乐》以表庆祝，从此世代相传，便成为绛州鼓乐。此外还有丰富多彩的民间社火表演和蒲剧演出。",
+  "sights": [
+    {
+      "name": "绛州大堂",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "新绛县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "福胜寺",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "新绛县",
+      "desc": "元、明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "稷益庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "新绛县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "白台寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "新绛县",
+      "desc": "金至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乔沟头玉皇庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "新绛县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙香关帝庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "新绛县",
+      "desc": "元至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "新绛龙兴寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "新绛县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三官庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "新绛县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "冯古庄墓地",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "新绛县",
+      "desc": "西周；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "泉掌关帝庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "新绛县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "绛州文庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "新绛县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北池稷王庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "新绛县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "新绛寿圣寺大殿",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "新绛县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "绛守居园池",
+      "level": "",
+      "where": "县城（古绛州城）西北",
+      "desc": "中国现存唯一的隋代园林遗址",
+      "source": "https://zh.wikipedia.org/wiki/新绛县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "绛州鼓乐",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐类，项目编号 Ⅱ-57，申报地区或单位：山西省新绛县，保护单位：山西绛州鼓乐艺术团。"
+    },
+    {
+      "name": "面花（新绛面塑）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-53，申报地区或单位：山西省新绛县，保护单位：新绛县文化馆。"
+    },
+    {
+      "name": "漆器髹饰技艺（绛州剔犀技艺）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统技艺类，项目编号 Ⅷ-127，申报地区或单位：山西省新绛县，保护单位：新绛县绛州漆器研究所。"
+    },
+    {
+      "name": "砚台制作技艺（澄泥砚制作技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-133，申报地区或单位：山西省新绛县。"
+    },
+    {
+      "name": "中医传统制剂方法（点舌丸制作技艺）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-4，申报地区或单位：山西省新绛县，保护单位：朗致集团双人药业有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140825-1.jpg",
+      "caption": "新绛福胜寺外景",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E8%83%9C%E5%AF%BA%E5%A4%96%E6%99%AF.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/17/%E7%A6%8F%E8%83%9C%E5%AF%BA%E5%A4%96%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140825-2.jpg",
+      "caption": "福胜寺弥陀殿",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E8%83%9C%E5%AF%BA%E5%BC%A5%E9%99%80%E6%AE%BF.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%E7%A6%8F%E8%83%9C%E5%AF%BA%E5%BC%A5%E9%99%80%E6%AE%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140825-3.jpg",
+      "caption": "福胜寺元代渡海观音悬塑",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%A1%E6%B5%B7%E8%A7%82%E9%9F%B3%E5%85%A8%E8%BA%AB%E7%85%A7.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%E6%B8%A1%E6%B5%B7%E8%A7%82%E9%9F%B3%E5%85%A8%E8%BA%AB%E7%85%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "新绛县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新绛县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "新绛县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

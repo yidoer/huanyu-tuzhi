@@ -56,7 +56,32 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340311-1.jpg",
+      "caption": "Beifei River at Duqiao, Huaishang, Bengbu （淮上区）",
+      "credit": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beifei_River_at_Duqiao,_Huaishang,_Bengbu_(20240611161158).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/97/Beifei_River_at_Duqiao%2C_Huaishang%2C_Bengbu_%2820240611161158%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340311-2.jpg",
+      "caption": "G36 Ningluo Expwy at Huaishang, Bengbu （淮上区）",
+      "credit": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:G36_Ningluo_Expwy_at_Huaishang,_Bengbu_(20260107130146).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6d/G36_Ningluo_Expwy_at_Huaishang%2C_Bengbu_%2820260107130146%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340311-3.jpg",
+      "caption": "Bengbu Huaishang",
+      "credit": "DKMcLaren",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bengbu_Huaishang.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bengbu_Huaishang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "蚌埠市 — 维基百科",
@@ -87,5 +112,5 @@
       "tier": "S0"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-14"
 }

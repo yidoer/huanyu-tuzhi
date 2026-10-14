@@ -92,7 +92,15 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E8%BF%8E%E6%B1%9F%E5%AF%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "迎江寺",
+      "credit": "Zhou Guanhuai",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BF%8E%E6%B1%9F%E5%AF%BA.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "迎江区 — 维基百科",

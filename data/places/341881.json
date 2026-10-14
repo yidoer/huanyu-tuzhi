@@ -177,7 +177,32 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341881-1.jpg",
+      "caption": "20250801 Ningguo City and Xijin River（宁国市）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250801_Ningguo_City_and_Xijin_River.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/96/20250801_Ningguo_City_and_Xijin_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341881-2.jpg",
+      "caption": "宁国市市政府办公楼 - panoramio",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%81%E5%9B%BD%E5%B8%82%E5%B8%82%E6%94%BF%E5%BA%9C%E5%8A%9E%E5%85%AC%E6%A5%BC_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%E5%AE%81%E5%9B%BD%E5%B8%82%E5%B8%82%E6%94%BF%E5%BA%9C%E5%8A%9E%E5%85%AC%E6%A5%BC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341881-3.jpg",
+      "caption": "宁国市港口水库景色 - panoramio",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%81%E5%9B%BD%E5%B8%82%E6%B8%AF%E5%8F%A3%E6%B0%B4%E5%BA%93%E6%99%AF%E8%89%B2_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%E5%AE%81%E5%9B%BD%E5%B8%82%E6%B8%AF%E5%8F%A3%E6%B0%B4%E5%BA%93%E6%99%AF%E8%89%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "宁国市 — 维基百科",
@@ -215,5 +240,5 @@
       "tier": "S0"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

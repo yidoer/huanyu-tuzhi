@@ -3,6 +3,7 @@
 用法：
     uv run python fetch_images.py --all              # 处理所有条目
     uv run python fetch_images.py --adcode 410100    # 只处理某条目
+    uv run python fetch_images.py --prefix 14        # 只处理某前缀（省级批量）
     uv run python fetch_images.py --all --dry-run    # 只报告，不下载
 
 只处理 images[].src 为 http(s) 外链的条目；下载后：
@@ -111,12 +112,17 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="下载实物图到本地")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--adcode")
+    ap.add_argument("--prefix",
+                    help="只处理 adcode 以此开头的条目（如 14=山西、37=山东），"
+                         "与 --all 互不干扰")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
     IMG.mkdir(parents=True, exist_ok=True)
     if args.adcode:
         files = [PLACES / f"{args.adcode}.json"]
+    elif args.prefix:
+        files = sorted(PLACES.glob(f"{args.prefix}*.json"))
     else:
         files = sorted(PLACES.glob("*.json"))
 

@@ -209,7 +209,32 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340523-1.jpg",
+      "caption": "凤台山远眺景色 - panoramio （和县）",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%87%A4%E5%8F%B0%E5%B1%B1%EF%BC%88%E9%B8%A1%E7%AC%BC%E5%B1%B1%EF%BC%89%E8%BF%9C%E7%9C%BA%E6%99%AF%E8%89%B2_-_panoramio_(1).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%E5%87%A4%E5%8F%B0%E5%B1%B1%EF%BC%88%E9%B8%A1%E7%AC%BC%E5%B1%B1%EF%BC%89%E8%BF%9C%E7%9C%BA%E6%99%AF%E8%89%B2_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340523-2.jpg",
+      "caption": "和县香泉湖度假村湖区景色 - panoramio（和县）",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%92%8C%E5%8E%BF%E9%A6%99%E6%B3%89%E6%B9%96%E5%BA%A6%E5%81%87%E6%9D%91%E6%B9%96%E5%8C%BA%E6%99%AF%E8%89%B2_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E5%92%8C%E5%8E%BF%E9%A6%99%E6%B3%89%E6%B9%96%E5%BA%A6%E5%81%87%E6%9D%91%E6%B9%96%E5%8C%BA%E6%99%AF%E8%89%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340523-3.jpg",
+      "caption": "和县香泉湖度假村眺看东北湖区景色 - panoramio（和县）",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%92%8C%E5%8E%BF%E9%A6%99%E6%B3%89%E6%B9%96%E5%BA%A6%E5%81%87%E6%9D%91%E7%9C%BA%E7%9C%8B%E4%B8%9C%E5%8C%97%E6%B9%96%E5%8C%BA%E6%99%AF%E8%89%B2_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/00/%E5%92%8C%E5%8E%BF%E9%A6%99%E6%B3%89%E6%B9%96%E5%BA%A6%E5%81%87%E6%9D%91%E7%9C%BA%E7%9C%8B%E4%B8%9C%E5%8C%97%E6%B9%96%E5%8C%BA%E6%99%AF%E8%89%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "和县 — 维基百科",
@@ -254,5 +279,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-14"
 }

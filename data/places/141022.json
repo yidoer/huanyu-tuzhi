@@ -1,0 +1,157 @@
+{
+  "adcode": "141022",
+  "name": "翼城县",
+  "alias": "",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    111.713508,
+    35.738621
+  ],
+  "status": "草稿",
+  "summary": "翼城县位于山西省南部、临汾市东南部，县人民政府驻唐兴镇红旗街75号。夏商时期为唐国，是西周初唐叔虞的始封地，也是后来晋国的都城翼所在。",
+  "stats": {
+    "人口": "264,181（2020年11月1日七普常住人口）；259,623（2021年末，其中城镇常住人口113,547人，城镇化率43.74%）",
+    "驻地": "唐兴镇红旗街75号",
+    "行政区划": "6镇、4乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "翼城夏商时期为唐国，西周初为唐叔虞的始封地，也是后来晋国的都城翼，西汉时属绛县。",
+  "timeline": [
+    {
+      "period": "夏商",
+      "event": "翼城为唐国之地",
+      "source": "https://zh.wikipedia.org/wiki/翼城县"
+    },
+    {
+      "period": "西周初",
+      "event": "唐叔虞始封于此，其地后为晋国都城翼",
+      "source": "https://zh.wikipedia.org/wiki/翼城县"
+    },
+    {
+      "period": "西汉",
+      "event": "翼城属绛县",
+      "source": "https://zh.wikipedia.org/wiki/翼城县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "曲村—天马遗址",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "曲沃县、翼城县",
+      "desc": "商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "四圣宫",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "翼城县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南撖东岳庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "翼城县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乔泽庙戏台",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "翼城县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石四牌坊和木四牌坊",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "翼城县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "樊店关帝庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "翼城县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大河口遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "翼城县",
+      "desc": "西周至春秋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南梁古城遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "翼城县",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "苇沟—北寿城遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "翼城县",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "翼城花鼓",
+      "level": "国家级（第一批，2006）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-11，申报地区或单位：山西省翼城县，保护单位：翼城县人民文化馆。"
+    },
+    {
+      "name": "翼城浑身板",
+      "level": "国家级（第五批，2021）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-133，申报地区或单位：山西省临汾市翼城县，保护单位：翼城县人民文化馆。"
+    },
+    {
+      "name": "翼城琴书",
+      "level": "国家级（第三批，2011）",
+      "note": "曲艺类，项目编号 Ⅴ-99，申报地区或单位：山西省翼城县，保护单位：翼城县人民文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "翼城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/翼城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "翼城县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

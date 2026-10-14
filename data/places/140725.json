@@ -1,0 +1,103 @@
+{
+  "adcode": "140725",
+  "name": "寿阳县",
+  "alias": "",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    113.177708,
+    37.891136
+  ],
+  "status": "草稿",
+  "summary": "中华人民共和国山西省晋中市所辖的一个县。总面积2111平方公里，2020年第七次人口普查常住人口200,352人，县政府驻朝阳镇。",
+  "stats": {
+    "面积": "2,111 平方公里",
+    "人口": "200,352 人（2020 年七普）",
+    "政府驻地": "朝阳镇",
+    "下辖": "7 镇、7 乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "307国道过境。",
+  "customs": "寿阳话属晋语并州片方言，有五个声调，其中两个入声调，保留有喉塞音的入声韵尾。",
+  "sights": [
+    {
+      "name": "普光寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "寿阳县",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "福田寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "寿阳县",
+      "desc": "元至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "孟家沟龙泉寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "寿阳县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "傩舞（寿阳爱社）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-7，申报地区或单位：山西省寿阳县，保护单位：寿阳县人民文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "寿阳豆腐干",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "寿阳茶食",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "寿阳油柿子",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "寿阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/寿阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "寿阳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

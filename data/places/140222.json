@@ -1,0 +1,125 @@
+{
+  "adcode": "140222",
+  "name": "天镇县",
+  "alias": "鸡鸣一声闻三省",
+  "level": "county",
+  "parent": "140200",
+  "center": [
+    114.09112,
+    40.421336
+  ],
+  "status": "草稿",
+  "summary": "天镇县在山西省东北端，是大同市所辖的一个县，面积1,635平方公里，东临河北省怀安县，西接阳高县，南毗河北省阳原县，北楔内蒙古自治区兴和县，素有“鸡鸣一声闻三省”之称。第七次全国人口普查常住人口160,691人（2020年11月）。曾为国家级贫困县（已摘帽）。",
+  "stats": {
+    "面积": "1,635 平方公里",
+    "人口": "160,691 人（2020 年 11 月 1 日零时，第七次人口普查常住人口）",
+    "行政区划": "5 个镇、6 个乡",
+    "邻接": "东临河北省怀安县；西接山西省阳高县；南毗河北省阳原县；北楔内蒙古自治区兴和县",
+    "交通": "京包铁路、张大客运专线过境，设天镇站"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西汉建延陵县，辽改为天成县，明又改为天成卫；清顺治三年（1646年）改天镇卫，雍正三年（1725年）置天镇县。1937年9月12日（农历八月初八），侵华日军屠杀村民，死难同胞三千人（“八八惨案”）。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "建延陵县。",
+      "source": "https://zh.wikipedia.org/wiki/天镇县"
+    },
+    {
+      "period": "辽",
+      "event": "改为天成县。",
+      "source": "https://zh.wikipedia.org/wiki/天镇县"
+    },
+    {
+      "period": "明",
+      "event": "改为天成卫。",
+      "source": "https://zh.wikipedia.org/wiki/天镇县"
+    },
+    {
+      "period": "清顺治三年（1646年）",
+      "event": "改天镇卫。",
+      "source": "https://zh.wikipedia.org/wiki/天镇县"
+    },
+    {
+      "period": "清雍正三年（1725年）",
+      "event": "置天镇县。",
+      "source": "https://zh.wikipedia.org/wiki/天镇县"
+    },
+    {
+      "period": "1937年9月",
+      "event": "侵华日军制造“八八惨案”，屠杀村民三千人。",
+      "source": "https://zh.wikipedia.org/wiki/天镇县"
+    }
+  ],
+  "layout": "",
+  "customs": "盘山石窟有山有水有寺庙，受到平民百姓钟爱，演化为每年“四月八逛盘山”的乡俗。",
+  "sights": [
+    {
+      "name": "沙梁坡墓群",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "天镇县",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "慈云寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "天镇县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "新平堡玉皇阁",
+      "level": "",
+      "where": "新平堡",
+      "desc": "新平堡唯一遗存明代边塞城堡的代表建筑，也是全县明代七座玉皇或昊天或大奎阁的唯一遗存。",
+      "source": "https://zh.wikipedia.org/wiki/天镇县"
+    },
+    {
+      "name": "盘山石窟",
+      "level": "",
+      "where": "",
+      "desc": "有山有水有寺庙，寺院环境优美，离县城较近。",
+      "source": "https://zh.wikipedia.org/wiki/天镇县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140222-1.jpg",
+      "caption": "天镇慈云寺",
+      "credit": "Vikarna",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ciyun_Temple_of_Tianzhen.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ciyun_Temple_of_Tianzhen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "天镇县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/天镇县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "天镇县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

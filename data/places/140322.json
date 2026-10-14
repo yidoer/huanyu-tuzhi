@@ -1,0 +1,116 @@
+{
+  "adcode": "140322",
+  "name": "盂县",
+  "alias": "仇犹",
+  "level": "county",
+  "parent": "140300",
+  "center": [
+    113.41223,
+    38.086131
+  ],
+  "status": "草稿",
+  "summary": "盂县是山西省阳泉市所辖的县，古称仇犹，总面积 2,439 平方公里，县人民政府驻秀水镇秀水西街 5 号。2020 年 11 月常住人口 28.1 万，比 2010 年第六次人口普查的 31.1 万减少 9.65%。石太客运专线在境内设阳泉北站，另有阳大铁路通往阳泉市区。",
+  "stats": {
+    "面积": "2,439 平方公里",
+    "人口": "28.1 万（2020 年 11 月）",
+    "人口（2010年六普）": "31.1 万",
+    "家庭户": "10.07 万户（2020 年）",
+    "政府驻地": "秀水镇秀水西街5号",
+    "下辖": "8 镇、6 乡",
+    "电话区号": "0353",
+    "邮政编码": "045100",
+    "车牌": "晋C"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "石太客运专线在境内设阳泉北站，该站另有通往阳泉市区的阳大铁路；239 国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大王庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "盂县",
+      "desc": "金—明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "府君庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "盂县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "坡头泰山庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "盂县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "藏山祠",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "盂县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "盂北泰山庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "盂县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西关三圣寺大殿",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "盂县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "赵氏孤儿传说",
+      "level": "国家级（第三批，2011）",
+      "note": "民间文学类，项目编号 Ⅰ-88，申报地区或单位：山西省盂县，保护单位：盂县人民文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "盂县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/盂县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "盂县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

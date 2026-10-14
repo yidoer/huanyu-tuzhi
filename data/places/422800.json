@@ -285,18 +285,20 @@
   ],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Enshi_Grand_Canyon_20240725.jpg",
+      "src": "assets/img/422800-1.jpg",
       "caption": "恩施大峡谷（恩施市屯堡乡、板桥镇）",
       "credit": "HoweyYuan",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Enshi Grand Canyon 20240725.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Enshi Grand Canyon 20240725.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Enshi_Grand_Canyon_20240725.jpg"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tenglong_Cave.jpg",
+      "src": "assets/img/422800-2.jpg",
       "caption": "腾龙洞洞口（利川市）",
       "credit": "Whisper of the heart",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Tenglong Cave.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Tenglong Cave.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tenglong_Cave.jpg"
     }
   ],
   "sources": [

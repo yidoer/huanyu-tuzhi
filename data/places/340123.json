@@ -147,7 +147,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340123-1.jpg",
+      "caption": "三河古镇老街",
+      "credit": "NTooru",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B2%B3%E5%8F%A4%E9%95%87%E8%80%81%E8%A1%97.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%E4%B8%89%E6%B2%B3%E5%8F%A4%E9%95%87%E8%80%81%E8%A1%97.jpg"
+    },
+    {
+      "src": "assets/img/340123-2.jpg",
+      "caption": "三河镇城墙",
+      "credit": "Taiyo FUJII",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B2%B3%E5%9F%8E%E5%A2%99.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%E4%B8%89%E6%B2%B3%E5%9F%8E%E5%A2%99.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "肥西县 — 维基百科",
@@ -185,5 +202,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-13"
 }

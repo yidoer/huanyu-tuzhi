@@ -1,0 +1,125 @@
+{
+  "adcode": "140622",
+  "name": "应县",
+  "alias": "",
+  "level": "county",
+  "parent": "140600",
+  "center": [
+    113.187505,
+    39.559187
+  ],
+  "status": "草稿",
+  "summary": "应县是山西省朔州市所辖的一个县，地处大同盆地南部，总面积 1,708 平方公里，县人民政府驻金城镇。根据第七次全国人口普查，2020 年 11 月 1 日零时常住人口 243,970 人。境内佛宫寺释迦塔（应县木塔）建于 1056 年，高 67.31 米，是目前世界现存最高、最古老的多层木结构建筑，为全国重点文物保护单位。",
+  "stats": {
+    "面积": "1,708 平方公里",
+    "人口": "243,970 人（2020 年七普）；327,973 人（2010 年六普）",
+    "GDP": "526,917 万元（2012 年）；428,382 万元（2011 年）",
+    "人均GDP": "15,925 元（2012 年）",
+    "下辖": "3 个镇、9 个乡",
+    "政府驻地": "金城镇",
+    "最高点": "卧羊场，海拔 2,333 米",
+    "河流": "桑干河、浑河",
+    "交通": "韩原铁路设应县站，大西客运专线设应县西站；G55 高速、336 国道过境",
+    "邮政编码": "037600",
+    "文保": "全国重点文物保护单位佛宫寺释迦塔、净土寺；山西省文物保护单位繁峙古城遗址、田蕙墓；另有烈士纪念塔、边耀新石器文化遗址、司马镇遗址等应县文物保护单位"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "汉置剧阳县，为雁门关以北关外地区的一个小县城，晋朝废。唐朝置金城县，后为应州治，明朝废县入应州。1912 年民国时期改为应县，民国期间隶属察哈尔省。1949 年起属雁北专区，1952 年察哈尔省废，随雁北归山西省管辖，1970 年属雁北地区。1993 年撤销雁北地区，划入朔州市管辖至今。",
+  "timeline": [
+    {
+      "period": "汉",
+      "event": "置剧阳县（晋朝废）",
+      "source": "https://zh.wikipedia.org/wiki/应县"
+    },
+    {
+      "period": "唐",
+      "event": "置金城县，后为应州治",
+      "source": "https://zh.wikipedia.org/wiki/应县"
+    },
+    {
+      "period": "明",
+      "event": "废县入应州",
+      "source": "https://zh.wikipedia.org/wiki/应县"
+    },
+    {
+      "period": "1912年",
+      "event": "民国改应县，隶属察哈尔省",
+      "source": "https://zh.wikipedia.org/wiki/应县"
+    },
+    {
+      "period": "1949年",
+      "event": "属雁北专区；1952 年随雁北归山西省管辖",
+      "source": "https://zh.wikipedia.org/wiki/应县"
+    },
+    {
+      "period": "1993年",
+      "event": "撤销雁北地区，划入朔州市管辖至今",
+      "source": "https://zh.wikipedia.org/wiki/应县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "佛宫寺释迦塔（应县木塔）",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "应县",
+      "desc": "辽；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "净土寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "应县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140622-1.jpg",
+      "caption": "应县佛宫寺释迦塔（应县木塔），现存最古老的木构楼阁式塔",
+      "credit": "ScareCriterion12",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%942020_(2).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%942020_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140622-2.jpg",
+      "caption": "应县净土寺全景",
+      "credit": "狼狼君",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BA%94%E5%8E%BF%E5%87%80%E5%9C%9F%E5%AF%BA%E5%85%A8%E6%99%AF%E7%85%A7.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E5%BA%94%E5%8E%BF%E5%87%80%E5%9C%9F%E5%AF%BA%E5%85%A8%E6%99%AF%E7%85%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "应县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/应县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "应县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,55 @@
+{
+  "adcode": "140108",
+  "name": "尖草坪区",
+  "alias": "",
+  "level": "county",
+  "parent": "140100",
+  "center": [
+    112.487122,
+    37.939893
+  ],
+  "status": "草稿",
+  "summary": "山西省太原市所辖市辖区，区人民政府驻柴村街道迎宾北路9号。总面积285.6平方公里，2022年人口53.73万人。区内有窦大夫祠、净因寺、多福寺三处全国重点文物保护单位。",
+  "stats": {
+    "面积": "285.6 平方公里",
+    "人口": "53.73 万（2022 年）；第七次全国人口普查 530,499 人（2020 年 11 月 1 日）",
+    "GDP": "581.76 亿元（2022 年）",
+    "下辖": "9 个街道办事处、2 个镇、3 个乡",
+    "政府驻地": "柴村街道迎宾北路9号"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1998年太原市区划调整时设立尖草坪区。",
+  "timeline": [
+    {
+      "period": "1998年",
+      "event": "太原市区划调整，设立尖草坪区。",
+      "source": "https://zh.wikipedia.org/wiki/尖草坪区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "尖草坪区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/尖草坪区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "尖草坪区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

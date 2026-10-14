@@ -1,0 +1,262 @@
+{
+  "adcode": "140781",
+  "name": "介休市",
+  "alias": "界休（秦汉古称，新莽曾改界美）；因介之推亡于境内绵山得名",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    111.913857,
+    37.027616
+  ],
+  "status": "草稿",
+  "summary": "山西省县级市，由晋中市代管，置县已有2500年以上历史。市名纪念晋文公臣子介之推亡于境内的绵山（介山）。总面积743平方公里，2023年人口42.94万。境内绵山是山西省风景名胜区、清明节（寒食节）发源地；煤炭储量丰富，是中国重要的焦煤产地。",
+  "stats": {
+    "面积": "743 平方公里",
+    "人口": "42.94 万（2023 年）；七普 432,095 人（2020 年，较 2010 年六普增长 6.29%）",
+    "GDP": "385.50 亿元（2022 年）",
+    "人均GDP": "41,262 元（2022 年）",
+    "人口密度": "544.72 人／平方公里",
+    "政府驻地": "北关街道",
+    "下辖": "5 街道、7 镇、3 乡"
+  },
+  "climate": {
+    "气候类型": "半干旱大陆性气候，四季分明，季风气候显著，冬寒冷、夏季闷热、春秋较短；最冷月（1月）平均气温 −4.4℃，最热月（7月）平均气温 23.9℃，年平均气温 10.6℃，降水量 455 毫米。"
+  },
+  "admin": "",
+  "history": "春秋晋顷公十二年（前514年）置邬县。秦置界休县，新莽改为界美，东汉复名界休。西晋改介休县，以春秋时晋文公的臣子介之推死亡在其境内的绵山（介山）上而得名。十六国时期邬县、介休县废；北魏太和八年（484年）置介休，十九年复置邬县；北齐天保年间并入永安县；北周宣政元年（578年）恢复，大成元年（579年）改名平昌县。隋开皇十年（590年）析置灵石县，十八年复名介休县。其后先后隶属太原郡、西河郡、汾州、汾州府等。1992年撤县设市。",
+  "timeline": [
+    {
+      "period": "春秋晋顷公十二年（前514年）",
+      "event": "置邬县",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    },
+    {
+      "period": "秦",
+      "event": "置界休县",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    },
+    {
+      "period": "西晋",
+      "event": "改介休县，以介之推亡于境内绵山得名",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    },
+    {
+      "period": "北魏太和八年（484年）",
+      "event": "置介休，十九年复置邬县",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    },
+    {
+      "period": "隋开皇十八年（598年）",
+      "event": "复名介休县；开皇十年已析置灵石县",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    },
+    {
+      "period": "1992年",
+      "event": "撤县设市",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    }
+  ],
+  "layout": "地处太原盆地和太岳山的结合部，太原盆地西南端，太岳山北侧，汾河南畔。同蒲铁路、介西铁路在市内设介休站，大西高速铁路设介休东站；大运高速公路（G5）、108国道与山西221、242省道过境。农业主产小麦、玉米、高粱；境内煤炭储量丰富，有汾西矿业公司等重要企业，依托煤炭的炼焦产业发展迅速。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "祆神楼",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "介休市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "介休后土庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "介休市",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "洪山窑址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "介休市",
+      "desc": "宋至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张壁古堡",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "介休市",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "回銮寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "介休市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "介休东岳庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "介休市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "太和岩牌楼",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "介休市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "介休五岳庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "介休市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "介休城隍庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "介休市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "云峰寺石佛殿",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "介休市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "介休源神庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "介休市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "绵山",
+      "level": "山西省风景名胜区",
+      "where": "区域跨介休、灵石、沁源三市县地界",
+      "desc": "清明节（寒食节）发源地，中国寒食清明文化研究中心、中国寒食清明文化博物馆；最高海拔2560米，是太岳山的一条支脉；因春秋时晋国介子推携母隐居被焚山上又名介山，北魏时就有寺庙建筑，唐初已具相当规模的佛教禅林",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    },
+    {
+      "name": "张壁村",
+      "level": "中国历史文化名村",
+      "where": "龙凤镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    },
+    {
+      "name": "洪山村",
+      "level": "中国历史文化名村",
+      "where": "洪山镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    },
+    {
+      "name": "南庄村",
+      "level": "中国历史文化名村",
+      "where": "龙凤镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    },
+    {
+      "name": "大靳村",
+      "level": "中国历史文化名村",
+      "where": "绵山镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    }
+  ],
+  "people": [
+    {
+      "name": "介之推（介子推）",
+      "era": "春秋",
+      "note": "晋文公臣子，逝世于境内绵山（介山），介休由此得名；相传其携母隐居山上被焚",
+      "source": "https://zh.wikipedia.org/wiki/介休市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "清明节（介休寒食清明习俗）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "民俗类，项目编号 Ⅹ-2，申报地区或单位：山西省介休市，保护单位：介休市文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "贯馅糖",
+      "note": "土特产"
+    },
+    {
+      "name": "亨乐牌黄酒",
+      "note": "土特产"
+    },
+    {
+      "name": "绵山牌陈醋",
+      "note": "土特产"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140781-1.jpg",
+      "caption": "介休祆神楼正面",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8B%E4%BC%91%E7%A5%86%E7%A5%9E%E6%A5%BC%E6%AD%A3%E9%9D%A2.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/22/%E4%BB%8B%E4%BC%91%E7%A5%86%E7%A5%9E%E6%A5%BC%E6%AD%A3%E9%9D%A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140781-2.jpg",
+      "caption": "介休后土庙",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiexiu_Houtu_Miao_2013.08.24_09-41-19.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Jiexiu_Houtu_Miao_2013.08.24_09-41-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140781-3.jpg",
+      "caption": "介休绵山（国家5A级景区，寒食节发源地）",
+      "credit": "severin.stalder",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mianshan.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mianshan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "介休市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/介休市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "介休市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

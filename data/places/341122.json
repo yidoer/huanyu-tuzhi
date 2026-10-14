@@ -31,7 +31,7 @@
       "source": "https://zh.wikipedia.org/wiki/安徽省"
     }
   ],
-  "layout": "",
+  "layout": "地势西北高，东南低。北部为丘陵、南部为岗坳相间的平原，缓丘零星分布；滁河、沛河、新来河两侧为较广阔的河谷平原。地貌分为丘陵（30％）、阶地（40％）、河漫滩（30％）。 *丘陵分布在低山外围、居于低山两侧，呈带状，低山组成梯状地形。侵蚀丘陵在复兴集以西、龙王山南侧，主要由中元古界张八岭组变质火山岩组成，高160～210米。玄武岩丘陵在长山至高塘之间，受北西向施官断裂带控制，为晚新世以来喷发的玄武岩和所夹的泥岩、砂砾岩组成。高130～210米。海拔百米以上的山丘59个，最高为龙王山，海拔219米。芝麻岭至长山一线为江淮分水岭。 *高低两级阶地，二级阶地为侵蚀阶地，分布在丘陵区河流上源两侧，高40～60米，主要由白垩系、第三系砂砾岩组成。一级阶地为滁河流域面积较大的一种地貌，高20～40米，为晚更新世黄土覆盖在白垩系、第三系红色砂岩、砂砾岩之上的基座阶地。阶面微向滁河倾斜，后缘为支流水系切割，多呈垅岗状，与河漫滩为陡坎接触，高差5～10米。 *河漫滩发育在滁河及支流两侧，地势开阔平坦，微向河面倾斜，高10～20米，各支流河谷漫滩发育较窄，上游高可达50米，为全新统亚粘土组成。滁河北侧支流中上游段，河谷漫滩发育高低两级，高漫滩高出河床5～8米，为全新世后期地面略有抬升的表征。",
   "customs": "",
   "sights": [
     {
@@ -62,7 +62,32 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341122-1.jpg",
+      "caption": "滁州碧桂园城市花园 - panoramio （来安县）",
+      "credit": "helkonig",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%BB%81%E5%B7%9E%E7%A2%A7%E6%A1%82%E5%9B%AD%E5%9F%8E%E5%B8%82%E8%8A%B1%E5%9B%AD_-_panoramio_(1).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/99/%E6%BB%81%E5%B7%9E%E7%A2%A7%E6%A1%82%E5%9B%AD%E5%9F%8E%E5%B8%82%E8%8A%B1%E5%9B%AD_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341122-2.jpg",
+      "caption": "滁州碧桂园城市花园独栋别墅 - panoramio（来安县）",
+      "credit": "helkonig",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%BB%81%E5%B7%9E%E7%A2%A7%E6%A1%82%E5%9B%AD%E5%9F%8E%E5%B8%82%E8%8A%B1%E5%9B%AD%E7%8B%AC%E6%A0%8B%E5%88%AB%E5%A2%85_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%E6%BB%81%E5%B7%9E%E7%A2%A7%E6%A1%82%E5%9B%AD%E5%9F%8E%E5%B8%82%E8%8A%B1%E5%9B%AD%E7%8B%AC%E6%A0%8B%E5%88%AB%E5%A2%85_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341122-3.jpg",
+      "caption": "滁州碧桂园城市花园三拼别墅 - panoramio（来安县）",
+      "credit": "helkonig",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%BB%81%E5%B7%9E%E7%A2%A7%E6%A1%82%E5%9B%AD%E5%9F%8E%E5%B8%82%E8%8A%B1%E5%9B%AD%E4%B8%89%E6%8B%BC%E5%88%AB%E5%A2%85_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/06/%E6%BB%81%E5%B7%9E%E7%A2%A7%E6%A1%82%E5%9B%AD%E5%9F%8E%E5%B8%82%E8%8A%B1%E5%9B%AD%E4%B8%89%E6%8B%BC%E5%88%AB%E5%A2%85_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "滁州市 — 维基百科",
@@ -105,7 +130,14 @@
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"
+    },
+    {
+      "title": "来安县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/来安县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-14"
 }

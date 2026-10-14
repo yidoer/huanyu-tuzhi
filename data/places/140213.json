@@ -1,0 +1,114 @@
+{
+  "adcode": "140213",
+  "name": "平城区",
+  "alias": "",
+  "level": "county",
+  "parent": "140200",
+  "center": [
+    113.298027,
+    40.075667
+  ],
+  "status": "草稿",
+  "summary": "平城区是中国山西省大同市所辖的一个市辖区，2018年2月9日经国务院批复设立，以原城区的12个街道办事处和原南郊区的水泊寺乡、新旺乡、马军营乡的行政区域为平城区的行政区域。第七次全国人口普查常住人口1,105,699人（2020年11月），2021年3月优化调整为18个街道办事处。",
+  "stats": {
+    "人口": "1,105,699 人（2020 年 11 月 1 日零时，第七次人口普查常住人口）",
+    "行政区划": "18 个街道办事处（2021 年 3 月 2 日优化调整）",
+    "社区与村": "155 个社区、48 个村（2021 年 6 月）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2018年2月9日，国务院批复大同市部分行政区划调整，同意设立平城区，以原城区的南关、北关、东街、西街、南街、北街、新建南路、新建北路、大庆路、新华街、向阳里、振华南街12个街道，及原南郊区的水泊寺乡、新旺乡、马军营乡的行政区域为平城区的行政区域。2021年3月2日，将原3个乡、12个街道办事处优化调整为18个街道办事处并正式挂牌。2021年6月9日，按人口和面积科学合理划分社区管理服务区域，调整后全区共设155个社区、48个村。",
+  "timeline": [
+    {
+      "period": "2018年2月",
+      "event": "国务院批复设立大同市平城区，由原城区12个街道与原南郊区3个乡组成。",
+      "source": "https://zh.wikipedia.org/wiki/平城区"
+    },
+    {
+      "period": "2021年3月",
+      "event": "原3个乡、12个街道优化调整为18个街道办事处。",
+      "source": "https://zh.wikipedia.org/wiki/平城区"
+    },
+    {
+      "period": "2021年6月",
+      "event": "按人口和面积划分社区管理服务区域，全区共设155个社区、48个村。",
+      "source": "https://zh.wikipedia.org/wiki/平城区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "沙岭墓群",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "大同市平城区",
+      "desc": "北魏；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平城兴国寺",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "大同市平城区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大同鼓楼",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "大同市平城区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "铜器制作技艺（大同铜器制作技艺）",
+      "level": "国家级（第四批，2014）",
+      "note": "传统技艺类，项目编号 Ⅷ-222，申报地区或单位：山西省大同市城区，保护单位：大同市天艺昌工艺品有限责任公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140213-1.jpg",
+      "caption": "大同鼓楼",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Datong_Drum_Tower,_2020-09-08_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Datong_Drum_Tower%2C_2020-09-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "平城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/平城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "平城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

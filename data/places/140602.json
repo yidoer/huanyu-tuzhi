@@ -1,0 +1,83 @@
+{
+  "adcode": "140602",
+  "name": "朔城区",
+  "alias": "",
+  "level": "county",
+  "parent": "140600",
+  "center": [
+    112.428676,
+    39.324525
+  ],
+  "status": "草稿",
+  "summary": "朔城区是山西省朔州市下辖的一个市辖区，原为朔县，是朔州市人民政府所在地，区人民政府驻鄯阳街。根据第七次全国人口普查，2020 年 11 月 1 日零时常住人口 565,075 人。境内有国家级重点保护文物崇福寺，省级重点保护文物峙峪遗址和大型汉墓群，还有一大批区级文物保护单位；以“塞上西湖”之称的神头海较为出名。",
+  "stats": {
+    "人口": "565,075 人（2020 年七普）",
+    "下辖": "4 个街道办事处、2 个镇、9 个乡",
+    "政府驻地": "鄯阳街",
+    "文保": "国家级重点保护文物崇福寺；省级重点保护文物峙峪遗址、大型汉墓群；另有大批区级文物保护单位"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "峙峪遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "朔州市朔城区",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "神头海",
+      "level": "",
+      "where": "",
+      "desc": "有“塞上西湖”之称的风景名胜",
+      "source": "https://zh.wikipedia.org/wiki/朔城区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "银铜器制作及鎏金技艺（朔州传统鎏金技艺）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-196，申报地区或单位：山西省朔州市朔城区，保护单位：朔州市朔城区鎏金工艺品经销部。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "朔城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/朔城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "朔城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

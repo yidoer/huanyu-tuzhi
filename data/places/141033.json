@@ -1,0 +1,138 @@
+{
+  "adcode": "141033",
+  "name": "蒲县",
+  "alias": "蒲国、蒲阳、蒲子",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    111.09733,
+    36.411682
+  ],
+  "status": "草稿",
+  "summary": "蒲县位于山西省西南部，是临汾市所辖的一个县，面积1,508平方公里，县人民政府驻蒲城镇。相传唐尧时期尧的老师蒲伊子曾隐居于此，县名由此而来。第七次人口普查常住人口95,679人（2020年11月）。",
+  "stats": {
+    "面积": "1,508 平方公里",
+    "人口": "95,679 人（2020 年 11 月 1 日，第七次人口普查常住人口）",
+    "政府驻地": "蒲城镇",
+    "行政区划": "4 个镇、5 个乡",
+    "交通": "瓦日铁路设蒲县站；520 国道过境",
+    "最高点": "五鹿山，海拔 1,946 米",
+    "河流": "黄河支流昕水上游流经县境",
+    "邮政编码": "041200",
+    "电话区号": "0357"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "相传唐尧时期，尧的老师蒲伊子曾隐居于此，县名由此而来，古有蒲国、蒲阳、蒲子之称。北周初置石城郡，大象元年（579年）废郡为蒲子县（县治今古县村）。隋开皇九年（589年）置蒲川县（县治在今城关），大业元年（605年）改蒲川县为蒲县。金朝时曾升蒲县为蒲州。",
+  "timeline": [
+    {
+      "period": "唐尧时期",
+      "event": "相传尧的老师蒲伊子隐居于此，县名由此而来",
+      "source": "https://zh.wikipedia.org/wiki/蒲县"
+    },
+    {
+      "period": "北周大象元年（579年）",
+      "event": "废石城郡为蒲子县，县治今古县村",
+      "source": "https://zh.wikipedia.org/wiki/蒲县"
+    },
+    {
+      "period": "隋开皇九年（589年）",
+      "event": "置蒲川县，县治在今城关",
+      "source": "https://zh.wikipedia.org/wiki/蒲县"
+    },
+    {
+      "period": "隋大业元年（605年）",
+      "event": "改蒲川县为蒲县",
+      "source": "https://zh.wikipedia.org/wiki/蒲县"
+    },
+    {
+      "period": "金朝",
+      "event": "曾升蒲县为蒲州",
+      "source": "https://zh.wikipedia.org/wiki/蒲县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "柏山东岳庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "蒲县",
+      "desc": "元—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "薛关遗址",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/蒲县"
+    },
+    {
+      "name": "腰东汉墓群",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/蒲县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "庙会（蒲县朝山会）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "民俗类，项目编号 Ⅹ-84，申报地区或单位：山西省蒲县，保护单位：蒲县人民文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/141033-1.jpg",
+      "caption": "蒲县柏山东岳庙建筑群",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9F%8F%E5%B1%B1%E4%B8%9C%E5%B2%B3%E5%BA%99%E5%BB%BA%E7%AD%91%E7%BE%A4.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/49/%E6%9F%8F%E5%B1%B1%E4%B8%9C%E5%B2%B3%E5%BA%99%E5%BB%BA%E7%AD%91%E7%BE%A4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/141033-2.jpg",
+      "caption": "柏山东岳庙山门",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9F%8F%E5%B1%B1%E4%B8%9C%E5%B2%B3%E5%BA%99%E5%B1%B1%E9%97%A8.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E6%9F%8F%E5%B1%B1%E4%B8%9C%E5%B2%B3%E5%BA%99%E5%B1%B1%E9%97%A8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "蒲县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蒲县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "蒲县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

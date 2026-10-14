@@ -1,0 +1,102 @@
+{
+  "adcode": "141028",
+  "name": "吉县",
+  "alias": "",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    110.682853,
+    36.099355
+  ],
+  "status": "草稿",
+  "summary": "吉县是山西省临汾市所辖的一个县，总面积1779平方公里，县人民政府驻吉昌镇。黄河壶口瀑布在县境内。",
+  "stats": {
+    "面积": "1,779 平方公里",
+    "人口": "87,374（2020年11月1日七普常住人口）",
+    "驻地": "吉昌镇",
+    "行政区划": "3镇、5乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "309国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "柿子滩遗址",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "吉县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "挂甲山摩崖造像",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "吉县",
+      "desc": "北朝至明；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "壶口瀑布",
+      "level": "",
+      "where": "",
+      "desc": "黄河壶口瀑布在县境内",
+      "source": "https://zh.wikipedia.org/wiki/吉县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/141028-1.jpg",
+      "caption": "黄河壶口瀑布",
+      "credit": "Leruswing",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hukou_Waterfall.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Hukou_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/141028-2.jpg",
+      "caption": "壶口瀑布石碑",
+      "credit": "dayu490301",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A3%B6%E5%8F%A3%E7%80%91%E5%B8%83%E7%9F%B3%E7%A2%91_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E5%A3%B6%E5%8F%A3%E7%80%91%E5%B8%83%E7%9F%B3%E7%A2%91_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/141028-3.jpg",
+      "caption": "黄河壶口瀑布（山西侧）",
+      "credit": "Nyx Ning",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E8%A5%BF_%E9%BB%84%E6%B2%B3%E5%A3%B6%E5%8F%A3%E7%80%91%E5%B8%83_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/55/%E5%B1%B1%E8%A5%BF_%E9%BB%84%E6%B2%B3%E5%A3%B6%E5%8F%A3%E7%80%91%E5%B8%83_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "吉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "吉县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

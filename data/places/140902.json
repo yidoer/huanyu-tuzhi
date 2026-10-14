@@ -1,0 +1,113 @@
+{
+  "adcode": "140902",
+  "name": "忻府区",
+  "alias": "古称九原县；原为忻县、县级忻州市",
+  "level": "county",
+  "parent": "140900",
+  "center": [
+    112.734112,
+    38.417743
+  ],
+  "status": "草稿",
+  "summary": "忻府区是山西省忻州市所辖的市辖区，总面积1,954平方公里。原为忻县、县级忻州市，古称九原县，曾为西晋新兴郡郡治。2022年末全区常住人口578,043人。2019年10月被授予“中国甘甜红薯之乡”称号。",
+  "stats": {
+    "面积": "1,954 平方公里",
+    "人口": "578,043 人（2022 年末，比上年增加 53 人）；577,089 人（2020 年七普）",
+    "城镇人口": "391,844 人，占 67.8%（2022 年末）；乡村常住人口 186,199 人，占 32.2%",
+    "GDP": "244.18 亿元（2022 年）",
+    "行政区划": "7 个街道、8 个镇、3 个乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "忻府区原为忻县、县级忻州市，古称九原县，曾为西晋新兴郡郡治。",
+  "timeline": [
+    {
+      "period": "西晋",
+      "event": "为新兴郡郡治（古称九原县）",
+      "source": "https://zh.wikipedia.org/wiki/忻府区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "忻口战役遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "忻州市忻府区",
+      "desc": "1937年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "元好问墓",
+      "level": "",
+      "where": "",
+      "desc": "文章古迹名胜所列",
+      "source": "https://zh.wikipedia.org/wiki/忻府区"
+    },
+    {
+      "name": "九原岗北朝壁画墓",
+      "level": "",
+      "where": "",
+      "desc": "存狩猎图等北朝壁画",
+      "source": "https://zh.wikipedia.org/wiki/忻府区"
+    }
+  ],
+  "people": [
+    {
+      "name": "元好问",
+      "era": "",
+      "note": "境内有元好问墓（文章古迹名胜所列）",
+      "source": "https://zh.wikipedia.org/wiki/忻府区"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "红薯",
+      "note": "2019年10月忻府区被授予“中国甘甜红薯之乡”称号"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140902-1.jpg",
+      "caption": "忻府区韩岩村元好问墓",
+      "credit": "Outlookxp",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E8%A5%BF%E7%9C%81%E5%BF%BB%E5%B7%9E%E5%B8%82%E5%BF%BB%E5%BA%9C%E5%8D%80%E9%9F%93%E5%B2%A9%E6%9D%91%E5%85%83%E5%A5%BD%E5%95%8F%E5%A2%93.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%E5%B1%B1%E8%A5%BF%E7%9C%81%E5%BF%BB%E5%B7%9E%E5%B8%82%E5%BF%BB%E5%BA%9C%E5%8D%80%E9%9F%93%E5%B2%A9%E6%9D%91%E5%85%83%E5%A5%BD%E5%95%8F%E5%A2%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140902-2.jpg",
+      "caption": "忻府区九原岗北朝壁画墓壁画",
+      "credit": "Paintings from Northern Qi Dynasty",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang,_Xinzhou,_Mural_06.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "忻府区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/忻府区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "忻府区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

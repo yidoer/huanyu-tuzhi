@@ -9,43 +9,49 @@
     37.857014
   ],
   "status": "草稿",
-  "summary": "山西省，简称「晋」，因地处太行山以西而得名，位于华北地区、黄土高原东部，东靠太行山，西、南以吕梁山与黄河为界，邻河北、陕西、河南、内蒙古，省会太原市。总面积 156,000 平方千米，居全国第 20 位；2024 年人口 3,445.96 万，居全国第 20 位。山西素有「表里山河」「中国古建第一大省」「中国古代文化博物馆」之称，境内不可移动文物 5.4 万处、古建筑 2.8 万余处，全国重点文物保护单位数量居各省之首。",
+  "summary": "山西省，简称「晋」，因地处太行山以西而得名，位于华北地区、黄土高原东部，东有太行山、西有吕梁山两大天然屏障，故素称「表里山河」，邻河北、陕西、河南、内蒙古，省会太原市。总面积 156,000 平方千米，居全国第 20 位；2024 年人口 3,445.96 万，居全国第 18 位。山西是中华文明的重要发祥地之一，素称「中国古代文化博物馆」，也是全中国唯一完整保存唐至清各时期木结构古建筑的省份，号称「中国古建第一大省」：全省不可移动文物 53,875 处，全国重点文物保护单位 531 处，数量居全国各省之首。山西矿产资源丰富，煤炭保有资源储量占全国 17.56%，素有「中国煤海」之称。",
   "stats": {
-    "面积": "156,000 平方千米（全国第 20 位；区划表另作 156,697.79 平方千米）",
-    "人口": "3,445.96 万（2024 年，全国第 20 位）",
+    "面积": "156,000 平方千米（全国第 20 位）",
+    "人口": "3,445.96 万（2024 年末，全国第 18 位）",
     "常住人口（2020普查）": "34,915,616 人",
     "人口密度": "223 人/平方千米",
+    "GDP": "25,495.70 亿元（2025 年，全国第 20 位）",
+    "人均GDP": "63,474 元（2025 年，全国第 23 位）",
     "简称": "晋",
     "省会": "太原市",
-    "别称": "表里山河、中国古建第一大省、中国古代文化博物馆、中国煤海",
-    "世界文化遗产": "3 处（平遥古城、云冈石窟、五台山）",
-    "不可移动文物": "5.4 万处；古建筑 2.8 万余处；彩塑 1.2 万余尊；壁画 5 万余平方米",
-    "全国重点文物保护单位": "居各省之首",
+    "行政区划": "11 个地级市；26 个市辖区、11 个县级市、80 个县（2022 年）",
+    "别称": "三晋、表里山河、中国古建第一大省、中国古代文化博物馆、中国煤海",
+    "世界文化遗产": "3 处（平遥古城 1997、云冈石窟 2001、五台山 2009），数量居全国第三（次于北京、四川）",
+    "全国重点文物保护单位": "531 处，居全国各省之首",
+    "不可移动文物": "53,875 处；古建筑 2.8 万余处；唐代以来彩塑 1.2 万余尊；壁画 5 万余平方米",
     "国家历史文化名城": "6 处（大同、平遥、新绛、代县、祁县、太原）",
+    "方言": "晋语（北方唯一非官话的汉语独立语支）、中原官话汾河片",
+    "煤炭保有资源储量": "2,689.67 亿吨，占全国 17.56%（2025 年底）",
     "邻接": "河北、陕西、河南、内蒙古"
   },
   "climate": {
     "气候类型": "温带大陆性季风气候",
-    "年均气温": "4.2—14.2℃",
+    "四季特征": "四季分明、雨热同步、光照充足，南北气候差异显著、冬夏气温悬殊、昼夜温差大",
+    "年均气温": "4.2—14.2℃（总体由北向南升高，由盆地向高山降低）",
     "年降水量": "358—621 毫米",
-    "降水特征": "6—8 月降水约占全年的 60%"
+    "降水特征": "季节分布不均，6—8 月降水相对集中，约占全年降水量的 60%"
   },
-  "admin": "山西省下辖 11 个地级市：太原市、大同市、阳泉市、长治市、晋城市、朔州市、晋中市、运城市、忻州市、临汾市、吕梁市。省会太原市。",
-  "history": "山西是中华文明的重要发祥地之一，旧石器时代有西侯度、丁村文化，新石器时代有陶寺遗址。夏朝活动于晋南；周代分封晋国，晋文公为春秋五霸之一。北魏定都平城（今大同），东魏、北齐以晋阳为别都。619 年李渊自晋阳起兵，692 年并州升为北都，742 年称北京。五代有北汉据守；宋辽金元以降为北方要地。明初发生洪洞大槐树移民。清代晋商经营票号，称雄商界。1911 年后阎锡山主政，山西被称为「模范省」。1937 年发生平型关战役、忻口会战，太原沦陷；1940 年八路军发动百团大战。1948—1949 年进行太原战役。1949 年后山西成为国家能源基地，2021 年被列为能源革命综合改革试点。",
+  "admin": "山西省下辖 11 个地级市：太原市、大同市、阳泉市、长治市、晋城市、朔州市、晋中市、运城市、忻州市、临汾市、吕梁市；县级行政区划为 26 个市辖区、11 个县级市、80 个县（2022 年）。省会太原市。",
+  "history": "山西是中华文明的重要发祥地之一，旧石器时代有西侯度、丁村文化，新石器时代晚期有襄汾陶寺遗址。夏朝活动于晋南；周代分封晋国，晋文公为春秋五霸之一。北魏定都平城（今大同）；东魏、北齐以晋阳为别都，高氏执政者四十三年间往来邺城与晋阳两都，驻留晋阳约二十九年。617 年（大业十三年）李渊在晋阳起兵，次年建立唐朝；692 年并州升为北都，742 年称北京。五代有北汉据守；宋辽金元以降为北方要地。明初朝廷组织洪洞大槐树移民，向华北各地迁民。清代晋商称雄商界，中晚期以「日升昌」为开端的山西票号汇通天下，祁县、太谷、平遥一带成为清朝中国的金融中心。1911 年 10 月太原新军起义响应辛亥革命，阎锡山被推为都督，此后主政山西三十八年，推行村政建设与义务教育，山西一度有「模范省」之誉。1937 年 9 月平型关战役、10 月忻口会战相继爆发，11 月太原沦陷；1940 年八路军以山西为主战场发动百团大战。1948 年 10 月至 1949 年 4 月解放军进行太原战役，历时约六个月。1949 年后山西成为全国重要能源基地，煤炭保有资源储量约占全国 17.56%；2021 年国务院将山西列为能源革命综合改革试点省份。",
   "timeline": [
     {
       "period": "旧石器时代",
-      "event": "西侯度、丁村文化在此形成。",
+      "event": "西侯度、丁村文化在此形成，已有人类繁衍生息。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
       "period": "新石器时代",
-      "event": "陶寺遗址在此形成。",
+      "event": "襄汾陶寺遗址形成。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
       "period": "周",
-      "event": "分封晋国，晋文公为春秋五霸之一。",
+      "event": "晋国由山西境内崛兴，晋文公为春秋五霸之一。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
@@ -54,49 +60,64 @@
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
-      "period": "619年",
-      "event": "李渊自晋阳起兵，建立唐朝。",
+      "period": "东魏、北齐",
+      "event": "以晋阳为别都，高氏执政者多驻晋阳。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
+      "period": "617年",
+      "event": "大业十三年，李渊在晋阳起兵，次年建立唐朝。",
+      "source": "https://zh.wikipedia.org/wiki/晋阳起兵"
+    },
+    {
       "period": "692年",
-      "event": "并州升为北都；742 年称北京。",
+      "event": "武则天长寿元年，并州升为北都；742 年（天宝元年）称北京。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
       "period": "明初",
-      "event": "洪洞大槐树移民，向华北各地迁民。",
+      "event": "朝廷组织洪洞大槐树移民，向华北各地迁民。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
-      "period": "清代",
-      "event": "晋商经营票号，称雄全国金融。",
+      "period": "清代中晚期",
+      "event": "以「日升昌」为开端的山西票号汇通天下，祁县、太谷、平遥一带成为清朝中国的金融中心。",
+      "source": "https://zh.wikipedia.org/wiki/山西省"
+    },
+    {
+      "period": "1911年10月",
+      "event": "太原新军起义，山西为全国第五个响应辛亥革命的省份，阎锡山被推为都督。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
       "period": "1937年",
-      "event": "平型关战役、忻口会战爆发，太原沦陷。",
+      "event": "平型关战役、忻口会战相继爆发，11 月太原沦陷。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
       "period": "1940年",
-      "event": "八路军发动百团大战。",
+      "event": "八路军发动百团大战，以山西为主战场。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
-      "period": "1948—1949年",
-      "event": "太原战役。",
+      "period": "1948年10月—1949年4月",
+      "event": "太原战役，为解放战争中历时最长的城市攻坚战之一。",
+      "source": "https://zh.wikipedia.org/wiki/山西省"
+    },
+    {
+      "period": "2021年",
+      "event": "国务院将山西列为能源革命综合改革试点省份。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     }
   ],
-  "layout": "山西地处黄土高原东部，东有太行山、西有吕梁山，属黄河流域。山地丘陵占全省面积 80.1%，平川河谷占 19.9%，多数地区海拔 1500 米以上；最高峰为五台山叶斗峰，海拔 3061.1 米（位置一节写作 3058 米）。主要盆地有大同、忻州、太原、临汾、运城、长治、晋城、阳泉、寿阳、襄垣、黎城等。水系有黄河、汾河、沁河、丹河、涑水河、三川河、昕水河、桑干河、滹沱河、漳河等。",
-  "customs": "山西饮食以面食为主，代表有刀削面、莜面栲栳栳、剔羹、擦羹、抿羹、猫耳朵、灌肠、傅山头脑等，名产有平遥牛肉、沁州黄小米、老陈醋、汾酒、竹叶青。山西是中国古代建筑与彩塑、壁画艺术的重镇，号称「中国古代文化博物馆」。",
+  "layout": "山西地处黄土高原东部，东有太行山、西有吕梁山两大天然屏障，属黄河流域；疆域轮廓呈东北斜向西南的平行四边形，地势东北高、西南低。山地、丘陵面积占全省总面积的 80.1%，平川、河谷占 19.9%；大部分地区海拔在 1500 米以上，最高点为五台山主峰叶斗峰，海拔 3061.1 米，是华北最高峰。境内由东北到西南依次分布着大同、忻州、太原、临汾、运城、长治、晋城等盆地，另有阳泉、寿阳、襄垣、黎城等山间小盆地。水系有黄河、汾河、沁河、丹河、涑水河、三川河、昕水河、桑干河、滹沱河、漳河等。",
+  "customs": "山西大部分地区通行晋语——北方唯一非官话的汉语独立语支，晋南汾河沿岸则属中原官话汾河片。山西盛行戏曲，有晋剧（中路梆子）、蒲剧、上党梆子、北路梆子等梆子腔，以及道情、碗碗腔、皮影戏、祁太秧歌等；武术有形意拳。饮食以面食为主，代表有刀削面、莜面栲栳栳、剔羹、擦羹、抿羹、猫耳朵、沾片子、长子炒饼、晋城卤面等，小吃有灌肠、傅山头脑、上党驴油火烧、潞城驴肉甩饼、壶关羊汤等，名产有平遥牛肉、贡米沁州黄小米、山西老陈醋、汾酒、竹叶青。传统民居以晋商大院著称，有乔家大院、王家大院、常家庄园、曹家大院、渠家大院、孔祥熙故居等。",
   "sights": [
     {
       "name": "平遥古城",
       "level": "世界文化遗产",
       "where": "晋中市平遥县",
-      "desc": "1997 年列入《世界遗产名录》，为中国现存最完整的明清县城之一。",
+      "desc": "1997 年以「一城双寺」（平遥古城、双林寺、镇国寺）列入《世界遗产名录》，为中国现存最完整的明清县城之一。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
@@ -109,44 +130,128 @@
     {
       "name": "五台山",
       "level": "世界文化遗产",
-      "where": "忻州市",
-      "desc": "2009 年列入《世界遗产名录》，中国佛教四大名山之一。",
+      "where": "忻州市五台县",
+      "desc": "2009 年列入《世界遗产名录》，佛教名山。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
-      "name": "壶口瀑布",
-      "level": "国家重点风景名胜区",
-      "where": "临汾市吉县",
-      "desc": "黄河著名瀑布景观。",
-      "source": "https://zh.wikipedia.org/wiki/山西省"
+      "name": "晋祠",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "太原市",
+      "desc": "宋；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "华严寺",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "大同市",
+      "desc": "辽、金；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "善化寺",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "大同市",
+      "desc": "辽、金；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "佛宫寺释迦塔（应县木塔）",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "朔州市应县",
+      "desc": "辽；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "悬空寺",
+      "level": "全国重点文物保护单位（第二批，1982）",
+      "where": "大同市浑源县",
+      "desc": "明；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南禅寺大殿",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "忻州市五台县",
+      "desc": "唐；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "佛光寺",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "忻州市五台县",
+      "desc": "唐—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永乐宫",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "运城市芮城县",
+      "desc": "元；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "广胜寺",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "临汾市洪洞县",
+      "desc": "元、明；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "解州关帝庙",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "运城市",
+      "desc": "清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
     },
     {
       "name": "雁门关",
-      "level": "国家重点风景名胜区",
+      "level": "全国重点文物保护单位",
       "where": "忻州市代县",
-      "desc": "长城重要关隘，古称「天下九塞」之首。",
-      "source": "https://zh.wikipedia.org/wiki/山西省"
+      "desc": "明长城重要关隘，与宁武关、偏关合称「外三关」，古称「天下九塞」之首。",
+      "source": "https://zh.wikipedia.org/wiki/雁门关"
+    },
+    {
+      "name": "黄河壶口瀑布",
+      "level": "国家重点风景名胜区",
+      "where": "临汾市吉县",
+      "desc": "黄河著名瀑布景观，黄河在此流经吉县境内。",
+      "source": "https://zh.wikipedia.org/wiki/吉县"
     },
     {
       "name": "恒山",
       "level": "国家重点风景名胜区",
       "where": "大同市浑源县",
-      "desc": "五岳之北岳，含悬空寺等名胜。",
-      "source": "https://zh.wikipedia.org/wiki/山西省"
+      "desc": "北岳恒山，境内另有著名古建悬空寺。",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
     },
     {
       "name": "北武当山",
-      "level": "国家重点风景名胜区",
+      "level": "国家级风景名胜区",
       "where": "吕梁市方山县",
-      "desc": "道教名山。",
-      "source": "https://zh.wikipedia.org/wiki/山西省"
+      "desc": "吕梁山中段道教名山，有「三晋第一名山」之称，1994 年列入国家级风景名胜区。",
+      "source": "https://zh.wikipedia.org/wiki/北武当山"
+    },
+    {
+      "name": "五老峰",
+      "level": "国家重点风景名胜区",
+      "where": "运城市永济市",
+      "desc": "道教名山，史称东华山，与附近的古蒲州共同构成一处国家重点风景名胜区。",
+      "source": "https://zh.wikipedia.org/wiki/永济市"
+    },
+    {
+      "name": "碛口",
+      "level": "国家重点风景名胜区",
+      "where": "吕梁市临县",
+      "desc": "黄河东岸古镇（今临县碛口镇），为中国历史文化名镇，李家山村、西湾村为中国传统村落。",
+      "source": "https://zh.wikipedia.org/wiki/碛口镇"
     },
     {
       "name": "王莽岭",
-      "level": "国家重点风景名胜区",
+      "level": "",
       "where": "晋城市陵川县",
-      "desc": "太行山南端著名山地景观。",
-      "source": "https://zh.wikipedia.org/wiki/山西省"
+      "desc": "太行山南段山地景观，与锡崖沟同列山西著名自然风光。",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
     }
   ],
   "people": [
@@ -157,31 +262,63 @@
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
+      "name": "关羽",
+      "era": "东汉末",
+      "note": "东汉河东郡解县（今山西省运城市）人，三国名将。",
+      "source": "https://zh.wikipedia.org/wiki/关羽"
+    },
+    {
       "name": "武则天",
       "era": "唐",
-      "note": "并州文水（今山西文水）人，中国历史上唯一的女皇帝。",
-      "source": "https://zh.wikipedia.org/wiki/山西省"
+      "note": "祖籍并州文水（今山西文水），武周开国皇帝，中国历史上唯一被广泛承认的女皇帝。",
+      "source": "https://zh.wikipedia.org/wiki/武则天"
     },
     {
       "name": "阎锡山",
       "era": "近现代",
-      "note": "1911 年后长期主政山西，山西被称为「模范省」。",
+      "note": "1911—1949 年主政山西，推行村政建设与义务教育，山西一度有「模范省」之誉。",
       "source": "https://zh.wikipedia.org/wiki/山西省"
     },
     {
       "name": "徐向前",
       "era": "近现代",
-      "note": "山西五台人，中国人民解放军元帅。",
-      "source": "https://zh.wikipedia.org/wiki/山西省"
+      "note": "山西五台人，中华人民共和国元帅（1955 年授衔）。",
+      "source": "https://zh.wikipedia.org/wiki/徐向前"
     },
     {
       "name": "傅作义",
       "era": "近现代",
-      "note": "山西荣河（今临猗）人，民国时期将领。",
-      "source": "https://zh.wikipedia.org/wiki/山西省"
+      "note": "出生于山西临猗县孙吉镇安昌村，民国时期将领。",
+      "source": "https://zh.wikipedia.org/wiki/傅作义"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "晋剧",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-18，申报地区：山西省，保护单位：山西省晋剧院。"
+    },
+    {
+      "name": "杨家将传说（杨家将说唱）",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-34，申报地区：山西省，保护单位：广灵县文化馆。"
+    },
+    {
+      "name": "琉璃烧制技艺",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-90，申报地区：山西省，保护单位：山西省非物质文化遗产保护中心。"
+    },
+    {
+      "name": "传统面食制作技艺（龙须拉面和刀削面制作技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-160，申报单位：山西全晋饮食文化有限公司。"
+    },
+    {
+      "name": "传统面食制作技艺（抿尖面和猫耳朵制作技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-160，申报单位：太原清徐人家晋韵楼餐饮文化发展有限公司。"
+    }
+  ],
   "foods": [
     {
       "name": "刀削面",
@@ -204,12 +341,20 @@
       "note": "平遥名产。"
     },
     {
-      "name": "老陈醋",
+      "name": "山西老陈醋",
       "note": "山西名产。"
     },
     {
       "name": "汾酒",
       "note": "山西名酒。"
+    },
+    {
+      "name": "竹叶青",
+      "note": "山西名酒。"
+    },
+    {
+      "name": "沁州黄小米",
+      "note": "山西贡米。"
     }
   ],
   "districts": [
@@ -260,20 +405,39 @@
   ],
   "images": [
     {
-      "src": "assets/img/140000-1.jpg",
-      "caption": "平遥古城（山西省）",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E5%B9%B3%E9%81%A5%E5%8F%A4%E5%9F%8E_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "平遥古城——世界文化遗产（1997）",
       "credit": "guan",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E9%81%A5%E5%8F%A4%E5%9F%8E_-_panoramio.jpg",
-      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E5%B9%B3%E9%81%A5%E5%8F%A4%E5%9F%8E_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E9%81%A5%E5%8F%A4%E5%9F%8E_-_panoramio.jpg"
     },
     {
-      "src": "assets/img/140000-2.jpg",
-      "caption": "云冈石窟（山西省）",
-      "credit": "Steve Cadman",
-      "license": "CC BY-SA 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Yungang_Grottoes_04.jpg",
-      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/23/Yungang_Grottoes_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Wutai_shan_temples.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "五台山寺庙群——世界文化遗产（2009）",
+      "credit": "Popolon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wutai_shan_temples.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Carving_inside_Yungang_Grottoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "云冈石窟造像——世界文化遗产（2001）",
+      "credit": "Mathew Toll",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carving_inside_Yungang_Grottoes.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Hukou_waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "黄河壶口瀑布",
+      "credit": "Fanghong",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hukou_waterfall.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/%E6%81%92%E5%B1%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "北岳恒山",
+      "credit": "Tyj1982338",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%81%92%E5%B1%B1.jpg"
     }
   ],
   "sources": [
@@ -281,7 +445,7 @@
       "title": "山西省 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/山西省",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
+      "accessed": "2026-10-13",
       "tier": "S2"
     },
     {
@@ -290,7 +454,105 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-11",
       "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    },
+    {
+      "title": "晋阳起兵 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/晋阳起兵",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "关羽 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/关羽",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "武则天 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/武则天",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "徐向前 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/徐向前",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "傅作义 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/傅作义",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "北武当山 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北武当山",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "永济市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/永济市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "碛口镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/碛口镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "雁门关 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/雁门关",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "吉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "浑源县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浑源县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "陵川县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陵川县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
     }
   ],
-  "updated": "2026-10-11"
+  "updated": "2026-10-13"
 }

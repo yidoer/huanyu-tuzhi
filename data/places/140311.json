@@ -1,0 +1,48 @@
+{
+  "adcode": "140311",
+  "name": "郊区",
+  "alias": "",
+  "level": "county",
+  "parent": "140300",
+  "center": [
+    113.58664,
+    37.94096
+  ],
+  "status": "草稿",
+  "summary": "郊区是山西省阳泉市所辖的市辖区，总面积 633 平方公里，区人民政府驻江正大街 1 号。",
+  "stats": {
+    "面积": "633 平方公里",
+    "人口": "275,094 人（2020 年第七次全国人口普查，较 2010 年六普 224,901 人增加 22.32%，年均增长 2.03%）",
+    "驻地": "江正大街 1 号",
+    "下辖": "3 镇、4 乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "郊区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/郊区_(阳泉市)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "郊区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

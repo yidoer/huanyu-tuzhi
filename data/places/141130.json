@@ -1,0 +1,95 @@
+{
+  "adcode": "141130",
+  "name": "交口县",
+  "alias": "",
+  "level": "county",
+  "parent": "141100",
+  "center": [
+    111.183188,
+    36.983068
+  ],
+  "status": "草稿",
+  "summary": "交口县是山西省吕梁市所辖的一个县，1971年5月由孝义、灵石、隰县三县析置人民公社成立的新县，县人民政府驻水头镇。总面积1,258平方公里，第七次人口普查常住人口95,313人（2020年）。县域以山地为主。",
+  "stats": {
+    "面积": "1,258 平方公里",
+    "人口": "95,313 人（2020 年，第七次全国人口普查常住人口）",
+    "人口（2010 年）": "119,919 人（第六次全国人口普查常住人口）",
+    "政府驻地": "水头镇",
+    "行政区划": "4 个镇、3 个乡",
+    "地形": "以山地为主",
+    "交通": "209 国道、340 国道过境",
+    "邮政编码": "032400",
+    "电话区号": "0358"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1971年5月，由孝义县划出大麦郊、温泉、坛索3个人民公社，由灵石县划出双池、回龙2个人民公社，由隰县划出交口、石口、川口、康城4个人民公社，成立新县；县城选定在交口人民公社境内的水头村南，县名遂称为交口县。",
+  "timeline": [
+    {
+      "period": "1971年5月",
+      "event": "由孝义、灵石、隰县三县划出9个人民公社析置交口县，县城选定在交口人民公社境内的水头村南",
+      "source": "https://zh.wikipedia.org/wiki/交口县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "山神峪千佛洞石窟",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "交口县",
+      "desc": "元、清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "红军东征总指挥部旧址",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/交口县"
+    },
+    {
+      "name": "韩极石牌坊及韩极碑亭",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/交口县"
+    },
+    {
+      "name": "西庄村",
+      "level": "省级历史文化名村",
+      "where": "双池镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/交口县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "交口县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/交口县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "交口县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

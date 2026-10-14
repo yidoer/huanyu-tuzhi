@@ -55,7 +55,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340503-1.jpg",
+      "caption": "Ma'anshan 20150808 105102（花山区）",
+      "credit": "Qa003qa003",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ma%27anshan_20150808_105102.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ma%27anshan_20150808_105102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340503-2.jpg",
+      "caption": "东方明珠 - panoramio （花山区）",
+      "credit": "王启生",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E6%96%B9%E6%98%8E%E7%8F%A0_-_panoramio_(2).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%E4%B8%9C%E6%96%B9%E6%98%8E%E7%8F%A0_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "花山区 — 维基百科",
@@ -72,5 +89,5 @@
       "tier": "S0"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-14"
 }

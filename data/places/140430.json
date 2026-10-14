@@ -1,0 +1,181 @@
+{
+  "adcode": "140430",
+  "name": "沁县",
+  "alias": "古称铜鞮，旧有“冀州门户、潞泽咽喉”之称",
+  "level": "county",
+  "parent": "140400",
+  "center": [
+    112.70138,
+    36.757123
+  ],
+  "status": "草稿",
+  "summary": "沁县位于山西省东南部、太行山与太岳两山之间，是长治市下辖县，总面积1297平方公里，2020年常住人口138578人。古称铜鞮，建制于公元前593年；农产以沁州黄小米著名，特产卤肉干馍。",
+  "stats": {
+    "面积": "1297平方公里",
+    "人口": "138,578（2020年，第七次全国人口普查）",
+    "GDP": "25.08亿元（2017年）",
+    "邻接": "东邻襄垣、武乡，南接屯留，西连沁源，北接武乡及晋中地区平遥"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性气候",
+    "地势": "属黄土丘陵山区，平均海拔1000米，境内丘陵起伏，四面群山环抱，山明水秀，矿产资源贫乏"
+  },
+  "admin": "",
+  "history": "沁县古称铜鞮，建制于公元前593年，晋灭赤狄部后置铜鞮邑，迄今已有两千多年历史，春秋时为晋国羊舌氏食邑。西汉置铜鞮县，北魏时属并州乡郡。隋初属上党郡，后属沁州所辖，唐归路州。宋初建威胜军，元初称沁州，明、清沿袭。民国元年（1912年）改沁州为沁县。抗战和第二次国共内战时期属太岳专署，1946年沁县解放，属晋东南地区行署领导。1985年市管县体制后隶属长治市。",
+  "timeline": [
+    {
+      "period": "公元前593年",
+      "event": "晋灭赤狄部后置铜鞮邑，春秋时为晋国羊舌氏食邑",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "period": "西汉",
+      "event": "置铜鞮县",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "period": "北魏",
+      "event": "属并州乡郡",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "period": "隋唐",
+      "event": "隋初属上党郡，后属沁州所辖，唐归路州",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "period": "宋初",
+      "event": "建威胜军",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "period": "元初",
+      "event": "称沁州，明、清沿袭",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "period": "民国元年（1912年）",
+      "event": "改沁州为沁县",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "period": "1946年",
+      "event": "沁县解放，属晋东南地区行署领导；1985年市管县体制后隶属长治市",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    }
+  ],
+  "layout": "",
+  "customs": "沁县具有悠久的历史和丰富的民俗文化。2008年，沁州三弦书被中国文化部列入《第二批国家级非物质文化遗产名录》。2009年，沁县举办了“端午民俗文化节暨首届龙舟邀请赛”，2010—2018年每年端午节都举办龙舟邀请赛。",
+  "sights": [
+    {
+      "name": "沁县大云院",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "沁县",
+      "desc": "宋—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "普照寺大殿",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "沁县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南涅水洪教院",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "沁县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南涅水石刻",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "沁县",
+      "desc": "南北朝至宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "吴琠",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "name": "王尧士",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "name": "王猷",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "name": "王偀",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    },
+    {
+      "name": "王杰",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/沁县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "三弦书（沁州三弦书）",
+      "level": "国家级（第二批，2008）",
+      "note": "曲艺类，项目编号 Ⅴ-64，申报地区或单位：山西省沁县，保护单位：沁县文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "沁州黄小米",
+      "note": "农产以沁州黄小米著名"
+    },
+    {
+      "name": "卤肉干馍",
+      "note": "沁县特产"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "沁县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沁县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "沁县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

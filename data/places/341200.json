@@ -280,7 +280,32 @@
       "name": "界首市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341200-1.jpg",
+      "caption": "阜阳颍州西湖",
+      "credit": "Huihermit",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Anhui_Fuyang_West_Lake.jpeg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/00/Anhui_Fuyang_West_Lake.jpeg"
+    },
+    {
+      "src": "assets/img/341200-2.jpg",
+      "caption": "阜阳格拉条（特色小吃）",
+      "credit": "Huihermit",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuyang_Cuisine_-_Ge_La_Tiao.jpeg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Fuyang_Cuisine_-_Ge_La_Tiao.jpeg"
+    },
+    {
+      "src": "assets/img/341200-3.jpg",
+      "caption": "阜阳城市天际线",
+      "credit": "Fumikas Sagisavas",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuyang_City_Skyline_(20240930).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Fuyang_City_Skyline_%2820240930%29.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "阜阳市 — 维基百科",
@@ -311,5 +336,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-13"
 }

@@ -1,0 +1,78 @@
+{
+  "adcode": "140623",
+  "name": "右玉县",
+  "alias": "",
+  "level": "county",
+  "parent": "140600",
+  "center": [
+    112.465588,
+    39.988812
+  ],
+  "status": "草稿",
+  "summary": "右玉县是山西省朔州市所辖的一个县，总面积 1,965 平方公里，县人民政府驻新城镇。根据第七次全国人口普查，2020 年 11 月 1 日零时常住人口 88,212 人。109 国道、241 国道过境。",
+  "stats": {
+    "面积": "1,965 平方公里",
+    "人口": "88,212 人（2020 年七普）",
+    "下辖": "4 个镇、6 个乡",
+    "政府驻地": "新城镇",
+    "交通": "109 国道、241 国道过境",
+    "沿革": "原国家级贫困县"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "右玉宝宁寺",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "右玉县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "道情戏（晋北道情戏）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-71，申报地区或单位：山西省右玉县，保护单位：右玉县晋北道情剧团演出有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "右玉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/右玉县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "右玉县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -1,0 +1,340 @@
+{
+  "adcode": "140800",
+  "name": "运城市",
+  "alias": "古称河东；别称苦城、凤凰之城、司盐城；因元朝盐运司衙门所在的运城得名",
+  "level": "city",
+  "parent": "140000",
+  "center": [
+    111.003957,
+    35.022778
+  ],
+  "status": "草稿",
+  "summary": "运城市古称河东，是山西省西南部的地级市，地处秦晋豫黄河金三角：北界临汾市，东临晋城市与河南省济源市、洛阳市，南接河南省三门峡市，西隔黄河与陕西省渭南市毗邻。全市面积14,183平方公里，常住人口467.19万（2024年，居山西省第2位）；2024年GDP为2,190.60亿元，居全省第3位。运城是华夏文明的重要发祥地，相传舜都蒲阪、禹都阳城均在境内；元末因盐运司驻此筑城而得名，全市文物旅游景点1600余处。",
+  "stats": {
+    "面积": "14,183 平方公里（占山西省 9.05%，居全省第5位）",
+    "人口": "467.19 万（2024 年，居山西省第2位）；4,774,508 人（2020 年七普）",
+    "城镇人口": "240.29 万，占常住人口 50.93%（2022 年末）",
+    "GDP": "2,190.60 亿元（2024 年，居山西省第3位）",
+    "人均GDP": "28,229 元（2024 年）",
+    "邻接": "临汾市、晋城市，河南省济源市、洛阳市、三门峡市，陕西省渭南市",
+    "政府驻地": "盐湖区河东街248号",
+    "民族": "汉族占 99.79%（2020 年七普）",
+    "最高点": "舜王坪，海拔 2,321.8 米",
+    "市树市花": "市树国槐，市花月季"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候，四季分明，冬夏较长、春秋较短，冬季较冷，夏季炎热多雨",
+    "年均气温": "14.1℃",
+    "1月均温": "-0.9℃",
+    "7月均温": "27.4℃",
+    "极端最低气温": "-18.9℃（1971年1月23日）",
+    "极端最高气温": "42.7℃（1966年6月21日）",
+    "年降水量": "约530毫米（529.4毫米）",
+    "年日照时数": "2,218.6小时，平均日照百分率45%—55%"
+  },
+  "admin": "现辖1个市辖区（盐湖区）、10个县（临猗、万荣、闻喜、稷山、新绛、绛县、垣曲、夏县、平陆、芮城），代管2个县级市（永济市、河津市）",
+  "history": "运城古称河东，相传为舜都蒲坂、禹都阳城所在，也可能是上古黄帝、炎帝阪泉之战的发生地，距今约180万年前已有人类活动。春秋时统属晋国，晋献公于前669年定都于绛（今绛县）；三家分晋后属魏国，魏国早期都城安邑在今夏县。秦统一后设36郡，运城属河东郡，治所安邑县，此后两千余年建置频繁，但一直惯称这一地区为“河东”。东汉兴平二年（195年）汉献帝避难河东，暂都安邑，次年废。元末因政府经营盐业设河东都转盐运使司，驻地由解州城移驻潞村（延祐年间更名圣惠镇）；至正十六年（1356年）那海德俊任盐运使时开始筑城，初名凤凰城，因是盐运司所在地，后更名运城。明成化九年（1473年）又增派巡盐御史驻运城以监临盐政，明清时运城政务上自成体系。1947年解放军经“三打运城”的运城战役攻占全境；1949年成立运城专区，1954年与临汾专区合并为晋南专区，1970年重设运城地区，2000年6月撤地设市。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "统属晋国，晋献公于前669年定都于绛（今绛县）",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "period": "战国",
+      "event": "三家分晋后属魏国，魏国早期都城安邑在今夏县",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "period": "秦",
+      "event": "统一中国设36郡，运城属河东郡，治所安邑县",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "period": "195年",
+      "event": "东汉兴平二年汉献帝避难河东，暂都安邑，次年废",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "period": "1356年",
+      "event": "元至正十六年盐运使那海德俊始筑城，初名凤凰城，后因盐运司所在更名运城",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "period": "1947年",
+      "event": "解放军发起运城战役，三打运城，年底取得运城全境",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "period": "1949年",
+      "event": "成立运城专区；1954年与临汾专区合并为晋南专区，1970年重设运城地区",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "period": "2000年6月",
+      "event": "经国务院批准，撤运城地区设地级运城市",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    }
+  ],
+  "layout": "市域地处黄土高原东南部，位于吕梁山、太岳山、中条山之间的运城盆地，地势平坦；涑水河自东北向西南斜贯市境，汾河在市境北部汇入黄河。市人民政府驻盐湖区河东街248号，大西高铁运城北站位于盐湖区姚孟乡，运城盐湖国际机场位于盐湖区陶村镇，209国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "解州关帝庙",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "运城市",
+      "desc": "清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "泛舟禅师塔",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "运城市",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "舜帝陵庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "运城市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "寨里关帝庙献殿",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "运城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "郭村泰山庙大殿",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "运城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "常平关帝庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "运城市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "运城太平兴国寺塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "运城市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "运城关王庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "运城市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "池神庙及盐池禁墙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "运城市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "运城盐湖",
+      "level": "",
+      "where": "盐湖区",
+      "desc": "号称“中国死海”，文章列为全市驰名中外的名胜之一",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "name": "鹳雀楼",
+      "level": "",
+      "where": "永济市",
+      "desc": "文章称其为四大名楼之一",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "name": "秋风楼",
+      "level": "",
+      "where": "万荣县",
+      "desc": "文章将其与黄河大铁牛等并列为全市驰名的名胜古迹",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "name": "五老峰",
+      "level": "国家森林公园",
+      "where": "",
+      "desc": "文章市域卫星图说明称市域中部为五老峰（五老峰国家森林公园）",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    }
+  ],
+  "people": [
+    {
+      "name": "舜",
+      "era": "上古",
+      "note": "史学研究中，舜的都城蒲阪被认为在今运城境内",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "name": "禹",
+      "era": "上古",
+      "note": "相传禹的都城阳城在今运城境内",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "name": "关羽",
+      "era": "东汉",
+      "note": "境内解州关帝庙为“武庙之祖”，文化名胜段附关羽像",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "name": "司马光",
+      "era": "北宋",
+      "note": "其墓在夏县，为全国重点文物保护单位",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    },
+    {
+      "name": "那海德俊",
+      "era": "元末",
+      "note": "任盐运使时于至正十六年（1356年）开始筑运城，城初名凤凰城",
+      "source": "https://zh.wikipedia.org/wiki/运城市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "蒲州梆子",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-19，申报地区或单位：山西省运城市，保护单位：山西省运城市蒲剧团。"
+    },
+    {
+      "name": "眉户（运城眉户）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-99，申报地区或单位：山西省运城市，保护单位：临猗县眉户剧团。"
+    },
+    {
+      "name": "晒盐技艺（运城河东制盐技艺）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-153，申报地区或单位：山西省运城市，保护单位：山西焦煤运城盐化集团有限责任公司。"
+    },
+    {
+      "name": "民间信俗（关公信俗）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-85，申报地区或单位：山西省运城市，保护单位：运城市解州关帝庙文物保护所（关公文化研究院）。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "140802",
+      "name": "盐湖区"
+    },
+    {
+      "adcode": "140821",
+      "name": "临猗县"
+    },
+    {
+      "adcode": "140822",
+      "name": "万荣县"
+    },
+    {
+      "adcode": "140823",
+      "name": "闻喜县"
+    },
+    {
+      "adcode": "140824",
+      "name": "稷山县"
+    },
+    {
+      "adcode": "140825",
+      "name": "新绛县"
+    },
+    {
+      "adcode": "140826",
+      "name": "绛县"
+    },
+    {
+      "adcode": "140827",
+      "name": "垣曲县"
+    },
+    {
+      "adcode": "140828",
+      "name": "夏县"
+    },
+    {
+      "adcode": "140829",
+      "name": "平陆县"
+    },
+    {
+      "adcode": "140830",
+      "name": "芮城县"
+    },
+    {
+      "adcode": "140881",
+      "name": "永济市"
+    },
+    {
+      "adcode": "140882",
+      "name": "河津市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/140800-1.jpg",
+      "caption": "解州关帝庙「山海钟灵」坊",
+      "credit": "Gomeying",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%97%9C%E5%B8%9D%E5%BB%9F.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E9%97%9C%E5%B8%9D%E5%BB%9F.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140800-2.jpg",
+      "caption": "唐代泛舟禅师塔",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%9B%E8%88%9F%E7%A6%85%E5%B8%88%E5%A1%94.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%E6%B3%9B%E8%88%9F%E7%A6%85%E5%B8%88%E5%A1%94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140800-3.jpg",
+      "caption": "常平关帝庙崇宁殿",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Changping_Emperor_Guan_Temple_065_2013-09.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/79/Changping_Emperor_Guan_Temple_065_2013-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "运城市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/运城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "运城市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

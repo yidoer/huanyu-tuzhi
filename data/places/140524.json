@@ -1,0 +1,248 @@
+{
+  "adcode": "140524",
+  "name": "陵川县",
+  "alias": "",
+  "level": "county",
+  "parent": "140500",
+  "center": [
+    113.278877,
+    35.775614
+  ],
+  "status": "草稿",
+  "summary": "陵川县是山西省晋城市所辖的一个县，地处太行山腹地，主要河流有磨河。总面积1,751平方公里，大部分地区海拔在1,200—1,600米之间，最高达1,791.9米、最低628米；2020年第七次人口普查常住人口204,825人。隋开皇十六年（596年）分高平县置县，境内有王莽岭风景区，全国重点文物保护单位达16项。",
+  "stats": {
+    "面积": "1,751 平方公里",
+    "人口": "204,825 人（2020 年七普）；23 万（2010 年六普，较 2000 年减少 7.37%）",
+    "GDP": "17.22 亿元（2007 年），财政总收入 2.04 亿元",
+    "下辖": "7 镇、5 乡（语料正文所记；infobox 记 9 镇 3 乡，两处不一致）",
+    "政府驻地": "崇文镇",
+    "海拔": "大部分地区 1,200—1,600 米，最高 1,791.9 米，最低 628 米",
+    "交通": "342 国道过境",
+    "方言": "晋语上党片晋城小片（陵川话）",
+    "文保": "全国重点文物保护单位 16 项（南吉祥寺、北吉祥寺、龙岩寺、西溪二仙庙、塔水河遗址、崇安寺、三圣瑞现塔等）；山西省文物保护单位 12 项",
+    "历史文化名村": "中国历史文化名村 1 处（西河底镇积善村）；山西省历史文化名镇 1 处（礼义镇）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "陵川战国时属韩，秦代属上党郡高都县。两汉属泫氏县，东晋属建兴郡。隋开皇十六年（596年）分高平县置陵川县，属泽州。元至元三年（1266年）县省，至元三十一年（1294年）复置，属泽州司侯司；明属泽州直隶州，清代属泽州府。抗日战争时期曾分置陵川、陵高等县，1945年恢复陵川县。1958年11月县制曾省，1959年7月恢复陵川县建制，1985年起直隶山西省晋城市。",
+  "timeline": [
+    {
+      "period": "战国",
+      "event": "属韩国，秦代属上党郡高都县",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    },
+    {
+      "period": "隋开皇十六年（596）",
+      "event": "分高平县置陵川县，属泽州",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    },
+    {
+      "period": "元至元三年（1266）",
+      "event": "县省，至元三十一年（1294）复置，属泽州司侯司",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    },
+    {
+      "period": "明清",
+      "event": "先后属泽州直隶州、泽州府",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    },
+    {
+      "period": "抗日战争时期",
+      "event": "曾分置陵川、陵高等县，1945年恢复陵川县",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    },
+    {
+      "period": "1958年11月",
+      "event": "县制曾省，1959年7月恢复陵川县建制",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    },
+    {
+      "period": "1985年",
+      "event": "陵川县直隶山西省晋城市",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "南、北吉祥寺",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "陵川县",
+      "desc": "宋—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙岩寺",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "陵川县",
+      "desc": "金、明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小会岭二仙庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "陵川县",
+      "desc": "北宋—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "崔府君庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "陵川县",
+      "desc": "金—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西溪二仙庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "陵川县",
+      "desc": "金—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "塔水河遗址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "陵川县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "玉泉东岳庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "陵川县",
+      "desc": "金至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石掌玉皇庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "陵川县",
+      "desc": "金至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "白玉宫",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "陵川县",
+      "desc": "金至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南神头二仙庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "陵川县",
+      "desc": "金至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "寺润三教堂",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "陵川县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三圣瑞现塔",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "陵川县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "崇安寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "陵川县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北马玉皇庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "陵川县",
+      "desc": "金、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南召文庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "陵川县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "田庄全神庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "陵川县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "王莽岭",
+      "level": "",
+      "where": "",
+      "desc": "文章列为陵川风景名胜（王莽岭风景区），未给级别",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    }
+  ],
+  "people": [
+    {
+      "name": "郝经",
+      "era": "",
+      "note": "文章名人章节所列陵川名人",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    },
+    {
+      "name": "卫恒",
+      "era": "",
+      "note": "文章名人章节所列陵川名人",
+      "source": "https://zh.wikipedia.org/wiki/陵川县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "烂柯山的传说",
+      "level": "国家级（第三批，2011）",
+      "note": "民间文学类，项目编号 Ⅰ-106，申报地区或单位：山西省陵川县，保护单位：陵川县文化馆（陵川县上党梆子传习所）。"
+    },
+    {
+      "name": "陵川钢板书",
+      "level": "国家级（第五批，2021）",
+      "note": "曲艺类，项目编号 Ⅴ-130，申报地区或单位：山西省晋城市陵川县，保护单位：陵川县盲人曲艺宣传队。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "陵川县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陵川县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "陵川县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

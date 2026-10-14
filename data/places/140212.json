@@ -1,0 +1,136 @@
+{
+  "adcode": "140212",
+  "name": "新荣区",
+  "alias": "",
+  "level": "county",
+  "parent": "140200",
+  "center": [
+    113.141044,
+    40.258269
+  ],
+  "status": "草稿",
+  "summary": "新荣区是山西省大同市的一个市辖区，位于大同市西北部，是山西省的最北端，北靠长城与内蒙古自治区丰镇市、凉城县交界。总面积1,018平方公里，区人民政府驻新荣镇。第七次全国人口普查常住人口88,664人（2020年11月）。境内有内、外两条长城和号称全国最大的边堡得胜堡，并拥有全山西省最大的石墨矿床带。",
+  "stats": {
+    "面积": "1,018 平方公里",
+    "人口": "88,664 人（2020 年 11 月 1 日零时，第七次全国人口普查常住人口）",
+    "政府驻地": "新荣镇",
+    "行政区划": "3 个镇、4 个乡",
+    "邻接": "北靠长城与内蒙古自治区丰镇市、凉城县交界；南接平城区、云冈区；东邻阳高县、云州区；西连左云县",
+    "水资源": "总量约 14,876 万立方米，相对缺乏"
+  },
+  "climate": {
+    "气候类型": "温带大陆性气候：春季干燥多风，夏季短而稍热，秋季凉爽，冬季长而寒冷、缺乏降雪；夏季多暴雨，山洪频繁，部分乡镇雹灾严重",
+    "年平均气温": "约 5℃",
+    "年降水量": "400 毫米",
+    "无霜期": "100—125 天",
+    "年日照时数": "2,821 小时，为山西省光照最充足的地区之一"
+  },
+  "admin": "",
+  "history": "1970年设立大同市新荣区，区人民政府驻新荣镇。1972年3月9日经山西省革命委员会批准，撤销新荣区设立新荣县；同年4月5日又批准撤销新荣县，恢复大同市新荣区。2018年2月9日，国务院批复大同市部分行政区划调整，将南郊区古店镇划归新荣区管辖。",
+  "timeline": [
+    {
+      "period": "1970年",
+      "event": "设立大同市新荣区。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    },
+    {
+      "period": "1972年",
+      "event": "3月9日山西省革命委员会批准撤销新荣区、设立新荣县；4月5日又批准撤销新荣县、恢复大同市新荣区。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    },
+    {
+      "period": "2018年2月",
+      "event": "国务院批复大同市区划调整，南郊区古店镇划归新荣区。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "长城",
+      "level": "",
+      "where": "",
+      "desc": "境内有内、外两条长城，外长城系明代所筑，或曰秦筑明修。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    },
+    {
+      "name": "得胜堡",
+      "level": "",
+      "where": "",
+      "desc": "全国最大的边堡。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    },
+    {
+      "name": "马市遗址",
+      "level": "",
+      "where": "堡子湾乡得胜口及东胜庄乡助马堡西",
+      "desc": "得胜口的马市遗址是全国最大的马市遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    },
+    {
+      "name": "采凉山",
+      "level": "",
+      "where": "",
+      "desc": "“采凉积雪”为“云中八景”之一。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    },
+    {
+      "name": "宁静寺",
+      "level": "",
+      "where": "破鲁堡乡破鲁堡村",
+      "desc": "大同市保存较完整的辽代建筑之一。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    },
+    {
+      "name": "太玄观",
+      "level": "",
+      "where": "采凉山红石崖下",
+      "desc": "明代始建，清代重修。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    },
+    {
+      "name": "边墙五堡（境内四堡）",
+      "level": "",
+      "where": "",
+      "desc": "镇川堡、宏赐堡、镇虏堡、镇河堡。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    },
+    {
+      "name": "塞外四堡",
+      "level": "",
+      "where": "",
+      "desc": "镇羌堡、拒墙堡、拒门堡、助马堡。",
+      "source": "https://zh.wikipedia.org/wiki/新荣区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "新荣区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新荣区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "新荣区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

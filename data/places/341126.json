@@ -152,7 +152,32 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341126-1.jpg",
+      "caption": "20240808 Wu Men, Fengyang（凤阳县）",
+      "credit": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240808_Wu_Men,_Fengyang.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c6/20240808_Wu_Men%2C_Fengyang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341126-2.jpg",
+      "caption": "20240807 Fengyang Gulou（凤阳县）",
+      "credit": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240807_Fengyang_Gulou.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/83/20240807_Fengyang_Gulou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341126-3.jpg",
+      "caption": "20240807 Longxing Si, Fengyang（凤阳县）",
+      "credit": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240807_Longxing_Si,_Fengyang.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/33/20240807_Longxing_Si%2C_Fengyang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "凤阳县 — 维基百科",
@@ -211,5 +236,5 @@
       "tier": "S0"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-14"
 }

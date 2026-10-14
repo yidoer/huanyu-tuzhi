@@ -1,0 +1,179 @@
+{
+  "adcode": "140828",
+  "name": "夏县",
+  "alias": "安邑",
+  "level": "county",
+  "parent": "140800",
+  "center": [
+    111.223174,
+    35.140441
+  ],
+  "status": "草稿",
+  "summary": "夏县位于山西省西南部、运城市中偏东南部，是运城市所辖县，面积1352.6平方公里，县治瑶峰镇，县名来自夏朝。据《史记》《括地志》记载，夏县曾是夏朝国都及东周魏国都城，故址在今县西北禹王城。",
+  "stats": {
+    "面积": "1352.6 平方公里",
+    "人口": "27.5312 万人（2022 年末常住）",
+    "人口（2020年七普）": "常住 28.7938 万人，户籍 36.4739 万人",
+    "GDP": "76.9594 亿元（2021 年，人均 27590 元）",
+    "下辖": "6 镇、5 乡",
+    "邻接": "盐湖区、平陆县、垣曲县、闻喜县；东隔黄河与河南渑池县相望",
+    "方言": "汾河片",
+    "海拔": "平均 510—650 米，最高 1566.6 米（祁家河乡芦山），最低 230 米",
+    "交通": "同蒲铁路，国道 209、342 及大运高速公路过境"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "夏县古称安邑，相传曾是夏朝国都，东周时为魏国都城，故址在今县西北禹王城。北魏太和十八年（494年）改北安邑县置夏县，治禹王城，属河北郡，后为安邑郡治；北周建德七年（578年）移治今县地。隋朝属河东郡，唐初属虞州，贞观十七年（643年）改属绛州，金真佑三年改属解州。明朝属山西平阳府解州，清雍正二年（1724年）隶属解州直隶州。1958年11月撤销夏县，行政区划分别划归闻喜、垣曲；1961年7月复置夏县，县治城关镇。",
+  "timeline": [
+    {
+      "period": "夏朝",
+      "event": "相传曾为国都，故址在今县西北禹王城",
+      "source": "https://zh.wikipedia.org/wiki/夏县"
+    },
+    {
+      "period": "东周（战国）",
+      "event": "为魏国都城安邑；前354年秦将卫鞅围安邑，降之",
+      "source": "https://zh.wikipedia.org/wiki/夏县"
+    },
+    {
+      "period": "北魏太和十八年（494年）",
+      "event": "改北安邑县置夏县，治禹王城，属河北郡",
+      "source": "https://zh.wikipedia.org/wiki/夏县"
+    },
+    {
+      "period": "北周建德七年（578年）",
+      "event": "移治今县地",
+      "source": "https://zh.wikipedia.org/wiki/夏县"
+    },
+    {
+      "period": "唐贞观十七年（643年）",
+      "event": "由虞州改属绛州",
+      "source": "https://zh.wikipedia.org/wiki/夏县"
+    },
+    {
+      "period": "清雍正二年（1724年）",
+      "event": "隶属解州直隶州",
+      "source": "https://zh.wikipedia.org/wiki/夏县"
+    },
+    {
+      "period": "1958年11月",
+      "event": "撤销夏县，分别划归闻喜、垣曲",
+      "source": "https://zh.wikipedia.org/wiki/夏县"
+    },
+    {
+      "period": "1961年7月",
+      "event": "复置夏县，县治城关镇",
+      "source": "https://zh.wikipedia.org/wiki/夏县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "禹王城遗址",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "夏县",
+      "desc": "东周—汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "司马光墓",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "夏县",
+      "desc": "北宋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西阴村遗址",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "夏县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东下冯遗址",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "夏县",
+      "desc": "新石器时代—商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "崔家河墓群",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "夏县",
+      "desc": "周；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大洋泰山庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "夏县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "薛嵩墓",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "夏县",
+      "desc": "唐；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "上冯圣母庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "夏县",
+      "desc": "元、明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "夏县文庙大成殿",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "夏县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "墙下关帝庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "夏县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "司马光",
+      "era": "北宋",
+      "note": "其墓在夏县，为全国重点文物保护单位",
+      "source": "https://zh.wikipedia.org/wiki/夏县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "夏县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/夏县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "夏县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

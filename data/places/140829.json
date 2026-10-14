@@ -1,0 +1,98 @@
+{
+  "adcode": "140829",
+  "name": "平陆县",
+  "alias": "",
+  "level": "county",
+  "parent": "140800",
+  "center": [
+    111.212377,
+    34.837256
+  ],
+  "status": "草稿",
+  "summary": "平陆县是山西省运城市所辖的一个县，总面积1173.5平方公里，县人民政府驻圣人涧镇。",
+  "stats": {
+    "面积": "1173.5 平方公里",
+    "人口": "205080 人（2020 年第七次全国人口普查）",
+    "下辖": "6 镇、4 乡",
+    "交通": "国道 209 过境",
+    "脱贫": "原国家级贫困县"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "黄河栈道遗址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "平陆县",
+      "desc": "汉至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "下阳城遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平陆县",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "虞国古城遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平陆县",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "虞坂古盐道",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "平陆县",
+      "desc": "西周、明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "窑洞营造技艺",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-180，申报地区或单位：山西省平陆县，保护单位：平陆县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "平陆县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/平陆县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "平陆县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

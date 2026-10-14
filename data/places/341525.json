@@ -198,7 +198,32 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341525-1.jpg",
+      "caption": "Huangweihe River near Mozitan, Huoshan, Luan 1",
+      "credit": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huangweihe_River_near_Mozitan,_Huoshan,_Luan_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Huangweihe_River_near_Mozitan%2C_Huoshan%2C_Luan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341525-2.jpg",
+      "caption": "View near Mozitan, Huoshan, Luan 1",
+      "credit": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_near_Mozitan,_Huoshan,_Luan_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/28/View_near_Mozitan%2C_Huoshan%2C_Luan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341525-3.jpg",
+      "caption": "View near Mozitan, Huoshan, Luan 3",
+      "credit": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_near_Mozitan,_Huoshan,_Luan_3.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c6/View_near_Mozitan%2C_Huoshan%2C_Luan_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "霍山县 — 维基百科",
@@ -236,5 +261,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

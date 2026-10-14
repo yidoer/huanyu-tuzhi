@@ -1,0 +1,87 @@
+{
+  "adcode": "140723",
+  "name": "和顺县",
+  "alias": "梁榆县（北齐古县名）",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    113.572919,
+    37.327027
+  ],
+  "status": "草稿",
+  "summary": "中国山西省晋中市所辖县，位于太行山区、清漳河上游，邻接河北省。总面积2251平方公里，2020年常住人口12.16万。北齐置梁榆县，隋改和顺县。",
+  "stats": {
+    "面积": "2,251 平方公里",
+    "人口": "12.16 万（2020 年七普）",
+    "政府驻地": "义兴镇",
+    "下辖": "5 镇、3 乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "北齐置梁榆县，隋改和顺县。",
+  "timeline": [
+    {
+      "period": "北齐",
+      "event": "置梁榆县",
+      "source": "https://zh.wikipedia.org/wiki/和顺县"
+    },
+    {
+      "period": "隋",
+      "event": "改和顺县",
+      "source": "https://zh.wikipedia.org/wiki/和顺县"
+    }
+  ],
+  "layout": "位于太行山区、清漳河上游，邻接河北省；207国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "懿济圣母庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "和顺县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "牛郎织女传说",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-36，申报地区或单位：山西省和顺县，保护单位：和顺县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "和顺县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/和顺县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "和顺县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

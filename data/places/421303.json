@@ -167,11 +167,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/20230208_Chime_bells_of_Marquis_Yi_of_Zeng.jpg",
+      "src": "assets/img/421303-1.jpg",
       "caption": "曾侯乙编钟（随州擂鼓墩出土，现藏湖北省博物馆）",
       "credit": "Windmemories",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:20230208 Chime bells of Marquis Yi of Zeng.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:20230208 Chime bells of Marquis Yi of Zeng.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7f/20230208_Chime_bells_of_Marquis_Yi_of_Zeng.jpg"
     }
   ],
   "sources": [

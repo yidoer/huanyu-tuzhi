@@ -129,7 +129,32 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341202-1.jpg",
+      "caption": "Huarun Fuyang City Crossing, Shuangqingwan Park（颍州区）",
+      "credit": "SOHAM86323",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huarun_Fuyang_City_Crossing,_Shuangqingwan_Park.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/20/Huarun_Fuyang_City_Crossing%2C_Shuangqingwan_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341202-2.jpg",
+      "caption": "颍州港",
+      "credit": "春上衿衣",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%A2%8D%E5%B7%9E%E6%B8%AF%EF%BC%88the_yingzhou_port_in_fuyang,anhui_province%EF%BC%89.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E9%A2%8D%E5%B7%9E%E6%B8%AF%EF%BC%88the_yingzhou_port_in_fuyang%2Canhui_province%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341202-3.jpg",
+      "caption": "Yingzhou, Fuyang, Anhui, China - panoramio（颍州区）",
+      "credit": "ting wei chun",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yingzhou,_Fuyang,_Anhui,_China_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/40/Yingzhou%2C_Fuyang%2C_Anhui%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "颍州区 — 维基百科",
@@ -167,5 +192,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

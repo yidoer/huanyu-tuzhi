@@ -1,0 +1,126 @@
+{
+  "adcode": "140882",
+  "name": "河津市",
+  "alias": "耿、皮氏、龙门",
+  "level": "county",
+  "parent": "140800",
+  "center": [
+    110.710268,
+    35.59715
+  ],
+  "status": "草稿",
+  "summary": "河津市是山西省运城市代管的县级市，位于山西西南部、汾河汇入黄河处，与陕西省韩城市隔黄河相望，因地处黄河要津而得名，市人民政府驻城区街道。",
+  "stats": {
+    "面积": "580 平方公里",
+    "人口": "39.32 万（2023 年）；392,561 人（2020 年第七次全国人口普查）；2022 年末 393,158 人",
+    "人口密度": "681.95 人/平方公里",
+    "GDP": "441.20 亿元（2023 年，人均 47,376 元）",
+    "驻地": "城区街道",
+    "下辖": "2 街道、3 镇、4 乡",
+    "交通": "侯西铁路河津站；G5 京昆高速公路、108 国道、209 国道过境",
+    "经济": "煤炭储量较大、周边铝土矿丰富，建有亚洲最大氧化铝厂山西铝厂（属中国铝业公司）与装机 130 万千瓦的河津电厂，形成铝电一体化电解铝产业链，另有钢铁、炼焦、建筑等工业；农业主产小麦、棉花、花生、苹果",
+    "邮编": "043300",
+    "电话区号": "0359"
+  },
+  "climate": {
+    "年均气温": "13℃",
+    "年降水量": "502 毫米"
+  },
+  "admin": "",
+  "history": "河津春秋时称耿，属晋国；秦置皮氏县，北魏改龙门县；宋更名为河津县，以地当黄河要津而名；1994 年 1 月撤县设市，由运城市代管。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "称耿，属晋国",
+      "source": "https://zh.wikipedia.org/wiki/河津市"
+    },
+    {
+      "period": "秦",
+      "event": "置皮氏县",
+      "source": "https://zh.wikipedia.org/wiki/河津市"
+    },
+    {
+      "period": "北魏",
+      "event": "改龙门县",
+      "source": "https://zh.wikipedia.org/wiki/河津市"
+    },
+    {
+      "period": "宋",
+      "event": "更名河津县，以地当黄河要津而名",
+      "source": "https://zh.wikipedia.org/wiki/河津市"
+    },
+    {
+      "period": "1994年1月",
+      "event": "撤县设市，由运城市代管",
+      "source": "https://zh.wikipedia.org/wiki/河津市"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "古垛后土庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "河津市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "山王墓地",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "河津市",
+      "desc": "西周；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "河津台头庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "河津市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "玄帝庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "河津市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "阮氏双碑楼",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "河津市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "河津市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河津市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "河津市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

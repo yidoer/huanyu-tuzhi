@@ -1,0 +1,216 @@
+{
+  "adcode": "140981",
+  "name": "原平市",
+  "alias": "崞县（1958年12月县治迁原平前的旧县名）",
+  "level": "county",
+  "parent": "140900",
+  "center": [
+    112.713132,
+    38.729186
+  ],
+  "status": "草稿",
+  "summary": "原平市是山西省忻州市代管的县级市，位于山西中北部的忻代盆地内，地处五台山与云中山之间，滹沱河纵贯南北，是太原通向塞外的交通枢纽。总面积2556平方公里，2020年11月第七次全国人口普查常住人口413922人。素有“东山摇钱树，西山聚宝盆，中间米粮川”之称，同川梨曾为帝王贡品。",
+  "stats": {
+    "面积": "2556平方公里",
+    "人口": "413,922（2020年11月1日七普常住）",
+    "人口密度": "192.18人/平方公里（2020年）",
+    "GDP": "70.06亿元（语料infobox数据，未标注统计年份）",
+    "人均GDP": "14,243元（语料infobox数据，未标注统计年份）",
+    "邻接": "东临五台，西靠宁武，南与忻州、定襄毗邻，北和代县、朔州接壤",
+    "政府驻地": "前进西街835号（北城街道）",
+    "下辖": "4个街道、7个镇、7个乡",
+    "矿产": "煤保有储量11.2亿吨、铁2.9亿吨、铝土矿1.25亿吨、石灰石估算3019万吨，共20余种"
+  },
+  "climate": {
+    "气候类型": "温带季风气候",
+    "特点": "四季分明，季风气候显著；冬寒冷、较长，夏季闷热，春秋较短",
+    "1月平均气温": "−7.7℃",
+    "7月平均气温": "23.3℃",
+    "年平均气温": "9.0℃",
+    "年降水量": "417毫米"
+  },
+  "admin": "",
+  "history": "原平已有2000多年城治历史，战国时属赵国，秦属太原郡。西汉元鼎三年（前114年）始置原平县，属太原郡，东汉建安年间曾移置云中县，后复原平县属雁门郡。东晋元兴二年（410年）于今崞阳置石城县，东魏武定四年（547年）改置廓州，北齐为北显州，北周复为石城县。隋大业二年（606年）改名崞县，唐属河东道代州，其间曾置怀化县、唐林县。金初改崞山军，元太祖十四年（1220年）升为崞州，属冀宁路。明洪武二年（1369年）复为崞县，属太原府代州，清雍正二年（1724年）直隶代州。抗战时期崞县曾以太同公路为界分为东西崞县，1946年合并，1958年12月县治迁原平并改称原平县。1993年6月7日撤县设市，称原平市，由忻州代管，是全省放权改革试点县（市）之一。",
+  "timeline": [
+    {
+      "period": "战国",
+      "event": "属赵国",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "period": "西汉元鼎三年（前114年）",
+      "event": "始置原平县，属太原郡",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "period": "隋大业二年（606年）",
+      "event": "改名崞县",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "period": "元太祖十四年（1220年）",
+      "event": "升为崞州，属冀宁路",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "period": "明洪武二年（1369年）",
+      "event": "改为崞县，后属太原府代州管",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "period": "1958年12月",
+      "event": "县治迁至原平，改称原平县",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "period": "1993年6月7日",
+      "event": "撤县设市，称原平市，由忻州市代管",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    }
+  ],
+  "layout": "市区居忻代盆地，京原、同蒲铁路在市区交汇，朔黄铁路和京原、大运等公路穿境而过，大运高速公路纵贯南北。东西绵亘群山为历代天然界域，阳武河、滹沱河畔为全市开阔地带。",
+  "customs": "民俗有凤秧歌（国家非物质文化遗产保护项目）、八音会、炕围画。",
+  "sights": [
+    {
+      "name": "原平惠济寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "原平市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "原平普济桥",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "原平市",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "崞阳文庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "原平市",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "阳武朱氏牌楼",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "原平市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天涯石鼓",
+      "level": "",
+      "where": "",
+      "desc": "文中列为原平著名胜景",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "name": "五峰叠翠",
+      "level": "",
+      "where": "",
+      "desc": "文中列为原平著名胜景",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "name": "大营温泉",
+      "level": "",
+      "where": "",
+      "desc": "山西省六大温泉之一，热田面积22平方公里，热水层厚达158米",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    }
+  ],
+  "people": [
+    {
+      "name": "续范亭",
+      "era": "近现代",
+      "note": "原平名人，境内建有续范亭纪念堂",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "name": "傅全有",
+      "era": "近现代",
+      "note": "原平名人",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "name": "赵尔陆",
+      "era": "近现代",
+      "note": "原平名人",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "name": "徐永昌",
+      "era": "近现代",
+      "note": "原平名人",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    },
+    {
+      "name": "慧远禅师",
+      "era": "古代",
+      "note": "原平名人",
+      "source": "https://zh.wikipedia.org/wiki/原平市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "锣鼓艺术（云胜锣鼓）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统音乐类，项目编号 Ⅱ-123，申报地区或单位：山西省原平市，保护单位：原平云胜锣鼓艺术社。"
+    },
+    {
+      "name": "秧歌（原平凤秧歌）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-2，申报地区或单位：山西省原平市，保护单位：原平市文化馆（原平市美术馆）。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "同川梨",
+      "note": "东社等东山地区盛产，曾为帝王贡品，在全国果品鉴定会夺魁；原平为山西省最大水果产区之一和全国酥梨生产基地"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140981-1.jpg",
+      "caption": "原平阳武朱氏牌楼（清代）",
+      "credit": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Yuanping_Zhushi_Pailou.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/64/Yuanping_Zhushi_Pailou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "原平市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/原平市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "原平市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

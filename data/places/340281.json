@@ -158,6 +158,23 @@
   ],
   "districts": [],
   "status": "草稿",
-  "updated": "2026-10-13",
-  "images": []
+  "updated": "2026-10-14",
+  "images": [
+    {
+      "src": "assets/img/340281-1.jpg",
+      "caption": "Sunset in Wuwei, Anhui 2015.08.11 18-36-36（无为市）",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_Wuwei,_Anhui_2015.08.11_18-36-36.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/df/Sunset_in_Wuwei%2C_Anhui_2015.08.11_18-36-36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340281-2.jpg",
+      "caption": "Wuwei Railway Station, Anhui （无为市）",
+      "credit": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuwei_Railway_Station,_Anhui_(20150807141858).JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/99/Wuwei_Railway_Station%2C_Anhui_%2820150807141858%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ]
 }

@@ -1,0 +1,265 @@
+{
+  "adcode": "140428",
+  "name": "长子县",
+  "alias": "丹城",
+  "level": "county",
+  "parent": "140400",
+  "center": [
+    112.884656,
+    36.119484
+  ],
+  "status": "草稿",
+  "summary": "长子县是山西省长治市所辖县，地处山西省东南部、上党盆地西侧、太岳山东麓，东距长治市区21公里，总面积1029平方公里，2020年11月常住人口298690人。相传因尧之长子丹朱受封于此而得名，简称“丹城”，精卫填海的传说就发生在这里，素有“中国青椒之乡”之称。",
+  "stats": {
+    "面积": "1029平方公里",
+    "人口": "298,690（2020年11月1日零时，第七次全国人口普查）",
+    "GDP": "430,882万元（2009年）",
+    "别称": "“中国青椒之乡”；2020年1月获评“中国曲艺之乡”"
+  },
+  "climate": {
+    "地势": "属太岳山脉向太行山上党盆地的过渡带，三面环山，一方为广阔平原"
+  },
+  "admin": "",
+  "history": "长子县地域古老，传说早在5000多年前炎帝神农氏就在这里试验种五谷、教民农耕；尧舜时代尧之长子丹朱受封于此，长子由此得县名并简称“丹城”，精卫填海的故事就发生在这里。秦汉400年间长子城一直为上党郡郡治，西汉置长子县。东晋十六国时慕容永据长子称帝，长子为西燕国都，历时9年。北魏仍为长子县，北齐废；隋开皇九年寄氏县来治，开皇十八年复称长子县，属潞州，此后县名、辖属历代不改。抗战期间属山西省第五专员公署，后归太岳行署第一、第二专员公署。1958年8月长子、屯留合并为屯长县，同年11月撤销屯长县并入长治市，长子为区联社，1959年1月恢复屯长县。1961年屯长县分治后恢复长子县建置，属晋东南专区（地区）。1985年实行市管县体制，长子属长治市。",
+  "timeline": [
+    {
+      "period": "尧舜时代",
+      "event": "相传尧之长子丹朱受封于此，长子由此得县名，简称“丹城”",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    },
+    {
+      "period": "秦汉",
+      "event": "400年间长子城一直为上党郡郡治，西汉置长子县",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    },
+    {
+      "period": "十六国",
+      "event": "慕容永据长子称帝，长子为西燕国都，历时9年",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    },
+    {
+      "period": "北齐—隋",
+      "event": "北齐废长子县，隋开皇九年寄氏县来治，开皇十八年复称长子县，属潞州",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    },
+    {
+      "period": "抗战期间",
+      "event": "属山西省第五专员公署，后归太岳行署第一、第二专员公署",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    },
+    {
+      "period": "1958年",
+      "event": "8月长子、屯留合并为屯长县，同年11月撤销并入长治市；1959年1月恢复屯长县",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    },
+    {
+      "period": "1961年",
+      "event": "屯长县分治，恢复长子县建置，属晋东南专区（地区）",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    },
+    {
+      "period": "1985年",
+      "event": "实行市管县体制，长子属长治市",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    }
+  ],
+  "layout": "",
+  "customs": "长子县拥有长子鼓书、长子道情、长子钢板书、长子莲花落、长子扇鼓、长子鼓儿词等多种曲艺形式。有500年历史的长子鼓书是长子土生土长、以本土方言为主的说唱曲艺，前身是鼓儿词，长期演变中吸收长子道情、钢板书、河南坠子、梆子、落子等曲种，1942年由长子县抗日政府组织盲人曲艺队发展而成如今的风格。2011年5月23日“长子鼓书”被列入第三批国家级非物质文化遗产名录，2020年1月长子县获评“中国曲艺之乡”。",
+  "sights": [
+    {
+      "name": "法兴寺",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "长子县",
+      "desc": "唐—宋；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "崇庆寺",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "长子县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天王寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "长子县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小张碧云寺大殿",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长子县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "布村玉皇庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长子县",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩坊尧王庙大殿",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长子县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "长子崔府君庙大殿",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长子县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "义合三教堂",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长子县",
+      "desc": "金至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "下霍护国灵贶王庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长子县",
+      "desc": "金、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "前万户汤王庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长子县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中漳伏羲庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长子县",
+      "desc": "元、明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大中汉三嵕庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "长子县",
+      "desc": "元、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "长子文庙大成殿",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "长子县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "发鸠山",
+      "level": "",
+      "where": "县城西16公里的岳阳、晋义与横水交界处",
+      "desc": "海拔1639米，山势险要，坡度75°，《山海经·北次三经》所载精卫填海故事中“发鸠之山”即此",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    },
+    {
+      "name": "慈林山",
+      "level": "",
+      "where": "县城南17公里的庄头村边",
+      "desc": "海拔1157米，山上有法兴寺",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    }
+  ],
+  "people": [
+    {
+      "name": "李业兴",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    },
+    {
+      "name": "胡富国",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/长子县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "唢呐艺术（上党八音会）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-37，申报地区或单位：山西省长子县，保护单位：长子县文化馆。"
+    },
+    {
+      "name": "长子鼓书",
+      "level": "国家级（第三批，2011）",
+      "note": "曲艺类，项目编号 Ⅴ-98，申报地区或单位：山西省长子县，保护单位：长子县文化馆。"
+    },
+    {
+      "name": "民族乐器制作技艺（长子响铜乐器制作技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-124，申报地区或单位：山西省长子县，保护单位：长子县西南呈玖兴炉响铜乐器厂。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140428-1.jpg",
+      "caption": "长子法兴寺圆觉殿",
+      "credit": "Xin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Faxing_Temple_Zhangzi.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/14/Faxing_Temple_Zhangzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140428-2.jpg",
+      "caption": "长子法兴寺舍利塔",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E5%85%B4%E5%AF%BA%E8%88%8D%E5%88%A9%E5%A1%94.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E6%B3%95%E5%85%B4%E5%AF%BA%E8%88%8D%E5%88%A9%E5%A1%94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140428-3.jpg",
+      "caption": "长子崇庆寺千佛殿",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B4%87%E5%BA%86%E5%AF%BA%E5%8D%83%E4%BD%9B%E6%AE%BF.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E5%B4%87%E5%BA%86%E5%AF%BA%E5%8D%83%E4%BD%9B%E6%AE%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "长子县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/长子县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "长子县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

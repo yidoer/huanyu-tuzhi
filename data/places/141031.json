@@ -1,0 +1,92 @@
+{
+  "adcode": "141031",
+  "name": "隰县",
+  "alias": "",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    110.935809,
+    36.692675
+  ],
+  "status": "草稿",
+  "summary": "隰（xí）县是中国山西省临汾市所辖的一个县，总面积1,412平方公里，县人民政府驻龙泉镇，现主要发展果树业。第七次人口普查常住人口91,394人（2020年11月）。",
+  "stats": {
+    "面积": "1,412 平方公里",
+    "人口": "91,394 人（2020 年 11 月 1 日，第七次人口普查常住人口）",
+    "政府驻地": "龙泉镇",
+    "行政区划": "3 个镇、5 个乡",
+    "交通": "209 国道、341 国道过境；瓦日铁路设隰县站"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "曾为国家级贫困县（已退出）。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "千佛庵",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "隰县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "隰县鼓楼",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "隰县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "七里脚千佛洞石窟",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "隰县",
+      "desc": "南北朝至唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "隰县玉露香梨",
+      "note": "中国农业品牌目录 2019 农产品区域公用品牌"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/141031-1.jpg",
+      "caption": "隰县千佛庵（小西天）",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9A%B0%E5%8E%BF%E5%8D%83%E4%BD%9B%E5%BA%B5_%E5%B0%8F%E8%A5%BF%E5%A4%A9.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/26/%E9%9A%B0%E5%8E%BF%E5%8D%83%E4%BD%9B%E5%BA%B5_%E5%B0%8F%E8%A5%BF%E5%A4%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "隰县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/隰县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "隰县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

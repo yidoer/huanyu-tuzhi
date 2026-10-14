@@ -1,0 +1,173 @@
+{
+  "adcode": "140729",
+  "name": "灵石县",
+  "alias": "",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    111.772759,
+    36.847469
+  ],
+  "status": "草稿",
+  "summary": "在中国山西省中部偏南、汾河中游，是晋中市所辖的一个县。总面积1206平方公里，县人民政府驻翠峰镇，2020年七普常住人口24.65万。灵石县经济基础雄厚、重工业发达，综合实力2010年位居山西省第三位；境内静升镇为中国历史文化名镇，有王家大院、资寿寺等名胜。",
+  "stats": {
+    "面积": "1,206 平方公里",
+    "人口": "24.65 万（2020 年七普，246,491 人）",
+    "GDP": "174 亿元（2012 年）",
+    "政府驻地": "翠峰镇",
+    "下辖": "6 镇、6 乡",
+    "经济实力": "综合实力 2010 年位居山西省第三位，2011 年全国县域经济排名第 204 位、中部第 31 位"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于山西省中部偏南、汾河中游。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "旌介遗址",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "灵石县",
+      "desc": "商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "资寿寺",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "灵石县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "晋祠庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "灵石县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "灵石后土庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "灵石县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "王家大院",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "灵石县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "静升文庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "灵石县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "静升镇",
+      "level": "中国历史文化名镇",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/灵石县"
+    },
+    {
+      "name": "夏门村",
+      "level": "中国历史文化名村",
+      "where": "夏门镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/灵石县"
+    },
+    {
+      "name": "冷泉村",
+      "level": "中国历史文化名村",
+      "where": "两渡镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/灵石县"
+    },
+    {
+      "name": "董家岭村",
+      "level": "中国历史文化名村",
+      "where": "南关镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/灵石县"
+    },
+    {
+      "name": "王禹村",
+      "level": "山西省历史文化名村",
+      "where": "王禹乡",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/灵石县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "中医诊疗法（摸骨正脊术）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统医药类，项目编号 Ⅸ-2，申报地区或单位：山西省晋中市灵石县，保护单位：山西郭华整脊有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140729-1.jpg",
+      "caption": "灵石静升王家大院西院（红门堡）",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lingshi_Jingsheng_Wangjia_Dayuan_2013.08.24_14-12-19.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Lingshi_Jingsheng_Wangjia_Dayuan_2013.08.24_14-12-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140729-2.jpg",
+      "caption": "灵石资寿寺大雄宝殿",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lingshi_Zishou_Si_2013.08.24_15-37-21.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lingshi_Zishou_Si_2013.08.24_15-37-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140729-3.jpg",
+      "caption": "灵石静升文庙大成殿",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lingshi_Jingsheng_Wenmiao_2013.08.24_13-07-50.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Lingshi_Jingsheng_Wenmiao_2013.08.24_13-07-50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "灵石县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/灵石县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "灵石县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

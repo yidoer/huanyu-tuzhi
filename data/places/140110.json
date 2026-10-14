@@ -1,0 +1,128 @@
+{
+  "adcode": "140110",
+  "name": "晋源区",
+  "alias": "",
+  "level": "county",
+  "parent": "140100",
+  "center": [
+    112.477849,
+    37.715619
+  ],
+  "status": "草稿",
+  "summary": "山西省太原市所辖市辖区，1998年1月正式挂牌成立，区人民政府驻晋源街道晋源新城。总面积287平方公里，2022年总人口32.80万人。区名得自境内晋水源头所在的晋祠，名胜古迹密集，有晋祠、天龙山石窟、龙山石窟、晋阳古城遗址等。",
+  "stats": {
+    "面积": "287 平方公里",
+    "人口": "32.80 万（2022 年，信息框；正文作 32 万）；第七次全国人口普查 316,445 人（2020 年 11 月 1 日）",
+    "GDP": "141.45 亿元（2025 年）",
+    "下辖": "3 个街道办事处、3 个镇"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "晋源区于1998年1月正式挂牌成立，区名得自境内晋水源头所在的晋祠。",
+  "timeline": [
+    {
+      "period": "1998年1月",
+      "event": "晋源区正式挂牌成立。",
+      "source": "https://zh.wikipedia.org/wiki/晋源区"
+    }
+  ],
+  "layout": "307国道过境，旧晋祠路沿线分布着许多高校，经旧晋祠路进市区的公交仅有308路一条。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "童子寺遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "太原市晋源区",
+      "desc": "北齐至唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蒙山开化寺遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "太原市晋源区",
+      "desc": "北齐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "晋祠",
+      "level": "全国重点文物保护单位",
+      "where": "",
+      "desc": "晋水源头所在的古祠，晋源区即因境内晋祠得名；全国重点文物保护单位第一批（编号1-85）。",
+      "source": "https://zh.wikipedia.org/wiki/晋源区"
+    },
+    {
+      "name": "店头村",
+      "level": "中国历史文化名村（第五批）",
+      "where": "晋源镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/晋源区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "庙会（晋祠庙会）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-84，申报地区或单位：山西省太原市晋源区，保护单位：太原市晋源区晋祠镇晋祠一社区股份经济合作社。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140110-1.jpg",
+      "caption": "晋祠圣母殿侧面视角",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%99%8B%E7%A5%A0%E5%9C%A3%E6%AF%8D%E6%AE%BF%E4%BE%A7%E9%9D%A2%E8%A7%86%E8%A7%92.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b2/%E6%99%8B%E7%A5%A0%E5%9C%A3%E6%AF%8D%E6%AE%BF%E4%BE%A7%E9%9D%A2%E8%A7%86%E8%A7%92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140110-2.jpg",
+      "caption": "晋祠金人台西南角铁人",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%99%8B%E7%A5%A0%E9%87%91%E4%BA%BA%E5%8F%B0%E8%A5%BF%E5%8D%97%E8%A7%92%E9%93%81%E4%BA%BA.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E6%99%8B%E7%A5%A0%E9%87%91%E4%BA%BA%E5%8F%B0%E8%A5%BF%E5%8D%97%E8%A7%92%E9%93%81%E4%BA%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140110-3.jpg",
+      "caption": "晋祠水镜台背面戏台",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%99%8B%E7%A5%A0%E6%B0%B4%E9%95%9C%E5%8F%B0%E8%83%8C%E9%9D%A2%E6%88%8F%E5%8F%B0.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E6%99%8B%E7%A5%A0%E6%B0%B4%E9%95%9C%E5%8F%B0%E8%83%8C%E9%9D%A2%E6%88%8F%E5%8F%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "晋源区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/晋源区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "晋源区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

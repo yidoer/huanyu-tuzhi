@@ -1,0 +1,158 @@
+{
+  "adcode": "141128",
+  "name": "方山县",
+  "alias": "",
+  "level": "county",
+  "parent": "141100",
+  "center": [
+    111.238885,
+    37.892632
+  ],
+  "status": "草稿",
+  "summary": "方山县是山西省吕梁市所辖县，位于山西省西部、吕梁山中段西侧，县人民政府驻圪洞镇。面积1,433平方公里，第七次人口普查常住人口112,692人（2020年）。境内北武当山素有「三晋第一名山」之称，为山西道教圣地之一，1994年列入国家级风景名胜区。",
+  "stats": {
+    "面积": "1,433 平方公里",
+    "人口": "112,692 人（2020 年，第七次全国人口普查常住人口）",
+    "人口（2010 年）": "143,809 人（第六次全国人口普查常住人口）",
+    "政府驻地": "圪洞镇",
+    "行政区划": "5 个镇、2 个乡",
+    "最高点": "关帝山，海拔 2,830 米",
+    "河流": "北川河为主要河流",
+    "交通": "209 国道过境",
+    "邮政编码": "033100",
+    "电话区号": "0358"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "隋置方山县，以方山得名；元朝并入离石县；1918年复由离石县析置；1954年与离石县合并为离山县（1958年改名为离石县），1971年又自离石县析置方山县。曾为国家级贫困县（已退出）。",
+  "timeline": [
+    {
+      "period": "隋",
+      "event": "置方山县，以方山得名",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    },
+    {
+      "period": "元",
+      "event": "并入离石县",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    },
+    {
+      "period": "1918年",
+      "event": "复由离石县析置方山县",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    },
+    {
+      "period": "1954年",
+      "event": "与离石县合并为离山县（1958年改名离石县）",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    },
+    {
+      "period": "1971年",
+      "event": "又自离石县析置方山县",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "南村城址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "方山县",
+      "desc": "战国至晋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大武鼓楼",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "方山县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "于成龙故居",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "方山县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北武当山",
+      "level": "国家级风景名胜区（1994年）",
+      "where": "",
+      "desc": "素有「三晋第一名山」之称，为山西道教圣地之一",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    },
+    {
+      "name": "方山鼓楼",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    },
+    {
+      "name": "贺龙中学",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    },
+    {
+      "name": "南阳沟",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    },
+    {
+      "name": "庞泉沟",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    },
+    {
+      "name": "横泉水库",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    }
+  ],
+  "people": [
+    {
+      "name": "于成龙",
+      "era": "清朝",
+      "note": "官员，著名廉吏",
+      "source": "https://zh.wikipedia.org/wiki/方山县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "方山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/方山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "方山县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

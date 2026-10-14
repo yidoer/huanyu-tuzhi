@@ -166,7 +166,32 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341302-1.jpg",
+      "caption": "Suzhou Yongqiao - Langanzhen  IMG 9318 yuanzhuang agricultural complex（埇桥区）",
+      "credit": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suzhou_Yongqiao_-_Langanzhen_(commune)_IMG_9318_yuanzhuang_agricultural_complex.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/04/Suzhou_Yongqiao_-_Langanzhen_%28commune%29_IMG_9318_yuanzhuang_agricultural_complex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341302-2.jpg",
+      "caption": "Suzhou Yongqiao - Suhucun village IMG 9321（埇桥区）",
+      "credit": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suzhou_Yongqiao_-_Suhucun_village_IMG_9321.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Suzhou_Yongqiao_-_Suhucun_village_IMG_9321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341302-3.jpg",
+      "caption": "Suzhou Yongqiao - Suhucun village IMG 9325（埇桥区）",
+      "credit": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suzhou_Yongqiao_-_Suhucun_village_IMG_9325.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/39/Suzhou_Yongqiao_-_Suhucun_village_IMG_9325.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "埇桥区 — 维基百科",
@@ -211,5 +236,5 @@
       "tier": "S0"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

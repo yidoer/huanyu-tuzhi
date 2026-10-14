@@ -243,7 +243,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341721-1.jpg",
+      "caption": "华龙洞人头骨化石（旧石器时代）",
+      "credit": "Jonathan Chen",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hualong_skull_IVPP.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/da/Hualong_skull_IVPP.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "东至县 — 维基百科",

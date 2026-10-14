@@ -1,0 +1,85 @@
+{
+  "adcode": "140226",
+  "name": "左云县",
+  "alias": "",
+  "level": "county",
+  "parent": "140200",
+  "center": [
+    112.70641,
+    40.012873
+  ],
+  "status": "草稿",
+  "summary": "左云县是中国山西省大同市所辖的一个县，总面积1,314平方公里，县人民政府驻云兴镇西大街119号。第七次全国人口普查常住人口117,943人（2020年11月）。",
+  "stats": {
+    "面积": "1,314 平方公里",
+    "人口": "117,943 人（2020 年 11 月 1 日零时，第七次全国人口普查常住人口）",
+    "GDP": "347,845 万元（2012 年）",
+    "人均GDP": "22,057 元（2012 年）",
+    "政府驻地": "云兴镇西大街 119 号",
+    "行政区划": "3 个镇、5 个乡",
+    "交通": "109 国道过境"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1403年",
+      "event": "建置。",
+      "source": "https://zh.wikipedia.org/wiki/左云县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "左云八台圣母堂",
+      "level": "左云县文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/左云县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "佛教音乐（楞严寺寺庙音乐）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统音乐类，项目编号 Ⅱ-138，申报地区或单位：山西省左云县，保护单位：左云县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "左云县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/左云县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "左云县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

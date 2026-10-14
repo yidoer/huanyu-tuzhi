@@ -149,11 +149,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Badong-Shennong-Xi-bridge-5056.jpg",
+      "src": "assets/img/422823-1.jpg",
       "caption": "巴东县神农溪上的桥梁",
       "credit": "Vmenkov",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Badong-Shennong-Xi-bridge-5056.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Badong-Shennong-Xi-bridge-5056.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/95/Badong-Shennong-Xi-bridge-5056.jpg"
     }
   ],
   "sources": [

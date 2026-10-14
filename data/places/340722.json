@@ -208,7 +208,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340722-1.jpg",
+      "caption": "枞阳县浮山风景区 - panoramio",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9E%9E%E9%98%B3%E5%8E%BF%E6%B5%AE%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%E6%9E%9E%E9%98%B3%E5%8E%BF%E6%B5%AE%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340722-2.jpg",
+      "caption": "安徽省安庆市枞阳县县城街景 - panoramio",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%89%E5%BA%86%E5%B8%82%E6%9E%9E%E9%98%B3%E5%8E%BF%E5%8E%BF%E5%9F%8E%E8%A1%97%E6%99%AF_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/05/%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%89%E5%BA%86%E5%B8%82%E6%9E%9E%E9%98%B3%E5%8E%BF%E5%8E%BF%E5%9F%8E%E8%A1%97%E6%99%AF_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "枞阳县 — 维基百科",
@@ -232,5 +249,5 @@
       "tier": "S0"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

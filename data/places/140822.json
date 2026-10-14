@@ -1,0 +1,272 @@
+{
+  "adcode": "140822",
+  "name": "万荣县",
+  "alias": "",
+  "level": "county",
+  "parent": "140800",
+  "center": [
+    110.843561,
+    35.417042
+  ],
+  "status": "草稿",
+  "summary": "万荣县是山西省运城市所辖的县，地处晋西南黄土高原、黄河与汾河交汇处，总面积1,080.5平方公里，县人民政府驻解店镇。2020年第七次人口普查常住人口361,956人。1954年由万泉、荣河两县合并而成，工业有磁材、医药等六大主导产业。",
+  "stats": {
+    "面积": "1,080.5 平方公里",
+    "人口": "361,956 人（2020 年七普）；35.41 万（2022 年末）",
+    "政府驻地": "解店镇",
+    "行政区划": "5 个镇、9 个乡",
+    "最高点": "稷王山主峰法云寺，海拔 1,411.2 米",
+    "交通": "209 国道及 233、237 省道",
+    "工业": "磁材、医药、化工建材、金属镁、焦化、农副产品加工六大主导产业"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "万荣县1954年8月15日由万泉、荣河两县合并而成，属晋南专区。万泉县始置于唐武德三年，元代曾省入猗氏，后复置；荣河县战国时为魏国汾阴邑，西汉置汾县属河东郡，唐开元十年以得“宝鼎”之祥改称宝鼎县，北宋大中祥符四年改为荣河县。1958年11月万荣与河津、稷山合并为稷山县，1959年7月1日复置万荣县。1970年4月晋南专区分为临汾、运城两地区，万荣县属运城地区。",
+  "timeline": [
+    {
+      "period": "唐武德三年",
+      "event": "始置万泉县（元代曾省入猗氏，后复置）",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "period": "北宋大中祥符四年",
+      "event": "荣河县定名（此前为魏汾阴邑、汉置汾县、唐开元十年改称宝鼎县）",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "period": "1954年8月15日",
+      "event": "万泉、荣河合并为万荣县，属晋南专区",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "period": "1958年",
+      "event": "11月与河津、稷山合并为稷山县，1959年7月1日复置万荣县",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "period": "1970年",
+      "event": "晋南专区分为临汾、运城两地区，万荣县属运城地区",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "万荣东岳庙",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "万荣县",
+      "desc": "元—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万荣后土庙",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "万荣县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万荣稷王庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "万荣县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万泉文庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "万荣县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万荣稷王山塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "万荣县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中里庄八龙寺塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "万荣县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万荣旱泉塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "万荣县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南阳村寿圣寺塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "万荣县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "薛瑄家庙及墓地",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "万荣县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "闫景李家大院",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "万荣县",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北辛舍利塔",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "万荣县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "荆村遗址",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "name": "汾阴古城址及墓地",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "name": "孤峰山",
+      "level": "",
+      "where": "",
+      "desc": "县内山岳，列于文章风景名胜节",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    }
+  ],
+  "people": [
+    {
+      "name": "薛瑄",
+      "era": "明",
+      "note": "境内有薛瑄家庙及墓地（全国重点文物保护单位）",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "name": "薛举",
+      "era": "隋末",
+      "note": "隋末起兵，自称西秦霸王",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "name": "薛元超",
+      "era": "唐",
+      "note": "唐代大臣，官至中书令",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "name": "傅作义",
+      "era": "近现代",
+      "note": "县名人表所列，民国时期军事将领",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    },
+    {
+      "name": "卫聚贤",
+      "era": "近现代",
+      "note": "考古学家、历史学家",
+      "source": "https://zh.wikipedia.org/wiki/万荣县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "董永传说",
+      "level": "国家级（第一批，2006）",
+      "note": "民间文学类，项目编号 Ⅰ-9，申报地区或单位：山西省万荣县，保护单位：万荣县文化馆。"
+    },
+    {
+      "name": "笑话（万荣笑话）",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-84，申报地区或单位：山西省万荣县，保护单位：万荣县笑话发展协会。"
+    },
+    {
+      "name": "锣鼓艺术（软槌锣鼓）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统音乐类，项目编号 Ⅱ-123，申报地区或单位：山西省万荣县，保护单位：万荣县软槌锣鼓研究会。"
+    },
+    {
+      "name": "鼓舞（万荣花鼓）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-42，申报地区或单位：山西省万荣县，保护单位：万荣县文化馆。"
+    },
+    {
+      "name": "抬阁（芯子、铁枝、飘色）（万荣抬阁）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-87，申报地区或单位：山西省万荣县，保护单位：万荣县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140822-1.jpg",
+      "caption": "万荣东岳庙飞云楼侧面",
+      "credit": "Patrick20242023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%A3%9E%E4%BA%91%E6%A5%BC%E5%8F%B3%E4%BE%A7.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E9%A3%9E%E4%BA%91%E6%A5%BC%E5%8F%B3%E4%BE%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140822-2.jpg",
+      "caption": "万荣后土祠秋风楼",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Qiufeng_Tower_in_Wanrong_Houtu_Temple_03_2013-09.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/82/Qiufeng_Tower_in_Wanrong_Houtu_Temple_03_2013-09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140822-3.jpg",
+      "caption": "万荣后土祠献殿与正殿",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wanrong_Houtu_Temple_04_2013-09.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Wanrong_Houtu_Temple_04_2013-09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "万荣县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/万荣县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "万荣县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

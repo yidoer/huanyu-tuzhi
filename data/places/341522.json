@@ -204,7 +204,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341522-1.jpg",
+      "caption": "安徽省霍邱县姜家湖移民区 - panoramio",
+      "credit": "luchangjiang~鲁昌江",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E7%9C%81%E9%9C%8D%E9%82%B1%E5%8E%BF%E5%A7%9C%E5%AE%B6%E6%B9%96%E7%A7%BB%E6%B0%91%E5%8C%BA_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/8d/%E5%AE%89%E5%BE%BD%E7%9C%81%E9%9C%8D%E9%82%B1%E5%8E%BF%E5%A7%9C%E5%AE%B6%E6%B9%96%E7%A7%BB%E6%B0%91%E5%8C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "霍邱县 — 维基百科",
@@ -256,5 +265,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

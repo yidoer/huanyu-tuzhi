@@ -1,0 +1,141 @@
+{
+  "adcode": "140722",
+  "name": "左权县",
+  "alias": "辽县（原名）；隋唐时为辽州",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    113.377834,
+    37.079672
+  ],
+  "status": "草稿",
+  "summary": "位于山西省晋中市东南部，原名辽县。抗日战争时期曾作为中共八路军总指挥部所在地，八路军副总参谋长左权将军在此牺牲，为纪念左权更名为「左权县」。面积2028平方公里，2023年常住人口14.15万。",
+  "stats": {
+    "面积": "2,028 平方公里",
+    "人口": "14.15 万（2023 年）；七普 144,519 人（2020 年）",
+    "GDP": "76.84 亿元（2023 年）",
+    "政府驻地": "辽阳镇",
+    "下辖": "1 街道、5 镇、3 乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "隋开皇十六年（596年）置辽州，治所在乐平县（今昔阳县西南），大业初废。唐代初期复置，移治辽山县，辖境相当今山西左权、和顺、榆社等县地。明代洪武初升为辽州直隶州。1912年全国废府州厅改县，改为辽县。1942年中共政权改为「左权县」，国民政府仍称辽县，至中共取得第二次国共内战胜利，左权县彻底取代辽县。",
+  "timeline": [
+    {
+      "period": "隋开皇十六年（596年）",
+      "event": "置辽州，治所在乐平县（今昔阳县西南）",
+      "source": "https://zh.wikipedia.org/wiki/左权县"
+    },
+    {
+      "period": "唐初",
+      "event": "复置辽州，移治辽山县",
+      "source": "https://zh.wikipedia.org/wiki/左权县"
+    },
+    {
+      "period": "明洪武初",
+      "event": "升为辽州直隶州",
+      "source": "https://zh.wikipedia.org/wiki/左权县"
+    },
+    {
+      "period": "1912年",
+      "event": "废府州厅改县，改为辽县",
+      "source": "https://zh.wikipedia.org/wiki/左权县"
+    },
+    {
+      "period": "1942年",
+      "event": "为纪念在此牺牲的左权将军，改为左权县",
+      "source": "https://zh.wikipedia.org/wiki/左权县"
+    }
+  ],
+  "layout": "位于晋中市东南部，县人民政府驻辽阳镇；阳涉铁路设左权站，207、340国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "八路军前方总部旧址",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "左权县",
+      "desc": "1941—1943年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "左权文庙大成殿",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "左权县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "苇则寿圣寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "左权县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "寺坪普照寺大殿",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "左权县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "左权",
+      "era": "抗日战争时期",
+      "note": "八路军副总参谋长，在此牺牲，为纪念他县于1942年更名左权县",
+      "source": "https://zh.wikipedia.org/wiki/左权县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "左权开花调",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐类，项目编号 Ⅱ-1，申报地区或单位：山西省左权县，保护单位：左权县人民文化馆。"
+    },
+    {
+      "name": "左权小花戏",
+      "level": "国家级（第四批，2014）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-113，申报地区或单位：山西省左权县，保护单位：左权县人民文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "左权绵核桃",
+      "note": "中国地理标志产品，保护区域为麻田镇、拐儿镇、芹泉镇、桐峪镇、粟城乡等5个乡镇"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "左权县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/左权县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "左权县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

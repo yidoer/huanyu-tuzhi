@@ -1,0 +1,111 @@
+{
+  "adcode": "140122",
+  "name": "阳曲县",
+  "alias": "",
+  "level": "county",
+  "parent": "140100",
+  "center": [
+    112.673818,
+    38.058797
+  ],
+  "status": "草稿",
+  "summary": "阳曲县是山西省太原市所辖县，总面积2,062平方公里，辖4镇6乡，县人民政府驻黄寨镇。2022年全县总人口12.75万人；2020年第七次全国人口普查常住人口128,483人，城镇化率53.34%。",
+  "stats": {
+    "面积": "2,062 平方公里",
+    "人口": "12.75 万（2022 年）；第七次全国人口普查 128,483 人（2020 年，男 68,387、女 60,096）",
+    "人口性别比": "113.8（2020 年，每 100 位女性对应 113.8 名男性）",
+    "城镇化率": "53.34%（2020 年，城镇常住人口 68,528、农村 59,955）",
+    "GDP": "80.90 亿元（2022 年）",
+    "建县": "1948 年（信息框所载）",
+    "政府驻地": "黄寨镇",
+    "乡级区划": "4 个镇、6 个乡",
+    "邮政编码": "030100",
+    "电话区号": "0351"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "大西高速铁路设阳曲西站，同蒲铁路设阳曲站；208国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "不二寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "阳曲县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "帖木儿塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "阳曲县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "阳曲大王庙大殿",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "阳曲县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "前斧柯悬泉寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "阳曲县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "辛庄开化寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "阳曲县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "阳曲轩辕庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "阳曲县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三藏寺",
+      "level": "",
+      "where": "岔上乡万寿山山腰",
+      "desc": "又名大安寺，传说唐三藏曾路经此寺，故名。",
+      "source": "https://zh.wikipedia.org/wiki/阳曲县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "阳曲县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阳曲县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "阳曲县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

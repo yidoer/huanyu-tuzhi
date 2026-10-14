@@ -217,18 +217,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Enshi_Grand_Canyon_20240725.jpg",
+      "src": "assets/img/422801-1.jpg",
       "caption": "恩施大峡谷（恩施市屯堡乡、板桥镇）",
       "credit": "HoweyYuan",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Enshi Grand Canyon 20240725.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Enshi Grand Canyon 20240725.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Enshi_Grand_Canyon_20240725.jpg"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%E4%BF%AF%E7%9E%B0%E6%81%A9%E6%96%BD%E5%9C%9F%E5%8F%B8%E5%9F%8E.jpg",
+      "src": "assets/img/422801-2.jpg",
       "caption": "俯瞰恩施土司城（恩施市）",
       "credit": "Fxqf",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:俯瞰恩施土司城.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:俯瞰恩施土司城.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%E4%BF%AF%E7%9E%B0%E6%81%A9%E6%96%BD%E5%9C%9F%E5%8F%B8%E5%9F%8E.jpg"
     }
   ],
   "sources": [

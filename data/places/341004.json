@@ -155,7 +155,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341004-1.jpg",
+      "caption": "潜口民宅（清园）",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huizhou_Qiankou_Minzhai_2016.11.12_12-45-33.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Huizhou_Qiankou_Minzhai_2016.11.12_12-45-33.jpg"
+    },
+    {
+      "src": "assets/img/341004-2.jpg",
+      "caption": "呈坎村罗东舒祠（宝纶阁）",
+      "credit": "Doctoroftcm",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chengkan_5479.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/01/Chengkan_5479.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "徽州区 — 维基百科",

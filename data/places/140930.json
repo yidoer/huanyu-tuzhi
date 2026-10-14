@@ -1,0 +1,110 @@
+{
+  "adcode": "140930",
+  "name": "河曲县",
+  "alias": "",
+  "level": "county",
+  "parent": "140900",
+  "center": [
+    111.146609,
+    39.381895
+  ],
+  "status": "草稿",
+  "summary": "河曲县是山西省忻州市所辖县，黄河曲折流贯其西部边境，县名即由此而得。面积1323平方公里，2020年11月第七次全国人口普查常住人口为123505人。境内有娘娘滩、太子滩、翠峰山等景点。",
+  "stats": {
+    "面积": "1323平方公里",
+    "人口": "123,505（2020年11月1日七普常住）",
+    "政府驻地": "西口镇黄河大街1号"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "宋治平四年（1067年）置火山县。金贞元元年（1153年）置河曲县，以黄河曲折流贯西部边境得名。",
+  "timeline": [
+    {
+      "period": "宋治平四年（1067年）",
+      "event": "置火山县",
+      "source": "https://zh.wikipedia.org/wiki/河曲县"
+    },
+    {
+      "period": "金贞元元年（1153年）",
+      "event": "置河曲县，以黄河曲折流贯西部边境得名",
+      "source": "https://zh.wikipedia.org/wiki/河曲县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "娘娘滩",
+      "level": "",
+      "where": "河曲北线景区",
+      "desc": "黄河河床景点，与太子滩等同列北线景区",
+      "source": "https://zh.wikipedia.org/wiki/河曲县"
+    },
+    {
+      "name": "太子滩",
+      "level": "",
+      "where": "河曲北线景区",
+      "desc": "黄河河床景点",
+      "source": "https://zh.wikipedia.org/wiki/河曲县"
+    },
+    {
+      "name": "翠峰山",
+      "level": "",
+      "where": "河曲南线景区",
+      "desc": "以原始地貌著称",
+      "source": "https://zh.wikipedia.org/wiki/河曲县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "河曲民歌",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐类，项目编号 Ⅱ-2，申报地区或单位：山西省河曲县，保护单位：河曲县宣传事务中心。"
+    },
+    {
+      "name": "二人台",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-73，申报地区或单位：山西省河曲县，保护单位：河曲县宣传事务中心。"
+    },
+    {
+      "name": "灯会（河曲河灯会）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-81，申报地区或单位：山西省河曲县，保护单位：河曲县宣传事务中心。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "河曲县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河曲县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "河曲县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

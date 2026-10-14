@@ -1,0 +1,189 @@
+{
+  "adcode": "140821",
+  "name": "临猗县",
+  "alias": "",
+  "level": "county",
+  "parent": "140800",
+  "center": [
+    110.77493,
+    35.141883
+  ],
+  "status": "草稿",
+  "summary": "临猗县是山西省运城市所辖的县，东西阔55公里、南北长33公里，总面积1,339.32平方公里，县人民政府驻猗氏镇。2020年第七次人口普查常住人口482,559人。1954年由临晋、猗氏两县合并而成。",
+  "stats": {
+    "面积": "1,339.32 平方公里",
+    "人口": "482,559 人（2020 年七普）；57.251 万（2010 年六普）",
+    "政府驻地": "猗氏镇",
+    "行政区划": "9 个镇、5 个乡",
+    "城镇化率": "44.47%（2018 年末）",
+    "GDP": "143.40 亿元（2018 年），人均 GDP 24,109 元",
+    "交通": "209、342 国道过境"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1947年4月起，晋冀鲁豫野战军第4纵队和太岳军区部队陆续攻占今运城市境内各县，4月15日攻占猗氏县，4月23日攻占临晋县。1949年2月，由晋绥十一专署改属运城专区。1954年属晋南专区，同年临晋县和猗氏县合并成临猗县。",
+  "timeline": [
+    {
+      "period": "1947年4月",
+      "event": "解放军先后攻占猗氏县、临晋县",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    },
+    {
+      "period": "1949年2月",
+      "event": "由晋绥十一专署改属运城专区",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    },
+    {
+      "period": "1954年",
+      "event": "属晋南专区；临晋县和猗氏县合并成临猗县",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "临晋县衙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "临猗县",
+      "desc": "元—近代；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "妙道寺双塔",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "临猗县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "程村遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "临猗县",
+      "desc": "东周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "猗氏故城",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "临猗县",
+      "desc": "西汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "闾原头永兴寺塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "临猗县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张村圣庵寺塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "临猗县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "猗顿墓",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "县内名人猗顿之墓",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    },
+    {
+      "name": "薛道实墓",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    },
+    {
+      "name": "王卓墓",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    },
+    {
+      "name": "陈茂墓",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    }
+  ],
+  "people": [
+    {
+      "name": "猗顿",
+      "era": "春秋",
+      "note": "县内名人，境内有猗顿墓（山西省文物保护单位）",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    },
+    {
+      "name": "傅作义",
+      "era": "近现代",
+      "note": "民国时期军事将领",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    },
+    {
+      "name": "姬鹏飞",
+      "era": "当代",
+      "note": "曾任外交部部长",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    },
+    {
+      "name": "张彦远",
+      "era": "唐",
+      "note": "唐代画论家，著《历代名画记》",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    },
+    {
+      "name": "裴寂",
+      "era": "唐",
+      "note": "唐初开国功臣",
+      "source": "https://zh.wikipedia.org/wiki/临猗县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "锣鼓杂戏",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-88，申报地区或单位：山西省临猗县，保护单位：临猗县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "临猗县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/临猗县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "临猗县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

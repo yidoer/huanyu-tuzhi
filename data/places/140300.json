@@ -1,0 +1,228 @@
+{
+  "adcode": "140300",
+  "name": "阳泉市",
+  "alias": "漾泉",
+  "level": "city",
+  "parent": "140000",
+  "center": [
+    113.583285,
+    37.861188
+  ],
+  "status": "草稿",
+  "summary": "阳泉市是山西省下辖的地级市，位于山西省东部，东邻河北省石家庄市，北连忻州、西北界太原、西南接晋中。地处黄土高原东缘、太行山脉西麓的山间盆地，地貌以山地丘陵为主，面积 4,559 平方公里，2024 年常住人口 128.48 万。1906 年正太铁路（今石太铁路）在此设站，阳泉因采煤冶铁而兴起，发展为晋东的煤炭基地和工业中心；市名源自旧称“漾泉”。",
+  "stats": {
+    "面积": "4,559 平方公里（《山西统计年鉴2019》）",
+    "人口": "128.48 万（2024 年）",
+    "人口（2020年七普）": "131.85 万",
+    "城镇人口": "96.86 万（2018 年）",
+    "GDP": "856.20 亿元（2024 年）",
+    "人均GDP": "51,976 元（2024 年，全省第 4 位）",
+    "设立地级市": "1947 年 5 月 4 日",
+    "电话区号": "0353",
+    "邮政编码": "045000",
+    "车牌": "晋C",
+    "市树": "国槐",
+    "市花": "月季",
+    "方言": "市区及平定县属晋语大包片，盂县属晋语并州片（另有学者归为并州片阳泉片）",
+    "荣誉": "国家园林城市"
+  },
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候",
+    "年均气温": "11.3 ℃",
+    "年降水量": "515.9 毫米"
+  },
+  "admin": "下辖 3 个市辖区（城区、矿区、郊区）和 2 个县（平定县、盂县）。",
+  "history": "旧石器时代今阳泉境内已有人类居住，平定县枣烟、大梁丁及盂县西烟镇均发现过旧石器。西周至春秋属晋国，战国属赵国，秦统一后归太原郡。西汉建元元年（公元前140年）设上艾县，县治在今平定县张庄镇新城村；唐天宝元年（742年）上艾县更名广阳县。北宋太平兴国四年（979年）广阳县更名平定县，金代改称平定州；明初盂州降为县。1900 年前后今市区尚是平定州境内一个名叫“漾泉”的小山村，1903 年石太铁路通车后采矿业随之兴起。1936 年阳泉附近形成约 3 万余人的小镇，1947 年 5 月 4 日中共设立阳泉市（初不含平定、盂县），后一度改称阳泉工矿区。1983 年实行市管县体制，平定县、盂县划归阳泉市。",
+  "timeline": [
+    {
+      "period": "西周至春秋",
+      "event": "阳泉属晋国，战国时属赵国",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "period": "西汉建元元年（前140年）",
+      "event": "设上艾县，县治在今平定县张庄镇新城村",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "period": "北宋太平兴国四年（979年）",
+      "event": "广阳县更名平定县，县治迁回平定",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "period": "金",
+      "event": "平定县改称平定州",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "period": "1903年",
+      "event": "石太铁路通车，采矿业随之兴起",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "period": "1906年",
+      "event": "正太铁路在阳泉设站，渐成晋东煤炭基地",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "period": "1947年",
+      "event": "5月4日设立阳泉市，后一度改称阳泉工矿区",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "period": "1983年",
+      "event": "实行市管县体制，平定县、盂县划归阳泉市",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    }
+  ],
+  "layout": "市境地处太行山脉西麓的山间盆地，地貌以山地丘陵为主，最高为狮脑山（海拔 1,160 米）；滹沱河流经市境北部，桃河贯穿城区，于市境东部与温河汇合后出境。市人民政府驻城区南大街 32 号。石太铁路复线贯穿市境，主要对外铁路客运站为位于盂县的阳泉北站，与 2020 年新增的阳泉东站经阳大铁路连接；太旧高速（G20）与 307、207、239 国道过境。",
+  "customs": "阳泉人形象地以“黑、白、黄”三色矿为豪——黑煤、白铝矾土、黄硫铁矿；境内矿藏还有硫铁矿、石灰石、耐火粘土、铁矿石、石膏、大理石等。",
+  "sights": [
+    {
+      "name": "关王庙",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "阳泉市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "娘子关",
+      "level": "",
+      "where": "",
+      "desc": "唐代平阳公主率军驻守的雄关，列于市名胜古迹之首",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "name": "藏山",
+      "level": "",
+      "where": "",
+      "desc": "市境名胜，山上有全国重点文物保护单位藏山祠",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "name": "百团大战纪念碑",
+      "level": "",
+      "where": "",
+      "desc": "纪念百团大战的纪念碑，列入市名胜古迹",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "name": "梁家寨温泉",
+      "level": "",
+      "where": "",
+      "desc": "市境温泉名胜",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "name": "药林寺",
+      "level": "",
+      "where": "",
+      "desc": "市境古迹，见于名胜古迹条目",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    }
+  ],
+  "people": [
+    {
+      "name": "平阳公主",
+      "era": "唐",
+      "note": "曾率军驻守娘子关",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "name": "韩信",
+      "era": "汉",
+      "note": "淮阴侯，市境留有其驻军遗址",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    },
+    {
+      "name": "元好问",
+      "era": "元代",
+      "note": "《遗山集》卷七〈阳泉栖云道院〉记载阳泉",
+      "source": "https://zh.wikipedia.org/wiki/阳泉市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "陶器烧制技艺（平定砂器制作技艺）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统技艺类，项目编号 Ⅷ-98，申报地区或单位：山西省平定县，保护单位：平定县冠窑砂器陶艺有限公司。"
+    },
+    {
+      "name": "陶器烧制技艺（平定黑釉刻花陶瓷制作技艺）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统技艺类，项目编号 Ⅷ-98，申报地区或单位：山西省平定县，保护单位：山西晟陶瓷业有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "140302",
+      "name": "城区"
+    },
+    {
+      "adcode": "140303",
+      "name": "矿区"
+    },
+    {
+      "adcode": "140311",
+      "name": "郊区"
+    },
+    {
+      "adcode": "140321",
+      "name": "平定县"
+    },
+    {
+      "adcode": "140322",
+      "name": "盂县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/140300-1.jpg",
+      "caption": "娘子关长城蜿蜒于青山之间，山下绵河两岸村落与桥梁相映",
+      "credit": "HerryCFPL",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Niangziguan_Great_Wall.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Niangziguan_Great_Wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140300-2.jpg",
+      "caption": "娘子关关城，位于阳泉市平定县，长城著名关隘",
+      "credit": "HerryCFPL",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Niangzi_Pass.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Niangzi_Pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "阳泉市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阳泉市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "阳泉市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

@@ -179,7 +179,32 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340828-1.jpg",
+      "caption": "View near Baimao, Yuexi, Anqing",
+      "credit": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_near_Baimao,_Yuexi,_Anqing.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5f/View_near_Baimao%2C_Yuexi%2C_Anqing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340828-2.jpg",
+      "caption": "View near Hetu, Yuexi, Anqing 2",
+      "credit": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_near_Hetu,_Yuexi,_Anqing_2.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6c/View_near_Hetu%2C_Yuexi%2C_Anqing_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/340828-3.jpg",
+      "caption": "View near Hetu, Yuexi, Anqing 3",
+      "credit": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_near_Hetu,_Yuexi,_Anqing_3.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/47/View_near_Hetu%2C_Yuexi%2C_Anqing_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "岳西县 — 维基百科",
@@ -217,5 +242,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

@@ -1,0 +1,77 @@
+{
+  "adcode": "140827",
+  "name": "垣曲县",
+  "alias": "",
+  "level": "county",
+  "parent": "140800",
+  "center": [
+    111.67099,
+    35.298293
+  ],
+  "status": "草稿",
+  "summary": "垣曲县位于山西省南部，是运城市所辖县，区域总面积1620平方公里，县人民政府驻人民路26号。",
+  "stats": {
+    "面积": "1620 平方公里",
+    "人口": "197772 人（2020 年第七次全国人口普查）",
+    "人口（2019年末）": "241613 人",
+    "下辖": "6 镇、5 乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "二郎庙北殿",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "垣曲县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "埝堆玉皇庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "垣曲县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宋村永兴寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "垣曲县",
+      "desc": "金、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "垣曲县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/垣曲县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "垣曲县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

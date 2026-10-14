@@ -107,7 +107,32 @@
       "name": "枞阳县"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340700-1.jpg",
+      "caption": "铜陵天井湖",
+      "credit": "Yellowye",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tongling.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Tongling.jpg"
+    },
+    {
+      "src": "assets/img/340700-2.jpg",
+      "caption": "铜陵城区景观",
+      "credit": "Ranqus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tongling_Urban_Landscape.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/55/Tongling_Urban_Landscape.jpg"
+    },
+    {
+      "src": "assets/img/340700-3.jpg",
+      "caption": "自天井湖眺铜官山",
+      "credit": "Rui NI",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tongguan_mountain_viewed_from_Tianjinghu_scenery_park.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tongguan_mountain_viewed_from_Tianjinghu_scenery_park.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "铜陵市 — 维基百科",

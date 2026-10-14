@@ -1,0 +1,227 @@
+{
+  "adcode": "140703",
+  "name": "太谷区",
+  "alias": "阳邑（古称）；素有「金太谷」之誉",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    112.554103,
+    37.424595
+  ],
+  "status": "草稿",
+  "summary": "位于山西省中部、晋中盆地东部，隶属晋中市，区人民政府驻水秀镇，总面积1050平方公里。2024年常住人口320,493人。春秋时称阳邑，隋时更名太谷；晚清时与平遥、祁县同为中国的金融中心之一，素有「金太谷」之誉，特产太谷饼、壶瓶枣为中国地理标志产品。",
+  "stats": {
+    "面积": "1,050 平方公里",
+    "人口": "320,493 人（2024 年）；七普 322,099 人（2020 年）",
+    "GDP": "172.90 亿元（2024 年）",
+    "政府驻地": "水秀镇",
+    "下辖": "3 镇、6 乡"
+  },
+  "climate": {
+    "气候类型": "气候有华北高地特征"
+  },
+  "admin": "",
+  "history": "春秋时称阳邑，隋时更名太谷。太谷与邻近的平遥、祁县一样，都是晚清时期中国的金融中心之一，晋商云集之所，历来有「金太谷、银祁县、吃不完米面的榆次县」之赞誉。2019年12月9日，山西省人民政府网站发布国务院批复，同意太谷县撤县设区，为太谷区。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "称阳邑",
+      "source": "https://zh.wikipedia.org/wiki/太谷区"
+    },
+    {
+      "period": "隋",
+      "event": "更名太谷",
+      "source": "https://zh.wikipedia.org/wiki/太谷区"
+    },
+    {
+      "period": "2019年12月",
+      "event": "国务院批复同意太谷县撤县设区，为太谷区",
+      "source": "https://zh.wikipedia.org/wiki/太谷区"
+    }
+  ],
+  "layout": "位于山西省中部、晋中盆地东部，东南为山地，西北地势平坦。同蒲铁路设太谷站，大西高铁设太谷西站，郑太高铁设太谷东站；大运公路、太长高速、龙城高速及108、340国道、山西102省道过境。",
+  "customs": "太谷话属晋语并州片方言，有五个声调，其中两个入声调，保留有喉塞音的入声韵尾。",
+  "sights": [
+    {
+      "name": "安禅寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "太谷县",
+      "desc": "宋至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "无边寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "太谷县",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "真圣寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "太谷县",
+      "desc": "金至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "光化寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "太谷县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "曹家大院",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "太谷县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "净信寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "太谷县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "新村妙觉寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "太谷县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "范村圆智寺",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "太谷县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "山西铭贤学校旧址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "太谷县",
+      "desc": "清至民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "孔家大院",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "太谷县",
+      "desc": "1925年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北洸村",
+      "level": "中国历史文化名村",
+      "where": "北洸镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/太谷区"
+    },
+    {
+      "name": "上安村",
+      "level": "中国历史文化名村",
+      "where": "范村镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/太谷区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "秧歌戏（祁太秧歌）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-70，申报地区或单位：山西省太谷县，保护单位：太谷县文化馆。"
+    },
+    {
+      "name": "形意拳",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-26，申报地区或单位：山西省太谷县，保护单位：晋中市太谷形意拳协会。"
+    },
+    {
+      "name": "传统面食制作技艺（太谷饼制作技艺）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-160，申报地区或单位：山西省晋中市太谷区，保护单位：山西鑫炳记食业股份有限公司。"
+    },
+    {
+      "name": "中医传统制剂方法（龟龄集传统制作技艺）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统医药类，项目编号 Ⅸ-4，申报地区或单位：山西省太谷县，保护单位：山西广誉远国药有限公司。"
+    },
+    {
+      "name": "中医传统制剂方法（定坤丹制作技艺）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统医药类，项目编号 Ⅸ-4，申报地区或单位：山西省太谷县，保护单位：山西广誉远国药有限公司。"
+    },
+    {
+      "name": "中医传统制剂方法（安宫牛黄丸制作技艺）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-4，申报地区或单位：山西省太谷县，保护单位：山西广誉远国药有限公司。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "太谷饼",
+      "note": "特产，中国地理标志产品"
+    },
+    {
+      "name": "太谷壶瓶枣",
+      "note": "特产枣，中国地理标志产品"
+    },
+    {
+      "name": "龟龄集酒",
+      "note": "物产一节所列特产酒"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140703-1.jpg",
+      "caption": "太谷无边寺白塔与山门倒座戏台",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Taigu_Wubian_Si_2013.08.27_08-52-03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Taigu_Wubian_Si_2013.08.27_08-52-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140703-2.jpg",
+      "caption": "太谷安禅寺藏经殿与后殿",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Taigu_Anchan_Si_2013.08.27_10-08-52.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/85/Taigu_Anchan_Si_2013.08.27_10-08-52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "太谷区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/太谷区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "太谷区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

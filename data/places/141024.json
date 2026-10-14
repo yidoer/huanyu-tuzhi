@@ -1,0 +1,191 @@
+{
+  "adcode": "141024",
+  "name": "洪洞县",
+  "alias": "古称“杨”；汉为杨县；1954—1958年间称洪赵县",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    111.673692,
+    36.255742
+  ],
+  "status": "草稿",
+  "summary": "洪洞县地处山西省南部，为临汾市辖县，汾河自北向南贯穿全境，是晋南最具人口规模的县份，县治位于大槐树镇。境内有大槐树寻根祭祖园、苏三监狱、广胜寺等名胜古迹。",
+  "stats": {
+    "面积": "1,494 平方公里",
+    "人口": "637,812（2020年七普常住人口）；62.68万（2022年末，其中城镇常住人口26.01万，占41.5%）",
+    "驻地": "大槐树镇",
+    "行政区划": "9镇、7乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "洪洞古称“杨”，春秋末期晋国羊舌氏被灭，其采邑分为杨氏、平阳、铜蚒三县，是境内最早的置县。西汉在此设置杨县。北朝东魏因战争需要，于杨县兴建屯兵城堡“洪洞戎”。617年，李渊将杨县改为洪洞县。原赵城为西周造父的封地，汉至隋其境属彘县、永安县、霍邑县，隋朝始分出赵城县。元大德七年八月初六（1303年9月17日）洪洞发生8级地震（洪洞赵城地震），死亡20万至47.58万人，余震数年不止。1954年洪洞县与赵城县合并为洪赵县，1958年复名洪洞县。",
+  "timeline": [
+    {
+      "period": "春秋末期",
+      "event": "晋国羊舌氏被灭，其采邑分为杨氏、平阳、铜蚒三县，为境内最早置县",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    },
+    {
+      "period": "西汉",
+      "event": "于洪洞境内设置杨县",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    },
+    {
+      "period": "东魏",
+      "event": "因战争需要，于杨县兴建屯兵城堡“洪洞戎”",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    },
+    {
+      "period": "617年",
+      "event": "李渊将杨县改为洪洞县",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    },
+    {
+      "period": "元大德七年（1303年）",
+      "event": "八月初六（9月17日）洪洞赵城发生8级地震，死亡20万至47.58万人，余震数年不止",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    },
+    {
+      "period": "1954年",
+      "event": "洪洞县与赵城县合并为洪赵县",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    },
+    {
+      "period": "1958年",
+      "event": "洪赵县复名洪洞县",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    },
+    {
+      "period": "2007年",
+      "event": "12月5日左木乡红光村新窑煤矿发生特大矿难，105人遇难",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    }
+  ],
+  "layout": "县境地处临汾盆地北端，西边为霍岳，汾河自北向南由县境中央贯穿，为山西省南北往来的交通要地。同蒲铁路设洪洞站，瓦日铁路设洪洞北站，大西客运专线设洪洞西站；G5高速公路与108、341国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "广胜寺",
+      "level": "全国重点文物保护单位（第一批，1961）",
+      "where": "洪洞县",
+      "desc": "元、明；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "洪洞玉皇庙",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "洪洞县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "洪洞关帝庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "洪洞县",
+      "desc": "元、胡至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "净石宫",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "洪洞县",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大槐树寻根祭祖园",
+      "level": "",
+      "where": "",
+      "desc": "即“洪洞大槐树”，文列县内名胜古迹",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    },
+    {
+      "name": "苏三监狱",
+      "level": "",
+      "where": "",
+      "desc": "文列县内名胜古迹，关联《玉堂春》故事",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    }
+  ],
+  "people": [
+    {
+      "name": "造父",
+      "era": "西周",
+      "note": "周穆王以赵城封造父，造父族由此为赵氏，赵城后并入洪洞县",
+      "source": "https://zh.wikipedia.org/wiki/洪洞县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "道情戏（洪洞道情）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-71，申报地区或单位：山西省洪洞县，保护单位：洪洞县文化馆。"
+    },
+    {
+      "name": "通背缠拳",
+      "level": "国家级（第三批，2011）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-57，申报地区或单位：山西省洪洞县，保护单位：洪洞县通背缠拳协会。"
+    },
+    {
+      "name": "祭祖习俗（大槐树祭祖习俗）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-90，申报地区或单位：山西省洪洞县，保护单位：洪洞县大槐树迁民遗址文物管理所。"
+    },
+    {
+      "name": "洪洞走亲习俗",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-96，申报地区或单位：山西省洪洞县，保护单位：洪洞县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/141024-1.jpg",
+      "caption": "洪洞广胜寺",
+      "credit": "Artsxiang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%83%9C%E5%AF%BA_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E5%B9%BF%E8%83%9C%E5%AF%BA_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/141024-2.jpg",
+      "caption": "洪洞关帝庙",
+      "credit": "TIY",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hongtongguandimiao.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hongtongguandimiao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "洪洞县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/洪洞县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "洪洞县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

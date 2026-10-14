@@ -1,0 +1,56 @@
+{
+  "adcode": "140106",
+  "name": "迎泽区",
+  "alias": "",
+  "level": "county",
+  "parent": "140100",
+  "center": [
+    112.558851,
+    37.855804
+  ],
+  "status": "草稿",
+  "summary": "迎泽区是山西省太原市所辖市辖区，总面积117平方公里，2022年人口59.53万人，区政府驻柳巷街道云路街15号。区内文物古迹密集，拥有王家峰墓群、永祚寺双塔、崇善寺大悲殿等全国重点文物保护单位8项。",
+  "stats": {
+    "面积": "117 平方公里",
+    "人口": "59.53 万（2022 年）；第七次人口普查 594,238 人（2020 年）",
+    "GDP": "1,106.15 亿元（2022 年）",
+    "政府驻地": "柳巷街道云路街15号",
+    "乡级区划": "6 个街道办事处、1 个镇",
+    "文物保护": "全国重点文物保护单位 8 项、山西省级 3 项、太原市级 26 项"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "迎泽区为1997年国务院批复太原市市辖区行政区划调整时设立的市辖区。",
+  "timeline": [
+    {
+      "period": "1997年",
+      "event": "国务院批复太原市市辖区行政区划调整，迎泽区设立。",
+      "source": "https://zh.wikipedia.org/wiki/迎泽区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "迎泽区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/迎泽区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "迎泽区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

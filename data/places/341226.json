@@ -99,7 +99,32 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341226-1.jpg",
+      "caption": "20241108 纪念日百货",
+      "credit": "MomodaniSakura",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20241108_%E7%BA%AA%E5%BF%B5%E6%97%A5%E7%99%BE%E8%B4%A7%EF%BC%88%E9%A2%8D%E4%B8%8A%E5%B9%B8%E7%A6%8F%E6%81%92%E5%A4%AA%E5%9F%8E%E5%BA%97%EF%BC%89.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ef/20241108_%E7%BA%AA%E5%BF%B5%E6%97%A5%E7%99%BE%E8%B4%A7%EF%BC%88%E9%A2%8D%E4%B8%8A%E5%B9%B8%E7%A6%8F%E6%81%92%E5%A4%AA%E5%9F%8E%E5%BA%97%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341226-2.jpg",
+      "caption": "20241108 颍上幸福恒太城",
+      "credit": "MomodaniSakura",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20241108_%E9%A2%8D%E4%B8%8A%E5%B9%B8%E7%A6%8F%E6%81%92%E5%A4%AA%E5%9F%8E%EF%BC%88%E5%A4%9C%E6%99%AF%EF%BC%89.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/44/20241108_%E9%A2%8D%E4%B8%8A%E5%B9%B8%E7%A6%8F%E6%81%92%E5%A4%AA%E5%9F%8E%EF%BC%88%E5%A4%9C%E6%99%AF%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341226-3.jpg",
+      "caption": "20241109 纪念日百货",
+      "credit": "MomodaniSakura",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20241109_%E7%BA%AA%E5%BF%B5%E6%97%A5%E7%99%BE%E8%B4%A7%EF%BC%88%E9%A2%8D%E4%B8%8A%E5%90%BE%E6%82%A6%E5%B9%BF%E5%9C%BA%E5%BA%97%EF%BC%89%EF%BC%881%EF%BC%89.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ee/20241109_%E7%BA%AA%E5%BF%B5%E6%97%A5%E7%99%BE%E8%B4%A7%EF%BC%88%E9%A2%8D%E4%B8%8A%E5%90%BE%E6%82%A6%E5%B9%BF%E5%9C%BA%E5%BA%97%EF%BC%89%EF%BC%881%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "颍上县 — 维基百科",
@@ -165,5 +190,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

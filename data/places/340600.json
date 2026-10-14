@@ -133,6 +133,10 @@
     {
       "name": "段园葡萄",
       "note": "中国地理标志产品，主产于杜集区段园镇。"
+    },
+    {
+      "name": "口子窖酒",
+      "note": "地理标志产品（2002年认定）。"
     }
   ],
   "districts": [
@@ -153,7 +157,24 @@
       "name": "濉溪县"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340600-1.jpg",
+      "caption": "柳孜运河遗址（隋唐大运河）",
+      "credit": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260131_Canal_Site_at_Liuzi_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/70/20260131_Canal_Site_at_Liuzi_01.jpg"
+    },
+    {
+      "src": "assets/img/340600-2.jpg",
+      "caption": "淮北市东向眺望",
+      "credit": "Nickm57",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huaibei_easterly_view.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/59/Huaibei_easterly_view.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "淮北市 — 维基百科",
@@ -186,6 +207,13 @@
     {
       "title": "Category:安徽各地人物分类 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/Category:安徽人",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "中国地理标志产品保护列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中国地理标志产品保护列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
       "tier": "S2"

@@ -1,0 +1,260 @@
+{
+  "adcode": "141182",
+  "name": "汾阳市",
+  "alias": "西河、汾州",
+  "level": "county",
+  "parent": "141100",
+  "center": [
+    111.785273,
+    37.267742
+  ],
+  "status": "草稿",
+  "summary": "汾阳市是山西省吕梁市代管的县级市，位于山西中部、太原盆地西南缘，吕梁山之东麓。白酒是主导产业——2022 年白酒产值 201.5 亿元、产量 17.7 万千升，产量约占全省五分之四、全国清香型白酒五分之一，龙头为杏花村的汾酒集团。",
+  "stats": {
+    "面积": "1,176 平方公里",
+    "人口": "407,647 人（2020 年第七次全国人口普查；2010 年六普 416,212 人）",
+    "GDP": "264.70 亿元（2022 年）",
+    "驻地": "太和桥街道（市人民政府驻永和西大街 9 号）",
+    "下辖": "2 街道、9 镇、3 乡",
+    "经济": "白酒为主导产业，2022 年产值 201.5 亿元、产量 17.7 万千升（约占山西全省白酒产量五分之四、全国清香型五分之一）；汾酒集团产量占全市 70%、产值占 96%；农业以小麦、高粱、稻谷、棉花为主",
+    "交通": "太中银铁路汾阳站；G20 青银高速、和汾高速公路（S66）、307 国道过境",
+    "邮编": "032200"
+  },
+  "climate": {
+    "年均气温": "9℃",
+    "年降水量": "470 毫米"
+  },
+  "admin": "",
+  "history": "秦置兹氏县，西晋改名隰城县，唐上元元年（760 年）改为西河县；明洪武元年（1368 年）并入汾州，万历二十三年（1595 年）升为汾州府并置汾阳县；民国初年废府存县；1996 年 8 月撤县设市，由吕梁市代管。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "置兹氏县",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "period": "西晋",
+      "event": "改名隰城县",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "period": "760年",
+      "event": "唐上元元年改为西河县",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "period": "1595年",
+      "event": "明万历二十三年升为汾州府，并置汾阳县",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "period": "1996年8月",
+      "event": "撤县设市，由吕梁市代管",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "period": "2022年",
+      "event": "白酒产值 201.5 亿元、产量 17.7 万千升，约占全省产量五分之四",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "太符观",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "汾阳市",
+      "desc": "金—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "汾阳五岳庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "汾阳市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "文峰塔",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "汾阳市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杏花村汾酒作坊",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "汾阳市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东龙观墓群",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "汾阳市",
+      "desc": "宋、金、元；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柏草坡龙天土地庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "汾阳市",
+      "desc": "元至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "峪口圣母庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "汾阳市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "汾阳关帝庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "汾阳市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "汾阳后土圣母庙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "汾阳市",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杏花村镇",
+      "level": "中国历史文化名镇",
+      "where": "",
+      "desc": "汾酒产地",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "name": "杏花村遗址",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "name": "峪道河遗址",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "name": "狄青墓",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    }
+  ],
+  "people": [
+    {
+      "name": "郭子仪",
+      "era": "唐",
+      "note": "文章名人栏所列，封汾阳郡王",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "name": "王文素",
+      "era": "明",
+      "note": "数学家",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "name": "贾樟柯",
+      "era": "当代",
+      "note": "导演，《小武》《山河故人》均以汾阳为背景",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "name": "冀朝鼎",
+      "era": "当代",
+      "note": "文章名人栏所列",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    },
+    {
+      "name": "恒安石",
+      "era": "当代",
+      "note": "文章名人栏所列",
+      "source": "https://zh.wikipedia.org/wiki/汾阳市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "秧歌（汾阳地秧歌）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-2，申报地区或单位：山西省汾阳市，保护单位：汾阳市文化馆。"
+    },
+    {
+      "name": "杏花村汾酒酿制技艺",
+      "level": "国家级（第一批，2006）",
+      "note": "传统技艺类，项目编号 Ⅷ-59，申报地区或单位：山西省汾阳市，保护单位：山西杏花村汾酒集团有限责任公司。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "汾酒",
+      "note": "土特产，产于杏花村"
+    },
+    {
+      "name": "竹叶青酒",
+      "note": "土特产"
+    },
+    {
+      "name": "汾州核桃",
+      "note": "土特产"
+    },
+    {
+      "name": "长山药",
+      "note": "土特产"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/141182-1.jpg",
+      "caption": "汾阳太符观——金至清古建筑，全国重点文物保护单位",
+      "credit": "Fymking",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E7%AC%A6%E8%A7%82-1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/96/%E5%A4%AA%E7%AC%A6%E8%A7%82-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "汾阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汾阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "汾阳市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

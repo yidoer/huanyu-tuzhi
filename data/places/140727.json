@@ -1,0 +1,199 @@
+{
+  "adcode": "140727",
+  "name": "祁县",
+  "alias": "昭餘（古称，以昭餘祁泽薮得名）；清末有「金祁县」之说",
+  "level": "county",
+  "parent": "140700",
+  "center": [
+    112.330532,
+    37.358739
+  ],
+  "status": "草稿",
+  "summary": "位于山西省中部、汾河中游东岸、太原盆地中部，隶属晋中市，县人民政府驻昭余镇，与国家历史文化名城平遥相毗邻。祁县有2500余年建县历史，1994年成为中国国家历史文化名城；古称昭餘，清末有「金祁县」之说，执全国金融牛耳，城内渠家大院与城郊乔家大院为晋商大院代表。",
+  "stats": {
+    "人口": "254,535 人（2020 年七普；2010 年六普 265,310 人，十年降 4.06%）",
+    "政府驻地": "昭余镇",
+    "下辖": "6 镇、2 乡",
+    "支柱产业": "玻璃制品业，吹制玻璃产量居国内第一名，产品远销海外尤其北美地区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "祁县古称昭餘，以境内昭餘祁泽薮而得名。春秋时为晋国大夫祁奚的食邑，公元前514年设祁县，迄今已有2500余年历史。汉晋时代胡人内迁中，祁县曾属匈奴五部的驻地之一。县城可上溯至北魏时期。清朝末年三晋富甲天下，有「金祁县」之说，而尤以祁县执全国金融牛耳。1994年成为中国国家历史文化名城。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "为晋国大夫祁奚的食邑",
+      "source": "https://zh.wikipedia.org/wiki/祁县"
+    },
+    {
+      "period": "公元前514年",
+      "event": "设祁县，迄今已有2500余年历史",
+      "source": "https://zh.wikipedia.org/wiki/祁县"
+    },
+    {
+      "period": "汉晋",
+      "event": "胡人内迁中曾属匈奴五部的驻地之一",
+      "source": "https://zh.wikipedia.org/wiki/祁县"
+    },
+    {
+      "period": "清朝末年",
+      "event": "三晋富甲天下，有「金祁县」之说，祁县尤执全国金融牛耳",
+      "source": "https://zh.wikipedia.org/wiki/祁县"
+    },
+    {
+      "period": "1798年",
+      "event": "最早的晋剧科班「云生班」首先出现在祁县",
+      "source": "https://zh.wikipedia.org/wiki/祁县"
+    },
+    {
+      "period": "1994年",
+      "event": "成为中国国家历史文化名城",
+      "source": "https://zh.wikipedia.org/wiki/祁县"
+    }
+  ],
+  "layout": "位于山西省中部、汾河中游东岸、太原盆地中部。县城正中一条十字街，纵横交错三十二条道路，目前格局基本保存完好，街道、民居、商铺、寺庙均保持明清风貌。同蒲铁路斜贯县境设祁县站，大西高速铁路设祁县东站，340国道过境。全境土地肥沃、水源充足，盛产小麦、玉米、高粱等粮食。",
+  "customs": "祁太秧歌由劳动人民自编自演，泥土风味浓厚、方言俚语流利上口、曲调优美动听，千百年来广泛传唱于祁县、太谷一带。祁县方言属晋语并州片，有五个声调，平声不分阴阳，入声分阴阳，文白异读现象很丰富。",
+  "sights": [
+    {
+      "name": "乔家大院",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "祁县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "兴梵寺",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "祁县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "渠家大院",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "祁县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "梁村遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "祁县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "梁村洪福寺",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "祁县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "祁县镇河楼",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "祁县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "谷恋村",
+      "level": "中国历史文化名村",
+      "where": "贾令镇",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/祁县"
+    }
+  ],
+  "people": [
+    {
+      "name": "祁奚",
+      "era": "春秋",
+      "note": "晋国大夫，祁县春秋时为其食邑",
+      "source": "https://zh.wikipedia.org/wiki/祁县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "秧歌戏（祁太秧歌）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-70，申报地区或单位：山西省祁县，保护单位：祁县文化馆。"
+    },
+    {
+      "name": "心意拳",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-29，申报地区或单位：山西省祁县，保护单位：祁县戴氏心意拳协会。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "祁县酥梨",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "核桃",
+      "note": "特产，远近闻名"
+    },
+    {
+      "name": "苹果",
+      "note": "特产，远近闻名"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140727-1.jpg",
+      "caption": "祁县乔家大院",
+      "credit": "螺钉",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%94%E5%AE%B6%E5%A4%A7%E9%99%A2.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%E4%B9%94%E5%AE%B6%E5%A4%A7%E9%99%A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140727-2.jpg",
+      "caption": "乔家大院城楼",
+      "credit": "Shizhao",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%94%E5%AE%B6%E5%A4%A7%E9%99%A2_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%E4%B9%94%E5%AE%B6%E5%A4%A7%E9%99%A2_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140727-3.jpg",
+      "caption": "山西祁县乔家大院",
+      "credit": "Shizhao",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%94%E5%AE%B6%E5%A4%A7%E9%99%A2_04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%E4%B9%94%E5%AE%B6%E5%A4%A7%E9%99%A2_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "祁县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/祁县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "祁县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

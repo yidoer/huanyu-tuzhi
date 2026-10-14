@@ -126,7 +126,16 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341323-1.jpg",
+      "caption": "Gelehrtenstein Museum Rietberg RCH 167（灵璧县）",
+      "credit": "Photograph: Andreas Praefcke",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Gelehrtenstein_Museum_Rietberg_RCH_167.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/80/Gelehrtenstein_Museum_Rietberg_RCH_167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "灵璧县 — 维基百科",
@@ -171,5 +180,5 @@
       "tier": "S0"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

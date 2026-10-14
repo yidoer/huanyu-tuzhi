@@ -1,0 +1,212 @@
+{
+  "adcode": "140700",
+  "name": "晋中市",
+  "alias": "",
+  "level": "city",
+  "parent": "140000",
+  "center": [
+    112.736465,
+    37.696495
+  ],
+  "status": "草稿",
+  "summary": "山西省下辖地级市，位于山西省中部，市人民政府驻榆次区；北达阳泉市，西界太原市、吕梁市，南邻临汾市、长治市，东接河北省邯郸、邢台、石家庄三市。全市总面积16,392平方公里，2025年末常住人口329.45万。地处太行山西麓中段、太原盆地东缘，大西、郑太高铁与石太、同蒲、太焦等铁路在此交会，境内有平遥古城、乔家大院、绵山等名胜。",
+  "stats": {
+    "面积": "16,392 平方公里",
+    "人口": "329.45 万（2025 年末）",
+    "GDP": "2,462.6 亿元（2025 年，居全省第4位）",
+    "人均GDP": "74,252 元（2025 年）",
+    "城镇化率": "64.89%（2025 年末）",
+    "政府驻地": "榆次区",
+    "邻接": "阳泉市、太原市、吕梁市、临汾市、长治市及河北省邯郸市、邢台市、石家庄市",
+    "方言": "晋语并州片、吕梁片、大包片",
+    "最高点": "牛角鞍，海拔 2,566.6 米"
+  },
+  "climate": {
+    "气候类型": "暖温带大陆性季风气候，季节变化明显；年平均气温 9.4℃，降水集中于夏季 6—8 月，年平均降水量 479.6 毫米，年平均无霜期 151 天，全年平均日照时数 2530.8 小时。"
+  },
+  "admin": "下辖2个市辖区（榆次区、太谷区）、8个县（榆社县、左权县、和顺县、昔阳县、寿阳县、祁县、平遥县、灵石县），代管1个县级市（介休市）。",
+  "history": "春秋时期境内置祁、邬、涂水、马首4县，属晋国，东部有白狄族肥国。战国分属韩、赵、魏三国；秦代属太原郡和上党郡，东汉时在今昔阳置乐平郡。北魏统一北方后分属并州太原郡、武乡郡、乐平郡、上党郡和汾州西河郡；隋唐建置变化频繁，至唐中和三年（883年）为太原府和汾、辽2州统领。北宋属河东路太原府、汾州、辽州、平定军；元代分属冀宁路和晋宁路；明清两代分属太原、汾州、平阳3府和辽州、平定、霍州3个直隶州。民国16年（1927年）废除道制，直属山西省政府；抗日战争时期分属晋察冀、晋冀鲁豫、晋绥边区政府管辖。1948年7月解放军进驻晋中，1949年9月设立榆次区行政督察专员公署，称榆次专区。1958年改名晋中专员公署，简称晋中专区，1978年改设晋中地区行政公署。1999年9月24日撤销晋中地区，设立地级晋中市；2019年12月撤销太谷县，设立晋中市太谷区。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "境内置祁、邬、涂水、马首4县，属晋国，东部有白狄族肥国",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    },
+    {
+      "period": "东汉",
+      "event": "在今昔阳置乐平郡",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    },
+    {
+      "period": "明清",
+      "event": "分属太原、汾州、平阳3府和辽州、平定、霍州3个直隶州",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    },
+    {
+      "period": "1949年9月",
+      "event": "设立榆次区行政督察专员公署，称榆次专区",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    },
+    {
+      "period": "1958年",
+      "event": "改名晋中专员公署，简称晋中专区",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    },
+    {
+      "period": "1978年",
+      "event": "改设晋中地区行政公署",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    },
+    {
+      "period": "1999年9月24日",
+      "event": "撤销晋中地区，设立地级晋中市",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    },
+    {
+      "period": "2019年12月",
+      "event": "撤销太谷县，设立晋中市太谷区",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    }
+  ],
+  "layout": "地处黄土高原东部边缘、太行山西麓中段、太原盆地东缘，地势东高西低，山地、丘陵、平川呈阶梯状分布，大部分地区海拔1000米以上，分为东部太行山地区、中部太岳山丘陵区、西部汾河谷地平原区。汾河流经市境西南部，北部有其支流潇河，清漳水东源、西源与浊漳水北源均发源境内。大西、郑太高铁与石太、同蒲、太焦等铁路于此交会。",
+  "customs": "境内汉语方言主要属晋语并州片（西部平川的榆次、太谷、祁县、平遥、介休及东部山区的寿阳、榆社），灵石属吕梁片，东部山区的昔阳、和顺、左权属大包片。河流以太行山、太岳山中脊为界，分属黄河、海河两大流域。",
+  "sights": [
+    {
+      "name": "榆次城隍庙",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "晋中市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "什贴墓群",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "晋中市",
+      "desc": "南北朝；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平遥古城",
+      "level": "",
+      "where": "平遥县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    },
+    {
+      "name": "绵山",
+      "level": "",
+      "where": "介休市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/晋中市"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "晋剧",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统戏剧类，项目编号 Ⅳ-18 ，申报地区或单位：山西省晋中市，保护单位：晋中市晋剧和民间艺术研究院。"
+    },
+    {
+      "name": "心意拳",
+      "level": "国家级（第二批，2008）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-29，申报地区或单位：山西省晋中市，保护单位：晋中市心意（形意）拳协会。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "140702",
+      "name": "榆次区"
+    },
+    {
+      "adcode": "140703",
+      "name": "太谷区"
+    },
+    {
+      "adcode": "140721",
+      "name": "榆社县"
+    },
+    {
+      "adcode": "140722",
+      "name": "左权县"
+    },
+    {
+      "adcode": "140723",
+      "name": "和顺县"
+    },
+    {
+      "adcode": "140724",
+      "name": "昔阳县"
+    },
+    {
+      "adcode": "140725",
+      "name": "寿阳县"
+    },
+    {
+      "adcode": "140727",
+      "name": "祁县"
+    },
+    {
+      "adcode": "140728",
+      "name": "平遥县"
+    },
+    {
+      "adcode": "140729",
+      "name": "灵石县"
+    },
+    {
+      "adcode": "140781",
+      "name": "介休市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/140700-1.jpg",
+      "caption": "晋中平遥古城",
+      "credit": "guan",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E9%81%A5%E5%8F%A4%E5%9F%8E_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E5%B9%B3%E9%81%A5%E5%8F%A4%E5%9F%8E_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140700-2.jpg",
+      "caption": "介休绵山山间的寺庙",
+      "credit": "severin.stalder",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mianshan.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mianshan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "晋中市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/晋中市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "晋中市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

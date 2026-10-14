@@ -164,6 +164,34 @@
   "customs": "黄山市的主要方言为徽州话，即徽语，主要分布于旧徽州府全部（今黄山市大部分区域、绩溪县、江西婺源县）、旧严州府大部等地；中心城区屯溪方言称屯溪话，为徽州方言的代表音之一。徽语兼具吴语和赣语的特征，1987 年出版的《中国语言地图集》将徽语视作一个独立的方言，但其归属仍有争议；因皖南山区环境闭塞，徽语内部差异巨大，有「六邑之语不能相通」「十里不同音」之称。除徽语外，黄山区大部区域通行吴语宣州片。\n\n徽州文化自成体系：徽剧、徽州民歌、徽州三雕、徽派传统民居营造技艺、徽墨与歙砚制作技艺、万安罗盘制作技艺、徽州漆器髹饰技艺等先后列入国家级非物质文化遗产名录；徽菜为中国八大菜系之一；徽派建筑以民居、祠堂、牌坊「徽州三绝」著称，民居选址注重风水，装饰精美。徽商「贾而好儒」，有「儒商」之称，徽州书院发达，最早的书院建于宋朝，明清时期到达顶峰，共有超过 100 所大小书院；明清两代徽州共有超过 1000 名文武进士（含寄籍），本籍状元 4 人、寄籍状元 15 人。\n\n宗教方面，佛教最早见于记载的佛寺始于东晋，至清道光年间徽州府六县共有寺院庵堂 435 处、佛塔 18 座；道教亦颇兴盛，黄山之名即源于轩辕黄帝炼丹的传说，黄山余脉齐云山为传统道教四大名山之一，明嘉靖年间明世宗拨款大修齐云山道宫，使其成为江南一带的道教中心。基督教（新教）于清光绪年间由英国内地会传入歙县和屯溪；清光绪十三年（1887 年）法国籍神甫林牧梁开始在休宁县传教，1937 年设立天主教屯溪监牧区，管辖休宁、黟县、祁门、绩溪、歙县、婺源 6 县教务。",
   "sights": [
     {
+      "name": "黄山",
+      "level": "世界文化与自然双重遗产",
+      "where": "黄山市黄山区",
+      "desc": "以奇松、怪石、云海、温泉、冬雪「五绝」著称，最高峰莲花峰海拔 1864.8 米；1990 年列入世界文化与自然双重遗产，首批国家重点风景名胜区、5A 级景区。",
+      "source": "https://whc.unesco.org/en/list/547"
+    },
+    {
+      "name": "皖南古村落（西递、宏村）",
+      "level": "世界文化遗产",
+      "where": "黄山市黟县",
+      "desc": "西递、宏村为徽派村落与水系设计的代表，2000 年列入世界文化遗产；西递有「明清民居博物馆」之称，宏村南湖月沼布局精巧。",
+      "source": "https://whc.unesco.org/en/list/1001"
+    },
+    {
+      "name": "齐云山",
+      "level": "国家重点风景名胜区",
+      "where": "黄山市休宁县",
+      "desc": "中国道教四大名山之一，丹霞地貌，山上有玉虚宫、太素宫等道观及摩崖石刻；明代嘉靖年间曾大修，为江南道教中心之一。",
+      "source": "https://zh.wikipedia.org/wiki/齐云山"
+    },
+    {
+      "name": "屯溪老街",
+      "level": "中国历史文化名街",
+      "where": "黄山市屯溪区",
+      "desc": "全长约 1.5 公里的明清风格商业街，被誉为「流动的清明上河图」，首批中国历史文化名街之一，街上有同德仁药店、戴震纪念馆等。",
+      "source": "https://zh.wikipedia.org/wiki/屯溪老街"
+    },
+    {
       "name": "潜口民宅",
       "level": "全国重点文物保护单位",
       "where": "黄山市",
@@ -367,7 +395,48 @@
       "name": "祁门县"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341000-1.jpg",
+      "caption": "黄山云海",
+      "credit": "颐园居",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huangshan_mist_20141109.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/01/Huangshan_mist_20141109.jpg"
+    },
+    {
+      "src": "assets/img/341000-2.jpg",
+      "caption": "黄山",
+      "credit": "Raki_Man",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huangshan_Mountains_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Huangshan_Mountains_-_panoramio.jpg"
+    },
+    {
+      "src": "assets/img/341000-3.jpg",
+      "caption": "西递村（皖南古村落）",
+      "credit": "Anna Frodesiak",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Xidi_-_04.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/39/Xidi_-_04.JPG"
+    },
+    {
+      "src": "assets/img/341000-4.jpg",
+      "caption": "屯溪老街",
+      "credit": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B1%AF%E6%BA%AA%E8%80%81%E8%A1%97_Tunxi_Old_Street_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f6/%E5%B1%AF%E6%BA%AA%E8%80%81%E8%A1%97_Tunxi_Old_Street_-_panoramio.jpg"
+    },
+    {
+      "src": "assets/img/341000-5.jpg",
+      "caption": "胡开文墨庄（屯溪老街）",
+      "credit": "Gisling",
+      "license": "CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Hukaiwen.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Hukaiwen.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "黄山市 — 维基百科",

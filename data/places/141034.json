@@ -1,0 +1,76 @@
+{
+  "adcode": "141034",
+  "name": "汾西县",
+  "alias": "临汾县（北齐所置古名）",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    111.563021,
+    36.653368
+  ],
+  "status": "草稿",
+  "summary": "汾西县位于山西省中部偏南、吕梁山南段东侧，是临汾市所辖的一个县，面积875平方公里，县人民政府驻永安镇，以在汾河之西得名。第七次人口普查常住人口104,627人（2020年末）。",
+  "stats": {
+    "面积": "875 平方公里",
+    "人口": "104,627 人（2020 年末，第七次人口普查常住人口）",
+    "人口变化": "2010—2020 年由 144,795 人减至 104,627 人，降幅 27.74%",
+    "政府驻地": "永安镇",
+    "行政区划": "5 个镇、3 个乡",
+    "交通": "341 国道过境"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "北齐置临汾县，为汾西郡治；隋朝改汾西县；以在汾河之西得名。曾为国家级贫困县（已退出）。",
+  "timeline": [
+    {
+      "period": "北齐",
+      "event": "置临汾县，为汾西郡治",
+      "source": "https://zh.wikipedia.org/wiki/汾西县"
+    },
+    {
+      "period": "隋朝",
+      "event": "改称汾西县，以在汾河之西得名",
+      "source": "https://zh.wikipedia.org/wiki/汾西县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "师家沟古建筑群",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "汾西县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "汾西县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汾西县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "汾西县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

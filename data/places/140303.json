@@ -1,0 +1,48 @@
+{
+  "adcode": "140303",
+  "name": "矿区",
+  "alias": "",
+  "level": "county",
+  "parent": "140300",
+  "center": [
+    113.559066,
+    37.870085
+  ],
+  "status": "草稿",
+  "summary": "矿区是山西省阳泉市所辖的一个市辖区，区人民政府驻北大街 386 号。总面积 10 平方公里，2020 年第七次全国人口普查常住人口 230,691 人。下辖 6 个街道办事处。",
+  "stats": {
+    "面积": "10 平方公里",
+    "人口": "230,691 人（2020 年第七次全国人口普查）",
+    "政府驻地": "北大街386号",
+    "下辖": "6 个街道办事处"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "矿区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/矿区_(阳泉市)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "矿区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-13"
+}

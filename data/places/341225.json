@@ -165,7 +165,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/341225-1.jpg",
+      "caption": "Inner View in Funan No.1 Senior High School",
+      "credit": "Perimeter Chou",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Inner_View_in_Funan_No.1_Senior_High_School.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Inner_View_in_Funan_No.1_Senior_High_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/341225-2.jpg",
+      "caption": "Huaihe Xingying Ferry（阜南县）",
+      "credit": "Sinopitt",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huaihe_Xingying_Ferry.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Huaihe_Xingying_Ferry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "阜南县 — 维基百科",
@@ -231,5 +248,5 @@
       "tier": "S2"
     }
   ],
-  "updated": "2026-10-13"
+  "updated": "2026-10-14"
 }

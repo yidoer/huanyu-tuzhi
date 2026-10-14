@@ -203,7 +203,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340826-1.jpg",
+      "caption": "小孤山（长江绝岛）",
+      "credit": "佚名",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Little_Orphan_Island,_Anqing.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/42/Little_Orphan_Island%2C_Anqing.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "宿松县 — 维基百科",

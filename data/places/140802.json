@@ -1,0 +1,81 @@
+{
+  "adcode": "140802",
+  "name": "盐湖区",
+  "alias": "",
+  "level": "county",
+  "parent": "140800",
+  "center": [
+    111.000627,
+    35.025643
+  ],
+  "status": "草稿",
+  "summary": "盐湖区是山西省运城市的市辖区，为运城市人民政府驻地，总面积1,237平方公里，区人民政府驻中城街道市府街。2020年第七次人口普查常住人口928,334人。运城盐湖国际机场与高铁运城北站均位于境内。",
+  "stats": {
+    "面积": "1,237 平方公里",
+    "人口": "928,334 人（2020 年七普）；68.0043 万（2010 年六普）",
+    "政府驻地": "中城街道市府街",
+    "行政区划": "8 个街道、7 个镇、6 个乡",
+    "交通": "209、342 国道过境；运城盐湖国际机场（YCU/ZBYC，2005年2月7日通航，位于陶村镇张孝村）；大西高铁运城北站（2014年7月1日开通，位于姚孟乡）",
+    "车牌": "晋M"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "解州同善义仓",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "运城市盐湖区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "运城盐湖",
+      "level": "",
+      "where": "盐湖区",
+      "desc": "境内盐湖；运城盐湖国际机场即以其命名",
+      "source": "https://zh.wikipedia.org/wiki/盐湖区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140802-1.jpg",
+      "caption": "运城盐湖风光",
+      "credit": "ysd1123",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BF%90%E5%9F%8E%E7%9B%90%E6%B9%96.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%E8%BF%90%E5%9F%8E%E7%9B%90%E6%B9%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "盐湖区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/盐湖区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "盐湖区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

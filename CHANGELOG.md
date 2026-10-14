@@ -9,74 +9,134 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Shanxi (14) built out end to end: 1 province + 11 prefecture cities + 117
+  counties, all with substantive content.** Following the Anhui/Shandong
+  pipeline, 129 entries went from empty skeletons to `草稿` entries with
+  summary, statistics, history, timeline, sights, people, heritage, foods and
+  tiered sources. All figures and claims are distilled from a local corpus of
+  Chinese Wikipedia raw wikitext fetched with crawl4ai (125 place articles plus
+  disambiguation-title variants); nothing was written from model memory.
+  - `tools/_corpus/build_shanxi_city.py`: a generic engine that merges the two
+    S1 register indexes and per-city curated content dictionaries
+    (`content_14*.py`) into entry JSON. It places every 全国重点文物保护单位
+    (527 sites across 128 city/county buckets) into `sights` with batch, year,
+    era and category, every national intangible-cultural-heritage item
+    (181 placements in 82 buckets) into `heritage`, and assembles `sources`
+    with tier labels: DataV boundary GeoJSON (S0), ihchina.cn (S1) where a
+    heritage list exists, the entry's own Wikipedia article and the
+    Shanxi protected-sites list article (S2). Content agents that die mid-run
+    can never regress register coverage, because the mechanical layer is
+    idempotent and independent of the dictionaries.
+  - `tools/_corpus/audit_shanxi_heritage.py` (查错): every national-level
+    heritage claim in 14* is checked against the ihchina register — name
+    normalization, base-name match, batch and year. 181 claims, 0 problems.
+  - `tools/_corpus/audit_shanxi_ich_coverage.py` (查漏): every register item
+    parsed from ihchina must appear in its bucket entry's `heritage`. The two
+    directions together prevent silent omissions. Both pass.
+  - `tools/_corpus/build_index_shanxi_ich.py` fixes while placing the register:
+    locality resolution prefers the longest match with a later text position
+    (堆锦 was landing in the province bucket via 山西省长治市堆锦研究所),
+    in-bucket duplicates dedupe on (name, batch, year), and ihchina's
+    non-standard code 990434 maps to 上党区.
+  - Gates: `validate.py` 725 entries 0 problems; `qa_sources.py 14` 128
+    entries checked, 0 problems (per-item `source` present on every sights /
+    people / timeline entry); `build_index.py` rebuilt.
+- `tools/fetch_images.py`: additive `--prefix` flag to batch-process one
+  province's entries (e.g. `--prefix 14`) without touching other provinces.
+- **Shanxi (14) image pass.** 125 freely licensed photographs from Wikimedia
+  Commons (CC0 / CC BY / CC BY-SA / public domain) across 54 entries — the
+  province, all 11 prefecture cities and 42 counties — each carrying its own
+  `caption`, `credit`, `license` and file-page `source`. Candidates were
+  gathered by geosearch around each entry's center plus text search on its
+  headline sights, then curated per city: same-name mismatches (Nanjing's
+  清凉山, Changsha's 保宁寺, Hanoi's 镇国寺, Korea's 五台山, Japanese temples)
+  were rejected entry by entry, and headline landmarks (云冈石窟 Cave 20,
+  应县木塔, 悬空寺, 南禅寺/佛光寺, 鹳雀楼, 壶口瀑布, 恒山, 永乐宫) are covered.
+  `tools/_corpus/collect_image_candidates_14.py` and
+  `tools/_corpus/apply_images_14.py` (candidate collection and curation
+  apply) plus `tools/check_shanxi_render.cjs` (browser regression asserting
+  sights/heritage/dedup and decoded gallery images) support the pass.
+
+### Changed
+
+- `140000` 山西省 rewritten and verified: population 3,445.96万 ranking 18th
+  (2024), area 156,000 km² (20th), GDP 25,495.70亿元 (20th, 2025), 53,875
+  immovable cultural relics with 531 national-level sites (most of any
+  province), 3 World Heritage sites (平遥 1997, 云冈 2001, 五台山 2009), 叶斗峰
+  3,061.1 m as North China's highest peak, the 晋阳起兵 dated to 617 (the
+  619 figure in the corpus is a transcription error), and a heritage list of
+  5 province-bucket national ICH items (晋剧, 杨家将传说, 琉璃烧制技艺, and
+  two 面食技艺 items shared under Ⅷ-160), each with register number and
+  batch. 20 sights and 6 people carry their own sources; status stays `草稿`
+  under the S2-primary policy.
+
+### Fixed
+
+- Register batches were rendered as 「第第五批批」 when the stored batch already
+  contained 「第…批」; the engine now inserts the stored form verbatim
+  （全国重点文物保护单位（第五批，2001）） and the audit needle was corrected to
+  match. The self-consistent pair of bugs had passed both automated checks and
+  was caught by manual spot-reading — noted here as a reminder that audits
+  sharing an assumption with the builder cannot falsify it.
+- Content dictionaries may transcribe traditional characters from the
+  mixed-script corpus (師曠, 衛周祚); the engine now normalizes a conservative
+  one-to-one traditional→simplified map (~90 unambiguous characters) when
+  merging, leaving register data untouched.
+
+### Added
+
+- **Anhui (34) image pass.** Every one of the six prefecture cities that had no
+  photograph now has freely licensed imagery, and the province entry grew from
+  two images to six. 36 new images were added across 15 entries, all from
+  Wikimedia Commons under CC0 / CC BY / CC BY-SA / public domain, each carrying
+  its own `credit`, `license` and file-page `source`:
+  - `341000` 黄山市 0 → 5 (黄山云海, 黄山, 西递, 屯溪老街, 胡开文墨庄)
+  - `340600` 淮北市 0 → 2 (柳孜运河遗址, 城区眺望)
+  - `340700` 铜陵市 0 → 3 (天井湖, 城区景观, 铜官山)
+  - `341200` 阜阳市 0 → 3 (颍州西湖, 格拉条, 城市天际线)
+  - `341300` 宿州市 0 → 3 (皇藏峪, 灵璧石, 宿州站)
+  - `341500` 六安市 0 → 3 (天堂寨, 大别山, 佛子岭水库)
+  - `340000` 安徽省 2 → 6 (增 九华山, 天柱山, 齐云山全景, 齐云山玉虚宫)
+  - 8 further counties: `341021` 歙县 3, `341004` 徽州区 2, `340181` 巢湖市 2,
+    `340123` 肥西县 2, `340621` 濉溪县 1, `340826` 宿松县 1, `341721` 东至县 1,
+    `341523` 舒城县 1.
+  Anhui `images` coverage rose from 35% to 46% of city/county entries.
+- **Anhui (34) county-wide image pass: coverage 46% → 88%.** A second sweep
+  gave 105 more freely licensed Commons photos across 46 city/county entries
+  (39 by place-name match, 52 by GPS-inside-the-county-boundary polygon check
+  against the DataV GeoJSON, 9 by romanised-name match guarded by
+  Anhui/prefecture/polygon, 1 by sight-name-in-title, 4 from Commons category
+  members). Maps (广西怀远舆图), locator PNGs, disaster shots and duplicate
+  re-uploads are explicitly rejected; counties whose only photos fail these
+  checks (14 mostly-urban districts) are left imageless per 宁可无图.
+  `images` now stands at 106/120 entries (88%); `people` 68/120 (56%),
+  `foods` 75/120 (62%), `climate` 62/120 (51%) — people and heritage were
+  already at their register/wiki-source limits, and GI products
+  (沱湖螃蟹→五河, 凤丹→义安, 天柱山瓜篓籽→潜山 …) were anchored to counties
+  the prefix matcher had missed.
+- `340000` 安徽省 gained a `heritage` list (12 national-level intangible
+  cultural heritage items: 黄梅戏, 徽剧, 徽州三雕, 宣纸, 徽墨, 歙砚, 凤阳花鼓,
+  花鼓灯, 池州傩戏, 青阳腔, 徽派民居营造技艺, 万安罗盘), sourced to
+  `ihchina.cn` (S1), plus UNESCO World Heritage entries for 黄山 and 西递宏村.
+- `341000` 黄山市 `sights` gained its headline attractions — 黄山 (World Heritage),
+  皖南古村落（西递、宏村）(World Heritage), 齐云山 and 屯溪老街 — which the
+  earlier 全国重点文物保护单位-only list had omitted.
 - `tools/qa_sources.py`: a stricter complement to `validate.py`. It requires a
   per-item `source` URL on every `sights` / `people` / `timeline` entry and
   prints field-by-field coverage across the Henan city/county entries, so
   enrichment progress is measurable rather than anecdotal.
-
-- **National place-article corpus crawled (3,107/3,108).** Every
-  province/prefecture/county-level division of China (excluding Shanxi 14*,
-  being verified separately) now has its Chinese Wikipedia raw wikitext and
-  referenced-file list under `tools/_corpus/_corpus/wiki_cn/`, crawled by
-  `tools/_corpus/fetch_china_all.py` — a detached background process with
-  file-checkpoint resume (each output file is its own checkpoint), batched
-  API calls (20 titles/request, 1.5s between batches) and a 3-retry backoff,
-  surviving Claude session restarts. The 34 shortfalls were refetched with
-  `_cn_retry.py`: Hong Kong/Macau district titles disambiguate as
-  「中西區 (香港)」 not 「(香港特别行政区)」, several titles exist only in
-  traditional script (converttitles added), 米林县/错那县 were upgraded to
-  county-level cities in 2023, and the one true gap — DataV's
-  「海西蒙古族藏族自治州直辖」 placeholder row, which has no Wikipedia
-  article — is the only entry in `misses.log`. Both national GI registers
-  reused from the Shandong cache; DataV tree cached as
-  `_china_crawl/china_tree.json` (3,108 nodes).
-
-## [Unreleased]
+- `tools/check_anhui_render.cjs`: browser-render regression for the 15 Anhui
+  entries touched above. It asserts the user-visible result, not an internal
+  flag — every `.gallery img` decodes (`naturalWidth > 0`, after scrolling to
+  defeat `loading="lazy"`), imageless entries render no 实物图 section, 黄山市's
+  headline sights and the province `heritage` list are actually on the page, and
+  no `pageerror` / `console.error` / `requestfailed` occurs. Run with a local
+  server on 8777; exit 1 on any failed assertion.
 
 ### Changed
 
-
-- **Anhui (34) enriched from three further sources.** The corpus-only passes left
-  `people` 35% and `foods` 60%; the same category/register method used for Hubei
-  and Shandong was applied to Anhui, each item keeping its own provenance.
-  - **`Category:<地名>人` (Wikipedia category API).** 58
-    `Category:<地名>人` categories resolved through the category API to 3,226
-    person articles; each is admitted only when their *own* article's lead names
-    that place, they are pre-1912, and they are not a 寄居/祖籍-elsewhere case.
-    The 科举寄籍 test keys on the `<本地>籍，<他处>人` contrast (both word orders)
-    rather than a "place immediately before 人" rule, which would drop local
-    officeholders whose leads give a military registration elsewhere (張一霽,
-    曹元, 王道增 — natives kept). 209 people were added across 46 entries
-    (包拯/刘铭传 at 合肥市, 曹操 at 亳州市, 胡雪岩 at 绩溪县 …).
-    Register: `_index/anhui_people_by_category.json`.
-  - **《中国地理标志产品保护列表》(国家知识产权局) and 《中国农产品地理标志
-    登记列表》(农业部)** — the two national registers' Anhui sections, parsed by
-    the same section() that handles both register layouts; 5 products were
-    anchored to their county (黄山贡菊 → 黄山市, 滁菊 → 滁州市, 涡阳苔干 → 涡阳县,
-    秋浦花鳜 → 池州市 …). 灵璧石 and 霍邱柳编 stay out of `foods` as non-food
-   地理标志; 天柱山瓜篓籽 is left unanchored — the registers and the corpus
-    never name a county, and 天柱山 → 潜山 is only an inference.
-  - **`Category:安徽小吃` / `徽菜`** — 9 dish articles whose leads state their
-    origin (臭鳜鱼/祁门红茶/蟹壳黄 → 黄山市, 神仙豆腐 → 岳西县, 萧县面皮 →
-    萧县/宿州市, 池州小粑 → 池州市 …). 徽菜 itself is a cuisine concept, not a
-    dish, and is excluded.
-  Coverage now stands at `people` 57% (from 35%), `foods` 61%. Two reader-facing
-  audits were added to the gate: `audit_anhui_links.py` resolves every people
-  source through the Wikipedia API — its first run falsely killed three live
-  articles that exist only under their traditional-script titles, fixed by
-  passing `converttitles=1` and mapping converted titles back (0 dead) — and
-  `audit_anhui_ich.py` checks Anhui's heritage claims against the ihchina
-  register. A read-only person-by-person audit of all 236 candidates caught
-  nine errors before they reached users — three era mislabels from the
-  substring fallback in `era_of` (刘宋→宋, 后唐→唐, and a 南宋 martyr labelled
-  元 via 元朝處決者), a lead's 「江苏宿松人」 (the source article's own error),
-  two notes whose 120-char cut fell inside an unclosed quotation, a
-  「濉溪市」 that never existed, and an unbalanced bracket — all fixed, with
-  范增/甘茂's 战国-era labels corrected too. `verify_anhui.py` now runs eight
-  checks; all pass, as does `tools/check_anhui_render.cjs` in a real browser
-  (24 assertions, including the negative cases: 蟹壳黄 appears at 黄山市/屯溪区
-  and nowhere else).
-
+- `341000` 黄山市 and `340000` 安徽省 now cite the UNESCO World Heritage Centre
+  (S1) for 黄山 and 皖南古村落, in addition to the existing Wikipedia (S2) sources.
 - **Hubei (42) enriched from three further sources.** Hubei's entries were built in
   one pass and never enriched, leaving `people` 58% and `foods` 42%. The same
   four-source method used for Shandong was applied, minus one: Hubei's corpus is

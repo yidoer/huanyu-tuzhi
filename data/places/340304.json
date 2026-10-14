@@ -48,7 +48,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/340304-1.jpg",
+      "caption": "蚌埠市禹会区客运南站 微3线 客运南站-余庆苑",
+      "credit": "DKMcLaren",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%9A%8C%E5%9F%A0%E5%B8%82%E7%A6%B9%E4%BC%9A%E5%8C%BA%E5%AE%A2%E8%BF%90%E5%8D%97%E7%AB%99_%E5%BE%AE3%E7%BA%BF_%E5%AE%A2%E8%BF%90%E5%8D%97%E7%AB%99-%E4%BD%99%E5%BA%86%E8%8B%91.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E8%9A%8C%E5%9F%A0%E5%B8%82%E7%A6%B9%E4%BC%9A%E5%8C%BA%E5%AE%A2%E8%BF%90%E5%8D%97%E7%AB%99_%E5%BE%AE3%E7%BA%BF_%E5%AE%A2%E8%BF%90%E5%8D%97%E7%AB%99-%E4%BD%99%E5%BA%86%E8%8B%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "禹会区 — 维基百科",
@@ -79,5 +88,5 @@
       "tier": "S0"
     }
   ],
-  "updated": "2026-10-12"
+  "updated": "2026-10-14"
 }

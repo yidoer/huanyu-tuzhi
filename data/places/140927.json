@@ -1,0 +1,102 @@
+{
+  "adcode": "140927",
+  "name": "神池县",
+  "alias": "",
+  "level": "county",
+  "parent": "140900",
+  "center": [
+    112.200438,
+    39.088467
+  ],
+  "status": "草稿",
+  "summary": "神池县位于山西省西北部，是忻州市所辖县，总面积1456平方公里。明洪武七年（1374年）设神池堡，清雍正三年（1725年）改置神池县。神池胡油、月饼、麻花、油食为中国地理标志产品。",
+  "stats": {
+    "面积": "1456平方公里",
+    "人口": "75,757（2020年11月1日七普常住）；约10万（2003年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "春秋时属北锹之国楼烦地，西汉属楼烦县，北周为神武县地。明洪武七年（1374年）设神池堡，清雍正三年（1725年）改置神池县。",
+  "timeline": [
+    {
+      "period": "春秋",
+      "event": "属北锹之国楼烦地",
+      "source": "https://zh.wikipedia.org/wiki/神池县"
+    },
+    {
+      "period": "西汉",
+      "event": "属楼烦县",
+      "source": "https://zh.wikipedia.org/wiki/神池县"
+    },
+    {
+      "period": "北周",
+      "event": "为神武县",
+      "source": "https://zh.wikipedia.org/wiki/神池县"
+    },
+    {
+      "period": "明洪武七年（1374年）",
+      "event": "设神池堡",
+      "source": "https://zh.wikipedia.org/wiki/神池县"
+    },
+    {
+      "period": "清雍正三年（1725年）",
+      "event": "改神池堡为神池县",
+      "source": "https://zh.wikipedia.org/wiki/神池县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [
+    {
+      "name": "道情戏（神池道情戏）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统戏剧类，项目编号 Ⅳ-71，申报地区或单位：山西省神池县，保护单位：神池县文化旅游产业服务中心。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "神池胡油",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "神池月饼",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "神池麻花",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "神池油食",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "神池县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/神池县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "神池县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-13",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-13"
+}

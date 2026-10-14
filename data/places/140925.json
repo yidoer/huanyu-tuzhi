@@ -1,0 +1,83 @@
+{
+  "adcode": "140925",
+  "name": "宁武县",
+  "alias": "",
+  "level": "county",
+  "parent": "140900",
+  "center": [
+    112.307936,
+    39.001718
+  ],
+  "status": "草稿",
+  "summary": "宁武县位于中国山西省西北部、汾河和桑干河上游，是忻州市所辖的一个县。面积为1,944平方公里，县人民政府驻凤凰镇。2020年第七次全国人口普查常住人口136,470人。明崇祯十七年（1644年）李自成与明军曾在此进行宁武关之战。",
+  "stats": {
+    "面积": "1,944 平方公里",
+    "人口": "136,470 人（2020 年七普）",
+    "政府驻地": "凤凰镇",
+    "行政区划": "4 个镇、10 个乡",
+    "交通": "338 国道、241 国道过境"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "明崇祯十七年（1644年），李自成为东进北京，在宁武关与明军进行了一场争夺战，史称“宁武关之战”，击败镇守雁门关的三关总兵周遇吉，为夺取北京扫清了障碍。",
+  "timeline": [
+    {
+      "period": "1644年",
+      "event": "明崇祯十七年，李自成为东进北京在宁武关与明军争夺，史称“宁武关之战”，击败三关总兵周遇吉，为夺取北京扫清了障碍",
+      "source": "https://zh.wikipedia.org/wiki/宁武县"
+    }
+  ],
+  "layout": "县境位于山西省西北部、汾河和桑干河上游，县人民政府驻凤凰镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "汾阳宫遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "宁武县",
+      "desc": "隋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "李自成",
+      "era": "",
+      "note": "1644年（明崇祯十七年）为东进北京，在宁武关与明军交战",
+      "source": "https://zh.wikipedia.org/wiki/宁武县"
+    },
+    {
+      "name": "周遇吉",
+      "era": "",
+      "note": "镇守雁门关的三关总兵，1644年宁武关之战中被李自成击败",
+      "source": "https://zh.wikipedia.org/wiki/宁武县"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "宁武县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宁武县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "宁武县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

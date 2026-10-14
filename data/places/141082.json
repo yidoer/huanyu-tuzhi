@@ -1,0 +1,156 @@
+{
+  "adcode": "141082",
+  "name": "霍州市",
+  "alias": "彘、永安、霍邑、霍县",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    111.723103,
+    36.57202
+  ],
+  "status": "草稿",
+  "summary": "霍州市是山西省临汾市代管的县级市，总面积765平方公里。古称彘，《史记》载“厉王出奔于彘”即此；金代升为霍州，1989年12月撤县设市。第七次人口普查常住人口272,987人（2020年）。",
+  "stats": {
+    "面积": "765 平方公里",
+    "人口": "272,987 人（2020 年，第七次人口普查常住人口）",
+    "人口（2010 年）": "28.29 万",
+    "政府驻地": "开元街 333 号",
+    "行政区划": "5 个街道、4 个镇、3 个乡",
+    "交通": "同蒲铁路设霍州站、大西客专设霍州东站；G5 高速、108 国道、341 国道、省道 224 过境；市区公交由 1 路、2 路、高铁 1 路、高铁 2 路组成",
+    "邮政编码": "031400"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "彘作为地名最早见于《史记》：“厉王出奔于彘”。西汉置彘县，属河东郡；东汉阳嘉三年（134年）改永安县；隋开皇十八年（598年）改为霍邑县；金贞祐三年（1215年）升为霍州，隶河东南路；民国初年（1912年）改为霍县，属河东道，道废后直属省；1989年12月撤县设市。列入中华人民共和国第三批资源枯竭型城市。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置彘县，属河东郡",
+      "source": "https://zh.wikipedia.org/wiki/霍州市"
+    },
+    {
+      "period": "东汉阳嘉三年（134年）",
+      "event": "改永安县",
+      "source": "https://zh.wikipedia.org/wiki/霍州市"
+    },
+    {
+      "period": "隋开皇十八年（598年）",
+      "event": "改为霍邑县",
+      "source": "https://zh.wikipedia.org/wiki/霍州市"
+    },
+    {
+      "period": "金贞祐三年（1215年）",
+      "event": "升为霍州，隶河东南路",
+      "source": "https://zh.wikipedia.org/wiki/霍州市"
+    },
+    {
+      "period": "民国初年（1912年）",
+      "event": "改为霍县",
+      "source": "https://zh.wikipedia.org/wiki/霍州市"
+    },
+    {
+      "period": "1989年12月",
+      "event": "撤县设市",
+      "source": "https://zh.wikipedia.org/wiki/霍州市"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "霍州州署大堂",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "霍州市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "霍州窑址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "霍州市",
+      "desc": "宋至元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "霍州观音庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "霍州市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "娲皇庙",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "霍州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "霍州祝圣寺",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "霍州市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "霍州鼓楼",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "霍州市",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "周厉王",
+      "era": "周",
+      "note": "《史记》载“厉王出奔于彘”，彘为今霍州古地名",
+      "source": "https://zh.wikipedia.org/wiki/霍州市"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/141082-1.jpg",
+      "caption": "霍州署牌坊与谯楼",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huozhou_Prefectural_Hall_03_2012-09.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/19/Huozhou_Prefectural_Hall_03_2012-09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/141082-2.jpg",
+      "caption": "霍州鼓楼",
+      "credit": "Brookqi",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huozhougulou.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/69/Huozhougulou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "霍州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/霍州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "霍州市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

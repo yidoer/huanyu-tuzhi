@@ -1,0 +1,69 @@
+{
+  "adcode": "141027",
+  "name": "浮山县",
+  "alias": "",
+  "level": "county",
+  "parent": "141000",
+  "center": [
+    111.850039,
+    35.971359
+  ],
+  "status": "草稿",
+  "summary": "浮山县位于山西省南部、太岳山西、临汾盆地东，是临汾市所辖的县，面积940平方公里，县人民政府驻天坛镇天坛路153号。相传尧舜时洪水横流，其山随水高低、其形若浮，浮山由此得名。",
+  "stats": {
+    "面积": "940 平方公里",
+    "人口": "98,833（2020年11月1日七普常住人口）",
+    "驻地": "天坛镇天坛路153号",
+    "行政区划": "4镇、3乡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "相传临汾东南有山，尧舜时洪水横流，其山随水高低，其形若浮，故名浮山。唐武德二年置浮山县，已有1300多年的历史。",
+  "timeline": [
+    {
+      "period": "唐武德二年（619年）",
+      "event": "置浮山县",
+      "source": "https://zh.wikipedia.org/wiki/浮山县"
+    }
+  ],
+  "layout": "瓦日铁路设浮山站；浮临高速与241国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "老君洞",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "浮山县",
+      "desc": "唐至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "浮山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浮山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "浮山县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/141000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}

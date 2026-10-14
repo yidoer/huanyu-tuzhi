@@ -1,0 +1,226 @@
+{
+  "adcode": "140225",
+  "name": "浑源县",
+  "alias": "",
+  "level": "county",
+  "parent": "140200",
+  "center": [
+    113.698091,
+    39.699099
+  ],
+  "status": "草稿",
+  "summary": "浑源县在中国山西省东北部，是大同市所辖的一个县，面积1,965平方公里，县人民政府驻永安镇恒山南路。第七次全国人口普查常住人口237,749人（2020年11月）。境内有著名的北岳恒山（海拔2,016米），曾为国家级贫困县（已摘帽）。",
+  "stats": {
+    "面积": "1,965 平方公里",
+    "人口": "237,749 人（2020 年 11 月 1 日零时，第七次人口普查常住人口）",
+    "人口密度": "175 人/平方公里（2010 年第六次人口普查）",
+    "GDP": "27.3 亿元（2010 年）",
+    "政府驻地": "永安镇恒山南路",
+    "行政区划": "6 个镇、10 个乡",
+    "邻接": "东连广灵县、灵丘县；西接应县；南邻繁峙县；北与云州区、阳高县毗连",
+    "交通": "239 国道、336 国道及山西 203、303 省道过境"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "汉为崞县、繁峙县地；唐为云中县地，后分置浑源县；元至元四年（1267年）并入浑源州，属大同路；民国元年（1912年）五月改为浑源县。",
+  "timeline": [
+    {
+      "period": "汉",
+      "event": "为崞县、繁峙县地。",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "period": "唐",
+      "event": "为云中县地，后分置浑源县。",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "period": "元至元四年（1267年）",
+      "event": "并入浑源州，属大同路。",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "period": "民国元年（1912年）",
+      "event": "五月改浑源州为浑源县。",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "悬空寺",
+      "level": "全国重点文物保护单位（第二批，1982）",
+      "where": "浑源县",
+      "desc": "明；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "荆庄大云寺大雄宝殿",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "浑源县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "浑源永安寺",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "浑源县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "栗毓美墓",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "浑源县",
+      "desc": "清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "浑源圆觉寺塔",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "浑源县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "律吕神祠",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "浑源县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "浑源文庙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "浑源县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "恒山",
+      "level": "",
+      "where": "",
+      "desc": "北岳恒山，境内海拔2,016米。",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "name": "麻庄汉墓群",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "name": "界庄遗址",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "name": "古磁窑窑址",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "name": "恒山建筑群",
+      "level": "山西省文物保护单位",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    }
+  ],
+  "people": [
+    {
+      "name": "高维新",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "name": "雷渊",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "name": "雷膺",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "name": "栗毓美",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    },
+    {
+      "name": "田应璜",
+      "era": "",
+      "note": "",
+      "source": "https://zh.wikipedia.org/wiki/浑源县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "恒山黄芪",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/140225-1.jpg",
+      "caption": "浑源悬空寺",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hunyuan_Xuankong_Si_2013.08.30_09-02-11.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Hunyuan_Xuankong_Si_2013.08.30_09-02-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140225-2.jpg",
+      "caption": "浑源永安寺",
+      "credit": "Zanhe",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B5%91%E6%BA%90%E6%B0%B8%E5%AE%89%E5%AF%BA.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/24/%E6%B5%91%E6%BA%90%E6%B0%B8%E5%AE%89%E5%AF%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/140225-3.jpg",
+      "caption": "浑源圆觉寺砖塔",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hunyuan_Yuanjue_Si_Ta_2013.08.30_10-30-59.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Hunyuan_Yuanjue_Si_Ta_2013.08.30_10-30-59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "sources": [
+    {
+      "title": "浑源县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浑源县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "浑源县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/140200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-13",
+      "tier": "S0"
+    },
+    {
+      "title": "山西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-13",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-13"
+}
