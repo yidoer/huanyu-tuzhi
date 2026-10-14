@@ -109,7 +109,29 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E6%B3%95%E9%9B%A8%E5%AF%BA1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "法雨寺（普陀区）",
+      "credit": "低碳一粒米",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E9%9B%A8%E5%AF%BA1.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Fayu_Temple%2C_2019-05-11_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "普陀山（普陀区）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fayu_Temple,_2019-05-11_02.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E5%8D%AB%E6%98%9F%E6%B9%96%E6%A1%83%E8%8A%B1%E5%B2%9BS45%C2%B0E_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "桃花岛（普陀区）",
+      "credit": "JtWang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%AB%E6%98%9F%E6%B9%96%E6%A1%83%E8%8A%B1%E5%B2%9BS45%C2%B0E_-_panoramio.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "普陀区 — 维基百科",

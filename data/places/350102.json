@@ -157,7 +157,32 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/350102-1.jpg",
+      "caption": "华林寺大殿（鼓楼区）",
+      "credit": "Haier7917",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E6%9E%97%E5%AF%BA%E5%A4%A7%E6%AE%BF%E4%BE%A7%E9%9D%A2%E6%AA%90%E4%B8%8B%E9%93%BA%E4%BD%9C.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E5%8D%8E%E6%9E%97%E5%AF%BA%E5%A4%A7%E6%AE%BF%E4%BE%A7%E9%9D%A2%E6%AA%90%E4%B8%8B%E9%93%BA%E4%BD%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/350102-2.jpg",
+      "caption": "崇妙保圣坚牢塔（鼓楼区）",
+      "credit": "董辰兴",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B4%87%E5%A6%99%E4%BF%9D%E5%9C%A3%E5%9D%9A%E7%89%A2%E5%A1%94_%E4%B8%9C%E4%BE%A7_%E4%B9%8C%E5%A1%94%E5%85%AC%E5%9B%AD.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E5%B4%87%E5%A6%99%E4%BF%9D%E5%9C%A3%E5%9D%9A%E7%89%A2%E5%A1%94_%E4%B8%9C%E4%BE%A7_%E4%B9%8C%E5%A1%94%E5%85%AC%E5%9B%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/350102-3.jpg",
+      "caption": "三坊七巷（鼓楼区）",
+      "credit": "江上清风1961",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7%E9%A3%8E%E6%83%85_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7%E9%A3%8E%E6%83%85_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "鼓楼区 — 维基百科",

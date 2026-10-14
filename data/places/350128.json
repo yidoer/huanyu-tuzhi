@@ -81,7 +81,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/350128-1.jpg",
+      "caption": "68海里景区（平潭县）",
+      "credit": "Cs haoh",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E5%BB%BA%E5%B9%B3%E6%BD%AD68%E6%B5%B7%E9%87%8C%E6%99%AF%E5%8C%BA%E2%80%9C%E7%A5%96%E5%9B%BD%E5%A4%A7%E9%99%86%E8%B7%9D%E7%A6%BB%E5%8F%B0%E6%B9%BE%E5%B2%9B%E6%9C%80%E8%BF%91%E7%9A%84%E5%9C%B0%E6%96%B9%E2%80%9D%E6%A0%87%E7%89%8C.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E7%A6%8F%E5%BB%BA%E5%B9%B3%E6%BD%AD68%E6%B5%B7%E9%87%8C%E6%99%AF%E5%8C%BA%E2%80%9C%E7%A5%96%E5%9B%BD%E5%A4%A7%E9%99%86%E8%B7%9D%E7%A6%BB%E5%8F%B0%E6%B9%BE%E5%B2%9B%E6%9C%80%E8%BF%91%E7%9A%84%E5%9C%B0%E6%96%B9%E2%80%9D%E6%A0%87%E7%89%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "平潭县 — 维基百科",

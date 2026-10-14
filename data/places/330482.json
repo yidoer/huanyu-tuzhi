@@ -91,7 +91,29 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Mo%27s_Manor%2C_2021-06-12_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "莫氏庄园（平湖市）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mo%27s_Manor,_2021-06-12_01.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Zhuangqiaofen_Site%2C_2021-06-12_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "庄桥坟遗址（平湖市）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhuangqiaofen_Site,_2021-06-12_03.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/%E4%B9%9D%E9%BE%99%E5%B1%B1%E7%AB%997%E5%8F%B7%E7%BA%BF%E7%AB%99%E5%8F%B0.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "九龙山（平湖市）",
+      "credit": "Hat600",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E9%BE%99%E5%B1%B1%E7%AB%997%E5%8F%B7%E7%BA%BF%E7%AB%99%E5%8F%B0.JPG"
+    }
+  ],
   "sources": [
     {
       "title": "平湖市 — 维基百科",

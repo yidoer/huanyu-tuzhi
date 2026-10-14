@@ -222,7 +222,29 @@
       "name": "四会市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/%E8%82%87%E5%BA%86%E6%A2%85%E5%BA%B5%E5%A4%A7%E6%AE%BF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "梅庵（肇庆市）",
+      "credit": "Haier7917",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%82%87%E5%BA%86%E6%A2%85%E5%BA%B5%E5%A4%A7%E6%AE%BF.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/%E8%82%87%E5%BA%86%E5%8F%A4%E5%9F%8E%E5%A2%99%E8%A5%BF%E4%BE%A7%EF%BC%8C2025%E5%B9%B45%E6%9C%88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "肇庆古城墙（肇庆市）",
+      "credit": "Zhujianfei",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%82%87%E5%BA%86%E5%8F%A4%E5%9F%8E%E5%A2%99%E8%A5%BF%E4%BE%A7%EF%BC%8C2025%E5%B9%B45%E6%9C%88.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Zhaoqing_Qixing_Yan_2013.10.13_11-58-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "七星岩摩崖石刻（肇庆市）",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhaoqing_Qixing_Yan_2013.10.13_11-58-06.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "肇庆市 — 维基百科",

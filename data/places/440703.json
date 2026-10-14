@@ -124,7 +124,15 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Jiangmen_Chen_Baisha_Ci_2013.12.22_18-41-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "陈白沙祠（蓬江区）",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiangmen_Chen_Baisha_Ci_2013.12.22_18-41-44.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "蓬江区 — 维基百科",

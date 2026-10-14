@@ -116,7 +116,29 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2025-12-10_Chaoyin_bridge%2C_Huzhou_%E6%B9%96%E5%B7%9E%E6%BD%AE%E9%9F%B3%E6%A1%A5_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "湖州潮音桥（吴兴区）",
+      "credit": "源義信",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2025-12-10_Chaoyin_bridge,_Huzhou_%E6%B9%96%E5%B7%9E%E6%BD%AE%E9%9F%B3%E6%A1%A5_02.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/2023-07-13_%E6%B9%96%E5%B7%9E%E5%A4%AA%E6%B9%96%E6%BA%87%E6%B8%AF%E4%B9%94%E6%BA%87_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "太湖溇港（吴兴区）",
+      "credit": "源義信",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2023-07-13_%E6%B9%96%E5%B7%9E%E5%A4%AA%E6%B9%96%E6%BA%87%E6%B8%AF%E4%B9%94%E6%BA%87_03.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Lotus_Peak_in_Lotus_Manor_03_2014-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "莲花庄（吴兴区）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Peak_in_Lotus_Manor_03_2014-04.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "吴兴区 — 维基百科",

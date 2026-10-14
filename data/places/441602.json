@@ -76,7 +76,15 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Heyuan_Guifeng_Ta_2015.11.12_12-52-36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "龟峰塔（源城区）",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Heyuan_Guifeng_Ta_2015.11.12_12-52-36.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "源城区 — 维基百科",

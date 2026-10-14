@@ -78,7 +78,15 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E6%97%B6%E6%80%9D%E5%AF%BA%E5%9B%BD%E4%BF%9D%E7%AB%8B%E7%A2%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "时思寺（景宁畲族自治县）",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%97%B6%E6%80%9D%E5%AF%BA%E5%9B%BD%E4%BF%9D%E7%AB%8B%E7%A2%91.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "景宁畲族自治县 — 维基百科",

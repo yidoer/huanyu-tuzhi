@@ -278,7 +278,16 @@
       "name": "翔安区"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/350200-1.jpg",
+      "caption": "厦门市",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Qingjiao_Ciji_Gong_20120225-03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Qingjiao_Ciji_Gong_20120225-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "厦门市 — 维基百科",

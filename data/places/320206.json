@@ -35,7 +35,16 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/320206-1.jpg",
+      "caption": "吴文化公园（惠山区）",
+      "credit": "Lt2818",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E5%90%B4%E6%96%87%E5%8C%96%E5%85%AC%E5%9B%AD%E6%B9%96%E8%BE%B9%E7%9F%B3%E8%88%AB.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%E4%B8%9C%E5%90%B4%E6%96%87%E5%8C%96%E5%85%AC%E5%9B%AD%E6%B9%96%E8%BE%B9%E7%9F%B3%E8%88%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "惠山区 — 维基百科",

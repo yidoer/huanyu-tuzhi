@@ -334,7 +334,29 @@
       "name": "溧阳市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/%E6%98%A5%E7%A7%8B%E6%B7%B9%E5%9F%8E%E9%81%97%E5%9D%80_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "淹城遗址（常州市）",
+      "credit": "Sinopitt Xu",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%98%A5%E7%A7%8B%E6%B7%B9%E5%9F%8E%E9%81%97%E5%9D%80_-_panoramio.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Former_Residence_of_Qu_Qiubai_2012-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "瞿秋白故居（常州市）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Qu_Qiubai_2012-04.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Jin_Garden_in_Changzhou_2012-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "近园（常州市）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jin_Garden_in_Changzhou_2012-04.JPG"
+    }
+  ],
   "sources": [
     {
       "title": "常州市 — 维基百科",

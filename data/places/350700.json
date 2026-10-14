@@ -175,7 +175,29 @@
       "name": "建瓯市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Wuyi_Mountains_Sea_of_clouds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "武夷山（南平市）",
+      "credit": "老过",
+      "license": "CC BY 2.5 cn",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuyi_Mountains_Sea_of_clouds.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E4%B9%9D%E5%B3%B0%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Jiufeng_Mountain_Park_-_2016.03_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "九峰山（南平市）",
+      "credit": "Chen Huang",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E5%B3%B0%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Jiufeng_Mountain_Park_-_2016.03_-_panoramio.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/%E4%B9%9D%E5%B3%B0%E5%B1%B1%E6%9C%9B%E5%BB%B6%E5%B9%B3%E4%B8%AD%E5%BF%83%E5%9F%8E%E5%8C%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "南平市",
+      "credit": "董辰兴",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E5%B3%B0%E5%B1%B1%E6%9C%9B%E5%BB%B6%E5%B9%B3%E4%B8%AD%E5%BF%83%E5%9F%8E%E5%8C%BA.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "南平市 — 维基百科",

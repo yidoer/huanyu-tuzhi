@@ -120,7 +120,29 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Retreat_%26_Reflection_Garden_%E9%80%80%E6%80%9D%E5%9B%AD_Photo_by_Christian_G%C3%A4nshirt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "退思园（吴江区）",
+      "credit": "Christian Gänshirt",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Retreat_%26_Reflection_Garden_%E9%80%80%E6%80%9D%E5%9B%AD_Photo_by_Christian_G%C3%A4nshirt.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E5%B8%88%E4%BF%AD%E5%A0%82.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "师俭堂（吴江区）",
+      "credit": "Azai",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B8%88%E4%BF%AD%E5%A0%82.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%E9%BB%8E%E9%87%8C%E6%9F%B3%E4%BA%9A%E5%AD%90%E6%97%A7%E5%B1%85%2C_2026-03-07_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "柳亚子旧居（吴江区）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%8E%E9%87%8C%E6%9F%B3%E4%BA%9A%E5%AD%90%E6%97%A7%E5%B1%85,_2026-03-07_04.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "吴江区 — 维基百科",

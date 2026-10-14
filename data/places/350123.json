@@ -60,7 +60,16 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/350123-1.jpg",
+      "caption": "罗源县",
+      "credit": "三岛春潮",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%99%88%E5%A4%AA%E5%B0%89%E5%AE%AB_04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cb/%E9%99%88%E5%A4%AA%E5%B0%89%E5%AE%AB_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "罗源县 — 维基百科",

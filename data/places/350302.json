@@ -64,7 +64,16 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/350302-1.jpg",
+      "caption": "凤凰山公园（城厢区）",
+      "credit": "江上清风1961",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E7%99%BD%E8%B1%A1%E5%87%A4%E5%87%B0%E5%B1%B1%E5%85%AC%E5%9B%AD%E5%87%A4%E8%88%9E%E5%A1%94,_2008-12-03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3e/%E5%8D%97%E7%99%BD%E8%B1%A1%E5%87%A4%E5%87%B0%E5%B1%B1%E5%85%AC%E5%9B%AD%E5%87%A4%E8%88%9E%E5%A1%94%2C_2008-12-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "城厢区 — 维基百科",

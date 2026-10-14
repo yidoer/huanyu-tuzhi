@@ -104,7 +104,22 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/The_Memorial_Temple_of_Qi_Jiguang_23_2017-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "椒江戚继光祠（椒江区）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Memorial_Temple_of_Qi_Jiguang_23_2017-01.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Haimen_Old_Street_03_2017-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "椒江区",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Haimen_Old_Street_03_2017-01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "椒江区 — 维基百科",

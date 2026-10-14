@@ -102,7 +102,29 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/%E4%B8%8A%E6%9E%97%E6%B9%96%E8%B6%8A%E7%AA%91%E9%81%97%E5%9D%80%E6%96%87%E7%89%A9%E4%BF%9D%E7%AE%A1%E6%89%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "上林湖越窑遗址（慈溪市）",
+      "credit": "Mir7ror",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%9E%97%E6%B9%96%E8%B6%8A%E7%AA%91%E9%81%97%E5%9D%80%E6%96%87%E7%89%A9%E4%BF%9D%E7%AE%A1%E6%89%80.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Former_residence_of_Yu_Qiaqing_in_Longshan%2C_2019-04-05_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "龙山虞氏旧宅建筑群（慈溪市）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_residence_of_Yu_Qiaqing_in_Longshan,_2019-04-05_05.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Jintang_School_Site%2C_2014-11-23_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "锦堂学校旧址（慈溪市）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jintang_School_Site,_2014-11-23_02.JPG"
+    }
+  ],
   "sources": [
     {
       "title": "慈溪市 — 维基百科",

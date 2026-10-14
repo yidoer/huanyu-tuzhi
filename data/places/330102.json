@@ -83,7 +83,32 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/330102-1.jpg",
+      "caption": "杭州孔庙碑林（上城区）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E5%AD%94%E5%BA%99%E7%A2%91%E6%9E%97%E6%96%87%E4%BF%9D%E7%A2%91,_2020-11-28_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%E6%9D%AD%E5%B7%9E%E5%AD%94%E5%BA%99%E7%A2%91%E6%9E%97%E6%96%87%E4%BF%9D%E7%A2%91%2C_2020-11-28_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/330102-2.jpg",
+      "caption": "求是书院旧址（上城区）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_site_of_Qiushi_Academy,_2020-01-18_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/28/Former_site_of_Qiushi_Academy%2C_2020-01-18_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/330102-3.jpg",
+      "caption": "钱江新城（上城区）",
+      "credit": "MasaneMiyaPA",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20181101%E9%92%B1%E6%B1%9F%E6%96%B0%E5%9F%8Elogo.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/81/20181101%E9%92%B1%E6%B1%9F%E6%96%B0%E5%9F%8Elogo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "上城区 — 维基百科",

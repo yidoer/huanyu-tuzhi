@@ -172,7 +172,22 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Samantabhadra_Written_in_Ink_Unearthed_from_Huiguang_Pagoda%2C_Rui%27an_2014-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "慧光塔（连州市）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Samantabhadra_Written_in_Ink_Unearthed_from_Huiguang_Pagoda,_Rui%27an_2014-04.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/%E7%A5%9D%E5%85%81%E6%98%8E%E4%B9%A6%E5%B0%8F%E6%A5%B7%E7%87%95%E5%96%9C%E4%BA%AD%E7%AD%89%E5%9B%9B%E8%AE%B0%E9%A2%98.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "燕喜亭（连州市）",
+      "credit": "",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%A5%9D%E5%85%81%E6%98%8E%E4%B9%A6%E5%B0%8F%E6%A5%B7%E7%87%95%E5%96%9C%E4%BA%AD%E7%AD%89%E5%9B%9B%E8%AE%B0%E9%A2%98.png"
+    }
+  ],
   "sources": [
     {
       "title": "连州市 — 维基百科",

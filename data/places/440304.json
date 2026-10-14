@@ -92,7 +92,15 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E8%8E%B2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Lotus_Hill_Park_-_2010.07_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "莲花山公园（福田区）",
+      "credit": "rheins",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8E%B2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Lotus_Hill_Park_-_2010.07_-_panoramio.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "福田区 — 维基百科",

@@ -107,7 +107,29 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%E5%B9%BF%E6%B5%8E%E6%A1%A5%E4%B8%8A%E6%A5%BC%E9%98%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "广济桥（湘桥区）",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E6%B5%8E%E6%A1%A5%E4%B8%8A%E6%A5%BC%E9%98%81.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E5%B9%BF%E6%B5%8E%E9%97%A8%E5%9F%8E%E6%A5%BC_20230910_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "广济门城楼（湘桥区）",
+      "credit": "FradonStar",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E6%B5%8E%E9%97%A8%E5%9F%8E%E6%A5%BC_20230910_03.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%E9%9F%A9%E6%96%87%E5%85%AC%E7%A5%A03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "韩文公祠（湘桥区）",
+      "credit": "三猎",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9F%A9%E6%96%87%E5%85%AC%E7%A5%A03.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "湘桥区 — 维基百科",

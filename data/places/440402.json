@@ -92,7 +92,29 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%E7%8F%A0%E6%B5%B7%E6%B8%94%E5%A5%B3_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "珠海渔女（香洲区）",
+      "credit": "涔水影人",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B5%B7%E6%B8%94%E5%A5%B3_-_panoramio.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Zhuhai_Grand_Theatre_Exterior_Southeast2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "珠海大剧院（香洲区）",
+      "credit": "Charlie fong",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhuhai_Grand_Theatre_Exterior_Southeast2021.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E7%8F%A0%E6%B5%B7%E6%83%85%E4%BE%A3%E8%B7%AF%E7%88%B1%E6%83%85%E9%82%AE%E5%B1%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "情侣路（香洲区）",
+      "credit": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B5%B7%E6%83%85%E4%BE%A3%E8%B7%AF%E7%88%B1%E6%83%85%E9%82%AE%E5%B1%80.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "香洲区 — 维基百科",

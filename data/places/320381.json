@@ -84,7 +84,32 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/320381-1.jpg",
+      "caption": "花厅遗址（新沂市）",
+      "credit": "Uuongkinghe",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8C%AA%E5%BD%A2%E7%81%B0%E9%99%B6%E7%BD%90_20240309.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%E7%8C%AA%E5%BD%A2%E7%81%B0%E9%99%B6%E7%BD%90_20240309.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/320381-2.png",
+      "caption": "骆马湖（新沂市）",
+      "credit": "《人民画报》",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:1952-09_%E9%AA%86%E9%A9%AC%E6%B9%96%E6%B3%84%E6%B0%B4%E9%97%B8_1952%E5%B9%B4.png",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/77/1952-09_%E9%AA%86%E9%A9%AC%E6%B9%96%E6%B3%84%E6%B0%B4%E9%97%B8_1952%E5%B9%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/320381-3.jpg",
+      "caption": "窑湾古镇（新沂市）",
+      "credit": "WeelStone",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%AA%91%E6%B9%BE%E5%8F%A4%E9%95%87_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%E7%AA%91%E6%B9%BE%E5%8F%A4%E9%95%87_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "新沂市 — 维基百科",

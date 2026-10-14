@@ -52,7 +52,16 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/440105-1.jpg",
+      "caption": "广州塔（海珠区）",
+      "credit": "流風",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%E5%A1%94_-_panoramio_(2).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%E5%B9%BF%E5%B7%9E%E5%A1%94_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "海珠区 — 维基百科",

@@ -309,7 +309,29 @@
       "name": "永康市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/King_of_Shi_Mansion_of_the_Taiping_Heavenly_Kingdom_04_2019-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "太平天国侍王府（金华市）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:King_of_Shi_Mansion_of_the_Taiping_Heavenly_Kingdom_04_2019-11.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E6%89%AC%E5%B7%9E%E5%A4%A9%E5%AE%81%E5%AF%BA%E5%A4%A7%E6%AE%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "天宁寺大殿（金华市）",
+      "credit": "Acot一杯茶",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%89%AC%E5%B7%9E%E5%A4%A9%E5%AE%81%E5%AF%BA%E5%A4%A7%E6%AE%BF.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Jinhua_Tiedian-Yao_Yizhi_2016.12.04_10-30-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "铁店窑遗址（金华市）",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jinhua_Tiedian-Yao_Yizhi_2016.12.04_10-30-13.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "金华市 — 维基百科",

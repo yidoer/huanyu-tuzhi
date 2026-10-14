@@ -248,7 +248,29 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Lanxi_Zhugecun_2011.04.24_08-57-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "兰溪市",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanxi_Zhugecun_2011.04.24_08-57-27.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Lanxi_Xijiang_Xiaositang_2017.11.05_09-44-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "西姜祠堂（兰溪市）",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanxi_Xijiang_Xiaositang_2017.11.05_09-44-23.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%E5%AD%99%E6%B0%8F%E4%B8%96%E5%BE%B7%E5%A0%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "世德堂（兰溪市）",
+      "credit": "Yu Nuomin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AD%99%E6%B0%8F%E4%B8%96%E5%BE%B7%E5%A0%82.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "兰溪市 — 维基百科",

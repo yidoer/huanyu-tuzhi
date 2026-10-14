@@ -40,7 +40,15 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Huguangyan_Maar_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "湖光岩（麻章区）",
+      "credit": "ViaHarry",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huguangyan_Maar_Lake.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "麻章区 — 维基百科",

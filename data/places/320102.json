@@ -103,7 +103,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/320102-1.jpg",
+      "caption": "明故宫遗址（玄武区）",
+      "credit": "徐然宽",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%95%85%E5%AE%AB%E9%81%97%E5%9D%80%E5%85%AC%E5%9B%AD.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E6%98%8E%E6%95%85%E5%AE%AB%E9%81%97%E5%9D%80%E5%85%AC%E5%9B%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/320102-2.jpg",
+      "caption": "中央体育场旧址（玄武区）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Central_Stadium_in_Nanjing_2011-12.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/33/Former_Central_Stadium_in_Nanjing_2011-12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "玄武区 — 维基百科",

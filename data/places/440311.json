@@ -86,7 +86,15 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E5%85%AC%E6%98%8E%E7%BA%A2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "红花山公园（光明区）",
+      "credit": "wanghongliu",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%85%AC%E6%98%8E%E7%BA%A2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_-_panoramio.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "光明区 — 维基百科",

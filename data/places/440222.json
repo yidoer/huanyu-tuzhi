@@ -79,7 +79,16 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/440222-1.jpg",
+      "caption": "始兴县",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shixing_Mantang_Wei_2014.01.11_12-58-00.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Shixing_Mantang_Wei_2014.01.11_12-58-00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "始兴县 — 维基百科",

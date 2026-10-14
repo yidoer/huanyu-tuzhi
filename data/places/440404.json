@@ -84,7 +84,22 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E7%8F%A0%E6%B5%B7%E9%87%91%E6%B9%BE%E6%9C%BA%E5%9C%BA_-_2026-05-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "珠海金湾机场（金湾区）",
+      "credit": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B5%B7%E9%87%91%E6%B9%BE%E6%9C%BA%E5%9C%BA_-_2026-05-10.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Zhuhai-hebao_dao_dujia_cun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "荷包岛（金湾区）",
+      "credit": "Popolon",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhuhai-hebao_dao_dujia_cun.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "金湾区 — 维基百科",

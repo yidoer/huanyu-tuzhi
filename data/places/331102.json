@@ -63,7 +63,15 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Pagodas_of_Lingjiu_Temple%2C_2022-09-28_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "灵鹫寺石塔（莲都区）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pagodas_of_Lingjiu_Temple,_2022-09-28_03.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "莲都区 — 维基百科",

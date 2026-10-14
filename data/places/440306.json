@@ -122,7 +122,29 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E6%9D%AD%E5%B7%9E.%E5%87%A4%E5%87%B0%E5%B1%B1-%E5%87%A4%E5%87%B0%E4%BA%AD_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "凤凰山（宝安区）",
+      "credit": "zhiyin586@163.com",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E.%E5%87%A4%E5%87%B0%E5%B1%B1-%E5%87%A4%E5%87%B0%E4%BA%AD_-_panoramio.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/20250720-%E6%9B%BE%E6%B0%8F%E5%A4%A7%E5%AE%97%E7%A5%A0%E7%89%8C%E6%A5%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "曾氏大宗祠（宝安区）",
+      "credit": "BMSBridge",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20250720-%E6%9B%BE%E6%B0%8F%E5%A4%A7%E5%AE%97%E7%A5%A0%E7%89%8C%E6%A5%BC.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Yongxing_Bridge_in_Xiaoshan_03_2017-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "永兴桥（宝安区）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yongxing_Bridge_in_Xiaoshan_03_2017-11.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "宝安区 — 维基百科",

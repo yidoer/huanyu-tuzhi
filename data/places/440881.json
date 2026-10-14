@@ -56,7 +56,15 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/1964-11_1964%E5%B9%B4_%E9%9B%B7%E5%B7%9E%E5%8D%8A%E5%B2%9B%E9%9D%92%E5%B9%B4%E8%BF%90%E6%B2%B3_%E9%B9%A4%E5%9C%B0%E6%B0%B4%E5%BA%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "鹤地水库（廉江市）",
+      "credit": "《人民画报》",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:1964-11_1964%E5%B9%B4_%E9%9B%B7%E5%B7%9E%E5%8D%8A%E5%B2%9B%E9%9D%92%E5%B9%B4%E8%BF%90%E6%B2%B3_%E9%B9%A4%E5%9C%B0%E6%B0%B4%E5%BA%93.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "廉江市 — 维基百科",

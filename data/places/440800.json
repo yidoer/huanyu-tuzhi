@@ -266,7 +266,29 @@
       "name": "吴川市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/%E5%B9%BF%E5%B7%9E%E6%B9%BE%E6%B3%95%E5%9B%BD%E5%85%AC%E4%BD%BF%E7%BD%B2%E6%97%A7%E5%9D%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "湛江市",
+      "credit": "Liweisheng he",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%E6%B9%BE%E6%B3%95%E5%9B%BD%E5%85%AC%E4%BD%BF%E7%BD%B2%E6%97%A7%E5%9D%80.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Zhanjiang_Guangzhouwan_Faguo_Gongshishu_Jiuzhi_he_Fajun_Zhihuibu_Jiuzhi_2014.02.27_09-09-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "广州湾法国公使署旧址和法军指挥部旧址（湛江市）",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhanjiang_Guangzhouwan_Faguo_Gongshishu_Jiuzhi_he_Fajun_Zhihuibu_Jiuzhi_2014.02.27_09-09-19.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Huguangyan_Maar_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "湖光岩（湛江市）",
+      "credit": "ViaHarry",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huguangyan_Maar_Lake.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "湛江市 — 维基百科",

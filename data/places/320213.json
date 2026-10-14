@@ -95,7 +95,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/320213-1.jpg",
+      "caption": "东林书院（梁溪区）",
+      "credit": "EditQ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E6%9E%97%E4%B9%A6%E9%99%A2%E4%B8%9C%E9%97%A8.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/74/%E4%B8%9C%E6%9E%97%E4%B9%A6%E9%99%A2%E4%B8%9C%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/320213-2.jpg",
+      "caption": "阿炳故居（梁溪区）",
+      "credit": "記小三",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Abing_-_Entrance.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Former_Residence_of_Abing_-_Entrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "梁溪区 — 维基百科",

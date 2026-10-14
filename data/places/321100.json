@@ -262,7 +262,22 @@
       "name": "句容市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E7%84%A6%E5%B1%B1%E7%A2%91%E6%9E%97.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "焦山碑林（镇江市）",
+      "credit": "Howhowforever",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%84%A6%E5%B1%B1%E7%A2%91%E6%9E%97.jpeg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E9%95%87%E6%B1%9F%E8%8B%B1%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%80_-_Site_of_British_Consulate_-_2015.04_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "镇江英国领事馆旧址（镇江市）",
+      "credit": "rheins",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%95%87%E6%B1%9F%E8%8B%B1%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%80_-_Site_of_British_Consulate_-_2015.04_-_panoramio.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "镇江市 — 维基百科",

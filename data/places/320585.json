@@ -121,7 +121,15 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/%E5%A4%AA%E4%BB%93%E6%B5%B7%E8%BF%90%E4%BB%93%E9%81%97%E5%9D%80_tf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "太仓海运仓遗址（太仓市）",
+      "credit": "Huanghsindon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E4%BB%93%E6%B5%B7%E8%BF%90%E4%BB%93%E9%81%97%E5%9D%80_tf.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "太仓市 — 维基百科",

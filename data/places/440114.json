@@ -41,7 +41,24 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/440114-1.jpg",
+      "caption": "洪秀全故居（花都区）",
+      "credit": "木子弓长",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_Huadu_Hongxiuquan_Guju_20131123.162113.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/91/Guangzhou_Huadu_Hongxiuquan_Guju_20131123.162113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/440114-2.jpg",
+      "caption": "广州白云国际机场（花都区）",
+      "credit": "豆沙包 at Chinese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%E8%80%81%E7%99%BD%E4%BA%91%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%E5%A4%9C%E6%99%AF3711711.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E5%B9%BF%E5%B7%9E%E8%80%81%E7%99%BD%E4%BA%91%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%E5%A4%9C%E6%99%AF3711711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "花都区 — 维基百科",

@@ -100,7 +100,31 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/350112-1.jpg",
+      "caption": "长乐区",
+      "credit": "FradonStar",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%9C%A3%E5%AF%BF%E5%AE%9D%E5%A1%94_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E5%9C%A3%E5%AF%BF%E5%AE%9D%E5%A1%94_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/%E6%98%BE%E5%BA%94%E5%AE%AB%E6%B3%A5%E5%A1%911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "显应宫泥塑（长乐区）",
+      "credit": "霧島聖",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%98%BE%E5%BA%94%E5%AE%AB%E6%B3%A5%E5%A1%911.jpg"
+    },
+    {
+      "src": "assets/img/350112-3.jpg",
+      "caption": "九头马民居（长乐区）",
+      "credit": "霧島聖",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E5%A4%B4%E9%A9%AC%E6%B0%91%E5%B1%851.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E4%B9%9D%E5%A4%B4%E9%A9%AC%E6%B0%91%E5%B1%851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "长乐区 — 维基百科",

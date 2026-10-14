@@ -120,7 +120,15 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E5%9B%BD%E6%81%A9%E5%AF%BA_20260527_144925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "国恩寺（新兴县）",
+      "credit": "Pkkj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E6%81%A9%E5%AF%BA_20260527_144925.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "新兴县 — 维基百科",

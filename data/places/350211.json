@@ -85,7 +85,31 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/350211-1.jpg",
+      "caption": "集美学村和厦门大学早期建筑（集美区）",
+      "credit": "BreakdownDiode",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E8%96%B0%E6%A5%BC%E5%A4%9C%E6%99%AF.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E5%8D%97%E8%96%B0%E6%A5%BC%E5%A4%9C%E6%99%AF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E5%8E%A6%E9%97%A8%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "集美学村（集美区）",
+      "credit": "DragonSamYU",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8E%A6%E9%97%A8%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91_01.jpg"
+    },
+    {
+      "src": "assets/img/350211-3.jpg",
+      "caption": "厦门园林博览苑（集美区）",
+      "credit": "Tiger@西北",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E5%8D%9A%E8%A7%88%E8%8B%91%EF%BC%8C%E5%B2%AD%E5%8D%97%E5%9B%AD_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E5%8E%A6%E9%97%A8%E5%9B%AD%E6%9E%97%E5%8D%9A%E8%A7%88%E8%8B%91%EF%BC%8C%E5%B2%AD%E5%8D%97%E5%9B%AD_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "集美区 — 维基百科",

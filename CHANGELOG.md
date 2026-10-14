@@ -7,7 +7,159 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **The remaining 25 provinces built out: 2,066 entries carrying the national
+  register layer** — 1,105 with 全国重点文物保护单位 `sights` and 883 with
+  国家级非物质文化遗产 `heritage`. `data/places/` went from 1,170 to **3,238
+  entries** (Beijing, Tianjin, Hebei, Inner Mongolia, Liaoning, Jilin,
+  Heilongjiang, Shanghai, Jiangxi, Hunan, Guangxi, Hainan, Chongqing, Sichuan,
+  Guizhou, Yunnan, Tibet, Shaanxi, Gansu, Qinghai, Ningxia, Xinjiang, Hong Kong,
+  Macau, Taiwan). No content dictionaries were written for these provinces, so
+  the entries carry skeleton fields plus the two S1 register layers; every entry
+  cites its S0 boundary and an S2 article, and `validate.py` reports 0 problems.
+  - **2,733 national protected-sites placements, 0 unmatched**, parsed from the
+    22 《XX省境内的全国重点文物保护单位列表》 articles. Two structural faults in
+    the parser had to be fixed first, both of which silently produced *empty*
+    results rather than errors: the columns are header-driven per province
+    (河北 orders 时代 before 所在地, so fixed positional indices read the wrong
+    cell — 河北 went 0→290 placements, 重庆 0→64, 四川 0→261, 云南 0→170,
+    贵州 0→80, 西藏 0→70, 宁夏 0→37), and the row styles differ (Jiangxi mixes
+    one-cell-per-line with `||`-joined cells on the same page). Plus ~68
+    reorganisation-era county aliases.
+  - **2,199 ICH records fetched and indexed** across the 22 provinces, from the
+    ihchina.cn register (`fetch_ih.py`, per-province paginated JSON), built into
+    `{prefix}_ich_by_county.json` for the same engine the built provinces use.
+  - **Province-direct county-level units now resolve.** 469001-469030 (Hainan)
+    and 659001-659010 (Xinjiang) are city-level but DataV publishes no
+    `{adcode}_full.json` for them, so they only exist as features *inside* the
+    province boundary. Resolving children by `parent` rather than by adcode
+    prefix was required: Hainan's 17 register rows had all been unmatched.
+    Municipality districts (Beijing/Shanghai/Tianjin/Chongqing) have the same
+    shape — 110101 东城区's parent is 110000, not any 1101xx city.
+  - Notes on two boundaries: **710000 台湾省 genuinely returns HTTP 404** from
+    DataV for its sub-divisions, so it has no city layer and only its own entry
+    exists — the flagged special case, not a fetch failure. Hong Kong and Macau
+    are outside both national registers, so their register layer is legitimately
+    empty.
+
 ### Fixed
+
+- **`store.js` no longer requests a boundary file it knows is absent.**
+  `NO_CHILD` was a hand-maintained allowlist covering only Taiwan and Hubei's
+  four province-direct units, and the request was otherwise suppressed by
+  `canDrill`'s `level === "county"` short-circuit. The 144 new entries that are
+  `level: city` *without* their own boundary — the municipality districts and
+  the Hainan/Xinjiang province-direct units — fell through both, so every visit
+  issued a request guaranteed to 404 (confirmed in the browser: 5 distinct 404s).
+  `seedGeoMiss()` now derives the set from `data/index.json` itself (a
+  province/city entry with no child entries cannot have a child boundary), so
+  adding a province no longer requires editing that list.
+
+- **`build_province_city.py` wrote every city twice and could silently drop a
+  city's whole content.** Two separate defects in the newly generalised loop:
+  each city was processed both as itself and as a child of the province
+  (49 builds for Hainan's 30 entries); and naively de-duplicating with a `done`
+  set made it *worse* — the province round claimed the province-direct units
+  first, so their own round was skipped and they never read their own content
+  dictionary (Hainan ended up with 29 of 30 entries unrewritten). The rounds are
+  now planned as `(city, its own children)` up front, with a province never
+  claiming its grandchildren and orphaned entries reported rather than dropped.
+
+- **`commons_candidates.py` retries on transient TLS failure.** Wikimedia
+  intermittently aborts with `SSL: UNEXPECTED_EOF_WHILE_READING` on this host
+  (the same class of interruption that makes zh.wikipedia unusable over plain
+  urllib); a single failure was discarding an entire entry's candidate set.
+
+### Added (tooling)
+
+- **`tools/check_25p_render.cjs`** — Playwright smoke test asserting the
+  user-visible outcome for the new provinces: national protected-sites and ICH
+  names actually present in the DOM, register tier labels and the sources
+  section rendered, the drill-down chain intact, and no `pageerror` /
+  `console.error` / failed request. 93 assertions, all passing.
+- **`tools/_corpus/audit_new_provinces.py`** — bidirectional register audit for
+  the 22 provinces (omissions *and* false claims), the two directions that
+  `audit_ich_coverage.py` and `audit_heritage.py` cover for Hubei. Reports 0 in
+  both directions across all 22; falsified deliberately (deleting one item from
+  360102 东湖区) to confirm it actually detects an omission rather than passing
+  vacuously.
+- **`tools/_corpus/collect_image_candidates_lane.py`** and
+  **`pick_images_lane.py`** — candidate collection plus rule-based selection for
+  the new provinces. The candidates are a raw geosearch pool, not usable images:
+  text-searching Commons by sight name returns cross-province hits (陵水黎族自治县
+  469028's pool contained 白云山伍仙桥门岗 in Guangzhou and a Jiangsu jade
+  artefact). Selection therefore requires the file name or description to
+  actually mention the place (in Chinese or pinyin), caps at 3 images, and
+  verifies each download decodes before writing. Hainan: 3 of 5 pooled entries
+  qualified, 40 candidates discarded as mismatched; 陵水 correctly stays without
+  images rather than taking a wrong one.
+
+### Added (fields)
+
+- **Shanxi (14) weak fields.** The brief's premise turned out to be inverted:
+  Shanxi has only 15 corpus files for 129 entries, and of the 14 entries that
+  *have* a corpus and an empty `customs`, the corpus contains no folk-custom
+  material at all — 城区/矿区/郊区 and eight other counties hold only area,
+  population and administrative divisions. Those stay empty rather than being
+  padded. Two entries had real material and were filled: 140581 高平市
+  `layout` (terrain, from its 4,581-character article) and 140602 朔城区
+  `history` + `alias` (马邑/朔县 lineage, from the parent city's article).
+
+### Fixed (same-name districts, Henan-standard alignment pass)
+
+- **The register index attached one city's heritage sites to another city's
+  identically-named district.** `build_index_nhi_cn.py` resolved a place name
+  through a bare `name -> adcode` dict, so a district name shared by two cities
+  could hold only one entry (last write wins) and the loser's sites landed on
+  whichever survived. Two visible cases: Xuzhou's Gulou (320302) carried all six
+  of Nanjing's Gulou (320106) sites while Nanjing's own entry had none, and
+  Cangzhou's Xinhua (130902) carried Shijiazhuang's two. The `where` string in
+  the register carries the city, so the resolver now keeps every adcode per name
+  and selects the one whose parent city matches; the city name is matched
+  shortest-first because a greedy match reads 济南市市中区's qualifier as
+  济南市市. Rebuilding 13/32/33/35/44 leaves 0 unmatched in each and moves the
+  sites to the right entries.
+
+- **Two defects in `build_province_city.py` silently dropped authored content.**
+  `load_content` globbed `content_{city}[a-z]*.py`, which never matches
+  `content_441201.py` (digits are not `[a-z]`), so Sihui (441284)'s content was
+  dropped; the earlier `[a-z]?*` attempt never worked either, since fnmatch
+  treats `?` as exactly one character rather than optional. Separately, Ningbo's
+  330205 and 330211 dictionaries were keyed inside `content_330100.py` — the
+  Hangzhou file — so the engine never loaded them and both entries built empty.
+  The glob is now the adcode's first four digits (province + city covers the
+  city and all its districts without bleeding into neighbours). A reachability
+  check was added at the end of each province run: a `CONTENT` key with no
+  matching `data/places/{adcode}.json` now warns instead of vanishing, so this
+  class of loss cannot recur silently.
+
+### Added (climate, from a channel the corpus crawl missed)
+
+- **11 climate entries filled from the transcluded `{{<地名>气候数据}} templates.**
+  Chinese Wikipedia keeps county climate tables *outside* the article body, in
+  `Template:<地名>气候数据`, so a raw-wikitext crawl of the article sees only the
+  transclusion line and climate looks unsourced — this is why `climate` coverage
+  stayed low across every built province. The template is what the article
+  actually renders, so it is part of the entry's own S2 source and is cited as
+  such. Only values the template states directly are taken; the parser keeps
+  monthly mean highs (`Jan high C`) separate from true extremes
+  (`Jan record high C`), so 无锡's 32.4℃ July average is never mislabelled as an
+  extreme, and extremes are written only when real record fields exist.
+  Province-level entries are skipped because their template is the capital's
+  data. `tools/_corpus/_climate_from_template.py` proposes, `_climate_apply.py`
+  fills only empty `climate` and is idempotent.
+
+### Added (images)
+
+- **632 freely-licensed images selected for the four provinces**, each chosen
+  only when the file name or description actually names the entry or one of its
+  sights — a bare geosearch pool is not usable, since it returns cross-city
+  hits (see the parallel session's note on 陵水). Each carries caption, credit,
+  license and the Commons file page. Guangdong and Zhejiang already had climate
+  data, so the template channel was redundant there; 32/34/42 were the net gain.
+
+### Fixed (existing, from the earlier Henan reconciliation)
 
 - **Henan (41) national protected-sites register reconciled and repaired.**
   The province's entries predated the register pipeline and `_index/` held no

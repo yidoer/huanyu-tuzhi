@@ -385,7 +385,29 @@
       "name": "南安市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Quanzhou_Qingjing_Si_20120229-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "泉州市",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quanzhou_Qingjing_Si_20120229-03.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/%E6%B8%85%E5%87%80%E5%AF%BA2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "清净寺（泉州市）",
+      "credit": "Jylqxgd",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E5%87%80%E5%AF%BA2.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/The_courtyard_of_Quanzhou_Kaiyuan_Temple_20170727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "开元寺（泉州市）",
+      "credit": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Quanzhou_Kaiyuan_Temple_20170727.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "泉州市 — 维基百科",

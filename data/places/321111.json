@@ -96,7 +96,29 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zhao_guan_Tower_2011-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "昭关石塔（润州区）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhao_guan_Tower_2011-10.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/%E9%87%91%E5%B1%B1_-_%E6%B1%9F%E5%A4%A9%E7%A6%85%E5%AF%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "金山（润州区）",
+      "credit": "Tiger@西北",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E5%B1%B1_-_%E6%B1%9F%E5%A4%A9%E7%A6%85%E5%AF%BA_-_panoramio.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Former_Residence_of_Pearl_S._Buck_in_Zhenjiang_2011-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "镇江赛珍珠故居（润州区）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Pearl_S._Buck_in_Zhenjiang_2011-10.JPG"
+    }
+  ],
   "sources": [
     {
       "title": "润州区 — 维基百科",

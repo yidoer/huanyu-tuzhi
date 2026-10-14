@@ -120,7 +120,15 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/A_swimming_pool_in_Longmen_Iron_Hot_Spring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "龙门铁泉（龙门县）",
+      "credit": "PQ77wd",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_swimming_pool_in_Longmen_Iron_Hot_Spring.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "龙门县 — 维基百科",

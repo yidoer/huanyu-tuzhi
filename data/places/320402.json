@@ -71,7 +71,29 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E5%AF%BA%E5%A2%A9%E9%81%97%E5%9D%80_%E5%8F%8C%E5%AD%94%E7%8E%89%E5%88%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "寺墩遗址（天宁区）",
+      "credit": "Isakomirro",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AF%BA%E5%A2%A9%E9%81%97%E5%9D%80_%E5%8F%8C%E5%AD%94%E7%8E%89%E5%88%80.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Tang%27s_Residences%2C_Changzhou_%28Zhenhetang%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "常州唐氏民宅（天宁区）",
+      "credit": "Vesekskiy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tang%27s_Residences,_Changzhou_(Zhenhetang).jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Tianning_Temple_in_Haiyan_11_2015-03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "天宁寺（天宁区）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tianning_Temple_in_Haiyan_11_2015-03.JPG"
+    }
+  ],
   "sources": [
     {
       "title": "天宁区 — 维基百科",

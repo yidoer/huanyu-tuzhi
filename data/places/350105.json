@@ -75,7 +75,32 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/350105-1.jpg",
+      "caption": "马江海战炮台、烈士墓及昭忠祠（马尾区）",
+      "credit": "Sunatnight",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E6%B1%9F%E6%B5%B7%E6%88%98%E7%82%AE%E5%8F%B0%E3%80%81%E7%83%88%E5%A3%AB%E5%A2%93%E5%8F%8A%E6%98%AD%E5%BF%A0%E7%A5%A0.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%E9%A9%AC%E6%B1%9F%E6%B5%B7%E6%88%98%E7%82%AE%E5%8F%B0%E3%80%81%E7%83%88%E5%A3%AB%E5%A2%93%E5%8F%8A%E6%98%AD%E5%BF%A0%E7%A5%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/350105-2.jpg",
+      "caption": "福建船政建筑（马尾区）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Architectures_of_Fujian_Ship_Administration,_2019-09-28_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Architectures_of_Fujian_Ship_Administration%2C_2019-09-28_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/350105-3.jpg",
+      "caption": "罗星塔（马尾区）",
+      "credit": "stone wu",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%BD%97%E6%98%9F%E5%A1%94_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%E7%BD%97%E6%98%9F%E5%A1%94_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "马尾区 — 维基百科",

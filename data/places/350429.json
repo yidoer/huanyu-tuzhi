@@ -101,7 +101,32 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/350429-1.jpg",
+      "caption": "尚书第（泰宁县）",
+      "credit": "江上清风1961",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%85%A8%E5%9B%BD%E9%87%8D%E7%82%B9%E6%96%87%E7%89%A9-%E5%B0%9A%E4%B9%A6%E7%AC%AC%E5%BB%BA%E7%AD%91%E7%BE%A4_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/94/%E5%85%A8%E5%9B%BD%E9%87%8D%E7%82%B9%E6%96%87%E7%89%A9-%E5%B0%9A%E4%B9%A6%E7%AC%AC%E5%BB%BA%E7%AD%91%E7%BE%A4_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/350429-2.jpg",
+      "caption": "大金湖（泰宁县）",
+      "credit": "stone wu",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%87%91%E6%B9%96_-_panoramio_-_stone_wu.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/ad/%E5%A4%A7%E9%87%91%E6%B9%96_-_panoramio_-_stone_wu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/350429-3.jpg",
+      "caption": "泰宁县",
+      "credit": "江上清风1961",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%B0%E5%AE%81%E5%8E%BF%E5%B0%9A%E4%B9%A6%E7%AC%AC%E7%89%8C%E5%9D%8A_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/73/%E6%B3%B0%E5%AE%81%E5%8E%BF%E5%B0%9A%E4%B9%A6%E7%AC%AC%E7%89%8C%E5%9D%8A_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "泰宁县 — 维基百科",

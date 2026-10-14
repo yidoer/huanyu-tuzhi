@@ -200,7 +200,29 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%E5%B4%87%E4%BB%81%E6%9D%91%E5%BB%BA%E7%AD%91%E7%BE%A4%2C_2023-06-22_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "崇仁村建筑群（嵊州市）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B4%87%E4%BB%81%E6%9D%91%E5%BB%BA%E7%AD%91%E7%BE%A4,_2023-06-22_04.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Former_Residence_of_Ma_Yinchu_in_Hangzhou_2012-11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "马寅初故居（嵊州市）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Ma_Yinchu_in_Hangzhou_2012-11.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Xiaohuangshan_Site%2C_2023-06-22_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "小黄山遗址（嵊州市）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaohuangshan_Site,_2023-06-22_03.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "嵊州市 — 维基百科",

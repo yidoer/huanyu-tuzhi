@@ -99,7 +99,29 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/%E6%B8%A9%E5%B7%9E%E7%91%9E%E5%AE%89%E7%8E%89%E6%B5%B7%E6%A5%BC%2C_2007-02-22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "玉海楼（瑞安市）",
+      "credit": "江上清风1961",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%A9%E5%B7%9E%E7%91%9E%E5%AE%89%E7%8E%89%E6%B5%B7%E6%A5%BC,_2007-02-22_01.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ruian_Qipanshan_Shipengmu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "浙南石棚墓群（瑞安市）",
+      "credit": "司图博行",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruian_Qipanshan_Shipengmu.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Former_Site_of_Liji_Medical_School%2C_2021-05-02_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "利济医学堂旧址（瑞安市）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Site_of_Liji_Medical_School,_2021-05-02_01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "瑞安市 — 维基百科",

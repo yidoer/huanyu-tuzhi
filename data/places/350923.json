@@ -119,7 +119,15 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E6%9D%AD%E5%B7%9E.%E4%B8%9C%E6%B2%B3%E6%B8%B8%E8%88%B9%EF%BC%88%E4%B8%87%E5%AE%89%E6%A1%A5%EF%BC%89_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "万安桥（屏南县）",
+      "credit": "zhiyin586@163.com",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E.%E4%B8%9C%E6%B2%B3%E6%B8%B8%E8%88%B9%EF%BC%88%E4%B8%87%E5%AE%89%E6%A1%A5%EF%BC%89_-_panoramio.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "屏南县 — 维基百科",

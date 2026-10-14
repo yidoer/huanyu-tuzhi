@@ -84,7 +84,29 @@
   "heritage": [],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Model_of_Daotaifu_in_Yangzhou_2011-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "吴氏宅第（广陵区）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Model_of_Daotaifu_in_Yangzhou_2011-04.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Former_Residence_of_Zhu_Ziqing_03_2011-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "朱自清旧居（广陵区）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Zhu_Ziqing_03_2011-04.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%E8%A5%BF%E6%96%B9%E5%AF%BA%E5%A4%A7%E6%AE%BF%E7%9A%84%E6%9C%A8%E7%BB%93%E6%9E%84%E4%B8%8E%E5%BD%A9%E7%BB%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "西方寺大殿（广陵区）",
+      "credit": "Acot一杯茶",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%96%B9%E5%AF%BA%E5%A4%A7%E6%AE%BF%E7%9A%84%E6%9C%A8%E7%BB%93%E6%9E%84%E4%B8%8E%E5%BD%A9%E7%BB%98.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "广陵区 — 维基百科",

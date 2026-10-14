@@ -120,7 +120,15 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E4%BB%8E%E7%86%99%E5%85%AC%E7%A5%A0.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "从熙公祠（潮安区）",
+      "credit": "Haier7917",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E7%86%99%E5%85%AC%E7%A5%A0.JPG"
+    }
+  ],
   "sources": [
     {
       "title": "潮安区 — 维基百科",

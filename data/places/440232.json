@@ -115,7 +115,24 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/440232-1.jpg",
+      "caption": "乳源西京古道（乳源瑶族自治县）",
+      "credit": "PQ77wd",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:JyuJyunSaiGingGuDou.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/af/JyuJyunSaiGingGuDou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/440232-2.jpg",
+      "caption": "乳源大峡谷（乳源瑶族自治县）",
+      "credit": "张元柏",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2006_%E9%9F%B6%E5%85%B3_%E4%B9%B3%E6%BA%90%E5%A4%A7%E5%B3%A1%E8%B0%B7_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2006_%E9%9F%B6%E5%85%B3_%E4%B9%B3%E6%BA%90%E5%A4%A7%E5%B3%A1%E8%B0%B7_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "乳源瑶族自治县 — 维基百科",

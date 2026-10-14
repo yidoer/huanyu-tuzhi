@@ -123,7 +123,29 @@
   ],
   "foods": [],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Wuyanling_foot_of_covered_bridges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "乌岩岭（泰顺县）",
+      "credit": "Azrael Green",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuyanling_foot_of_covered_bridges.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Dengyun_Bridge_in_Taishun_06_2019-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "泰顺廊桥（泰顺县）",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dengyun_Bridge_in_Taishun_06_2019-05.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Shishui_Stepping_Stones%2C_2021-05-03_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "仕水矴步（泰顺县）",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shishui_Stepping_Stones,_2021-05-03_01.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "泰顺县 — 维基百科",

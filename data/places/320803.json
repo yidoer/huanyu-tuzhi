@@ -161,7 +161,22 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E6%B7%AE%E5%AE%89%E5%BA%9C%E8%A1%99%E7%A4%BC%E7%A7%91%E7%A7%91%E6%88%BF2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "淮安区",
+      "credit": "ScareCriterion12",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B7%AE%E5%AE%89%E5%BA%9C%E8%A1%99%E7%A4%BC%E7%A7%91%E7%A7%91%E6%88%BF2019.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%E9%95%87%E6%B7%AE%E6%A5%BC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "镇淮楼（淮安区）",
+      "credit": "No machine-readable author provided. TIY assumed (based on copyright claims).",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%95%87%E6%B7%AE%E6%A5%BC.JPG"
+    }
+  ],
   "sources": [
     {
       "title": "淮安区 — 维基百科",

@@ -60,7 +60,32 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "assets/img/440103-1.jpg",
+      "caption": "上下九步行街（荔湾区）",
+      "credit": "钟启明",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E4%B8%8B%E4%B9%9D%E6%AD%A5%E8%A1%8C%E8%A1%97_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E4%B8%8A%E4%B8%8B%E4%B9%9D%E6%AD%A5%E8%A1%8C%E8%A1%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/440103-2.jpg",
+      "caption": "永庆坊（荔湾区）",
+      "credit": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B0%B8%E5%BA%86%E5%9D%8A.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%E6%B0%B8%E5%BA%86%E5%9D%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "src": "assets/img/440103-3.jpg",
+      "caption": "荔湾区",
+      "credit": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%94%E6%B9%BE_%E6%B0%B8%E5%BA%86%E5%9D%8A_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E8%8D%94%E6%B9%BE_%E6%B0%B8%E5%BA%86%E5%9D%8A_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
   "sources": [
     {
       "title": "荔湾区 — 维基百科",

@@ -139,7 +139,15 @@
     }
   ],
   "districts": [],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/%E9%9D%92%E5%A2%A9%E9%81%97%E5%9D%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "青墩遗址（海安市）",
+      "credit": "Howhowforever",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%A2%A9%E9%81%97%E5%9D%80.jpg"
+    }
+  ],
   "sources": [
     {
       "title": "海安市 — 维基百科",

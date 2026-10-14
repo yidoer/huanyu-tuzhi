@@ -212,7 +212,29 @@
       "name": "玉环市"
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/%E7%91%9E%E9%9A%86%E6%84%9F%E5%BA%94%E5%A1%94.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "瑞隆感应塔（台州市）",
+      "credit": "TeekSnd",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E9%9A%86%E6%84%9F%E5%BA%94%E5%A1%94.JPG"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Ruilong_Ganying_Pagoda_01_2016-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "台州市",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruilong_Ganying_Pagoda_01_2016-12.jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tiantai_Mountain_%28Panorama%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "caption": "天台山（台州市）",
+      "credit": "Tokiwa Daijō",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiantai_Mountain_(Panorama).jpg"
+    }
+  ],
   "sources": [
     {
       "title": "台州市 — 维基百科",
