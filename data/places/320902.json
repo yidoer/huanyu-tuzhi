@@ -1,0 +1,84 @@
+{
+  "adcode": "320902",
+  "name": "亭湖区",
+  "alias": "",
+  "level": "county",
+  "parent": "320900",
+  "center": [
+    120.136078,
+    33.383912
+  ],
+  "status": "草稿",
+  "summary": "亭湖区是盐城市的中心区，地处江苏东北部、黄海之滨，南与大丰区接壤，西与盐都区毗邻，北与建湖县、射阳县交界。行政区域面积953.5平方公里，第七次人口普查常住人口79.8万（2020年）。这里为古盐渎、盐城县母地，1983年在原盐城镇基础上组建盐城市城区，2004年3月更名为亭湖区。",
+  "stats": {
+    "面积": "953.5 平方公里",
+    "人口": "79.8 万（第七次人口普查，2020 年）",
+    "政府驻地": "文港南路",
+    "邮政编码": "224000"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西汉元狩四年（前119年），因当地「煮海（盐）利兴，穿渠通运」置盐渎县；东晋安帝义熙七年（411年）改盐渎为盐城。1983年3月实行市管县体制后盐城县被拆分，在原盐城镇基础上组建盐城市城区，其余部分组建郊区（现盐都区）；2004年3月经行政区划调整更名为盐城市亭湖区。",
+  "timeline": [
+    {
+      "period": "前119年",
+      "event": "西汉元狩四年置盐渎县。",
+      "source": "https://zh.wikipedia.org/wiki/亭湖区"
+    },
+    {
+      "period": "411年",
+      "event": "东晋义熙七年改盐渎为盐城，始得今名。",
+      "source": "https://zh.wikipedia.org/wiki/亭湖区"
+    },
+    {
+      "period": "1983年",
+      "event": "在原盐城镇基础上组建盐城市城区。",
+      "source": "https://zh.wikipedia.org/wiki/亭湖区"
+    },
+    {
+      "period": "2004年",
+      "event": "城区更名为亭湖区。",
+      "source": "https://zh.wikipedia.org/wiki/亭湖区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "新四军重建军部旧址",
+      "level": "全国重点文物保护单位",
+      "where": "盐城市亭湖区",
+      "desc": "1941～1945年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "亭湖区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/亭湖区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "亭湖区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

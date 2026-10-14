@@ -1,0 +1,67 @@
+{
+  "adcode": "441721",
+  "name": "阳西县",
+  "alias": "",
+  "level": "county",
+  "parent": "441700",
+  "center": [
+    111.617556,
+    21.75367
+  ],
+  "status": "草稿",
+  "summary": "阳西县是阳江市代管县，因在漠阳江以西而得名，位于广东省西南部，东接阳江市，北接阳春县，西接茂名电白区。1988年4月设县。有'中国蚝乡'称号，程村蚝为中国地理标志产品。面积1271平方公里，2021年户籍人口55.79万。",
+  "stats": {
+    "面积": "1271平方公里",
+    "人口": "55.79万（2021年户籍）",
+    "名称由来": "因在漠阳江以西而得名"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "春秋战国时为百越之地，秦始皇三十三年（前214年）后为南海郡地，汉元鼎六年（前111年）为合浦郡高凉县地。南北朝宋文帝元嘉九年（432年）独立为宋康郡，隋初废郡为县称杜原县，唐武德五年改为杜陵县。宋太祖开宝五年废杜陵县并入南恩州。1988年撤销阳江县设立阳江市时，分设阳西县。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大垌山净业寺",
+      "level": "",
+      "where": "阳西县",
+      "desc": "古刹",
+      "source": "https://zh.wikipedia.org/wiki/阳西县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "程村蚝",
+      "note": "中国地理标志产品，阳西有'中国蚝乡'称号"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "阳西县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阳西县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "阳西县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

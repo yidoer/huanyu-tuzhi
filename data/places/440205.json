@@ -1,0 +1,91 @@
+{
+  "adcode": "440205",
+  "name": "曲江区",
+  "alias": "",
+  "level": "county",
+  "parent": "440200",
+  "center": [
+    113.605582,
+    24.680195
+  ],
+  "status": "草稿",
+  "summary": "曲江区地处粤北中部、北江上游，是韶关市辖区，东临始兴县，西至乳源瑶族自治县，南接翁源县、英德市，北毗浈江区、武江区、仁化县，区政府驻马坝镇。13万年前马坝人在此繁衍生息，是石峡文化发祥地，境内南华寺被誉为禅宗祖庭。2021年户籍人口31.19万，常住人口29.06万。",
+  "stats": {
+    "面积": "1,651 平方公里",
+    "人口": "户籍人口 31.19 万（2021 年），常住人口 29.06 万",
+    "别称": "马坝人遗址所在地、石峡文化发祥地",
+    "特产": "马坝油粘米、樟市红瓜籽、罗坑冬菇"
+  },
+  "climate": {
+    "气候类型": "中亚热带季风气候区，有明显的温热和干冷季",
+    "气温": "年平均气温 20.1℃",
+    "降水": "年平均降雨量 1,640 毫米",
+    "无霜期": "年平均 309 天"
+  },
+  "admin": "",
+  "history": "汉武帝元鼎六年（前111年）置曲江县，治所在今韶关市区，因“江流回曲”得名。1966年春县治所迁至马坝镇。2004年8月曲江县撤县设区，结束2100多年县治历史，原曲江县一分为四划入周边各区。",
+  "timeline": [
+    {
+      "period": "前111年",
+      "event": "汉武帝元鼎六年置曲江县",
+      "source": "https://zh.wikipedia.org/wiki/曲江区"
+    },
+    {
+      "period": "1966年",
+      "event": "县治所从韶关市区迁到马坝镇",
+      "source": "https://zh.wikipedia.org/wiki/曲江区"
+    },
+    {
+      "period": "2004年",
+      "event": "撤县设区，原曲江县一分为四",
+      "source": "https://zh.wikipedia.org/wiki/曲江区"
+    }
+  ],
+  "layout": "",
+  "customs": "曲江有采茶剧传统。",
+  "sights": [
+    {
+      "name": "南华寺",
+      "level": "",
+      "where": "马坝镇东南4公里",
+      "desc": "被誉为禅宗祖庭的中国著名寺院",
+      "source": "https://zh.wikipedia.org/wiki/曲江区"
+    },
+    {
+      "name": "马坝人遗址",
+      "level": "",
+      "where": "马坝镇西南3公里",
+      "desc": "13万年前早期智人头骨化石出土地",
+      "source": "https://zh.wikipedia.org/wiki/曲江区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "曲江区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/曲江区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "曲江区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

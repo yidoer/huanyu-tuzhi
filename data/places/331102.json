@@ -1,0 +1,98 @@
+{
+  "adcode": "331102",
+  "name": "莲都区",
+  "alias": "",
+  "level": "county",
+  "parent": "331100",
+  "center": [
+    119.922293,
+    28.451103
+  ],
+  "status": "草稿",
+  "summary": "莲都区是浙江省丽水市下辖的市辖区，地处浙西南腹地、瓯江中游，是丽水市人民政府驻地。其少数民族人口绝对数居全省第2位、全市第1位。东汉时属松阳县，隋开皇九年（589年）析置括苍县，唐大历十四年（779年）改为丽水县；2000年7月19日设地级丽水市时撤销县级丽水市设立莲都区。",
+  "stats": {
+    "面积": "1,493.44 平方公里（一说 1,502 平方公里）",
+    "人口": "常住人口 56.21 万（2020 年普查）",
+    "GDP": "332.98 亿元（2017 年）",
+    "人均GDP": "6.97 万元（2017 年）",
+    "电话区号": "578"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "莲都历史可分两支：东汉时属松阳县，隋开皇九年（589年）析置括苍县，唐大历十四年（779年）改括苍县为丽水县。1986年撤销丽水县设立县级丽水市；2000年7月19日地级丽水市设立，原县级丽水市改为莲都区。",
+  "timeline": [
+    {
+      "period": "589年",
+      "event": "隋开皇九年析松阳县置括苍县。",
+      "source": "https://zh.wikipedia.org/wiki/莲都区"
+    },
+    {
+      "period": "779年",
+      "event": "唐大历十四年改括苍县为丽水县。",
+      "source": "https://zh.wikipedia.org/wiki/莲都区"
+    },
+    {
+      "period": "1986年",
+      "event": "撤销丽水县，设立县级丽水市。",
+      "source": "https://zh.wikipedia.org/wiki/莲都区"
+    },
+    {
+      "period": "2000年",
+      "event": "7月19日撤市设区，设立莲都区。",
+      "source": "https://zh.wikipedia.org/wiki/莲都区"
+    }
+  ],
+  "layout": "莲都区下辖6街道4镇4乡1民族乡，区人民政府驻解放街51号。金温铁路设丽水站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "灵鹫寺石塔",
+      "level": "全国重点文物保护单位",
+      "where": "丽水市莲都区",
+      "desc": "南宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "丽水鼓词",
+      "level": "国家级（第四批，2014）",
+      "note": "曲艺类，项目编号 Ⅴ-119，申报地区或单位：浙江省丽水市莲都区，保护单位：丽水市莲都区文化馆（莲都区非物质文化遗产保护中心）。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "莲都区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莲都区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "莲都区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/331100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

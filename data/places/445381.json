@@ -1,0 +1,202 @@
+{
+  "adcode": "445381",
+  "name": "罗定市",
+  "alias": "龙乡、泷州、泷水",
+  "level": "county",
+  "parent": "445300",
+  "center": [
+    111.578201,
+    22.765415
+  ],
+  "status": "草稿",
+  "summary": "罗定市由云浮市代管，位于广东省西部、西江以南，毗邻粤港澳大湾区，古称龙乡、泷州、泷水，市政府驻罗城街道。明万历五年（1577年）泷水县升格为罗定直隶州，成为岭南历史上第一个直隶州；罗定盆地是广东最大盆地。罗定是广东省首批历史文化名城、海陆丝绸之路最早的对接通道之一。2024年常住人口94.26万。",
+  "stats": {
+    "面积": "2,327.5 平方公里",
+    "人口": "户籍人口 128.46 万、常住人口 94.26 万（2024 年）",
+    "GDP": "364.72 亿元（2025 年），一般公共预算收入 17.19 亿元",
+    "别称": "龙乡、泷州、泷水；广东省首批历史文化名城",
+    "方言": "白话（粤语，约61%）、㑷古话（约26%）、客家话（约13%）、闽南话等4种（2003年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "春秋时罗定为百越地，秦始皇三十三年（前214年）地属南海郡。汉元鼎六年（前111年）地属苍梧郡端溪县。南朝梁天监六年（507年）置泷州。隋开皇十八年（598年）改平原县为泷水县。明万历五年（1577年）升泷水县为罗定直隶州，因平定罗旁瑶乱以罗定为州名，领东安、西宁二县。1913年罗定州改为罗定县。1993年4月8日撤县设立县级罗定市，1994年4月5日起由地级云浮市代管。",
+  "timeline": [
+    {
+      "period": "梁 507年",
+      "event": "天监六年置泷州",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "period": "隋 598年",
+      "event": "改平原县为泷水县，罗定始有泷水县名",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "period": "明 1577年",
+      "event": "升泷水县为罗定直隶州，岭南历史上第一个直隶州",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "period": "1913年",
+      "event": "罗定州改为罗定县",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "period": "1993年",
+      "event": "撤县设立县级罗定市",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "period": "1994年",
+      "event": "广东省人民政府批复委托云浮市代管罗定市",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    }
+  ],
+  "layout": "拥有广阔的平原地貌和独特的盆地性气候，罗定盆地是广东最大盆地。境内考古遗存丰富，苹塘镇下山洞发现距今数万年前旧石器时代智人桡骨化石；岭南出土随葬器物超过100件的青铜大墓仅3座，其中两座在罗定（太平镇南门垌墓、罗平镇背夫山战国墓）。",
+  "customs": "罗定是广府文化的重要区域，在长期交融中形成了开放、兼容的多元文化特色，自古传承兴学、尚武和爱国的优良传统。祖籍罗定的华侨华裔和港澳台居民近20万。",
+  "sights": [
+    {
+      "name": "龙龛岩摩崖石刻",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "罗定市",
+      "desc": "唐、清、民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "长岗坡渡槽",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "罗定市",
+      "desc": "1981年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "罗定文塔",
+      "level": "广东省文物保护单位",
+      "where": "",
+      "desc": "罗定标志性古塔",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "name": "罗定学宫",
+      "level": "广东省文物保护单位",
+      "where": "",
+      "desc": "罗定孔庙古建筑群",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "name": "蔡廷锴故居",
+      "level": "广东省文物保护单位",
+      "where": "",
+      "desc": "抗日名将蔡廷锴故居",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "name": "菁莪书院",
+      "level": "广东省文物保护单位",
+      "where": "",
+      "desc": "罗定古书院",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "name": "三罗民众抗日指挥部旧址",
+      "level": "广东省文物保护单位",
+      "where": "",
+      "desc": "抗战旧址",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "name": "梁家庄园",
+      "level": "广东省文物保护单位",
+      "where": "",
+      "desc": "罗定古庄园建筑",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    }
+  ],
+  "people": [
+    {
+      "name": "张柬之",
+      "era": "唐代",
+      "note": "宰相，因贬谪居于泷州（今罗定）",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "name": "宋之问",
+      "era": "唐代",
+      "note": "诗人，作《入泷州江》记录身赴泷州情景",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "name": "朱敦儒",
+      "era": "南宋",
+      "note": "词人，作《相见欢·泷州几番清秋》",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    },
+    {
+      "name": "陈璘",
+      "era": "明代",
+      "note": "罗定开州后对地方发展作出重要贡献的文武官员之一",
+      "source": "https://zh.wikipedia.org/wiki/罗定市"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "罗定稻米",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "罗定皱纱鱼腐",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "泗纶竹制蒸笼",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "罗定桂皮",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "罗定梅菜",
+      "note": "罗定特产"
+    },
+    {
+      "name": "罗定豆豉",
+      "note": "罗定特产"
+    },
+    {
+      "name": "罗定天子茶",
+      "note": "罗定特产茶"
+    },
+    {
+      "name": "七根松杨桃",
+      "note": "罗定特产水果"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "罗定市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/罗定市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "罗定市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/445300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

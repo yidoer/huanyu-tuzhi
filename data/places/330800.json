@@ -1,0 +1,139 @@
+{
+  "adcode": "330800",
+  "name": "衢州市",
+  "alias": "",
+  "level": "city",
+  "parent": "330000",
+  "center": [
+    118.87263,
+    28.941708
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "孔氏南宗家庙",
+      "level": "全国重点文物保护单位",
+      "where": "衢州市",
+      "desc": "南宋—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "衢州城墙",
+      "level": "全国重点文物保护单位",
+      "where": "衢州市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吴氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "衢州市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "周宣灵王庙",
+      "level": "全国重点文物保护单位",
+      "where": "衢州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北二蓝氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "衢州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "烂柯山的传说",
+      "level": "国家级（第三批，2011）",
+      "note": "民间文学类，项目编号 Ⅰ-106，申报地区或单位：浙江省衢州市，保护单位：衢州市文化馆（衢州市非物质文化遗产保护中心）。"
+    },
+    {
+      "name": "高腔（西安高腔）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-7，申报地区或单位：浙江省衢州市，保护单位：衢州市西安高腔传习所。"
+    },
+    {
+      "name": "针灸（杨继洲针灸）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-5，申报地区或单位：浙江省衢州市，保护单位：衢州市中医医院。"
+    },
+    {
+      "name": "祭孔大典（南孔祭典）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "民俗类，项目编号 Ⅹ-35，申报地区或单位：浙江省衢州市，保护单位：衢州南孔圣地文化旅游区管理中心。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "330802",
+      "name": "柯城区"
+    },
+    {
+      "adcode": "330803",
+      "name": "衢江区"
+    },
+    {
+      "adcode": "330822",
+      "name": "常山县"
+    },
+    {
+      "adcode": "330824",
+      "name": "开化县"
+    },
+    {
+      "adcode": "330825",
+      "name": "龙游县"
+    },
+    {
+      "adcode": "330881",
+      "name": "江山市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "衢州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/衢州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "衢州市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

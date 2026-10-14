@@ -1,0 +1,126 @@
+{
+  "adcode": "331126",
+  "name": "庆元县",
+  "alias": "",
+  "level": "county",
+  "parent": "331100",
+  "center": [
+    119.067233,
+    27.618231
+  ],
+  "status": "草稿",
+  "summary": "庆元县是浙江省丽水市下辖的县，位于浙江省西南部，东、西、南三面分别与福建省寿宁、松溪、政和三县交界，邻接福建省。县名以南宋庆元三年（1197年）建县时的年号得名，由处州龙泉县松源乡析置。地势自东北向西南倾斜，北部和东部为洞宫山脉，主峰百山祖海拔1,875米，是浙江省第二高峰。",
+  "stats": {
+    "面积": "1,897.41 平方公里（一说 1,898 平方公里）",
+    "人口": "常住人口 14.26 万（2020 年普查）",
+    "建制": "1197 年（南宋庆元三年）",
+    "邮政编码": "323800",
+    "电话区号": "578",
+    "车牌": "浙K"
+  },
+  "climate": {
+    "气候类型": "亚热带季风气候",
+    "特征": "温暖湿润",
+    "年降水量": "1,760 毫米"
+  },
+  "admin": "",
+  "history": "庆元县始置于南宋庆元三年（1197年），南宋政府以处州龙泉县的松源乡置县，以年号为县名，属处州。元朝后历属处州路、安南府、处州府；民国初废府后直属浙江省，后属瓯海道，1932年起历属第三特区、第九区、第六区。1949年后属丽水专区，1958年并入龙泉县，1973年复置县，属丽水地区。",
+  "timeline": [
+    {
+      "period": "1197年",
+      "event": "南宋庆元三年分龙泉县松源乡置庆元县，以年号得名。",
+      "source": "https://zh.wikipedia.org/wiki/庆元县"
+    },
+    {
+      "period": "1958年",
+      "event": "庆元县并入龙泉县。",
+      "source": "https://zh.wikipedia.org/wiki/庆元县"
+    },
+    {
+      "period": "1973年",
+      "event": "复置庆元县。",
+      "source": "https://zh.wikipedia.org/wiki/庆元县"
+    }
+  ],
+  "layout": "庆元县下辖3街道6镇10乡，县人民政府驻松源街道石龙街32号。廊桥是庆元重要文化景观，如龙桥为著名廊桥；另有双苗尖风景区、百山祖、百瀑沟、西洋殿、荐元塔、巾子峰等景点。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "西洋殿",
+      "level": "全国重点文物保护单位",
+      "where": "庆元县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吴文简祠",
+      "level": "全国重点文物保护单位",
+      "where": "庆元县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "百山祖",
+      "level": "",
+      "where": "庆元县北部",
+      "desc": "洞宫山脉主峰，海拔1,875米，浙江省第二高峰。",
+      "source": "https://zh.wikipedia.org/wiki/庆元县"
+    },
+    {
+      "name": "双苗尖风景区",
+      "level": "",
+      "where": "庆元县",
+      "desc": "庆元风景名胜。",
+      "source": "https://zh.wikipedia.org/wiki/庆元县"
+    },
+    {
+      "name": "巾子峰",
+      "level": "",
+      "where": "庆元县",
+      "desc": "庆元名胜。",
+      "source": "https://zh.wikipedia.org/wiki/庆元县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "木拱桥传统营造技艺",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-175，申报地区或单位：浙江省庆元县，保护单位：庆元县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "庆元县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/庆元县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "庆元县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/331100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

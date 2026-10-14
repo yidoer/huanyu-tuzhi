@@ -1,0 +1,100 @@
+{
+  "adcode": "445203",
+  "name": "揭东区",
+  "alias": "",
+  "level": "county",
+  "parent": "445200",
+  "center": [
+    116.412947,
+    23.569887
+  ],
+  "status": "草稿",
+  "summary": "揭东区是揭阳市市辖区，地处汕头、潮州、揭阳及梅州四市的中心地带，北回归线穿过本区。1991年析揭阳县部分乡镇置揭东县，因在揭阳之东而得名，2012年撤县设区。特产吴厝淮山为中国地理标志产品。",
+  "stats": {
+    "面积": "850 平方公里（区划表 709.74 平方公里）",
+    "人口": "93.17 万（2020 年第七次全国人口普查）",
+    "设立": "1991 年（2012 年撤县设区）",
+    "GDP": "322.83 亿元（2012 年）",
+    "方言": "潮州话为主，北部少部分客家语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1991年，析揭阳县部分乡镇置揭东县，因在揭阳之东而得名。2012年12月，撤销揭东县设立揭阳市揭东区，地都、砲台、登岗三镇划入榕城区，榕城区磐东街道划入揭东区。",
+  "timeline": [
+    {
+      "period": "1991年",
+      "event": "析揭阳县部分乡镇置揭东县",
+      "source": "https://zh.wikipedia.org/wiki/揭东区"
+    },
+    {
+      "period": "2012年",
+      "event": "撤销揭东县，设立揭东区",
+      "source": "https://zh.wikipedia.org/wiki/揭东区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "黄岐山森林公园",
+      "level": "",
+      "where": "揭东区",
+      "desc": "揭阳市内最大的自然生态公园",
+      "source": "https://zh.wikipedia.org/wiki/揭东区"
+    },
+    {
+      "name": "龙潭古镇",
+      "level": "",
+      "where": "揭东区",
+      "desc": "保存完好的古老村落",
+      "source": "https://zh.wikipedia.org/wiki/揭东区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "祭祖习俗（灯杆彩凤习俗）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "民俗类，项目编号 Ⅹ-90，申报地区或单位：广东省揭东县，保护单位：揭阳市揭东区文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "吴厝淮山",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "揭东区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/揭东区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "揭东区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/445200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

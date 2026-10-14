@@ -1,0 +1,118 @@
+{
+  "adcode": "441821",
+  "name": "佛冈县",
+  "alias": "",
+  "level": "county",
+  "parent": "441800",
+  "center": [
+    113.534094,
+    23.866739
+  ],
+  "status": "草稿",
+  "summary": "佛冈县位于广东中部、珠江三角洲边缘，与广州从化区、韶关新丰县、英德市和清城区毗邻，总面积1,302平方公里，县政府驻石角镇。清嘉庆十六年（1811年）析清远、英德两县地设佛冈厅，民国初改县。通行粤语和客家话，有豆腐节、舞被狮等奇特民俗。2020年常住人口31.55万。",
+  "stats": {
+    "面积": "1,302 平方公里",
+    "人口": "常住人口 315,502 人（2020 年第七次人口普查）",
+    "方言": "粤语（约七成居民日常使用）、客家话"
+  },
+  "climate": {
+    "气候类型": "南亚热带季风气候",
+    "气温": "春季平均 16℃、夏季 26℃、秋季 24℃、冬季 22℃",
+    "降水": "平均年降雨量 2,200 毫米，平均相对湿度 75%",
+    "无霜期": "322 天"
+  },
+  "admin": "",
+  "history": "两汉时佛冈分属南海郡中宿县、桂阳郡浈阳县，隋唐属清远、英德，明代属广州府。清嘉庆十六年（1811年11月5日）析清远县和英德县部分地区设佛冈厅，民国初期改县，建国后先后归韶关、佛山、广州、清远管辖。",
+  "timeline": [
+    {
+      "period": "清 1811年",
+      "event": "嘉庆十六年析清远、英德两县地设佛冈厅",
+      "source": "https://zh.wikipedia.org/wiki/佛冈县"
+    },
+    {
+      "period": "民国初",
+      "event": "佛冈厅改县",
+      "source": "https://zh.wikipedia.org/wiki/佛冈县"
+    }
+  ],
+  "layout": "",
+  "customs": "每年农历正月十三，高岗镇社岗下村过豆腐节；农历正月十五、十六，汤塘镇围镇村妇女有舞被狮的奇特风俗，世代相传。",
+  "sights": [
+    {
+      "name": "观音山",
+      "level": "省级自然保护区",
+      "where": "",
+      "desc": "入口为龙潭山庄，有龙女瀑布",
+      "source": "https://zh.wikipedia.org/wiki/佛冈县"
+    },
+    {
+      "name": "王山寺旅游度假区",
+      "level": "",
+      "where": "",
+      "desc": "佛冈旅游度假区",
+      "source": "https://zh.wikipedia.org/wiki/佛冈县"
+    },
+    {
+      "name": "羊角山",
+      "level": "省级森林公园",
+      "where": "",
+      "desc": "建有森波拉奇妙世界主题景区",
+      "source": "https://zh.wikipedia.org/wiki/佛冈县"
+    },
+    {
+      "name": "汤塘黄花湖温泉度假区",
+      "level": "",
+      "where": "汤塘镇",
+      "desc": "含白云温泉山庄、颐和温泉度假山庄等",
+      "source": "https://zh.wikipedia.org/wiki/佛冈县"
+    },
+    {
+      "name": "聚龙湾天然温泉度假村",
+      "level": "",
+      "where": "",
+      "desc": "佛冈温泉度假地",
+      "source": "https://zh.wikipedia.org/wiki/佛冈县"
+    },
+    {
+      "name": "上岳村古民居",
+      "level": "",
+      "where": "龙山镇",
+      "desc": "入选广东人文历史美最美乡村旅游示范区",
+      "source": "https://zh.wikipedia.org/wiki/佛冈县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "竹山粉葛",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "佛冈县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/佛冈县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "佛冈县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

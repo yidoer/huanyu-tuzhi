@@ -1,0 +1,47 @@
+{
+  "adcode": "445302",
+  "name": "云城区",
+  "alias": "",
+  "level": "county",
+  "parent": "445300",
+  "center": [
+    112.04471,
+    22.930827
+  ],
+  "status": "草稿",
+  "summary": "云城区是云浮市人民政府所在地，地处广东省中西部、云浮市东北部，地势西南高、东北低，东邻肇庆市高要区，南与新兴县交界，西与云安区接壤，区政府驻解放中路。2018年全区完成地区生产总值117.97亿元。2020年常住人口40.85万。",
+  "stats": {
+    "面积": "789.10 平方公里（一说762）",
+    "人口": "常住人口 408,537 人（2020 年第七次人口普查）；2018 年末户籍人口 34.32 万",
+    "GDP": "117.97 亿元（2018 年）"
+  },
+  "climate": {},
+  "admin": "下辖4个街道办事处、4个镇",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "云城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "云城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/445300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

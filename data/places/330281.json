@@ -1,0 +1,183 @@
+{
+  "adcode": "330281",
+  "name": "余姚市",
+  "alias": "",
+  "level": "county",
+  "parent": "330200",
+  "center": [
+    121.156294,
+    30.045404
+  ],
+  "status": "草稿",
+  "summary": "余姚市，浙江省辖县级市，宁波市代管，地处宁绍平原南翼、杭州湾南岸。秦时置县，东汉建安五年（200年）始筑县城，为浙东古县城之一，有「文献名邦」之称；是姚江学派发祥地，王守仁、黄宗羲的故乡，境内河姆渡遗址为国家级文物保护单位。",
+  "stats": {
+    "面积": "1,500.80 平方公里",
+    "常住人口": "126.5 万（2023 年末，城镇化率 82.5%）",
+    "地区生产总值": "887.1 亿元（2016 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "境内已知最早的人类活动为距今约8300年的井头山遗址，距今7000年的河姆渡文化因余姚河姆渡遗址得名，以大量栽培稻谷和干栏式建筑闻名。秦置余姚县，唐武德四年（621年）一度升为姚州，宋为「望县」，元元贞元年（1295年）改州，明洪武二年（1369年）废州复县。1985年7月撤县设市。",
+  "timeline": [
+    {
+      "period": "约前6300年",
+      "event": "井头山遗址先民在余姚湾一带定居，为宁波地区最早的人类活动",
+      "source": "https://zh.wikipedia.org/wiki/余姚市"
+    },
+    {
+      "period": "约前5000年",
+      "event": "河姆渡文化繁盛，以栽培稻谷与干栏式建筑闻名",
+      "source": "https://zh.wikipedia.org/wiki/余姚市"
+    },
+    {
+      "period": "秦代",
+      "event": "置余姚县，属会稽郡",
+      "source": "https://zh.wikipedia.org/wiki/余姚市"
+    },
+    {
+      "period": "200年",
+      "event": "东汉建安五年始筑县城",
+      "source": "https://zh.wikipedia.org/wiki/余姚市"
+    },
+    {
+      "period": "1985年",
+      "event": "撤县设市，隶属宁波市",
+      "source": "https://zh.wikipedia.org/wiki/余姚市"
+    }
+  ],
+  "layout": "南部为四明山山区（四明山国家森林公园、四窗岩、白水冲等），北部为宁绍平原，姚江横贯。龙泉山公园在城中，王阳明讲学处中天阁、通济桥与舜江楼为古城标志；梁弄镇四明湖畔有中共浙东区委旧址与五桂楼。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "河姆渡遗址",
+      "level": "全国重点文物保护单位",
+      "where": "宁波市余姚市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "王守仁故居和墓",
+      "level": "全国重点文物保护单位",
+      "where": "宁波市余姚市、绍兴市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "浙东抗日根据地旧址",
+      "level": "全国重点文物保护单位",
+      "where": "余姚市、慈溪市",
+      "desc": "1942～1945年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "田螺山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "余姚市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鲻山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "余姚市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "余姚通济桥",
+      "level": "全国重点文物保护单位",
+      "where": "余姚市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [
+    {
+      "name": "王守仁",
+      "era": "明代",
+      "note": "余姚人，创「知行合一」「致良知」，姚江学派宗师",
+      "source": "https://zh.wikipedia.org/wiki/余姚市"
+    },
+    {
+      "name": "黄宗羲",
+      "era": "明清之际",
+      "note": "余姚人，著《明夷待访录》，浙东学派开创者",
+      "source": "https://zh.wikipedia.org/wiki/余姚市"
+    },
+    {
+      "name": "朱之瑜",
+      "era": "明清之际",
+      "note": "学者，号舜水，东渡日本传播儒学",
+      "source": "https://zh.wikipedia.org/wiki/余姚市"
+    },
+    {
+      "name": "蒋梦麟",
+      "era": "民国",
+      "note": "教育家，曾任北京大学校长",
+      "source": "https://zh.wikipedia.org/wiki/余姚市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "姚剧",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-108，申报地区或单位：浙江省余姚市，保护单位：余姚市姚剧保护传承中心。"
+    },
+    {
+      "name": "传统棉纺织技艺（余姚土布制作技艺）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统技艺类，项目编号 Ⅷ-100，申报地区或单位：浙江省余姚市，保护单位：余姚市小曹娥镇朗海村股份经济合作社。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "余姚杨梅",
+      "note": "中国地理标志产品，市果"
+    },
+    {
+      "name": "余姚榨菜",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "余姚咸蛋",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "余姚皮蛋",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "余姚市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/余姚市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "余姚市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,145 @@
+{
+  "adcode": "440305",
+  "name": "南山区",
+  "alias": "",
+  "level": "county",
+  "parent": "440300",
+  "center": [
+    113.92943,
+    22.531221
+  ],
+  "status": "草稿",
+  "summary": "南山区是深圳市中西部市辖区，1990年1月经国务院批准成立，因境内大南山、小南山和建村700多年的南山村得名。土地面积187.53平方公里，2024年末常住人口184.44万，是深圳的高新技术产业基地、高等教育基地和旅游基地。2024年地区生产总值突破9,500亿元，区级经济规模居广东省第一、全国第三。",
+  "stats": {
+    "面积": "187.53平方公里",
+    "人口": "184.44万（2024年末）",
+    "GDP": "9,500.97亿元（2024年），广东省区县第一",
+    "人均GDP": "51.87万元（2024年）",
+    "别称": "深圳高新技术产业基地、高等教育基地",
+    "邻接": "东临深圳湾接福田区，西濒珠江口与珠海市隔海相望，北靠阳台山，南隔后海湾与香港元朗区一水相隔"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "月亮湾新石器时期遗址证明6000多年前已有先民在此繁衍生息；屋背岭商代遗址是岭南地区发现最大的商时期墓葬群，列入2001年度全国十大考古新发现。东晋咸和六年（331年）东官郡治与宝安县治同在今南头古城一带，长期作为历代郡县治所，被誉为“深港历史之根”。1979年招商局开发蛇口工业区，1983年设南头区，1990年国务院批准设立南山区。2010年国务院批复前海深港现代服务业合作区规划。",
+  "timeline": [
+    {
+      "period": "东晋",
+      "event": "咸和六年（331年）东官郡治与宝安县治设于今南头古城一带",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "period": "1979年",
+      "event": "招商局自筹资金开发蛇口工业区，为中国首个对外开放工业区",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "period": "1983年",
+      "event": "南头区设立建制，次年析置蛇口区",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "period": "1990年",
+      "event": "国务院批准设立南山区，管辖原南头区与蛇口区",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "period": "2010年",
+      "event": "前海深港现代服务业合作区启动开发",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    }
+  ],
+  "layout": "地势北高南低，北部西丽一带以阳台山、塘朗山为中心形成高低丘陵，南部南头、华侨城及南头半岛多为低平台地、阶地、平原和海滩；拥有长约55公里的海岸线，近年经前海、后海填海造地持续扩展陆域。阳台山海拔587米为全区制高点。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "世界之窗",
+      "level": "",
+      "where": "华侨城",
+      "desc": "1994年开业的大型主题公园，汇集世界著名景观130多处",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "name": "深圳欢乐谷",
+      "level": "",
+      "where": "华侨城",
+      "desc": "占地35万平方米的中国现代主题乐园，分九大主题区",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "name": "锦绣中华",
+      "level": "",
+      "where": "华侨城",
+      "desc": "微缩景观主题公园",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "name": "深圳湾体育中心",
+      "level": "",
+      "where": "后海",
+      "desc": "第26届世界大学生运动会举办地",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "name": "海上世界",
+      "level": "",
+      "where": "蛇口",
+      "desc": "由明华轮改造而来的都市旅游景点",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "name": "南头古城",
+      "level": "",
+      "where": "南头街道",
+      "desc": "深港历史之根，历代郡县治所",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "name": "青青世界",
+      "level": "",
+      "where": "月亮湾",
+      "desc": "休闲观光景点",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    },
+    {
+      "name": "深圳野生动物园",
+      "level": "",
+      "where": "西丽",
+      "desc": "游览景点",
+      "source": "https://zh.wikipedia.org/wiki/南山区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "南山荔枝",
+      "note": "中国地理标志产品，西丽街道每年夏季仍有大量产出"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "南山区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南山区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "南山区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

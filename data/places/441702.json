@@ -1,0 +1,69 @@
+{
+  "adcode": "441702",
+  "name": "江城区",
+  "alias": "",
+  "level": "county",
+  "parent": "441700",
+  "center": [
+    111.968909,
+    21.859182
+  ],
+  "status": "草稿",
+  "summary": "江城区是阳江市辖区、市委市政府驻地，位于阳江市南部，是阳江市政治、经济、文化、交通和信息中心。西接阳西县，东接阳东区，北接阳春市，南面临海，依山沿江临海。面积666平方公里，2020年常住人口67.39万。",
+  "stats": {
+    "面积": "666平方公里",
+    "人口": "67.39万（2020年第七次人口普查常住）",
+    "GDP": "309亿元"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "石觉寺",
+      "level": "",
+      "where": "江城区",
+      "desc": "古寺",
+      "source": "https://zh.wikipedia.org/wiki/江城区"
+    },
+    {
+      "name": "岗背塔",
+      "level": "",
+      "where": "江城区",
+      "desc": "古塔",
+      "source": "https://zh.wikipedia.org/wiki/江城区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "江城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

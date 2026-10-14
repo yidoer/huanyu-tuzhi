@@ -1,0 +1,155 @@
+{
+  "adcode": "445321",
+  "name": "新兴县",
+  "alias": "",
+  "level": "county",
+  "parent": "445300",
+  "center": [
+    112.23083,
+    22.703204
+  ],
+  "status": "草稿",
+  "summary": "新兴县位于广东省中部偏西，由云浮市代管，东与佛山高明区、鹤山市交界，东南接开平市，南邻恩平市，县政府驻新城镇。县内有龙山，山上建有国恩寺，是禅宗六祖惠能法师的成长地，近年以六祖故里为口号发展佛教文化旅游。温泉资源丰富，龙山温泉、金水台温泉较具规模。2020年常住人口43.08万。",
+  "stats": {
+    "面积": "1,523 平方公里",
+    "人口": "常住人口 430,831 人（2020 年第七次人口普查）",
+    "GDP": "266.11 亿元（2017 年）",
+    "别称": "六祖故里（禅宗六祖惠能成长地）",
+    "方言": "新兴话（粤语）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "秦始皇三十三年（前214年）新兴属南海郡。西汉元鼎六年（前111年）设临允县，因县治临近允水得名。东晋永和七年（351年）因郡县同名，新宁县改名为新兴县。南梁普通四年（523年）置新州。唐武德四年（621年）复置新州，治所在筠城（今新城镇）。明洪武二年（1369年）废新州，属肇庆府。1958年新兴、云浮两县合并为新云县，1961年分治复设新兴县。1994年4月起隶属云浮市。",
+  "timeline": [
+    {
+      "period": "前111年",
+      "event": "西汉元鼎六年设临允县",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    },
+    {
+      "period": "东晋 351年",
+      "event": "新宁县因郡县同名改名新兴县",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    },
+    {
+      "period": "梁 523年",
+      "event": "普通四年置新州",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    },
+    {
+      "period": "明 1369年",
+      "event": "废新州，新兴县属肇庆府",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    },
+    {
+      "period": "1994年",
+      "event": "隶属地级云浮市",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    }
+  ],
+  "layout": "天露山脉、大云雾山脉为县内两大山脉。天露山脉横贯新兴与开平、恩平、阳春边界，主峰铁炉山（今天露山）海拔1,251米，为县内最高峰。境内河流密布，分别注入西江、潭江和漠阳江水系，新兴江及其支流注入西江。",
+  "customs": "佛教与新兴县渊源颇深，较著名的佛教寺庙名胜有国恩寺、三宝寺、藏佛坑等；县城有新城基督教堂、坡边天主堂。",
+  "sights": [
+    {
+      "name": "国恩寺",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "新兴县",
+      "desc": "明—民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙山温泉",
+      "level": "",
+      "where": "龙山",
+      "desc": "新兴县较具规模的温泉",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    },
+    {
+      "name": "金水台温泉",
+      "level": "",
+      "where": "",
+      "desc": "新兴县较具规模的温泉",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    },
+    {
+      "name": "藏佛坑",
+      "level": "",
+      "where": "",
+      "desc": "新兴佛教名胜",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    },
+    {
+      "name": "天露山",
+      "level": "",
+      "where": "县南部",
+      "desc": "海拔1,251米，县内最高峰",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    }
+  ],
+  "people": [
+    {
+      "name": "惠能",
+      "era": "唐代",
+      "note": "禅宗六祖，新兴是其成长地，龙山国恩寺为其名胜",
+      "source": "https://zh.wikipedia.org/wiki/新兴县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "禅宗祖师传说（六祖传说）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "民间文学类，项目编号 Ⅰ-96，申报地区或单位：广东省云浮市新兴县，保护单位：新兴县文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "象窝茶",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "新兴排米粉",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "新兴话梅",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "新兴香荔",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "新兴县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新兴县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新兴县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/445300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

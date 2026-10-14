@@ -1,0 +1,142 @@
+{
+  "adcode": "445102",
+  "name": "湘桥区",
+  "alias": "",
+  "level": "county",
+  "parent": "445100",
+  "center": [
+    116.63365,
+    23.664675
+  ],
+  "status": "草稿",
+  "summary": "湘桥区是潮州市市辖区，地处韩江中下游，居闽粤交通要冲，因区域内中国四大古桥之一的“湘子桥”（广济桥）而得名。历史上曾为历代郡、州、路、府治所，素有“岭东首邑”“岭海名邦”“海滨邹鲁”之雅称，是国家历史文化名城中心区。",
+  "stats": {
+    "面积": "155.14 平方公里",
+    "人口": "575,795 人（2020 年第七次全国人口普查）",
+    "设立": "1992 年（1991 年潮州升格地级市后新设）",
+    "别称": "旧称府城"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "湘桥地域春秋时为百越之地，秦属南海郡，东晋咸和六年（331年）析揭阳地置海阳县后属之。隋开皇十一年（591年）立潮州，潮州得名自此始。1953年城关镇、意溪镇从潮安县划出设立省辖潮州市；1958年撤市并入潮安县，1979年恢复潮州市建制。1991年12月潮州升格地级市，原潮州市区划为新设的湘桥区，1992年4月正式挂牌办公。2013年磷溪、官塘、铁铺三镇划入，2021年街道撤并为5个街道。",
+  "timeline": [
+    {
+      "period": "331年",
+      "event": "东晋咸和六年析揭阳地置海阳县，湘桥地域属之",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "period": "591年",
+      "event": "隋开皇十一年立潮州，潮州得名自此始",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "period": "1953年",
+      "event": "城关镇等地从潮安县划出设立省辖潮州市",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "period": "1992年",
+      "event": "设立湘桥区，正式挂牌办公",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "period": "2013年",
+      "event": "磷溪、官塘、铁铺三镇划归湘桥区",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "period": "2021年",
+      "event": "街道撤并，辖5个街道、4个镇",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "广济桥",
+      "level": "",
+      "where": "湘桥区韩江中段",
+      "desc": "中国四大古桥之一，横卧韩江连接古城与东岸",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "name": "广济门城楼",
+      "level": "",
+      "where": "湘桥区",
+      "desc": "潮州古城标志性城楼",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "name": "韩文公祠",
+      "level": "",
+      "where": "湘桥区",
+      "desc": "纪念韩愈的祠庙",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "name": "凤凰塔",
+      "level": "",
+      "where": "湘桥区",
+      "desc": "潮州八景之“龙湫宝塔”",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "name": "饶宗颐学术馆",
+      "level": "",
+      "where": "湘桥区",
+      "desc": "纪念国学大师饶宗颐的场馆",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    },
+    {
+      "name": "滨江长廊",
+      "level": "",
+      "where": "湘桥区韩江两岸",
+      "desc": "潮州新八景之“滨江红棉”",
+      "source": "https://zh.wikipedia.org/wiki/湘桥区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "灯彩（潮州花灯）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-50，申报地区或单位：广东省潮州市湘桥区，保护单位：潮州市湘桥区文化馆（潮州市湘桥区图书馆）。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "湘桥区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湘桥区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "湘桥区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/445100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

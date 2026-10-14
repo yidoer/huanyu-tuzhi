@@ -1,0 +1,43 @@
+{
+  "adcode": "441502",
+  "name": "城区",
+  "alias": "",
+  "level": "county",
+  "parent": "441500",
+  "center": [
+    115.363667,
+    22.776227
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

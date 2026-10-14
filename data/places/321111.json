@@ -1,0 +1,124 @@
+{
+  "adcode": "321111",
+  "name": "润州区",
+  "alias": "",
+  "level": "county",
+  "parent": "321100",
+  "center": [
+    119.414877,
+    32.213501
+  ],
+  "status": "草稿",
+  "summary": "润州区是镇江市市辖区，地处镇江西部，因镇江古称「润州」而得名。面积132.68平方公里，第七次人口普查常住人口23.99万（2020年）。北滨长江，经润扬长江大桥与扬州相连；2009年起伴随「镇江南拓」战略建成南徐新城，成为镇江新的政治、经济、商业、文化中心。",
+  "stats": {
+    "面积": "132.68 平方公里",
+    "人口": "23.99 万（第七次人口普查，2020 年）",
+    "名称由来": "因镇江古称润州得名（隋开皇十五年置润州，州治丹徒县）",
+    "政府驻地": "润州路 5 号",
+    "邮政编码": "212004"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西周时其地称「宜」，春秋名朱方属吴国，后更名谷阳；秦置丹徒县属会稽郡；东汉末年其地称京口。隋开皇十五年（595年）分蒋州置润州，州治丹徒县，润州区得名于此。1983年实行市管县体制后设镇江市郊区；1984年10月更名为镇江市润州区人民政府。",
+  "timeline": [
+    {
+      "period": "595年",
+      "event": "隋开皇十五年置润州，润州区得名于此。",
+      "source": "https://zh.wikipedia.org/wiki/润州区"
+    },
+    {
+      "period": "1984年",
+      "event": "镇江市郊区更名为润州区。",
+      "source": "https://zh.wikipedia.org/wiki/润州区"
+    }
+  ],
+  "layout": "有上百年历史的镇江老商业区「大西路」基本坐落在今润州区境内；1978年以后传统商业区被大市口商业区取代；2000年起以西津渡古渡为代表的旅游区重新开发。随着「镇江南拓」，镇江市政府迁入区内的南徐新城，万达广场等城市综合体形成镇江第二商业中心——城际（万达）商业圈。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "昭关石塔",
+      "level": "全国重点文物保护单位",
+      "where": "镇江市润州区",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金山（江天禅寺）",
+      "level": "5A（镇江三山组成部分）",
+      "where": "润州区西北部",
+      "desc": "高44米，整座山被江天禅寺覆盖，称「金山寺裹山」，以佛教文化和白蛇传传说闻名。",
+      "source": "https://zh.wikipedia.org/wiki/润州区"
+    },
+    {
+      "name": "西津渡古街",
+      "level": "4A",
+      "where": "润州区云台山",
+      "desc": "含元代昭关石塔、唐代观音洞、清代京口救生会、云台阁等，展现镇江江河航运和码头商业文化。",
+      "source": "https://zh.wikipedia.org/wiki/润州区"
+    },
+    {
+      "name": "镇江赛珍珠故居",
+      "level": "",
+      "where": "润州区登云山",
+      "desc": "美南长老会传教士赛兆祥为女儿赛珍珠所建东印度风格二层住宅，保存完好。",
+      "source": "https://zh.wikipedia.org/wiki/润州区"
+    },
+    {
+      "name": "中泠泉",
+      "level": "",
+      "where": "润州区金山",
+      "desc": "号称「天下第一泉」，由唐代茶圣陆羽选品。",
+      "source": "https://zh.wikipedia.org/wiki/润州区"
+    },
+    {
+      "name": "京口闸遗址",
+      "level": "",
+      "where": "润州区中华路东侧",
+      "desc": "「江南运河第一闸」，位于古运河出江口，为历代漕运咽喉，一般认为始建于唐代。",
+      "source": "https://zh.wikipedia.org/wiki/润州区"
+    },
+    {
+      "name": "镇江韦岗温泉",
+      "level": "",
+      "where": "润州区高骊山下韦岗",
+      "desc": "纯天然「氡锶复合泉」，与南京汤山温泉为同一热水构造带。",
+      "source": "https://zh.wikipedia.org/wiki/润州区"
+    },
+    {
+      "name": "彭公山石晶洞",
+      "level": "",
+      "where": "润州区蒋乔镇",
+      "desc": "全国罕见的方解石结晶洞穴，被地质界誉为「世界少有，全国罕见」。",
+      "source": "https://zh.wikipedia.org/wiki/润州区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "润州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/润州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "润州区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/321100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

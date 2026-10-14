@@ -1,0 +1,63 @@
+{
+  "adcode": "441803",
+  "name": "清新区",
+  "alias": "",
+  "level": "county",
+  "parent": "441800",
+  "center": [
+    113.015203,
+    23.736949
+  ],
+  "status": "草稿",
+  "summary": "清新区位于广东西北部，是珠江三角洲与粤北山区的过渡地带，总面积2,353平方公里，区政府驻太和镇。1988年原清远县分置清郊区，1992年撤区设清新县，2012年12月撤县设清新区。2020年常住人口61.85万。",
+  "stats": {
+    "面积": "2,353 平方公里",
+    "人口": "常住人口 618,523 人（2020 年第七次人口普查）",
+    "方言": "粤语、客家话"
+  },
+  "climate": {},
+  "admin": "下辖8个镇",
+  "history": "1988年撤销清远县时设清郊区，1992年6月撤区设清新县，此后历年撤并乡镇，2009年3月飞来峡镇划归清城区，2012年12月撤销清新县设立清新区。",
+  "timeline": [
+    {
+      "period": "1988年",
+      "event": "清远撤县建市时设清郊区",
+      "source": "https://zh.wikipedia.org/wiki/清新区"
+    },
+    {
+      "period": "1992年",
+      "event": "撤销清郊区设立清新县",
+      "source": "https://zh.wikipedia.org/wiki/清新区"
+    },
+    {
+      "period": "2012年",
+      "event": "撤销清新县设立清新区",
+      "source": "https://zh.wikipedia.org/wiki/清新区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "清新区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/清新区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "清新区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

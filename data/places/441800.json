@@ -1,0 +1,277 @@
+{
+  "adcode": "441800",
+  "name": "清远市",
+  "alias": "凤城；简称清",
+  "level": "city",
+  "parent": "440000",
+  "center": [
+    113.051227,
+    23.685022
+  ],
+  "status": "草稿",
+  "summary": "清远市位于广东省中部偏北，地处北江中下游、南岭山脉南麓、珠江三角洲以北，东邻韶关，东南接广州，南界佛山，西连肇庆和广西贺州，北临湖南永州、郴州，市政府驻清城区。全市面积19,036平方公里，是广东省面积最大的地级市；2021年户籍人口451.8万，2020年常住人口396.95万。别称凤城，是广东省少数民族的主要聚居地，清远鸡、英德红茶闻名全国。",
+  "stats": {
+    "面积": "19,036 平方公里（全省第1位，市辖区3,650平方公里）",
+    "人口": "户籍人口 451.8 万（2021 年）；常住人口 396.95 万（2020 年第七次人口普查）",
+    "GDP": "1,565.2 亿元（2018 年），人均 40,476 元",
+    "别称": "凤城",
+    "邻接": "韶关市、广州市、佛山市、肇庆市、广西贺州市、湖南永州市、郴州市",
+    "方言": "粤语、客家语、瑶语（连南、连山）、壮语（连山）",
+    "气候": "年平均气温 22.0℃，年降水量 2,069.2 毫米",
+    "最高点": "石坑崆 1,902 米（广东省最高峰）",
+    "市树市花": "白兰树（2013 年起）；市花禾雀花（2013 年起）、簕杜鹃（2021 年起）",
+    "车牌": "粤R",
+    "城市口号": "北江明珠 清香溢远"
+  },
+  "climate": {
+    "气候类型": "中、南亚热带湿润季风气候",
+    "气温": "年平均气温 22.0℃",
+    "降水": "年降水量 2,069.2 毫米"
+  },
+  "admin": "下辖2个市辖区（清城区、清新区）、2个县（佛冈县、阳山县）、2个自治县（连山壮族瑶族自治县、连南瑶族自治县），代管2个县级市（英德市、连州市）",
+  "history": "秦统一后今境分属南海郡和长沙郡。西汉元鼎六年（前111年）境内置中宿、桂阳、阳山、含洭、浈阳等县。梁大同元年（546年）设清远郡，清远之名由此而始。隋开皇十年（590年）废清远郡置清远县。南宋庆元元年（1195年）英州升英德府。清雍正七年（1729年）连州升直隶州。1988年1月7日国务院批准撤销清远县设立地级清远市，划佛冈、英德、阳山、连县及两个自治县归其管辖。1994年英德、连县改县级市，2012年清新县改清新区。",
+  "timeline": [
+    {
+      "period": "前111年",
+      "event": "西汉元鼎六年境内置中宿、桂阳、阳山、含洭、浈阳等县",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "period": "梁 546年",
+      "event": "大同元年设清远郡，清远之名始于此",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "period": "隋 590年",
+      "event": "废清远郡置清远县，同年在含洭一带建连州",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "period": "南宋 1195年",
+      "event": "英州升为英德府，始得英德之名",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "period": "清 1729年",
+      "event": "连州升为连州直隶州，直隶广东省",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "period": "1988年",
+      "event": "撤销清远县设立地级清远市",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "period": "1994年",
+      "event": "英德撤县设市，连县改设连州市",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "period": "2012年",
+      "event": "清新县改设清新区",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    }
+  ],
+  "layout": "西北部为山地丘陵区，东南部为台地平原区，市境东北边缘有海拔1,902米的石坑崆，为广东省最高峰。北江纵贯市境东南部并流经城区，连江发源于北部并于英德市注入北江。",
+  "customs": "凤城得名传说：北江洪水泛滥时青年张易舍身救凤，母凤凰伏水让落水者踩背逃生后化成清远两条街，凤凰牺牲处称起凤里，清城因此得名凤城。市境北部连南、连山为瑶族、壮族聚居地。",
+  "sights": [
+    {
+      "name": "连州地下河",
+      "level": "",
+      "where": "连州市",
+      "desc": "连州著名喀斯特溶洞景区",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "广东第一峰（石坑崆）",
+      "level": "",
+      "where": "阳山县",
+      "desc": "海拔1,902米，广东最高峰",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "宝晶宫",
+      "level": "",
+      "where": "英德市",
+      "desc": "北江沿岸喀斯特溶洞景区",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "英西峰林走廊",
+      "level": "",
+      "where": "英德市",
+      "desc": "英西喀斯特峰林景观",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "湟川三峡",
+      "level": "",
+      "where": "连州市",
+      "desc": "连江三峡景观",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "飞霞风景区",
+      "level": "",
+      "where": "清城区",
+      "desc": "北江峡山景区",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "飞来寺",
+      "level": "",
+      "where": "清城区",
+      "desc": "北江畔著名古寺",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "黄腾峡漂流",
+      "level": "",
+      "where": "清城区",
+      "desc": "清远著名漂流景区",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "古龙峡生态旅游",
+      "level": "",
+      "where": "清新区",
+      "desc": "清远峡谷漂流景区",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "清新温矿泉",
+      "level": "",
+      "where": "清新区",
+      "desc": "清远温泉度假地",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "连南南岗千年瑶寨",
+      "level": "",
+      "where": "连南瑶族自治县",
+      "desc": "瑶族千年古寨",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "连山大旭山瀑布群",
+      "level": "",
+      "where": "连山壮族瑶族自治县",
+      "desc": "连山瀑布群景观",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "燕喜亭",
+      "level": "",
+      "where": "连州市",
+      "desc": "唐代韩愈曾作记的名胜",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    },
+    {
+      "name": "太和古洞风景区",
+      "level": "",
+      "where": "清新区",
+      "desc": "清新名洞景区",
+      "source": "https://zh.wikipedia.org/wiki/清远市"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "瑶族耍歌堂",
+      "level": "国家级（第一批，2006）",
+      "note": "民俗类，项目编号 Ⅹ-45，申报地区或单位：广东省清远市，保护单位：连南瑶族自治县文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "清远鸡",
+      "note": "原产清新县，2010年6月被认定为国家地理标志产品"
+    },
+    {
+      "name": "英德红茶",
+      "note": "清远著名茶产"
+    },
+    {
+      "name": "西牛麻竹笋",
+      "note": "清远特产"
+    },
+    {
+      "name": "连州菜心",
+      "note": "清远特产蔬菜"
+    },
+    {
+      "name": "白茶、笔架茶",
+      "note": "清远茶产"
+    },
+    {
+      "name": "乌中鹅",
+      "note": "清远特产禽类"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "441802",
+      "name": "清城区"
+    },
+    {
+      "adcode": "441803",
+      "name": "清新区"
+    },
+    {
+      "adcode": "441821",
+      "name": "佛冈县"
+    },
+    {
+      "adcode": "441823",
+      "name": "阳山县"
+    },
+    {
+      "adcode": "441825",
+      "name": "连山壮族瑶族自治县"
+    },
+    {
+      "adcode": "441826",
+      "name": "连南瑶族自治县"
+    },
+    {
+      "adcode": "441881",
+      "name": "英德市"
+    },
+    {
+      "adcode": "441882",
+      "name": "连州市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "清远市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/清远市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "清远市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

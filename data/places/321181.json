@@ -1,0 +1,160 @@
+{
+  "adcode": "321181",
+  "name": "丹阳市",
+  "alias": "",
+  "level": "county",
+  "parent": "321100",
+  "center": [
+    119.581911,
+    31.991459
+  ],
+  "status": "草稿",
+  "summary": "丹阳市是镇江市代管的县级市，位于长江下游南岸、江苏省南部，西距南京68公里，东距上海200公里，综合竞争力居全国县（市）前列（2010年列全国第16位、江苏省第8位）。区域总面积1,047.31平方公里，第七次人口普查常住人口98.89万（2020年）。丹阳是南齐高帝萧道成、南梁武帝萧衍两代开国皇帝的故里，享有「江南文物之邦」盛誉，眼镜、五金工具等产业特色鲜明。",
+  "stats": {
+    "面积": "1,047.31 平方公里（陆地 850.2、水域 196.8）",
+    "人口": "98.89 万（第七次人口普查，2020 年，占镇江市 30.8%）",
+    "GDP": "1,270.26 亿元（2017 年）",
+    "名称由来": "据《山海经》丹水与「水北为阳」得名（初为战国云阳邑）",
+    "政府驻地": "曲阿街道兰陵路 8 号",
+    "荣誉": "全国百强县（市）前50以内，江苏十强县（市）第8位",
+    "方言": "吴语与官话交界，「四门十八腔」"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "早在新石器时代丹阳境内就有人类活动。丹阳建置始于战国时期，初为云阳邑；公元前221年秦改云阳邑置云阳县，不久改为曲阿县。唐天宝元年（742年）改曲阿县为丹阳县，这是今天丹阳市第一次出现丹阳之名；乾元元年（758年）后丹阳之名逐渐专指此地。1949年4月23日中国人民解放军占领丹阳全境，同年隶镇江专区；1983年市管县后属镇江市；1987年12月撤县设市。",
+  "timeline": [
+    {
+      "period": "战国",
+      "event": "建置始于云阳邑。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    },
+    {
+      "period": "前221年",
+      "event": "秦改云阳邑置云阳县，不久改为曲阿县。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    },
+    {
+      "period": "742年",
+      "event": "唐天宝元年改曲阿县为丹阳县。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    },
+    {
+      "period": "1949年",
+      "event": "4月23日解放军占领丹阳全境，隶镇江专区。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    },
+    {
+      "period": "1987年",
+      "event": "撤县设市，为丹阳市。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    }
+  ],
+  "layout": "京沪铁路横贯市区设丹阳站，沪宁城际设丹阳站北广场，京沪高铁设丹阳北站；沪宁高速公路、G233、G312等过境；京杭大运河纵贯丹阳，对外开放的长江第三大港大港港口离市区18公里。地势由西北向东南逐渐降低，九曲河以北、京杭大运河以东为宁镇丘陵余脉，最高峰水晶山海拔166米。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "丹阳南朝陵墓石刻",
+      "level": "全国重点文物保护单位",
+      "where": "丹阳市、句容市",
+      "desc": "南朝<!--http://202.193.162.13/englishonline/culture/chinaculture/chinaculture/en_travel/2003-09/24/content_33364.htm Stone Inscriptions of Southern Dynasties Mausoleums-->；石刻及其他。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "葛城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "丹阳市",
+      "desc": "西周至春秋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万善公园（万善塔）",
+      "level": "",
+      "where": "丹阳市区",
+      "desc": "以明朝万善塔为主体的公园。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    }
+  ],
+  "people": [
+    {
+      "name": "萧道成",
+      "era": "南朝齐",
+      "note": "南齐开国皇帝（齐高帝），丹阳人。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    },
+    {
+      "name": "萧衍",
+      "era": "南朝梁",
+      "note": "南梁开国皇帝（梁武帝），丹阳人。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    },
+    {
+      "name": "马相伯",
+      "era": "近现代",
+      "note": "复旦大学创始人，丹阳人。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    },
+    {
+      "name": "吕叔湘",
+      "era": "近现代",
+      "note": "语言学泰斗，丹阳人。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    },
+    {
+      "name": "吕凤子",
+      "era": "近现代",
+      "note": "著名书画家、美术教育家，丹阳人。",
+      "source": "https://zh.wikipedia.org/wiki/丹阳市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "董永传说",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "民间文学类，项目编号 Ⅰ-9，申报地区或单位：江苏省丹阳市，保护单位：丹阳市文化馆。"
+    },
+    {
+      "name": "酿造酒传统酿造技艺（封缸酒传统酿造技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-145，申报地区或单位：江苏省丹阳市，保护单位：江苏省丹阳酒厂有限公司。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "丹阳黄酒",
+      "note": "中国地理标志产品；相关封缸酒传统酿造技艺为国家级非物质文化遗产。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "丹阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/丹阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "丹阳市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/321100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

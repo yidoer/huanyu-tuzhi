@@ -1,0 +1,107 @@
+{
+  "adcode": "441423",
+  "name": "丰顺县",
+  "alias": "",
+  "level": "county",
+  "parent": "441400",
+  "center": [
+    116.184419,
+    23.752771
+  ],
+  "status": "草稿",
+  "summary": "丰顺县位于广东省东部，属梅州市管辖，是古代潮州八邑之一。全县面积2710平方公里，2020年第七次全国人口普查常住人口47.87万。独特的地理位置使潮汕文化与客家文化相互融合，孕育出典型的“半山客”文化；县内地热资源优势突出，温泉遍布，被称为“温泉之乡”。",
+  "stats": {
+    "面积": "2,710 平方公里",
+    "常住人口": "47.87 万（2020年第七次全国人口普查）；户籍人口73.04万（2020年末）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "清乾隆三年（1738年）建县，割潮州海阳县的丰政都、揭阳县的蓝田都、大埔县的白芒社和程乡县少数地区置丰顺县，隶属潮州。1866年太平天国最后残部8万太平军在丰顺县北溪村全军覆没。1956年属汕头专区管辖，1965年属梅县地区管辖，1988年属梅州市管辖。",
+  "timeline": [
+    {
+      "period": "1738年",
+      "event": "清乾隆三年建县，隶属潮州",
+      "source": "https://zh.wikipedia.org/wiki/丰顺县"
+    },
+    {
+      "period": "1866年",
+      "event": "太平天国最后残部在丰顺北溪村全军覆没",
+      "source": "https://zh.wikipedia.org/wiki/丰顺县"
+    },
+    {
+      "period": "1965年",
+      "event": "属梅县地区管辖",
+      "source": "https://zh.wikipedia.org/wiki/丰顺县"
+    },
+    {
+      "period": "1988年",
+      "event": "属梅州市管辖",
+      "source": "https://zh.wikipedia.org/wiki/丰顺县"
+    }
+  ],
+  "layout": "",
+  "customs": "丰顺境内客家与潮汕两大民系和谐共处，孕育出典型的“半山客”文化，有省内独特的畲族风情及埔寨“烧火龙”。约六分之五的居民讲客家语丰顺话，汤坑、汤南、留隍、东留等4个镇约11万人使用潮汕话；另有潭江镇凤坪村畲族360多人。",
+  "sights": [
+    {
+      "name": "龙鲸河漂流",
+      "level": "",
+      "where": "县内",
+      "desc": "主要景点",
+      "source": "https://zh.wikipedia.org/wiki/丰顺县"
+    },
+    {
+      "name": "龙归寨瀑布",
+      "level": "",
+      "where": "县内",
+      "desc": "又称龙归飞瀑，主要景点",
+      "source": "https://zh.wikipedia.org/wiki/丰顺县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "龙舞（埔寨火龙）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-4，申报地区或单位：广东省丰顺县，保护单位：丰顺县文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "菊花糕",
+      "note": "丰顺特色小吃"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "丰顺县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/丰顺县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "丰顺县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

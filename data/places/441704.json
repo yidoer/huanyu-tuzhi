@@ -1,0 +1,52 @@
+{
+  "adcode": "441704",
+  "name": "阳东区",
+  "alias": "",
+  "level": "county",
+  "parent": "441700",
+  "center": [
+    112.011267,
+    21.864728
+  ],
+  "status": "草稿",
+  "summary": "阳东区是阳江市辖区，2014年10月国务院批准撤销阳东县设立。是五金刀剪产业集群的制造中心，形成以五金制造、食品、服装、木器加工等为主导的工业体系，有'中国剪刀之都'的美誉。面积1830平方公里，2020年常住人口47.82万。",
+  "stats": {
+    "面积": "1830平方公里",
+    "人口": "47.82万（2020年第七次人口普查常住）",
+    "别称": "中国剪刀之都"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1988年2月阳江市成立时划分为阳西县、阳东区、江城区；1991年6月22日撤销阳东区设立阳东县；2014年10月22日国务院批准撤销阳东县，恢复设立阳东区。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "大八益智",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "阳东区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阳东区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "阳东区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

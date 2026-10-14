@@ -1,0 +1,103 @@
+{
+  "adcode": "320305",
+  "name": "贾汪区",
+  "alias": "",
+  "level": "county",
+  "parent": "320300",
+  "center": [
+    117.450212,
+    34.441642
+  ],
+  "status": "草稿",
+  "summary": "贾汪区是江苏省徐州市所辖的市辖区，自清光绪八年（1882年）开始产煤，有「百年煤城」之称，煤炭累计产量超过3.6亿吨；2011年被列入第三批中国资源枯竭城市，现正以潘安湖湿地等生态修复实现转型。区域总面积620.26平方公里，常住人口45.36万（2020年第七次人口普查）。区人民政府驻大泉街道府后路南侧。",
+  "stats": {
+    "面积": "620.26 平方公里",
+    "人口": "45.36 万（2020 年第七次人口普查）",
+    "煤炭累计产量": "超过 3.6 亿吨",
+    "采煤沉陷区": "13.23 万亩，占徐州市采煤沉陷区面积 30% 以上",
+    "政府驻地": "大泉街道府后路南侧",
+    "过境交通": "206 国道"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "商代以前贾汪就有人类居住，明万历年间形成村落，清咸丰九年成为集市所在。光绪六年一场洪水将贾汪的煤炭资源暴露出来，光绪八年胡恩燮在贾汪建立煤井开采煤矿，贾汪煤炭工业自此发源。民国十七年铜山县设立贾汪镇；1948年11月中国共产党夺取贾汪后，贾汪成为铜山县政府驻地。1952年徐州市贾汪矿区成立，1958年改为徐州市郊区贾汪镇，1964年恢复贾汪矿区，1965年改名贾汪区。采煤百余年间煤炭累计产量超过3.6亿吨，伴随资源枯竭出现矿工失业、环境污染、地面塌陷等问题，2011年被列入第三批中国资源枯竭城市。",
+  "timeline": [
+    {
+      "period": "清咸丰九年",
+      "event": "贾汪成为集市所在。",
+      "source": "https://zh.wikipedia.org/wiki/贾汪区"
+    },
+    {
+      "period": "清光绪八年",
+      "event": "胡恩燮在贾汪建立煤井开采煤矿，贾汪煤炭工业自此发源。",
+      "source": "https://zh.wikipedia.org/wiki/贾汪区"
+    },
+    {
+      "period": "1948年",
+      "event": "11月8日中国共产党夺取贾汪，贾汪成为铜山县政府驻地。",
+      "source": "https://zh.wikipedia.org/wiki/贾汪区"
+    },
+    {
+      "period": "1952年",
+      "event": "徐州市贾汪矿区成立。",
+      "source": "https://zh.wikipedia.org/wiki/贾汪区"
+    },
+    {
+      "period": "1965年",
+      "event": "11月17日贾汪矿区改名贾汪区。",
+      "source": "https://zh.wikipedia.org/wiki/贾汪区"
+    },
+    {
+      "period": "2011年",
+      "event": "贾汪区被列入第三批中国资源枯竭城市。",
+      "source": "https://zh.wikipedia.org/wiki/贾汪区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "徐州墓群",
+      "level": "全国重点文物保护单位",
+      "where": "徐州市贾汪区、泉山区、铜山县",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潘安湖",
+      "level": "",
+      "where": "贾汪区",
+      "desc": "由贾汪最大的采煤沉陷地改建的生态湿地，为周梅森《人民的名义》中月牙湖的原型。",
+      "source": "https://zh.wikipedia.org/wiki/贾汪区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "贾汪区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贾汪区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "贾汪区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

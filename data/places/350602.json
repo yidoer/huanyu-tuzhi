@@ -1,0 +1,95 @@
+{
+  "adcode": "350602",
+  "name": "芗城区",
+  "alias": "",
+  "level": "county",
+  "parent": "350600",
+  "center": [
+    117.656461,
+    24.509955
+  ],
+  "status": "草稿",
+  "summary": "芗城区是福建省漳州市辖区，市人民政府所在地，位于福建省南部沿海、九龙江下游的漳州平原，是漳州市政治、经济、交通、文化中心，也是国家历史文化名城的核心区。面积253平方公里，常住人口628,297人（2020年普查），2024年GDP突破千亿元，为漳州市首个GDP破千亿元县区。",
+  "stats": {
+    "面积": "253 平方公里",
+    "人口": "628,297 人（2020 年第七次人口普查）",
+    "GDP": "1,049.6 亿元（2024 年，漳州市首个 GDP 破千亿元县区）",
+    "地貌": "地处九龙江下游漳州平原，西北高东南低；最高峰天宝山三尖峰海拔 928.8 米",
+    "方言": "闽南语漳州话",
+    "政府驻地": "东铺头街道南昌路96号"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "古属漳州府龙溪县。1949年解放军占领漳州，1950年成立龙溪专区，今芗城区属之。1951年析龙溪县城关设县级漳州市。1985年龙溪地区改设地级漳州市，原县级漳州市改设芗城区。1996年析芗城区和龙海市部分区域设龙文区。",
+  "timeline": [
+    {
+      "period": "1951年",
+      "event": "析龙溪县城关设县级漳州市。",
+      "source": "https://zh.wikipedia.org/wiki/芗城区"
+    },
+    {
+      "period": "1985年",
+      "event": "原县级漳州市改设芗城区。",
+      "source": "https://zh.wikipedia.org/wiki/芗城区"
+    },
+    {
+      "period": "1996年",
+      "event": "析部分区域设龙文区。",
+      "source": "https://zh.wikipedia.org/wiki/芗城区"
+    }
+  ],
+  "layout": "地处九龙江下游漳州平原，福建省第二大江九龙江的西溪和北溪都流经该区，另有市区环城河及大小河塘。交通：319国道，G1523甬莞高速、G76厦蓉高速过境。",
+  "customs": "通行闽南语漳州话。特产以片仔癀、水仙花、八宝印泥、银耳闻名。",
+  "sights": [
+    {
+      "name": "芝山红楼",
+      "level": "",
+      "where": "芗城区",
+      "desc": "芗城区省级重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/芗城区"
+    },
+    {
+      "name": "南山寺",
+      "level": "",
+      "where": "芗城区",
+      "desc": "唐建古刹，省级重点文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/芗城区"
+    },
+    {
+      "name": "台湾路—香港路历史街区",
+      "level": "",
+      "where": "芗城区",
+      "desc": "芗城区其他旅游景点。",
+      "source": "https://zh.wikipedia.org/wiki/芗城区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "芗城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/芗城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "芗城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

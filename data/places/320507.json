@@ -1,0 +1,116 @@
+{
+  "adcode": "320507",
+  "name": "相城区",
+  "alias": "",
+  "level": "county",
+  "parent": "320500",
+  "center": [
+    120.618956,
+    31.396684
+  ],
+  "status": "草稿",
+  "summary": "相城区是江苏省苏州市所辖的市辖区，因2500年前春秋吴国大臣伍子胥在阳澄湖畔「相土尝水，象天法地」而得名，2001年经国务院批准由原吴县市撤市分设。地处苏州市中心，东依阳澄湖和昆山，西衔太湖，北接无锡和常熟，是苏州乃至长三角地区交通最发达的区域之一。区域总面积478平方公里，常住人口89.11万（2020年第七次人口普查）。",
+  "stats": {
+    "面积": "478 平方公里",
+    "人口": "891,055 人（2020 年第七次人口普查）",
+    "邻接": "东依阳澄湖和昆山，西衔太湖，北接无锡和常熟，南临苏州古城、苏州工业园区和高新区",
+    "政府驻地": "阳澄湖东路8号",
+    "过境交通": "苏嘉杭高速、苏州绕城高速、沪宁高速；京沪高铁；地铁 2、4、7、8、10 号线"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "相城区因春秋吴国大臣伍子胥在阳澄湖畔「相土尝水，象天法地」而得名。秦始皇二十六年（前221年）置吴县，为会稽郡治所，后历为吴郡、吴州、苏州、苏州府治所。1995年6月撤吴县设吴县市，2001年2月28日经国务院批准撤销吴县市，分设相城区与吴中区。",
+  "timeline": [
+    {
+      "period": "前221年",
+      "event": "秦始皇二十六年置吴县，为会稽郡治所。",
+      "source": "https://zh.wikipedia.org/wiki/相城区"
+    },
+    {
+      "period": "2001年",
+      "event": "2月28日经国务院批准，原吴县市撤市分设相城区。",
+      "source": "https://zh.wikipedia.org/wiki/相城区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "阳澄湖生态休闲旅游度假区",
+      "level": "省级旅游度假区",
+      "where": "相城区",
+      "desc": "依托阳澄湖的省级旅游度假区。",
+      "source": "https://zh.wikipedia.org/wiki/相城区"
+    },
+    {
+      "name": "苏州中国花卉植物园",
+      "level": "",
+      "where": "相城区",
+      "desc": "旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/相城区"
+    },
+    {
+      "name": "荷塘月色湿地公园",
+      "level": "",
+      "where": "相城区",
+      "desc": "旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/相城区"
+    },
+    {
+      "name": "盛泽湖月季公园",
+      "level": "",
+      "where": "相城区",
+      "desc": "旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/相城区"
+    },
+    {
+      "name": "苏州高铁新城",
+      "level": "",
+      "where": "相城区",
+      "desc": "依托京沪高铁苏州北站建设的新城。",
+      "source": "https://zh.wikipedia.org/wiki/相城区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "庙会（圣堂庙会）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "民俗类，项目编号 Ⅹ-84，申报地区或单位：江苏省苏州市相城区，保护单位：苏州市阳澄湖生态休闲旅游度假区综合服务中心（招商服务中心）。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "相城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/相城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "相城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

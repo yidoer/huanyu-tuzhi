@@ -1,0 +1,161 @@
+{
+  "adcode": "320506",
+  "name": "吴中区",
+  "alias": "",
+  "level": "county",
+  "parent": "320500",
+  "center": [
+    120.624621,
+    31.270839
+  ],
+  "status": "草稿",
+  "summary": "吴中区是江苏省苏州市所辖的市辖区，位于苏州南城，是苏州的地理中心，2001年由原吴县市撤市分设成区，是吴文化的发祥地，也是《孙子兵法》的诞生地。全区陆地面积745平方公里，太湖水域面积约1,486平方公里；常住人口138.9万（2020年第七次人口普查），占苏州市的10.9%。",
+  "stats": {
+    "面积": "陆地 745 平方公里，太湖水域约 1,486 平方公里（全区共 2,231 平方公里）",
+    "人口": "138.9 万（2020 年第七次人口普查），占苏州市的 10.9%",
+    "邻接": "北与苏州古城、苏州工业园区、苏州高新区接壤，南临吴江区，西衔太湖，与无锡市、浙江湖州市隔湖相望",
+    "政府驻地": "太湖东路288号",
+    "过境交通": "G1521 常嘉高速、S58 沪常高速；地铁 2、3、4、5 号线"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "秦始皇二十六年（前221年）置吴县，为会稽郡治所，后历为吴郡、吴州、苏州、苏州府治所；1912年初曾为江苏省省会。1928年城区划出设苏州市，1930年撤苏州市仍并入吴县；1949年吴县划出城区建苏州市，市、县分治。1995年6月撤销吴县设吴县市（县级市），2000年12月撤销吴县市，改设苏州市吴中区和相城区。",
+  "timeline": [
+    {
+      "period": "前221年",
+      "event": "秦始皇二十六年置吴县，为会稽郡治所。",
+      "source": "https://zh.wikipedia.org/wiki/吴中区"
+    },
+    {
+      "period": "1995年",
+      "event": "6月撤销吴县，设吴县市（县级市）。",
+      "source": "https://zh.wikipedia.org/wiki/吴中区"
+    },
+    {
+      "period": "2000年",
+      "event": "12月撤销吴县市，改设苏州市吴中区（与相城区）。",
+      "source": "https://zh.wikipedia.org/wiki/吴中区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "紫金庵罗汉塑像",
+      "level": "全国重点文物保护单位",
+      "where": "苏州市吴中区",
+      "desc": "宋至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "轩辕宫正殿",
+      "level": "全国重点文物保护单位",
+      "where": "苏州市吴中区",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "寂鉴寺石殿",
+      "level": "全国重点文物保护单位",
+      "where": "苏州市吴中区",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东山民居",
+      "level": "全国重点文物保护单位",
+      "where": "苏州市吴中区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "春在楼",
+      "level": "全国重点文物保护单位",
+      "where": "苏州市吴中区",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "甪直古镇",
+      "level": "",
+      "where": "吴中区甪直镇",
+      "desc": "江南水乡古镇，旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/吴中区"
+    },
+    {
+      "name": "宝带桥",
+      "level": "全国重点文物保护单位",
+      "where": "吴中区（京杭大运河畔）",
+      "desc": "京杭大运河上的古桥。",
+      "source": "https://zh.wikipedia.org/wiki/吴中区"
+    },
+    {
+      "name": "木渎古镇",
+      "level": "",
+      "where": "吴中区木渎镇",
+      "desc": "太湖畔古镇，附近有天平山。",
+      "source": "https://zh.wikipedia.org/wiki/吴中区"
+    },
+    {
+      "name": "东山、西山（金庭镇）",
+      "level": "",
+      "where": "吴中区太湖之中",
+      "desc": "太湖风景名胜区东山景区、西山景区所在。",
+      "source": "https://zh.wikipedia.org/wiki/吴中区"
+    },
+    {
+      "name": "旺山生态农庄",
+      "level": "",
+      "where": "吴中区",
+      "desc": "旅游景点之一，吴中太湖旅游区组成部分。",
+      "source": "https://zh.wikipedia.org/wiki/吴中区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "绿茶制作技艺（碧螺春制作技艺）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统技艺类，项目编号 Ⅷ-148，申报地区或单位：江苏省苏州市吴中区，保护单位：苏州市吴中区洞庭山碧螺春茶业协会。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "碧螺春",
+      "note": "洞庭碧螺春产自吴中区洞庭东山、西山（碧螺春制作技艺列入国家级非遗）。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "吴中区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吴中区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吴中区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,135 @@
+{
+  "adcode": "330781",
+  "name": "兰溪市",
+  "alias": "",
+  "level": "county",
+  "parent": "330700",
+  "center": [
+    119.460521,
+    29.210065
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "诸葛、长乐村民居",
+      "level": "全国重点文物保护单位",
+      "where": "金华市兰溪市",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "芝堰村建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "金华市兰溪市",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西姜祠堂",
+      "level": "全国重点文物保护单位",
+      "where": "兰溪市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "世德堂",
+      "level": "全国重点文物保护单位",
+      "where": "兰溪市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "上族祠",
+      "level": "全国重点文物保护单位",
+      "where": "兰溪市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "积庆堂",
+      "level": "全国重点文物保护单位",
+      "where": "兰溪市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "余庆堂",
+      "level": "全国重点文物保护单位",
+      "where": "兰溪市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "兰溪通洲桥",
+      "level": "全国重点文物保护单位",
+      "where": "兰溪市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "龙舞（兰溪断头龙）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-4，申报地区或单位：浙江省兰溪市，保护单位：兰溪市畲乡风情旅游发展有限公司。"
+    },
+    {
+      "name": "兰溪摊簧",
+      "level": "国家级（第一批，2006）",
+      "note": "曲艺类，项目编号 Ⅴ-18，申报地区或单位：浙江省兰溪市，保护单位：兰溪市文化馆（兰溪市非物质文化遗产保护中心）。"
+    },
+    {
+      "name": "婺州传统民居营造技艺（诸葛村古村落营造技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-177，申报地区或单位：浙江省兰溪市，保护单位：兰溪市诸葛旅游发展有限公司。"
+    },
+    {
+      "name": "祭祖习俗（诸葛后裔祭祖）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "民俗类，项目编号 Ⅹ-90，申报地区或单位：浙江省兰溪市，保护单位：兰溪市诸葛旅游发展有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "兰溪市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兰溪市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "兰溪市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

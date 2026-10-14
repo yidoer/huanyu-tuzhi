@@ -1,0 +1,94 @@
+{
+  "adcode": "350503",
+  "name": "丰泽区",
+  "alias": "",
+  "level": "county",
+  "parent": "350500",
+  "center": [
+    118.605147,
+    24.896041
+  ],
+  "status": "草稿",
+  "summary": "丰泽区是福建省泉州市辖区，地处泉州市区中心区域、晋江下游北岸与洛阳江下游南岸之间，面积129.63平方公里，常住人口72.6万（2022年）。是泉州市人民政府驻地，也是泉州高等学校最为集中的行政区。",
+  "stats": {
+    "面积": "129.63 平方公里",
+    "人口": "72.6 万（2022 年）；第七次人口普查 698,557 人（2020 年）",
+    "GDP": "902.2 亿元（2022 年）",
+    "方言": "闽南语泉漳片泉州话"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "丰泽古属泉州府晋江县。1992年9月原东海镇划出东湖、泉秀、丰泽三个街道，「丰泽」二字始见于区划。1996年12月市政府决定将东大路以东、洛阳江以西区域命名为丰泽区；1997年6月3日国务院批准鲤城区改设为3个行政区，丰泽区随之成立，同年9月29日区政府挂牌办公。2025年1月东海、城东街道辖区调整，自东海街道析出临海街道。",
+  "timeline": [
+    {
+      "period": "1997年",
+      "event": "6月3日国务院批准设立丰泽区，9月29日区政府挂牌。",
+      "source": "https://zh.wikipedia.org/wiki/丰泽区"
+    },
+    {
+      "period": "2025年",
+      "event": "1月东海、城东街道辖区调整，新设临海街道。",
+      "source": "https://zh.wikipedia.org/wiki/丰泽区"
+    }
+  ],
+  "layout": "",
+  "customs": "丰泽区的蟳埔女习俗被列入国家级非物质文化遗产名录。",
+  "sights": [
+    {
+      "name": "清源山石造像（老君岩）",
+      "level": "",
+      "where": "丰泽区清源山麓",
+      "desc": "道教遗迹，清源山为国家5A级景区。",
+      "source": "https://zh.wikipedia.org/wiki/泉州市"
+    },
+    {
+      "name": "伊斯兰教圣墓",
+      "level": "",
+      "where": "丰泽区东湖街道",
+      "desc": "2021年「泉州：宋元中国的世界海洋商贸中心」世界遗产点。",
+      "source": "https://zh.wikipedia.org/wiki/泉州市"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "蟳埔女习俗",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-97，申报地区或单位：福建省泉州市丰泽区，保护单位：泉州市丰泽区文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "丰泽区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/丰泽区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "丰泽区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

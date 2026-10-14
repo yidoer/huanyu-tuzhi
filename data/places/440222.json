@@ -1,0 +1,107 @@
+{
+  "adcode": "440222",
+  "name": "始兴县",
+  "alias": "",
+  "level": "county",
+  "parent": "440200",
+  "center": [
+    114.067205,
+    24.948364
+  ],
+  "status": "草稿",
+  "summary": "始兴县位于广东省北部、韶关市东北部，居浈江中游，东与江西省全南县相连，是纯客住县，全境通行客家语，有粤北粮仓、南岭明珠之誉，是联合国正式认定的中国地名文化遗产千年古县、中国围楼文化之乡，县政府驻太平镇。2020年常住人口19.81万，2019年户籍人口26.37万。",
+  "stats": {
+    "面积": "2,174 平方公里",
+    "人口": "户籍人口 26.37 万（2019 年）；常住人口 198,060 人（2020 年普查）",
+    "别称": "粤北粮仓、南岭明珠、千年古县、中国围楼文化之乡",
+    "方言": "全县通行客家语（始兴话）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "三国吴永安六年（公元263年）始设始兴县，取此地兴旺、周而复始之意。",
+  "timeline": [],
+  "layout": "位于广东省北部、韶关市东北部，居浈江中游，森林覆盖率达80%以上，上世纪九十年代被评定为国家生态示范县。",
+  "customs": "典型的客家聚居地，民风纯朴，崇尚礼仪。",
+  "sights": [
+    {
+      "name": "满堂围",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "始兴县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "长围村围屋",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "始兴县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "车八岭国家级自然保护区",
+      "level": "国家级",
+      "where": "",
+      "desc": "被誉为世界物种宝库",
+      "source": "https://zh.wikipedia.org/wiki/始兴县"
+    },
+    {
+      "name": "罗坝温泉",
+      "level": "",
+      "where": "",
+      "desc": "始兴温泉景观",
+      "source": "https://zh.wikipedia.org/wiki/始兴县"
+    },
+    {
+      "name": "清化河风景带",
+      "level": "",
+      "where": "",
+      "desc": "始兴河景风光带",
+      "source": "https://zh.wikipedia.org/wiki/始兴县"
+    },
+    {
+      "name": "南山自然保护区",
+      "level": "省级",
+      "where": "",
+      "desc": "始兴省级自然保护区",
+      "source": "https://zh.wikipedia.org/wiki/始兴县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "始兴石斛",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "黄烟烟叶",
+      "note": "始兴盛产黄烟，许多农户因产烟叶而致富"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "始兴县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/始兴县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "始兴县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

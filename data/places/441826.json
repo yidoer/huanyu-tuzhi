@@ -1,0 +1,116 @@
+{
+  "adcode": "441826",
+  "name": "连南瑶族自治县",
+  "alias": "",
+  "level": "county",
+  "parent": "441800",
+  "center": [
+    112.290808,
+    24.719097
+  ],
+  "status": "草稿",
+  "summary": "连南瑶族自治县位于广东省西北部，东北与连州市交界，东南与阳山县相连，南接怀集县，西邻连山壮族瑶族自治县，西北与湖南省江华瑶族自治县接壤，县政府驻三江镇。是世界唯一的排瑶聚居地、世界经典乐曲《瑶族舞曲》的故乡，至今仍保留着浓郁的瑶族风情和古朴的客家文化。2020年常住人口13.47万。",
+  "stats": {
+    "面积": "1,305.929 平方公里",
+    "人口": "常住人口 134,691 人（2020 年第七次人口普查）",
+    "别称": "世界唯一排瑶聚居地、瑶族舞曲故乡",
+    "方言": "客家话、粤语、瑶语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "民国35年（1946年）国民政府撤连阳安化管理局置连南县，统辖瑶区。1950年5月16日成立连南县人民政府。1953年连山、连南合并成立连南瑶族自治区（县级），1955年改称连南瑶族自治县。1958年与连县、连山、阳山合并为连阳各族自治县，1961年恢复建置，1988年改划入清远市管辖。",
+  "timeline": [
+    {
+      "period": "1946年",
+      "event": "国民政府置连南县，统辖瑶区",
+      "source": "https://zh.wikipedia.org/wiki/连南瑶族自治县"
+    },
+    {
+      "period": "1955年",
+      "event": "连南瑶族自治区改称连南瑶族自治县",
+      "source": "https://zh.wikipedia.org/wiki/连南瑶族自治县"
+    },
+    {
+      "period": "1988年",
+      "event": "改划入清远市管辖",
+      "source": "https://zh.wikipedia.org/wiki/连南瑶族自治县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "南岗千年瑶寨",
+      "level": "",
+      "where": "南岗",
+      "desc": "瑶族千年古寨，连南瑶族风情代表",
+      "source": "https://zh.wikipedia.org/wiki/连南瑶族自治县"
+    },
+    {
+      "name": "三排瑶寨",
+      "level": "",
+      "where": "三排",
+      "desc": "瑶族村寨景观",
+      "source": "https://zh.wikipedia.org/wiki/连南瑶族自治县"
+    },
+    {
+      "name": "瑶山篝火晚会",
+      "level": "",
+      "where": "",
+      "desc": "连南瑶族风情体验项目",
+      "source": "https://zh.wikipedia.org/wiki/连南瑶族自治县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "瑶族长鼓舞",
+      "level": "国家级（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-60，申报地区或单位：广东省连南瑶族自治县，保护单位：连南瑶族自治县文化馆。"
+    },
+    {
+      "name": "婚俗（瑶族婚俗）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "民俗类，项目编号 Ⅹ-139，申报地区或单位：广东省连南瑶族自治县，保护单位：连南瑶族自治县文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "连南瑶山茶油",
+      "note": "国家地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "连南瑶族自治县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/连南瑶族自治县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "连南瑶族自治县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

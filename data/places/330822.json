@@ -1,0 +1,56 @@
+{
+  "adcode": "330822",
+  "name": "常山县",
+  "alias": "",
+  "level": "county",
+  "parent": "330800",
+  "center": [
+    118.521654,
+    28.900039
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [
+    {
+      "name": "常山喝彩歌谣",
+      "level": "国家级（第四批，2014）",
+      "note": "民间文学类，项目编号 Ⅰ-155，申报地区或单位：浙江省常山县，保护单位：常山县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "常山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/常山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "常山县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -9,6 +9,58 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Jiangsu (32), Zhejiang (33), Fujian (35) and Guangdong (44) built out end
+  to end: 4 provinces + 55 prefecture cities + 390 counties, 449 entries
+  mechanically enriched with 1,151 of 1,170 carrying content.** Same pipeline
+  as Shanxi: national protected-sites registers parsed from the four
+  《XX省境内的全国重点文物保护单位列表》 articles (251+281+169+133 placements,
+  0 unmatched after reorganization-era alias maps, traditional-character
+  normalization and a sliding-suffix resolver for decorated locations), the
+  national ICH register from ihchina.cn (161+257+147+165 placements), and 51
+  per-city curated content dictionaries written by parallel agents from the
+  wiki_cn corpus.
+  - `tools/_corpus/build_index_nhi_cn.py` and `build_index_ich_cn.py`: the
+    register index builders, generic over the four provinces; both tables'
+    layout styles (Guangdong's batch-section headers vs Jiangsu/Zhejiang/
+    Fujian's flat sortable tables) are handled, and batches are never guessed
+    when the list article does not state them.
+  - `tools/_corpus/build_province_city.py`: the mechanical engine,
+    `build_shanxi_city.py` generalized to multi-province use, now also
+    covering province-level entries (cross-province register items such as the
+    Grand Canal land in the province bucket) and deduplicating agent-written
+    `sights_extra` against the register (31 duplicates removed).
+  - `tools/_corpus/content_{32,33,35,44}*.py`: the 51 content dictionaries,
+    each distilled only from its entry's own corpus article; stub corpora
+    (disambiguation pages) left empty rather than fabricated.
+  - Four province-level entries written to the Henan template: full stats
+    (area/population/GDP with national ranks), climate, admin, history,
+    10-11-item timelines, layout, customs, people, foods and world-heritage
+    sights, all sourced to the province articles.
+  - Gates: `validate.py` 1,170 entries 0 problems; `qa_sources.py
+    32/33/35/44` 0 problems; `build_index.py` rebuilt;
+    `tools/check_4p_render.cjs` (new, Playwright) renders all four province
+    entries plus 南京/深圳/玄武区/顺德区 in a real browser — 20 assertions
+    PASS, no pageerror/requestfailed.
+- `tools/new_place.py`: `direct_children()` returns `[]` when a geo file's
+  only feature is the adcode itself (东莞/中山 have no sub-divisions and
+  DataV has no `_full.json` for them); the engine then cites the parent's
+  boundary instead of listing the city as its own district.
+- `geo/441900.json`, `geo/442000.json`: plain DataV boundaries for the two
+  no-subdivision prefecture cities.
+
+### Fixed
+
+- `build_province_city.py` `load_content` globbed `content_{prefix}{city}`
+  where `city` is already a 6-digit adcode, producing patterns like
+  `content_32320100*` that matched nothing; all content dictionaries were
+  silently ignored until the fix.
+- 10 sub-2KB corpus files were disambiguation pages or wrong-place articles
+  (南京/徐州/福州 鼓楼区, 南通 通州区, 连云港 海州区, 宁波 江北区/镇海区,
+  舟山 普陀区, 龙岩 永定区, 广州 白云区); refetched from the correct
+  disambiguation-target titles via crawl4ai.
+
+### Changed
+
 - **Shanxi (14) built out end to end: 1 province + 11 prefecture cities + 117
   counties, all with substantive content.** Following the Anhui/Shandong
   pipeline, 129 entries went from empty skeletons to `草稿` entries with

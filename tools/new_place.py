@@ -148,6 +148,10 @@ def direct_children(adcode: str) -> list[dict]:
         ad = str(p.get("adcode", "")).strip()
         if ad:
             out.append({"adcode": ad, "name": p.get("name", ad)})
+    # 不设下级的地级市（东莞、中山）：DataV 的 {adcode}.json 只有它自己一个
+    # feature，_full.json 是 404。此时 districts 写空表而非把自身当自己的下级。
+    if len(out) == 1 and out[0]["adcode"] == adcode:
+        return []
     return out
 
 

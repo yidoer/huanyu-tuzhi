@@ -1,0 +1,114 @@
+{
+  "adcode": "440311",
+  "name": "光明区",
+  "alias": "",
+  "level": "county",
+  "parent": "440300",
+  "center": [
+    113.935895,
+    22.748816
+  ],
+  "status": "草稿",
+  "summary": "光明区原名光明新区，是深圳市西北部市辖区，2007年由宝安区划出成为功能区，2018年5月25日经国务院批复升格为行政区。面积156.1平方公里，2020年常住人口109.53万，是生态型高新技术产业新城、广深科技创新走廊重要节点。区内拥有亚洲最大的养鸽基地、国内最大的鲜奶出口基地。",
+  "stats": {
+    "面积": "156.1平方公里",
+    "人口": "109.53万（2020年第七次全国人口普查，比2010年增长127.75%）",
+    "GDP": "1,020.92亿元（2018年）",
+    "邻接": "东接龙华区观澜街道，西接宝安区松岗街道，南接宝安区石岩街道，北接东莞市黄江镇"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "光明区原属宝安区，名字源自光明农场——1957年9月广东省农垦局在宝安县公明区开设农场，取“光荣公明”寓意定名。2007年5月31日成立光明新区（功能区），管辖公明、光明两街道。2018年5月25日国务院批复同意设立光明区，同年9月19日正式挂牌。",
+  "timeline": [
+    {
+      "period": "1957年",
+      "event": "广东省农垦局开设光明农场，取“光荣公明”寓意",
+      "source": "https://zh.wikipedia.org/wiki/光明区"
+    },
+    {
+      "period": "2007年",
+      "event": "5月31日成立光明新区（功能区），8月19日揭牌运作",
+      "source": "https://zh.wikipedia.org/wiki/光明区"
+    },
+    {
+      "period": "2016年",
+      "event": "原公明、光明两街道二分为六街道",
+      "source": "https://zh.wikipedia.org/wiki/光明区"
+    },
+    {
+      "period": "2018年",
+      "event": "5月25日国务院批复设立光明区，9月19日正式挂牌",
+      "source": "https://zh.wikipedia.org/wiki/光明区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "红花山公园",
+      "level": "",
+      "where": "公明",
+      "desc": "可远眺公明广场的市政公园",
+      "source": "https://zh.wikipedia.org/wiki/光明区"
+    },
+    {
+      "name": "光明农场大观园",
+      "level": "",
+      "where": "光明街道",
+      "desc": "光明奶牛场、光明华侨畜牧场所在地的农业观光园",
+      "source": "https://zh.wikipedia.org/wiki/光明区"
+    },
+    {
+      "name": "光明小镇",
+      "level": "",
+      "where": "",
+      "desc": "文旅小镇",
+      "source": "https://zh.wikipedia.org/wiki/光明区"
+    },
+    {
+      "name": "光明滑草游乐园",
+      "level": "",
+      "where": "",
+      "desc": "滑草休闲场所",
+      "source": "https://zh.wikipedia.org/wiki/光明区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "光明乳鸽",
+      "note": "光明拥有亚洲最大的养鸽基地，乳鸽是明星产品"
+    },
+    {
+      "name": "光明牛奶",
+      "note": "光明是国内最大的鲜奶出口基地"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "光明区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/光明区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "光明区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

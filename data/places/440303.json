@@ -1,0 +1,104 @@
+{
+  "adcode": "440303",
+  "name": "罗湖区",
+  "alias": "",
+  "level": "county",
+  "parent": "440300",
+  "center": [
+    114.123885,
+    22.555341
+  ],
+  "status": "草稿",
+  "summary": "罗湖区是深圳市辖区，1979年1月成立，是原深圳经济特区最早建成并城市化的区域。总面积约78.75平方公里，2020年常住人口114.38万，以服务业为主。罗湖口岸、文锦渡口岸及莲塘口岸均位于区内，是连接内地与香港的重要门户。",
+  "stats": {
+    "面积": "约78.75平方公里",
+    "人口": "114.38万（2020年第七次全国人口普查）",
+    "GDP": "2,390.26亿元（2019年）",
+    "人均GDP": "218,054元（2019年）",
+    "邻接": "南隔深圳河与香港北区相望，东邻盐田区，南连福田区，西北接龙岗区、龙华区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "罗湖区之名源于辖区内历史悠久的罗湖村。清末民初逐渐发展为深圳镇，深圳经济特区设立前名为“深圳墟”的原始聚落即位于今罗湖辖区。1953年宝安县城从南头迁至深圳墟。1979年深圳镇改制成立罗湖区，是深圳最早成立的区；1990年罗湖管理区与沙头角管理区合并组建新的罗湖区。1997年11月沙头角、盐田、梅沙从罗湖分出建立盐田区。",
+  "timeline": [
+    {
+      "period": "1979年",
+      "event": "深圳镇改制成立罗湖区，是深圳最早成立的区",
+      "source": "https://zh.wikipedia.org/wiki/罗湖区"
+    },
+    {
+      "period": "1981年",
+      "event": "深圳经济特区内全部区域划归罗湖区",
+      "source": "https://zh.wikipedia.org/wiki/罗湖区"
+    },
+    {
+      "period": "1990年",
+      "event": "罗湖管理区与沙头角管理区合并组建新的罗湖区",
+      "source": "https://zh.wikipedia.org/wiki/罗湖区"
+    },
+    {
+      "period": "1997年",
+      "event": "沙头角、盐田、梅沙分出设立盐田区",
+      "source": "https://zh.wikipedia.org/wiki/罗湖区"
+    },
+    {
+      "period": "1999年",
+      "event": "东门经整体改造正式确立为步行街区",
+      "source": "https://zh.wikipedia.org/wiki/罗湖区"
+    }
+  ],
+  "layout": "属丘陵地带，地貌起伏多变，坐拥东湖、洪湖、仙湖等天然淡水水体，深圳水库坐落于此。深圳最高峰梧桐山位于本区东部，西以红岭路与福田区相邻，东以梧桐山山脉与盐田区为界。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "东门步行街",
+      "level": "",
+      "where": "东门街道",
+      "desc": "深圳历史最悠久的商业街区，承载约三百年城镇发展历史",
+      "source": "https://zh.wikipedia.org/wiki/罗湖区"
+    },
+    {
+      "name": "地王大厦（信兴广场）",
+      "level": "",
+      "where": "地王商圈",
+      "desc": "曾长期是深圳第一摩天楼，见证“深圳速度”",
+      "source": "https://zh.wikipedia.org/wiki/罗湖区"
+    },
+    {
+      "name": "深圳国贸大厦",
+      "level": "",
+      "where": "人民南商圈",
+      "desc": "施工时创下“三天一层楼”纪录的地标建筑",
+      "source": "https://zh.wikipedia.org/wiki/罗湖区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "罗湖区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/罗湖区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "罗湖区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

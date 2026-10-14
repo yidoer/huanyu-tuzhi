@@ -1,0 +1,98 @@
+{
+  "adcode": "441624",
+  "name": "和平县",
+  "alias": "",
+  "level": "county",
+  "parent": "441600",
+  "center": [
+    114.941473,
+    24.44318
+  ],
+  "status": "草稿",
+  "summary": "和平县位于广东省东北部、东江上游，属河源市管辖，北与江西省龙南县、定南县相连。全县总面积2310平方公里，2020年第七次全国人口普查常住人口35.39万，以汉族客家人为主。明正德十三年（1518年）置县，因县内有和平洞得名；和平县是京九铁路入粤第一县。",
+  "stats": {
+    "面积": "2,310 平方公里",
+    "常住人口": "35.39 万（2020年第七次全国人口普查）",
+    "GDP": "36.84 亿元（2009年）",
+    "置县": "明正德十三年（1518年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "春秋战国时期和平属百越之地，前214年秦始皇平定南越后属南海郡龙川县地。明正德十三年（1518年）置和平县，因县内有和平洞而得名，另一说镇压三浰起义后命名，寄寓维持统治秩序的希望。1962-1988年属惠阳专区，1988年后属河源市管辖。",
+  "timeline": [
+    {
+      "period": "1518年",
+      "event": "明正德十三年置和平县",
+      "source": "https://zh.wikipedia.org/wiki/和平县"
+    },
+    {
+      "period": "1962-1988年",
+      "event": "属惠阳专区（地区）",
+      "source": "https://zh.wikipedia.org/wiki/和平县"
+    },
+    {
+      "period": "1988年",
+      "event": "属河源市管辖",
+      "source": "https://zh.wikipedia.org/wiki/和平县"
+    }
+  ],
+  "layout": "",
+  "customs": "和平县以汉族客家人为主，另有少数畲族和壮族。全县通用客家话，部分地区通行口音较接近粤语的本地土话。",
+  "sights": [
+    {
+      "name": "淞沪抗日和籍烈士纪念碑",
+      "level": "",
+      "where": "县内",
+      "desc": "纪念淞沪抗日的和籍烈士",
+      "source": "https://zh.wikipedia.org/wiki/和平县"
+    },
+    {
+      "name": "热水漂流",
+      "level": "",
+      "where": "县内",
+      "desc": "著名景点",
+      "source": "https://zh.wikipedia.org/wiki/和平县"
+    },
+    {
+      "name": "李田仙岩",
+      "level": "",
+      "where": "县内",
+      "desc": "著名景点",
+      "source": "https://zh.wikipedia.org/wiki/和平县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "和平牛肚胱",
+      "note": "和平闻名遐迩的特色美食"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "和平县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/和平县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "和平县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

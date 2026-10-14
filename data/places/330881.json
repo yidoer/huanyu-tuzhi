@@ -1,0 +1,90 @@
+{
+  "adcode": "330881",
+  "name": "江山市",
+  "alias": "",
+  "level": "county",
+  "parent": "330800",
+  "center": [
+    118.627879,
+    28.734674
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "三卿口制瓷作坊",
+      "level": "全国重点文物保护单位",
+      "where": "江山市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南坞杨氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "江山市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "江山文昌宫",
+      "level": "全国重点文物保护单位",
+      "where": "江山市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "木偶戏（廿八都木偶戏）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统戏剧类，项目编号 Ⅳ-92，申报地区或单位：浙江省江山市，保护单位：江山市文化馆（江山市非物质文化遗产保护中心）。"
+    },
+    {
+      "name": "婺剧",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-110，申报地区或单位：浙江省江山市，保护单位：江山婺剧研究院。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "江山市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江山市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江山市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

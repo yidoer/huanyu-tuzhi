@@ -1,0 +1,61 @@
+{
+  "adcode": "440781",
+  "name": "台山市",
+  "alias": "",
+  "level": "county",
+  "parent": "440700",
+  "center": [
+    112.793414,
+    22.250713
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [
+    {
+      "name": "广东音乐",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐类，项目编号 Ⅱ-49，申报地区或单位：广东省台山市，保护单位：广东省台山市文化馆。"
+    },
+    {
+      "name": "抬阁（芯子、铁枝、飘色）（台山浮石飘色）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-87，申报地区或单位：广东省台山市，保护单位：广东省台山市文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "台山市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/台山市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "台山市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

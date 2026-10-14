@@ -1,0 +1,126 @@
+{
+  "adcode": "445322",
+  "name": "郁南县",
+  "alias": "",
+  "level": "county",
+  "parent": "445300",
+  "center": [
+    111.535921,
+    23.237709
+  ],
+  "status": "草稿",
+  "summary": "郁南县位于西江西岸，由云浮市代管，东接云安区，南邻罗定市，西接广西苍梧县、岑溪市，北与封开县、德庆县隔江相望，县政府驻都城镇。原称西宁县，明万历五年（1577年）置县属罗定直隶州，1914年因与青海西宁同名且位于郁水（西江古称）之南，改名郁南县。2020年常住人口37.16万。",
+  "stats": {
+    "面积": "1,966 平方公里",
+    "人口": "常住人口 371,661 人（2020 年第七次人口普查）",
+    "方言": "粤语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "汉武帝元鼎六年（前111年）今郁南属苍梧郡端溪县域之部。西晋太康年间（280—289年）增设都罗县（县治在今都城镇）。南朝宋元嘉年间都罗、武城两县合并易名都城县。明万历四年（1576年）设罗定直隶州，辖新设置的西宁县。1958年11月郁南、罗定两县合并称罗南县，1961年4月恢复郁南县建制。1994年起由云浮市代管。",
+  "timeline": [
+    {
+      "period": "前111年",
+      "event": "汉武帝元鼎六年今郁南属苍梧郡端溪县",
+      "source": "https://zh.wikipedia.org/wiki/郁南县"
+    },
+    {
+      "period": "明 1576年",
+      "event": "万历四年设罗定直隶州，辖新置西宁县",
+      "source": "https://zh.wikipedia.org/wiki/郁南县"
+    },
+    {
+      "period": "1914年",
+      "event": "西宁县因同名改名郁南县",
+      "source": "https://zh.wikipedia.org/wiki/郁南县"
+    },
+    {
+      "period": "1961年",
+      "event": "罗南县撤销，恢复郁南县建制",
+      "source": "https://zh.wikipedia.org/wiki/郁南县"
+    }
+  ],
+  "layout": "",
+  "customs": "郁南县内连滩镇有华侨和聚居在港澳台的乡亲约二万人，是县内华侨、港澳台人士较集中的镇区。",
+  "sights": [
+    {
+      "name": "大湾古建筑群",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "郁南县",
+      "desc": "清、民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "磨刀山遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "郁南县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张公庙",
+      "level": "",
+      "where": "连滩镇",
+      "desc": "郁南著名古庙",
+      "source": "https://zh.wikipedia.org/wiki/郁南县"
+    },
+    {
+      "name": "大唐故康州刺史陈君墓志",
+      "level": "",
+      "where": "江口镇西坑村出土",
+      "desc": "被誉为岭南第二唐刻，藏于郁南县博物馆",
+      "source": "https://zh.wikipedia.org/wiki/郁南县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "禾楼舞",
+      "level": "国家级（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-53，申报地区或单位：广东省郁南县，保护单位：郁南县文化图书和博物馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "东坝蚕茧",
+      "note": "国家地理标志产品，种桑养蚕始于唐代，盛于明万历年间"
+    },
+    {
+      "name": "郁南无核砂糖橘",
+      "note": "国家地理标志产品，2002年在建城镇发现的优质无核品种培育推广"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "郁南县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/郁南县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "郁南县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/445300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

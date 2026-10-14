@@ -1,0 +1,65 @@
+{
+  "adcode": "350803",
+  "name": "永定区",
+  "alias": "",
+  "level": "county",
+  "parent": "350800",
+  "center": [
+    116.732691,
+    24.720442
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "西陂天后宫",
+      "level": "全国重点文物保护单位",
+      "where": "永定县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中央红色交通线旧址",
+      "level": "全国重点文物保护单位",
+      "where": "龙岩市永定区、长汀县，广东省汕头市金平区",
+      "desc": "1930～1934年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "永定区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/永定区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "永定区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,172 @@
+{
+  "adcode": "440882",
+  "name": "雷州市",
+  "alias": "",
+  "level": "county",
+  "parent": "440800",
+  "center": [
+    110.088275,
+    20.908523
+  ],
+  "status": "草稿",
+  "summary": "雷州市是湛江市代管的县级市，位于广东省西南端雷州半岛中部、两面临海，是广东省唯一一个县级的'国家历史文化名城'。历史悠久、文化底蕴深厚，为中国民间文化艺术之乡。面积3532平方公里，2021年末常住人口132.46万。",
+  "stats": {
+    "面积": "3532平方公里",
+    "人口": "132.46万（2021年末常住）",
+    "GDP": "309.67亿元（2018年）",
+    "别称": "国家历史文化名城、中国民间文化艺术之乡",
+    "海岸线": "长达406公里，有大小18个港口",
+    "方言": "雷州话（黎话，属闽语琼雷话），雷城话为雷州方言代表"
+  },
+  "climate": {
+    "气候类型": "热带海洋性气候，夏秋多台风雷暴雨，是世界第二雷区，年平均雷击天数两百多天，平均气温23度，年均降水量1172毫米"
+  },
+  "admin": "",
+  "history": "远在四五千年以前的新石器时代便有人类繁衍生息。公元前355年楚子熊恽受命镇粤，开石城建楚豁楼，为雷州建城之始。西汉设徐闻县，县治在今雷州城，隋开皇九年（589年）改置海康县。唐贞观八年（634年）改东合州为雷州，明洪武元年（1368年）设雷州府。1994年4月撤销海康县设立雷州市。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "雷祖祠",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "雷州市",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "唐氏墓群",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "雷州市",
+      "desc": "宋—清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "雷州西湖",
+      "level": "",
+      "where": "雷城",
+      "desc": "'雷阳八景'之西湖翠拥，与十贤祠相关",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    },
+    {
+      "name": "三元塔",
+      "level": "广东省文物保护单位",
+      "where": "雷城",
+      "desc": "'雷阳八景'之雁塔题名",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    },
+    {
+      "name": "天宁寺",
+      "level": "",
+      "where": "雷城",
+      "desc": "雷州重要古迹，存天宁寺石刻为省保",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    },
+    {
+      "name": "真武堂",
+      "level": "广东省文物保护单位",
+      "where": "雷城",
+      "desc": "雷州古迹",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    },
+    {
+      "name": "伏波祠",
+      "level": "广东省文物保护单位",
+      "where": "雷州",
+      "desc": "纪念东汉伏波将军马援南征交趾屯驻于此而建",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    }
+  ],
+  "people": [
+    {
+      "name": "寇准",
+      "era": "北宋",
+      "note": "被贬雷州，居'雷州十贤'之首",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    },
+    {
+      "name": "苏轼",
+      "era": "北宋",
+      "note": "贬谪经雷州，'十贤'之一",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    },
+    {
+      "name": "苏辙",
+      "era": "北宋",
+      "note": "贬谪雷州，'十贤'之一",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    },
+    {
+      "name": "秦观",
+      "era": "北宋",
+      "note": "贬谪雷州，'十贤'之一",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    },
+    {
+      "name": "李纲",
+      "era": "南宋",
+      "note": "贬谪雷州，'十贤'之一",
+      "source": "https://zh.wikipedia.org/wiki/雷州市"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "雷州歌",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-81，申报地区或单位：广东省雷州市，保护单位：雷州市雷歌研究会。"
+    },
+    {
+      "name": "雷剧",
+      "level": "国家级（第三批，2011）",
+      "note": "传统戏剧类，项目编号 Ⅳ-150，申报地区或单位：广东省雷州市，保护单位：雷州市名城雷剧演出有限公司。"
+    },
+    {
+      "name": "石雕（雷州石狗）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-56，申报地区或单位：广东省雷州市，保护单位：雷州市雷州民俗研究会。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "雷州黄牛",
+      "note": "品种优良，是雷州黄牛的繁育地"
+    },
+    {
+      "name": "海水珍珠",
+      "note": "雷州流沙镇被誉为珍珠第一村，海水珍珠年产量占全国一半多"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "雷州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/雷州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "雷州市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

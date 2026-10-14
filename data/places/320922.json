@@ -1,0 +1,109 @@
+{
+  "adcode": "320922",
+  "name": "滨海县",
+  "alias": "",
+  "level": "county",
+  "parent": "320900",
+  "center": [
+    119.828434,
+    33.989888
+  ],
+  "status": "草稿",
+  "summary": "滨海县是盐城市下辖的县，位于江苏省东北部，苏北灌溉总渠横贯县境，滨临黄海，海岸线44.6公里。全县面积1,915平方公里（陆地1,667.4平方公里、水域207平方公里），第七次人口普查常住人口82万（2020年）。因濒临黄海得名，1942年由潮南县更名而来，1966年析出响水县。",
+  "stats": {
+    "面积": "1,915 平方公里（陆地 1,667.4、水域 207）",
+    "人口": "82 万（第七次人口普查，2020 年）",
+    "海岸线": "44.6 公里",
+    "政府驻地": "坎南街道",
+    "方言": "滨阜方言",
+    "邮政编码": "224500"
+  },
+  "climate": {
+    "气候类型": "北亚热带向南暖温带过渡的湿润季风气候",
+    "特征": "冬冷夏热，四季分明，光照充足，无霜期较长，降水较充沛，雨热同季；旱涝、霜冻、冰雹等灾害时有发生",
+    "年均温": "14.1°C",
+    "年降水量": "949.5 毫米",
+    "年日照": "2,236.3 小时"
+  },
+  "admin": "",
+  "history": "早在西汉末年，县境西部就有人居住，隶徐州刺史部临淮郡淮浦县；隋唐时期属楚州山阳县。南宋嘉定七年（1214年）著名盐场天赐场建成，为两淮和海州地区最大的盐场。清雍正九年（1731年）建阜宁县，现县境为阜宁县东北境。1942年5月潮南县更名为滨海县；1949年11月阜东县与滨海县合并为新滨海县；1966年3月又析为滨海、响水两县；1983年起隶属盐城市。",
+  "timeline": [
+    {
+      "period": "1214年",
+      "event": "南宋嘉定七年天赐场建成，为两淮和海州地区最大盐场。",
+      "source": "https://zh.wikipedia.org/wiki/滨海县"
+    },
+    {
+      "period": "1731年",
+      "event": "清雍正九年建阜宁县，现县境为其东北境。",
+      "source": "https://zh.wikipedia.org/wiki/滨海县"
+    },
+    {
+      "period": "1942年",
+      "event": "潮南县更名为滨海县，县名始于此。",
+      "source": "https://zh.wikipedia.org/wiki/滨海县"
+    },
+    {
+      "period": "1949年",
+      "event": "阜东县与滨海县合并为新的滨海县。",
+      "source": "https://zh.wikipedia.org/wiki/滨海县"
+    },
+    {
+      "period": "1966年",
+      "event": "析为滨海、响水两县。",
+      "source": "https://zh.wikipedia.org/wiki/滨海县"
+    },
+    {
+      "period": "1983年",
+      "event": "实行市管县体制，滨海县隶属盐城市。",
+      "source": "https://zh.wikipedia.org/wiki/滨海县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "月亮湾旅游度假区",
+      "level": "",
+      "where": "滨海县沿海",
+      "desc": "滨海海滨旅游度假区。",
+      "source": "https://zh.wikipedia.org/wiki/滨海县"
+    },
+    {
+      "name": "顾正红烈士故居",
+      "level": "",
+      "where": "滨海县",
+      "desc": "烈士顾正红的故居。",
+      "source": "https://zh.wikipedia.org/wiki/滨海县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "滨海县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/滨海县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "滨海县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

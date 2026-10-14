@@ -1,0 +1,136 @@
+{
+  "adcode": "350429",
+  "name": "泰宁县",
+  "alias": "归化（旧名）",
+  "level": "county",
+  "parent": "350400",
+  "center": [
+    117.177522,
+    26.897995
+  ],
+  "status": "草稿",
+  "summary": "泰宁县是中国福建省三明市下辖的一个县，位于福建省西北部、武夷山脉中段支脉杉岭东南，居两省三地市交界处，总面积1,540平方公里，县政府驻杉城镇，常住人口104,071人（2020年普查）。北宋元祐元年（1086年）宋哲宗以孔子之宅府号「泰宁」赐名置县。县内大金湖以奇丽的水上丹霞闻名于世，为世界地质公园。",
+  "stats": {
+    "面积": "1,540 平方公里",
+    "人口": "104,071 人（第七次人口普查，2020 年）",
+    "方言": "泰宁话",
+    "邮政编码": "354400",
+    "电话区号": "0598"
+  },
+  "climate": {
+    "年均温": "约 15.7°C（1991—2020 年，泰宁站海拔 343 米）",
+    "1月均温": "6.9°C（极端最低 -10.6°C）",
+    "7月均温": "27.2°C（极端最高 39.9°C）",
+    "年降水量": "约 1,767 毫米"
+  },
+  "admin": "",
+  "history": "五代南唐保大四年（946年）废归化镇为归化场，中兴元年（958年）升为归化县，隶属建州。北宋元祐元年（1086年），宋哲宗以该县习俗淳厚、文风鼎盛，将孔子之宅的府号「泰宁」赐为新县名。元代属邵武路，明清属邵武府。泰宁是革命老区，1931年成立革命委员会并列入中央苏区版图，为21个中央苏区县之一，隶属闽赣省。1950年解放后属南平专区（第二行政督察区），1970年6月划归三明专区，1983年4月起隶属三明市。",
+  "timeline": [
+    {
+      "period": "958年",
+      "event": "南唐中兴元年升归化场为归化县。",
+      "source": "https://zh.wikipedia.org/wiki/泰宁县"
+    },
+    {
+      "period": "1086年",
+      "event": "宋哲宗赐孔子府号「泰宁」为新县名。",
+      "source": "https://zh.wikipedia.org/wiki/泰宁县"
+    },
+    {
+      "period": "1931年",
+      "event": "成立革命委员会，列入中央苏区版图。",
+      "source": "https://zh.wikipedia.org/wiki/泰宁县"
+    },
+    {
+      "period": "1970年",
+      "event": "划归三明专区。",
+      "source": "https://zh.wikipedia.org/wiki/泰宁县"
+    },
+    {
+      "period": "1983年",
+      "event": "隶属三明市。",
+      "source": "https://zh.wikipedia.org/wiki/泰宁县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "泰宁尚书第建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "泰宁县",
+      "desc": "明；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大金湖",
+      "level": "世界地质公园",
+      "where": "泰宁县",
+      "desc": "以奇丽的水上丹霞闻名于世。",
+      "source": "https://zh.wikipedia.org/wiki/泰宁县"
+    },
+    {
+      "name": "尚书第",
+      "level": "",
+      "where": "泰宁县杉城镇",
+      "desc": "中国江南保存完好、规模最大的明代民居建筑。",
+      "source": "https://zh.wikipedia.org/wiki/泰宁县"
+    },
+    {
+      "name": "猫儿山",
+      "level": "",
+      "where": "泰宁金湖湖畔",
+      "desc": "大金湖畔名山。",
+      "source": "https://zh.wikipedia.org/wiki/泰宁县"
+    },
+    {
+      "name": "甘露寺（泰宁）",
+      "level": "",
+      "where": "泰宁县",
+      "desc": "泰宁名刹。",
+      "source": "https://zh.wikipedia.org/wiki/泰宁县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "泰宁梅林戏",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-32，申报地区或单位：福建省泰宁县，保护单位：泰宁县梅林戏艺术传承保护中心。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "泰宁县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泰宁县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "泰宁县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

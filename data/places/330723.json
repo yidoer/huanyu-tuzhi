@@ -1,0 +1,90 @@
+{
+  "adcode": "330723",
+  "name": "武义县",
+  "alias": "",
+  "level": "county",
+  "parent": "330700",
+  "center": [
+    119.819159,
+    28.896563
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "延福寺",
+      "level": "全国重点文物保护单位",
+      "where": "金华市武义县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "俞源村古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "金华市武义县",
+      "desc": "元—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吕祖谦及家族墓",
+      "level": "全国重点文物保护单位",
+      "where": "武义县",
+      "desc": "宋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "婺州传统民居营造技艺（俞源村古建筑群营造技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-177，申报地区或单位：浙江省武义县，保护单位：武义县文化馆（武义县非物质文化遗产保护馆）。"
+    },
+    {
+      "name": "中药炮制技艺（武义寿仙谷中药炮制技艺）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-3，申报地区或单位：浙江省武义县，保护单位：金华寿仙谷药业有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "武义县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/武义县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "武义县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

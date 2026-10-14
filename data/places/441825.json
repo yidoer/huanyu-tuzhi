@@ -1,0 +1,106 @@
+{
+  "adcode": "441825",
+  "name": "连山壮族瑶族自治县",
+  "alias": "",
+  "level": "county",
+  "parent": "441800",
+  "center": [
+    112.086555,
+    24.567271
+  ],
+  "status": "草稿",
+  "summary": "连山壮族瑶族自治县位于清远市西北部，是广东三个少数民族自治县之一，也是全省唯一有壮族、瑶族两个少数民族聚居的自治县，少数民族占65%以上，县政府驻吉田镇。南梁天监五年（506年）置县，1962年9月26日经国务院批准成立连山壮族瑶族自治县。2021年末户籍人口12.47万。",
+  "stats": {
+    "面积": "1,265 平方公里",
+    "人口": "户籍人口 124,728 人（2021 年末）；常住人口 125,496 人",
+    "别称": "全省唯一壮族瑶族两个少数民族聚居的自治县",
+    "方言": "粤语、壮语、瑶语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "连山置县于南梁天监五年（506年）。隋仁寿元年（601年）为避太子杨广名讳，广泽县改称连山县。南宋绍兴六年曾废县为镇，十八年复设县改称程山县，元初复名连山县。清嘉庆二十一年升连山县为绥瑶直隶厅，宣统三年（1911年）复称连山县。1962年9月26日成立连山壮族瑶族自治县。",
+  "timeline": [
+    {
+      "period": "梁 506年",
+      "event": "天监五年置县",
+      "source": "https://zh.wikipedia.org/wiki/连山壮族瑶族自治县"
+    },
+    {
+      "period": "1962年",
+      "event": "9月26日成立连山壮族瑶族自治县",
+      "source": "https://zh.wikipedia.org/wiki/连山壮族瑶族自治县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "欧家梯田",
+      "level": "",
+      "where": "",
+      "desc": "连山梯田景观",
+      "source": "https://zh.wikipedia.org/wiki/连山壮族瑶族自治县"
+    },
+    {
+      "name": "大旭山瀑布群",
+      "level": "",
+      "where": "",
+      "desc": "连山瀑布群景区",
+      "source": "https://zh.wikipedia.org/wiki/连山壮族瑶族自治县"
+    },
+    {
+      "name": "鹰扬关",
+      "level": "",
+      "where": "",
+      "desc": "连山历史关隘",
+      "source": "https://zh.wikipedia.org/wiki/连山壮族瑶族自治县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "瑶族长鼓舞（小长鼓舞）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-60，申报地区或单位：广东省连山壮族瑶族自治县，保护单位：连山壮族瑶族自治县文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "连山大米",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "连山壮族瑶族自治县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/连山壮族瑶族自治县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "连山壮族瑶族自治县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

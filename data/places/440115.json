@@ -1,0 +1,69 @@
+{
+  "adcode": "440115",
+  "name": "南沙区",
+  "alias": "",
+  "level": "county",
+  "parent": "440100",
+  "center": [
+    113.53738,
+    22.794531
+  ],
+  "status": "草稿",
+  "summary": "南沙区位于广州市最南部珠江出海口，面积 783.86 平方公里，2005 年新设，2012 年南沙新区获批为第六个国家级新区。区内有广州港南沙港区和南沙湿地公园。",
+  "stats": {
+    "面积": "783.86 平方公里",
+    "人口": "84.66 万（2020 年第七次全国人口普查）",
+    "政府驻地": "南沙街道"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2005 年广州调整行政区划新设南沙区，由广州南沙经济技术开发区加上原番禺区的部分村落组成。2012 年 9 月广州南沙新区获批，成为第六个国家级开放开发新区。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "南沙湿地公园",
+      "level": "",
+      "where": "珠江出海口",
+      "desc": "羊城新八景之「湿地唱晚」",
+      "source": "https://zh.wikipedia.org/wiki/南沙区"
+    },
+    {
+      "name": "南沙港",
+      "level": "",
+      "where": "龙穴岛",
+      "desc": "广州港两大港区之一，2022 年广州港货物吞吐量 6.56 亿吨居全球第五",
+      "source": "https://zh.wikipedia.org/wiki/南沙区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "南沙区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南沙区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "南沙区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

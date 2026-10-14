@@ -1,0 +1,78 @@
+{
+  "adcode": "440783",
+  "name": "开平市",
+  "alias": "",
+  "level": "county",
+  "parent": "440700",
+  "center": [
+    112.692262,
+    22.366286
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "司徒美堂故居",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "开平市",
+      "desc": "1868年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开平风采堂",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "开平市",
+      "desc": "1914年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "灯会（泮村灯会）",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-81，申报地区或单位：广东省开平市，保护单位：开平市文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "开平市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/开平市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "开平市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,185 @@
+{
+  "adcode": "350623",
+  "name": "漳浦县",
+  "alias": "",
+  "level": "county",
+  "parent": "350600",
+  "center": [
+    117.614023,
+    24.117907
+  ],
+  "status": "草稿",
+  "summary": "漳浦县是福建省漳州市南部的一个县，位于福建东南沿海，是一个千年古县、全国文化先进县、人口大县、农业大县和海洋大县。面积1,981平方公里，常住人口646,838人（2020年普查），通行闽南语泉漳片漳州话漳浦腔。《闽书》有「金漳浦、银同安」之谚，故别称金浦。",
+  "stats": {
+    "面积": "1,981 平方公里",
+    "人口": "646,838 人（2020 年第七次人口普查）",
+    "民族": "以汉族为主，畲族约 1.86 万人",
+    "方言": "闽南语泉漳片漳州话漳浦腔",
+    "政府驻地": "绥安镇"
+  },
+  "climate": {
+    "1月均温": "13.8°C（1991—2020 年平均；均高 18.6°C、均低 10.7°C）",
+    "7月均温": "28.5°C（1991—2020 年平均；均高 32.9°C、均低 25.2°C）"
+  },
+  "admin": "",
+  "history": "唐垂拱二年（686年）析泉州龙溪县南部建置漳州，辖漳浦县，当时的漳州州境即漳浦县境。开元四年（716年）漳州州治及漳浦县治迁于李澳川（今绥安镇），天宝元年（742年）漳州改称漳浦郡，乾元元年（758年）复为漳州，乾元二年（759年）因漳浦发生大瘟疫，州治迁至龙溪古县治。明嘉靖九年（1530年）割二、三、四、五都置诏安县，嘉靖四十五年（1566年）割二十三都置海澄县；清嘉庆三年（1798年）割六都三十保置云霄厅。1949年9月23日漳浦县城被解放军接管。",
+  "timeline": [
+    {
+      "period": "686年",
+      "event": "唐垂拱二年置漳州，辖漳浦县。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    },
+    {
+      "period": "716年",
+      "event": "开元四年漳州州治及漳浦县治迁于李澳川（今绥安镇）。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    },
+    {
+      "period": "759年",
+      "event": "因大瘟疫，漳州州治从漳浦迁至龙溪古县治。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    },
+    {
+      "period": "1530年",
+      "event": "明嘉靖九年割二、三、四、五都置诏安县。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    },
+    {
+      "period": "1798年",
+      "event": "清嘉庆三年割六都三十保置云霄厅。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    },
+    {
+      "period": "1949年",
+      "event": "9月23日漳浦县城被解放军接管。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    }
+  ],
+  "layout": "",
+  "customs": "漳浦剪纸被列入国家级非物质文化遗产名录。境内有明清古城土堡30多座（赵家堡、诒安堡、六鳌古城）和明清至民国的方、圆土楼130多座（锦江楼、一德楼、均和楼、清晏楼等）。",
+  "sights": [
+    {
+      "name": "赵家堡—诒安堡",
+      "level": "全国重点文物保护单位",
+      "where": "漳浦县",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "漳浦文庙大成殿",
+      "level": "全国重点文物保护单位",
+      "where": "漳浦县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蓝廷珍府第",
+      "level": "全国重点文物保护单位",
+      "where": "漳浦县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "黄道周讲学处",
+      "level": "全国重点文物保护单位",
+      "where": "漳浦县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "六鳌古城",
+      "level": "",
+      "where": "漳浦县六鳌镇",
+      "desc": "明清古城土堡之一。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    },
+    {
+      "name": "锦江楼",
+      "level": "",
+      "where": "漳浦县",
+      "desc": "明清至民国方、圆土楼代表之一。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    },
+    {
+      "name": "黄道周纪念馆",
+      "level": "",
+      "where": "漳浦县",
+      "desc": "纪念明末学者黄道周。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    },
+    {
+      "name": "海月岩",
+      "level": "",
+      "where": "漳浦县",
+      "desc": "漳浦文物古迹。",
+      "source": "https://zh.wikipedia.org/wiki/漳浦县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "剪纸（漳浦剪纸）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-16，申报地区或单位：福建省漳浦县，保护单位：漳浦县文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "杜浔酥糖",
+      "note": "漳浦传统名点。"
+    },
+    {
+      "name": "红桃坑荔枝",
+      "note": "漳浦荔枝名品。"
+    },
+    {
+      "name": "高林红膏蟹（红鲟）",
+      "note": "漳浦特产膏蟹。"
+    },
+    {
+      "name": "金钟荔枝酒",
+      "note": "漳浦土特产。"
+    },
+    {
+      "name": "肉丸",
+      "note": "漳浦土特产。"
+    },
+    {
+      "name": "五香",
+      "note": "漳浦土特产小吃。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "漳浦县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/漳浦县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "漳浦县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

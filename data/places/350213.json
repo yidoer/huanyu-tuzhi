@@ -1,0 +1,87 @@
+{
+  "adcode": "350213",
+  "name": "翔安区",
+  "alias": "",
+  "level": "county",
+  "parent": "350200",
+  "center": [
+    118.242811,
+    24.637479
+  ],
+  "status": "草稿",
+  "summary": "翔安区2003年自同安区析出设立，位于厦门市东北部、台湾海峡西岸中部，东北与泉州市交界，南面与厦门岛、金门岛隔海相望，辖7个街道、2个镇。",
+  "stats": {
+    "面积": "411.50平方千米",
+    "人口": "2020年第七次全国人口普查常住人口578,255人",
+    "行政建制": "下辖7个街道、2个镇、1个农场"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "翔安的历史可追溯到晋太康三年（282年），属同安县翔风里和民安里。2003年4月26日从同安区析出5个镇设立翔安区，区名取翔风里、民安里各一字，意为吉祥平安。原属金门县的大嶝乡（大小嶝岛、角屿）现属翔安区大嶝街道管辖。",
+  "timeline": [
+    {
+      "period": "282年",
+      "event": "晋太康三年起属同安县翔风里和民安里。",
+      "source": "https://zh.wikipedia.org/wiki/翔安区"
+    },
+    {
+      "period": "2003年",
+      "event": "4月26日从同安区析出5个镇设立翔安区。",
+      "source": "https://zh.wikipedia.org/wiki/翔安区"
+    }
+  ],
+  "layout": "区人民政府驻祥福路2005号。福厦铁路过境预留翔安站，沈海高速设翔安出入口，与厦门岛之间有翔安隧道和翔安大桥；地铁3号线、4号线通至翔安机场。厦门翔安国际机场位于大嶝岛与小嶝岛之间填海区，规划4条跑道，建成后年旅客吞吐量近期4,000万人次。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "英雄三岛战地观光园",
+      "level": "国家3A级旅游景区",
+      "where": "大嶝街道",
+      "desc": "大嶝、小嶝、角屿三岛1958年炮战史迹园区。",
+      "source": "https://zh.wikipedia.org/wiki/翔安区"
+    },
+    {
+      "name": "大嶝小镇·台湾免税公园",
+      "level": "国家3A级旅游景区",
+      "where": "大嶝街道",
+      "desc": "对台小额商品交易市场所在。",
+      "source": "https://zh.wikipedia.org/wiki/翔安区"
+    },
+    {
+      "name": "香山风景名胜区",
+      "level": "省级风景名胜区",
+      "where": "香山街道",
+      "desc": "厦门两处省级风景名胜区之一。",
+      "source": "https://zh.wikipedia.org/wiki/翔安区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "翔安区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/翔安区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "翔安区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

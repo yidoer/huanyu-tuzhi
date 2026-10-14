@@ -1,0 +1,62 @@
+{
+  "adcode": "320303",
+  "name": "云龙区",
+  "alias": "",
+  "level": "county",
+  "parent": "320300",
+  "center": [
+    117.194589,
+    34.254805
+  ],
+  "status": "草稿",
+  "summary": "云龙区是江苏省徐州市所辖的市辖区，是徐州的政治、文化、商务中心和特大城市的核心区之一，徐州党、政、军机关所在地，西揽老城区、东跨新城区。区域总面积119.72平方公里，常住人口47.16万（2020年第七次人口普查）。区人民政府驻黄山街道和平大道66号。",
+  "stats": {
+    "面积": "119.72 平方公里",
+    "人口": "471,566 人（2020 年第七次人口普查）",
+    "政府驻地": "黄山街道和平大道66号"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "云龙区西揽老城区，东跨新城区，辖区内既有以淮海路和中山路地区为代表的旅游文化服务中心，又有建设中的以徐州新城区为代表的行政、商务中心。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "户部山古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "徐州市云龙区",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "云龙区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云龙区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "云龙区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

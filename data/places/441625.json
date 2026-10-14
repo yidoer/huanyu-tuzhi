@@ -1,0 +1,124 @@
+{
+  "adcode": "441625",
+  "name": "东源县",
+  "alias": "",
+  "level": "county",
+  "parent": "441600",
+  "center": [
+    114.742711,
+    23.789093
+  ],
+  "status": "草稿",
+  "summary": "东源县位于广东省东北部、东江中上游，属河源市管辖，与源城区共同组成历史上的河源县。全县总面积4070平方公里，是广东省面积第二大的县；2020年第七次全国人口普查常住人口34.83万，汉族客家人占绝大多数，是为纯客家县。华南地区最大的水库新丰江水库（万绿湖）在其境内。",
+  "stats": {
+    "面积": "4,070 平方公里（广东省面积第二大的县）",
+    "常住人口": "34.83 万（2020年第七次全国人口普查）",
+    "GDP": "113 亿元（2017年）"
+  },
+  "climate": {
+    "气候类型": "亚热带季风气候，气温高、湿度大、日照时间长、雨量充沛",
+    "年平均气温": "20.7℃",
+    "年平均降水量": "1,567-2,142.6 毫米，主要集中在4-6月",
+    "年均无霜期": "335-345 天"
+  },
+  "admin": "",
+  "history": "东源县地区历史上与源城区共同组成河源县，其历史可追溯到南朝齐时期。1988年河源撤县建市，将原河源县分成源城区和郊区；1993年撤销河源市郊区，改立东源县。",
+  "timeline": [
+    {
+      "period": "483年",
+      "event": "南朝齐时其地属新置的河源县",
+      "source": "https://zh.wikipedia.org/wiki/东源县"
+    },
+    {
+      "period": "1988年",
+      "event": "河源撤县建市，原河源县分出郊区",
+      "source": "https://zh.wikipedia.org/wiki/东源县"
+    },
+    {
+      "period": "1993年",
+      "event": "撤销河源市郊区，改立东源县",
+      "source": "https://zh.wikipedia.org/wiki/东源县"
+    }
+  ],
+  "layout": "县境北高南低，东西两侧多山，以丘陵为主：山地面积占全县总面积60%，河流、水库（含新丰江水库）水面占10%。",
+  "customs": "东源县汉族客家人占绝大多数，畲族主要分布在漳溪畲族乡，是为纯客家县。全县属客家话方言区，居民所操语言与源城话相近；东部黄村镇一带受兴华片客家话影响较大。客家围屋在县内有广泛分布。",
+  "sights": [
+    {
+      "name": "万绿湖风景区",
+      "level": "国家4A级旅游区",
+      "where": "县内",
+      "desc": "华南地区最大的水库新丰江水库所在",
+      "source": "https://zh.wikipedia.org/wiki/东源县"
+    },
+    {
+      "name": "新丰江国家森林公园",
+      "level": "国家森林公园",
+      "where": "县内",
+      "desc": "国家级森林公园",
+      "source": "https://zh.wikipedia.org/wiki/东源县"
+    },
+    {
+      "name": "苏家围客家旅游区",
+      "level": "",
+      "where": "县内",
+      "desc": "客家围屋旅游区",
+      "source": "https://zh.wikipedia.org/wiki/东源县"
+    },
+    {
+      "name": "南园古村",
+      "level": "",
+      "where": "县内",
+      "desc": "著名旅游景区",
+      "source": "https://zh.wikipedia.org/wiki/东源县"
+    },
+    {
+      "name": "黄龙岩",
+      "level": "",
+      "where": "县内",
+      "desc": "著名旅游景区",
+      "source": "https://zh.wikipedia.org/wiki/东源县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "板栗",
+      "note": "船塘镇有中国“板栗之乡”称号"
+    },
+    {
+      "name": "河源米粉",
+      "note": "米排粉，中国地理标志产品"
+    },
+    {
+      "name": "五指毛桃汤",
+      "note": "当地闻名的汤品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "东源县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东源县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "东源县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

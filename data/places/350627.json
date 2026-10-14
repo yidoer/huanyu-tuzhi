@@ -1,0 +1,161 @@
+{
+  "adcode": "350627",
+  "name": "南靖县",
+  "alias": "",
+  "level": "county",
+  "parent": "350600",
+  "center": [
+    117.365462,
+    24.516425
+  ],
+  "status": "草稿",
+  "summary": "南靖县位于福建省南部，是漳州市下辖县。面积1,962平方公里，常住人口305,259人（2020年普查）。县名取「南方安靖」之义，已有六百多年历史。境内田螺坑土楼群是福建土楼（世界文化遗产）的核心组成，云水谣古镇闻名遐迩。",
+  "stats": {
+    "面积": "1,962 平方公里（县城建成区面积 8.1 平方公里）",
+    "人口": "305,259 人（2020 年第七次人口普查）；汉族占 99.83%，另有少数客家人",
+    "GDP": "343.84 亿元（2021 年）",
+    "方言": "闽南话为主，约 4% 人口使用客家话（主要在梅林镇和书洋镇）",
+    "政府驻地": "山城镇"
+  },
+  "climate": {
+    "1月均温": "13.6°C（1991—2020 年平均；均高 19.3°C、均低 9.9°C）",
+    "7月均温": "28.6°C（1991—2020 年平均；均高 34.5°C、均低 24.6°C）"
+  },
+  "admin": "",
+  "history": "南北朝梁天监年间析晋安县地置兰水县，今南靖部分地区属之；隋开皇十二年（592年）兰水县并入龙溪县。元至治二年（1322年）析龙溪、龙岩、漳浦交界地域置南胜县，元代南胜县境相当于清代南靖县及平和县全境。元至正十六年（1355年）南胜县改名南靖县，县政府迁至靖城。民国27年（1938年）7月县政府迁至山城。1949年9月22日南靖县城被解放军接管。",
+  "timeline": [
+    {
+      "period": "1322年",
+      "event": "元至治二年析龙溪、龙岩、漳浦交界地域置南胜县。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    },
+    {
+      "period": "1355年",
+      "event": "元至正十六年南胜县改名为南靖县，意「南方安靖」，县政府迁至靖城。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    },
+    {
+      "period": "1518年",
+      "event": "明正德十三年划清宁、新安2里共12图置平和县。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    },
+    {
+      "period": "1938年",
+      "event": "7月县政府迁至山城。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    },
+    {
+      "period": "2021年",
+      "event": "全年GDP为343.84亿元，比上年增长4.5%。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    }
+  ],
+  "layout": "",
+  "customs": "南靖为农业大县，主产茶叶、兰花、香蕉和食用菌，被中国农学会特产经济委员会授予「中国兰花之乡」「中国香蕉之乡」称号；2007年4月天宝香蕉获得产品地理标志保护。",
+  "sights": [
+    {
+      "name": "德远堂",
+      "level": "全国重点文物保护单位",
+      "where": "南靖县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "五更寮土高炉群",
+      "level": "全国重点文物保护单位",
+      "where": "南靖县",
+      "desc": "1958年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "云水谣古镇",
+      "level": "",
+      "where": "南靖县",
+      "desc": "南靖著名旅游景点。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    },
+    {
+      "name": "乐土亚热带原始雨林",
+      "level": "",
+      "where": "南靖县",
+      "desc": "南靖亚热带原始雨林景点。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    },
+    {
+      "name": "鹅仙洞",
+      "level": "",
+      "where": "南靖县",
+      "desc": "亚热带原始雨林景点。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    },
+    {
+      "name": "虎伯寮",
+      "level": "国家级自然保护区",
+      "where": "南靖县",
+      "desc": "南靖虎伯寮亚热带原始雨林。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    },
+    {
+      "name": "文昌塔",
+      "level": "",
+      "where": "南靖县",
+      "desc": "南靖旅游景点。",
+      "source": "https://zh.wikipedia.org/wiki/南靖县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "客家土楼营造技艺",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统技艺类，项目编号 Ⅷ-28，申报地区或单位：福建省南靖县，保护单位：南靖县非物质文化遗产保护传承展演中心。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "天宝香蕉",
+      "note": "中国地理标志产品，南靖为「中国香蕉之乡」。"
+    },
+    {
+      "name": "茶叶",
+      "note": "南靖主要农产品。"
+    },
+    {
+      "name": "食用菌",
+      "note": "南靖主要农产品。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "南靖县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南靖县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "南靖县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

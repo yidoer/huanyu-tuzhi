@@ -1,0 +1,129 @@
+{
+  "adcode": "440224",
+  "name": "仁化县",
+  "alias": "",
+  "level": "county",
+  "parent": "440200",
+  "center": [
+    113.748627,
+    25.088226
+  ],
+  "status": "草稿",
+  "summary": "仁化县位于广东省北部，是粤湘赣三省交接处，东接江西省崇义县、大余县，北邻湖南省汝城县，南距韶关市区50公里，县城南面的丹霞山是著名旅游风景区，是世界地理学上丹霞地貌的命名地。南朝齐年间（479—502年）始建仁化县，距今1500多年。2020年常住人口18.6万。",
+  "stats": {
+    "面积": "2,223 平方公里",
+    "人口": "户籍人口 24.5 万（2019 年）；常住人口 186,009 人（2020 年普查）",
+    "别称": "丹霞地貌命名地",
+    "矿产": "煤、铅、锌、钨、铁、铜、铀等40余种，境内有全国最大铅锌矿凡口铅锌矿"
+  },
+  "climate": {
+    "气候类型": "中亚热带季风气候，冬春冷，夏秋热",
+    "气温": "年平均气温 19.6℃",
+    "降水": "年平均降雨量 1,619.6 毫米",
+    "无霜期": "305 天"
+  },
+  "admin": "",
+  "history": "前207年南越王赵佗在仁化北端筑城，为南越北端隘口。南齐（479年）始置仁化县，属湘州始兴郡；502年梁朝撤销并入曲江县；688年唐朝垂拱四年复置，隶属韶州。2004年原属曲江县的周田、黄坑、大桥三镇并入仁化县。",
+  "timeline": [
+    {
+      "period": "前207年",
+      "event": "南越王赵佗在仁化北端筑城（今城口镇）",
+      "source": "https://zh.wikipedia.org/wiki/仁化县"
+    },
+    {
+      "period": "南齐 479年",
+      "event": "始置仁化县",
+      "source": "https://zh.wikipedia.org/wiki/仁化县"
+    },
+    {
+      "period": "唐 688年",
+      "event": "垂拱四年复置仁化县，隶属韶州",
+      "source": "https://zh.wikipedia.org/wiki/仁化县"
+    },
+    {
+      "period": "2004年",
+      "event": "周田、黄坑、大桥三镇并入仁化县",
+      "source": "https://zh.wikipedia.org/wiki/仁化县"
+    }
+  ],
+  "layout": "地形大致北高南低，以山地丘陵为主，山地约占70%、丘陵约20%、小平原约10%；东北湘粤赣交界的万时山海拔1,559.3米为全县最高点；南面有大面积红色砂岩丹霞地貌，面积达290平方公里。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "云龙寺塔",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "韶关市仁化县",
+      "desc": "唐；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "双峰寨",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "仁化县",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "丹霞山摩崖石刻",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "仁化县",
+      "desc": "宋—民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "丹霞山",
+      "level": "世界地质公园、国家级风景名胜区、国家AAAA级景区",
+      "where": "县城南面",
+      "desc": "世界地理学上丹霞地貌的命名地，有阳元石、阴元石等奇景",
+      "source": "https://zh.wikipedia.org/wiki/仁化县"
+    },
+    {
+      "name": "韶石山",
+      "level": "",
+      "where": "周田镇",
+      "desc": "距韶关市区25公里，相传舜帝南巡登此奏韶乐而得名",
+      "source": "https://zh.wikipedia.org/wiki/仁化县"
+    },
+    {
+      "name": "万时山",
+      "level": "",
+      "where": "湘粤赣交界处",
+      "desc": "海拔1,559.3米，全县最高点",
+      "source": "https://zh.wikipedia.org/wiki/仁化县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "仁化白毛茶",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "仁化县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/仁化县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "仁化县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

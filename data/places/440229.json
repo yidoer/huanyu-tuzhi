@@ -1,0 +1,143 @@
+{
+  "adcode": "440229",
+  "name": "翁源县",
+  "alias": "",
+  "level": "county",
+  "parent": "440200",
+  "center": [
+    114.131289,
+    24.353887
+  ],
+  "status": "草稿",
+  "summary": "翁源县位于韶关市东南部，因处于北江支流翁江之源而得名，东与连平县相连，南与新丰县毗邻，西与英德市、曲江区交界，北与始兴县、江西省接壤。是广东历史上16个最早建制县之一，古有仙邑之称，素有粤北南大门之称，是三华李的故乡、全国最大国兰生产基地，号称中国三华李之乡、中国九仙桃之乡、中国兰花之乡。2020年常住人口32.25万。",
+  "stats": {
+    "面积": "2,175 平方公里（一说2,234）",
+    "人口": "常住人口 322,482 人（2020 年第七次人口普查）",
+    "别称": "仙邑、粤北南大门、中国三华李之乡、中国九仙桃之乡、中国兰花之乡",
+    "方言": "客家话"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "新石器时代已有人类活动。梁承圣三年（554年）析浈阳县地置翁源县，属东衡州始兴郡，是广东历史上16个最早建制县之一。元至元十五年（1278年）并入曲江县，大德五年（1301年）复县。明清属韶州府，建制未变。明洪武元年曾易名岑水县，不久复名。1949年后历属北江、粤北、韶关专区（地区），今属韶关市。",
+  "timeline": [
+    {
+      "period": "梁 554年",
+      "event": "承圣三年析浈阳县地置翁源县",
+      "source": "https://zh.wikipedia.org/wiki/翁源县"
+    },
+    {
+      "period": "元 1278年",
+      "event": "翁源县并入曲江县，1301年复县",
+      "source": "https://zh.wikipedia.org/wiki/翁源县"
+    },
+    {
+      "period": "1949年",
+      "event": "翁源解放，后属韶关市至今",
+      "source": "https://zh.wikipedia.org/wiki/翁源县"
+    }
+  ],
+  "layout": "属半山区丘陵地带，群山环抱，地势自东北向西南倾斜，境内千米以上山峰13座，最高峰七星墩海拔1,300米；喀斯特溶洞众多，已发现较大溶洞107个。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "东华山风景区",
+      "level": "",
+      "where": "",
+      "desc": "翁源旅游名胜，有东华寺",
+      "source": "https://zh.wikipedia.org/wiki/翁源县"
+    },
+    {
+      "name": "书堂石遗址",
+      "level": "",
+      "where": "",
+      "desc": "翁源古迹遗址",
+      "source": "https://zh.wikipedia.org/wiki/翁源县"
+    },
+    {
+      "name": "八卦围",
+      "level": "",
+      "where": "",
+      "desc": "翁源客家围屋",
+      "source": "https://zh.wikipedia.org/wiki/翁源县"
+    },
+    {
+      "name": "湖心坝客家群楼",
+      "level": "",
+      "where": "",
+      "desc": "翁源客家民居群",
+      "source": "https://zh.wikipedia.org/wiki/翁源县"
+    },
+    {
+      "name": "兰花长廊",
+      "level": "",
+      "where": "",
+      "desc": "全国最大国兰生产基地的兰花观光带",
+      "source": "https://zh.wikipedia.org/wiki/翁源县"
+    },
+    {
+      "name": "三华李观光园",
+      "level": "",
+      "where": "",
+      "desc": "三华李之乡的果园观光区",
+      "source": "https://zh.wikipedia.org/wiki/翁源县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "三华李",
+      "note": "国家地理标志产品，岭南夏令果王"
+    },
+    {
+      "name": "九仙桃",
+      "note": "翁源特产桃，中国九仙桃之乡"
+    },
+    {
+      "name": "沙田柚",
+      "note": "翁源特产水果"
+    },
+    {
+      "name": "马牯塘莲",
+      "note": "翁源特产莲藕"
+    },
+    {
+      "name": "竹篙薯",
+      "note": "翁源特产"
+    },
+    {
+      "name": "溪黄草",
+      "note": "翁源药材特产"
+    },
+    {
+      "name": "兰花",
+      "note": "全国最大国兰生产基地，兰花长廊闻名"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "翁源县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/翁源县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "翁源县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

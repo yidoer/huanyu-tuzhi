@@ -1,0 +1,188 @@
+{
+  "adcode": "440403",
+  "name": "斗门区",
+  "alias": "",
+  "level": "county",
+  "parent": "440400",
+  "center": [
+    113.297739,
+    22.209117
+  ],
+  "status": "草稿",
+  "summary": "斗门区为珠海市下辖市辖区，地处珠江三角洲西南端、珠海市西部，东临中山市，南连金湾区，西、北与江门市接壤。全区面积约674.8平方公里，2020年常住人口约60.89万。斗门赵姓人口众多，源于南宋皇室曾逃难至此；白蕉海鲈为中国地理标志产品，斗门是中国海鲈养殖重镇。",
+  "stats": {
+    "面积": "674.8 平方公里",
+    "人口": "60.88 万（常住人口，infobox）；608,899 人（2020 年第七次全国人口普查）",
+    "政府驻地": "井岸镇",
+    "方言": "粤语四邑话（俗称斗门话）、水上话（蜑家话）、客家话",
+    "邮编": "519100"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "宋朝以前斗门一带称黄字围，属新会潮居都；南宋绍兴二十二年（1152年）黄杨山附近岛屿划归香山县，仍称潮居乡。明洪武十四年（1381年）潮居乡改称黄梁都，清光绪六年（1880年）改称黄梁镇。1925年起属中山县，1965年7月19日经国务院批准成立斗门县，隶属佛山地区。1983年7月斗门县归属珠海经济特区，成为珠海唯一的市辖县；2001年4月国务院批准撤县建区，同年12月斗门区正式挂牌成立。",
+  "timeline": [
+    {
+      "period": "1152年",
+      "event": "黄杨山附近岛屿划归香山县，仍称潮居乡",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "period": "1381年",
+      "event": "明朝改香山县潮居乡为黄梁都",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "period": "1965年",
+      "event": "经国务院批准成立斗门县，隶属广东省佛山地区",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "period": "1983年",
+      "event": "斗门县归属珠海经济特区，成为珠海唯一的市辖县",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "period": "2001年",
+      "event": "国务院批准斗门撤县建区，12月斗门区正式挂牌",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    }
+  ],
+  "layout": "",
+  "customs": "每年端午节前后黄杨河上举行珠海国际龙舟大赛，配合美食节、文艺展演和水乡生态休闲游；每年元宵节在井岸举行民间艺术大巡游。",
+  "sights": [
+    {
+      "name": "御温泉度假村",
+      "level": "",
+      "where": "斗门区",
+      "desc": "斗门十景之一",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "name": "黄杨山",
+      "level": "",
+      "where": "斗门区",
+      "desc": "斗门名山，山上有金台寺",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "name": "金台寺",
+      "level": "",
+      "where": "黄杨山",
+      "desc": "位于黄杨山上的著名寺院",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "name": "菉猗堂",
+      "level": "",
+      "where": "斗门区",
+      "desc": "斗门十景之一，与赵氏皇族历史相关",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "name": "十里莲江",
+      "level": "",
+      "where": "斗门区",
+      "desc": "斗门十景之一",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "name": "斗门古街",
+      "level": "",
+      "where": "斗门镇",
+      "desc": "骑楼风貌的历史街区",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "name": "尖峰山森林公园",
+      "level": "",
+      "where": "斗门区",
+      "desc": "斗门十景之一",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "name": "灯笼沙水乡",
+      "level": "",
+      "where": "斗门区",
+      "desc": "水乡风情景区",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    },
+    {
+      "name": "排山古村",
+      "level": "",
+      "where": "斗门区",
+      "desc": "斗门十景之一",
+      "source": "https://zh.wikipedia.org/wiki/斗门区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "装泥鱼习俗",
+      "level": "国家级（第三批，2011）",
+      "note": "民俗类，项目编号 Ⅹ-141，申报地区或单位：广东省珠海市斗门区，保护单位：珠海市斗门区文化馆（珠海市斗门区非物质文化遗产保护中心）。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "白蕉海鲈",
+      "note": "中国地理标志产品，斗门为全国最大海鲈生产基地"
+    },
+    {
+      "name": "禾虫",
+      "note": "当地特产"
+    },
+    {
+      "name": "蔗子狸",
+      "note": "当地特产"
+    },
+    {
+      "name": "斗门南美白对虾",
+      "note": "当地特产"
+    },
+    {
+      "name": "黄金凤鳝",
+      "note": "当地特产"
+    },
+    {
+      "name": "白藤莲藕",
+      "note": "当地特产"
+    },
+    {
+      "name": "黄沙蚬",
+      "note": "当地特产"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "斗门区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斗门区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "斗门区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,69 @@
+{
+  "adcode": "441802",
+  "name": "清城区",
+  "alias": "",
+  "level": "county",
+  "parent": "441800",
+  "center": [
+    113.048698,
+    23.688976
+  ],
+  "status": "草稿",
+  "summary": "清城区是清远市委、市政府所在地，位于广东省中部、北江中下游，前身清远县建于秦朝、汉元鼎六年（前111年）置中宿县，1988年撤县建市时设立，总面积1,333.8平方公里，区政府驻凤城街道。清远市别称凤城即源于清城区。2020年常住人口112.51万（含高新区），户籍人口78.57万。",
+  "stats": {
+    "面积": "1,333.8 平方公里",
+    "人口": "常住人口 112.51 万、户籍人口 78.57 万（2020 年，含高新区）",
+    "别称": "凤城",
+    "方言": "粤语、客家话"
+  },
+  "climate": {},
+  "admin": "下辖4个街道办事处、4个镇",
+  "history": "汉元鼎六年（前111年）置中宿县，因境内有中宿峡得名。梁武帝期间置清远郡，隋开皇十年（590年）废郡置清远县。1988年1月7日国务院批准撤销清远县设立清远市，原清远县分置清城、清郊两区。2003年撤并街道设立凤城、东城、洲心、横荷四个街道；2009年清新县飞来峡镇划归清城区。",
+  "timeline": [
+    {
+      "period": "前111年",
+      "event": "汉元鼎六年置中宿县",
+      "source": "https://zh.wikipedia.org/wiki/清城区"
+    },
+    {
+      "period": "隋 590年",
+      "event": "废清远郡置清远县",
+      "source": "https://zh.wikipedia.org/wiki/清城区"
+    },
+    {
+      "period": "1988年",
+      "event": "撤清远县设清远市，分置清城区",
+      "source": "https://zh.wikipedia.org/wiki/清城区"
+    },
+    {
+      "period": "2009年",
+      "event": "清新县飞来峡镇划归清城区",
+      "source": "https://zh.wikipedia.org/wiki/清城区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "清城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/清城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "清城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

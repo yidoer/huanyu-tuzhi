@@ -1,0 +1,124 @@
+{
+  "adcode": "441621",
+  "name": "紫金县",
+  "alias": "",
+  "level": "county",
+  "parent": "441600",
+  "center": [
+    115.184383,
+    23.633744
+  ],
+  "status": "草稿",
+  "summary": "紫金县位于广东中部、东江中游东岸，属河源市管辖。全县面积3627平方公里，2020年第七次全国人口普查常住人口46.91万，以汉族客家人为主，全县通用客家话，属纯客家县。明隆庆三年（1569年）置永安县，民国3年（1914年）因县名与福建永安县重复改名紫金县，因县城有紫金山而得名。",
+  "stats": {
+    "面积": "3,627 平方公里",
+    "常住人口": "46.91 万（2020年第七次全国人口普查）",
+    "GDP": "46.7 亿元（2007年）",
+    "置县": "1569年（永安县）、1914年更现名"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "紫金地域春秋时期属百越地，战国属楚国，秦代起属南海郡博罗、龙川两县地。明嘉靖年间归善、长乐两县农民矿工起义不断，以归善县古名都、宽得都和长乐县琴江都为大本营；为保安靖，明隆庆三年（1569年）朝廷批准割三都之地设立永安县，取“永远安定”之意，属惠州府。民国3年（1914年）因与福建永安县重名改名紫金县。1988年改属河源市。",
+  "timeline": [
+    {
+      "period": "1569年",
+      "event": "明隆庆三年置永安县，属惠州府",
+      "source": "https://zh.wikipedia.org/wiki/紫金县"
+    },
+    {
+      "period": "1914年",
+      "event": "因重名改名紫金县，属潮循道",
+      "source": "https://zh.wikipedia.org/wiki/紫金县"
+    },
+    {
+      "period": "1988年",
+      "event": "改属河源市",
+      "source": "https://zh.wikipedia.org/wiki/紫金县"
+    }
+  ],
+  "layout": "",
+  "customs": "紫金县以汉族客家人为主，全县通用客家话，属纯客家县。清末时紫金县古竹镇沿岸和龙窝镇韩江、琴江沿岸等地曾模仿东江渔民嫁娶习俗而有“花船舞”；陂头镇和紫城镇每逢春节有“纸马舞”表演。",
+  "sights": [
+    {
+      "name": "御临门温泉度假村",
+      "level": "",
+      "where": "九和镇",
+      "desc": "九和温泉景区",
+      "source": "https://zh.wikipedia.org/wiki/紫金县"
+    },
+    {
+      "name": "武顿山",
+      "level": "",
+      "where": "县内",
+      "desc": "著名景点",
+      "source": "https://zh.wikipedia.org/wiki/紫金县"
+    },
+    {
+      "name": "白溪水库风景区",
+      "level": "",
+      "where": "县内",
+      "desc": "著名景点",
+      "source": "https://zh.wikipedia.org/wiki/紫金县"
+    }
+  ],
+  "people": [
+    {
+      "name": "孙鼎标",
+      "era": "明末清初",
+      "note": "响应紫金解元钟丁先的抗清义举，与永安县令王孙兰大小百十战",
+      "source": "https://zh.wikipedia.org/wiki/紫金县"
+    },
+    {
+      "name": "李荣泰",
+      "era": "近代",
+      "note": "受孙中山所托在县内组织讨伐袁世凯的义军，事败被杀",
+      "source": "https://zh.wikipedia.org/wiki/紫金县"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "花朝戏",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-75，申报地区或单位：广东省紫金县，保护单位：紫金县花朝戏传承发展中心。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "紫金牛肉丸",
+      "note": "紫金闻名遐迩的特色美食"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "紫金县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/紫金县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "紫金县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

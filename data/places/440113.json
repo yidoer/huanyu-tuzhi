@@ -1,0 +1,89 @@
+{
+  "adcode": "440113",
+  "name": "番禺区",
+  "alias": "",
+  "level": "county",
+  "parent": "440100",
+  "center": [
+    113.364619,
+    22.938582
+  ],
+  "status": "草稿",
+  "summary": "番禺区位于广州市南部，面积 529.94 平方公里，是 2000 多年前古番禺城得名之地。区内有余荫山房、莲花山等名胜，长隆旅游度假区亦在此，是广州南部的卫星城区。",
+  "stats": {
+    "面积": "529.94 平方公里",
+    "人口": "265.84 万（2020 年第七次全国人口普查）",
+    "政府驻地": "市桥街道"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "番禺是广州最早建城时的名称，秦置番禺城。汉末南海郡治曾迁至今番禺沙湾附近。汉武帝征服南越后派使者沿百越人所开航路拓展海上航线，番禺为海上丝绸之路始发港。2005 年调整区划后南部析出南沙区。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "沙湾留耕堂",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "广州市番禺区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "余荫山房",
+      "level": "全国重点文物保护单位（文中提及）",
+      "where": "南村镇",
+      "desc": "清代岭南名园",
+      "source": "https://zh.wikipedia.org/wiki/番禺区"
+    },
+    {
+      "name": "莲花山",
+      "level": "",
+      "where": "东部",
+      "desc": "山上明代莲花塔为古迹，莲花山码头有高速双体船往返南沙与香港",
+      "source": "https://zh.wikipedia.org/wiki/番禺区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "传统中医药文化（潘高寿传统中药文化）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统医药类，项目编号 Ⅸ-11，申报地区或单位：广东省广州潘高寿药业股份有限公司，保护单位：广州白云山潘高寿药业股份有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "番禺区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/番禺区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "番禺区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,159 @@
+{
+  "adcode": "440703",
+  "name": "蓬江区",
+  "alias": "",
+  "level": "county",
+  "parent": "440700",
+  "center": [
+    113.07859,
+    22.59677
+  ],
+  "status": "草稿",
+  "summary": "蓬江区为江门市下辖市辖区、市政府所在地，南部是江门市区核心区域，也是江门城市发展的源头。全区面积约321.97平方公里，2021年常住人口86.57万。区内有五邑大学、陈白沙祠、启明里等文教与历史地标，北面规划建设约138平方公里的滨江新区。",
+  "stats": {
+    "面积": "321.97 平方公里",
+    "人口": "86.57 万（2021 年常住人口）；户籍人口53.33 万",
+    "GDP": "724.45 亿元（2020 年），人均 84,928 元",
+    "政府驻地": "环市街道（区人民政府驻建设二路）",
+    "邮编": "529051"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "秦汉为番禺县辖地，三国后为新会县辖地。1951年1月12日从新会县江门镇析置江门市，1977年新会县外海公社及荷塘公社的潮连岛并入江门市。1984年正式设立江门市郊区，1994年8月更名为蓬江区至今。2002年新会市棠下、杜阮、荷塘三个镇并入蓬江区。",
+  "timeline": [
+    {
+      "period": "1951年",
+      "event": "1月12日从新会县江门镇析置江门市",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "period": "1984年",
+      "event": "正式设立江门市郊区",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "period": "1994年",
+      "event": "8月江门市郊区更名为蓬江区",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "period": "2002年",
+      "event": "新会市棠下、杜阮、荷塘三镇并入蓬江区",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "period": "2006年",
+      "event": "在蓬江区北面开始建设约138平方公里的滨江新区",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    }
+  ],
+  "layout": "下辖3个街道办事处、3个镇（环市、白沙、潮连3街道和棠下、荷塘、杜阮3镇），北面另有滨江新区功能片区。东部隔西江与顺德、中山相望，潮连岛为蓬江区最大岛。",
+  "customs": "长堤风貌街保留旧城商业街风貌；启明里为百年华侨历史老街区，已活化为江门新的网红打卡地。",
+  "sights": [
+    {
+      "name": "陈白沙祠",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "江门市蓬江区",
+      "desc": "明—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "启明里",
+      "level": "国家级旅游休闲街区",
+      "where": "跃进路旁",
+      "desc": "百年华侨历史老街区",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "name": "叱石山风景区",
+      "level": "",
+      "where": "杜阮镇",
+      "desc": "山上有观音像与叱石寺",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "name": "长堤风貌街",
+      "level": "",
+      "where": "旧城区",
+      "desc": "保留超过三公里骑楼街的历史街区",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "name": "江门中山纪念堂",
+      "level": "",
+      "where": "江门中山公园",
+      "desc": "纪念孙中山的建筑",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "name": "良溪古镇",
+      "level": "",
+      "where": "棠下镇",
+      "desc": "珠玑巷移民南迁的重要中转古村，有良溪罗氏大宗祠",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "name": "五邑华侨广场",
+      "level": "",
+      "where": "院士路北侧",
+      "desc": "设市美术馆、市博物馆（五邑华侨历史博物馆）、市文化馆和城市规划馆",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    },
+    {
+      "name": "新宁铁路北街站旧址",
+      "level": "",
+      "where": "北街",
+      "desc": "中国最早民办铁路新宁铁路的遗存",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    }
+  ],
+  "people": [
+    {
+      "name": "陈白沙（陈献章）",
+      "era": "明",
+      "note": "明代心学宗师，白沙乡人，区内有陈白沙祠（纪念馆）与陈白沙墓",
+      "source": "https://zh.wikipedia.org/wiki/蓬江区"
+    }
+  ],
+  "heritage": [
+    {
+      "name": "龙舞（荷塘纱龙）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-4，申报地区或单位：广东省江门市蓬江区，保护单位：江门市蓬江区荷塘镇公共服务中心。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "蓬江区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蓬江区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "蓬江区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

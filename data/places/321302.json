@@ -1,0 +1,130 @@
+{
+  "adcode": "321302",
+  "name": "宿城区",
+  "alias": "",
+  "level": "county",
+  "parent": "321300",
+  "center": [
+    118.278984,
+    33.937726
+  ],
+  "status": "草稿",
+  "summary": "宿城区是江苏省宿迁市的市辖区，宿迁市主城区，是宿迁政治、经济、文化、教育、国际商务、金融和交通中心。地处淮海经济区中部，属陇海经济带、沿海经济带、沿江经济带交叉辐射区，京杭大运河、古黄河穿越城区，境内有骆马湖、洪泽湖。区域总面积916.7平方公里，常住人口845,147人（2020年第七次人口普查）。",
+  "stats": {
+    "面积": "916.7 平方公里",
+    "人口": "845,147 人（2020 年第七次人口普查，占宿迁市的 16.95%）",
+    "政府驻地": "双庄街道成子湖路1号",
+    "邮政编码": "223800",
+    "电话区号": "0527",
+    "车牌": "苏N"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "宿城因是宿迁的主城区而得名。秦置下相县，属泗水郡，治所在今宿迁市西南古城，《史记》载「项籍者，下相人也」，项羽为下相人。东晋时置宿预县，县城遗址在今宿城区郑楼镇古城山南麓。1996年撤销县级宿迁市设立地级宿迁市，原县级宿迁市分为宿城区、宿豫县；2004年撤销宿豫县设立宿豫区，其原所辖7个乡镇和泗阳县的5个乡镇以及泗洪县的1个乡镇划入宿城区；2013年6月宿豫区蔡集镇、王官集镇交由宿城区托管，其中蔡集镇于2021年3月正式划归宿城区。",
+  "timeline": [
+    {
+      "period": "秦代",
+      "event": "置下相县，属泗水郡，项羽为下相人。",
+      "source": "https://zh.wikipedia.org/wiki/宿城区"
+    },
+    {
+      "period": "东晋",
+      "event": "置宿预县，县城遗址在今宿城区郑楼镇古城山南麓。",
+      "source": "https://zh.wikipedia.org/wiki/宿城区"
+    },
+    {
+      "period": "1996年",
+      "event": "地级宿迁市设立，原县级宿迁市分为宿城区、宿豫县。",
+      "source": "https://zh.wikipedia.org/wiki/宿城区"
+    },
+    {
+      "period": "2004年",
+      "event": "宿豫县撤县设区，其原所辖7个乡镇及泗阳县5个乡镇、泗洪县1个乡镇划入宿城区。",
+      "source": "https://zh.wikipedia.org/wiki/宿城区"
+    },
+    {
+      "period": "2013年",
+      "event": "6月宿豫区蔡集镇、王官集镇交由宿城区托管。",
+      "source": "https://zh.wikipedia.org/wiki/宿城区"
+    },
+    {
+      "period": "2021年",
+      "event": "3月蔡集镇正式划归宿城区。",
+      "source": "https://zh.wikipedia.org/wiki/宿城区"
+    }
+  ],
+  "layout": "宿城区地处淮海经济区中部，京杭大运河、古黄河穿越城区，境内有骆马湖、洪泽湖。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "洋河地下酒窖",
+      "level": "全国重点文物保护单位",
+      "where": "宿迁市宿城区",
+      "desc": "1960－1975年；其他。",
+      "source": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "项王故里",
+      "level": "",
+      "where": "宿城区",
+      "desc": "宿城区名胜古迹，项羽故里。",
+      "source": "https://zh.wikipedia.org/wiki/宿城区"
+    },
+    {
+      "name": "极乐律院",
+      "level": "",
+      "where": "宿城区",
+      "desc": "宿城区名胜古迹。",
+      "source": "https://zh.wikipedia.org/wiki/宿城区"
+    },
+    {
+      "name": "骆马湖",
+      "level": "",
+      "where": "宿城区（西北）",
+      "desc": "宿城区境内湖泊。",
+      "source": "https://zh.wikipedia.org/wiki/宿城区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "苏北大鼓",
+      "level": "国家级（第五批，2021）",
+      "note": "曲艺类，项目编号 Ⅴ-131，申报地区或单位：江苏省宿迁市宿城区，保护单位：宿迁市宿城区文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "宿城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宿城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "宿城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/321300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

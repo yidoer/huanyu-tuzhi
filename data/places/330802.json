@@ -1,0 +1,66 @@
+{
+  "adcode": "330802",
+  "name": "柯城区",
+  "alias": "",
+  "level": "county",
+  "parent": "330800",
+  "center": [
+    118.873041,
+    28.944539
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [
+    {
+      "name": "传统面食制作技艺（邵永丰麻饼制作技艺）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-160，申报地区或单位：浙江省衢州市柯城区，保护单位：浙江邵永丰成正食品有限公司。"
+    },
+    {
+      "name": "婺州窑陶瓷烧制技艺（婺州窑衢州白瓷烧制技艺）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-214，申报地区或单位：浙江省衢州市柯城区，保护单位：衢州火神瓷业有限公司。"
+    },
+    {
+      "name": "农历二十四节气（九华立春祭）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "民俗类，项目编号 Ⅹ-68，申报地区或单位：浙江省衢州市柯城区，保护单位：衢州市柯城区文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "柯城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/柯城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "柯城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

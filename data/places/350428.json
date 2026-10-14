@@ -1,0 +1,114 @@
+{
+  "adcode": "350428",
+  "name": "将乐县",
+  "alias": "镛州（古称）",
+  "level": "county",
+  "parent": "350400",
+  "center": [
+    117.473558,
+    26.728667
+  ],
+  "status": "草稿",
+  "summary": "将乐县是福建省三明市下辖的一个县，位于福建省西北部，是历史古县、原中央苏区县，也是中国南方重点林业县和「中国毛竹之乡」，县政府驻古镛镇。全县面积2,247平方公里，常住人口144,943人（2020年普查），人口约17万，有汉族、畲族等16个民族。境内玉华洞为第四批国家重点风景名胜区。",
+  "stats": {
+    "面积": "2,247 平方公里",
+    "人口": "144,943 人（第七次人口普查，2020 年）；全县人口约 17 万",
+    "民族": "汉族、畲族、回族、苗族、满族、土家族、侗族、布依族、壮族、蒙古族等 16 个民族",
+    "方言": "邵将语将乐话",
+    "别称": "中国毛竹之乡",
+    "邮政编码": "353300",
+    "电话区号": "0598"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "将乐置县于三国吴永安三年（260年），属建安郡，是福建早期建制的古县。五代殷天德元年（943年）升为镛州，南唐保大四年（946年）废州为县。明成化六年（1470年）改属延平府。南朝宋、齐时曾为将乐县开国子封国（食邑300户）。1950年后先后归属福建省第二专区、南平专区、南平地区、三明地区，1983年起为三明市所辖。",
+  "timeline": [
+    {
+      "period": "260年",
+      "event": "三国吴永安三年置将乐县，属建安郡。",
+      "source": "https://zh.wikipedia.org/wiki/将乐县"
+    },
+    {
+      "period": "943年",
+      "event": "五代殷天德元年升为镛州，946年废州为县。",
+      "source": "https://zh.wikipedia.org/wiki/将乐县"
+    },
+    {
+      "period": "1470年",
+      "event": "明成化六年改属延平府。",
+      "source": "https://zh.wikipedia.org/wiki/将乐县"
+    },
+    {
+      "period": "1983年",
+      "event": "属三明市管辖。",
+      "source": "https://zh.wikipedia.org/wiki/将乐县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "岩仔洞遗址",
+      "level": "全国重点文物保护单位",
+      "where": "将乐县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "玉华洞",
+      "level": "国家重点风景名胜区（第四批）",
+      "where": "将乐县",
+      "desc": "当地重要旅游景点，为第四批国家重点风景名胜区之一。",
+      "source": "https://zh.wikipedia.org/wiki/将乐县"
+    },
+    {
+      "name": "龙栖山",
+      "level": "",
+      "where": "将乐县",
+      "desc": "三明市主要旅游风景区之一。",
+      "source": "https://zh.wikipedia.org/wiki/将乐县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "竹纸制作技艺",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-71，申报地区或单位：福建省将乐县，保护单位：将乐县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "将乐县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/将乐县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "将乐县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

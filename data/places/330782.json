@@ -1,0 +1,123 @@
+{
+  "adcode": "330782",
+  "name": "义乌市",
+  "alias": "",
+  "level": "county",
+  "parent": "330700",
+  "center": [
+    120.074911,
+    29.306863
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "古月桥",
+      "level": "全国重点文物保护单位",
+      "where": "金华市义乌市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "黄山八面厅",
+      "level": "全国重点文物保护单位",
+      "where": "金华市义乌市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "义乌大安寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "义乌市",
+      "desc": "北宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "赤岸朱宅建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "义乌市",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "雅端村古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "义乌市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "塘下方大宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "义乌市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "陈望道故居",
+      "level": "全国重点文物保护单位",
+      "where": "金华市义乌市",
+      "desc": "1891年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "金华道情",
+      "level": "国家级（第二批，2008）",
+      "note": "曲艺类，项目编号 Ⅴ-78，申报地区或单位：浙江省义乌市，保护单位：义乌市文化馆（义乌市非物质文化遗产保护中心）。"
+    },
+    {
+      "name": "传统制糖技艺（义乌红糖制作技艺）",
+      "level": "国家级（第四批，2014）",
+      "note": "传统技艺类，项目编号 Ⅷ-231，申报地区或单位：浙江省义乌市，保护单位：义乌市五亭现代农业开发有限公司。"
+    },
+    {
+      "name": "传统中医药文化（朱丹溪中医药文化）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统医药类，项目编号 Ⅸ-11，申报地区或单位：浙江省金华市义乌市，保护单位：义乌市中医医院（义乌市中医医院医共体、义乌市朱丹溪中医院）。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "义乌市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/义乌市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "义乌市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,92 @@
+{
+  "adcode": "440310",
+  "name": "坪山区",
+  "alias": "",
+  "level": "county",
+  "parent": "440300",
+  "center": [
+    114.338441,
+    22.69423
+  ],
+  "status": "草稿",
+  "summary": "坪山区是深圳市东北部市辖区，2009年由龙岗区划出成立坪山新区，2016年10月正式设立行政区，2017年1月7日挂牌。总面积166平方公里，2021年末常住人口56.65万。坪山区是客家人进入深圳的主要聚居地、深圳客家文化主要发源地和传承地，有大万世居、龙田世居等客家围屋。",
+  "stats": {
+    "面积": "166平方公里",
+    "人口": "56.65万（2021年末）",
+    "GDP": "701.66亿元（2018年）",
+    "方言": "全区通用客家话",
+    "邻接": "东靠惠州市大亚湾区，南连大鹏半岛，西邻盐田港，北面是龙岗区中心城"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "坪山区辖地历史上长期属于归善县—惠阳县，抗日战争时期东江纵队长期以此为中心进行游击运动。1998年与龙岗、横岗、大鹏等地一同从惠阳县划归宝安县，1993年至2016年归龙岗区管辖。2009年6月30日成立坪山新区，2016年10月16日调整为坪山区。本土文化坪山麒麟舞、腰鼓舞分别列入省、市级非物质文化遗产。",
+  "timeline": [
+    {
+      "period": "抗日战争时期",
+      "event": "东江纵队以坪山为中心进行游击运动",
+      "source": "https://zh.wikipedia.org/wiki/坪山区"
+    },
+    {
+      "period": "2009年",
+      "event": "6月30日成立坪山新区（功能区）",
+      "source": "https://zh.wikipedia.org/wiki/坪山区"
+    },
+    {
+      "period": "2016年",
+      "event": "10月16日调整为坪山区，街道划分为6个",
+      "source": "https://zh.wikipedia.org/wiki/坪山区"
+    },
+    {
+      "period": "2017年",
+      "event": "1月7日坪山区正式挂牌成立",
+      "source": "https://zh.wikipedia.org/wiki/坪山区"
+    }
+  ],
+  "layout": "",
+  "customs": "本土文化坪山麒麟舞、腰鼓舞分别被列入省、市级非物质文化遗产保护项目；坪山客家还保存打醮等传统礼俗。",
+  "sights": [
+    {
+      "name": "大万世居",
+      "level": "",
+      "where": "",
+      "desc": "清代客家先民的围村（客家围屋）",
+      "source": "https://zh.wikipedia.org/wiki/坪山区"
+    },
+    {
+      "name": "龙田世居",
+      "level": "",
+      "where": "",
+      "desc": "客家围屋",
+      "source": "https://zh.wikipedia.org/wiki/坪山区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "坪山区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/坪山区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "坪山区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

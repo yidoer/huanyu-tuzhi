@@ -1,0 +1,157 @@
+{
+  "adcode": "440306",
+  "name": "宝安区",
+  "alias": "",
+  "level": "county",
+  "parent": "440300",
+  "center": [
+    113.828671,
+    22.754741
+  ],
+  "status": "草稿",
+  "summary": "宝安区是深圳市西北部市辖区，1992年11月11日设立，地处珠江出海口东岸，与广州南沙区对望，是深圳与广州唯一邻接的区域。现管辖面积553.82平方公里，2024年末常住人口460.33万。区内有深圳宝安国际机场，前海合作区部分地块位于区内。",
+  "stats": {
+    "面积": "553.82平方公里",
+    "人口": "460.33万（2024年末）",
+    "GDP": "5,430.03亿元（2025年）",
+    "方言": "围头话",
+    "邻接": "位于深圳西北部、珠江出海口东岸，与广州市南沙区对望"
+  },
+  "climate": {
+    "气候类型": "亚热带季风气候，平均气温22℃，年降雨量1,926毫米"
+  },
+  "admin": "",
+  "history": "宝安因旧县境北有宝山，寓“得宝而安”之意得名。上古为百越之地，东晋年间置宝安县，范围包括今深圳和香港。明中叶改称新安县，1914年复名宝安县。1979年宝安县改制深圳市，1981年恢复宝安县建制辖经济特区外地区。1992年11月11日撤销宝安县分设宝安、龙岗两区。2016年龙华街道等地分出设立龙华区。",
+  "timeline": [
+    {
+      "period": "东晋",
+      "event": "置宝安县，范围包括今深圳和香港",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "period": "明",
+      "event": "中叶改为新安县，取“革故鼎新，去危为安”之意",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "period": "1914年",
+      "event": "新安县复名宝安县",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "period": "1992年",
+      "event": "11月11日撤销宝安县，设立宝安区",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "period": "2010年",
+      "event": "7月1日宝安区划入深圳经济特区范围",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "period": "2016年",
+      "event": "龙华、大浪、民治、观湖等6街道分出设立龙华区",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    }
+  ],
+  "layout": "地势东高西低，最高为羊台山山顶海拔587米；西部海岸线长30.62公里，多泥岸和平原，属珠江三角洲一部分；东部龙华、石岩等地以丘陵地貌和盆地为主。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "凤凰山",
+      "level": "",
+      "where": "福永街道",
+      "desc": "山下凤凰古村是文天祥族人后裔的祖居和民居，始建于宋末大德年间",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "name": "曾氏大宗祠",
+      "level": "",
+      "where": "",
+      "desc": "深圳建筑规模最大的广府祠堂，现建筑为清嘉庆三年（1798）扩建",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "name": "永兴桥",
+      "level": "市级重点文物保护单位",
+      "where": "",
+      "desc": "深圳唯一的一座古代三孔石拱桥，始建于清康熙年间",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "name": "西乡北帝古庙",
+      "level": "",
+      "where": "西乡街道",
+      "desc": "建于明朝万历年间，内奉玄天上帝",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "name": "海上田园",
+      "level": "",
+      "where": "",
+      "desc": "集生态景观、度假休闲于一体的旅游综合区",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "name": "欢乐港湾",
+      "level": "",
+      "where": "宝安中心区",
+      "desc": "湾区之光摩天轮（亚洲最高海景摩天轮）与湾区之声演艺中心坐落于此",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    },
+    {
+      "name": "西湾红树林公园",
+      "level": "",
+      "where": "",
+      "desc": "滨海栈道与红树林湿地",
+      "source": "https://zh.wikipedia.org/wiki/宝安区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "狮舞（上川黄连胜醒狮舞）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-5，申报地区或单位：广东省深圳市宝安区，保护单位：深圳市新安上合股份合作公司。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "沙井蚝",
+      "note": "沙井街道出产的牡蛎是深圳重要水产品，蚝业是区内主要农业产业"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "宝安区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宝安区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "宝安区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

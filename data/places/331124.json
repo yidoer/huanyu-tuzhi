@@ -1,0 +1,101 @@
+{
+  "adcode": "331124",
+  "name": "松阳县",
+  "alias": "",
+  "level": "county",
+  "parent": "331100",
+  "center": [
+    119.485292,
+    28.449937
+  ],
+  "status": "草稿",
+  "summary": "松阳县是浙江省丽水市下辖的县，位于浙江省西南部，东连莲都区，南接龙泉市、云和县，西北靠遂昌县，东北与金华武义县接壤。始建于东汉建安四年（199年），分章安县南乡置松阳县，属会稽郡，是丽水地区建置最早的县份。",
+  "stats": {
+    "面积": "1,400.7 平方公里（一说 1,406 平方公里）",
+    "人口": "常住人口 20.49 万（2020 年普查）",
+    "建制": "199 年（东汉建安四年）",
+    "邮政编码": "323400",
+    "电话区号": "578",
+    "车牌": "浙K"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "松阳县始建于东汉建安四年（199年），分章安县南乡置县，属会稽郡，是丽水地区建置最早的县份。1958年11月21日撤销松阳县，原辖境域并入遂昌县；1982年1月30日复置松阳县，属丽水地区。",
+  "timeline": [
+    {
+      "period": "199年",
+      "event": "东汉建安四年分章安县南乡置松阳县，为丽水地区最早建置的县份。",
+      "source": "https://zh.wikipedia.org/wiki/松阳县"
+    },
+    {
+      "period": "1958年",
+      "event": "11月21日撤销松阳县并入遂昌县。",
+      "source": "https://zh.wikipedia.org/wiki/松阳县"
+    },
+    {
+      "period": "1982年",
+      "event": "1月30日复置松阳县。",
+      "source": "https://zh.wikipedia.org/wiki/松阳县"
+    }
+  ],
+  "layout": "松阳县下辖3街道5镇10乡1民族乡，县人民政府驻西屏街道府前街1号。235国道过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "松阳延庆寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "丽水市松阳县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "詹宝兄弟牌坊",
+      "level": "全国重点文物保护单位",
+      "where": "松阳县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "高腔（松阳高腔）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-7，申报地区或单位：浙江省松阳县，保护单位：松阳县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "松阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/松阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "松阳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/331100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

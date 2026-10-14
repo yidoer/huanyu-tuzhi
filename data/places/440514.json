@@ -1,0 +1,102 @@
+{
+  "adcode": "440514",
+  "name": "潮南区",
+  "alias": "",
+  "level": "county",
+  "parent": "440500",
+  "center": [
+    116.423607,
+    23.249798
+  ],
+  "status": "草稿",
+  "summary": "潮南区是汕头市市辖区，2003年1月由原潮阳市分出，位于潮汕平原中心地带，东临南海，西接普宁市，南邻惠来县，北与潮阳区接壤，是广东省著名侨乡之一。地形特征为“一山一江一平原”，是中国文具生产重要基地。",
+  "stats": {
+    "面积": "596.42 平方公里",
+    "人口": "123.16 万（2020 年第七次全国人口普查）",
+    "GDP": "455.08 亿元（2024 年初核）",
+    "设立": "2003 年（由原潮阳市分出）",
+    "海岸线": "14.7 公里",
+    "最高峰": "雷岭大山，海拔 521 米",
+    "气候": "年平均气温 21.6℃，年平均降水量 1,700 毫米左右",
+    "方言": "潮阳话为主；客家方言主要分布在雷岭镇全境",
+    "特色产业": "日用化工、文具、纺织服装、内衣、旅游用品；“雅倩”“拉芳”“金万年”等品牌"
+  },
+  "climate": {
+    "气候类型": "南亚热带季风气候；年平均气温21.6℃，年平均降水量1,700毫米左右，雨季多集中在4至9月"
+  },
+  "admin": "",
+  "history": "2003年1月29日，析潮阳市峡山、司马浦、陈店、仙城、两英、红场、雷岭、胪岗、成田、沙陇、田心、井都12个镇设潮南区，并入汕头市，同年3月31日正式挂牌办公。2004年3月，峡山镇改为峡山街道，沙陇、田心两镇合并为陇田镇。",
+  "timeline": [
+    {
+      "period": "2003年",
+      "event": "析潮阳市12个镇设潮南区，并入汕头市",
+      "source": "https://zh.wikipedia.org/wiki/潮南区"
+    },
+    {
+      "period": "2004年",
+      "event": "峡山镇改为峡山街道，沙陇、田心两镇合并为陇田镇",
+      "source": "https://zh.wikipedia.org/wiki/潮南区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "仙城翠峰岩景区",
+      "level": "",
+      "where": "仙城镇",
+      "desc": "仙城山地岩景",
+      "source": "https://zh.wikipedia.org/wiki/潮南区"
+    },
+    {
+      "name": "仙城仙湖景区",
+      "level": "",
+      "where": "仙城镇",
+      "desc": "又名仙城八角亭、仙城半天佛仙湖文物风景区",
+      "source": "https://zh.wikipedia.org/wiki/潮南区"
+    },
+    {
+      "name": "鹅地温泉",
+      "level": "",
+      "where": "雷岭镇",
+      "desc": "雷岭镇温泉",
+      "source": "https://zh.wikipedia.org/wiki/潮南区"
+    },
+    {
+      "name": "田心湾沙滩浴场",
+      "level": "",
+      "where": "陇田镇",
+      "desc": "东部沿海带状沙滩地上的浴场",
+      "source": "https://zh.wikipedia.org/wiki/潮南区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "潮南区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/潮南区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "潮南区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

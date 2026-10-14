@@ -1,0 +1,168 @@
+{
+  "adcode": "330700",
+  "name": "金华市",
+  "alias": "",
+  "level": "city",
+  "parent": "330000",
+  "center": [
+    119.649506,
+    29.089524
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "太平天国侍王府",
+      "level": "全国重点文物保护单位",
+      "where": "金华市",
+      "desc": "1861年；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天宁寺大殿",
+      "level": "全国重点文物保护单位",
+      "where": "金华市",
+      "desc": "宋—元；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "铁店窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "金华市",
+      "desc": "宋、元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "法隆寺经幢",
+      "level": "全国重点文物保护单位",
+      "where": "金华市",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "七家厅",
+      "level": "全国重点文物保护单位",
+      "where": "金华市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "寺平村乡土建筑",
+      "level": "全国重点文物保护单位",
+      "where": "金华市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "黄初平（黄大仙）传说",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-39，申报地区或单位：浙江省金华市，保护单位：金华黄大仙文化研究会。"
+    },
+    {
+      "name": "婺剧",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-110，申报地区或单位：浙江省金华市，保护单位：浙江婺剧艺术研究院（浙江婺剧团）。"
+    },
+    {
+      "name": "金华道情",
+      "level": "国家级（第二批，2008）",
+      "note": "曲艺类，项目编号 Ⅴ-78，申报地区或单位：浙江省金华市，保护单位：金华市非遗保护和信息中心。"
+    },
+    {
+      "name": "酿造酒传统酿造技艺（金华酒传统酿造技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-145，申报地区或单位：浙江省金华市，保护单位：金华酒行业协会。"
+    },
+    {
+      "name": "绿茶制作技艺（婺州举岩）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-148，申报地区或单位：浙江省金华市，保护单位：浙江采云间茶业有限公司。"
+    },
+    {
+      "name": "火腿制作技艺（金华火腿腌制技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-166，申报地区或单位：浙江省金华市，保护单位：金华火腿行业协会。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "330702",
+      "name": "婺城区"
+    },
+    {
+      "adcode": "330703",
+      "name": "金东区"
+    },
+    {
+      "adcode": "330723",
+      "name": "武义县"
+    },
+    {
+      "adcode": "330726",
+      "name": "浦江县"
+    },
+    {
+      "adcode": "330727",
+      "name": "磐安县"
+    },
+    {
+      "adcode": "330781",
+      "name": "兰溪市"
+    },
+    {
+      "adcode": "330782",
+      "name": "义乌市"
+    },
+    {
+      "adcode": "330783",
+      "name": "东阳市"
+    },
+    {
+      "adcode": "330784",
+      "name": "永康市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "金华市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/金华市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "金华市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

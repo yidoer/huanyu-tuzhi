@@ -1,0 +1,62 @@
+{
+  "adcode": "440204",
+  "name": "浈江区",
+  "alias": "",
+  "level": "county",
+  "parent": "440200",
+  "center": [
+    113.599224,
+    24.803977
+  ],
+  "status": "草稿",
+  "summary": "浈江区是韶关市委、市政府所在地，韶关市政治、经济、文化中心，位于韶关市区东北部、武江与浈江以东，因浈江而得名，面积572.1平方公里，区政府驻东河街道。武江、浈江在境内会合后称北江。2020年常住人口36.43万。",
+  "stats": {
+    "面积": "572.1 平方公里",
+    "人口": "常住人口 364,319 人（2020 年第七次人口普查）",
+    "别称": "韶关市政治、经济、文化中心"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2004年8月以前韶关市区以河为界分北江、浈江、武江三区，2004年原浈江区与北江区合并为现浈江区；同年8月曲江县撤县设区，原属曲江县的犁市、花坪两镇划入本区。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "风采楼",
+      "level": "",
+      "where": "",
+      "desc": "位于浈江区的韶关标志性古楼",
+      "source": "https://zh.wikipedia.org/wiki/浈江区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "浈江区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浈江区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "浈江区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

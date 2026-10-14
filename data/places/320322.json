@@ -1,0 +1,145 @@
+{
+  "adcode": "320322",
+  "name": "沛县",
+  "alias": "",
+  "level": "county",
+  "parent": "320300",
+  "center": [
+    116.937182,
+    34.729044
+  ],
+  "status": "草稿",
+  "summary": "沛县是江苏省徐州市下辖的县，因古有「沛泽」而得名，东滨微山湖，是汉高祖刘邦和多位汉初开国功臣的故乡，相传也是朱元璋的祖籍，有「汉汤沐邑，明先世家」之称。区域总面积1,576平方公里，2020年末总人口103.83万。刘邦册封的18个王中有沛籍10人，故有「千古龙飞地，帝王将相乡」之称。",
+  "stats": {
+    "面积": "1,576 平方公里",
+    "人口": "1,038,337 人（2020 年第七次人口普查）；2020 年末总人口 103.83 万",
+    "邻接": "东滨微山湖与山东省微山县毗连，北接鱼台县，西邻丰县，南临铜山区",
+    "煤炭探明储量": "约 23.7 亿吨，煤田 14 处（大型 8 处、中型 3 处、小型 3 处）",
+    "政府驻地": "沛公路2号"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "春秋战国时期沛地属宋国，宋灭后楚国得沛地设县。秦时置沛县，属泗水郡。西汉拆分秦泗水郡建沛郡，沛县为汉高祖汤沐邑；东汉时郡改为沛国。三国时曹操将原沛国绝大部分划归谯郡，郡治迁至北部沛县；北齐天宝元年（550）撤销沛郡，沛县隶属彭城郡。隋唐时隶属徐州，宋金和议后入金，金天兴二年（1233）沛地升格称源州；元代属济宁府、济宁州，明清时隶属徐州、徐州府。1992年沛县被评选为全国「武术之乡」。",
+  "timeline": [
+    {
+      "period": "秦",
+      "event": "置沛县，属泗水郡。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "period": "西汉",
+      "event": "建沛郡，沛县为汉高祖汤沐邑。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "period": "东汉",
+      "event": "沛郡改为沛国。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "period": "1233年",
+      "event": "金天兴二年沛地升格称源州。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "period": "明清",
+      "event": "沛县隶属徐州、徐州府。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "period": "1992年",
+      "event": "沛县被评选为全国「武术之乡」。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    }
+  ],
+  "layout": "",
+  "customs": "沛人自秦末汉初即尚食狗肉，此风俗和汉朝开国元勋樊哙的职业——屠狗颇有渊源。沛县狗肉以凉食为主，食时用手撕肉而不用刀切。",
+  "sights": [
+    {
+      "name": "歌风台",
+      "level": "省级重点保护文物",
+      "where": "沛县",
+      "desc": "公元前196年刘邦平定英布叛乱后回故里，饮酒作《大风歌》，后人建台纪念，内保存汉、元、现代三块大风歌碑。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "name": "泗水亭公园",
+      "level": "",
+      "where": "沛县城区",
+      "desc": "因泗水亭得名，泗水亭因刘邦曾任泗水亭长而命名，公园内有泗水亭、泗水亭碑、琉璃井等古迹。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "name": "晓明楼",
+      "level": "省级重点文物保护单位",
+      "where": "沛县初级中学校园内",
+      "desc": "前身为法国传教士修建的天主教堂与晓明教会学校，神职人员楼始建于1919年，中西合璧砖混结构，现为校史博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    }
+  ],
+  "people": [
+    {
+      "name": "刘邦",
+      "era": "汉初",
+      "note": "汉高祖，沛县为其中汤沐邑，曾回故里作《大风歌》。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "name": "樊哙",
+      "era": "汉初",
+      "note": "汉朝开国元勋，职业屠狗，沛人尚食狗肉之风俗与其颇有渊源。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "name": "朱元璋",
+      "era": "明初",
+      "note": "相传其祖籍在沛县，沛县因此有「明先世家」之称。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "name": "阎尔梅",
+      "era": "明末清初",
+      "note": "明末抗清名士，墓在沛县朱寨西北刘河崖村，为省级文物保护单位。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    },
+    {
+      "name": "吕布",
+      "era": "东汉末",
+      "note": "汉末名将，沛县文化馆内有传为其足迹所留的射戟台。",
+      "source": "https://zh.wikipedia.org/wiki/沛县"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "沛县狗肉",
+      "note": "沛人自秦末汉初尚食狗肉，狗肉以凉食为主，食时用手撕肉不用刀切。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "沛县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沛县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "沛县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江苏省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江苏省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

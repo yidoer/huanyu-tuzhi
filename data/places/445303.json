@@ -1,0 +1,99 @@
+{
+  "adcode": "445303",
+  "name": "云安区",
+  "alias": "",
+  "level": "county",
+  "parent": "445300",
+  "center": [
+    112.005609,
+    23.073152
+  ],
+  "status": "草稿",
+  "summary": "云安区是云浮市辖区，面积1,172.4平方公里，区政府驻六都镇。云安县是全国绿化模范县和广东省林业生态县，区内第一高峰为大云雾山。1996年1月成立云安县，2014年9月经国务院同意撤县设区。2019年末户籍人口34.63万。",
+  "stats": {
+    "面积": "1,172.4 平方公里",
+    "人口": "户籍人口 346,336 人（2019 年末）",
+    "别称": "全国绿化模范县、广东省林业生态县"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "周代为百越地。西汉元鼎六年（前111年）区境属端溪县。唐开元十八年（730年）复置勤州，州治设在富林县；天宝元年（742年）改勤州为云浮郡，郡治设富林县。明万历五年（1577年）设东安县，区境属之。民国三年（1914年）东安县改名云浮县。1996年1月成立云安县，辖原云城区9个镇；2014年9月9日撤销云安县设立云安区，云城区都杨镇划归其管辖。",
+  "timeline": [
+    {
+      "period": "唐 742年",
+      "event": "天宝元年改勤州为云浮郡，郡治设富林县",
+      "source": "https://zh.wikipedia.org/wiki/云安区"
+    },
+    {
+      "period": "明 1577年",
+      "event": "万历五年设东安县，区境属之",
+      "source": "https://zh.wikipedia.org/wiki/云安区"
+    },
+    {
+      "period": "1996年",
+      "event": "成立云安县，县政府驻六都镇",
+      "source": "https://zh.wikipedia.org/wiki/云安区"
+    },
+    {
+      "period": "2014年",
+      "event": "撤销云安县设立云安区",
+      "source": "https://zh.wikipedia.org/wiki/云安区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大云雾山",
+      "level": "",
+      "where": "",
+      "desc": "云安区第一高峰",
+      "source": "https://zh.wikipedia.org/wiki/云安区"
+    },
+    {
+      "name": "龙崖陈公祠",
+      "level": "",
+      "where": "",
+      "desc": "云安名胜古迹",
+      "source": "https://zh.wikipedia.org/wiki/云安区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "托洞腐竹",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "云安蚕茧",
+      "note": "中国地理标志产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "云安区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云安区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "云安区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/445300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

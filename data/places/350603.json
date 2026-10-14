@@ -1,0 +1,95 @@
+{
+  "adcode": "350603",
+  "name": "龙文区",
+  "alias": "",
+  "level": "county",
+  "parent": "350600",
+  "center": [
+    117.671387,
+    24.515656
+  ],
+  "status": "草稿",
+  "summary": "龙文区是福建省漳州市辖区，1996年设立，位于九龙江冲积平原，西邻芗城区，东联漳州台商投资区，是漳州市核心城区之一。面积126平方公里，常住人口301,883人（2020年普查）。",
+  "stats": {
+    "面积": "126 平方公里",
+    "人口": "301,883 人（2020 年第七次人口普查）",
+    "方言": "闽南语漳州话",
+    "政府驻地": "蓝田街道龙文南路"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "古属漳州府龙溪县。1996年5月31日经国务院批准，析芗城区和龙海市部分区域设龙文区，于1997年7月正式成立。",
+  "timeline": [
+    {
+      "period": "1996年",
+      "event": "5月31日国务院批准设立龙文区。",
+      "source": "https://zh.wikipedia.org/wiki/龙文区"
+    },
+    {
+      "period": "1997年",
+      "event": "7月龙文区正式成立。",
+      "source": "https://zh.wikipedia.org/wiki/龙文区"
+    }
+  ],
+  "layout": "",
+  "customs": "全区通行闽南语漳州话。",
+  "sights": [
+    {
+      "name": "云洞岩",
+      "level": "",
+      "where": "龙文区",
+      "desc": "福建省级风景名胜区，有朱熹、林钎等历史名人摩崖石刻180多处，有「闽南第一碑林」之称。",
+      "source": "https://zh.wikipedia.org/wiki/龙文区"
+    },
+    {
+      "name": "虎林山古人类遗址",
+      "level": "",
+      "where": "龙文区朝阳街道",
+      "desc": "古人类遗址。",
+      "source": "https://zh.wikipedia.org/wiki/龙文区"
+    },
+    {
+      "name": "万松关",
+      "level": "",
+      "where": "龙文区",
+      "desc": "龙文区旅游景点。",
+      "source": "https://zh.wikipedia.org/wiki/龙文区"
+    },
+    {
+      "name": "瑞竹岩",
+      "level": "",
+      "where": "龙文区",
+      "desc": "龙文区旅游景点。",
+      "source": "https://zh.wikipedia.org/wiki/龙文区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "龙文区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/龙文区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "龙文区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

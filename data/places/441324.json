@@ -1,0 +1,148 @@
+{
+  "adcode": "441324",
+  "name": "龙门县",
+  "alias": "",
+  "level": "county",
+  "parent": "441300",
+  "center": [
+    114.259986,
+    23.723894
+  ],
+  "status": "草稿",
+  "summary": "龙门县是惠州市下辖县，位于广东省中部、增江上游，地处珠江三角洲边缘，明弘治九年（1496年）置县。全县总面积2295平方千米，山地丘陵占73%，2020年第七次全国人口普查常住人口31.93万。龙门生态环境优越，2018年获评“中国天然氧吧”创建地区和国家生态文明建设示范市县，境内的南昆山国家森林公园被称为“北回归线上的绿洲”。",
+  "stats": {
+    "面积": "2,295 平方千米（山地丘陵占73%，平均海拔550米）",
+    "常住人口": "31.93 万（2020年第七次全国人口普查）；户籍总人口35.9万（2019年）",
+    "GDP": "190.77 亿元（2017年）",
+    "置县": "明弘治九年（1496年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "秦始皇二十四年（前223年）置番禺县，龙门属其地；后汉建安六年（201年）后属增城县。明弘治九年（1496年）割增城县东北部西林、平康、金牛三都及博罗县西北部一小部分设龙门县，因县境原是增城的上龙门地区而得名，自建县至清末均属广州府。1958年11月与增城县合并称增城县，1961年10月恢复龙门县建置。1975年1月隶属广州市，1988年4月划入惠州市管辖。",
+  "timeline": [
+    {
+      "period": "前223年",
+      "event": "秦置番禺县，龙门属番禺县地",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    },
+    {
+      "period": "201年",
+      "event": "后汉析置增城县，龙门属增城县",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    },
+    {
+      "period": "1496年",
+      "event": "明弘治九年设龙门县，县治西林都七星岗",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    },
+    {
+      "period": "1958年",
+      "event": "与增城县合并称增城县，隶属广州地区",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    },
+    {
+      "period": "1961年",
+      "event": "恢复龙门县建置，隶属佛山专区",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    },
+    {
+      "period": "1975年",
+      "event": "隶属广州市",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    },
+    {
+      "period": "1988年",
+      "event": "划入惠州市管辖",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    }
+  ],
+  "layout": "全县地势自西北向东南倾斜，山地及丘陵占总面积的73%，平均海拔550米。主要河流增江贯通县境南北，是东江的三大支流之一，在龙门境内俗称龙门河，县城附近河段称西林河，发源于新丰七星岭。",
+  "customs": "龙门居民以汉族广府人为主（占全县76%），客家人占23%（主要分布在平陵街道及龙江镇），另有瑶族等占1%（主要分布在蓝田瑶族乡）。",
+  "sights": [
+    {
+      "name": "龙门鹤湖围",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "龙门县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南昆山国家森林公园",
+      "level": "国家森林公园",
+      "where": "县内",
+      "desc": "被称为“北回归线上的绿洲”",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    },
+    {
+      "name": "龙门铁泉",
+      "level": "",
+      "where": "龙田镇热水锅村",
+      "desc": "著名温泉胜地",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    },
+    {
+      "name": "南昆山温泉大观园",
+      "level": "",
+      "where": "永汉镇郊外",
+      "desc": "温泉度假村",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    },
+    {
+      "name": "水西塔",
+      "level": "",
+      "where": "塔山森林公园",
+      "desc": "县标志性建筑物，始建于明代，现存塔为1992年重建",
+      "source": "https://zh.wikipedia.org/wiki/龙门县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "年桔",
+      "note": "龙门特色农产品"
+    },
+    {
+      "name": "三黄胡须鸡",
+      "note": "龙门特产"
+    },
+    {
+      "name": "米饼",
+      "note": "龙门特产"
+    },
+    {
+      "name": "蜂蜜",
+      "note": "龙门特色农产品，另有蜂蜜醋"
+    },
+    {
+      "name": "竹笋",
+      "note": "龙门特色农产品"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "龙门县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/龙门县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "龙门县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

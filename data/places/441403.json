@@ -1,0 +1,137 @@
+{
+  "adcode": "441403",
+  "name": "梅县区",
+  "alias": "粤梅，古称程乡县、敬州",
+  "level": "county",
+  "parent": "441400",
+  "center": [
+    116.083482,
+    24.267825
+  ],
+  "status": "草稿",
+  "summary": "梅县区位于广东省东北部、梅州市中部，与梅江区并称“梅城”，是客家话的代表地、中国著名侨乡，亦有粤梅的别称。全区面积2482.86平方公里，2020年第七次全国人口普查常住人口55.67万。素有“文化之乡”“华侨之乡”“足球之乡”的美称，先后被授予“全国文化先进区”“中国旅游强区”“中国民间艺术（山歌艺术）之乡”称号。",
+  "stats": {
+    "面积": "2,482.86 平方公里",
+    "常住人口": "55.67 万（2020年第七次全国人口普查）；户籍人口61.87万",
+    "GDP": "237.71 亿元（2021年，增长6.2%）",
+    "别称": "粤梅"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "梅县地区历史悠久，新石器时代已有人类居住。南朝齐析海阳县置程乡县，南汉时为敬州州治，北宋开宝四年（971年）敬州改称梅州后仍为州治；明洪武二年梅州废，属潮州府；清雍正十一年（1733年）程乡县升为嘉应直隶州，民国元年（1912年）改梅县。1988年梅县市分析为梅县和梅江区。2013年12月8日撤销梅县设立梅州市梅县区。",
+  "timeline": [
+    {
+      "period": "479-502年",
+      "event": "南朝齐析海阳县置程乡县",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    },
+    {
+      "period": "971年",
+      "event": "北宋敬州改称梅州，仍为州治",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    },
+    {
+      "period": "1733年",
+      "event": "程乡县升为嘉应直隶州",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    },
+    {
+      "period": "1912年",
+      "event": "民国元年改称梅县",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    },
+    {
+      "period": "1988年",
+      "event": "梅县市分析为梅县和梅江区",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    },
+    {
+      "period": "2013年",
+      "event": "撤销梅县设立梅县区，结束县治",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    }
+  ],
+  "layout": "地处闽粤赣三省要冲，东北与福建龙岩上杭县、永定区接壤，山地为主，中部为梅州盆地，梅江下游为谷地。梅江可常年通航。",
+  "customs": "客家山歌流行，足球运动普及；梅县区的山歌在梅州山歌中最著名，其中又以松口镇的松口山歌最盛。梅县地区正月有上丁（赏丁）习俗，意为向祖宗汇报家族中添了新男丁，往家族祠堂内高梁挂上新灯笼即为上灯。",
+  "sights": [
+    {
+      "name": "叶剑英故居",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "梅县",
+      "desc": "近代；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "灵光寺",
+      "level": "",
+      "where": "城南",
+      "desc": "名胜古迹",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    },
+    {
+      "name": "元魁塔",
+      "level": "",
+      "where": "松口镇",
+      "desc": "名胜古迹",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    },
+    {
+      "name": "千佛塔",
+      "level": "",
+      "where": "城东",
+      "desc": "名胜古迹",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    }
+  ],
+  "people": [
+    {
+      "name": "叶剑英",
+      "era": "近现代",
+      "note": "元帅，梅县区人，故居和纪念馆位于区内雁洋镇",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    },
+    {
+      "name": "曾宪梓",
+      "era": "当代",
+      "note": "梅县区籍知名人士，梅州市曾宪梓中学以其命名",
+      "source": "https://zh.wikipedia.org/wiki/梅县区"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "金柚",
+      "note": "梅县区主要经济作物"
+    },
+    {
+      "name": "茶叶",
+      "note": "梅县区主要经济作物"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "梅县区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梅县区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "梅县区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

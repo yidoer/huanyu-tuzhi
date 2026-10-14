@@ -1,0 +1,144 @@
+{
+  "adcode": "330502",
+  "name": "吴兴区",
+  "alias": "",
+  "level": "county",
+  "parent": "330500",
+  "center": [
+    120.101416,
+    30.867252
+  ],
+  "status": "草稿",
+  "summary": "吴兴区，湖州市中心城区，2003年1月经国务院批准设立，因古称「吴兴」得名——三国吴宝鼎元年（266年）以乌程为郡治置吴兴郡，取「吴国兴盛」之意。地处长江三角洲十五城市的中心位置，是湖州中心城市所在地。丝绸文化发源地，钱山漾遗址出土了4700多年前世界上最古老的家蚕丝织物，2015年被命名为「世界丝绸之源」。",
+  "stats": {
+    "面积": "871.9 平方公里",
+    "人口": "常住人口 103.58 万（2022 年初），户籍人口 64.36 万",
+    "设立": "2003 年 1 月经国务院批准设立",
+    "区政府驻地": "八里店镇",
+    "方言": "吴语—湖州话"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "新石器时代已有人类活动，钱山漾遗址出土4700多年前家蚕丝织物。战国时春申君黄歇建菰城置菰城县，秦改称乌程县，至今2400多年。三国吴宝鼎元年（266年）以乌程为郡治置吴兴郡。唐调露二年（680年）分乌程置吴兴县，为县以「吴兴」冠名之始。1912年设吴兴县，1981年撤县并入湖州市，2003年1月设吴兴区。",
+  "timeline": [
+    {
+      "period": "约前248年",
+      "event": "春申君黄歇建菰城置菰城县",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    },
+    {
+      "period": "266年",
+      "event": "三国吴以乌程为郡治置吴兴郡，「吴兴」之名始于此",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    },
+    {
+      "period": "680年",
+      "event": "唐调露二年分乌程置吴兴县，县以「吴兴」冠名之始",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    },
+    {
+      "period": "1912年",
+      "event": "设吴兴县",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    },
+    {
+      "period": "1981年",
+      "event": "撤吴兴县并入湖州市",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    },
+    {
+      "period": "2003年",
+      "event": "1月国务院批准设立湖州市吴兴区",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    }
+  ],
+  "layout": "区人民政府驻八里店镇。东部新区是湖州中心城市发展的核心区块，涉及八里店、环渚、织里三乡镇，总面积183平方公里，总体布局为「一心」（中央商务中心）「二轴」（吴兴大道、南太湖大道）「三平台」（景区、工业、商贸平台）。织里镇为全国最大的童装产销基地和棉坯布集散中心，占国内童装市场25%份额，是中国童装名镇。凤凰、康山、龙溪、杨家埠、仁皇山、滨湖6个街道由湖州南太湖新区管理委员会托管。",
+  "customs": "现代农业起步较早，培育龟鳖、笋竹、蔬菜、肉鸡、花卉茶果五大特色主导产业，食品加工园为国家级农产品加工业示范基地。工业以新型纺织、新型建材、金属制品、机械电子为支柱，三一重工等知名企业落户。",
+  "sights": [
+    {
+      "name": "湖州潮音桥",
+      "level": "全国重点文物保护单位",
+      "where": "湖州市吴兴区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "道场山祈年题记",
+      "level": "全国重点文物保护单位",
+      "where": "湖州市吴兴区",
+      "desc": "元；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "太湖溇港",
+      "level": "全国重点文物保护单位",
+      "where": "湖州市吴兴区",
+      "desc": "春秋至今；其他。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "莲花庄",
+      "level": "",
+      "where": "",
+      "desc": "与潜园、湖笔博物馆、赵孟頫艺术馆相邻的园林",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    },
+    {
+      "name": "中国湖笔博物馆",
+      "level": "",
+      "where": "",
+      "desc": "展示湖笔文化的专题博物馆",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    },
+    {
+      "name": "吴兴八景",
+      "level": "",
+      "where": "",
+      "desc": "湖州传统城市景观，风采依旧",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    },
+    {
+      "name": "潮音桥、府庙",
+      "level": "",
+      "where": "",
+      "desc": "湖州老城古迹",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    },
+    {
+      "name": "法华寺、古梅花观",
+      "level": "",
+      "where": "",
+      "desc": "吴兴区宗教古迹",
+      "source": "https://zh.wikipedia.org/wiki/吴兴区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "吴兴区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吴兴区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吴兴区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

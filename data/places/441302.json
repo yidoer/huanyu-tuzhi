@@ -1,0 +1,101 @@
+{
+  "adcode": "441302",
+  "name": "惠城区",
+  "alias": "鹅城，古称循州、祯州",
+  "level": "county",
+  "parent": "441300",
+  "center": [
+    114.413978,
+    23.079883
+  ],
+  "status": "草稿",
+  "summary": "惠城区是惠州市人民政府所在地，是惠州市的政治、经济、文化和交通中心，位于广东省东南部。总面积1410平方公里，2020年第七次全国人口普查常住人口155.88万。古称循州、祯州，因仙人骑鹅传说又得名“鹅城”，苏东坡、杨万里等文人墨客曾旅居于此。",
+  "stats": {
+    "面积": "1410 平方公里",
+    "常住人口": "155.88 万（2020年第七次全国人口普查）",
+    "别称": "鹅城",
+    "电话区号": "0752"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "惠城古称循州、祯州，早在新石器时代已有人类活动。北宋天禧四年（1020年）由祯州改为惠州，始有惠州之名。1988年撤销惠阳地区分拆为四个地级市，原惠州市改称惠城区，成为新惠州市的政府所在地。惠城本地居民都是汉人，先秦时期有南越人生活在东江两岸，之后秦人、明代珠玑巷移民、客家移民先后迁入。",
+  "timeline": [
+    {
+      "period": "1020年",
+      "event": "北宋由祯州改为惠州，始有惠州",
+      "source": "https://zh.wikipedia.org/wiki/惠城区"
+    },
+    {
+      "period": "1988年",
+      "event": "撤销惠阳地区，原惠州市改称惠城区，为新惠州市政府所在地",
+      "source": "https://zh.wikipedia.org/wiki/惠城区"
+    }
+  ],
+  "layout": "东部与河源市紫金县毗邻，南部与惠阳区、惠东县交界，西部与东莞市相连，北部与博罗县相邻接壤。区内有惠州西湖，东江流经，交通基础设施完善。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "惠州西湖",
+      "level": "国家重点风景名胜区",
+      "where": "区内",
+      "desc": "地处闹市的天然湖，历史上与杭州西湖、颍州西湖合称中国三大西湖",
+      "source": "https://zh.wikipedia.org/wiki/惠城区"
+    },
+    {
+      "name": "邓演达纪念园",
+      "level": "",
+      "where": "区内",
+      "desc": "在邓演达故居基础上兴建，2010年9月正式开放",
+      "source": "https://zh.wikipedia.org/wiki/惠城区"
+    },
+    {
+      "name": "惠州植物园",
+      "level": "",
+      "where": "下角丰山",
+      "desc": "涵盖紫薇山，临近陈炯明史料馆和惠州西湖，2017年开放",
+      "source": "https://zh.wikipedia.org/wiki/惠城区"
+    }
+  ],
+  "people": [
+    {
+      "name": "苏轼",
+      "era": "北宋",
+      "note": "曾旅居惠城，留下传诵的诗篇和文物古迹",
+      "source": "https://zh.wikipedia.org/wiki/惠城区"
+    },
+    {
+      "name": "杨万里",
+      "era": "南宋",
+      "note": "曾旅居惠城，留下传诵的诗篇",
+      "source": "https://zh.wikipedia.org/wiki/惠城区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "惠城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/惠城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "惠城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

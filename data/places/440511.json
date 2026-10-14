@@ -1,0 +1,112 @@
+{
+  "adcode": "440511",
+  "name": "金平区",
+  "alias": "",
+  "level": "county",
+  "parent": "440500",
+  "center": [
+    116.703583,
+    23.367071
+  ],
+  "status": "草稿",
+  "summary": "金平区是汕头市市辖区，中共汕头市委、市政府所在地，全市政治、经济、文化、商业中心和重要工业、科技基地。2003年由原升平区、金园区合并组建，是汕头“百载商埠”的发祥地，小公园老埠骑楼群即在此。",
+  "stats": {
+    "面积": "108.71 平方公里",
+    "人口": "777,024 人（2020 年第七次全国人口普查）",
+    "GDP": "648.85 亿元（2024 年，初核）",
+    "设立": "2003 年（由升平区、金园区合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "金平区是汕头市区的发祥地：明洪武二年（1369年）置蓬州守御千户所于此，始有城建；清康熙五十六年（1717年）筑沙汕头炮台，“沙汕头”之名由此起，后演变为“汕头”简称。咸丰年间汕头开埠后发展为有一定规模的城镇，1921年汕头成立市政厅后成为市行政驻地至今。2003年3月经国务院批准，由原升平区、金园区以及原达濠区礐石街道浔洄居委、龙湖区龙溪路以北区域组建而成，区名取金园区、升平区各一字。",
+  "timeline": [
+    {
+      "period": "1369年",
+      "event": "明洪武二年置蓬州守御千户所，始有城建",
+      "source": "https://zh.wikipedia.org/wiki/金平区"
+    },
+    {
+      "period": "1717年",
+      "event": "清康熙五十六年筑沙汕头炮台",
+      "source": "https://zh.wikipedia.org/wiki/金平区"
+    },
+    {
+      "period": "1921年",
+      "event": "汕头成立市政厅，成为汕头市行政驻地",
+      "source": "https://zh.wikipedia.org/wiki/金平区"
+    },
+    {
+      "period": "2003年",
+      "event": "由升平区、金园区合并设立金平区",
+      "source": "https://zh.wikipedia.org/wiki/金平区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "中央红色交通线旧址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "汕头市金平区",
+      "desc": "1930—1934年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潮海关旧址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "汕头市金平区、濠江区",
+      "desc": "1898—1922年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "桑浦山景区",
+      "level": "",
+      "where": "金平区西北部",
+      "desc": "名胜古迹众多的山地景区",
+      "source": "https://zh.wikipedia.org/wiki/金平区"
+    },
+    {
+      "name": "沟南许地民俗文化村",
+      "level": "",
+      "where": "金平区",
+      "desc": "被誉为“近现代史中国社会一个缩影”的民俗村",
+      "source": "https://zh.wikipedia.org/wiki/金平区"
+    },
+    {
+      "name": "小公园",
+      "level": "",
+      "where": "金平区",
+      "desc": "汕头老埠中心，周边骑楼和街路呈扇形放射状分布",
+      "source": "https://zh.wikipedia.org/wiki/金平区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "金平区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/金平区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "金平区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

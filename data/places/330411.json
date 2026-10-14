@@ -1,0 +1,75 @@
+{
+  "adcode": "330411",
+  "name": "秀洲区",
+  "alias": "",
+  "level": "county",
+  "parent": "330400",
+  "center": [
+    120.720431,
+    30.763323
+  ],
+  "status": "草稿",
+  "summary": "秀洲区是浙江省嘉兴市下辖的市辖区，地处长三角核心区域的几何中心，东邻上海、西靠杭州、南濒杭州湾、北接苏州，总面积547.78平方公里。古置秀州，有秀水傍城墙流过，故而得名。",
+  "stats": {
+    "面积": "547.78 平方公里",
+    "人口": "第七次人口普查 556,971 人（2020 年）",
+    "政府驻地": "洪兴西路1765号"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1999年6月嘉兴市郊区更名为秀洲区。",
+  "timeline": [],
+  "layout": "下辖4个街道、5个镇；沪昆铁路马王塘站在区内。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "王店粮仓群",
+      "level": "全国重点文物保护单位",
+      "where": "嘉兴市秀洲区",
+      "desc": "20世纪50年代；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "网船会",
+      "level": "国家级（第三批，2011）",
+      "note": "民俗类，项目编号 Ⅹ-137，申报地区或单位：浙江省嘉兴市秀洲区，保护单位：嘉兴市大运河文化旅游发展有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "秀洲区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/秀洲区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "秀洲区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

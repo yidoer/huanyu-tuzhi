@@ -1,0 +1,136 @@
+{
+  "adcode": "440308",
+  "name": "盐田区",
+  "alias": "",
+  "level": "county",
+  "parent": "440300",
+  "center": [
+    114.235366,
+    22.555069
+  ],
+  "status": "草稿",
+  "summary": "盐田区是深圳市东部市辖区，1998年3月30日成立，西接罗湖区，南与香港新界山水相接，沙头角口岸与香港直接相通。辖区依山面海，面积74.91平方公里，2021年末常住人口21.54万。拥有19.5公里海岸线，是全国知名的“黄金海岸”之一，盐田港为深圳港主要集装箱港区。",
+  "stats": {
+    "面积": "74.91平方公里",
+    "人口": "21.54万（2021年末）",
+    "GDP": "658.15亿元（2020年）",
+    "邻接": "西接罗湖区，东连大鹏新区，北邻龙岗区与坪山区，南与香港新界山水相接"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "据《宝安县志》载，宋开宝四年（971年）设官富盐场（含盐田、叠福分场），盐田因此得名。大梅沙海湾沙丘遗址考古表明新石器时代已有人类在此繁衍生息。盐田区域历史上长期属宝安（新安）县，1924—1932年间设沙头角、盐田两乡，1933年合并为东和乡。1997年11月7日国务院批复从罗湖区分出沙头角镇和梅沙、盐田两个街道成立盐田区。",
+  "timeline": [
+    {
+      "period": "宋",
+      "event": "开宝四年（971年）设官富盐场，盐田得名",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    },
+    {
+      "period": "1933年",
+      "event": "沙头角、盐田两乡调整为东和乡，为盐田区域第一个统一建制",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    },
+    {
+      "period": "1997年",
+      "event": "11月7日国务院批复设立盐田区",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    },
+    {
+      "period": "1998年",
+      "event": "3月30日盐田区挂牌成立",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    },
+    {
+      "period": "2002年",
+      "event": "撤销沙头角镇，设立沙头角、海山两个街道",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    }
+  ],
+  "layout": "距市中心12公里，地形北高南低，属低山丘陵海滨地貌；北部为梧桐山和梅沙尖（顶峰海拔885米），南临大鹏湾，海岸线长19.5公里，其中可建深水泊位海岸线6.7公里。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "中英街界碑",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "深圳市盐田区",
+      "desc": "1905年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中英街",
+      "level": "“一街两制”，列入深圳八景",
+      "where": "沙头角",
+      "desc": "位于边境特别管理区内的历史街区，购港货胜地",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    },
+    {
+      "name": "大梅沙海滨公园",
+      "level": "“梅沙踏浪”列入深圳八景",
+      "where": "梅沙街道",
+      "desc": "深圳传统海滨浴场",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    },
+    {
+      "name": "梧桐山国家森林公园",
+      "level": "“梧桐烟云”列入深圳八景",
+      "where": "北部",
+      "desc": "登山观光胜地",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    },
+    {
+      "name": "东部华侨城",
+      "level": "",
+      "where": "大梅沙",
+      "desc": "生态旅游度假区，配有茵特拉根酒店群",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    },
+    {
+      "name": "盐田海滨栈道",
+      "level": "",
+      "where": "沿海",
+      "desc": "滨海观光廊道",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    },
+    {
+      "name": "小梅沙",
+      "level": "",
+      "where": "梅沙街道",
+      "desc": "知名海滨景点",
+      "source": "https://zh.wikipedia.org/wiki/盐田区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "盐田海鲜",
+      "note": "盐田海鲜食街是深圳市民和游客品尝海鲜的首选地之一"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "盐田区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/盐田区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "盐田区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

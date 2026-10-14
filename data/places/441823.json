@@ -1,0 +1,153 @@
+{
+  "adcode": "441823",
+  "name": "阳山县",
+  "alias": "",
+  "level": "county",
+  "parent": "441800",
+  "center": [
+    112.634019,
+    24.470286
+  ],
+  "status": "草稿",
+  "summary": "阳山县位于广东省西北部、南岭山脉南面、连江中游，因秦末在县境设阳山关而得名，西汉元鼎六年（前111年）置县，迄今2100多年，县政府驻阳城镇。唐代大文豪韩愈被贬任阳山县令时曾发出吾州之山水名天下的赞叹。地势差别大，适宜种植反季节蔬菜，阳山淮山为中国地理标志产品。2020年常住人口36.72万。",
+  "stats": {
+    "面积": "3,372 平方公里",
+    "人口": "常住人口 367,175 人（2020 年第七次人口普查）",
+    "别称": "韩愈曾任县令之地",
+    "方言": "粤语阳山话（勾漏片）为主，部分客家话、瑶语",
+    "特产": "阳山淮山（国家地理标志产品）"
+  },
+  "climate": {
+    "气候类型": "中亚热带季风气候，全年季节分明，温度适宜，光照充足，雨量充沛"
+  },
+  "admin": "",
+  "history": "战国时期境内有阳禺国，管治中心在青莲峡头。秦末在县境设阳山关，西汉武帝元鼎六年（前111年）置阳山县。公元803年韩愈被贬任阳山县令。三国吴甘露元年（265年）复置阳山县（建安二十五年曾省入含洭县）。建国后历经连阳各族自治县等合并分立，1960年恢复阳山县。",
+  "timeline": [
+    {
+      "period": "前111年",
+      "event": "西汉元鼎六年置阳山县，因阳山关得名",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    },
+    {
+      "period": "803年",
+      "event": "韩愈被贬任阳山县令，留下山水名天下之赞",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    },
+    {
+      "period": "1960年",
+      "event": "从连阳各族自治县划出，恢复阳山县建制",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    }
+  ],
+  "layout": "",
+  "customs": "每年举行中国·阳山四驱越野车节，成为拉动阳山经济发展的新动力。",
+  "sights": [
+    {
+      "name": "广东第一峰旅游风景区",
+      "level": "",
+      "where": "",
+      "desc": "拥有广东第一高峰石坑崆（海拔1,902米），原始森林和高山峡谷密布，喀斯特地形明显",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    },
+    {
+      "name": "贤令山",
+      "level": "",
+      "where": "县城",
+      "desc": "因韩愈曾任贤令得名，有韩愈遗迹和摩崖石刻",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    },
+    {
+      "name": "神笔洞",
+      "level": "",
+      "where": "",
+      "desc": "阳山溶洞景观",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    },
+    {
+      "name": "七拱学发公祠",
+      "level": "",
+      "where": "七拱镇",
+      "desc": "阳山古建筑",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    },
+    {
+      "name": "水口小桂林",
+      "level": "",
+      "where": "水口",
+      "desc": "阳山山水风光",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    },
+    {
+      "name": "石螺森林温泉",
+      "level": "",
+      "where": "石螺",
+      "desc": "阳山森林温泉",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    },
+    {
+      "name": "北山古寺",
+      "level": "",
+      "where": "",
+      "desc": "阳山古寺",
+      "source": "https://zh.wikipedia.org/wiki/阳山县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "阳山淮山",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "阳山鸡",
+      "note": "阳山特色农产品"
+    },
+    {
+      "name": "同冠梨",
+      "note": "阳山富有特色的农业产品"
+    },
+    {
+      "name": "板栗",
+      "note": "阳山特产"
+    },
+    {
+      "name": "沙田柚",
+      "note": "阳山特产水果"
+    },
+    {
+      "name": "麦羹",
+      "note": "阳山美食"
+    },
+    {
+      "name": "小江牛杂",
+      "note": "阳山美食"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "阳山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阳山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "阳山县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/441800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

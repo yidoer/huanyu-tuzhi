@@ -1,0 +1,56 @@
+{
+  "adcode": "440118",
+  "name": "增城区",
+  "alias": "",
+  "level": "county",
+  "parent": "440100",
+  "center": [
+    113.829579,
+    23.290497
+  ],
+  "status": "草稿",
+  "summary": "增城区位于广州市东部，面积 1,616.47 平方公里，增江流经全区。增城丝苗米是广州市首个获得地理标志保护的品种，增城亦盛产荔枝。",
+  "stats": {
+    "面积": "1,616.47 平方公里",
+    "人口": "146.63 万（2020 年第七次全国人口普查）",
+    "政府驻地": "荔湖街道"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "原为增城县（后增城市），2014 年 2 月撤市设区。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "增城丝苗米",
+      "note": "广州市首个获得地理标志保护的农产品品种"
+    },
+    {
+      "name": "增城荔枝",
+      "note": "广州盛产荔枝，增城为著名产区"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "增城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/增城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "增城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

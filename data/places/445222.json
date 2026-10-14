@@ -1,0 +1,100 @@
+{
+  "adcode": "445222",
+  "name": "揭西县",
+  "alias": "",
+  "level": "county",
+  "parent": "445200",
+  "center": [
+    115.838708,
+    23.4273
+  ],
+  "status": "草稿",
+  "summary": "揭西县是揭阳市下辖县，位于广东省东部、揭阳市西部，地处潮汕平原西北部、榕江南河中上游，1965年7月19日析揭阳县、陆丰县部分乡镇置县，因位于揭阳之西而得名。北回归线横贯县境，是潮客交融之地，通行客家话和潮州话两种方言。",
+  "stats": {
+    "面积": "约 1,347 平方公里",
+    "人口": "67.48 万（2020 年常住人口）",
+    "设立": "1965 年 7 月 19 日",
+    "方言": "客家话（河婆街道及西北部各镇）、潮州话（棉湖等东南部各镇）",
+    "邻接": "南邻普宁市，西南接汕尾市陆河县，西北与梅州市五华县相邻，北接梅州市丰顺县"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1965年7月19日，析揭阳县、陆丰县部分乡镇村置揭西县，隶属汕头专员公署。1975年2月，划普宁县贡山、湖西、四乡3个生产大队归揭西县棉湖镇管辖。1983年10月由广东省直辖、汕头市代管。1991年12月起转由揭阳市代管。",
+  "timeline": [
+    {
+      "period": "1965年",
+      "event": "析揭阳县、陆丰县部分乡镇置揭西县",
+      "source": "https://zh.wikipedia.org/wiki/揭西县"
+    },
+    {
+      "period": "1975年",
+      "event": "普宁县贡山、湖西、四乡3个大队划归揭西县棉湖镇",
+      "source": "https://zh.wikipedia.org/wiki/揭西县"
+    },
+    {
+      "period": "1991年",
+      "event": "转由揭阳市代管至今",
+      "source": "https://zh.wikipedia.org/wiki/揭西县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "黄满磜瀑布",
+      "level": "",
+      "where": "揭西县",
+      "desc": "揭西标志性瀑布景观",
+      "source": "https://zh.wikipedia.org/wiki/揭西县"
+    },
+    {
+      "name": "郭氏大楼",
+      "level": "",
+      "where": "揭西县",
+      "desc": "名胜建筑",
+      "source": "https://zh.wikipedia.org/wiki/揭西县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "细粄",
+      "note": "揭西特色风味小吃"
+    },
+    {
+      "name": "客家擂茶",
+      "note": "客家传统茶食"
+    },
+    {
+      "name": "南山包粄",
+      "note": "南山镇特色小吃"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "揭西县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/揭西县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "揭西县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/445200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

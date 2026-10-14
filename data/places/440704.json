@@ -1,0 +1,125 @@
+{
+  "adcode": "440704",
+  "name": "江海区",
+  "alias": "",
+  "level": "county",
+  "parent": "440700",
+  "center": [
+    113.120601,
+    22.572211
+  ],
+  "status": "草稿",
+  "summary": "江海区为江门市下辖市辖区，地处江门市东南部，北接蓬江区，南面和西面与新会区相连，东与中山市古镇镇隔西江相望。全区面积约109.16平方公里，2021年常住人口37.47万，常住人口城镇化率100%。江门国家高新技术产业开发区坐落于此，是国家级高新区。",
+  "stats": {
+    "面积": "109.16 平方公里",
+    "人口": "37.47 万（2021 年常住人口），城镇化率100%",
+    "GDP": "249.03 亿元（2020 年），人均 68,284 元",
+    "政府驻地": "江南街道（区人民政府驻东海路338号）",
+    "邮编": "529000"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "明清时期今江海区域地归新会县潮连司辖。新中国成立后，江南、滘头、滘北、外海先后划归江门市。1984年7月9日经广东省人民政府批准设置江门市城区（县级建制），1994年8月10日更名为江门市江海区。2010年11月经国务院批准，江门高新区升格为国家高新区；2013年6月江门高新区与江海区合署办公。2015年7月调整为下辖外海、礼乐、江南3个街道。",
+  "timeline": [
+    {
+      "period": "1984年",
+      "event": "7月9日设置江门市城区（县级建制）",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    },
+    {
+      "period": "1994年",
+      "event": "8月10日江门市城区更名为江门市江海区",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    },
+    {
+      "period": "2010年",
+      "event": "11月经国务院批准，江门高新区升格为国家高新区",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    },
+    {
+      "period": "2013年",
+      "event": "6月江门高新区与江海区合署办公",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    },
+    {
+      "period": "2015年",
+      "event": "7月调整为下辖外海、礼乐、江南3个街道",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    }
+  ],
+  "layout": "下辖外海、礼乐、江南3个街道。扼珠三角西部交通要冲，中江、江鹤、江珠三条高速公路在区内交汇，广珠城际轻轨穿境而过并设江门东、江海、礼乐三个站点。",
+  "customs": "礼乐龙舟是当地特色民俗文化活动。",
+  "sights": [
+    {
+      "name": "白水带风景区",
+      "level": "",
+      "where": "江海区",
+      "desc": "市区旁的山林景区，有白水带水月宫",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    },
+    {
+      "name": "茶庵寺",
+      "level": "",
+      "where": "江海区",
+      "desc": "清末曾为兴中会据点，孙中山曾到此拜会住持慧真大师",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    },
+    {
+      "name": "陈少白故居",
+      "level": "",
+      "where": "外海街道",
+      "desc": "民主革命先驱陈少白的故居",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    },
+    {
+      "name": "江门演艺中心",
+      "level": "",
+      "where": "蓬江河畔",
+      "desc": "拥有1100座歌剧院、350座音乐厅的大型文化设施",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    },
+    {
+      "name": "龙光塔",
+      "level": "",
+      "where": "江海区",
+      "desc": "当地地标塔",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    }
+  ],
+  "people": [
+    {
+      "name": "陈少白",
+      "era": "近代",
+      "note": "民主革命先驱，外海人，区内有陈少白故居与陈少白公园",
+      "source": "https://zh.wikipedia.org/wiki/江海区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "江海区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江海区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江海区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

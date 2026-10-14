@@ -1,0 +1,136 @@
+{
+  "adcode": "440307",
+  "name": "龙岗区",
+  "alias": "",
+  "level": "county",
+  "parent": "440300",
+  "center": [
+    114.251372,
+    22.721511
+  ],
+  "status": "草稿",
+  "summary": "龙岗区是深圳市东部市辖区，1992年11月11日由宝安县分设，旧称龙冈、垄冈。面积388.59平方公里，2021年常住人口401.53万，是深圳客家文化集中的区域。区内建有深圳大运中心，香港中文大学（深圳）等高校坐落于此，是深圳的教育新区。",
+  "stats": {
+    "面积": "388.59平方公里",
+    "人口": "401.53万（2021年）",
+    "GDP": "4,759.06亿元（2022年）",
+    "方言": "客家话为主，平湖、荷坳等地通行粤语围头话，大鹏半岛通行大鹏话",
+    "邻接": "位于深圳东部，大鹏半岛东临大亚湾、西临大鹏湾"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "秦始皇三十三年（前214年）秦军占领岭南，龙岗一带划入秦领土。南宋后期已有荷坳等村落。明洪武二十七年（1394年）境内大鹏半岛建大鹏守御千户所城。清康熙年间迁界令后复界，大量客家人从福建、江西及粤东山区迁入，形成客家人占主体的居民结构。1958年龙岗、坪山等地由惠阳县划归宝安县，1993年1月1日龙岗区正式挂牌办公。2016年坪山新区分出升格为坪山区。",
+  "timeline": [
+    {
+      "period": "明",
+      "event": "洪武二十七年（1394年）建大鹏守御千户所城",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    },
+    {
+      "period": "清",
+      "event": "康熙八年复界后客家人大量迁入，形成客家人占主体的格局",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    },
+    {
+      "period": "1958年",
+      "event": "龙岗、横岗、坪山、大鹏等地由惠阳县划归宝安县",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    },
+    {
+      "period": "1993年",
+      "event": "1月1日龙岗区正式挂牌办公",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    },
+    {
+      "period": "2010年",
+      "event": "7月1日龙岗区划入深圳经济特区范围",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    },
+    {
+      "period": "2016年",
+      "event": "坪山分出设坪山区；街道调整为11个",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    }
+  ],
+  "layout": "属典型的滨海丘陵地形，山脉走向为东北至西南，海岸线长133公里；境内最高点为大鹏半岛的七娘山，海拔867米。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "土洋村东江纵队司令部旧址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "深圳市龙岗区",
+      "desc": "1943—1945年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大芬油画村",
+      "level": "",
+      "where": "布吉街道",
+      "desc": "著名油画村，逾万外来人口从事美术工作，以仿西洋油画闻名",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    },
+    {
+      "name": "甘坑客家小镇",
+      "level": "",
+      "where": "",
+      "desc": "客家文化景点",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    },
+    {
+      "name": "龙岗客家民俗博物馆",
+      "level": "",
+      "where": "",
+      "desc": "客家民俗展览场馆",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    },
+    {
+      "name": "深圳大运中心",
+      "level": "",
+      "where": "龙城街道",
+      "desc": "2011年世界大学生运动会主场馆群，主体育场可容纳6万名观众",
+      "source": "https://zh.wikipedia.org/wiki/龙岗区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "龙岗鸡",
+      "note": "龙岗区出产的名产禽畜"
+    },
+    {
+      "name": "金龟桔",
+      "note": "龙岗享有盛名的果产"
+    },
+    {
+      "name": "荔枝、芒果、龙眼",
+      "note": "龙岗区享有盛名的果产"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "龙岗区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/龙岗区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "龙岗区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

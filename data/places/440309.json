@@ -1,0 +1,105 @@
+{
+  "adcode": "440309",
+  "name": "龙华区",
+  "alias": "",
+  "level": "county",
+  "parent": "440300",
+  "center": [
+    114.044346,
+    22.691963
+  ],
+  "status": "草稿",
+  "summary": "龙华区是深圳市中北部市辖区，2016年10月11日经国务院批复设立，2017年1月7日正式挂牌，位于深圳地理中心和城市发展中轴。面积175.58平方公里，2024年末常住人口约252万，是深圳客家人聚居地之一，客家文化、红色文化、时尚文化交汇。",
+  "stats": {
+    "面积": "175.58平方公里",
+    "人口": "约252万（2024年末）",
+    "GDP": "2,401.82亿元（2018年）",
+    "邻接": "东邻龙岗区，南接福田区、南山区、罗湖区，西接宝安区、光明区，北邻东莞市塘厦镇"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "“龙华”一名源于龙华墟，因早期移民建龙胜堂并于此建墟，取日渐繁华之意。2011年12月30日由宝安区划出成立龙华新区（功能区）。2015年原观澜街道一拆为三。2016年10月11日国务院批复同意设立龙华区，2017年1月7日正式挂牌。区内拥有白石龙中国文化名人大营救旧址。",
+  "timeline": [
+    {
+      "period": "2011年",
+      "event": "12月30日由宝安区划出，成立龙华新区",
+      "source": "https://zh.wikipedia.org/wiki/龙华区"
+    },
+    {
+      "period": "2015年",
+      "event": "原观澜街道分设为观澜、观湖、福城三个街道",
+      "source": "https://zh.wikipedia.org/wiki/龙华区"
+    },
+    {
+      "period": "2016年",
+      "event": "10月11日国务院批复设立龙华区",
+      "source": "https://zh.wikipedia.org/wiki/龙华区"
+    },
+    {
+      "period": "2017年",
+      "event": "1月7日龙华区正式挂牌成立",
+      "source": "https://zh.wikipedia.org/wiki/龙华区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "羊台山",
+      "level": "“羊台叠翠”列入深圳八景",
+      "where": "大浪街道",
+      "desc": "主峰海拔581.7米，是深圳西部最高点",
+      "source": "https://zh.wikipedia.org/wiki/龙华区"
+    },
+    {
+      "name": "观澜湖",
+      "level": "",
+      "where": "观澜街道",
+      "desc": "高尔夫球会旅游区",
+      "source": "https://zh.wikipedia.org/wiki/龙华区"
+    },
+    {
+      "name": "观澜版画村",
+      "level": "",
+      "where": "观澜街道",
+      "desc": "版画艺术村落",
+      "source": "https://zh.wikipedia.org/wiki/龙华区"
+    },
+    {
+      "name": "白石龙中国文化名人大营救旧址",
+      "level": "",
+      "where": "民治街道",
+      "desc": "红色文化遗址",
+      "source": "https://zh.wikipedia.org/wiki/龙华区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "龙华区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/龙华区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "龙华区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

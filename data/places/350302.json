@@ -1,0 +1,99 @@
+{
+  "adcode": "350302",
+  "name": "城厢区",
+  "alias": "",
+  "level": "county",
+  "parent": "350300",
+  "center": [
+    119.001028,
+    25.433737
+  ],
+  "status": "草稿",
+  "summary": "城厢区是福建省莆田市辖区，位于福建沿海中部兴化平原西北部，面积509平方公里，常住人口54.74万（2020年普查）。是莆田市文化、教育、商业、科技中心和交通枢纽、政治中心，莆田旧「二十四胜景」有12处在境内。",
+  "stats": {
+    "面积": "509 平方公里",
+    "人口": "547,422 人（2020 年第七次人口普查）",
+    "方言": "莆仙语莆田话",
+    "政府驻地": "荔华东大道269号"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "城厢区秦以前属扬州，秦属闽中郡，汉属会稽郡，晋属晋安郡。568年（南朝陈光大二年）莆田立县后，城厢隶属莆田县。1279年（元至元十六年）兴化路划为左厢、右厢、东厢、南厢，设立城厢录事司，「城厢」之名由此而来。1984年6月城厢区成为莆田市辖区，此前隶属莆田县。",
+  "timeline": [
+    {
+      "period": "568年",
+      "event": "莆田立县，城厢地属莆田县。",
+      "source": "https://zh.wikipedia.org/wiki/城厢区"
+    },
+    {
+      "period": "1279年",
+      "event": "元至元十六年设城厢录事司，「城厢」得名之始。",
+      "source": "https://zh.wikipedia.org/wiki/城厢区"
+    },
+    {
+      "period": "1984年",
+      "event": "6月城厢区成为莆田市辖区。",
+      "source": "https://zh.wikipedia.org/wiki/城厢区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "九龙谷国家森林公园",
+      "level": "国家森林公园",
+      "where": "城厢区",
+      "desc": "城厢区主要景点。",
+      "source": "https://zh.wikipedia.org/wiki/城厢区"
+    },
+    {
+      "name": "凤凰山公园",
+      "level": "",
+      "where": "城厢区（莆田南山）",
+      "desc": "南朝陈时郑露兄弟在此设湖山书堂，世称「开莆来学」。",
+      "source": "https://zh.wikipedia.org/wiki/城厢区"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "竹刻（莆田留青竹刻）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统美术类，项目编号 Ⅶ-46，申报地区或单位：福建省莆田市城厢区，保护单位：莆田市云起香材有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "城厢区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/城厢区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "城厢区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

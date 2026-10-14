@@ -1,0 +1,205 @@
+{
+  "adcode": "350722",
+  "name": "浦城县",
+  "alias": "汉兴、吴兴、唐兴、武宁（旧县名）",
+  "level": "county",
+  "parent": "350700",
+  "center": [
+    118.536822,
+    27.920412
+  ],
+  "status": "草稿",
+  "summary": "浦城县位于中华人民共和国福建省最北端，隶属于南平市，踞八闽上游，地处仙霞岭山脉与武夷山脉交接处，为江西、浙江、福建三省交界处，是福建的「北大门」，自古为中原入闽第一关。总面积3,383.02平方公里，常住人口297,719人（2020年普查）。浦城县是福建省最大的商品粮基地，县树、县花均为丹桂，浦城薏米和浦城桂花为中国地理标志产品。",
+  "stats": {
+    "面积": "3,383.02 平方公里（建成区 13.33 平方公里）",
+    "人口": "297,719 人（第七次人口普查，2020 年）；城镇人口 13.63 万（2018 年）",
+    "GDP": "181.74 亿元（2021 年），人均 61,044 元",
+    "邻接": "位于闽、浙、赣三省交界处",
+    "方言": "南部通行闽北语，北部通行吴语处衢片浦城话",
+    "县树": "丹桂树",
+    "县花": "丹桂花",
+    "邮政编码": "353400",
+    "电话区号": "0599"
+  },
+  "climate": {
+    "气候类型": "中亚热带季风湿润气候",
+    "特征": "福建省多雨地带之一",
+    "年均温": "17.4°C",
+    "年降水量": "1,780.2 毫米",
+    "年日照": "1,893.5 小时",
+    "最高峰": "营盘尖，海拔 1,664 米（位于东北部）"
+  },
+  "admin": "",
+  "history": "秦时浦城属闽中郡，闽越时境内筑临浦城、临江城和汉阳城。汉始元年间设冶县，东汉建安年间置汉兴县，三国吴永安年间改称吴兴县。隋开皇年间并入建安县；唐武德年间置唐兴县，天授年间改称武宁县，神龙年间复名唐兴县，天宝年间定名浦城县。1931—1935年中国共产党在浦城境内先后建立建浦县、浦城县、广浦县、浦西特区、龙浦县5个县级苏维埃政权，实行红色割据。",
+  "timeline": [
+    {
+      "period": "东汉",
+      "event": "建安年间置汉兴县。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    },
+    {
+      "period": "三国",
+      "event": "吴永安年间改称吴兴县。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    },
+    {
+      "period": "742年",
+      "event": "唐天宝年间定名浦城县。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    },
+    {
+      "period": "1931年",
+      "event": "中国共产党在境内建立5个县级苏维埃政权，实行红色割据（至1935年）。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "猫耳山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "浦城县",
+      "desc": "商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "浦城土墩墓群",
+      "level": "全国重点文物保护单位",
+      "where": "浦城县",
+      "desc": "西周至春秋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "云峰寺大殿",
+      "level": "全国重点文物保护单位",
+      "where": "浦城县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "匡山",
+      "level": "",
+      "where": "浦城县",
+      "desc": "浦城名胜。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    },
+    {
+      "name": "浮盖山",
+      "level": "",
+      "where": "浦城县",
+      "desc": "浦城名胜。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    },
+    {
+      "name": "仙楼山",
+      "level": "",
+      "where": "浦城县",
+      "desc": "浦城名胜。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    },
+    {
+      "name": "梦笔山",
+      "level": "",
+      "where": "浦城县",
+      "desc": "浦城名胜。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    },
+    {
+      "name": "九石渡",
+      "level": "",
+      "where": "浦城县",
+      "desc": "浦城名胜。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    },
+    {
+      "name": "观前村",
+      "level": "福建省历史文化名村",
+      "where": "浦城县",
+      "desc": "福建省历史文化名村。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    },
+    {
+      "name": "西山故居（真德秀故居）",
+      "level": "福建省文物保护单位",
+      "where": "浦城县",
+      "desc": "宋代理学家真德秀故居。",
+      "source": "https://zh.wikipedia.org/wiki/浦城县"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "剪纸（浦城剪纸）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统美术类，项目编号 Ⅶ-16，申报地区或单位：福建省浦城县，保护单位：浦城县文化馆。"
+    }
+  ],
+  "foods": [
+    {
+      "name": "浦城薏米",
+      "note": "中国地理标志产品。"
+    },
+    {
+      "name": "浦城桂花",
+      "note": "中国地理标志产品。"
+    },
+    {
+      "name": "灯盏糕（盒子糕）",
+      "note": "浦城当地名小吃。"
+    },
+    {
+      "name": "锅边糊（鼎边糊）",
+      "note": "浦城当地名小吃。"
+    },
+    {
+      "name": "肉饼",
+      "note": "浦城当地名小吃。"
+    },
+    {
+      "name": "酸枣糕",
+      "note": "浦城当地名小吃。"
+    },
+    {
+      "name": "肉燕",
+      "note": "浦城当地名小吃。"
+    },
+    {
+      "name": "豆腐丸",
+      "note": "浦城当地名小吃。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "浦城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浦城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "浦城县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

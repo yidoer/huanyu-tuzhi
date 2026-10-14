@@ -1,0 +1,62 @@
+{
+  "adcode": "440117",
+  "name": "从化区",
+  "alias": "",
+  "level": "county",
+  "parent": "440100",
+  "center": [
+    113.587386,
+    23.545283
+  ],
+  "status": "草稿",
+  "summary": "从化区位于广州市东北部，面积 1,974.5 平方公里，是广州面积最大的市辖区。北部山区有广州最高峰天堂顶（海拔 1210 米），与惠州龙门县交界，流溪河流经全区。",
+  "stats": {
+    "面积": "1,974.5 平方公里",
+    "人口": "71.77 万（2020 年第七次全国人口普查）",
+    "政府驻地": "街口街道"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "原为从化县（后从化市），建置属广州外郊，2014 年 2 月撤市设区，此后广州辖下不再有县和县级市。",
+  "timeline": [],
+  "layout": "北部是森林集中的丘陵山区，广州最高峰天堂顶在其与龙门县交界处；流溪河与流溪河水库（总库容 3.87 亿立方米）位于区内。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "广裕祠",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "从化市",
+      "desc": "明—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "从化区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/从化区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "从化区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广东省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

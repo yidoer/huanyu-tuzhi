@@ -1,0 +1,147 @@
+{
+  "adcode": "350212",
+  "name": "同安区",
+  "alias": "银城",
+  "level": "county",
+  "parent": "350200",
+  "center": [
+    118.150455,
+    24.729333
+  ],
+  "status": "草稿",
+  "summary": "同安区原为同安县，别称银城、银同，地处福建省东南沿海、闽南金三角核心地带，西晋太康三年（282年）建县，是厦门历史最悠久的区域，辖7个街道、4个镇。",
+  "stats": {
+    "面积": "669.36平方千米",
+    "人口": "2020年第七次全国人口普查常住人口855,920人",
+    "GDP": "2020年地区生产总值591.21亿元，增长7.9%",
+    "行政建制": "下辖7个街道、4个镇"
+  },
+  "climate": {
+    "气候类型": "亚热带海洋性季风气候，年平均气温20℃以上，年均降水量近1,450毫米，年均日照超2,000小时"
+  },
+  "admin": "",
+  "history": "同安于西晋太康三年（282年）建县，五代后唐长兴四年（933年）复置。原属泉州府，民国时直属省政府。1949年9月19日解放，设同安县人民政府，1950年改隶泉州行政督察专员公署（后为晋江专区）。1973年9月改隶厦门市。1997年5月撤县设区。2003年9月析南部马巷、新店、新圩等镇设翔安区。",
+  "timeline": [
+    {
+      "period": "282年",
+      "event": "西晋太康三年建县。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    },
+    {
+      "period": "933年",
+      "event": "五代后唐长兴四年复置同安县。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    },
+    {
+      "period": "1973年",
+      "event": "同安县改隶厦门市。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    },
+    {
+      "period": "1997年",
+      "event": "5月撤县设同安区。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    },
+    {
+      "period": "2003年",
+      "event": "析南部马巷、新店、新圩等镇设翔安区。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    }
+  ],
+  "layout": "区人民政府驻祥平街道银湖中路1号。地形西北高、东南低，区内有丘陵、平原和海岛，海岸线长43公里，距厦门本岛约30公里。324国道过境，梵天禅寺为八闽最古老寺庙之一。",
+  "customs": "别称银城、银同源自旧城区形似银锭。通行闽南语同安话，厦门话与台湾话通行腔主要继承同安话腔调。民间文化有车鼓弄、宋江阵、歌仔戏、南管；保生大帝信仰随同安移民传播至台湾和东南亚。风味小吃有同安封肉、炸枣、桔红糕、贡糖、马蹄酥。",
+  "sights": [
+    {
+      "name": "梵天禅寺",
+      "level": "",
+      "where": "大同街道大轮山下",
+      "desc": "八闽最古老的寺庙之一，寺区有婆罗门佛塔。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    },
+    {
+      "name": "同安孔庙",
+      "level": "",
+      "where": "大同街道",
+      "desc": "始建于五代，南宋绍兴二十三年朱熹主持扩建，今存大成殿。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    },
+    {
+      "name": "北辰山旅游景区",
+      "level": "国家4A级旅游景区",
+      "where": "五显镇",
+      "desc": "省级风景名胜区所在，闽王王审知入闽史迹地。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    },
+    {
+      "name": "厦门方特旅游区",
+      "level": "国家4A级旅游景区",
+      "where": "同安区",
+      "desc": "含方特梦幻王国（占地约40万平方米）与方特水上乐园。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    },
+    {
+      "name": "莲花国家森林公园",
+      "level": "国家森林公园",
+      "where": "莲花镇",
+      "desc": "厦门市唯一的国家森林公园。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    },
+    {
+      "name": "同安影视城",
+      "level": "国家3A级旅游景区",
+      "where": "同安区",
+      "desc": "原远华影视城，曾为4A后降为3A。",
+      "source": "https://zh.wikipedia.org/wiki/同安区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "同安封肉",
+      "note": "同安传统名菜，红烧肉配香菇、莲子、虾仁等佐料，上桌才掀盖。"
+    },
+    {
+      "name": "炸枣",
+      "note": "同安风味小吃。"
+    },
+    {
+      "name": "桔红糕",
+      "note": "同安传统糕点。"
+    },
+    {
+      "name": "贡糖",
+      "note": "同安传统糕点。"
+    },
+    {
+      "name": "马蹄酥",
+      "note": "闽南语称香饼，同安传统糕点。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "同安区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/同安区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "同安区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}
