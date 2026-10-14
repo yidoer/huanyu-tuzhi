@@ -9,15 +9,63 @@
     29.136503
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "开化县位于浙江省最西部、钱塘江源头，是衢州市下辖的县。区域总面积2,224平方公里，森林覆盖率达79.2%，是全国和浙江省林业重点县。北宋乾德四年（966年）吴越王钱弘俶分常山县七乡置开化场，太平兴国六年（981年）升为开化县。",
+  "stats": {
+    "面积": "2,224 平方公里（infobox 2,225 / 2,236.61 平方公里）",
+    "人口": "常住人口 258,810 人（2020 年第七次全国人口普查）；25.88 万（infobox）",
+    "GDP": "101.61 亿元（infobox）",
+    "森林覆盖率": "79.2%"
+  },
   "climate": {},
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "春秋时期属越国，战国属楚，秦属会稽郡太末县，东汉后历经新安、定阳、常山县辖地。北宋乾德四年（966年）吴越王钱弘俶分常山县开源、崇化等七乡置开化场，\"开化\"由开源、崇化二乡得名；太平兴国六年（981年）升开化场为开化县，元明清三代相沿未变。1949年5月4日解放，属衢州专区；1955年属建德专区，1958年改属金华专区，1985年起属衢州市至今。",
+  "timeline": [
+    {
+      "period": "966年",
+      "event": "北宋乾德四年吴越王钱弘俶分常山县七乡置开化场",
+      "source": "https://zh.wikipedia.org/wiki/开化县"
+    },
+    {
+      "period": "981年",
+      "event": "北宋太平兴国六年升开化场为开化县",
+      "source": "https://zh.wikipedia.org/wiki/开化县"
+    },
+    {
+      "period": "1949年",
+      "event": "5月4日开化县解放，属衢州专区",
+      "source": "https://zh.wikipedia.org/wiki/开化县"
+    },
+    {
+      "period": "1985年",
+      "event": "撤销金华专区，开化县属衢州市至今",
+      "source": "https://zh.wikipedia.org/wiki/开化县"
+    }
+  ],
   "layout": "",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "圣潭沟风景区",
+      "level": "",
+      "where": "开化县",
+      "desc": "县内风景区",
+      "source": "https://zh.wikipedia.org/wiki/开化县"
+    },
+    {
+      "name": "南华山风景区",
+      "level": "",
+      "where": "开化县",
+      "desc": "县内风景区",
+      "source": "https://zh.wikipedia.org/wiki/开化县"
+    },
+    {
+      "name": "南湖岛景区",
+      "level": "",
+      "where": "开化县",
+      "desc": "县内景区",
+      "source": "https://zh.wikipedia.org/wiki/开化县"
+    }
+  ],
   "people": [],
   "heritage": [
     {
@@ -26,7 +74,24 @@
       "note": "传统舞蹈类，项目编号 Ⅲ-4，申报地区或单位：浙江省开化县，保护单位：开化县非物质文化遗产保护中心。"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "name": "开化黑木耳",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "开化龙顶茶",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "开化杜仲茶",
+      "note": "中国地理标志产品"
+    },
+    {
+      "name": "开化黄金茶",
+      "note": "中国地理标志产品"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -43,6 +108,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "国家级非物质文化遗产代表性项目名录",

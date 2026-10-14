@@ -7,6 +7,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Henan (41) national protected-sites register reconciled and repaired.**
+  The province's entries predated the register pipeline and `_index/` held no
+  `41_` index at all (the un-prefixed `nhi_*`/`ich_*` files are Hubei's), so
+  nothing had ever been audited against the national lists. The 420-row
+  《河南省境内的全国重点文物保护单位列表》 register (batches 1-8 =
+  13/3/14/21/46/92/169/62, matching the article's own 420 total) was parsed and
+  reconciled bidirectionally against the 175 entries:
+  - **234 missing national sites placed** and **11 mislabelled ones upgraded**,
+    across 85 entries; coverage went from 254/420 to **420/420 rows matched**
+    (406 exact + 14 name variants), national-level `sights` claims from 316 to
+    558.
+  - **4 factual errors corrected** (`tools/_corpus/fix_henan_errors.py`): three
+    provincial sites were labelled national — 嵩阳书院 (登封), 五岩寺石窟 and
+    鹤壁集古瓷窑遗址 (鹤壁), none of which appear in the 420-row register; and
+    超化吹歌's note claimed the first batch (2006) where ihchina and the
+    province's own second-batch register place it in the second (2008).
+  - `tools/_corpus/build_henan_nhi.py` (idempotent, same mechanical conventions
+    as `build_province_city.py`) and `_hn_where_map.py`, which resolves the
+    register's 所在 column — obsolete county names (偃师市→偃师区, 淮阳县→淮阳区,
+    许昌县→建安区, 陕县→陕州区, 孟津县→孟津区), city-qualified district names and
+    multi-place rows — against the adcodes actually present in `data/places/`,
+    failing loudly rather than guessing. Unmapped values: 0.
+  - Gates after the repair: `validate.py` 1,170 entries 0 problems;
+    `qa_sources.py 41` 0 problems, heritage coverage 83%→85%.
+
 ### Added
 
 - **Jiangsu (32), Zhejiang (33), Fujian (35) and Guangdong (44) built out end
