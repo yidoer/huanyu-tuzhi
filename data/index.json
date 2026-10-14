@@ -1271,7 +1271,7 @@
       "level": "city",
       "parent": "440000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "441600",
@@ -9087,7 +9087,7 @@
       "level": "county",
       "parent": "441500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "441521",
@@ -9103,7 +9103,7 @@
       "level": "county",
       "parent": "441500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "441581",
