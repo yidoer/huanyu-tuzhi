@@ -1,7 +1,7 @@
 {
   "adcode": "610327",
   "name": "陇县",
-  "alias": "",
+  "alias": "汧邑、汧县、汧源、陇州（旧称）",
   "level": "county",
   "parent": "610300",
   "center": [
@@ -9,8 +9,14 @@
     34.893262
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "陇县是陕西省宝鸡市下辖的一个县，位于宝鸡西端，与甘肃接壤，古有汧水流出，曾称「汧邑」「汧县」「汧源」「陇州」等。区域总面积 2,285 平方公里，常住人口约 21 万人，县人民政府驻城关镇东大街 75 号。陇县为陕西省五大林区县之一，农牧都很发达，矿产丰富。",
+  "stats": {
+    "面积": "2,285 平方公里（条目正文；市行政区划表 2,276.93 平方公里）",
+    "常住人口": "208,482 人（2020 年第七次全国人口普查），较 2010 年六普的 248,901 人下降 16.2%",
+    "行政区划": "10 个镇",
+    "政府驻地": "城关镇东大街 75 号",
+    "旧称": "汧邑、汧县、汧源、陇州"
+  },
   "climate": {
     "一月均温": "-2.2℃（陇县(1981−2010)）",
     "七月均温": "23.4℃（陇县(1981−2010)）",
@@ -20,9 +26,31 @@
   "admin": "",
   "history": "",
   "timeline": [],
-  "layout": "{{Weather box|width=auto。|collapsed = 1。|metric first=y。|single line=y。",
+  "layout": "位于宝鸡西端，与甘肃接壤；宝中铁路穿越全境，国道 344 过境；下辖 10 个镇。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "关山草原",
+      "level": "",
+      "where": "陇县",
+      "desc": "县境内旅游资源。",
+      "source": "https://zh.wikipedia.org/wiki/陇县"
+    },
+    {
+      "name": "龙门洞",
+      "level": "",
+      "where": "陇县",
+      "desc": "县境内旅游资源。",
+      "source": "https://zh.wikipedia.org/wiki/陇县"
+    },
+    {
+      "name": "药王洞",
+      "level": "",
+      "where": "陇县",
+      "desc": "县境内旅游资源。",
+      "source": "https://zh.wikipedia.org/wiki/陇县"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -46,6 +74,13 @@
     {
       "title": "陇县条目内 {Weather box}（陇县(1981−2010)） — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/陇县条目内_{Weather_box}（陇县(1981−2010)）",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"
