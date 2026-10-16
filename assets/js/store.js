@@ -62,7 +62,38 @@ const Store = (() => {
     } catch {
       index = { places: [] };
     }
+    seedGeoMiss(index);
     return index;
+  }
+
+  /**
+   * 由索引推导「没有自己的 geo 文件」的 adcode，预先填进 geoMiss。
+   *
+   * 原来是手维护的 NO_CHILD 白名单（台湾、济源、湖北 4 个省直辖县级行政区），
+   * 只在「县」这一级靠 canDrill 的 level==="county" 短路掉请求。本轮新增了
+   * 144 个 level 为 city、但 DataV 没有下级边界的单位——北京/上海/天津/重庆
+   * 下辖的区、以及海南 469xxx、新疆 659xxx 的省直辖县级行政区——它们既不是
+   * county，就不在旧白名单里，于是每次进页面都实打实发一个必然 404 的请求。
+   *
+   * 判据取自索引本身：一个 city/province 条目若无任何子条目的 parent 指向它，
+   * 就说明没有下级（省直辖县级行政区、直辖市下辖的区都是这种）。
+   * 这样新增省份时不必再回来改这个文件。
+   */
+  function seedGeoMiss(idx) {
+    const places = (idx && idx.places) || [];
+    if (!places.length) return;
+    const hasChild = new Set();
+    for (const p of places) {
+      if (p.parent) hasChild.add(String(p.parent));
+    }
+    for (const p of places) {
+      const ad = String(p.adcode);
+      if (p.level === "country") continue;
+      // 省/市没有子条目 → 不可能有下级边界 → 预判为末端，不再发请求。
+      if (p.level === "province" || p.level === "city") {
+        if (!hasChild.has(ad)) geoMiss.add(ad);
+      }
+    }
   }
 
   /** 加载单个条目，不存在返回 null。 */
