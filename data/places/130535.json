@@ -1,7 +1,7 @@
 {
   "adcode": "130535",
   "name": "临西县",
-  "alias": "",
+  "alias": "清渊",
   "level": "county",
   "parent": "130500",
   "center": [
@@ -9,8 +9,11 @@
     36.8642
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "临西县是河北省邢台市下辖的一个县，位于河北省东南部、邢台市东部，部分地区由山东临清于 1963 年划入。县人民政府驻临西镇珠江西路。面积 542 平方千米（条目信息框；市行政区划表列 547.06 平方千米）；2020 年常住人口 326,968 人，占全市人口 4.60%。",
+  "stats": {
+    "面积": "542 平方千米（条目信息框；邢台市行政区划表列 547.06 平方千米）",
+    "常住人口": "326,968 人（2020 年第七次全国人口普查，占全市 4.60%；男 50.37%、女 49.63%）"
+  },
   "climate": {
     "一月均温": "-1.6℃（邢台市域值；1971年至2000年）",
     "七月均温": "27℃（邢台市域值；1971年至2000年）",
@@ -20,8 +23,29 @@
     "极端最低气温": "-20.2℃（邢台市域值；1971年至2000年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "汉代置清渊县（治今临西）；北魏更名临清县（治今临西）；金、元以后县治迁徙水东（治今临清），遂成为临清县的河西部分；1964 年析临清县卫运河以西 5 个区设临西县。",
+  "timeline": [
+    {
+      "period": "汉代",
+      "event": "置清渊县，治今临西。",
+      "source": "https://zh.wikipedia.org/wiki/临西县"
+    },
+    {
+      "period": "北魏",
+      "event": "更名临清县。",
+      "source": "https://zh.wikipedia.org/wiki/临西县"
+    },
+    {
+      "period": "金元以后",
+      "event": "县治迁徙水东（今临清），遂成为临清县的河西部分。",
+      "source": "https://zh.wikipedia.org/wiki/临西县"
+    },
+    {
+      "period": "1964年",
+      "event": "析临清县卫运河以西 5 个区设临西县。",
+      "source": "https://zh.wikipedia.org/wiki/临西县"
+    }
+  ],
   "layout": "",
   "customs": "",
   "sights": [
@@ -31,9 +55,35 @@
       "where": "邢台市临西县",
       "desc": "北魏至金；古遗址。",
       "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "月窪寺",
+      "level": "寺院",
+      "where": "邢台市临西县",
+      "desc": "临西县的名胜古迹之一。",
+      "source": "https://zh.wikipedia.org/wiki/临西县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "王彦超",
+      "era": "北宋",
+      "note": "名将。",
+      "source": "https://zh.wikipedia.org/wiki/临西县"
+    },
+    {
+      "name": "谢榛",
+      "era": "明代",
+      "note": "文学家。",
+      "source": "https://zh.wikipedia.org/wiki/临西县"
+    },
+    {
+      "name": "吕玉兰",
+      "era": "当代",
+      "note": "全国劳动模范。",
+      "source": "https://zh.wikipedia.org/wiki/临西县"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],

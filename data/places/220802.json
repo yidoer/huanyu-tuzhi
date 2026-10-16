@@ -9,8 +9,16 @@
     45.619253
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "洮北区是吉林省白城市下辖的一个市辖区，区人民政府驻青年南大街 14 号。面积 1893 平方公里（信息框；市行政区划表记 2578.34 平方千米，该数字包含查干浩特旅游经济开发区所辖岭下镇）；截至 2020 年 11 月 1 日零时，常住人口 356054 人（35.61 万人）。",
+  "stats": {
+    "面积": "1893 平方千米（信息框）；市行政区划表记 2578.34 平方千米（含查干浩特旅游经济开发区所辖岭下镇）",
+    "人口": "常住人口 356,054 人（2020年11月1日零时；信息框记 35.61 万人）",
+    "行政区划": "12 个街道、7 个镇、4 个乡、1 个民族乡（市行政区划表记 12 个街道、7 个镇、5 个乡，其中 1 个民族乡）",
+    "政府驻地": "青年南大街 14 号（市行政区划表记明仁街道）",
+    "邮政编码": "137000",
+    "电话区号": "0436",
+    "车牌": "吉G"
+  },
   "climate": {
     "一月均温": "-16.4℃（白城市域值；1971年至2000年）",
     "七月均温": "23.4℃（白城市域值；1971年至2000年）",
@@ -20,11 +28,85 @@
     "极端最低气温": "-38.1℃（白城市域值；1971年至2000年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "1904 年在洮南府设立靖安县；1914 年改名为洮安县；1926 年 7 月洮（南）昂（昂溪）铁路通车，设洮安车站；1938 年改名白城县；1945 年抗战胜利后又改名洮安县；1950 年 10 月改名白城县。",
+  "timeline": [
+    {
+      "period": "1904年",
+      "event": "在洮南府设立靖安县。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "period": "1914年",
+      "event": "改名为洮安县。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "period": "1926年7月",
+      "event": "洮（南）昂（昂溪）铁路通车，设洮安车站。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "period": "1938年",
+      "event": "改名白城县。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "period": "1945年",
+      "event": "抗战胜利后又改名洮安县。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "period": "1950年10月",
+      "event": "改名白城县。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    }
+  ],
+  "layout": "洮北区具有新石器时代和辽金时代的古遗址和古墓群 43 处、古庙址 12 处。其中城南街道实际隶属于白城工业园区，幸福街道、保平街道、西郊街道实际隶属于白城经济开发区，岭下镇实际隶属于查干浩特旅游经济开发区。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "华严寺",
+      "level": "宗教建筑",
+      "where": "洮北区",
+      "desc": "洮北区旅游点之一。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "name": "科尔沁蒙古族民俗村",
+      "level": "民俗村",
+      "where": "洮北区",
+      "desc": "洮北区旅游点之一。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "name": "德顺双塔（清代双塔）",
+      "level": "古建筑",
+      "where": "洮北区",
+      "desc": "洮北区旅游点之一。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "name": "团结湖风景区",
+      "level": "风景区",
+      "where": "洮北区",
+      "desc": "洮北区公园之一。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "name": "98抗洪纪念塔",
+      "level": "纪念地",
+      "where": "洮北区",
+      "desc": "洮北区公园之一。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    },
+    {
+      "name": "鹤城大运河",
+      "level": "带状公园",
+      "where": "洮北区",
+      "desc": "洮北区公园之一。",
+      "source": "https://zh.wikipedia.org/wiki/洮北区"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -48,6 +130,13 @@
     {
       "title": "白城市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:白城市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吉林省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

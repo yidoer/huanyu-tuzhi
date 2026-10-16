@@ -1,7 +1,7 @@
 {
   "adcode": "130427",
   "name": "磁县",
-  "alias": "",
+  "alias": "临水县、慈州、磁州",
   "level": "county",
   "parent": "130400",
   "center": [
@@ -9,8 +9,12 @@
     36.367673
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "磁县在中国河北省南部，是邯郸市下辖的县，邻接河南省，县人民政府驻磁州镇。磁县自公元 222 年设县，已有 1800 多年历史，历史上曾因临滏水取名「临水县」，因地產磁石而得名「磁州」，为晋、冀、鲁、豫四省通衢。面积 1,041 平方千米（条目信息框；市行政区划表列 715.51 平方千米）；2021 年 12 月总人口 50 万人。",
+  "stats": {
+    "面积": "1,041 平方千米（条目信息框；邯郸市行政区划表列 715.51 平方千米）",
+    "人口": "50 万人（2021 年 12 月，总人口）；440,728 人（2020 年第七次全国人口普查常住人口）",
+    "交通": "107 国道、G4 京港澳高速、京广铁路过境"
+  },
   "climate": {
     "一月均温": "-0.9℃（邯郸市域值；1981年至2010年）",
     "七月均温": "27.3℃（邯郸市域值；1981年至2010年）",
@@ -20,8 +24,34 @@
     "极端最低气温": "-15℃（邯郸市域值；1981年至2010年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "磁县三国魏时为临水县；北周分置滏阳县；隋开皇十年（590 年）置慈州；唐改磁州，以州西北有慈石山产磁石、州治又为磁石集散地而得名；1913 年改磁县。",
+  "timeline": [
+    {
+      "period": "三国·魏",
+      "event": "为临水县。",
+      "source": "https://zh.wikipedia.org/wiki/磁县"
+    },
+    {
+      "period": "北周",
+      "event": "分置滏阳县。",
+      "source": "https://zh.wikipedia.org/wiki/磁县"
+    },
+    {
+      "period": "590年",
+      "event": "隋开皇十年置慈州。",
+      "source": "https://zh.wikipedia.org/wiki/磁县"
+    },
+    {
+      "period": "唐",
+      "event": "改磁州，因州西北慈石山产磁石得名。",
+      "source": "https://zh.wikipedia.org/wiki/磁县"
+    },
+    {
+      "period": "1913年",
+      "event": "改置磁县。",
+      "source": "https://zh.wikipedia.org/wiki/磁县"
+    }
+  ],
   "layout": "",
   "customs": "",
   "sights": [
@@ -45,6 +75,34 @@
       "where": "邯郸市磁县",
       "desc": "新石器时代、商、汉；古遗址。",
       "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鼓楼",
+      "level": "古建筑",
+      "where": "邯郸市磁县",
+      "desc": "磁县县城的古迹之一。",
+      "source": "https://zh.wikipedia.org/wiki/磁县"
+    },
+    {
+      "name": "贺兰山",
+      "level": "山岳",
+      "where": "邯郸市磁县",
+      "desc": "磁县境内的山。",
+      "source": "https://zh.wikipedia.org/wiki/磁县"
+    },
+    {
+      "name": "磁州窑博物馆",
+      "level": "博物馆",
+      "where": "邯郸市磁县",
+      "desc": "磁县的磁州窑专题博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/磁县"
+    },
+    {
+      "name": "岳城水库",
+      "level": "水库",
+      "where": "邯郸市磁县",
+      "desc": "位于磁县境内的水库。",
+      "source": "https://zh.wikipedia.org/wiki/磁县"
     }
   ],
   "people": [],

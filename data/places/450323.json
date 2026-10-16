@@ -9,8 +9,13 @@
     25.408541
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "灵川县是中华人民共和国广西壮族自治区桂林市的辖县，位于桂林市北 25 公里、漓江西岸，湘桂铁路穿过，面积 2,288 平方公里，县人民政府驻灵川镇银渠路 48 号。全县常住人口 422,776 人（2020 年第七次全国人口普查）。县内有青狮潭水库。",
+  "stats": {
+    "面积": "2,288 平方公里",
+    "人口": "422,776 人（2020 年第七次全国人口普查常住人口）",
+    "政府驻地": "灵川镇银渠路 48 号",
+    "行政区划": "下辖 7 个镇、3 个乡、2 个民族乡"
+  },
   "climate": {
     "一月均温": "8.4℃（桂林市域值；1991年至2020年）",
     "七月均温": "28.4℃（桂林市域值；1991年至2020年）",
@@ -20,7 +25,7 @@
     "极端最低气温": "-4.9℃（桂林市域值；1991年至2020年）"
   },
   "admin": "",
-  "history": "",
+  "history": "1949 年 11 月间，中国人民解放军第四野战军攻占灵川县。",
   "timeline": [],
   "layout": "",
   "customs": "",
@@ -31,6 +36,41 @@
       "where": "灵川县",
       "desc": "明至民国；古建筑。",
       "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "青狮潭旅游度假区",
+      "level": "",
+      "where": "灵川县",
+      "desc": "以青狮潭水库为核心的旅游度假区",
+      "source": "https://zh.wikipedia.org/wiki/灵川县"
+    },
+    {
+      "name": "龙岩（金山禅院）景区",
+      "level": "",
+      "where": "灵川县",
+      "desc": "溶洞与寺院景观",
+      "source": "https://zh.wikipedia.org/wiki/灵川县"
+    },
+    {
+      "name": "古东森林瀑群",
+      "level": "",
+      "where": "灵川县",
+      "desc": "森林瀑布群景观",
+      "source": "https://zh.wikipedia.org/wiki/灵川县"
+    },
+    {
+      "name": "大圩古镇",
+      "level": "",
+      "where": "灵川县",
+      "desc": "漓江沿岸古镇",
+      "source": "https://zh.wikipedia.org/wiki/灵川县"
+    },
+    {
+      "name": "金山岩景区",
+      "level": "",
+      "where": "灵川县",
+      "desc": "岩溶景观",
+      "source": "https://zh.wikipedia.org/wiki/灵川县"
     }
   ],
   "people": [],
@@ -54,8 +94,8 @@
       "tier": "S0"
     },
     {
-      "title": "桂林市 — 维基百科（气候数据来源）",
-      "url": "https://zh.wikipedia.org/wiki/桂林市",
+      "title": "桂林市条目内 {Weather box}（桂林(平均數據1991–2020 極端數據1951至今)） — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/桂林市条目内_{Weather_box}（桂林(平均數據1991–2020_極端數據1951至今)）",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

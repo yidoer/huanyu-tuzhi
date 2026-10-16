@@ -1,7 +1,7 @@
 {
   "adcode": "130609",
   "name": "徐水区",
-  "alias": "",
+  "alias": "安肃县、徐水县（旧名）",
   "level": "county",
   "parent": "130600",
   "center": [
@@ -9,8 +9,14 @@
     39.020395
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "徐水区是河北省保定市下辖的市辖区，2015 年 5 月由徐水县改设，区政府驻安肃镇城内北大街。全区面积 736 平方千米，2020 年第七次全国人口普查常住人口 604,275 人。徐水的驴肉火烧远近闻名，刘伶醉酒有九百多年历史。",
+  "stats": {
+    "面积": "736 平方千米",
+    "人口": "60.43 万（2020 年第七次全国人口普查 604,275 人）",
+    "政府驻地": "安肃镇城内北大街",
+    "乡级区划": "10 个镇、4 个乡",
+    "邮政编码": "072550"
+  },
   "climate": {
     "一月均温": "-3.2℃（保定市域值；1971年至2000年）",
     "七月均温": "26.8℃（保定市域值；1971年至2000年）",
@@ -20,9 +26,50 @@
     "极端最低气温": "-19.6℃（保定市域值；1971年至2000年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "西汉置北新城县，北魏改称新城县，北齐废置，隋重置遂城县，唐属易州，金升为遂州，明改安肃县。1914 年因与甘肃省安肃道重名，改为徐水县，盖因境内有徐水流经而得名。1958 年 9 月 21 日，容城、安新两县及定兴县南部 29 个村并入徐水县，1962 年 3 月 27 日徐水县恢复原建制。2015 年 5 月，国务院批准撤销徐水县，设立徐水区。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置北新城县。",
+      "source": "https://zh.wikipedia.org/wiki/徐水区"
+    },
+    {
+      "period": "隋",
+      "event": "重置遂城县。",
+      "source": "https://zh.wikipedia.org/wiki/徐水区"
+    },
+    {
+      "period": "金",
+      "event": "升为遂州。",
+      "source": "https://zh.wikipedia.org/wiki/徐水区"
+    },
+    {
+      "period": "明",
+      "event": "改安肃县。",
+      "source": "https://zh.wikipedia.org/wiki/徐水区"
+    },
+    {
+      "period": "1914 年",
+      "event": "因与甘肃省安肃道重名，改为徐水县。",
+      "source": "https://zh.wikipedia.org/wiki/徐水区"
+    },
+    {
+      "period": "1958 年",
+      "event": "9 月容城、安新两县及定兴县南部 29 个村并入徐水县。",
+      "source": "https://zh.wikipedia.org/wiki/徐水区"
+    },
+    {
+      "period": "1962 年",
+      "event": "3 月 27 日恢复徐水县原建制。",
+      "source": "https://zh.wikipedia.org/wiki/徐水区"
+    },
+    {
+      "period": "2015 年",
+      "event": "5 月国务院批准撤销徐水县，设立徐水区。",
+      "source": "https://zh.wikipedia.org/wiki/徐水区"
+    }
+  ],
+  "layout": "京广高铁、京广铁路、京港澳高速、荣乌高速过境，国道 107 过境。",
   "customs": "",
   "sights": [
     {
@@ -47,9 +94,25 @@
       "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "刘伶",
+      "era": "西晋",
+      "note": "刘伶醉酒因这位诗人而得名，该酒有九百多年历史。",
+      "source": "https://zh.wikipedia.org/wiki/徐水区"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "驴肉火烧",
+      "note": "徐水的驴肉火烧远近闻名。"
+    },
+    {
+      "name": "刘伶醉酒",
+      "note": "有九百多年历史，因诗人刘伶而得名。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

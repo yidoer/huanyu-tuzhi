@@ -9,8 +9,13 @@
     22.74187
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "兴业县（壮文：Hinghyez Yen）是中华人民共和国广西壮族自治区玉林市所辖的一个县，总面积为 1,486.7 平方公里，县人民政府驻石南镇。全县常住人口 508,344 人（玉林市第七次全国人口普查）。下辖 13 个镇。",
+  "stats": {
+    "面积": "1,486.7 平方公里",
+    "人口": "508,344 人（玉林市第七次全国人口普查常住人口；男性占 52.58%、女性占 47.42%）",
+    "政府驻地": "石南镇",
+    "行政区划": "下辖 13 个镇"
+  },
   "climate": {
     "一月均温": "13.6℃（玉林市域值；1991年至2020年）",
     "七月均温": "28.5℃（玉林市域值；1991年至2020年）",
@@ -20,14 +25,111 @@
     "极端最低气温": "0.8℃（玉林市域值；1991年至2020年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "南朝陈天嘉二年（公元 561 年）置石南郡、石南县。唐朝始设兴业县。1952 年 8 月撤兴业县，并入玉林县。1997 年 4 月 22 日，国务院批复，设立兴业县。",
+  "timeline": [
+    {
+      "period": "561 年",
+      "event": "南朝陈天嘉二年置石南郡、石南县",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    },
+    {
+      "period": "唐朝",
+      "event": "始设兴业县",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    },
+    {
+      "period": "1952 年",
+      "event": "8 月撤兴业县，并入玉林县",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    },
+    {
+      "period": "1997 年",
+      "event": "4 月 22 日国务院批复设立兴业县",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    }
+  ],
   "layout": "",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "鹿峰山龙泉岩风景区",
+      "level": "",
+      "where": "兴业县",
+      "desc": "县内风景区",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    },
+    {
+      "name": "燕山湖风景区",
+      "level": "",
+      "where": "兴业县",
+      "desc": "县内风景区",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    },
+    {
+      "name": "铁联水库风景区",
+      "level": "",
+      "where": "兴业县",
+      "desc": "县内水库风景区",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    },
+    {
+      "name": "石嶷文塔",
+      "level": "",
+      "where": "兴业县",
+      "desc": "县内古塔",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    },
+    {
+      "name": "庞村清代民居群",
+      "level": "",
+      "where": "兴业县",
+      "desc": "县内清代民居建筑群",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    },
+    {
+      "name": "葵山山脉风景区（箫公庙）",
+      "level": "",
+      "where": "兴业县",
+      "desc": "县内山脉风景区",
+      "source": "https://zh.wikipedia.org/wiki/兴业县"
+    }
+  ],
   "people": [],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "山心云雾茶",
+      "note": "兴业县特产"
+    },
+    {
+      "name": "五指山茶",
+      "note": "兴业县特产"
+    },
+    {
+      "name": "山心桂圆蜜",
+      "note": "兴业县特产"
+    },
+    {
+      "name": "葵山茶油",
+      "note": "兴业县特产"
+    },
+    {
+      "name": "大肉余甘果",
+      "note": "兴业县特产"
+    },
+    {
+      "name": "兴业贡柑",
+      "note": "兴业县特产"
+    },
+    {
+      "name": "荔枝干",
+      "note": "兴业县特产；大宗商品另有木薯、荔枝、龙眼"
+    },
+    {
+      "name": "兴业城隍酸料",
+      "note": "兴业县特产；另有山心红茶、石南春蝎子酒、石南春酸脆菜等"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -48,6 +150,13 @@
     {
       "title": "玉林市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:玉林市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

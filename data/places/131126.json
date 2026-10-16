@@ -9,18 +9,46 @@
     37.350981
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "故城县位于中国河北省东南部，东与山东省接壤，隶属地级衡水市，有汉、回、满等民族，县人民政府驻郑口镇。全县面积 942 平方公里（市行政区划表作 941.34 平方公里），2020 年 11 月 1 日第七次全国人口普查常住人口 444,493 人。",
+  "stats": {
+    "面积": "942 平方公里（信息框；市行政区划表作 941.34 平方公里）",
+    "人口": "44.45 万（2020 年）；第七次全国人口普查常住人口 444,493 人",
+    "政府驻地": "郑口镇",
+    "乡级区划": "11 个镇、2 个乡",
+    "邮政编码": "253800",
+    "电话区号": "0318"
+  },
   "climate": {
+    "年平均气温": "13.2℃",
+    "年降水量": "575 毫米",
     "一月均温": "-2.7℃（衡水市域值；1981年至2010年）",
-    "七月均温": "27.1℃（衡水市域值；1981年至2010年）",
-    "年平均气温": "13.3℃（衡水市域值；1981年至2010年）（各月均温算术平均）",
-    "年降水量": "496.9 毫米（衡水市域值；1981年至2010年）（各月合计）"
+    "七月均温": "27.1℃（衡水市域值；1981年至2010年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "元代置故城县，治所在故城（今故城镇）。明清时期为直隶河间府故城县，治所均在今故城镇。1945 年抗日战争胜利后，县城迁郑家口镇。1964 年原山东省武城县京杭大运河以西地区划归故城县。",
+  "timeline": [
+    {
+      "period": "元代",
+      "event": "置故城县，治所在故城（今故城镇）。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "period": "明清",
+      "event": "为直隶河间府故城县，治所均在今故城镇。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "period": "1945 年",
+      "event": "抗日战争胜利后，县城迁郑家口镇。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "period": "1964 年",
+      "event": "原山东省武城县京杭大运河以西地区划归故城县。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    }
+  ],
+  "layout": "地处华北平原，京杭大运河、清凉江等河流流经本县，江江河发源于本县北部，杏基湖为全县最大的湖泊。经济以农业为主，盛产小麦、玉米、高粱、花生、棉花、苹果、鸭梨、大枣等；工业有钢丝绳、皮毛加工等。交通有国道 240 过境。",
   "customs": "",
   "sights": [
     {
@@ -31,9 +59,81 @@
       "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "窦建德",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "刘黑闼",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "马中锡",
+      "era": "明",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "秘丕笈",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "冯治安",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "杜锡钧",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "李立旺",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "周子玉",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "郭庆国",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "李自修",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    },
+    {
+      "name": "崔书琴",
+      "era": "",
+      "note": "条目「历代名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/故城县"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "龙凤挂面",
+      "note": "本县特产，为历代宫廷贡品。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

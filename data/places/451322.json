@@ -9,8 +9,14 @@
     23.959824
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "象州县是中国广西壮族自治区来宾市所辖的一个县，位于桂中地区，县人民政府驻象州镇金象路。象州县是桂中地区重要水稻基地，素有「桂中粮仓」和「优质米之乡」之美称，是国家优质谷物生产基地县，年产粮食 2 亿公斤。截至 2020 年 11 月 1 日零时，全县常住人口为 281,846 人。下辖 8 个镇、3 个乡。",
+  "stats": {
+    "人口": "281,846 人（第七次全国人口普查，截至 2020 年 11 月 1 日零时）",
+    "政府驻地": "象州镇金象路",
+    "行政区划": "下辖 8 个镇、3 个乡",
+    "经济": "桂中地区重要水稻基地，素有「桂中粮仓」和「优质米之乡」之美称，是国家优质谷物生产基地县，年产粮食 2 亿公斤，其中香粘、红香粳等优质谷物 1.5 亿公斤；是广西糖料蔗主要生产基地和第二批国家双高糖料生产基地县，全县有蔗面积 30 万亩，年产原料蔗 140 万吨，良种率达 99%",
+    "交通": "G6517、G7212、S30、209 国道、355 国道"
+  },
   "climate": {
     "一月均温": "11.1℃（来宾市域值；1981年至2010年）",
     "七月均温": "28.6℃（来宾市域值；1981年至2010年）",
@@ -22,7 +28,57 @@
   "timeline": [],
   "layout": "",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "象州温泉（热水温泉）",
+      "level": "",
+      "where": "象州县",
+      "desc": "县内温泉景区",
+      "source": "https://zh.wikipedia.org/wiki/象州县"
+    },
+    {
+      "name": "中平罗汉岩",
+      "level": "",
+      "where": "象州县",
+      "desc": "县内岩溶景观",
+      "source": "https://zh.wikipedia.org/wiki/象州县"
+    },
+    {
+      "name": "妙皇大梭生态峡谷",
+      "level": "",
+      "where": "象州县",
+      "desc": "县内峡谷景观",
+      "source": "https://zh.wikipedia.org/wiki/象州县"
+    },
+    {
+      "name": "百丈雷山寺",
+      "level": "",
+      "where": "象州县",
+      "desc": "县内寺庙",
+      "source": "https://zh.wikipedia.org/wiki/象州县"
+    },
+    {
+      "name": "郑小谷故居",
+      "level": "",
+      "where": "象州县",
+      "desc": "县内名人故居",
+      "source": "https://zh.wikipedia.org/wiki/象州县"
+    },
+    {
+      "name": "马坪九子洞",
+      "level": "",
+      "where": "象州县",
+      "desc": "县内洞穴景观",
+      "source": "https://zh.wikipedia.org/wiki/象州县"
+    },
+    {
+      "name": "薛仁贵衣冠墓",
+      "level": "",
+      "where": "象州县",
+      "desc": "县内古迹",
+      "source": "https://zh.wikipedia.org/wiki/象州县"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -46,6 +102,13 @@
     {
       "title": "来宾市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:来宾市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

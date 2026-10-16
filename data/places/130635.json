@@ -9,8 +9,15 @@
     38.496429
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "蠡县是中华人民共和国河北省保定市下辖的一个县，位于河北中部、保定市南部，距离保定市区大约 51 公里，县人民政府驻蠡吾镇范蠡东路 15 号。全县面积 652 平方公里，2020 年第七次全国人口普查常住人口 488,152 人。",
+  "stats": {
+    "面积": "652 平方公里",
+    "人口": "48.82 万（2020 年第七次全国人口普查 488,152 人）",
+    "政府驻地": "蠡吾镇范蠡东路 15 号",
+    "乡级区划": "11 个镇、2 个乡",
+    "邮政编码": "071400",
+    "建置": "汉代"
+  },
   "climate": {
     "一月均温": "-3.2℃（保定市域值；1971年至2000年）",
     "七月均温": "26.8℃（保定市域值；1971年至2000年）",
@@ -20,11 +27,55 @@
     "极端最低气温": "-19.6℃（保定市域值；1971年至2000年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "西汉置陆成县，属中山国；东汉初废入蠡吾县（治今博野县里村），本初元年在陆成县故地重置博陵县，属河间郡；曹魏改为博陆县，晋改属高阳国；北魏改为博野县，属高阳郡；隋属河间郡；唐武德五年、九年曾两次设蠡州，倚博野、辖义丰县与清苑县，贞观元年废蠡州，博野属深州；宋雍熙四年设宁边军、博野为倚郭县，景德元年改为永宁军；金升永宁军为蠡州，博野仍为倚郭县；元至正二年省博野县入蠡州；明末降蠡州为蠡县；清以来因袭之。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "置陆成县，属中山国。",
+      "source": "https://zh.wikipedia.org/wiki/蠡县"
+    },
+    {
+      "period": "北魏",
+      "event": "改为博野县，属高阳郡。",
+      "source": "https://zh.wikipedia.org/wiki/蠡县"
+    },
+    {
+      "period": "唐",
+      "event": "武德五年、九年两次设蠡州。",
+      "source": "https://zh.wikipedia.org/wiki/蠡县"
+    },
+    {
+      "period": "宋",
+      "event": "景德元年改宁边军为永宁军。",
+      "source": "https://zh.wikipedia.org/wiki/蠡县"
+    },
+    {
+      "period": "金",
+      "event": "升永宁军为蠡州。",
+      "source": "https://zh.wikipedia.org/wiki/蠡县"
+    },
+    {
+      "period": "元",
+      "event": "至正二年省博野县入蠡州。",
+      "source": "https://zh.wikipedia.org/wiki/蠡县"
+    },
+    {
+      "period": "明",
+      "event": "末降蠡州为蠡县。",
+      "source": "https://zh.wikipedia.org/wiki/蠡县"
+    }
+  ],
+  "layout": "国道 230、240、337 过境。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "影三郎墓",
+      "level": "河北省文物保护单位",
+      "where": "蠡县",
+      "desc": "汉代墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/蠡县"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -48,6 +99,13 @@
     {
       "title": "保定市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:保定市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"
