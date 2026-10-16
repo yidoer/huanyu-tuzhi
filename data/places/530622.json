@@ -1,0 +1,48 @@
+{
+  "adcode": "530622",
+  "name": "巧家县",
+  "alias": "",
+  "level": "county",
+  "parent": "530600",
+  "center": [
+    102.929284,
+    26.9117
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "12.4℃（巧家县气象数据（1981－2010））",
+    "七月均温": "26.4℃（巧家县气象数据（1981－2010））",
+    "年平均气温": "20.8℃（巧家县气象数据（1981－2010））（各月均温算术平均）",
+    "年降水量": "838.2 毫米（巧家县气象数据（1981－2010））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "巧家县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巧家县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "巧家县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

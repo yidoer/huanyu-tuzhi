@@ -1,0 +1,57 @@
+{
+  "adcode": "220602",
+  "name": "浑江区",
+  "alias": "",
+  "level": "county",
+  "parent": "220600",
+  "center": [
+    126.428035,
+    41.943065
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-15.2℃（白山市域值；1981年至2010年）",
+    "七月均温": "21.4℃（白山市域值；1981年至2010年）",
+    "年平均气温": "4.7℃（白山市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "859.6 毫米（白山市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "35.8℃（白山市域值；1981年至2010年）",
+    "极端最低气温": "-35.5℃（白山市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "浑江区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/浑江区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "浑江区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/220600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "白山市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:白山市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

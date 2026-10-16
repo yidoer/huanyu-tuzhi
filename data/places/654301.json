@@ -1,0 +1,70 @@
+{
+  "adcode": "654301",
+  "name": "阿勒泰市",
+  "alias": "",
+  "level": "county",
+  "parent": "654300",
+  "center": [
+    88.138743,
+    47.848911
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-15.3℃（1981−2010年间阿勒泰市的平均气象数据）",
+    "七月均温": "21.7℃（1981−2010年间阿勒泰市的平均气象数据）",
+    "年平均气温": "4.8℃（1981−2010年间阿勒泰市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "212.6 毫米（1981−2010年间阿勒泰市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "切木尔切克石人及石棺墓群",
+      "level": "全国重点文物保护单位",
+      "where": "阿勒泰市",
+      "desc": "青铜时代—汉、魏；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "阿勒泰市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿勒泰市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "阿勒泰市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/654300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "阿勒泰市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:阿勒泰市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新疆维吾尔自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,86 @@
+{
+  "adcode": "130724",
+  "name": "沽源县",
+  "alias": "",
+  "level": "county",
+  "parent": "130700",
+  "center": [
+    115.684836,
+    41.667419
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-8.3℃（张家口市域值；1971年至2000年）",
+    "七月均温": "23.7℃（张家口市域值；1971年至2000年）",
+    "年平均气温": "8.8℃（张家口市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "403.6 毫米（张家口市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "39.2℃（张家口市域值；1971年至2000年）",
+    "极端最低气温": "-24.6℃（张家口市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "梳妆楼元墓",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市沽源县",
+      "desc": "元；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "九连城城址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市沽源县",
+      "desc": "金至元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小宏城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市沽源县",
+      "desc": "元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "沽源县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沽源县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "沽源县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "张家口市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:张家口市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

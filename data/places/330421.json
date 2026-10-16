@@ -18,7 +18,13 @@
     "别称": "银嘉善",
     "政府驻地": "人民大道126号"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候",
+    "年均温": "15.9°C",
+    "年降水量": "1,168.6 毫米",
+    "年日照": "2,017.0 小时",
+    "说明": "以上为嘉兴市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "明宣德四年（1429年）三月，巡抚、大理寺卿胡概巡视江南后以地广赋繁奏请划增县，翌年三月二十八日敕分嘉兴县东北境之迁善、永安、奉贤三乡和胥山、思贤、麟瑞三乡之部分置嘉善县，定治魏塘，隶嘉兴府。清咸丰十年（1860年）至同治二年（1863年），太平天国曾在境内建立地方政权。1958年11月嘉善县建制撤销并入嘉兴县，1961年4月恢复。1983年8月实行市辖县制，隶属嘉兴市。2013年2月28日，国务院同意、国家发改委批复实施《浙江嘉善县域科学发展示范点建设方案》。",
   "timeline": [],
@@ -66,18 +72,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Tomb_of_Wu_Zhen_18_2015-05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330421-1.jpg",
       "caption": "吴镇墓（嘉善县）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Wu_Zhen_18_2015-05.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Wu_Zhen_18_2015-05.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/41/Tomb_of_Wu_Zhen_18_2015-05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%E5%98%89%E5%85%B4%E8%A5%BF%E5%A1%98%E5%8F%A4%E9%95%8720180607-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330421-2.jpg",
       "caption": "西塘古镇（嘉善县）",
       "credit": "WFan",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E5%85%B4%E8%A5%BF%E5%A1%98%E5%8F%A4%E9%95%8720180607-2.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E5%85%B4%E8%A5%BF%E5%A1%98%E5%8F%A4%E9%95%8720180607-2.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%E5%98%89%E5%85%B4%E8%A5%BF%E5%A1%98%E5%8F%A4%E9%95%8720180607-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

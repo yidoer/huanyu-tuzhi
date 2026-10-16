@@ -1,0 +1,548 @@
+{
+  "adcode": "610500",
+  "name": "渭南市",
+  "alias": "",
+  "level": "city",
+  "parent": "610000",
+  "center": [
+    109.502882,
+    34.499381
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.3℃（1981年至2010年）",
+    "七月均温": "26.8℃（1981年至2010年）",
+    "年平均气温": "13.8℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "569.4 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：皮影戏（华县皮影戏）（传统戏剧，第一批，2006，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "庆安寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "渭南市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "慧照寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "渭南市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "元君庙—泉护村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "渭华起义旧址",
+      "level": "全国重点文物保护单位",
+      "where": "华县",
+      "desc": "1927年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南沙遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华县",
+      "desc": "新石器时代至商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "桥上桥",
+      "level": "全国重点文物保护单位",
+      "where": "华县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "十二连城烽火台遗址",
+      "level": "全国重点文物保护单位",
+      "where": "潼关县",
+      "desc": "东周至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潼关故城",
+      "level": "全国重点文物保护单位",
+      "where": "潼关县",
+      "desc": "唐至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杨震家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "潼关县",
+      "desc": "东汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "甜水沟遗址",
+      "level": "全国重点文物保护单位",
+      "where": "大荔县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "丰图义仓",
+      "level": "全国重点文物保护单位",
+      "where": "大荔县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李氏家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "大荔县",
+      "desc": "清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "百良寿圣寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "合阳县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "玄武庙青石殿",
+      "level": "全国重点文物保护单位",
+      "where": "合阳县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "罗山寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "合阳县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大象寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "合阳县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "合阳文庙",
+      "level": "全国重点文物保护单位",
+      "where": "合阳县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "合阳千金塔",
+      "level": "全国重点文物保护单位",
+      "where": "合阳县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "良周遗址",
+      "level": "全国重点文物保护单位",
+      "where": "澄城县",
+      "desc": "秦、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "澄城城隍庙神楼",
+      "level": "全国重点文物保护单位",
+      "where": "澄城县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "精进寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "澄城县",
+      "desc": "唐至宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "尧头窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "澄城县",
+      "desc": "唐王清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "唐惠陵",
+      "level": "全国重点文物保护单位",
+      "where": "澄城县",
+      "desc": "唐；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "刘家洼遗址",
+      "level": "全国重点文物保护单位",
+      "where": "澄城县",
+      "desc": "东周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "桥陵",
+      "level": "全国重点文物保护单位",
+      "where": "蒲城县",
+      "desc": "唐；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "澂邑漕仓遗址",
+      "level": "全国重点文物保护单位",
+      "where": "蒲城县",
+      "desc": "春秋至西汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "慧彻寺南塔",
+      "level": "全国重点文物保护单位",
+      "where": "蒲城县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "崇寿寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "蒲城县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杨虎城旧居",
+      "level": "全国重点文物保护单位",
+      "where": "蒲城县",
+      "desc": "1934年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蒲城海源寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "蒲城县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蒲城考院",
+      "level": "全国重点文物保护单位",
+      "where": "蒲城县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "仓颉墓与庙",
+      "level": "全国重点文物保护单位",
+      "where": "白水县",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "下河西遗址",
+      "level": "全国重点文物保护单位",
+      "where": "白水县",
+      "desc": "新石器时代、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永垣陵",
+      "level": "全国重点文物保护单位",
+      "where": "白水县",
+      "desc": "晋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永陵",
+      "level": "全国重点文物保护单位",
+      "where": "富平县",
+      "desc": "西魏；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "唐代帝陵",
+      "level": "全国重点文物保护单位",
+      "where": "富平县、蒲城县、三原县、泾阳县、礼泉县、乾县",
+      "desc": "唐；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北周成陵",
+      "level": "全国重点文物保护单位",
+      "where": "富平县",
+      "desc": "南北朝；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李重俊墓",
+      "level": "全国重点文物保护单位",
+      "where": "富平县",
+      "desc": "唐；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "法源寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "富平县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "富平万斛寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "富平县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "司马迁墓和祠",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "西汉—宋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城大禹庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城普照寺",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城文庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城城隍庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "党家村古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "梁带村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "法王庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北营庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "玉皇后土庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城九郎庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "庆善寺大佛殿",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "紫云观三清殿",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "毓秀桥",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柳枝关帝庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "马庄华严寺",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西岳庙",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市",
+      "desc": "明—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "魏长城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市、大荔县、韩城市",
+      "desc": "战国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "京师仓遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市",
+      "desc": "西汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "横阵遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "弘农杨氏家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市",
+      "desc": "汉至北魏；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "皮影戏（华县皮影戏）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-91，申报地区或单位：陕西省渭南市，保护单位：渭南市文化艺术中心（渭南市群众艺术馆、渭南市非遗保护中心、渭南市群众文化艺术培训学校）。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "610502",
+      "name": "临渭区"
+    },
+    {
+      "adcode": "610503",
+      "name": "华州区"
+    },
+    {
+      "adcode": "610522",
+      "name": "潼关县"
+    },
+    {
+      "adcode": "610523",
+      "name": "大荔县"
+    },
+    {
+      "adcode": "610524",
+      "name": "合阳县"
+    },
+    {
+      "adcode": "610525",
+      "name": "澄城县"
+    },
+    {
+      "adcode": "610526",
+      "name": "蒲城县"
+    },
+    {
+      "adcode": "610527",
+      "name": "白水县"
+    },
+    {
+      "adcode": "610528",
+      "name": "富平县"
+    },
+    {
+      "adcode": "610581",
+      "name": "韩城市"
+    },
+    {
+      "adcode": "610582",
+      "name": "华阴市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "渭南市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/渭南市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "渭南市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "渭南市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:渭南市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

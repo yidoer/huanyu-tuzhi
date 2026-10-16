@@ -17,7 +17,13 @@
     "区政府驻地": "八里店镇",
     "方言": "吴语—湖州话"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候（亚热带季风气候）",
+    "年均温": "16.3°C",
+    "年降水": "1,303.4 毫米",
+    "特点": "四季分明，温和湿润，雨热同期",
+    "说明": "以上为湖州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "新石器时代已有人类活动，钱山漾遗址出土4700多年前家蚕丝织物。战国时春申君黄歇建菰城置菰城县，秦改称乌程县，至今2400多年。三国吴宝鼎元年（266年）以乌程为郡治置吴兴郡。唐调露二年（680年）分乌程置吴兴县，为县以「吴兴」冠名之始。1912年设吴兴县，1981年撤县并入湖州市，2003年1月设吴兴区。",
   "timeline": [
@@ -118,25 +124,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2025-12-10_Chaoyin_bridge%2C_Huzhou_%E6%B9%96%E5%B7%9E%E6%BD%AE%E9%9F%B3%E6%A1%A5_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330502-1.jpg",
       "caption": "湖州潮音桥（吴兴区）",
       "credit": "源義信",
       "license": "CC BY 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:2025-12-10_Chaoyin_bridge,_Huzhou_%E6%B9%96%E5%B7%9E%E6%BD%AE%E9%9F%B3%E6%A1%A5_02.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:2025-12-10_Chaoyin_bridge,_Huzhou_%E6%B9%96%E5%B7%9E%E6%BD%AE%E9%9F%B3%E6%A1%A5_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2025-12-10_Chaoyin_bridge%2C_Huzhou_%E6%B9%96%E5%B7%9E%E6%BD%AE%E9%9F%B3%E6%A1%A5_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/2023-07-13_%E6%B9%96%E5%B7%9E%E5%A4%AA%E6%B9%96%E6%BA%87%E6%B8%AF%E4%B9%94%E6%BA%87_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330502-2.jpg",
       "caption": "太湖溇港（吴兴区）",
       "credit": "源義信",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:2023-07-13_%E6%B9%96%E5%B7%9E%E5%A4%AA%E6%B9%96%E6%BA%87%E6%B8%AF%E4%B9%94%E6%BA%87_03.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:2023-07-13_%E6%B9%96%E5%B7%9E%E5%A4%AA%E6%B9%96%E6%BA%87%E6%B8%AF%E4%B9%94%E6%BA%87_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/41/2023-07-13_%E6%B9%96%E5%B7%9E%E5%A4%AA%E6%B9%96%E6%BA%87%E6%B8%AF%E4%B9%94%E6%BA%87_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Lotus_Peak_in_Lotus_Manor_03_2014-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330502-3.jpg",
       "caption": "莲花庄（吴兴区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Peak_in_Lotus_Manor_03_2014-04.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Peak_in_Lotus_Manor_03_2014-04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/30/Lotus_Peak_in_Lotus_Manor_03_2014-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

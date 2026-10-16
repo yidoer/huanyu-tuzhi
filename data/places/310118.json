@@ -1,0 +1,117 @@
+{
+  "adcode": "310118",
+  "name": "青浦区",
+  "alias": "",
+  "level": "city",
+  "parent": "310000",
+  "center": [
+    121.113021,
+    31.151209
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "4.5℃（青埔區(平均數據1991–2020 極端數據1951至今)）",
+    "七月均温": "28.6℃（青埔區(平均數據1991–2020 極端數據1951至今)）",
+    "年平均气温": "16.8℃（青埔區(平均數據1991–2020 極端數據1951至今)）（各月均温算术平均）",
+    "年降水量": "1173.2 毫米（青埔區(平均數據1991–2020 極端數據1951至今)）（各月合计）",
+    "极端最高气温": "40.9℃（青埔區(平均數據1991–2020 極端數據1951至今)）",
+    "极端最低气温": "-10℃（青埔區(平均數據1991–2020 極端數據1951至今)）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "福泉山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "青浦区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/上海市境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "-{崧}-泽遗址",
+      "level": "全国重点文物保护单位",
+      "where": "青浦区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/上海市境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "青龙镇遗址",
+      "level": "全国重点文物保护单位",
+      "where": "青浦区",
+      "desc": "唐宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/上海市境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "吴歌",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-22，申报地区或单位：上海市青浦区，保护单位：上海市青浦区文化馆（上海青浦画院）。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/310118-1.jpg",
+      "caption": "旧青浦及青龙镇遗址·上海青浦·俯视.jpg",
+      "credit": "Legolas1024",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E9%9D%92%E6%B5%A6%E5%8F%8A%E9%9D%92%E9%BE%99%E9%95%87%E9%81%97%E5%9D%80%C2%B7%E4%B8%8A%E6%B5%B7%E9%9D%92%E6%B5%A6%C2%B7%E4%BF%AF%E8%A7%86.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/%E6%97%A7%E9%9D%92%E6%B5%A6%E5%8F%8A%E9%9D%92%E9%BE%99%E9%95%87%E9%81%97%E5%9D%80%C2%B7%E4%B8%8A%E6%B5%B7%E9%9D%92%E6%B5%A6%C2%B7%E4%BF%AF%E8%A7%86.jpg/1280px-%E6%97%A7%E9%9D%92%E6%B5%A6%E5%8F%8A%E9%9D%92%E9%BE%99%E9%95%87%E9%81%97%E5%9D%80%C2%B7%E4%B8%8A%E6%B5%B7%E9%9D%92%E6%B5%A6%C2%B7%E4%BF%AF%E8%A7%86.jpg"
+    },
+    {
+      "src": "assets/img/310118-2.jpg",
+      "caption": "Songzeyizhibowuguan.jpg",
+      "credit": "Brookqi",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Songzeyizhibowuguan.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Songzeyizhibowuguan.jpg/1280px-Songzeyizhibowuguan.jpg"
+    },
+    {
+      "src": "assets/img/310118-3.jpg",
+      "caption": "Fuquanshanyizhi.jpg",
+      "credit": "Brookqi",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuquanshanyizhi.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Fuquanshanyizhi.jpg/1280px-Fuquanshanyizhi.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "青浦区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青浦区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "青浦区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "上海市境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/上海市境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

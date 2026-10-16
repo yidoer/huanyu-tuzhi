@@ -19,7 +19,9 @@
     "荣誉": "全国百强县（市）前50以内，江苏十强县（市）第8位",
     "方言": "吴语与官话交界，「四门十八腔」"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "典型的亚热带季风气候"
+  },
   "admin": "",
   "history": "早在新石器时代丹阳境内就有人类活动。丹阳建置始于战国时期，初为云阳邑；公元前221年秦改云阳邑置云阳县，不久改为曲阿县。唐天宝元年（742年）改曲阿县为丹阳县，这是今天丹阳市第一次出现丹阳之名；乾元元年（758年）后丹阳之名逐渐专指此地。1949年4月23日中国人民解放军占领丹阳全境，同年隶镇江专区；1983年市管县后属镇江市；1987年12月撤县设市。",
   "timeline": [
@@ -127,11 +129,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Tianlu_in_the_Imperial_Tomb_of_Xiao_Yan_2012-12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321181-1.jpg",
       "caption": "丹阳南朝陵墓石刻（丹阳市）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:The_Tianlu_in_the_Imperial_Tomb_of_Xiao_Yan_2012-12.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:The_Tianlu_in_the_Imperial_Tomb_of_Xiao_Yan_2012-12.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Tianlu_in_the_Imperial_Tomb_of_Xiao_Yan_2012-12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

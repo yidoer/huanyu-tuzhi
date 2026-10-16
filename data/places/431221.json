@@ -1,0 +1,58 @@
+{
+  "adcode": "431221",
+  "name": "中方县",
+  "alias": "",
+  "level": "county",
+  "parent": "431200",
+  "center": [
+    109.948061,
+    27.43736
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "荆坪村古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "中方县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "中方县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中方县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "中方县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/431200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

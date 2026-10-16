@@ -15,7 +15,13 @@
     "人口": "第七次人口普查 556,971 人（2020 年）",
     "政府驻地": "洪兴西路1765号"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候",
+    "年均温": "15.9°C",
+    "年降水量": "1,168.6 毫米",
+    "年日照": "2,017.0 小时",
+    "说明": "以上为嘉兴市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "1999年6月嘉兴市郊区更名为秀洲区。",
   "timeline": [],
@@ -42,11 +48,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Granaries_in_Wangdian%2C_2021-06-12_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330411-1.jpg",
       "caption": "王店粮仓群（秀洲区）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Granaries_in_Wangdian,_2021-06-12_03.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Granaries_in_Wangdian,_2021-06-12_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Granaries_in_Wangdian%2C_2021-06-12_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

@@ -1,0 +1,84 @@
+{
+  "adcode": "632223",
+  "name": "海晏县",
+  "alias": "",
+  "level": "county",
+  "parent": "632200",
+  "center": [
+    100.90049,
+    36.959542
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-17.7℃（1971年至2000年）",
+    "七月均温": "10.4℃（1971年至2000年）",
+    "年平均气温": "-2.7℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "292.9 毫米（1971年至2000年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "西海郡故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "海晏县",
+      "desc": "汉—南北朝；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "第一个核武器研制基地旧址",
+      "level": "全国重点文物保护单位",
+      "where": "海晏县",
+      "desc": "1957—1995年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "尕海古城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "海晏县",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "海晏县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/海晏县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "海晏县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/632200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "海晏县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:海晏县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "青海省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

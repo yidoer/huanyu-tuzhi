@@ -19,82 +19,88 @@
     "邮政编码": "510080",
     "电话区号": "020"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "海洋性亚热带季风气候，北回归线从北部穿过，温暖多雨、光热充足、夏季长、霜期短（广州市市域值）",
+    "气温": "全年平均气温 21.7～23.1℃，历史极端最低 0.0℃（1957 年、1999 年），极端最高 39.1℃（2004 年）（广州市市域值）",
+    "降水": "市区年平均降雨量约 1,923 毫米，最多 2,637.8 毫米（2016 年），最少 1,239.5 毫米（1990 年）（广州市市域值）",
+    "湿度": "平均相对湿度 77%（广州市市域值）",
+    "季节特征": "3 月多回南天，4 至 6 月为雨季多暴雨，7 至 9 月高温炎热多台风，10、11 月晴朗干燥，12 至 2 月为阴凉冬季（广州市市域值）"
+  },
   "admin": "",
   "history": "商周时期属百越，秦代归属南海郡番禺县，自北宋中期起区境东部、北部属番禺，西南部归南海县。明清时期归属番禺县慕德里、鹿步巡检司及南海县金利司、三江司。民国时期广州市区多次扩大，1947年市郊十乡归市属设郊区。1949年后郊区多次调整，1956年6月合并为广州市郊区；1985年5月天河区、芳村区先后从郊区划出。1987年1月国务院批准广州市郊区更名为白云区，列入城区建制，当时辖15个镇、5个街道和一个渔业联社。此后街道镇多次析置合并，2020年7月太和镇一分为三设立大源、龙归街道，形成4镇20街格局。",
   "timeline": [
     {
       "period": "前214年",
       "event": "秦置南海郡番禺县，区境归属之。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     },
     {
       "period": "1956年",
       "event": "6月黄埔、白云、新滘三个郊区合并为广州市郊区。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     },
     {
       "period": "1987年",
       "event": "1月国务院批准广州市郊区更名为白云区，列入城区建制。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     },
     {
       "period": "2020年",
       "event": "7月太和镇一分为三，设立大源街道和龙归街道，全区调整为4镇20街。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     }
   ],
   "layout": "广州地铁2、3、6、8、9、11、12、14号线过境，嘉禾望岗站为多条线路交汇枢纽；机场高速公路、广清高速、京珠高速、北二环高速、环城高速及国道105等主干道纵横。下辖三元里、景泰等20个街道和江高、人和、太和、钟落潭4个镇。",
-  "customs": "",
+  "customs": "三元里人民当年在三元古庙前誓师抗英，三元古庙为国务院公布的第一批第一号全国重点文物保护单位，写下近代史上中国人民反对外来侵略自发斗争并取得胜利的第一页。",
   "sights": [
     {
       "name": "白云山风景区",
       "level": "",
       "where": "白云区",
       "desc": "区名来源地，广州名胜。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     },
     {
       "name": "云台花园",
       "level": "",
       "where": "白云山南麓",
       "desc": "区内公园。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     },
     {
       "name": "帽峰山风景区",
       "level": "",
       "where": "太和镇一带",
       "desc": "区内风景区。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     },
     {
       "name": "广州雕塑公园",
       "level": "",
       "where": "白云区",
       "desc": "区内公园。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     },
     {
       "name": "三元里古庙（三元古庙）",
       "level": "国务院公布的第一批第一号全国重点文物保护单位",
       "where": "三元里",
       "desc": "第一次鸦片战争时期三元里人民在庙前誓师抗英，写下近代史上中国人民反对外来侵略自发斗争并取得胜利的第一页。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     },
     {
       "name": "升平社学",
       "level": "",
       "where": "白云区",
       "desc": "区内古迹。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     },
     {
       "name": "卧云庐",
       "level": "",
       "where": "白云区",
       "desc": "区内古迹。",
-      "source": "https://zh.wikipedia.org/wiki/白云区"
+      "source": "https://zh.wikipedia.org/wiki/白云区 (广州市)"
     }
   ],
   "people": [],
@@ -159,7 +165,7 @@
   "sources": [
     {
       "title": "白云区 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/白云区",
+      "url": "https://zh.wikipedia.org/wiki/白云区 (广州市)",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"
@@ -170,6 +176,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "广州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/广州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

@@ -1,0 +1,48 @@
+{
+  "adcode": "530626",
+  "name": "绥江县",
+  "alias": "",
+  "level": "county",
+  "parent": "530600",
+  "center": [
+    103.961095,
+    28.599953
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "8.3℃（绥江县气象数据（1981－2010））",
+    "七月均温": "26.2℃（绥江县气象数据（1981－2010））",
+    "年平均气温": "17.9℃（绥江县气象数据（1981－2010））（各月均温算术平均）",
+    "年降水量": "892.8 毫米（绥江县气象数据（1981－2010））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "绥江县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/绥江县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "绥江县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

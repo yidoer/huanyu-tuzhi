@@ -61,7 +61,26 @@
       "source": "https://zh.wikipedia.org/wiki/江都区"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "倪田",
+      "era": "清",
+      "note": "初名宝田，字墨耕，号墨道人。江苏江都人，后侨居上海。清代画家",
+      "source": "https://zh.wikipedia.org/wiki/倪田"
+    },
+    {
+      "name": "李磎",
+      "era": "唐",
+      "note": "又名李谿，字景望，揚州江都人。唐昭宗時宰相",
+      "source": "https://zh.wikipedia.org/wiki/李磎"
+    },
+    {
+      "name": "王軏",
+      "era": "明",
+      "note": "字載卿，號輿浦，萬全都指揮使司開平衞（今河北省赤城縣獨石口鎮）官籍，南直隸江都縣人，明朝政治人物，弘治己未進士，官至南京兵部尚書",
+      "source": "https://zh.wikipedia.org/wiki/王軏"
+    }
+  ],
   "heritage": [
     {
       "name": "十番音乐（邵伯锣鼓小牌子）",
@@ -83,11 +102,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/1964-11_1964%E5%B9%B4_%E6%B1%9F%E9%83%BD%E6%B0%B4%E5%88%A9%E6%9E%A2%E7%BA%BD%E7%AC%AC%E4%BA%8C%E6%8A%BD%E6%B0%B4%E7%AB%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321012-1.jpg",
       "caption": "江都水利枢纽（江都区）",
       "credit": "《人民画报》",
       "license": "Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:1964-11_1964%E5%B9%B4_%E6%B1%9F%E9%83%BD%E6%B0%B4%E5%88%A9%E6%9E%A2%E7%BA%BD%E7%AC%AC%E4%BA%8C%E6%8A%BD%E6%B0%B4%E7%AB%99.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:1964-11_1964%E5%B9%B4_%E6%B1%9F%E9%83%BD%E6%B0%B4%E5%88%A9%E6%9E%A2%E7%BA%BD%E7%AC%AC%E4%BA%8C%E6%8A%BD%E6%B0%B4%E7%AB%99.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/49/1964-11_1964%E5%B9%B4_%E6%B1%9F%E9%83%BD%E6%B0%B4%E5%88%A9%E6%9E%A2%E7%BA%BD%E7%AC%AC%E4%BA%8C%E6%8A%BD%E6%B0%B4%E7%AB%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

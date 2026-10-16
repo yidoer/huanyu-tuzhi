@@ -82,11 +82,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/HK_SA_ShekWuSchool.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320505-1.jpg",
       "caption": "石湖（虎丘区）",
       "credit": "Chong Fat",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:HK_SA_ShekWuSchool.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:HK_SA_ShekWuSchool.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/20/HK_SA_ShekWuSchool.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

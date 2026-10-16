@@ -1,0 +1,693 @@
+{
+  "adcode": "130600",
+  "name": "保定市",
+  "alias": "",
+  "level": "city",
+  "parent": "130000",
+  "center": [
+    115.482331,
+    38.867657
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-3.2℃（1971年至2000年）",
+    "七月均温": "26.8℃（1971年至2000年）",
+    "年平均气温": "12.9℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "512.5 毫米（1971年至2000年）（各月合计）",
+    "极端最高气温": "41.6℃（1971年至2000年）",
+    "极端最低气温": "-19.6℃（1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：狮舞（徐水舞狮）（传统舞蹈，第一批，2006，新增项目）、哈哈腔（传统戏剧，第一批，2006，新增项目）、老调（保定老调）（传统戏剧，第二批，2008，新增项目）、太极拳（孙氏太极拳）（传统体育、游艺与杂技，第五批，2021，扩展项目）、酿造酒传统酿造技艺（刘伶醉酒酿造技艺）（传统技艺，第五批，2021，扩展项目）、直隶官府菜烹饪技艺（传统技艺，第三批，2011，新增项目）、传统香制作技艺（清苑传统制香技艺）（传统技艺，第五批，2021，扩展项目）、中医诊疗法（脏腑推拿疗法）（传统医药，第四批，2014，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "直隶总督署",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "清；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "古莲花池",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "金至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大慈阁",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "育德中学旧址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "1907—1937年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "保定陆军军官学校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "1912—1923年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "保定钟楼",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "淮军公所",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "清河道署",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "直隶审判厅旧址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "清至民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "光园",
+      "level": "全国重点文物保护单位",
+      "where": "保定市莲池区",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中山靖王墓",
+      "level": "全国重点文物保护单位",
+      "where": "保定市满城区",
+      "desc": "西汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张柔墓",
+      "level": "全国重点文物保护单位",
+      "where": "保定市满城区",
+      "desc": "元；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "要庄遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市满城区",
+      "desc": "商至周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "方顺桥",
+      "level": "全国重点文物保护单位",
+      "where": "保定市满城区",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "冉庄地道战遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市清苑区",
+      "desc": "1942年；革命遺址及革命紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宋祖陵",
+      "level": "全国重点文物保护单位",
+      "where": "保定市清苑区",
+      "desc": "五代、宋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南庄头遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市徐水区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "刘伶醉烧锅遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市徐水区",
+      "desc": "金至元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东黑山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市徐水区",
+      "desc": "战国、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "庆化寺花塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涞水县",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "怡贤亲王墓",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涞水县",
+      "desc": "清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西岗塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涞水县",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "皇甫寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涞水县",
+      "desc": "金至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金山寺舍利塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涞水县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "涞水龙严寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涞水县",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "晋察冀边区政府及军区司令部旧址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市阜平县",
+      "desc": "1938—1948年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "义慈惠石柱",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定兴县",
+      "desc": "北齐；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "慈云阁",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定兴县",
+      "desc": "元；古建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北放水遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市唐县",
+      "desc": "夏、东周、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "卧佛寺摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "保定市唐县",
+      "desc": "北宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "布里留法工艺学校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市高阳县",
+      "desc": "1917—1919年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南阳遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市容城县",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "阁院寺",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涞源县",
+      "desc": "辽；古建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "长城 * 乌龙沟段",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涞源县",
+      "desc": "春秋至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "兴文塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涞源县",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "所药村壁画墓",
+      "level": "全国重点文物保护单位",
+      "where": "保定市望都县",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "燕下都遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市易县",
+      "desc": "战国；古遺址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "清西陵",
+      "level": "全国重点文物保护单位",
+      "where": "保定市易县",
+      "desc": "清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万里长城—紫荆关",
+      "level": "全国重点文物保护单位",
+      "where": "保定市易县",
+      "desc": "明；古建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙兴观道德经幢",
+      "level": "全国重点文物保护单位",
+      "where": "保定市易县",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北福地遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市易县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "圣塔院塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市易县",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "双塔庵双塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市易县",
+      "desc": "金至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北岳庙",
+      "level": "全国重点文物保护单位",
+      "where": "保定市曲阳县",
+      "desc": "元；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "涧磁村定窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市曲阳县",
+      "desc": "唐至元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "钓鱼台遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市曲阳县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "修德寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市曲阳县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "王处直墓",
+      "level": "全国重点文物保护单位",
+      "where": "保定市曲阳县",
+      "desc": "五代；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "八会寺刻经",
+      "level": "全国重点文物保护单位",
+      "where": "保定市曲阳县",
+      "desc": "隋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "腰山王氏庄园",
+      "level": "全国重点文物保护单位",
+      "where": "保定市顺平县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "伍侯塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市顺平县",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "解村兴国寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市博野县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "涿州双塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涿州市",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永济桥",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涿州市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金门闸",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涿州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永安寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涿州市",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "下胡良桥",
+      "level": "全国重点文物保护单位",
+      "where": "保定市涿州市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "定县开元寺塔（料敌塔）",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "北宋；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "汉中山王墓",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "定州贡院",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "静志寺塔基地宫",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "净众院塔基地宫",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大道观玉皇殿",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "晏阳初旧居",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "1926—1936年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "定州清真寺",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "定州文庙",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "药王庙",
+      "level": "全国重点文物保护单位",
+      "where": "保定市安国市",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "伍仁桥",
+      "level": "全国重点文物保护单位",
+      "where": "保定市安国市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开善寺",
+      "level": "全国重点文物保护单位",
+      "where": "保定市高碑店市",
+      "desc": "辽；古建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "狮舞（徐水舞狮）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-5，申报地区或单位：河北省徐水县，保护单位：保定市徐水区文化馆。"
+    },
+    {
+      "name": "哈哈腔",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-72，申报地区或单位：河北省清苑县，保护单位：保定市清苑区哈哈腔剧团。"
+    },
+    {
+      "name": "老调（保定老调）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-93，申报地区或单位：河北省保定市，保护单位：保定艺术剧院。"
+    },
+    {
+      "name": "太极拳（孙氏太极拳）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-11，申报地区或单位：河北省保定市，保护单位：望都县文化馆（望都县美术馆）。"
+    },
+    {
+      "name": "酿造酒传统酿造技艺（刘伶醉酒酿造技艺）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-145，申报地区或单位：河北省保定市徐水区，保护单位：刘伶醉酿酒股份有限公司。"
+    },
+    {
+      "name": "直隶官府菜烹饪技艺",
+      "level": "国家级（第三批，2011）",
+      "note": "传统技艺类，项目编号 Ⅷ-205，申报地区或单位：河北省保定市，保护单位：保定直隶官府菜研究会。"
+    },
+    {
+      "name": "传统香制作技艺（清苑传统制香技艺）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-224，申报地区或单位：河北省保定市清苑区，保护单位：河北古城香业集团股份有限公司。"
+    },
+    {
+      "name": "中医诊疗法（脏腑推拿疗法）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-2，申报地区或单位：河北省保定市，保护单位：保定得复医药科技有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "130602",
+      "name": "竞秀区"
+    },
+    {
+      "adcode": "130606",
+      "name": "莲池区"
+    },
+    {
+      "adcode": "130607",
+      "name": "满城区"
+    },
+    {
+      "adcode": "130608",
+      "name": "清苑区"
+    },
+    {
+      "adcode": "130609",
+      "name": "徐水区"
+    },
+    {
+      "adcode": "130623",
+      "name": "涞水县"
+    },
+    {
+      "adcode": "130624",
+      "name": "阜平县"
+    },
+    {
+      "adcode": "130626",
+      "name": "定兴县"
+    },
+    {
+      "adcode": "130627",
+      "name": "唐县"
+    },
+    {
+      "adcode": "130628",
+      "name": "高阳县"
+    },
+    {
+      "adcode": "130629",
+      "name": "容城县"
+    },
+    {
+      "adcode": "130630",
+      "name": "涞源县"
+    },
+    {
+      "adcode": "130631",
+      "name": "望都县"
+    },
+    {
+      "adcode": "130632",
+      "name": "安新县"
+    },
+    {
+      "adcode": "130633",
+      "name": "易县"
+    },
+    {
+      "adcode": "130634",
+      "name": "曲阳县"
+    },
+    {
+      "adcode": "130635",
+      "name": "蠡县"
+    },
+    {
+      "adcode": "130636",
+      "name": "顺平县"
+    },
+    {
+      "adcode": "130637",
+      "name": "博野县"
+    },
+    {
+      "adcode": "130638",
+      "name": "雄县"
+    },
+    {
+      "adcode": "130681",
+      "name": "涿州市"
+    },
+    {
+      "adcode": "130682",
+      "name": "定州市"
+    },
+    {
+      "adcode": "130683",
+      "name": "安国市"
+    },
+    {
+      "adcode": "130684",
+      "name": "高碑店市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "保定市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/保定市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "保定市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "保定市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:保定市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

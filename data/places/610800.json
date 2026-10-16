@@ -1,0 +1,294 @@
+{
+  "adcode": "610800",
+  "name": "榆林市",
+  "alias": "",
+  "level": "city",
+  "parent": "610000",
+  "center": [
+    109.741193,
+    38.290162
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-8.7℃（1981−2010年间榆林市的平均气象数据）",
+    "七月均温": "23.7℃（1981−2010年间榆林市的平均气象数据）",
+    "年平均气温": "8.8℃（1981−2010年间榆林市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "383.4 毫米（1981−2010年间榆林市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：谚语（陕北民谚）（民间文学，第四批，2014，扩展项目）、陕北民歌（传统音乐，第二批，2008，新增项目）、鼓舞（横山老腰鼓）（传统舞蹈，第二批，2008，新增项目）、榆林小曲（曲艺，第一批，2006，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "长城—镇北台",
+      "level": "全国重点文物保护单位",
+      "where": "榆林市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "榆林卫城",
+      "level": "全国重点文物保护单位",
+      "where": "榆林市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "代来城城址",
+      "level": "全国重点文物保护单位",
+      "where": "榆林市",
+      "desc": "宋、明、清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "走马梁汉墓群",
+      "level": "全国重点文物保护单位",
+      "where": "榆林市",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "银州故城",
+      "level": "全国重点文物保护单位",
+      "where": "横山县",
+      "desc": "秦、汉、唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鸿门寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "横山县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "府州城",
+      "level": "全国重点文物保护单位",
+      "where": "府谷县",
+      "desc": "五代—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "七星庙",
+      "level": "全国重点文物保护单位",
+      "where": "府谷县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "统万城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "靖边县",
+      "desc": "十六国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杨桥畔汉代城址与墓地",
+      "level": "全国重点文物保护单位",
+      "where": "靖边县",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小河会议旧址",
+      "level": "全国重点文物保护单位",
+      "where": "靖边县",
+      "desc": "1947年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "绥德党氏庄园",
+      "level": "全国重点文物保护单位",
+      "where": "绥德县",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杨家沟革命旧址",
+      "level": "全国重点文物保护单位",
+      "where": "米脂县",
+      "desc": "1947—1948年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "盘龙山古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "米脂县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "姜氏庄园",
+      "level": "全国重点文物保护单位",
+      "where": "米脂县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "米脂常氏庄园",
+      "level": "全国重点文物保护单位",
+      "where": "米脂县",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "白云山庙",
+      "level": "全国重点文物保护单位",
+      "where": "佳县",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石摞摞山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "佳县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吴堡石城",
+      "level": "全国重点文物保护单位",
+      "where": "吴堡县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李家崖城址",
+      "level": "全国重点文物保护单位",
+      "where": "清涧县",
+      "desc": "商至周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石峁遗址",
+      "level": "全国重点文物保护单位",
+      "where": "神木县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "麟州故城",
+      "level": "全国重点文物保护单位",
+      "where": "神木县",
+      "desc": "唐至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "谚语（陕北民谚）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "民间文学类，项目编号 Ⅰ-125，申报地区或单位：陕西省榆林市，保护单位：榆林市公共文化服务中心（榆林市博物馆、榆林市图书馆、榆林市文化馆）。"
+    },
+    {
+      "name": "陕北民歌",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-73，申报地区或单位：陕西省榆林市，保护单位：榆林市公共文化服务中心（榆林市博物馆、榆林市图书馆、榆林市文化馆）。"
+    },
+    {
+      "name": "鼓舞（横山老腰鼓）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-42，申报地区或单位：陕西省横山县，保护单位：榆林市横山区文化馆（榆林市横山区文物保护所）。"
+    },
+    {
+      "name": "榆林小曲",
+      "level": "国家级（第一批，2006）",
+      "note": "曲艺类，项目编号 Ⅴ-28，申报地区或单位：陕西省榆林市，保护单位：榆林市公共文化服务中心（榆林市博物馆、榆林市图书馆、榆林市文化馆）。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "610802",
+      "name": "榆阳区"
+    },
+    {
+      "adcode": "610803",
+      "name": "横山区"
+    },
+    {
+      "adcode": "610822",
+      "name": "府谷县"
+    },
+    {
+      "adcode": "610824",
+      "name": "靖边县"
+    },
+    {
+      "adcode": "610825",
+      "name": "定边县"
+    },
+    {
+      "adcode": "610826",
+      "name": "绥德县"
+    },
+    {
+      "adcode": "610827",
+      "name": "米脂县"
+    },
+    {
+      "adcode": "610828",
+      "name": "佳县"
+    },
+    {
+      "adcode": "610829",
+      "name": "吴堡县"
+    },
+    {
+      "adcode": "610830",
+      "name": "清涧县"
+    },
+    {
+      "adcode": "610831",
+      "name": "子洲县"
+    },
+    {
+      "adcode": "610881",
+      "name": "神木市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "榆林市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/榆林市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "榆林市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "榆林市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:榆林市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

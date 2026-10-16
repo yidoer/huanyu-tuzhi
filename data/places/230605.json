@@ -1,0 +1,58 @@
+{
+  "adcode": "230605",
+  "name": "红岗区",
+  "alias": "",
+  "level": "county",
+  "parent": "230600",
+  "center": [
+    124.889528,
+    46.403049
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "铁人一口井井址",
+      "level": "全国重点文物保护单位",
+      "where": "大庆市红岗区",
+      "desc": "1960年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "红岗区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/红岗区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "红岗区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/230600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "黑龙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

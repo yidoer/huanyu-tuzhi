@@ -1,0 +1,57 @@
+{
+  "adcode": "230822",
+  "name": "桦南县",
+  "alias": "",
+  "level": "county",
+  "parent": "230800",
+  "center": [
+    130.570112,
+    46.240118
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-18.5℃（佳木斯市域值；1971年至2000年）",
+    "七月均温": "22.5℃（佳木斯市域值；1971年至2000年）",
+    "年平均气温": "3.6℃（佳木斯市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "516.5 毫米（佳木斯市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "38.8℃（佳木斯市域值；1971年至2000年）",
+    "极端最低气温": "-39.5℃（佳木斯市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "桦南县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/桦南县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "桦南县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/230800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "佳木斯市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:佳木斯市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

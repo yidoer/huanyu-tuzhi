@@ -1,0 +1,201 @@
+{
+  "adcode": "511800",
+  "name": "雅安市",
+  "alias": "",
+  "level": "city",
+  "parent": "510000",
+  "center": [
+    103.001033,
+    29.987722
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.3℃（1971年至2000年）",
+    "七月均温": "25.1℃（1971年至2000年）",
+    "年平均气温": "16.2℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "1692.5 毫米（1971年至2000年）（各月合计）",
+    "极端最高气温": "35.4℃（1971年至2000年）",
+    "极端最低气温": "-3.9℃（1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：多声部民歌（硗碛多声部民歌）（传统音乐，第二批，2008，扩展项目）、绿茶制作技艺（蒙山茶传统制作技艺）（传统技艺，第五批，2021，扩展项目）、黑茶制作技艺（南路边茶制作技艺）（传统技艺，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "高颐墓阙及石刻",
+      "level": "全国重点文物保护单位",
+      "where": "雅安市",
+      "desc": "东汉；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "名山文庙",
+      "level": "全国重点文物保护单位",
+      "where": "雅安市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "雅安明德中学旧址",
+      "level": "全国重点文物保护单位",
+      "where": "雅安市",
+      "desc": "1922年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "严道城址",
+      "level": "全国重点文物保护单位",
+      "where": "荥经县",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开善寺正殿",
+      "level": "全国重点文物保护单位",
+      "where": "荥经县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "九襄石牌坊",
+      "level": "全国重点文物保护单位",
+      "where": "汉源县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "樊敏阙及石刻",
+      "level": "全国重点文物保护单位",
+      "where": "芦山县",
+      "desc": "东汉；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平襄楼",
+      "level": "全国重点文物保护单位",
+      "where": "芦山县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "芦山青龙寺大殿",
+      "level": "全国重点文物保护单位",
+      "where": "芦山县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "多声部民歌（硗碛多声部民歌）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-30，申报地区或单位：四川省雅安市，保护单位：宝兴县文化馆。"
+    },
+    {
+      "name": "绿茶制作技艺（蒙山茶传统制作技艺）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-148，申报地区或单位：四川省雅安市，保护单位：雅安市名山区非物质文化遗产保护中心。"
+    },
+    {
+      "name": "黑茶制作技艺（南路边茶制作技艺）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-152，申报地区或单位：四川省雅安市，保护单位：雅安市非物质文化遗产和茶马古道研究保护中心。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "511802",
+      "name": "雨城区"
+    },
+    {
+      "adcode": "511803",
+      "name": "名山区"
+    },
+    {
+      "adcode": "511822",
+      "name": "荥经县"
+    },
+    {
+      "adcode": "511823",
+      "name": "汉源县"
+    },
+    {
+      "adcode": "511824",
+      "name": "石棉县"
+    },
+    {
+      "adcode": "511825",
+      "name": "天全县"
+    },
+    {
+      "adcode": "511826",
+      "name": "芦山县"
+    },
+    {
+      "adcode": "511827",
+      "name": "宝兴县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/511800-1.jpg",
+      "caption": "雅安私立明德初级中学校.jpg",
+      "credit": "ryank231231",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9B%85%E5%AE%89%E7%A7%81%E7%AB%8B%E6%98%8E%E5%BE%B7%E5%88%9D%E7%BA%A7%E4%B8%AD%E5%AD%A6%E6%A0%A1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/%E9%9B%85%E5%AE%89%E7%A7%81%E7%AB%8B%E6%98%8E%E5%BE%B7%E5%88%9D%E7%BA%A7%E4%B8%AD%E5%AD%A6%E6%A0%A1.jpg/1280px-%E9%9B%85%E5%AE%89%E7%A7%81%E7%AB%8B%E6%98%8E%E5%BE%B7%E5%88%9D%E7%BA%A7%E4%B8%AD%E5%AD%A6%E6%A0%A1.jpg"
+    },
+    {
+      "src": "assets/img/511800-2.jpg",
+      "caption": "雅安高頤闕 02.jpg",
+      "credit": "Victor Segalen",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9B%85%E5%AE%89%E9%AB%98%E9%A0%A4%E9%97%95_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/%E9%9B%85%E5%AE%89%E9%AB%98%E9%A0%A4%E9%97%95_02.jpg/1280px-%E9%9B%85%E5%AE%89%E9%AB%98%E9%A0%A4%E9%97%95_02.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "雅安市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/雅安市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "雅安市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/511800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "雅安市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:雅安市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

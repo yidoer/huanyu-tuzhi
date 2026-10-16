@@ -17,7 +17,9 @@
     "政府驻地": "环市街道（区人民政府驻建设二路）",
     "邮编": "529051"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "地处华南亚热带，属海洋性南亚热带季风气候，温暖多雨，四季常春。年均降水2,000毫米，年均气温21.8℃，日照平均在1,700小时以上，无霜期在360天以上，终年无雪；夏季会有台风和暴雨，冬天最低约5℃，夏天最高约38℃。（江门市市域值）"
+  },
   "admin": "",
   "history": "秦汉为番禺县辖地，三国后为新会县辖地。1951年1月12日从新会县江门镇析置江门市，1977年新会县外海公社及荷塘公社的潮连岛并入江门市。1984年正式设立江门市郊区，1994年8月更名为蓬江区至今。2002年新会市棠下、杜阮、荷塘三个镇并入蓬江区。",
   "timeline": [
@@ -126,11 +128,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Jiangmen_Chen_Baisha_Ci_2013.12.22_18-41-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440703-1.jpg",
       "caption": "陈白沙祠（蓬江区）",
       "credit": "Zhangzhugang",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jiangmen_Chen_Baisha_Ci_2013.12.22_18-41-44.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Jiangmen_Chen_Baisha_Ci_2013.12.22_18-41-44.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/89/Jiangmen_Chen_Baisha_Ci_2013.12.22_18-41-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -147,6 +150,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "江门市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/江门市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

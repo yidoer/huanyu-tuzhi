@@ -1,0 +1,95 @@
+{
+  "adcode": "211481",
+  "name": "兴城市",
+  "alias": "",
+  "level": "county",
+  "parent": "211400",
+  "center": [
+    120.729365,
+    40.619413
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-7.7℃（兴城市气象数据（平均数据自1971年统计至2000年，极端数据自1951年统计至2000年））",
+    "七月均温": "23.8℃（兴城市气象数据（平均数据自1971年统计至2000年，极端数据自1951年统计至2000年））",
+    "年平均气温": "9.2℃（兴城市气象数据（平均数据自1971年统计至2000年，极端数据自1951年统计至2000年））（各月均温算术平均）",
+    "年降水量": "591 毫米（兴城市气象数据（平均数据自1971年统计至2000年，极端数据自1951年统计至2000年））（各月合计）",
+    "极端最高气温": "40.8℃（兴城市气象数据（平均数据自1971年统计至2000年，极端数据自1951年统计至2000年））",
+    "极端最低气温": "-27.5℃（兴城市气象数据（平均数据自1971年统计至2000年，极端数据自1951年统计至2000年））"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "兴城古城",
+      "level": "全国重点文物保护单位",
+      "where": "兴城市",
+      "desc": "明—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "白塔峪塔",
+      "level": "全国重点文物保护单位",
+      "where": "兴城市",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "磨石沟塔",
+      "level": "全国重点文物保护单位",
+      "where": "兴城市",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/211481-1.jpg",
+      "caption": "兴城古城 - panoramio.jpg",
+      "credit": "周李",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%85%B4%E5%9F%8E%E5%8F%A4%E5%9F%8E_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/81/%E5%85%B4%E5%9F%8E%E5%8F%A4%E5%9F%8E_-_panoramio.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "兴城市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兴城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "兴城市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/211400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "兴城市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:兴城市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "辽宁省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

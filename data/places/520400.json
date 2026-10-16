@@ -1,0 +1,188 @@
+{
+  "adcode": "520400",
+  "name": "安顺市",
+  "alias": "",
+  "level": "city",
+  "parent": "520000",
+  "center": [
+    105.932188,
+    26.245544
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "4.5℃（1981年至2010年）",
+    "七月均温": "22℃（1981年至2010年）",
+    "年平均气温": "14.2℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1293 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：安顺地戏（传统戏剧，第一批，2006，新增项目）、蜡染技艺（传统技艺，第二批，2008，扩展项目）、苗族跳花节（民俗，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "云山屯古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市西秀区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "安顺文庙",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市西秀区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宁谷遗址",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市西秀区",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鲍家屯水利工程",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市西秀区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "安顺武庙",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市西秀区",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "王若飞故居",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市西秀区",
+      "desc": "1896年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三线贵州歼击机总装厂旧址",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市西秀区",
+      "desc": "1966年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天台山伍龙寺",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市平坝区",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平坝棺材洞",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市平坝区",
+      "desc": "唐至民国；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三线贵州航空发动机厂旧址",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市平坝区",
+      "desc": "1965年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "穿洞遗址",
+      "level": "全国重点文物保护单位",
+      "where": "安顺市普定县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "安顺地戏",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-90，申报地区或单位：贵州省安顺市，保护单位：安顺市文化馆（安顺市文化艺术培训中心）。"
+    },
+    {
+      "name": "蜡染技艺",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-25，申报地区或单位：贵州省安顺市，保护单位：安顺市文化馆（安顺市文化艺术培训中心）。"
+    },
+    {
+      "name": "苗族跳花节",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-76，申报地区或单位：贵州省安顺市，保护单位：安顺市文化馆（安顺市文化艺术培训中心）。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "520402",
+      "name": "西秀区"
+    },
+    {
+      "adcode": "520403",
+      "name": "平坝区"
+    },
+    {
+      "adcode": "520422",
+      "name": "普定县"
+    },
+    {
+      "adcode": "520423",
+      "name": "镇宁布依族苗族自治县"
+    },
+    {
+      "adcode": "520424",
+      "name": "关岭布依族苗族自治县"
+    },
+    {
+      "adcode": "520425",
+      "name": "紫云苗族布依族自治县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "安顺市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安顺市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "安顺市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/520400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "安顺市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:安顺市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "贵州省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

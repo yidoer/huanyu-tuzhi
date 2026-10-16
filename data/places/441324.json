@@ -16,7 +16,12 @@
     "GDP": "190.77 亿元（2017年）",
     "置县": "明弘治九年（1496年）"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，北回归线横贯全市，阳光充足、雨量充沛（惠州市市域值）",
+    "年平均气温": "19.5℃-22.2℃，最热月7月平均28.3℃，最冷月1月平均13.0℃（惠州市市域值）",
+    "年平均降水量": "1,700-2,000 毫米，雨量主要集中在4月和9月（惠州市市域值）",
+    "年平均日照时数": "2,023 小时（惠州市市域值）"
+  },
   "admin": "",
   "history": "秦始皇二十四年（前223年）置番禺县，龙门属其地；后汉建安六年（201年）后属增城县。明弘治九年（1496年）割增城县东北部西林、平康、金牛三都及博罗县西北部一小部分设龙门县，因县境原是增城的上龙门地区而得名，自建县至清末均属广州府。1958年11月与增城县合并称增城县，1961年10月恢复龙门县建置。1975年1月隶属广州市，1988年4月划入惠州市管辖。",
   "timeline": [
@@ -122,11 +127,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/A_swimming_pool_in_Longmen_Iron_Hot_Spring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441324-1.jpg",
       "caption": "龙门铁泉（龙门县）",
       "credit": "PQ77wd",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:A_swimming_pool_in_Longmen_Iron_Hot_Spring.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:A_swimming_pool_in_Longmen_Iron_Hot_Spring.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/61/A_swimming_pool_in_Longmen_Iron_Hot_Spring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -143,6 +149,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "惠州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/惠州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

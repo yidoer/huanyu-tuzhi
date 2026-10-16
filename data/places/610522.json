@@ -1,0 +1,84 @@
+{
+  "adcode": "610522",
+  "name": "潼关县",
+  "alias": "",
+  "level": "county",
+  "parent": "610500",
+  "center": [
+    110.24726,
+    34.544515
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.3℃（渭南市域值；1981年至2010年）",
+    "七月均温": "26.8℃（渭南市域值；1981年至2010年）",
+    "年平均气温": "13.8℃（渭南市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "569.4 毫米（渭南市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "十二连城烽火台遗址",
+      "level": "全国重点文物保护单位",
+      "where": "潼关县",
+      "desc": "东周至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潼关故城",
+      "level": "全国重点文物保护单位",
+      "where": "潼关县",
+      "desc": "唐至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杨震家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "潼关县",
+      "desc": "东汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "潼关县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/潼关县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "潼关县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "渭南市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:渭南市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

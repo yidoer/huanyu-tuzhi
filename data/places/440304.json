@@ -18,7 +18,12 @@
     "人均GDP": "25.15万元（2018年）",
     "邻接": "东起红岭路与罗湖区相连，西至华侨城接南山区，北到鸡公山连龙华区，南临深圳河与香港相望"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，长夏短冬，年均温约23.0℃（深圳市市域值）",
+    "气温": "最冷月（1月）平均15.7℃，最热月（7月）平均29.0℃；极端最高38.7℃（1980年7月10日），极端最低0.2℃（1957年2月11日）（深圳市市域值）",
+    "降水": "年均降水量约1,930毫米，约86%集中于4—9月汛期（深圳市市域值）",
+    "台风": "每年7—9月为台风多发季，年均受影响台风约4至5个，市区遭正面袭击约两年一次（深圳市市域值）"
+  },
   "admin": "",
   "history": "“福田”一名一说源于宋代“湖山拥福，田地生辉”一语，一说由南宋上沙村开垦的“幅田”谐音而来，意为“得福于田”。福田地域历来为宝安（新安）县地。1978年福田公社从附城公社分出；1983年设上步区办事处，1990年民政部批准设立福田区。",
   "timeline": [
@@ -94,11 +99,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E8%8E%B2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Lotus_Hill_Park_-_2010.07_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440304-1.jpg",
       "caption": "莲花山公园（福田区）",
       "credit": "rheins",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E8%8E%B2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Lotus_Hill_Park_-_2010.07_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8E%B2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Lotus_Hill_Park_-_2010.07_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E8%8E%B2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Lotus_Hill_Park_-_2010.07_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -115,6 +121,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "深圳市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/深圳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

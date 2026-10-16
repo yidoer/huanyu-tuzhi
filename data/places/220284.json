@@ -1,0 +1,86 @@
+{
+  "adcode": "220284",
+  "name": "磐石市",
+  "alias": "",
+  "level": "county",
+  "parent": "220200",
+  "center": [
+    126.059929,
+    42.942476
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-16.7℃（吉林市域值；1981年至2010年）",
+    "七月均温": "22.9℃（吉林市域值；1981年至2010年）",
+    "年平均气温": "5.4℃（吉林市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "644.6 毫米（吉林市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "35.7℃（吉林市域值；1981年至2010年）",
+    "极端最低气温": "-40.3℃（吉林市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "余富遗址",
+      "level": "全国重点文物保护单位",
+      "where": "磐石市",
+      "desc": "周至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小西山石棺墓群",
+      "level": "全国重点文物保护单位",
+      "where": "磐石市",
+      "desc": "商至周；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "红石砬子抗日根据地遗址",
+      "level": "全国重点文物保护单位",
+      "where": "磐石市",
+      "desc": "1932～1933年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "磐石市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/磐石市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "磐石市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/220200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "吉林市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:吉林市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吉林省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

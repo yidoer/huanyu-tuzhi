@@ -1,0 +1,65 @@
+{
+  "adcode": "632301",
+  "name": "同仁市",
+  "alias": "",
+  "level": "county",
+  "parent": "632300",
+  "center": [
+    102.017604,
+    35.516337
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "隆务寺",
+      "level": "全国重点文物保护单位",
+      "where": "同仁县",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "保安古屯田寨堡古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "同仁县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "同仁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/同仁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "同仁市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/632300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "青海省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

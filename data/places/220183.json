@@ -1,0 +1,72 @@
+{
+  "adcode": "220183",
+  "name": "德惠市",
+  "alias": "",
+  "level": "county",
+  "parent": "220100",
+  "center": [
+    125.703327,
+    44.533909
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-14.3℃（长春市域值；1991年至2020年）",
+    "七月均温": "23.7℃（长春市域值；1991年至2020年）",
+    "年平均气温": "6.5℃（长春市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "593.3 毫米（长春市域值；1991年至2020年）（各月合计）",
+    "极端最高气温": "38℃（长春市域值；1991年至2020年）",
+    "极端最低气温": "-36.5℃（长春市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "揽头窝堡遗址",
+      "level": "全国重点文物保护单位",
+      "where": "德惠市",
+      "desc": "金；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "德惠市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德惠市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "德惠市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/220100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "长春市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/长春市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吉林省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

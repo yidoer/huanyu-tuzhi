@@ -1,0 +1,50 @@
+{
+  "adcode": "540235",
+  "name": "聂拉木县",
+  "alias": "",
+  "level": "county",
+  "parent": "540200",
+  "center": [
+    85.981953,
+    28.15595
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-3.1℃（聂拉木 (1981−2010)）",
+    "七月均温": "10.8℃（聂拉木 (1981−2010)）",
+    "年平均气温": "3.9℃（聂拉木 (1981−2010)）（各月均温算术平均）",
+    "年降水量": "653.7 毫米（聂拉木 (1981−2010)）（各月合计）",
+    "极端最高气温": "22.4℃（聂拉木 (1981−2010)）",
+    "极端最低气温": "-19.1℃（聂拉木 (1981−2010)）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "聂拉木县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/聂拉木县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "聂拉木县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/540200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

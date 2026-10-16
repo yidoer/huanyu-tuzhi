@@ -17,7 +17,12 @@
     "方言": "客家话为主，平湖、荷坳等地通行粤语围头话，大鹏半岛通行大鹏话",
     "邻接": "位于深圳东部，大鹏半岛东临大亚湾、西临大鹏湾"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，长夏短冬，年均温约23.0℃（深圳市市域值）",
+    "气温": "最冷月（1月）平均15.7℃，最热月（7月）平均29.0℃；极端最高38.7℃（1980年7月10日），极端最低0.2℃（1957年2月11日）（深圳市市域值）",
+    "降水": "年均降水量约1,930毫米，约86%集中于4—9月汛期（深圳市市域值）",
+    "台风": "每年7—9月为台风多发季，年均受影响台风约4至5个，市区遭正面袭击约两年一次（深圳市市域值）"
+  },
   "admin": "",
   "history": "秦始皇三十三年（前214年）秦军占领岭南，龙岗一带划入秦领土。南宋后期已有荷坳等村落。明洪武二十七年（1394年）境内大鹏半岛建大鹏守御千户所城。清康熙年间迁界令后复界，大量客家人从福建、江西及粤东山区迁入，形成客家人占主体的居民结构。1958年龙岗、坪山等地由惠阳县划归宝安县，1993年1月1日龙岗区正式挂牌办公。2016年坪山新区分出升格为坪山区。",
   "timeline": [
@@ -110,18 +115,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91%E6%B5%AE%E9%9B%95.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440307-1.jpg",
       "caption": "大芬油画村（龙岗区）",
       "credit": "JHH755",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91%E6%B5%AE%E9%9B%95.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91%E6%B5%AE%E9%9B%95.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91%E6%B5%AE%E9%9B%95.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/%E7%94%98%E5%9D%91%E5%AE%A2%E5%AE%B6%E5%B0%8F%E9%95%87_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440307-2.jpg",
       "caption": "甘坑客家小镇（龙岗区）",
       "credit": "Mx. Granger",
       "license": "CC0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E7%94%98%E5%9D%91%E5%AE%A2%E5%AE%B6%E5%B0%8F%E9%95%87_1.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%94%98%E5%9D%91%E5%AE%A2%E5%AE%B6%E5%B0%8F%E9%95%87_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/df/%E7%94%98%E5%9D%91%E5%AE%A2%E5%AE%B6%E5%B0%8F%E9%95%87_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -138,6 +145,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "深圳市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/深圳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

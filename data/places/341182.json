@@ -11,7 +11,14 @@
   "status": "草稿",
   "summary": "明光市，安徽省滁州市代管的县级市，位于安徽省东部，原名嘉山县。民国 21 年（1932 年）11 月，安徽省增领嘉山县；滁县地区撤地设市后，嘉山县设立明光市，由地级滁州市代管。",
   "stats": {},
-  "climate": {},
+  "climate": {
+    "一月均温": "2.3℃（滁州市域值；滁州市气象数据（1971年至2000年））",
+    "七月均温": "27.6℃（滁州市域值；滁州市气象数据（1971年至2000年））",
+    "年平均气温": "15.4℃（滁州市域值；滁州市气象数据（1971年至2000年））（各月均温算术平均）",
+    "年降水量": "1054.6 毫米（滁州市域值；滁州市气象数据（1971年至2000年））（各月合计）",
+    "极端最高气温": "38.7℃（滁州市域值；滁州市气象数据（1971年至2000年））",
+    "极端最低气温": "-13℃（滁州市域值；滁州市气象数据（1971年至2000年））"
+  },
   "admin": "",
   "history": "明光市原名嘉山县。民国 21 年（1932 年）11 月，安徽省增领嘉山县。中华人民共和国成立后属滁县专区，后随滁县地区撤地设市，嘉山县相继设立明光市，由地级滁州市代管。",
   "timeline": [
@@ -79,22 +86,6 @@
   ],
   "districts": [],
   "images": [
-    {
-      "src": "assets/img/341182-1.jpg",
-      "caption": "201806 Platform 1 of Mingguang Station（明光市）",
-      "credit": "MNXANL",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:201806_Platform_1_of_Mingguang_Station.jpg",
-      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c2/201806_Platform_1_of_Mingguang_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-    },
-    {
-      "src": "assets/img/341182-2.jpg",
-      "caption": "Mingguang Railway Station（明光市）",
-      "credit": "DKMcLaren",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mingguang_Railway_Station.jpg",
-      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Mingguang_Railway_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-    },
     {
       "src": "assets/img/341182-3.jpg",
       "caption": "安徽省滁州市明光市-广电局办公楼 - panoramio",

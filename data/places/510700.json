@@ -1,0 +1,254 @@
+{
+  "adcode": "510700",
+  "name": "绵阳市",
+  "alias": "",
+  "level": "city",
+  "parent": "510000",
+  "center": [
+    104.741722,
+    31.46402
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.3℃（1971年至2000年）",
+    "七月均温": "25.7℃（1971年至2000年）",
+    "年平均气温": "16.2℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "865.5 毫米（1971年至2000年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "平阳府君阙",
+      "level": "全国重点文物保护单位",
+      "where": "绵阳市",
+      "desc": "东汉；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "河边九龙山崖墓群",
+      "level": "全国重点文物保护单位",
+      "where": "绵阳市",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开禧寺",
+      "level": "全国重点文物保护单位",
+      "where": "绵阳市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鱼泉寺",
+      "level": "全国重点文物保护单位",
+      "where": "绵阳市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "马鞍寺",
+      "level": "全国重点文物保护单位",
+      "where": "绵阳市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "碧水寺摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "绵阳市",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "郪江崖墓群",
+      "level": "全国重点文物保护单位",
+      "where": "三台县",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潼川古城墙",
+      "level": "全国重点文物保护单位",
+      "where": "三台县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "云台观",
+      "level": "全国重点文物保护单位",
+      "where": "三台县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "尊胜寺",
+      "level": "全国重点文物保护单位",
+      "where": "三台县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蓝池庙",
+      "level": "全国重点文物保护单位",
+      "where": "三台县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "花林寺大殿",
+      "level": "全国重点文物保护单位",
+      "where": "盐亭县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "盐亭文星庙",
+      "level": "全国重点文物保护单位",
+      "where": "盐亭县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "七曲山大庙",
+      "level": "全国重点文物保护单位",
+      "where": "梓潼县",
+      "desc": "元—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李业阙",
+      "level": "全国重点文物保护单位",
+      "where": "梓潼县",
+      "desc": "汉；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "卧龙山千佛岩石窟",
+      "level": "全国重点文物保护单位",
+      "where": "梓潼县",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三线核武器研制基地旧址",
+      "level": "全国重点文物保护单位",
+      "where": "梓潼县",
+      "desc": "1969年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永平堡古城",
+      "level": "全国重点文物保护单位",
+      "where": "北川羌族自治县",
+      "desc": "明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平武报恩寺",
+      "level": "全国重点文物保护单位",
+      "where": "平武县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "云岩寺",
+      "level": "全国重点文物保护单位",
+      "where": "江油市",
+      "desc": "宋—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "老君山硝洞遗址",
+      "level": "全国重点文物保护单位",
+      "where": "江油市",
+      "desc": "明至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "青林口古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "江油市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "510703",
+      "name": "涪城区"
+    },
+    {
+      "adcode": "510704",
+      "name": "游仙区"
+    },
+    {
+      "adcode": "510705",
+      "name": "安州区"
+    },
+    {
+      "adcode": "510722",
+      "name": "三台县"
+    },
+    {
+      "adcode": "510723",
+      "name": "盐亭县"
+    },
+    {
+      "adcode": "510725",
+      "name": "梓潼县"
+    },
+    {
+      "adcode": "510726",
+      "name": "北川羌族自治县"
+    },
+    {
+      "adcode": "510727",
+      "name": "平武县"
+    },
+    {
+      "adcode": "510781",
+      "name": "江油市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "绵阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/绵阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "绵阳市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/510700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "绵阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:绵阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

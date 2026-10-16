@@ -1,0 +1,72 @@
+{
+  "adcode": "430721",
+  "name": "安乡县",
+  "alias": "",
+  "level": "county",
+  "parent": "430700",
+  "center": [
+    112.172289,
+    29.414483
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "汤家岗遗址",
+      "level": "全国重点文物保护单位",
+      "where": "安乡县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "划城岗遗址",
+      "level": "全国重点文物保护单位",
+      "where": "安乡县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南禅湾晋墓群",
+      "level": "全国重点文物保护单位",
+      "where": "安乡县",
+      "desc": "西晋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "安乡县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安乡县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "安乡县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/430700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

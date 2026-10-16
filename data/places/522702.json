@@ -1,0 +1,77 @@
+{
+  "adcode": "522702",
+  "name": "福泉市",
+  "alias": "",
+  "level": "county",
+  "parent": "522700",
+  "center": [
+    107.513508,
+    26.702508
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.9℃（黔南布依族苗族自治州域值；1981年至2010年）",
+    "七月均温": "25.1℃（黔南布依族苗族自治州域值；1981年至2010年）",
+    "年平均气温": "16.3℃（黔南布依族苗族自治州域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1405.9 毫米（黔南布依族苗族自治州域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "福泉城墙",
+      "level": "全国重点文物保护单位",
+      "where": "黔南布依族苗族自治州福泉市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "葛镜桥",
+      "level": "全国重点文物保护单位",
+      "where": "黔南布依族苗族自治州福泉市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "福泉市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福泉市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "福泉市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/522700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "都匀市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:都匀市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "贵州省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

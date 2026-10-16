@@ -1,0 +1,131 @@
+{
+  "adcode": "210800",
+  "name": "营口市",
+  "alias": "",
+  "level": "city",
+  "parent": "210000",
+  "center": [
+    122.235151,
+    40.667432
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：北京评书（曲艺，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "西炮台遗址",
+      "level": "全国重点文物保护单位",
+      "where": "营口市",
+      "desc": "1888年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "营口俄国领事馆旧址",
+      "level": "全国重点文物保护单位",
+      "where": "营口市",
+      "desc": "1900年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "玄贞观",
+      "level": "全国重点文物保护单位",
+      "where": "盖州市",
+      "desc": "明；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石棚山石棚",
+      "level": "全国重点文物保护单位",
+      "where": "盖州市",
+      "desc": "青铜时代；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "高丽城山城",
+      "level": "全国重点文物保护单位",
+      "where": "盖州市",
+      "desc": "汉至唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金牛山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "大石桥市",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "北京评书",
+      "level": "国家级（第二批，2008）",
+      "note": "曲艺类，项目编号 Ⅴ-57，申报地区或单位：辽宁省营口市，保护单位：营口市文化旅游事业发展服务中心（营口市体育总会办公室）。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "210802",
+      "name": "站前区"
+    },
+    {
+      "adcode": "210803",
+      "name": "西市区"
+    },
+    {
+      "adcode": "210804",
+      "name": "鲅鱼圈区"
+    },
+    {
+      "adcode": "210811",
+      "name": "老边区"
+    },
+    {
+      "adcode": "210881",
+      "name": "盖州市"
+    },
+    {
+      "adcode": "210882",
+      "name": "大石桥市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "营口市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/营口市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "营口市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/210800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "辽宁省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

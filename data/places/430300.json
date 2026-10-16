@@ -1,0 +1,141 @@
+{
+  "adcode": "430300",
+  "name": "湘潭市",
+  "alias": "",
+  "level": "city",
+  "parent": "430000",
+  "center": [
+    112.944052,
+    27.82973
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.1℃（1981年至2010年）",
+    "七月均温": "29.1℃（1981年至2010年）",
+    "年平均气温": "17.4℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1377 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：巫家拳（传统体育、游艺与杂技，第五批，2021，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "北五省会馆",
+      "level": "全国重点文物保护单位",
+      "where": "湘潭市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "彭德怀故居",
+      "level": "全国重点文物保护单位",
+      "where": "湘潭县",
+      "desc": "近代；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "齐白石故居",
+      "level": "全国重点文物保护单位",
+      "where": "湘潭县",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东山书院旧址",
+      "level": "全国重点文物保护单位",
+      "where": "湘乡市",
+      "desc": "清至民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韶山冲毛主席旧居",
+      "level": "全国重点文物保护单位",
+      "where": "韶山市",
+      "desc": "1893年；革命遗址及革命纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "巫家拳",
+      "level": "国家级（第五批，2021）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-89，申报地区或单位：湖南省湘潭市，保护单位：湘潭市巫家拳协会。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "430302",
+      "name": "雨湖区"
+    },
+    {
+      "adcode": "430304",
+      "name": "岳塘区"
+    },
+    {
+      "adcode": "430321",
+      "name": "湘潭县"
+    },
+    {
+      "adcode": "430381",
+      "name": "湘乡市"
+    },
+    {
+      "adcode": "430382",
+      "name": "韶山市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/430300-1.jpg",
+      "caption": "北五省会馆全国重点文物保护单位标牌.jpg",
+      "credit": "Ddayzzz",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%94%E7%9C%81%E4%BC%9A%E9%A6%86%E5%85%A8%E5%9B%BD%E9%87%8D%E7%82%B9%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E6%A0%87%E7%89%8C.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/%E5%8C%97%E4%BA%94%E7%9C%81%E4%BC%9A%E9%A6%86%E5%85%A8%E5%9B%BD%E9%87%8D%E7%82%B9%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E6%A0%87%E7%89%8C.jpg/1280px-%E5%8C%97%E4%BA%94%E7%9C%81%E4%BC%9A%E9%A6%86%E5%85%A8%E5%9B%BD%E9%87%8D%E7%82%B9%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E6%A0%87%E7%89%8C.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "湘潭市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湘潭市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "湘潭市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/430300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "湘潭市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:湘潭市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

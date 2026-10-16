@@ -24,7 +24,12 @@
     "气候类型": "亚热带季风气候，四季分明、温暖湿润",
     "年降水量": "1300—1800 毫米，自东南向西北递减",
     "年均气温": "16—18℃",
-    "极端气温": "极端最高 43.7℃（1951年8月7日，永州）；极端最低 -18.1℃（1969年1月31日，临湘）"
+    "极端气温": "极端最高 43.7℃（1951年8月7日，永州）；极端最低 -18.1℃（1969年1月31日，临湘）",
+    "一月均温": "4.9℃（1981年至2010年）",
+    "七月均温": "29.2℃（1981年至2010年）",
+    "年平均气温": "17.4℃（1981年至2010年）（各月均温算术平均）",
+    "极端最高气温": "40.6℃（1981年至2010年）",
+    "极端最低气温": "-12℃（1981年至2010年）"
   },
   "admin": "湖南省下辖 13 个地级市（长沙、株洲、湘潭、衡阳、邵阳、岳阳、常德、张家界、益阳、郴州、永州、怀化、娄底）与 1 个自治州（湘西土家族苗族自治州）。全省下设 36 个市辖区、19 个县级市、60 个县、7 个自治县；1944 个乡级行政区。",
   "history": "湖南原始社会为三苗、百濮、扬越（百越）之地，考古证明 40 万年前已有旧石器人类活动，一万多年前种植水稻。夏商西周为荆州南境，春秋战国属楚。秦设黔中、长沙两郡；汉代属荆州刺史辖区，辖长沙国、武陵郡、桂阳郡、零陵郡。唐代宗广德二年（764 年）在衡州置湖南观察使，始有「湖南」之名；五代十国马殷据湖南建楚国，都长沙。北宋分属荆湖南路和荆湖北路，洞庭湖区大规模开发，四大书院得其二。清康熙三年分湖广为左右布政使司，雍正元年改右司为湖南布政使司，迁长沙，湖南正式成为省级行政单位。1852 年曾国藩组建湘军；1898 年湖南是唯一支持戊戌变法的省份；近现代为革命重要策源地。",
@@ -108,56 +113,56 @@
       "level": "世界自然遗产",
       "where": "张家界市",
       "desc": "1992 年列入《世界遗产名录》。",
-      "source": "https://zh.wikipedia.org/wiki/中国世界遗产"
+      "source": "https://zh.wikipedia.org/wiki/湖南省"
     },
     {
       "name": "中国丹霞·崀山",
       "level": "世界自然遗产",
       "where": "邵阳市新宁县",
       "desc": "2010 年作为「中国丹霞」组成部分列入《世界遗产名录》。",
-      "source": "https://zh.wikipedia.org/wiki/中国世界遗产"
+      "source": "https://zh.wikipedia.org/wiki/湖南省"
     },
     {
       "name": "老司城遗址",
       "level": "世界文化遗产",
       "where": "湘西土家族苗族自治州永顺县",
       "desc": "2015 年作为「土司遗址」组成部分列入《世界遗产名录》。",
-      "source": "https://zh.wikipedia.org/wiki/中国世界遗产"
+      "source": "https://zh.wikipedia.org/wiki/湖南省"
     },
     {
       "name": "张家界武陵源—天门山旅游区",
       "level": "国家5A级旅游景区",
       "where": "张家界市",
       "desc": "含武陵源与天门山。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/湖南省"
     },
     {
       "name": "南岳衡山旅游区",
       "level": "国家5A级旅游景区",
       "where": "衡阳市",
       "desc": "五岳之一，南岳。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/湖南省"
     },
     {
       "name": "岳阳楼—君山岛景区",
       "level": "国家5A级旅游景区",
       "where": "岳阳市",
       "desc": "江南三大名楼之一，临洞庭湖。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/湖南省"
     },
     {
       "name": "凤凰古城旅游区",
       "level": "国家5A级旅游景区",
       "where": "湘西土家族苗族自治州凤凰县",
       "desc": "国家历史文化名城。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/湖南省"
     },
     {
       "name": "岳麓山—橘子洲旅游区",
       "level": "国家5A级旅游景区",
       "where": "长沙市",
       "desc": "含岳麓山与橘子洲。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/湖南省"
     }
   ],
   "people": [
@@ -224,24 +229,14 @@
   ],
   "heritage": [
     {
-      "name": "湘绣",
-      "level": "国家级",
-      "note": "中国四大名绣之一；湘绣城为全国首家由中国文联和中国民协授牌的国家级非物质文化遗产保护研究基地。"
+      "name": "昆曲",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-1，申报地区或单位：湖南省，保护单位：湖南省昆剧团。"
     },
     {
-      "name": "湖南花鼓戏",
-      "level": "",
-      "note": "湖南地方戏曲。"
-    },
-    {
-      "name": "湘剧",
-      "level": "",
-      "note": "湖南地方戏曲。"
-    },
-    {
-      "name": "女书",
-      "level": "",
-      "note": "湖南江永一带女性专用文字。"
+      "name": "湖南渔鼓",
+      "level": "国家级（第四批，2014）",
+      "note": "曲艺类，项目编号 Ⅴ-124，申报地区或单位：湖南省，保护单位：湖南省文化馆（湖南省非物质文化遗产保护中心）。"
     }
   ],
   "foods": [
@@ -347,30 +342,37 @@
       "title": "湖南省 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/湖南省",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "中国世界遗产 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/中国世界遗产",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "国家5A级旅游景区 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/国家5A级旅游景区",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
+      "accessed": "2026-10-14",
       "tier": "S2"
     },
     {
       "title": "湖南省行政区划边界（DataV.GeoAtlas）",
       "url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
       "publisher": "阿里云 DataV",
-      "accessed": "2026-10-11",
+      "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "长沙市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:长沙市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
     }
   ],
-  "updated": "2026-10-11"
+  "updated": "2026-10-14"
 }

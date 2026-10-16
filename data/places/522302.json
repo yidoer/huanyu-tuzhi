@@ -1,0 +1,70 @@
+{
+  "adcode": "522302",
+  "name": "兴仁市",
+  "alias": "",
+  "level": "county",
+  "parent": "522300",
+  "center": [
+    105.192778,
+    25.431378
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.5℃（1981年至2010年）",
+    "七月均温": "22.2℃（1981年至2010年）",
+    "年平均气温": "15.5℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1322 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "交乐墓群",
+      "level": "全国重点文物保护单位",
+      "where": "黔西南布依族苗族自治州兴仁市",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "兴仁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兴仁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "兴仁市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/522300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "兴仁县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:兴仁县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "贵州省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

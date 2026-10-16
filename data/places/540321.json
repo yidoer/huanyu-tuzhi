@@ -1,0 +1,57 @@
+{
+  "adcode": "540321",
+  "name": "江达县",
+  "alias": "",
+  "level": "county",
+  "parent": "540300",
+  "center": [
+    98.218351,
+    31.499534
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-1.6℃（昌都市域值；1981年至2010年）",
+    "七月均温": "16.3℃（昌都市域值；1981年至2010年）",
+    "年平均气温": "7.8℃（昌都市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "489.3 毫米（昌都市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "32.7℃（昌都市域值；1981年至2010年）",
+    "极端最低气温": "-20.7℃（昌都市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "江达县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江达县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江达县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/540300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "昌都市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/昌都市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

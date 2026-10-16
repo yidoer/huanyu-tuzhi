@@ -1,0 +1,84 @@
+{
+  "adcode": "131127",
+  "name": "景县",
+  "alias": "",
+  "level": "county",
+  "parent": "131100",
+  "center": [
+    116.258446,
+    37.686622
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-2.7℃（衡水市域值；1981年至2010年）",
+    "七月均温": "27.1℃（衡水市域值；1981年至2010年）",
+    "年平均气温": "13.3℃（衡水市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "496.9 毫米（衡水市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "封氏墓群",
+      "level": "全国重点文物保护单位",
+      "where": "衡水市景县",
+      "desc": "北魏至隋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开福寺舍利塔",
+      "level": "全国重点文物保护单位",
+      "where": "衡水市景县",
+      "desc": "北宋；古建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北齐高氏墓群",
+      "level": "全国重点文物保护单位",
+      "where": "衡水市景县",
+      "desc": "北朝至隋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "景县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/景县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "景县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/131100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "衡水市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:衡水市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

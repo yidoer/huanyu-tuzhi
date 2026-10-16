@@ -1,0 +1,86 @@
+{
+  "adcode": "540302",
+  "name": "卡若区",
+  "alias": "",
+  "level": "county",
+  "parent": "540300",
+  "center": [
+    97.178255,
+    31.137035
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-1.6℃（1981年至2010年）",
+    "七月均温": "16.3℃（1981年至2010年）",
+    "年平均气温": "7.8℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "489.3 毫米（1981年至2010年）（各月合计）",
+    "极端最高气温": "32.7℃（1981年至2010年）",
+    "极端最低气温": "-20.7℃（1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "卡若遗址",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市卡若区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小恩达遗址",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市卡若区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "昌都强巴林寺",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市卡若区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "昌都地区人民解放委员会办公旧址",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市卡若区",
+      "desc": "1955～1959年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "卡若区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡若区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "卡若区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/540300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "西藏自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

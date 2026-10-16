@@ -18,7 +18,14 @@
     "政府驻地": "苏锦街道平川路510号",
     "过境交通": "京沪高速（G2）、沪蓉高速（G42）；京沪铁路、沪宁城际铁路；地铁 1、2、4、5、6 号线"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带季风气候（南缘）",
+    "特征": "四季分明，夏季最长，冬季次之，春秋较短；气候温和，极端低温少见，雨量充沛",
+    "年均温": "17.2°C（最冷月平均 4.5°C，最热月平均 29.1°C）",
+    "年降水量": "1,224.7 毫米",
+    "日照": "年平均日照时数 1,747.4 小时",
+    "说明": "以上为苏州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "2012年国务院批复同意撤销苏州市沧浪区、平江区、金阊区，以原三区行政区域设立姑苏区；10月26日姑苏区正式成立。姑苏区人民政府驻苏锦街道平川路510号（原平江区人民政府所在地）。",
   "timeline": [
@@ -121,25 +128,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/A_Moon_gate_in_Great_Wave_Pavilion_2012-03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320508-1.jpg",
       "caption": "沧浪亭（姑苏区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:A_Moon_gate_in_Great_Wave_Pavilion_2012-03.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:A_Moon_gate_in_Great_Wave_Pavilion_2012-03.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b6/A_Moon_gate_in_Great_Wave_Pavilion_2012-03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%E6%8A%A5%E6%81%A9%E5%AF%BA%E5%A1%94-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320508-2.jpg",
       "caption": "报恩寺塔（姑苏区）",
       "credit": "三岛春潮",
       "license": "CC BY 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%8A%A5%E6%81%A9%E5%AF%BA%E5%A1%94-01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%8A%A5%E6%81%A9%E5%AF%BA%E5%A1%94-01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%E6%8A%A5%E6%81%A9%E5%AF%BA%E5%A1%94-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E8%8B%8F%E5%B7%9E%E7%9B%98%E9%97%A8%E6%99%AF%E5%8C%BA-%E7%93%AE%E5%9F%8E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320508-3.jpg",
       "caption": "盘门（姑苏区）",
       "credit": "云在动",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E5%B7%9E%E7%9B%98%E9%97%A8%E6%99%AF%E5%8C%BA-%E7%93%AE%E5%9F%8E.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E5%B7%9E%E7%9B%98%E9%97%A8%E6%99%AF%E5%8C%BA-%E7%93%AE%E5%9F%8E.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E8%8B%8F%E5%B7%9E%E7%9B%98%E9%97%A8%E6%99%AF%E5%8C%BA-%E7%93%AE%E5%9F%8E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

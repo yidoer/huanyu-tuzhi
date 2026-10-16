@@ -1,0 +1,117 @@
+{
+  "adcode": "230500",
+  "name": "双鸭山市",
+  "alias": "",
+  "level": "city",
+  "parent": "230000",
+  "center": [
+    131.157304,
+    46.643442
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-16.6℃（1981年至2010年）",
+    "七月均温": "22.4℃（1981年至2010年）",
+    "年平均气温": "4.5℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "551.5 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "三江平原汉魏时期遗址",
+      "level": "全国重点文物保护单位",
+      "where": "佳木斯市双鸭山市",
+      "desc": "汉、魏；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "雁窝岛城址",
+      "level": "全国重点文物保护单位",
+      "where": "双鸭山市宝清县",
+      "desc": "隋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小南山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "饶河县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "230502",
+      "name": "尖山区"
+    },
+    {
+      "adcode": "230503",
+      "name": "岭东区"
+    },
+    {
+      "adcode": "230505",
+      "name": "四方台区"
+    },
+    {
+      "adcode": "230506",
+      "name": "宝山区"
+    },
+    {
+      "adcode": "230521",
+      "name": "集贤县"
+    },
+    {
+      "adcode": "230522",
+      "name": "友谊县"
+    },
+    {
+      "adcode": "230523",
+      "name": "宝清县"
+    },
+    {
+      "adcode": "230524",
+      "name": "饶河县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "双鸭山市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/双鸭山市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "双鸭山市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/230500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "双鸭山市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:双鸭山市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "黑龙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

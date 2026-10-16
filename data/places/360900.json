@@ -1,0 +1,248 @@
+{
+  "adcode": "360900",
+  "name": "宜春市",
+  "alias": "",
+  "level": "city",
+  "parent": "360000",
+  "center": [
+    114.391136,
+    27.8043
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.4℃（1971年至2000年）",
+    "七月均温": "28.3℃（1971年至2000年）",
+    "年平均气温": "17.2℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "1629.9 毫米（1971年至2000年）（各月合计）",
+    "极端最高气温": "39.6℃（1971年至2000年）",
+    "极端最低气温": "-8.5℃（1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "袁州谯楼",
+      "level": "全国重点文物保护单位",
+      "where": "宜春市",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "济美石坊",
+      "level": "全国重点文物保护单位",
+      "where": "奉新县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "湘鄂赣革命根据地旧址 * 中共湘鄂赣省委旧址 * 湘鄂赣省苏维埃政府旧址 * 中央军事政治学校第五分校旧址 * 中国湘鄂赣省委《红旗》报社旧址 * 湘鄂赣省军区旧址",
+      "level": "全国重点文物保护单位",
+      "where": "万载县",
+      "desc": "1932～1934年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蒙山银矿遗址",
+      "level": "全国重点文物保护单位",
+      "where": "上高县",
+      "desc": "宋、元、胡；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "上高会战遗址",
+      "level": "全国重点文物保护单位",
+      "where": "上高县",
+      "desc": "1941年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "逢渠桥",
+      "level": "全国重点文物保护单位",
+      "where": "宜丰县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李洲坳东周墓葬",
+      "level": "全国重点文物保护单位",
+      "where": "靖安县",
+      "desc": "东周；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "马祖塔亭",
+      "level": "全国重点文物保护单位",
+      "where": "靖安县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "老虎墩遗址",
+      "level": "全国重点文物保护单位",
+      "where": "靖安县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "湘赣边界秋收起义前敌委员会旧址",
+      "level": "全国重点文物保护单位",
+      "where": "铜鼓县",
+      "desc": "1927年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "洪州窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "|丰城市",
+      "desc": "东晋—唐；|古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吴城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "筑卫城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "新石器时代—东周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "樊城堆遗址",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鸣水桥",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吴平墓群",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "西汉至清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "朱轼墓",
+      "level": "全国重点文物保护单位",
+      "where": "高安市",
+      "desc": "清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "华林造纸作坊遗址",
+      "level": "全国重点文物保护单位",
+      "where": "高安市",
+      "desc": "宋、元、明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "景贤贾氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "高安市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "360902",
+      "name": "袁州区"
+    },
+    {
+      "adcode": "360921",
+      "name": "奉新县"
+    },
+    {
+      "adcode": "360922",
+      "name": "万载县"
+    },
+    {
+      "adcode": "360923",
+      "name": "上高县"
+    },
+    {
+      "adcode": "360924",
+      "name": "宜丰县"
+    },
+    {
+      "adcode": "360925",
+      "name": "靖安县"
+    },
+    {
+      "adcode": "360926",
+      "name": "铜鼓县"
+    },
+    {
+      "adcode": "360981",
+      "name": "丰城市"
+    },
+    {
+      "adcode": "360982",
+      "name": "樟树市"
+    },
+    {
+      "adcode": "360983",
+      "name": "高安市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/360900-1.jpg",
+      "caption": "Yichun Yuanzhou Qiaolou 2018.06.30 16-17-28.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yichun_Yuanzhou_Qiaolou_2018.06.30_16-17-28.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Yichun_Yuanzhou_Qiaolou_2018.06.30_16-17-28.jpg/1280px-Yichun_Yuanzhou_Qiaolou_2018.06.30_16-17-28.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "宜春市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宜春市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "宜春市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/360900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "宜春市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:宜春市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

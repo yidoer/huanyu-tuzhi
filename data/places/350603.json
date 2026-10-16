@@ -16,7 +16,11 @@
     "方言": "闽南语漳州话",
     "政府驻地": "蓝田街道龙文南路"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "南亚热带湿润季风气候（漳州市域值）",
+    "年均温": "21.3°C（漳州市域值）",
+    "年降水量": "1,604.4 毫米（漳州市域值）"
+  },
   "admin": "",
   "history": "古属漳州府龙溪县。1996年5月31日经国务院批准，析芗城区和龙海市部分区域设龙文区，于1997年7月正式成立。",
   "timeline": [
@@ -69,11 +73,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/%E4%BA%91%E6%B4%9E%E5%B2%A9%E9%A3%8E%E5%8A%A8%E7%9F%B3_-_Wind-Moving_Rock_-_2013.12_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/350603-1.jpg",
       "caption": "云洞岩（龙文区）",
       "credit": "rheins",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E6%B4%9E%E5%B2%A9%E9%A3%8E%E5%8A%A8%E7%9F%B3_-_Wind-Moving_Rock_-_2013.12_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E6%B4%9E%E5%B2%A9%E9%A3%8E%E5%8A%A8%E7%9F%B3_-_Wind-Moving_Rock_-_2013.12_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/74/%E4%BA%91%E6%B4%9E%E5%B2%A9%E9%A3%8E%E5%8A%A8%E7%9F%B3_-_Wind-Moving_Rock_-_2013.12_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -96,6 +101,13 @@
       "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "漳州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/漳州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-15",
       "tier": "S2"
     }
   ],

@@ -1,0 +1,55 @@
+{
+  "adcode": "450224",
+  "name": "融安县",
+  "alias": "",
+  "level": "county",
+  "parent": "450200",
+  "center": [
+    109.403621,
+    25.214703
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "10.6℃（柳州市域值；1981−2010年间柳州市的平均气象数据）",
+    "七月均温": "29℃（柳州市域值；1981−2010年间柳州市的平均气象数据）",
+    "年平均气温": "21.0℃（柳州市域值；1981−2010年间柳州市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "1431.1 毫米（柳州市域值；1981−2010年间柳州市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "融安县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/融安县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "融安县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "柳州市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:柳州市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

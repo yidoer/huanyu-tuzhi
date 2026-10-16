@@ -1,0 +1,72 @@
+{
+  "adcode": "130284",
+  "name": "滦州市",
+  "alias": "",
+  "level": "county",
+  "parent": "130200",
+  "center": [
+    118.699546,
+    39.74485
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-5.1℃（唐山市域值；1971年至2000年）",
+    "七月均温": "25.7℃（唐山市域值；1971年至2000年）",
+    "年平均气温": "11.5℃（唐山市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "610.3 毫米（唐山市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "39.6℃（唐山市域值；1971年至2000年）",
+    "极端最低气温": "-22.7℃（唐山市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "滦河铁桥",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市滦州市",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "滦州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/滦州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "滦州市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "唐山市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:唐山市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

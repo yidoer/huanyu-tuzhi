@@ -1,0 +1,95 @@
+{
+  "adcode": "513334",
+  "name": "理塘县",
+  "alias": "",
+  "level": "county",
+  "parent": "513300",
+  "center": [
+    100.269862,
+    29.991807
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-4.9℃（1981年至2010年）",
+    "七月均温": "11℃（1981年至2010年）",
+    "年平均气温": "3.6℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "764.5 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "长青春科尔寺",
+      "level": "全国重点文物保护单位",
+      "where": "理塘县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/513334-1.jpg",
+      "caption": "理塘长青春科尔寺.jpg",
+      "credit": "Wang Junbo (talk · contribs)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%90%86%E5%A1%98%E9%95%BF%E9%9D%92%E6%98%A5%E7%A7%91%E5%B0%94%E5%AF%BA.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/%E7%90%86%E5%A1%98%E9%95%BF%E9%9D%92%E6%98%A5%E7%A7%91%E5%B0%94%E5%AF%BA.jpg/1280px-%E7%90%86%E5%A1%98%E9%95%BF%E9%9D%92%E6%98%A5%E7%A7%91%E5%B0%94%E5%AF%BA.jpg"
+    },
+    {
+      "src": "assets/img/513334-2.jpg",
+      "caption": "Murals in Litang Temple 理塘寺（长青春科尔寺）的壁画, 2023 (53127009732).jpg",
+      "credit": "JL Cogburn",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Murals_in_Litang_Temple_%E7%90%86%E5%A1%98%E5%AF%BA%EF%BC%88%E9%95%BF%E9%9D%92%E6%98%A5%E7%A7%91%E5%B0%94%E5%AF%BA%EF%BC%89%E7%9A%84%E5%A3%81%E7%94%BB,_2023_(53127009732).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Murals_in_Litang_Temple_%E7%90%86%E5%A1%98%E5%AF%BA%EF%BC%88%E9%95%BF%E9%9D%92%E6%98%A5%E7%A7%91%E5%B0%94%E5%AF%BA%EF%BC%89%E7%9A%84%E5%A3%81%E7%94%BB%2C_2023_%2853127009732%29.jpg/1280px-Murals_in_Litang_Temple_%E7%90%86%E5%A1%98%E5%AF%BA%EF%BC%88%E9%95%BF%E9%9D%92%E6%98%A5%E7%A7%91%E5%B0%94%E5%AF%BA%EF%BC%89%E7%9A%84%E5%A3%81%E7%94%BB%2C_2023_%2853127009732%29.jpg"
+    },
+    {
+      "src": "assets/img/513334-3.jpg",
+      "caption": "Murals in Litang Temple 理塘寺（长青春科尔寺）的壁画, 2023 (53127811399).jpg",
+      "credit": "JL Cogburn",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Murals_in_Litang_Temple_%E7%90%86%E5%A1%98%E5%AF%BA%EF%BC%88%E9%95%BF%E9%9D%92%E6%98%A5%E7%A7%91%E5%B0%94%E5%AF%BA%EF%BC%89%E7%9A%84%E5%A3%81%E7%94%BB,_2023_(53127811399).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Murals_in_Litang_Temple_%E7%90%86%E5%A1%98%E5%AF%BA%EF%BC%88%E9%95%BF%E9%9D%92%E6%98%A5%E7%A7%91%E5%B0%94%E5%AF%BA%EF%BC%89%E7%9A%84%E5%A3%81%E7%94%BB%2C_2023_%2853127811399%29.jpg/1280px-Murals_in_Litang_Temple_%E7%90%86%E5%A1%98%E5%AF%BA%EF%BC%88%E9%95%BF%E9%9D%92%E6%98%A5%E7%A7%91%E5%B0%94%E5%AF%BA%EF%BC%89%E7%9A%84%E5%A3%81%E7%94%BB%2C_2023_%2853127811399%29.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "理塘县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/理塘县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "理塘县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/513300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "理塘县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:理塘县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

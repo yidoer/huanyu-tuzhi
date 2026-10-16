@@ -1,0 +1,96 @@
+{
+  "adcode": "360681",
+  "name": "贵溪市",
+  "alias": "",
+  "level": "county",
+  "parent": "360600",
+  "center": [
+    117.212103,
+    28.283693
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "年降水量": "1862.9 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：刻铜（贵溪錾铜雕刻）（传统美术，第五批，2021，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "仙水岩崖墓群",
+      "level": "全国重点文物保护单位",
+      "where": "贵溪市",
+      "desc": "春秋、战国；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙虎山古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "贵溪市",
+      "desc": "南宋、元、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "刻铜（贵溪錾铜雕刻）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统美术类，项目编号 Ⅶ-120，申报地区或单位：江西省鹰潭市贵溪市，保护单位：江西中鼎金属工艺有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/360681-1.jpg",
+      "caption": "Longhushan 8943.jpg",
+      "credit": "Doctoroftcm",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Longhushan_8943.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Longhushan_8943.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "贵溪市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贵溪市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "贵溪市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/360600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "贵溪市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:贵溪市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

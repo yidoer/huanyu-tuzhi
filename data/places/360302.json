@@ -1,0 +1,95 @@
+{
+  "adcode": "360302",
+  "name": "安源区",
+  "alias": "",
+  "level": "county",
+  "parent": "360300",
+  "center": [
+    113.855044,
+    27.625826
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.5℃（萍乡市域值；1981年至2010年）",
+    "七月均温": "29℃（萍乡市域值；1981年至2010年）",
+    "年平均气温": "17.6℃（萍乡市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1624.8 毫米（萍乡市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "安源路矿工人补习夜校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "萍乡市安源区",
+      "desc": "1922年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/360302-1.jpg",
+      "caption": "Pingxiang Anyuan 2018.07.01 08-32-12.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pingxiang_Anyuan_2018.07.01_08-32-12.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Pingxiang_Anyuan_2018.07.01_08-32-12.jpg/1280px-Pingxiang_Anyuan_2018.07.01_08-32-12.jpg"
+    },
+    {
+      "src": "assets/img/360302-2.jpg",
+      "caption": "Pingxiang Anyuan 2018.07.01 08-32-33.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pingxiang_Anyuan_2018.07.01_08-32-33.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Pingxiang_Anyuan_2018.07.01_08-32-33.jpg/1280px-Pingxiang_Anyuan_2018.07.01_08-32-33.jpg"
+    },
+    {
+      "src": "assets/img/360302-3.jpg",
+      "caption": "Pingxiang Anyuan 2018.07.01 08-32-51.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pingxiang_Anyuan_2018.07.01_08-32-51.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Pingxiang_Anyuan_2018.07.01_08-32-51.jpg/1280px-Pingxiang_Anyuan_2018.07.01_08-32-51.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "安源区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安源区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "安源区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/360300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "萍乡市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:萍乡市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

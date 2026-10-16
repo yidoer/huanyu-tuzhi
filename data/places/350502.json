@@ -16,7 +16,14 @@
     "GDP": "501.65 亿元（2022 年，含经济技术开发区）",
     "方言": "闽南语泉漳片泉州话"
   },
-  "climate": {},
+  "climate": {
+    "一月均温": "12.9℃（泉州，晋江市(平均數據1991–2020 極端數據1963至今)）",
+    "七月均温": "28.8℃（泉州，晋江市(平均數據1991–2020 極端數據1963至今)）",
+    "年平均气温": "21.2℃（泉州，晋江市(平均數據1991–2020 極端數據1963至今)）（各月均温算术平均）",
+    "年降水量": "1281.1 毫米（泉州，晋江市(平均數據1991–2020 極端數據1963至今)）（各月合计）",
+    "极端最高气温": "39.2℃（泉州，晋江市(平均數據1991–2020 極端數據1963至今)）",
+    "极端最低气温": "-0.6℃（泉州，晋江市(平均數據1991–2020 極端數據1963至今)）"
+  },
   "admin": "",
   "history": "鲤城古属泉州府晋江县。1951年1月析晋江县核心区域设县级泉州市。1985年5月14日晋江地区改设地级泉州市，原县级泉州市改设鲤城区和郊区；同年12月撤销郊区，辖区转划鲤城区。1997年析鲤城区为鲤城、丰泽、洛江三区。",
   "timeline": [
@@ -108,18 +115,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/The_courtyard_of_Quanzhou_Kaiyuan_Temple_20170727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/350502-1.jpg",
       "caption": "开元寺（鲤城区）",
       "credit": "Tyg728",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Quanzhou_Kaiyuan_Temple_20170727.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Quanzhou_Kaiyuan_Temple_20170727.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/fe/The_courtyard_of_Quanzhou_Kaiyuan_Temple_20170727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Quanzhou_Confucian_Temple_018_2019-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/350502-2.jpg",
       "caption": "泉州府文庙（鲤城区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Quanzhou_Confucian_Temple_018_2019-10.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Quanzhou_Confucian_Temple_018_2019-10.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/85/Quanzhou_Confucian_Temple_018_2019-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -150,6 +159,13 @@
       "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
       "accessed": "2026-10-14",
       "tier": "S1"
+    },
+    {
+      "title": "泉州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/泉州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-14"

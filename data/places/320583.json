@@ -137,7 +137,38 @@
       "source": "https://zh.wikipedia.org/wiki/昆山市"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "顾鼎臣",
+      "era": "明",
+      "note": "顾鼎臣（1473年—1540年），初名顾仝，字九和，号未斋、又作味斋，直隶崑山縣（今江苏昆山市）人。明朝狀元、官员、書法家。谥文康",
+      "source": "https://zh.wikipedia.org/wiki/顧鼎臣"
+    },
+    {
+      "name": "归庄",
+      "era": "清",
+      "note": "归莊（1613年8月29日—1673年10月1日），别名祚明，字尔礼，又字玄恭，号恒轩，又号归藏、归乎来、悬弓、园公、鏖鏊钜山人、逸群公子等，江苏昆山人，明末清初文學家",
+      "source": "https://zh.wikipedia.org/wiki/歸莊"
+    },
+    {
+      "name": "毛澄",
+      "era": "明",
+      "note": "字憲清，號白齋，晚年更號三江，直隸蘇州府崑山縣（今屬江蘇昆山市）人。明朝狀元，官至禮部尚書",
+      "source": "https://zh.wikipedia.org/wiki/毛澄"
+    },
+    {
+      "name": "卫泾",
+      "era": "宋",
+      "note": "衛涇（1159年—1226年），字清叔，号后乐居士，又号西园居士，平江府昆山县千灯镇（今江苏苏州昆山千灯镇）人，南宋大臣。宋孝宗淳熙甲辰科十一年状元，授承事郎，添差镇东军签判。與朱熹交好。",
+      "source": "https://zh.wikipedia.org/wiki/衛涇"
+    },
+    {
+      "name": "顾天埈",
+      "era": "明",
+      "note": "字升伯，號開雍，又号湛庵，直隸崑山縣（今江蘇昆山市）人，明朝政治人物、探花。状元顾鼎臣族孙",
+      "source": "https://zh.wikipedia.org/wiki/顧天埈"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
@@ -164,18 +195,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/%E8%B5%B5%E9%99%B5%E5%B1%B1%E9%81%97%E5%9D%80152628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320583-1.jpg",
       "caption": "赵陵山遗址（昆山市）",
       "credit": "Augustokremo",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E8%B5%B5%E9%99%B5%E5%B1%B1%E9%81%97%E5%9D%80152628.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%B5%B5%E9%99%B5%E5%B1%B1%E9%81%97%E5%9D%80152628.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/da/%E8%B5%B5%E9%99%B5%E5%B1%B1%E9%81%97%E5%9D%80152628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/%E5%8D%83%E7%81%AF%E5%8F%A4%E9%95%87%E9%A1%BE%E7%82%8E%E6%AD%A6%E5%A2%932020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320583-2.jpg",
       "caption": "千灯古镇（昆山市）",
       "credit": "ScareCriterion12",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E7%81%AF%E5%8F%A4%E9%95%87%E9%A1%BE%E7%82%8E%E6%AD%A6%E5%A2%932020.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E7%81%AF%E5%8F%A4%E9%95%87%E9%A1%BE%E7%82%8E%E6%AD%A6%E5%A2%932020.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bd/%E5%8D%83%E7%81%AF%E5%8F%A4%E9%95%87%E9%A1%BE%E7%82%8E%E6%AD%A6%E5%A2%932020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

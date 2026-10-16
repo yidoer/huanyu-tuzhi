@@ -1,0 +1,125 @@
+{
+  "adcode": "130208",
+  "name": "丰润区",
+  "alias": "",
+  "level": "county",
+  "parent": "130200",
+  "center": [
+    118.155779,
+    39.831363
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-5.1℃（唐山市域值；1971年至2000年）",
+    "七月均温": "25.7℃（唐山市域值；1971年至2000年）",
+    "年平均气温": "11.5℃（唐山市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "610.3 毫米（唐山市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "39.6℃（唐山市域值；1971年至2000年）",
+    "极端最低气温": "-22.7℃（唐山市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "天宫寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "寿峰寺",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "丰润中学校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "1913—1925年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潘家峪惨案遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "1941年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龟地遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "夏至周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/130208-1.jpg",
+      "caption": "天宫寺塔 牌 放大.jpg",
+      "credit": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%AE%AB%E5%AF%BA%E5%A1%94_%E7%89%8C_%E6%94%BE%E5%A4%A7.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/%E5%A4%A9%E5%AE%AB%E5%AF%BA%E5%A1%94_%E7%89%8C_%E6%94%BE%E5%A4%A7.jpg/1280px-%E5%A4%A9%E5%AE%AB%E5%AF%BA%E5%A1%94_%E7%89%8C_%E6%94%BE%E5%A4%A7.jpg"
+    },
+    {
+      "src": "assets/img/130208-2.jpg",
+      "caption": "天宫寺塔 牌.jpg",
+      "credit": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%AE%AB%E5%AF%BA%E5%A1%94_%E7%89%8C.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/%E5%A4%A9%E5%AE%AB%E5%AF%BA%E5%A1%94_%E7%89%8C.jpg/1280px-%E5%A4%A9%E5%AE%AB%E5%AF%BA%E5%A1%94_%E7%89%8C.jpg"
+    },
+    {
+      "src": "assets/img/130208-3.jpg",
+      "caption": "天宫寺塔 背面.jpg",
+      "credit": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%AE%AB%E5%AF%BA%E5%A1%94_%E8%83%8C%E9%9D%A2.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%E5%A4%A9%E5%AE%AB%E5%AF%BA%E5%A1%94_%E8%83%8C%E9%9D%A2.jpg/1280px-%E5%A4%A9%E5%AE%AB%E5%AF%BA%E5%A1%94_%E8%83%8C%E9%9D%A2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "丰润区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/丰润区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "丰润区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "唐山市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:唐山市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,91 @@
+{
+  "adcode": "610430",
+  "name": "淳化县",
+  "alias": "",
+  "level": "county",
+  "parent": "610400",
+  "center": [
+    108.581173,
+    34.79797
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.9℃（咸阳市域值；1981年至2010年）",
+    "七月均温": "26.3℃（咸阳市域值；1981年至2010年）",
+    "年平均气温": "13.1℃（咸阳市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "521.9 毫米（咸阳市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "甘泉宫遗址",
+      "level": "全国重点文物保护单位",
+      "where": "淳化县",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "秦直道起点遗址",
+      "level": "全国重点文物保护单位",
+      "where": "淳化县",
+      "desc": "秦；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "汉云陵",
+      "level": "全国重点文物保护单位",
+      "where": "淳化县",
+      "desc": "西汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金川湾石窟",
+      "level": "全国重点文物保护单位",
+      "where": "淳化县",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "淳化县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/淳化县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "淳化县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "咸阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:咸阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

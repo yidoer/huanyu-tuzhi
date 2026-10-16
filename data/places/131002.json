@@ -1,0 +1,55 @@
+{
+  "adcode": "131002",
+  "name": "安次区",
+  "alias": "",
+  "level": "county",
+  "parent": "131000",
+  "center": [
+    116.694544,
+    39.502569
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-4.1℃（廊坊市域值；1981年至2010年）",
+    "七月均温": "26.5℃（廊坊市域值；1981年至2010年）",
+    "年平均气温": "12.3℃（廊坊市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "513.6 毫米（廊坊市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "安次区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安次区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "安次区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/131000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "廊坊市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:廊坊市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

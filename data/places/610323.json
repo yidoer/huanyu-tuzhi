@@ -1,0 +1,93 @@
+{
+  "adcode": "610323",
+  "name": "岐山县",
+  "alias": "",
+  "level": "county",
+  "parent": "610300",
+  "center": [
+    107.624464,
+    34.44296
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "0.1℃（宝鸡市域值；1971年至2000年）",
+    "七月均温": "25.4℃（宝鸡市域值；1971年至2000年）",
+    "年平均气温": "13.1℃（宝鸡市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "656.3 毫米（宝鸡市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "41.6℃（宝鸡市域值；1971年至2000年）",
+    "极端最低气温": "-16.1℃（宝鸡市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "凤凰山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "岐山县",
+      "desc": "商至周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "太平寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "岐山县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "周公庙",
+      "level": "全国重点文物保护单位",
+      "where": "岐山县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "赵家台遗址",
+      "level": "全国重点文物保护单位",
+      "where": "岐山县",
+      "desc": "商、西周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "岐山县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/岐山县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "岐山县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "宝鸡市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:宝鸡市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

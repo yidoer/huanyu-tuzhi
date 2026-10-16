@@ -1,0 +1,130 @@
+{
+  "adcode": "150222",
+  "name": "固阳县",
+  "alias": "",
+  "level": "county",
+  "parent": "150200",
+  "center": [
+    110.063421,
+    41.030004
+  ],
+  "status": "草稿",
+  "summary": "固阳县是内蒙古自治区包头市下辖的一个县，位于包头市正北，县人民政府驻金山镇。县名系取自汉代稒阳县。",
+  "stats": {
+    "面积": "4,970 平方千米",
+    "常住人口": "11.86 万人（2020年）",
+    "政府驻地": "金山镇",
+    "方言": "汉语方言主要属晋语大包片",
+    "设县时间": "1926年"
+  },
+  "climate": {
+    "一月均温": "-11.1℃（包头市域值；1971年至2000年）",
+    "七月均温": "23.2℃（包头市域值；1971年至2000年）",
+    "年平均气温": "7.2℃（包头市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "297.6 毫米（包头市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "39.2℃（包头市域值；1971年至2000年）",
+    "极端最低气温": "-31.4℃（包头市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "县名系取自汉代稒阳县。清朝时北属茂明安旗，西南属乌喇特东公旗。民国八年（1919年），北洋政府为适应垦务需要，于绥远特别区设固阳设治局；民国十五年（1926年）改设固阳县，后隶绥远省。中共建政后，1950年成立固阳县人民政府，曾一度划归包头专员公署、绥中专员公署、萨县专员公署、集宁专员公署及乌兰察布盟、包头市管辖。1958年，国务院批准撤销固阳县，设立包头市固阳区；1961年，以1958年撤销并入包头市的原固阳县辖区复设固阳县（驻固阳城关镇）。",
+  "timeline": [
+    {
+      "period": "民国八年（1919年）",
+      "event": "北洋政府于绥远特别区设固阳设治局",
+      "source": "https://zh.wikipedia.org/wiki/固阳县"
+    },
+    {
+      "period": "民国十五年（1926年）",
+      "event": "改设固阳县",
+      "source": "https://zh.wikipedia.org/wiki/固阳县"
+    },
+    {
+      "period": "1950年",
+      "event": "成立固阳县人民政府",
+      "source": "https://zh.wikipedia.org/wiki/固阳县"
+    },
+    {
+      "period": "1958年",
+      "event": "国务院批准撤销固阳县，设立包头市固阳区",
+      "source": "https://zh.wikipedia.org/wiki/固阳县"
+    },
+    {
+      "period": "1961年",
+      "event": "以原固阳县辖区复设固阳县，驻固阳城关镇",
+      "source": "https://zh.wikipedia.org/wiki/固阳县"
+    },
+    {
+      "period": "1996年5月3日",
+      "event": "固阳发生6.4级地震，26人死亡、453人受伤，直接经济损失约15亿元",
+      "source": "https://zh.wikipedia.org/wiki/固阳县"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "固阳秦长城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "固阳县",
+      "desc": "秦；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "白灵淖尔城址",
+      "level": "全国重点文物保护单位",
+      "where": "固阳县",
+      "desc": "南北朝；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "马鞍山",
+      "where": "固阳县",
+      "desc": "县内著名景点",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/固阳县"
+    },
+    {
+      "name": "春坤山",
+      "where": "固阳县",
+      "desc": "县内著名景点",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/固阳县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "固阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/固阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "固阳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/150200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "包头市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:包头市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "内蒙古自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

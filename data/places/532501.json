@@ -1,0 +1,87 @@
+{
+  "adcode": "532501",
+  "name": "个旧市",
+  "alias": "",
+  "level": "county",
+  "parent": "532500",
+  "center": [
+    103.154752,
+    23.360383
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "10.8℃（个旧市气象数据（1981−2010））",
+    "七月均温": "20.5℃（个旧市气象数据（1981−2010））",
+    "年平均气温": "16.5℃（个旧市气象数据（1981−2010））（各月均温算术平均）",
+    "年降水量": "1098 毫米（个旧市气象数据（1981−2010））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "鸡街火车站",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"532501\" | 个旧市",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宝丰隆商号",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"532501\" | 个旧市",
+      "desc": "1916年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/532501-1.jpg",
+      "caption": "个旧市博物馆-旧照-个旧宝丰隆商号.jpg",
+      "credit": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AA%E6%97%A7%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86-%E6%97%A7%E7%85%A7-%E4%B8%AA%E6%97%A7%E5%AE%9D%E4%B8%B0%E9%9A%86%E5%95%86%E5%8F%B7.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E4%B8%AA%E6%97%A7%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86-%E6%97%A7%E7%85%A7-%E4%B8%AA%E6%97%A7%E5%AE%9D%E4%B8%B0%E9%9A%86%E5%95%86%E5%8F%B7.jpg"
+    },
+    {
+      "src": "assets/img/532501-2.jpg",
+      "caption": "个旧市博物馆-鸡街火车站复原.jpg",
+      "credit": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AA%E6%97%A7%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86-%E9%B8%A1%E8%A1%97%E7%81%AB%E8%BD%A6%E7%AB%99%E5%A4%8D%E5%8E%9F.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/%E4%B8%AA%E6%97%A7%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86-%E9%B8%A1%E8%A1%97%E7%81%AB%E8%BD%A6%E7%AB%99%E5%A4%8D%E5%8E%9F.jpg/1280px-%E4%B8%AA%E6%97%A7%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86-%E9%B8%A1%E8%A1%97%E7%81%AB%E8%BD%A6%E7%AB%99%E5%A4%8D%E5%8E%9F.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "个旧市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/个旧市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "个旧市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/532500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

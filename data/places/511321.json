@@ -1,0 +1,113 @@
+{
+  "adcode": "511321",
+  "name": "南部县",
+  "alias": "",
+  "level": "county",
+  "parent": "511300",
+  "center": [
+    106.061138,
+    31.349407
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.5℃（南充市域值；1981年至2010年）",
+    "七月均温": "27.3℃（南充市域值；1981年至2010年）",
+    "年平均气温": "17.4℃（南充市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1002.6 毫米（南充市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：皮影戏（四川皮影戏）（传统戏剧，第二批，2008，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "醴峰观",
+      "level": "全国重点文物保护单位",
+      "where": "南部县",
+      "desc": "元至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "禹迹山摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "南部县",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南部永安庙大殿",
+      "level": "全国重点文物保护单位",
+      "where": "南部县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南部观音庵大殿",
+      "level": "全国重点文物保护单位",
+      "where": "南部县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "皮影戏（四川皮影戏）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-91，申报地区或单位：四川省南部县，保护单位：南部县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/511321-1.jpg",
+      "caption": "南部永安庙大殿.jpg",
+      "credit": "Nekitarc",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E9%83%A8%E6%B0%B8%E5%AE%89%E5%BA%99%E5%A4%A7%E6%AE%BF.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E5%8D%97%E9%83%A8%E6%B0%B8%E5%AE%89%E5%BA%99%E5%A4%A7%E6%AE%BF.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "南部县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南部县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "南部县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/511300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "南充市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:南充市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

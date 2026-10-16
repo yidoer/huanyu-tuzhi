@@ -104,25 +104,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Baoguang_Towel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440981-1.jpg",
       "caption": "高州宝光塔（高州市）",
       "credit": "Pv163",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Baoguang_Towel.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Baoguang_Towel.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Baoguang_Towel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Night_Baoguang_Tower_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440981-2.jpg",
       "caption": "宝光塔（高州市）",
       "credit": "Pv163",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Night_Baoguang_Tower_2.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Night_Baoguang_Tower_2.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/da/Night_Baoguang_Tower_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Xian_Fu_Ren_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440981-3.jpg",
       "caption": "高州冼太庙（高州市）",
       "credit": "Pv163",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Xian_Fu_Ren_statue.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Xian_Fu_Ren_statue.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/67/Xian_Fu_Ren_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

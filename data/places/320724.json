@@ -18,7 +18,14 @@
     "邮政编码": "222500",
     "电话区号": "0518"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "湿润的季风气候（暖温带向亚热带过渡）",
+    "特征": "地处北亚热带北缘，受海洋调节，四季分明，温度适宜，主导风向为东南风；雨水分布不均，多集中于夏季，春秋两季旱情较为严重",
+    "年均温": "14.8°C（最冷月平均 1°C）",
+    "年降水量": "905 毫米",
+    "无霜期": "约 230 天",
+    "说明": "以上为连云港市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "辛亥革命后（1913年）在东海县南部置灌云县，今灌南县新安镇以北地区均属其辖地。1957年11月由灌云县的曙红、海亭、李集、张店、三口、新安、陈集、苏光、树德9个乡（镇）和涟水县的六塘、花园、新集、百禄5个乡合并成立新安行政办事处；1958年3月置灌南县，县政府驻新安镇，设14个乡（镇），属淮阴行政专员公署；1996年划入连云港市。",
   "timeline": [
@@ -86,11 +93,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/%E6%B4%AA%E5%9F%A0%E7%81%8C%E6%B2%B3%E8%BF%8E%E6%B0%B4%E5%A4%A7%E6%A1%A5_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320724-1.jpg",
       "caption": "灌河（灌南县）",
       "credit": "Sinopitt Xu",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B4%AA%E5%9F%A0%E7%81%8C%E6%B2%B3%E8%BF%8E%E6%B0%B4%E5%A4%A7%E6%A1%A5_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B4%AA%E5%9F%A0%E7%81%8C%E6%B2%B3%E8%BF%8E%E6%B0%B4%E5%A4%A7%E6%A1%A5_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/99/%E6%B4%AA%E5%9F%A0%E7%81%8C%E6%B2%B3%E8%BF%8E%E6%B0%B4%E5%A4%A7%E6%A1%A5_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

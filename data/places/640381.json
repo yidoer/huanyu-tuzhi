@@ -1,0 +1,151 @@
+{
+  "adcode": "640381",
+  "name": "青铜峡市",
+  "alias": "",
+  "level": "county",
+  "parent": "640300",
+  "center": [
+    106.075395,
+    38.021509
+  ],
+  "status": "草稿",
+  "summary": "青铜峡市是中华人民共和国宁夏回族自治区吴忠市代管的县级市，位于宁夏北部、宁夏平原中部，境内有黄河流经。1967 年建青铜峡水库；1990 年代后逐渐形成宁夏最大的黄河滩涂湿地生态系统（青铜峡水库区自然保护区）。根据第七次全国人口普查，2020 年常住人口 244,309 人。",
+  "stats": {
+    "人口": "24.43 万人（2020 年普查）",
+    "人口（原文数据）": "总人口 26.1 万人，城市人口 7.97 万人（原文未注明统计年份）",
+    "耕地面积": "50 万亩",
+    "行政区划": "1 个街道办事处、8 个镇"
+  },
+  "climate": {
+    "一月均温": "-6.1℃（吴忠市域值；1981年至2010年）",
+    "七月均温": "24℃（吴忠市域值；1981年至2010年）",
+    "年平均气温": "10.0℃（吴忠市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "183.3 毫米（吴忠市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "西汉初年在今邵岗镇西部设灵武县；清雍正二年（1724 年）设宁朔县，县署设在宁夏府城。1932 年县署迁至今永宁县望洪镇，1941 年迁至今瞿靖镇，1943 年移驻小坝堡（今青铜峡市区）。1960 年 8 月 15 日撤销金积、宁朔县，建立青铜峡市；1963 年改县，1984 年复设青铜峡市。",
+  "timeline": [
+    {
+      "period": "西汉初年",
+      "event": "在今邵岗镇西部设灵武县。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "period": "清雍正二年（1724年）",
+      "event": "设宁朔县，县署设在宁夏府城。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "period": "1943年",
+      "event": "宁朔县署移驻小坝堡（今青铜峡市区）。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "period": "1960年8月15日",
+      "event": "撤销金积、宁朔县，建立青铜峡市。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "period": "1963年",
+      "event": "青铜峡由市改县。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "period": "1967年",
+      "event": "建青铜峡水库。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "period": "1984年",
+      "event": "复设青铜峡市。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "period": "1990年代后",
+      "event": "逐渐形成宁夏最大的黄河滩涂湿地生态系统（青铜峡水库区自然保护区）。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    }
+  ],
+  "layout": "青铜峡市位于宁夏平原中部，境内有黄河流经，现有耕地面积 50 万亩。1990 年代后逐渐形成宁夏最大的黄河滩涂湿地生态系统（青铜峡水库区自然保护区），还形成了多个湖泊和湖心岛屿百鸟滩。交通方面，包兰铁路与国道 109、110、省道 201 过境。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "一百零八塔",
+      "level": "全国重点文物保护单位",
+      "where": "青铜峡市",
+      "desc": "元；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/宁夏回族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鸽子山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "青铜峡市",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/宁夏回族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "牛首山寺庙群",
+      "level": "",
+      "where": "青铜峡市",
+      "desc": "青铜峡市风景名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "name": "青铜峡水库",
+      "level": "",
+      "where": "青铜峡市",
+      "desc": "1967 年建成，库区现为黄河滩涂湿地生态系统。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "name": "中华黄河楼",
+      "level": "",
+      "where": "青铜峡市",
+      "desc": "青铜峡市风景名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    },
+    {
+      "name": "百鸟滩",
+      "level": "",
+      "where": "青铜峡市",
+      "desc": "青铜峡水库区形成的湖心岛屿之一。",
+      "source": "https://zh.wikipedia.org/wiki/青铜峡市"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "青铜峡市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青铜峡市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "青铜峡市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/640300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "吴忠市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:吴忠市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "宁夏回族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宁夏回族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

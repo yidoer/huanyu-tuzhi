@@ -1,0 +1,116 @@
+{
+  "adcode": "230600",
+  "name": "大庆市",
+  "alias": "",
+  "level": "city",
+  "parent": "230000",
+  "center": [
+    125.11272,
+    46.590734
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大庆第一口油井",
+      "level": "全国重点文物保护单位",
+      "where": "大庆市",
+      "desc": "1959年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "铁人一口井井址",
+      "level": "全国重点文物保护单位",
+      "where": "大庆市红岗区",
+      "desc": "1960年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "白金宝遗址",
+      "level": "全国重点文物保护单位",
+      "where": "肇源县",
+      "desc": "青铜时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小拉哈遗址",
+      "level": "全国重点文物保护单位",
+      "where": "肇源县",
+      "desc": "新石器时代至战国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "230602",
+      "name": "萨尔图区"
+    },
+    {
+      "adcode": "230603",
+      "name": "龙凤区"
+    },
+    {
+      "adcode": "230604",
+      "name": "让胡路区"
+    },
+    {
+      "adcode": "230605",
+      "name": "红岗区"
+    },
+    {
+      "adcode": "230606",
+      "name": "大同区"
+    },
+    {
+      "adcode": "230621",
+      "name": "肇州县"
+    },
+    {
+      "adcode": "230622",
+      "name": "肇源县"
+    },
+    {
+      "adcode": "230623",
+      "name": "林甸县"
+    },
+    {
+      "adcode": "230624",
+      "name": "杜尔伯特蒙古族自治县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "大庆市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大庆市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "大庆市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/230600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "黑龙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

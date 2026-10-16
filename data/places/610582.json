@@ -1,0 +1,116 @@
+{
+  "adcode": "610582",
+  "name": "华阴市",
+  "alias": "",
+  "level": "county",
+  "parent": "610500",
+  "center": [
+    110.08952,
+    34.565359
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.3℃（渭南市域值；1981年至2010年）",
+    "七月均温": "26.8℃（渭南市域值；1981年至2010年）",
+    "年平均气温": "13.8℃（渭南市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "569.4 毫米（渭南市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：皮影戏（华阴老腔）（传统戏剧，第一批，2006，新增项目）、眉户（华阴迷胡）（传统戏剧，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "西岳庙",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市",
+      "desc": "明—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "魏长城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市、大荔县、韩城市",
+      "desc": "战国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "京师仓遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市",
+      "desc": "西汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "横阵遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "弘农杨氏家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "华阴市",
+      "desc": "汉至北魏；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "皮影戏（华阴老腔）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-91，申报地区或单位：陕西省华阴市，保护单位：华阴市华山老腔艺术保护发展中心。"
+    },
+    {
+      "name": "眉户（华阴迷胡）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-99，申报地区或单位：陕西省华阴市，保护单位：华阴市迷胡剧团有限责任公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "华阴市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/华阴市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "华阴市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "渭南市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:渭南市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

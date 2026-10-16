@@ -17,7 +17,12 @@
     "方言": "全区通用客家话",
     "邻接": "东靠惠州市大亚湾区，南连大鹏半岛，西邻盐田港，北面是龙岗区中心城"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，长夏短冬，年均温约23.0℃（深圳市市域值）",
+    "气温": "最冷月（1月）平均15.7℃，最热月（7月）平均29.0℃；极端最高38.7℃（1980年7月10日），极端最低0.2℃（1957年2月11日）（深圳市市域值）",
+    "降水": "年均降水量约1,930毫米，约86%集中于4—9月汛期（深圳市市域值）",
+    "台风": "每年7—9月为台风多发季，年均受影响台风约4至5个，市区遭正面袭击约两年一次（深圳市市域值）"
+  },
   "admin": "",
   "history": "坪山区辖地历史上长期属于归善县—惠阳县，抗日战争时期东江纵队长期以此为中心进行游击运动。1998年与龙岗、横岗、大鹏等地一同从惠阳县划归宝安县，1993年至2016年归龙岗区管辖。2009年6月30日成立坪山新区，2016年10月16日调整为坪山区。本土文化坪山麒麟舞、腰鼓舞分别列入省、市级非物质文化遗产。",
   "timeline": [
@@ -42,7 +47,7 @@
       "source": "https://zh.wikipedia.org/wiki/坪山区"
     }
   ],
-  "layout": "",
+  "layout": "位于深圳市东北部，东靠惠州市大亚湾区，南连大鹏半岛，西邻盐田港，北面是龙岗区中心城；由坪山街道、坑梓街道及原深圳市大工业区的区域构成，总面积166平方公里，实际管理人口约67万人（其中户籍人口约5万人），区人民政府驻坪山大道333号。",
   "customs": "本土文化坪山麒麟舞、腰鼓舞分别被列入省、市级非物质文化遗产保护项目；坪山客家还保存打醮等传统礼俗。",
   "sights": [
     {
@@ -66,11 +71,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/%E5%A4%A7%E4%B8%87%E4%B8%96%E5%B1%85%E6%A8%A1%E5%9E%8B_3428.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440310-1.jpg",
       "caption": "大万世居（坪山区）",
       "credit": "Cangminzho",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%87%E4%B8%96%E5%B1%85%E6%A8%A1%E5%9E%8B_3428.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%87%E4%B8%96%E5%B1%85%E6%A8%A1%E5%9E%8B_3428.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3c/%E5%A4%A7%E4%B8%87%E4%B8%96%E5%B1%85%E6%A8%A1%E5%9E%8B_3428.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -87,6 +93,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "深圳市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/深圳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

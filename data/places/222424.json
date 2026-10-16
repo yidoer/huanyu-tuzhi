@@ -1,0 +1,72 @@
+{
+  "adcode": "222424",
+  "name": "汪清县",
+  "alias": "",
+  "level": "county",
+  "parent": "222400",
+  "center": [
+    129.766161,
+    43.315426
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-13.2℃（延边朝鲜族自治州域值；1981年至2010年）",
+    "七月均温": "21.4℃（延边朝鲜族自治州域值；1981年至2010年）",
+    "年平均气温": "5.7℃（延边朝鲜族自治州域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "531.4 毫米（延边朝鲜族自治州域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "37.7℃（延边朝鲜族自治州域值；1981年至2010年）",
+    "极端最低气温": "-31.4℃（延边朝鲜族自治州域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "百草沟遗址",
+      "level": "全国重点文物保护单位",
+      "where": "汪清县",
+      "desc": "战国至晋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "汪清县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汪清县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "汪清县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/222400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "延吉市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:延吉市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吉林省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

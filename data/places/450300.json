@@ -1,0 +1,315 @@
+{
+  "adcode": "450300",
+  "name": "桂林市",
+  "alias": "",
+  "level": "city",
+  "parent": "450000",
+  "center": [
+    110.299121,
+    25.274215
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "8.4℃（1991年至2020年）",
+    "七月均温": "28.4℃（1991年至2020年）",
+    "年平均气温": "19.5℃（1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1988 毫米（1991年至2020年）（各月合计）",
+    "极端最高气温": "40.3℃（1991年至2020年）",
+    "极端最低气温": "-4.9℃（1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：广西文场（曲艺，第二批，2008，新增项目）、桂林渔鼓（曲艺，第四批，2014，新增项目）、米粉制作技艺（桂林米粉制作技艺）（传统技艺，第五批，2021，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "靖江王府及王陵",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "桂林市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "八路军桂林办事处旧址",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "桂林市",
+      "desc": "1938年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "甑皮岩遗址",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "桂林市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "桂林石刻",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "桂林市",
+      "desc": "唐—清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "广西省立艺术馆旧址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "桂林市秀峰区",
+      "desc": "1944年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "桂林静江府城墙",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "桂林市叠彩区、秀峰区",
+      "desc": "南宋至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "父子岩遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "桂林市雁山区",
+      "desc": "新石器时代至商周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李宗仁故居 （含李宗仁官邸）",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "临桂县",
+      "desc": "1921、1948年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大岩遗址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "桂林市临桂区",
+      "desc": "旧石器时代至新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "江头村和长岗岭村古建筑群",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "灵川县",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "燕窝楼",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "全州县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "湘山寺塔群与石刻",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "全州县",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "灵渠",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "兴安县",
+      "desc": "秦；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "秦城遗址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "兴安县",
+      "desc": "秦至晋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "湘江战役旧址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "兴安县",
+      "desc": "1934年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永宁州城城墙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "永福县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "百寿岩石刻",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "永福县",
+      "desc": "宋至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "晓锦遗址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "资源县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "恭城古建筑群 * 恭城文庙 * 恭城武庙 * 周渭祠 * 湖南会馆",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "恭城县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乐湾村古建筑群",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "恭城瑶族自治县",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "广西文场",
+      "level": "国家级（第二批，2008）",
+      "note": "曲艺类，项目编号 Ⅴ-87，申报地区或单位：广西壮族自治区桂林市，保护单位：桂林市戏剧创作研究院（桂林市非物质文化遗产保护传承中心）。"
+    },
+    {
+      "name": "桂林渔鼓",
+      "level": "国家级（第四批，2014）",
+      "note": "曲艺类，项目编号 Ⅴ-125，申报地区或单位：广西壮族自治区桂林市，保护单位：桂林市群众艺术馆。"
+    },
+    {
+      "name": "米粉制作技艺（桂林米粉制作技艺）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-277，申报地区或单位：广西壮族自治区桂林市，保护单位：桂林市戏剧创作研究院（桂林市非物质文化遗产保护传承中心）。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "450302",
+      "name": "秀峰区"
+    },
+    {
+      "adcode": "450303",
+      "name": "叠彩区"
+    },
+    {
+      "adcode": "450304",
+      "name": "象山区"
+    },
+    {
+      "adcode": "450305",
+      "name": "七星区"
+    },
+    {
+      "adcode": "450311",
+      "name": "雁山区"
+    },
+    {
+      "adcode": "450312",
+      "name": "临桂区"
+    },
+    {
+      "adcode": "450321",
+      "name": "阳朔县"
+    },
+    {
+      "adcode": "450323",
+      "name": "灵川县"
+    },
+    {
+      "adcode": "450324",
+      "name": "全州县"
+    },
+    {
+      "adcode": "450325",
+      "name": "兴安县"
+    },
+    {
+      "adcode": "450326",
+      "name": "永福县"
+    },
+    {
+      "adcode": "450327",
+      "name": "灌阳县"
+    },
+    {
+      "adcode": "450328",
+      "name": "龙胜各族自治县"
+    },
+    {
+      "adcode": "450329",
+      "name": "资源县"
+    },
+    {
+      "adcode": "450330",
+      "name": "平乐县"
+    },
+    {
+      "adcode": "450332",
+      "name": "恭城瑶族自治县"
+    },
+    {
+      "adcode": "450381",
+      "name": "荔浦市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/450300-1.jpg",
+      "caption": "Guilin Office of the Eighth Route Army 01.jpg",
+      "credit": "桂段",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Guilin_Office_of_the_Eighth_Route_Army_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Guilin_Office_of_the_Eighth_Route_Army_01.jpg/1280px-Guilin_Office_of_the_Eighth_Route_Army_01.jpg"
+    },
+    {
+      "src": "assets/img/450300-2.jpg",
+      "caption": "Guilin Office of the Eighth Route Army 02.jpg",
+      "credit": "桂段",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Guilin_Office_of_the_Eighth_Route_Army_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Guilin_Office_of_the_Eighth_Route_Army_02.jpg/1280px-Guilin_Office_of_the_Eighth_Route_Army_02.jpg"
+    },
+    {
+      "src": "assets/img/450300-3.jpg",
+      "caption": "Guilin Office of the Eighth Route Army 03.jpg",
+      "credit": "桂段",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Guilin_Office_of_the_Eighth_Route_Army_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Guilin_Office_of_the_Eighth_Route_Army_03.jpg/1280px-Guilin_Office_of_the_Eighth_Route_Army_03.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "桂林市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/桂林市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "桂林市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

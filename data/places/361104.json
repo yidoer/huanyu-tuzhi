@@ -1,0 +1,84 @@
+{
+  "adcode": "361104",
+  "name": "广信区",
+  "alias": "",
+  "level": "county",
+  "parent": "361100",
+  "center": [
+    117.90612,
+    28.453897
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.1℃（上饶市域值；1981年至2010年）",
+    "七月均温": "28.9℃（上饶市域值；1981年至2010年）",
+    "年平均气温": "17.9℃（上饶市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1848 毫米（上饶市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "包家金矿遗址",
+      "level": "全国重点文物保护单位",
+      "where": "上饶县",
+      "desc": "唐至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龚氏宗祠两牌楼及浣纱记石雕",
+      "level": "全国重点文物保护单位",
+      "where": "上饶县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "五府山银铅矿遗址",
+      "level": "全国重点文物保护单位",
+      "where": "上饶市广信区",
+      "desc": "唐宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "广信区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广信区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广信区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/361100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "上饶市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:上饶市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

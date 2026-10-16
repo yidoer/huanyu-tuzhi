@@ -17,7 +17,16 @@
     "政府驻地": "三江街道领带园五路1号",
     "经济地位": "中国综合实力百强县，全球最大领带专业批发市场（中国领带城）所在地"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "中亚热带湿润季风气候",
+    "特征": "夏季高温冬季温和、四季分明、光照充足",
+    "年均温": "16.9°C（市域 16—17°C）",
+    "1月均温": "4—5°C（极端最低 -10.2°C，1991 年 12 月 29 日）",
+    "7月均温": "28—29°C（极端最高 42.5°C，2013 年 8 月 7 日）",
+    "年降水量": "约 1,400 毫米",
+    "年日照": "约 1,800 小时",
+    "说明": "以上为绍兴市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "「嵊」之名取「四山相合」之意，境内四周有东簟山、南黄山、西白山、北嶀山。新石器时代就有人类繁衍生息，春秋时属越国，秦时名剡属会稽郡；汉景帝四年（前153年）置剡县，王莽时易名尽忠县，东汉初复称剡县。唐武德四年（621年）升置嵊州并置剡城县，八年复剡县，吴越中期改称赡县。后梁开平二年（908年）吴越王钱镠析县东十三乡置新昌县。北宋宣和三年（1121年）以「剡」有兵火象，改「剡」为「嵊」，始名嵊县；南宋起历属绍兴府、绍兴路。1995年8月国务院批准撤县设市，同年12月6日正式更名嵊州市。",
   "timeline": [
@@ -202,25 +211,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%E5%B4%87%E4%BB%81%E6%9D%91%E5%BB%BA%E7%AD%91%E7%BE%A4%2C_2023-06-22_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330683-1.jpg",
       "caption": "崇仁村建筑群（嵊州市）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%B4%87%E4%BB%81%E6%9D%91%E5%BB%BA%E7%AD%91%E7%BE%A4,_2023-06-22_04.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B4%87%E4%BB%81%E6%9D%91%E5%BB%BA%E7%AD%91%E7%BE%A4,_2023-06-22_04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%E5%B4%87%E4%BB%81%E6%9D%91%E5%BB%BA%E7%AD%91%E7%BE%A4%2C_2023-06-22_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Former_Residence_of_Ma_Yinchu_in_Hangzhou_2012-11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330683-2.jpg",
       "caption": "马寅初故居（嵊州市）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Ma_Yinchu_in_Hangzhou_2012-11.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Ma_Yinchu_in_Hangzhou_2012-11.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Former_Residence_of_Ma_Yinchu_in_Hangzhou_2012-11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Xiaohuangshan_Site%2C_2023-06-22_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330683-3.jpg",
       "caption": "小黄山遗址（嵊州市）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Xiaohuangshan_Site,_2023-06-22_03.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Xiaohuangshan_Site,_2023-06-22_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Xiaohuangshan_Site%2C_2023-06-22_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

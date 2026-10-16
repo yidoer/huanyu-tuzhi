@@ -1,0 +1,55 @@
+{
+  "adcode": "530128",
+  "name": "禄劝彝族苗族自治县",
+  "alias": "",
+  "level": "county",
+  "parent": "530100",
+  "center": [
+    102.46905,
+    25.556533
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "9.3℃（昆明市域值；1991年至2020年）",
+    "七月均温": "20.5℃（昆明市域值；1991年至2020年）",
+    "年平均气温": "16.0℃（昆明市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "991 毫米（昆明市域值；1991年至2020年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "禄劝彝族苗族自治县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/禄劝彝族苗族自治县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "禄劝彝族苗族自治县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "昆明市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:昆明市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

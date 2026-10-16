@@ -17,7 +17,9 @@
     "GDP": "596.63 亿元（2023 年）",
     "方言": "潮州话"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风性湿润气候，北回归线从北部穿过；日照充足，雨量充沛，终年无雪少霜，年平均气温21.4℃，平均降水量1723毫米；夏秋间常受强热带风暴袭击（揭阳市市域值）"
+  },
   "admin": "",
   "history": "1991年12月，国务院批准设立榕城区（县级区）。2012年12月，揭东县地都、砲台、登岗三镇划入榕城区。区人民政府驻新兴街道临江北路39号。",
   "timeline": [
@@ -56,11 +58,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/%E6%8F%AD%E9%98%B3%E5%9F%8E%E9%9A%8D%E5%BA%99.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/445202-1.jpg",
       "caption": "揭阳城隍庙（榕城区）",
       "credit": "Haier7917",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%8F%AD%E9%98%B3%E5%9F%8E%E9%9A%8D%E5%BA%99.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%8F%AD%E9%98%B3%E5%9F%8E%E9%9A%8D%E5%BA%99.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/76/%E6%8F%AD%E9%98%B3%E5%9F%8E%E9%9A%8D%E5%BA%99.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -77,6 +80,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "揭阳市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/揭阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

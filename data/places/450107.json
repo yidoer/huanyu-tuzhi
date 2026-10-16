@@ -1,0 +1,57 @@
+{
+  "adcode": "450107",
+  "name": "西乡塘区",
+  "alias": "",
+  "level": "county",
+  "parent": "450100",
+  "center": [
+    108.306903,
+    22.832779
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "12.8℃（南宁市域值；1991年至2020年）",
+    "七月均温": "28.3℃（南宁市域值；1991年至2020年）",
+    "年平均气温": "21.8℃（南宁市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1285.8 毫米（南宁市域值；1991年至2020年）（各月合计）",
+    "极端最高气温": "40.4℃（南宁市域值；1991年至2020年）",
+    "极端最低气温": "-2.1℃（南宁市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "西乡塘区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西乡塘区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "西乡塘区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "南宁市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/南宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

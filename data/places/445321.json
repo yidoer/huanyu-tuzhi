@@ -17,7 +17,11 @@
     "别称": "六祖故里（禅宗六祖惠能成长地）",
     "方言": "新兴话（粤语）"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "副热带（亚热带）季风气候（云浮市市域值）",
+    "气温": "年平均气温 22.1℃，因地势偏高，全年大部份气温一般比附近城市为低（云浮市市域值）",
+    "降水": "年降水量 1,546.5 毫米（云浮市市域值）"
+  },
   "admin": "",
   "history": "秦始皇三十三年（前214年）新兴属南海郡。西汉元鼎六年（前111年）设临允县，因县治临近允水得名。东晋永和七年（351年）因郡县同名，新宁县改名为新兴县。南梁普通四年（523年）置新州。唐武德四年（621年）复置新州，治所在筠城（今新城镇）。明洪武二年（1369年）废新州，属肇庆府。1958年新兴、云浮两县合并为新云县，1961年分治复设新兴县。1994年4月起隶属云浮市。",
   "timeline": [
@@ -122,11 +126,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E5%9B%BD%E6%81%A9%E5%AF%BA_20260527_144925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/445321-1.jpg",
       "caption": "国恩寺（新兴县）",
       "credit": "Pkkj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E6%81%A9%E5%AF%BA_20260527_144925.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E6%81%A9%E5%AF%BA_20260527_144925.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E5%9B%BD%E6%81%A9%E5%AF%BA_20260527_144925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -143,6 +148,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "云浮市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/云浮市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

@@ -1,0 +1,116 @@
+{
+  "adcode": "360483",
+  "name": "庐山市",
+  "alias": "",
+  "level": "county",
+  "parent": "360400",
+  "center": [
+    116.043743,
+    29.456169
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "4.6℃（1959年至2005年）",
+    "七月均温": "28.9℃（1959年至2005年）",
+    "年平均气温": "17.1℃（1959年至2005年）（各月均温算术平均）",
+    "年降水量": "1460.7 毫米（1959年至2005年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "观音桥",
+      "level": "全国重点文物保护单位",
+      "where": "星子县",
+      "desc": "宋；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "白鹿书院",
+      "level": "全国重点文物保护单位",
+      "where": "星子县",
+      "desc": "清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "秀峰摩崖",
+      "level": "全国重点文物保护单位",
+      "where": "星子县",
+      "desc": "唐至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "紫阳堤",
+      "level": "全国重点文物保护单位",
+      "where": "星子县",
+      "desc": "南宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "庐山御碑亭",
+      "level": "全国重点文物保护单位",
+      "where": "庐山市",
+      "desc": "明、民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/360483-1.jpg",
+      "caption": "庐山御碑亭 2017-08-07 01.jpg",
+      "credit": "Nbfreeh",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BA%90%E5%B1%B1%E5%BE%A1%E7%A2%91%E4%BA%AD_2017-08-07_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/%E5%BA%90%E5%B1%B1%E5%BE%A1%E7%A2%91%E4%BA%AD_2017-08-07_01.jpg/1280px-%E5%BA%90%E5%B1%B1%E5%BE%A1%E7%A2%91%E4%BA%AD_2017-08-07_01.jpg"
+    },
+    {
+      "src": "assets/img/360483-2.jpg",
+      "caption": "庐山御碑亭 2017-08-07 02.jpg",
+      "credit": "Nbfreeh",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BA%90%E5%B1%B1%E5%BE%A1%E7%A2%91%E4%BA%AD_2017-08-07_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/%E5%BA%90%E5%B1%B1%E5%BE%A1%E7%A2%91%E4%BA%AD_2017-08-07_02.jpg/1280px-%E5%BA%90%E5%B1%B1%E5%BE%A1%E7%A2%91%E4%BA%AD_2017-08-07_02.jpg"
+    },
+    {
+      "src": "assets/img/360483-3.jpg",
+      "caption": "庐山白鹿洞书院周敦颐铜像.JPG",
+      "credit": "Gisling",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BA%90%E5%B1%B1%E7%99%BD%E9%B9%BF%E6%B4%9E%E4%B9%A6%E9%99%A2%E5%91%A8%E6%95%A6%E9%A2%90%E9%93%9C%E5%83%8F.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/%E5%BA%90%E5%B1%B1%E7%99%BD%E9%B9%BF%E6%B4%9E%E4%B9%A6%E9%99%A2%E5%91%A8%E6%95%A6%E9%A2%90%E9%93%9C%E5%83%8F.JPG/1280px-%E5%BA%90%E5%B1%B1%E7%99%BD%E9%B9%BF%E6%B4%9E%E4%B9%A6%E9%99%A2%E5%91%A8%E6%95%A6%E9%A2%90%E9%93%9C%E5%83%8F.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "title": "庐山市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/庐山市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "庐山市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/360400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

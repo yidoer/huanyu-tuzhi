@@ -1,0 +1,93 @@
+{
+  "adcode": "650421",
+  "name": "鄯善县",
+  "alias": "",
+  "level": "county",
+  "parent": "650400",
+  "center": [
+    90.212692,
+    42.865503
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-6.6℃（吐鲁番市域值；1981年至2010年）",
+    "七月均温": "32.5℃（吐鲁番市域值；1981年至2010年）",
+    "年平均气温": "15.1℃（吐鲁番市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "15.3 毫米（吐鲁番市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "48.1℃（吐鲁番市域值；1981年至2010年）",
+    "极端最低气温": "-28.9℃（吐鲁番市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "洋海墓群",
+      "level": "全国重点文物保护单位",
+      "where": "鄯善县",
+      "desc": "；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吐峪沟石窟",
+      "level": "全国重点文物保护单位",
+      "where": "鄯善县",
+      "desc": "；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "阿萨古城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "鄯善县",
+      "desc": "唐至宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柳中古城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "鄯善县",
+      "desc": "唐至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "鄯善县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鄯善县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "鄯善县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/650400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "吐鲁番市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:吐鲁番市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新疆维吾尔自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,57 @@
+{
+  "adcode": "430503",
+  "name": "大祥区",
+  "alias": "",
+  "level": "county",
+  "parent": "430500",
+  "center": [
+    111.462968,
+    27.233593
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.2℃（邵阳市域值；1971年至2000年）",
+    "七月均温": "28.2℃（邵阳市域值；1971年至2000年）",
+    "年平均气温": "17.1℃（邵阳市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "1344.4 毫米（邵阳市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "39.5℃（邵阳市域值；1971年至2000年）",
+    "极端最低气温": "-10.5℃（邵阳市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "大祥区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大祥区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "大祥区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/430500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "邵阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:邵阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

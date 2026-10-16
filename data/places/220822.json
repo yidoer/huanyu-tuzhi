@@ -1,0 +1,57 @@
+{
+  "adcode": "220822",
+  "name": "通榆县",
+  "alias": "",
+  "level": "county",
+  "parent": "220800",
+  "center": [
+    123.088543,
+    44.80915
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-16.4℃（白城市域值；1971年至2000年）",
+    "七月均温": "23.4℃（白城市域值；1971年至2000年）",
+    "年平均气温": "5.0℃（白城市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "398.4 毫米（白城市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "38.6℃（白城市域值；1971年至2000年）",
+    "极端最低气温": "-38.1℃（白城市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "通榆县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/通榆县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "通榆县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/220800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "白城市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:白城市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,201 @@
+{
+  "adcode": "510800",
+  "name": "广元市",
+  "alias": "",
+  "level": "city",
+  "parent": "510000",
+  "center": [
+    105.829757,
+    32.433668
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.4℃（广元(1981−2010)）",
+    "七月均温": "26.2℃（广元(1981−2010)）",
+    "年平均气温": "16.4℃（广元(1981−2010)）（各月均温算术平均）",
+    "年降水量": "928.9 毫米（广元(1981−2010)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：阳戏（射箭提阳戏）（传统戏剧，第四批，2014，扩展项目）、端公戏（旺苍端公戏）（传统戏剧，第五批，2021，新增项目）、石雕（白花石刻）（传统美术，第二批，2008，新增项目）、民间绣活（麻柳刺绣）（传统美术，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "皇泽寺摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "广元市",
+      "desc": "南北朝—宋；石窟寺。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "广元千佛崖摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "广元市",
+      "desc": "南北朝—明；石窟寺。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "剑门蜀道遗址",
+      "level": "全国重点文物保护单位",
+      "where": "广元市",
+      "desc": "战国至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中子铺遗址",
+      "level": "全国重点文物保护单位",
+      "where": "广元市朝天区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "木门会议旧址",
+      "level": "全国重点文物保护单位",
+      "where": "旺苍县",
+      "desc": "1933年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "青川郝家坪战国墓群",
+      "level": "全国重点文物保护单位",
+      "where": "青川县",
+      "desc": "战国；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "觉苑寺",
+      "level": "全国重点文物保护单位",
+      "where": "剑阁县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鹤鸣山道教石窟寺及石刻",
+      "level": "全国重点文物保护单位",
+      "where": "剑阁县",
+      "desc": "南北朝至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "阳戏（射箭提阳戏）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统戏剧类，项目编号 Ⅳ-157 ，申报地区或单位：四川省广元市昭化区，保护单位：广元市昭化区文化旅游事务服务中心（区文化馆、区图书馆、区美术馆、区文物所、区博物馆）。"
+    },
+    {
+      "name": "端公戏（旺苍端公戏）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统戏剧类，项目编号 Ⅳ-168，申报地区或单位：四川省广元市，保护单位：旺苍县文化馆。"
+    },
+    {
+      "name": "石雕（白花石刻）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-56，申报地区或单位：四川省广元市，保护单位：广元市利州区文化馆（广元市利州区图书馆）。"
+    },
+    {
+      "name": "民间绣活（麻柳刺绣）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-77，申报地区或单位：四川省广元市，保护单位：广元市朝天区文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "510802",
+      "name": "利州区"
+    },
+    {
+      "adcode": "510811",
+      "name": "昭化区"
+    },
+    {
+      "adcode": "510812",
+      "name": "朝天区"
+    },
+    {
+      "adcode": "510821",
+      "name": "旺苍县"
+    },
+    {
+      "adcode": "510822",
+      "name": "青川县"
+    },
+    {
+      "adcode": "510823",
+      "name": "剑阁县"
+    },
+    {
+      "adcode": "510824",
+      "name": "苍溪县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/510800-1.jpg",
+      "caption": "广元皇泽寺.JPG",
+      "credit": "申威隆",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%85%83%E7%9A%87%E6%B3%BD%E5%AF%BA.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%E5%B9%BF%E5%85%83%E7%9A%87%E6%B3%BD%E5%AF%BA.JPG/1280px-%E5%B9%BF%E5%85%83%E7%9A%87%E6%B3%BD%E5%AF%BA.JPG"
+    },
+    {
+      "src": "assets/img/510800-2.jpg",
+      "caption": "广元千佛崖.JPG",
+      "credit": "申威隆",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%85%83%E5%8D%83%E4%BD%9B%E5%B4%96.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/%E5%B9%BF%E5%85%83%E5%8D%83%E4%BD%9B%E5%B4%96.JPG/1280px-%E5%B9%BF%E5%85%83%E5%8D%83%E4%BD%9B%E5%B4%96.JPG"
+    },
+    {
+      "src": "assets/img/510800-3.jpg",
+      "caption": "广元皇泽寺宋代石刻 huang ze si - panoramio.jpg",
+      "credit": "wanghongliu",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%85%83%E7%9A%87%E6%B3%BD%E5%AF%BA%E5%AE%8B%E4%BB%A3%E7%9F%B3%E5%88%BB_huang_ze_si_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/%E5%B9%BF%E5%85%83%E7%9A%87%E6%B3%BD%E5%AF%BA%E5%AE%8B%E4%BB%A3%E7%9F%B3%E5%88%BB_huang_ze_si_-_panoramio.jpg/1280px-%E5%B9%BF%E5%85%83%E7%9A%87%E6%B3%BD%E5%AF%BA%E5%AE%8B%E4%BB%A3%E7%9F%B3%E5%88%BB_huang_ze_si_-_panoramio.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "广元市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广元市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广元市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/510800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广元市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:广元市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

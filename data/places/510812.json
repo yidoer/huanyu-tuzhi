@@ -1,0 +1,70 @@
+{
+  "adcode": "510812",
+  "name": "朝天区",
+  "alias": "",
+  "level": "county",
+  "parent": "510800",
+  "center": [
+    105.88917,
+    32.642632
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.4℃（广元市域值；广元(1981−2010)）",
+    "七月均温": "26.2℃（广元市域值；广元(1981−2010)）",
+    "年平均气温": "16.4℃（广元市域值；广元(1981−2010)）（各月均温算术平均）",
+    "年降水量": "928.9 毫米（广元市域值；广元(1981−2010)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "中子铺遗址",
+      "level": "全国重点文物保护单位",
+      "where": "广元市朝天区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "朝天区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/朝天区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "朝天区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/510800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广元市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:广元市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

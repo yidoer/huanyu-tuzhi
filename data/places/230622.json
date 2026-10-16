@@ -1,0 +1,65 @@
+{
+  "adcode": "230622",
+  "name": "肇源县",
+  "alias": "",
+  "level": "county",
+  "parent": "230600",
+  "center": [
+    125.081974,
+    45.518832
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "白金宝遗址",
+      "level": "全国重点文物保护单位",
+      "where": "肇源县",
+      "desc": "青铜时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小拉哈遗址",
+      "level": "全国重点文物保护单位",
+      "where": "肇源县",
+      "desc": "新石器时代至战国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "肇源县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/肇源县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "肇源县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/230600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "黑龙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

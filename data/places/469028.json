@@ -1,0 +1,72 @@
+{
+  "adcode": "469028",
+  "name": "陵水黎族自治县",
+  "alias": "",
+  "level": "city",
+  "parent": "460000",
+  "center": [
+    110.037218,
+    18.505006
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "20.7℃（陵水(平均數據1991–2020 極端數據1991至今)）",
+    "七月均温": "28.3℃（陵水(平均數據1991–2020 極端數據1991至今)）",
+    "年平均气温": "25.4℃（陵水(平均數據1991–2020 極端數據1991至今)）（各月均温算术平均）",
+    "年降水量": "1783.3 毫米（陵水(平均數據1991–2020 極端數據1991至今)）（各月合计）",
+    "极端最高气温": "37.4℃（陵水(平均數據1991–2020 極端數據1991至今)）",
+    "极端最低气温": "7.5℃（陵水(平均數據1991–2020 極端數據1991至今)）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "陵水县苏维埃政府旧址",
+      "level": "全国重点文物保护单位",
+      "where": "陵水黎族自治县",
+      "desc": "；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "桥山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "陵水黎族自治县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "陵水黎族自治县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陵水黎族自治县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陵水黎族自治县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "海南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

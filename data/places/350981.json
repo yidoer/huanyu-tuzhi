@@ -134,18 +134,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%E7%8B%AE%E5%B3%B0%E5%AF%BA_20251002_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/350981-1.jpg",
       "caption": "福安市",
       "credit": "FradonStar",
       "license": "CC BY 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E7%8B%AE%E5%B3%B0%E5%AF%BA_20251002_02.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8B%AE%E5%B3%B0%E5%AF%BA_20251002_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%E7%8B%AE%E5%B3%B0%E5%AF%BA_20251002_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/2006%E7%99%BD%E4%BA%91%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/350981-2.jpg",
       "caption": "白云山（福安市）",
       "credit": "蒋鹏飞",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:2006%E7%99%BD%E4%BA%91%E5%B1%B1_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:2006%E7%99%BD%E4%BA%91%E5%B1%B1_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c3/2006%E7%99%BD%E4%BA%91%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

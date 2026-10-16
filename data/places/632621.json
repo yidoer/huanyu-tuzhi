@@ -1,0 +1,58 @@
+{
+  "adcode": "632621",
+  "name": "玛沁县",
+  "alias": "",
+  "level": "county",
+  "parent": "632600",
+  "center": [
+    100.243531,
+    34.473386
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "拉加寺",
+      "level": "全国重点文物保护单位",
+      "where": "玛沁县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "玛沁县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/玛沁县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "玛沁县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/632600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "青海省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

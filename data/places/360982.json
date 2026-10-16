@@ -1,0 +1,141 @@
+{
+  "adcode": "360982",
+  "name": "樟树市",
+  "alias": "",
+  "level": "county",
+  "parent": "360900",
+  "center": [
+    115.543388,
+    28.055898
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.6℃（1981年至2010年）",
+    "七月均温": "29.9℃（1981年至2010年）",
+    "年平均气温": "18.2℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1713.2 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：中药炮制技艺（樟树中药炮制技艺）（传统医药，第四批，2014，扩展项目）、药市习俗（樟树药俗）（民俗，第二批，2008，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "吴城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "筑卫城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "新石器时代—东周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "樊城堆遗址",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鸣水桥",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吴平墓群",
+      "level": "全国重点文物保护单位",
+      "where": "樟树市",
+      "desc": "西汉至清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "中药炮制技艺（樟树中药炮制技艺）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-3，申报地区或单位：江西省樟树市，保护单位：江西樟树天齐堂中药饮片有限公司。"
+    },
+    {
+      "name": "药市习俗（樟树药俗）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-60，申报地区或单位：江西省樟树市，保护单位：樟树市药俗研究协会。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/360982-1.jpg",
+      "caption": "Jiangxi Provincial Museum 2018.01.20 15-29-53.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiangxi_Provincial_Museum_2018.01.20_15-29-53.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Jiangxi_Provincial_Museum_2018.01.20_15-29-53.jpg/1280px-Jiangxi_Provincial_Museum_2018.01.20_15-29-53.jpg"
+    },
+    {
+      "src": "assets/img/360982-2.jpg",
+      "caption": "Jiangxi Provincial Museum 2018.01.20 15-30-25.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiangxi_Provincial_Museum_2018.01.20_15-30-25.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Jiangxi_Provincial_Museum_2018.01.20_15-30-25.jpg/1280px-Jiangxi_Provincial_Museum_2018.01.20_15-30-25.jpg"
+    },
+    {
+      "src": "assets/img/360982-3.jpg",
+      "caption": "Jiangxi Provincial Museum 2018.01.20 15-22-55.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiangxi_Provincial_Museum_2018.01.20_15-22-55.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Jiangxi_Provincial_Museum_2018.01.20_15-22-55.jpg/1280px-Jiangxi_Provincial_Museum_2018.01.20_15-22-55.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "樟树市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/樟树市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "樟树市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/360900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "樟树市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:樟树市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

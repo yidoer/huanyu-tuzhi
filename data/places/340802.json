@@ -17,7 +17,13 @@
     "政府驻地": "宜城路街道人民路 515 号",
     "所属": "安徽省安庆市"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，四季分明、雨热同期、光照充足（安庆市域值）",
+    "年平均气温": "17.2℃（安庆市域值；1 月均温 4.3℃，7 月均温 29.2℃）",
+    "极端气温": "最高 40.9℃（安庆市域值；2003 年 8 月 2 日），最低 −12.5℃（1969 年 2 月 5 日）",
+    "年降水量": "1200—1500 毫米（安庆市域值）",
+    "年日照时数": "约 1800 小时（安庆市域值）"
+  },
   "admin": "迎江区下辖 6 个街道办事处、1 个镇、3 个乡：宜城路街道、新河路街道、华中路街道、人民路街道、孝肃路街道、老峰镇、新洲乡、长风镇、龙狮桥镇。区人民政府驻宜城路街道人民路 515 号。（维基百科所记数目为 6 街道、1 镇、3 乡，而所列名目为 5 街道、2 镇、2 乡，二者不一致，此处照录。）",
   "history": "",
   "timeline": [],
@@ -94,7 +100,7 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E8%BF%8E%E6%B1%9F%E5%AF%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/340802-1.jpg",
       "caption": "迎江寺",
       "credit": "Zhou Guanhuai",
       "license": "CC BY-SA 4.0",
@@ -115,6 +121,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-13",
       "tier": "S0"
+    },
+    {
+      "title": "安庆市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/安庆市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-15",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-13"

@@ -1,0 +1,55 @@
+{
+  "adcode": "510304",
+  "name": "大安区",
+  "alias": "",
+  "level": "county",
+  "parent": "510300",
+  "center": [
+    104.783229,
+    29.367136
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "7.6℃（自贡市域值；1981年至2010年）",
+    "七月均温": "26.9℃（自贡市域值；1981年至2010年）",
+    "年平均气温": "17.9℃（自贡市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "989.6 毫米（自贡市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "大安区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大安区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "大安区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/510300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "自贡市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:自贡市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

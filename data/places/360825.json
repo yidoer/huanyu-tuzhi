@@ -1,0 +1,79 @@
+{
+  "adcode": "360825",
+  "name": "永丰县",
+  "alias": "",
+  "level": "county",
+  "parent": "360800",
+  "center": [
+    115.435559,
+    27.321087
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.6℃（吉安市域值；1981年至2010年）",
+    "七月均温": "29.8℃（吉安市域值；1981年至2010年）",
+    "年平均气温": "18.7℃（吉安市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1566.2 毫米（吉安市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "40.9℃（吉安市域值；1981年至2010年）",
+    "极端最低气温": "-8℃（吉安市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "泷冈阡表碑",
+      "level": "全国重点文物保护单位",
+      "where": "永丰县",
+      "desc": "宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "君埠红一方面军总司令部旧址",
+      "level": "全国重点文物保护单位",
+      "where": "永丰县",
+      "desc": "1929年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "永丰县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/永丰县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "永丰县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/360800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "吉安市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:吉安市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

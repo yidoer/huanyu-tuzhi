@@ -17,7 +17,13 @@
     "邮政编码": "318000",
     "电话区号": "576"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（中亚热带湿润季风气候）",
+    "特征": "夏季高温冬季温和，雨量丰沛，气候宜人；受东部太平洋水汽调节和西北部括苍山对寒流的阻滞，夏少酷热，冬无严寒；夏季常有台风；沿海地区年均温 16.6—17.5°C，年降水量 1,185—2,029 毫米",
+    "年均温": "16.7°C",
+    "年降水量": "1,320—1,644.6 毫米（不同口径）",
+    "说明": "以上为台州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "椒江历史可追溯至新石器时期，当时称“章安”。三国吴黄龙二年（230年）孙权遣卫温、诸葛直率万人从章安港出发航行至夷州（今台湾），是历史上有记录的最早一次大陆与台湾的交往。3至6世纪章安成为浙江东南沿海重要的政治、经济和文化中心，船队远航日本、朝鲜。明洪武二十年（1387年）设海门卫以御倭寇，“海门”之名自此始。1980年7月设海门特区，1981年7月撤特区设市，因避免与江苏海门县重名改名椒江市，为浙江省第一个县级市；1994年台州撤地设市后改设椒江区。",
   "timeline": [
@@ -106,18 +112,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/The_Memorial_Temple_of_Qi_Jiguang_23_2017-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/331002-1.jpg",
       "caption": "椒江戚继光祠（椒江区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:The_Memorial_Temple_of_Qi_Jiguang_23_2017-01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:The_Memorial_Temple_of_Qi_Jiguang_23_2017-01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/60/The_Memorial_Temple_of_Qi_Jiguang_23_2017-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Haimen_Old_Street_03_2017-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/331002-2.jpg",
       "caption": "椒江区",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Haimen_Old_Street_03_2017-01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Haimen_Old_Street_03_2017-01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Haimen_Old_Street_03_2017-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

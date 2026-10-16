@@ -19,7 +19,9 @@
     "市树（区树）": "水杉",
     "政府驻地": "湖塘镇延政中路30号"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候"
+  },
   "admin": "",
   "history": "新石器时代武进境内已形成原始村落；春秋时称延陵邑，为吴国季札封地，淹城为国内迄今保存最完整的西周至春秋早期地面城池遗址。秦置延陵县，汉改毗陵县、毗坛县；西晋太康二年（281年）置毗陵郡、县，分丹徒、曲阿以东地区置武进县；晋永嘉五年（311年）改晋陵郡、县。清雍正四年（1726年）分置武进、阳湖两县，1911年合并为武进县。1949年4月23日武进城析出建立常州市；1995年撤县设武进市，2002年撤市设武进区；2015年4月28日国务院批准撤销原武进区和戚墅堰区设立新的武进区。2020年起常州经开区工作由常州市直接管理。",
   "timeline": [
@@ -114,11 +116,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E6%98%A5%E7%A7%8B%E6%B7%B9%E5%9F%8E%E9%81%97%E5%9D%80_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320412-1.jpg",
       "caption": "淹城遗址（武进区）",
       "credit": "Sinopitt Xu",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%98%A5%E7%A7%8B%E6%B7%B9%E5%9F%8E%E9%81%97%E5%9D%80_-_panoramio_(1).jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%98%A5%E7%A7%8B%E6%B7%B9%E5%9F%8E%E9%81%97%E5%9D%80_-_panoramio_(1).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E6%98%A5%E7%A7%8B%E6%B7%B9%E5%9F%8E%E9%81%97%E5%9D%80_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

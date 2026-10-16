@@ -1,0 +1,57 @@
+{
+  "adcode": "460105",
+  "name": "秀英区",
+  "alias": "",
+  "level": "county",
+  "parent": "460100",
+  "center": [
+    110.282393,
+    20.008145
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "18.2℃（海口市域值；1991年至2020年）",
+    "七月均温": "28.9℃（海口市域值；1991年至2020年）",
+    "年平均气温": "24.7℃（海口市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1788 毫米（海口市域值；1991年至2020年）（各月合计）",
+    "极端最高气温": "41.3℃（海口市域值；1991年至2020年）",
+    "极端最低气温": "2.8℃（海口市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "秀英区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/秀英区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "秀英区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/460100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "海口市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/海口市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

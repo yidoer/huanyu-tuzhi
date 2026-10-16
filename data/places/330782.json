@@ -250,25 +250,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Guyue_Bridge_05_2022-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330782-1.jpg",
       "caption": "古月桥（义乌市）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Guyue_Bridge_05_2022-02.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Guyue_Bridge_05_2022-02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/60/Guyue_Bridge_05_2022-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Huangshan_Bamian_Hall%2C_2021-09-21_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330782-2.jpg",
       "caption": "黄山八面厅（义乌市）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Huangshan_Bamian_Hall,_2021-09-21_01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Huangshan_Bamian_Hall,_2021-09-21_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Huangshan_Bamian_Hall%2C_2021-09-21_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/The_Pagoda_in_Da%27an_Temple_14_2017-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330782-3.jpg",
       "caption": "义乌大安寺塔（义乌市）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:The_Pagoda_in_Da%27an_Temple_14_2017-08.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:The_Pagoda_in_Da%27an_Temple_14_2017-08.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d7/The_Pagoda_in_Da%27an_Temple_14_2017-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

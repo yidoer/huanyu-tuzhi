@@ -17,7 +17,15 @@
     "电话区号": "578",
     "车牌": "浙K"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（中亚热带季风气候）",
+    "特征": "夏季高温多雨，冬季温和少雨",
+    "年均温": "18.4°C",
+    "1月均温": "6.8°C",
+    "7月均温": "29.4°C",
+    "年降水量": "1,400—1,406 毫米",
+    "说明": "以上为丽水市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "明景泰三年（1452年），镇守浙江的兵部左侍郎孙原贞以“山谷险远，矿徒啸聚”为由，奏请析青田县鸣鹤乡、柔远乡的仙上里等地建立景宁县，属处州府。1949年5月21日建立景宁县人民政府，属丽水专区；1952年改属温州专区，1960年并入丽水县，1962年划入云和县。1984年6月30日经国务院批准以原景宁县地域建立景宁畲族自治县。",
   "timeline": [
@@ -80,11 +88,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E6%97%B6%E6%80%9D%E5%AF%BA%E5%9B%BD%E4%BF%9D%E7%AB%8B%E7%A2%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/331127-1.jpg",
       "caption": "时思寺（景宁畲族自治县）",
       "credit": "三猎",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%97%B6%E6%80%9D%E5%AF%BA%E5%9B%BD%E4%BF%9D%E7%AB%8B%E7%A2%91.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%97%B6%E6%80%9D%E5%AF%BA%E5%9B%BD%E4%BF%9D%E7%AB%8B%E7%A2%91.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E6%97%B6%E6%80%9D%E5%AF%BA%E5%9B%BD%E4%BF%9D%E7%AB%8B%E7%A2%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

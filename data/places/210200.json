@@ -1,0 +1,299 @@
+{
+  "adcode": "210200",
+  "name": "大连市",
+  "alias": "",
+  "level": "city",
+  "parent": "210000",
+  "center": [
+    121.618622,
+    38.91459
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-3.6℃（1981年至2010年）",
+    "七月均温": "23.7℃（1981年至2010年）",
+    "年平均气温": "11.3℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "579.8 毫米（1981年至2010年）（各月合计）",
+    "极端最高气温": "36.6℃（1981年至2010年）",
+    "极端最低气温": "-21.1℃（1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "中苏友谊纪念塔",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "1957年；革命遗址及革命纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "旅顺监狱旧址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "1898—1945年；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大连俄国建筑",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大连中山广场近代建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "近代；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万忠墓",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "关东厅博物馆旧址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南子弹库旧址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "1884年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "旅顺船坞旧址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "1890年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "老铁山灯塔",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "1893年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "关东州总督府旧址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "1899年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "旅顺红十字医院旧址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "1900年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "关东州厅旧址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "1906年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "侵华日军关东军司令部旧址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市",
+      "desc": "1919年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "双砣子遗址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市甘井子区",
+      "desc": "新石器时代至商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "四平山积石墓地",
+      "level": "全国重点文物保护单位",
+      "where": "大连市甘井子区营城子镇",
+      "desc": "新石器时代；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "岗上楼上墓地",
+      "level": "全国重点文物保护单位",
+      "where": "大连市甘井子区",
+      "desc": "西周至春秋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "营城子汉墓群",
+      "level": "全国重点文物保护单位",
+      "where": "大连市甘井子区营城子街道",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "旅顺沙俄陆防副司令官邸建筑",
+      "level": "全国重点文物保护单位",
+      "where": "大连市旅顺口区",
+      "desc": "1900年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大黑山山城",
+      "level": "全国重点文物保护单位",
+      "where": "大连市金州区",
+      "desc": "魏晋至唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "巍霸山城（含清泉寺）",
+      "level": "全国重点文物保护单位",
+      "where": "普兰店市",
+      "desc": "汉至唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石棚沟石棚",
+      "level": "全国重点文物保护单位",
+      "where": "普兰店市",
+      "desc": "夏、商；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张店古城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "大连市普兰店区",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小珠山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "长海县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "得利寺山城",
+      "level": "全国重点文物保护单位",
+      "where": "瓦房店市",
+      "desc": "魏晋至唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "210202",
+      "name": "中山区"
+    },
+    {
+      "adcode": "210203",
+      "name": "西岗区"
+    },
+    {
+      "adcode": "210204",
+      "name": "沙河口区"
+    },
+    {
+      "adcode": "210211",
+      "name": "甘井子区"
+    },
+    {
+      "adcode": "210212",
+      "name": "旅顺口区"
+    },
+    {
+      "adcode": "210213",
+      "name": "金州区"
+    },
+    {
+      "adcode": "210214",
+      "name": "普兰店区"
+    },
+    {
+      "adcode": "210224",
+      "name": "长海县"
+    },
+    {
+      "adcode": "210281",
+      "name": "瓦房店市"
+    },
+    {
+      "adcode": "210283",
+      "name": "庄河市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/210200-1.jpg",
+      "caption": "大连中苏友谊纪念塔 03.jpg",
+      "credit": "DragonSamYU",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E4%B8%AD%E8%8B%8F%E5%8F%8B%E8%B0%8A%E7%BA%AA%E5%BF%B5%E5%A1%94_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/%E5%A4%A7%E8%BF%9E%E4%B8%AD%E8%8B%8F%E5%8F%8B%E8%B0%8A%E7%BA%AA%E5%BF%B5%E5%A1%94_03.jpg/1280px-%E5%A4%A7%E8%BF%9E%E4%B8%AD%E8%8B%8F%E5%8F%8B%E8%B0%8A%E7%BA%AA%E5%BF%B5%E5%A1%94_03.jpg"
+    },
+    {
+      "src": "assets/img/210200-2.jpg",
+      "caption": "大连中苏友谊纪念塔 02.jpg",
+      "credit": "DragonSamYU",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E4%B8%AD%E8%8B%8F%E5%8F%8B%E8%B0%8A%E7%BA%AA%E5%BF%B5%E5%A1%94_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/%E5%A4%A7%E8%BF%9E%E4%B8%AD%E8%8B%8F%E5%8F%8B%E8%B0%8A%E7%BA%AA%E5%BF%B5%E5%A1%94_02.jpg/1280px-%E5%A4%A7%E8%BF%9E%E4%B8%AD%E8%8B%8F%E5%8F%8B%E8%B0%8A%E7%BA%AA%E5%BF%B5%E5%A1%94_02.jpg"
+    },
+    {
+      "src": "assets/img/210200-3.jpg",
+      "caption": "大连旅顺监狱旧址 02.jpg",
+      "credit": "DragonSamYU",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E6%97%85%E9%A1%BA%E7%9B%91%E7%8B%B1%E6%97%A7%E5%9D%80_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/%E5%A4%A7%E8%BF%9E%E6%97%85%E9%A1%BA%E7%9B%91%E7%8B%B1%E6%97%A7%E5%9D%80_02.jpg/1280px-%E5%A4%A7%E8%BF%9E%E6%97%85%E9%A1%BA%E7%9B%91%E7%8B%B1%E6%97%A7%E5%9D%80_02.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大连市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大连市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "大连市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/210200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "大连市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:大连市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "辽宁省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

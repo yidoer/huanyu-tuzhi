@@ -325,11 +325,12 @@
   ],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Zhangzhou_Shi_Paifang_20120225-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/350600-1.jpg",
       "caption": "漳州市",
       "credit": "Zhangzhugang",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Zhangzhou_Shi_Paifang_20120225-02.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Zhangzhou_Shi_Paifang_20120225-02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/46/Zhangzhou_Shi_Paifang_20120225-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

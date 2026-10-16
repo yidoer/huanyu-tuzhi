@@ -1,0 +1,70 @@
+{
+  "adcode": "451224",
+  "name": "东兰县",
+  "alias": "",
+  "level": "county",
+  "parent": "451200",
+  "center": [
+    107.373696,
+    24.509367
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "11℃（河池市域值；1981−2010年间河池市的平均气象数据）",
+    "七月均温": "28.3℃（河池市域值；1981−2010年间河池市的平均气象数据）",
+    "年平均气温": "20.8℃（河池市域值；1981−2010年间河池市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "1470.8 毫米（河池市域值；1981−2010年间河池市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "广西农民运动讲习所旧址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "东兰县",
+      "desc": "1925年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "东兰县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东兰县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "东兰县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/451200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "河池市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:河池市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

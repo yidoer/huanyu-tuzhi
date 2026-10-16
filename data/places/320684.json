@@ -86,18 +86,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Facade_of_Dasheng_Cotton_Mill_in_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320684-1.jpg",
       "caption": "大生纱厂（海门区）",
       "credit": "Unknown authorUnknown author",
       "license": "Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:Facade_of_Dasheng_Cotton_Mill_in_1915.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Facade_of_Dasheng_Cotton_Mill_in_1915.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/12/Facade_of_Dasheng_Cotton_Mill_in_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bell_Tower_of_Dasheng_Cotton_Mill_in_Haimen%2C_Nantong%2C_Jiangsu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320684-2.jpg",
       "caption": "海门区",
       "credit": "M3th04",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Bell_Tower_of_Dasheng_Cotton_Mill_in_Haimen,_Nantong,_Jiangsu.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Bell_Tower_of_Dasheng_Cotton_Mill_in_Haimen,_Nantong,_Jiangsu.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bell_Tower_of_Dasheng_Cotton_Mill_in_Haimen%2C_Nantong%2C_Jiangsu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

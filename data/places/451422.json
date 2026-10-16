@@ -1,0 +1,67 @@
+{
+  "adcode": "451422",
+  "name": "宁明县",
+  "alias": "",
+  "level": "county",
+  "parent": "451400",
+  "center": [
+    107.067616,
+    22.131353
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "年降水量": "1169.4 毫米（崇左市域值；崇左 (1981−2010)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "花山岩画",
+      "level": "全国重点文物保护单位（第三批，1988）",
+      "where": "宁明县",
+      "desc": "战国—东汉；石刻及其他。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "宁明县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宁明县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "宁明县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/451400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "崇左市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/崇左市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,233 @@
+{
+  "adcode": "430400",
+  "name": "衡阳市",
+  "alias": "",
+  "level": "city",
+  "parent": "430000",
+  "center": [
+    112.607693,
+    26.900358
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6℃（1981年至2010年）",
+    "七月均温": "29.8℃（1981年至2010年）",
+    "年平均气温": "18.3℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1353.9 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：湘剧（传统戏剧，第一批，2006，新增项目）、花鼓戏（衡州花鼓戏）（传统戏剧，第三批，2011，扩展项目）、祁剧（传统戏剧，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "南岳忠烈祠",
+      "level": "全国重点文物保护单位",
+      "where": "衡阳市",
+      "desc": "1938—1942年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南岳庙",
+      "level": "全国重点文物保护单位",
+      "where": "衡阳市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "衡州窑",
+      "level": "全国重点文物保护单位",
+      "where": "衡阳市",
+      "desc": "唐至宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南岳摩崖石刻",
+      "level": "全国重点文物保护单位",
+      "where": "衡阳市",
+      "desc": "南北朝至民自；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "湘南学联旧址",
+      "level": "全国重点文物保护单位",
+      "where": "衡阳市",
+      "desc": "1919年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蒋家山墓葬",
+      "level": "全国重点文物保护单位",
+      "where": "衡阳市珠晖区",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "王船山故居及墓",
+      "level": "全国重点文物保护单位",
+      "where": "衡阳县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "云集窑",
+      "level": "全国重点文物保护单位",
+      "where": "衡南县",
+      "desc": "唐至元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大渔村王氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "衡南县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "衡山窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "衡山县、衡东县",
+      "desc": "宋元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "罗荣桓故居",
+      "level": "全国重点文物保护单位",
+      "where": "衡东县",
+      "desc": "1914年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蔡侯祠",
+      "level": "全国重点文物保护单位",
+      "where": "耒阳市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "水口山铅锌矿冶遗址",
+      "level": "全国重点文物保护单位",
+      "where": "常宁市",
+      "desc": "宋至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中田村古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "常宁市",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "湘剧",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-13，申报地区或单位：湖南省衡阳市，保护单位：衡阳湘剧艺术有限责任公司。"
+    },
+    {
+      "name": "花鼓戏（衡州花鼓戏）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统戏剧类，项目编号 Ⅳ-112，申报地区或单位：湖南省衡阳市，保护单位：衡阳衡州花鼓戏艺术有限责任公司。"
+    },
+    {
+      "name": "祁剧",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-128，申报地区或单位：湖南省衡阳市，保护单位：衡阳祁剧艺术有限责任公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "430405",
+      "name": "珠晖区"
+    },
+    {
+      "adcode": "430406",
+      "name": "雁峰区"
+    },
+    {
+      "adcode": "430407",
+      "name": "石鼓区"
+    },
+    {
+      "adcode": "430408",
+      "name": "蒸湘区"
+    },
+    {
+      "adcode": "430412",
+      "name": "南岳区"
+    },
+    {
+      "adcode": "430421",
+      "name": "衡阳县"
+    },
+    {
+      "adcode": "430422",
+      "name": "衡南县"
+    },
+    {
+      "adcode": "430423",
+      "name": "衡山县"
+    },
+    {
+      "adcode": "430424",
+      "name": "衡东县"
+    },
+    {
+      "adcode": "430426",
+      "name": "祁东县"
+    },
+    {
+      "adcode": "430481",
+      "name": "耒阳市"
+    },
+    {
+      "adcode": "430482",
+      "name": "常宁市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "衡阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/衡阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "衡阳市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/430400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "衡阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:衡阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

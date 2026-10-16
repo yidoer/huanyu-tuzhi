@@ -1,0 +1,129 @@
+{
+  "adcode": "540600",
+  "name": "那曲市",
+  "alias": "",
+  "level": "city",
+  "parent": "540000",
+  "center": [
+    92.060214,
+    31.476004
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-11.7℃（1981−2010年间那曲市色尼区的平均气象数据）",
+    "七月均温": "9.5℃（1981−2010年间那曲市色尼区的平均气象数据）",
+    "年平均气温": "-0.7℃（1981−2010年间那曲市色尼区的平均气象数据）（各月均温算术平均）",
+    "年降水量": "449.5 毫米（1981−2010年间那曲市色尼区的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "尼阿底遗址",
+      "level": "全国重点文物保护单位",
+      "where": "那曲市申扎县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "邦纳寺",
+      "level": "全国重点文物保护单位",
+      "where": "那曲市索县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "其多山洞穴岩画",
+      "level": "全国重点文物保护单位",
+      "where": "那曲市班戈县",
+      "desc": "新石器时代至唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "540602",
+      "name": "色尼区"
+    },
+    {
+      "adcode": "540621",
+      "name": "嘉黎县"
+    },
+    {
+      "adcode": "540622",
+      "name": "比如县"
+    },
+    {
+      "adcode": "540623",
+      "name": "聂荣县"
+    },
+    {
+      "adcode": "540624",
+      "name": "安多县"
+    },
+    {
+      "adcode": "540625",
+      "name": "申扎县"
+    },
+    {
+      "adcode": "540626",
+      "name": "索县"
+    },
+    {
+      "adcode": "540627",
+      "name": "班戈县"
+    },
+    {
+      "adcode": "540628",
+      "name": "巴青县"
+    },
+    {
+      "adcode": "540629",
+      "name": "尼玛县"
+    },
+    {
+      "adcode": "540630",
+      "name": "双湖县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "那曲市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/那曲市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "那曲市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/540600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "那曲县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:那曲县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "西藏自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

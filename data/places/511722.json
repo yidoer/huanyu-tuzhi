@@ -1,0 +1,83 @@
+{
+  "adcode": "511722",
+  "name": "宣汉县",
+  "alias": "",
+  "level": "county",
+  "parent": "511700",
+  "center": [
+    107.722254,
+    31.355025
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.3℃（达州市域值；1981年至2010年）",
+    "七月均温": "27.4℃（达州市域值；1981年至2010年）",
+    "年平均气温": "17.2℃（达州市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1205.1 毫米（达州市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：薅草锣鼓（川东土家族薅草锣鼓）（传统音乐，第二批，2008，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "罗家坝遗址",
+      "level": "全国重点文物保护单位",
+      "where": "宣汉县",
+      "desc": "新石器时代—东汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "薅草锣鼓（川东土家族薅草锣鼓）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-27，申报地区或单位：四川省宣汉县，保护单位：宣汉县文化馆（宣汉县美术馆）。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "宣汉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/宣汉县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "宣汉县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/511700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "达州市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:达州市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,77 @@
+{
+  "adcode": "610881",
+  "name": "神木市",
+  "alias": "",
+  "level": "county",
+  "parent": "610800",
+  "center": [
+    110.497005,
+    38.835641
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-8.7℃（榆林市域值；1981−2010年间榆林市的平均气象数据）",
+    "七月均温": "23.7℃（榆林市域值；1981−2010年间榆林市的平均气象数据）",
+    "年平均气温": "8.8℃（榆林市域值；1981−2010年间榆林市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "383.4 毫米（榆林市域值；1981−2010年间榆林市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "石峁遗址",
+      "level": "全国重点文物保护单位",
+      "where": "神木县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "麟州故城",
+      "level": "全国重点文物保护单位",
+      "where": "神木县",
+      "desc": "唐至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "神木市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/神木市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "神木市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "榆林市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:榆林市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

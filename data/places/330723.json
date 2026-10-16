@@ -148,18 +148,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wuyi_Yanfu_Si_20120219-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330723-1.jpg",
       "caption": "武义县",
       "credit": "Zhangzhugang",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Wuyi_Yanfu_Si_20120219-01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Wuyi_Yanfu_Si_20120219-01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wuyi_Yanfu_Si_20120219-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E5%BB%B6%E7%A6%8F%E5%AF%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330723-2.jpg",
       "caption": "延福寺（武义县）",
       "credit": "延福寺",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%B6%E7%A6%8F%E5%AF%BA.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%B6%E7%A6%8F%E5%AF%BA.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E5%BB%B6%E7%A6%8F%E5%AF%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

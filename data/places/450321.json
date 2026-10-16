@@ -1,0 +1,50 @@
+{
+  "adcode": "450321",
+  "name": "阳朔县",
+  "alias": "",
+  "level": "county",
+  "parent": "450300",
+  "center": [
+    110.494699,
+    24.77534
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "9.1℃（1991年至2020年）",
+    "七月均温": "28.2℃（1991年至2020年）",
+    "年平均气温": "19.8℃（1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1612.2 毫米（1991年至2020年）（各月合计）",
+    "极端最高气温": "39.9℃（1991年至2020年）",
+    "极端最低气温": "-2.1℃（1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "阳朔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阳朔县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "阳朔县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

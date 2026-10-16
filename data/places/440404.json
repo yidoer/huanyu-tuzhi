@@ -17,7 +17,9 @@
     "邮编": "519090",
     "工业": "截至2024年底高新技术企业599家、科技型中小企业373家、国家专精特新“小巨人”企业20家；规上工业企业747家，数量位列全市第一"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "南亚热带季风气候，只分夏季和冬季两季：每年11月至次年3月为冬季，多西北风；4月至10月为夏季，多东南风。4-9月降水最集中，4-6月雨水来自西南季风、多暴雨，7-9月多来自台风。年均气温22.4摄氏度，年均降水量2,090毫米。（珠海市市域值）"
+  },
   "admin": "",
   "history": "金湾区成立于2001年4月4日，由原属香洲区的三灶镇、南水镇、小林镇和原斗门县的红旗镇、平沙镇组成。红旗、平沙两地前身均为华侨农场，由解放军、归国难侨、知青等人在汪洋大海中开垦而成，直到1988年珠海市才获得行政上管理两地的权力。",
   "timeline": [
@@ -86,18 +88,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E7%8F%A0%E6%B5%B7%E9%87%91%E6%B9%BE%E6%9C%BA%E5%9C%BA_-_2026-05-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440404-1.jpg",
       "caption": "珠海金湾机场（金湾区）",
       "credit": "瑞丽江的河水",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B5%B7%E9%87%91%E6%B9%BE%E6%9C%BA%E5%9C%BA_-_2026-05-10.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B5%B7%E9%87%91%E6%B9%BE%E6%9C%BA%E5%9C%BA_-_2026-05-10.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E7%8F%A0%E6%B5%B7%E9%87%91%E6%B9%BE%E6%9C%BA%E5%9C%BA_-_2026-05-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Zhuhai-hebao_dao_dujia_cun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440404-2.jpg",
       "caption": "荷包岛（金湾区）",
       "credit": "Popolon",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Zhuhai-hebao_dao_dujia_cun.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Zhuhai-hebao_dao_dujia_cun.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Zhuhai-hebao_dao_dujia_cun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -114,6 +118,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "珠海市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/珠海市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

@@ -93,56 +93,56 @@
       "level": "世界文化遗产",
       "where": "崇左市",
       "desc": "2016 年列入《世界遗产名录》，为战国至东汉时期壮族先民骆越人的岩画。",
-      "source": "https://zh.wikipedia.org/wiki/中国世界遗产"
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区"
     },
     {
       "name": "中国南方喀斯特（桂林、环江等）",
       "level": "世界自然遗产",
       "where": "桂林市、河池市环江县等",
       "desc": "2007 年列入，2014 年扩展。",
-      "source": "https://zh.wikipedia.org/wiki/中国世界遗产"
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区"
     },
     {
       "name": "漓江景区",
       "level": "国家5A级旅游景区",
       "where": "桂林市",
       "desc": "桂林山水核心景观，以喀斯特峰林与漓江著称。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区"
     },
     {
       "name": "德天跨国瀑布景区",
       "level": "国家5A级旅游景区",
       "where": "崇左市大新县",
       "desc": "中越边境跨国瀑布。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区"
     },
     {
       "name": "花山岩画景区",
       "level": "国家5A级旅游景区",
       "where": "崇左市宁明县",
       "desc": "左江花山岩画核心景区。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区"
     },
     {
       "name": "两江四湖·象山景区",
       "level": "国家5A级旅游景区",
       "where": "桂林市",
       "desc": "含象鼻山与环城水系。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区"
     },
     {
       "name": "百色起义纪念园景区",
       "level": "国家5A级旅游景区",
       "where": "百色市",
       "desc": "纪念百色起义的红色旅游景区。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区"
     },
     {
       "name": "程阳八寨景区",
       "level": "国家5A级旅游景区",
       "where": "柳州市三江侗族自治县",
       "desc": "侗族村寨，以程阳风雨桥著名。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区"
     }
   ],
   "people": [
@@ -191,24 +191,19 @@
   ],
   "heritage": [
     {
-      "name": "壮族三月三歌节",
-      "level": "",
-      "note": "壮族传统歌圩节庆。"
+      "name": "桂剧",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-37，申报地区或单位：广西壮族自治区，保护单位：广西壮族自治区戏剧院。"
+    },
+    {
+      "name": "彩调",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-76，申报地区或单位：广西壮族自治区，保护单位：广西壮族自治区戏剧院。"
     },
     {
       "name": "壮剧",
-      "level": "",
-      "note": "壮族地方戏曲剧种。"
-    },
-    {
-      "name": "桂剧",
-      "level": "",
-      "note": "广西地方戏曲剧种。"
-    },
-    {
-      "name": "铜鼓舞",
-      "level": "",
-      "note": "壮族传统舞蹈。"
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-82，申报地区或单位：广西壮族自治区，保护单位：广西壮族自治区戏剧院。"
     }
   ],
   "foods": [
@@ -314,30 +309,30 @@
       "title": "广西壮族自治区 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/广西壮族自治区",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "中国世界遗产 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/中国世界遗产",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "国家5A级旅游景区 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/国家5A级旅游景区",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
+      "accessed": "2026-10-14",
       "tier": "S2"
     },
     {
       "title": "广西壮族自治区行政区划边界（DataV.GeoAtlas）",
       "url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
       "publisher": "阿里云 DataV",
-      "accessed": "2026-10-11",
+      "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
     }
   ],
-  "updated": "2026-10-11"
+  "updated": "2026-10-14"
 }

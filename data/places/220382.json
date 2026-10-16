@@ -1,0 +1,70 @@
+{
+  "adcode": "220382",
+  "name": "双辽市",
+  "alias": "",
+  "level": "county",
+  "parent": "220300",
+  "center": [
+    123.505283,
+    43.518275
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-13.2℃（四平市域值；1981−2010年间四平市的平均气象数据）",
+    "七月均温": "23.7℃（四平市域值；1981−2010年间四平市的平均气象数据）",
+    "年平均气温": "7.1℃（四平市域值；1981−2010年间四平市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "604.2 毫米（四平市域值；1981−2010年间四平市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "后太平遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "双辽市",
+      "desc": "新石器时代、商至战国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "双辽市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/双辽市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "双辽市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/220300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "四平市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:四平市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吉林省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,72 @@
+{
+  "adcode": "621227",
+  "name": "徽县",
+  "alias": "",
+  "level": "county",
+  "parent": "621200",
+  "center": [
+    106.085632,
+    33.767785
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.1℃（徽县(1981−2010)）",
+    "七月均温": "23.3℃（徽县(1981−2010)）",
+    "年平均气温": "12.1℃（徽县(1981−2010)）（各月均温算术平均）",
+    "年降水量": "697.9 毫米（徽县(1981−2010)）（各月合计）",
+    "极端最高气温": "37.8℃（徽县(1981−2010)）",
+    "极端最低气温": "-16.4℃（徽县(1981−2010)）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "《新修白水路记》摩崖",
+      "level": "全国重点文物保护单位",
+      "where": "徽县",
+      "desc": "；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "栗川砖塔",
+      "level": "全国重点文物保护单位",
+      "where": "徽县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "徽县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/徽县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "徽县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/621200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "甘肃省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -17,7 +17,16 @@
     "居民收入": "居民人均可支配收入 72,184.2 元，人均消费水平居长三角城市前列",
     "政府驻地": "青龙街道"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候",
+    "特征": "季风影响显著，四季分明：冬季湿冷，夏季闷热；年降水量主要在春夏两季，通常 6 月前后梅雨带来的降雨量最多",
+    "年均温": "16.6°C",
+    "1月均温": "3.6°C",
+    "7月均温": "28.7°C",
+    "年降水量": "1,219 毫米",
+    "日照": "全年 1,967.4 小时",
+    "说明": "以上为常州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "天宁区历史上经四次区划调整：1987年1月原广化区古村、清凉、兰陵三街道划入；2002年4月撤销常州郊区，雕庄、茶山、青龙、红梅4乡划归；2003年11月撤乡建街并合并部分街道；2015年原武进区郑陆镇成建制划归天宁区。",
   "timeline": [],
@@ -73,25 +82,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E5%AF%BA%E5%A2%A9%E9%81%97%E5%9D%80_%E5%8F%8C%E5%AD%94%E7%8E%89%E5%88%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320402-1.jpg",
       "caption": "寺墩遗址（天宁区）",
       "credit": "Isakomirro",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%AF%BA%E5%A2%A9%E9%81%97%E5%9D%80_%E5%8F%8C%E5%AD%94%E7%8E%89%E5%88%80.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AF%BA%E5%A2%A9%E9%81%97%E5%9D%80_%E5%8F%8C%E5%AD%94%E7%8E%89%E5%88%80.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E5%AF%BA%E5%A2%A9%E9%81%97%E5%9D%80_%E5%8F%8C%E5%AD%94%E7%8E%89%E5%88%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Tang%27s_Residences%2C_Changzhou_%28Zhenhetang%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320402-2.jpg",
       "caption": "常州唐氏民宅（天宁区）",
       "credit": "Vesekskiy",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Tang%27s_Residences,_Changzhou_(Zhenhetang).jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Tang%27s_Residences,_Changzhou_(Zhenhetang).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/be/Tang%27s_Residences%2C_Changzhou_%28Zhenhetang%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Tianning_Temple_in_Haiyan_11_2015-03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320402-3.jpg",
       "caption": "天宁寺（天宁区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Tianning_Temple_in_Haiyan_11_2015-03.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Tianning_Temple_in_Haiyan_11_2015-03.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/01/Tianning_Temple_in_Haiyan_11_2015-03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

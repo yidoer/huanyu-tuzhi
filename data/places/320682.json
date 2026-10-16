@@ -23,7 +23,9 @@
     "邮政编码": "226500",
     "电话区号": "0513"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带季风气候"
+  },
   "admin": "",
   "history": "如皋夏时隶扬州之域，春秋时为吴国郧地，战国属楚称九夷海阳；汉代曾为吴王刘濞封地，名海陵。东晋义熙七年（411年）正式置县，宋元明之际隶属泰州，清雍正二年如皋划归通州管辖。1940年新四军东进，将县境沿通扬运河一分为二，以东为如东县，以西为如西县；1945年9月新四军收复如皋县城，复名如皋县。1991年6月1日经民政部批准撤县设市；2013年3月行政区划调整，20个镇调整为11个镇和3个街道。乾隆年间如皋曾是江苏江北最富的县，享有「金如皋」之美誉。",
   "timeline": [
@@ -90,7 +92,32 @@
       "source": "https://zh.wikipedia.org/wiki/如皋市"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "沙元炳",
+      "era": "清",
+      "note": "字健菴，号为髯，晚号石为翁，江苏如皋县人。光緒二十年中二甲進士，清末民初政治人物、诗人",
+      "source": "https://zh.wikipedia.org/wiki/沙元炳"
+    },
+    {
+      "name": "顾駉",
+      "era": "清",
+      "note": "顾駉（?—?），字牧园，号木原，又号沙苑，江苏如皋县人。清朝官员、诗人",
+      "source": "https://zh.wikipedia.org/wiki/顧駉"
+    },
+    {
+      "name": "许直",
+      "era": "明",
+      "note": "许直（1578年—1644年），字若鲁，南直隶揚州府如皋县人。明朝官员",
+      "source": "https://zh.wikipedia.org/wiki/許直"
+    },
+    {
+      "name": "戴联奎",
+      "era": "清",
+      "note": "字紫垣，江苏如皋县城人。中國清朝官員。少从邵晋涵受经学，乾隆三十九年（1774年）順天鄉試第一名舉人（解元），乾隆四十年（1775年）聯捷进士，选庶吉士，授编修，在翰林久不迁。",
+      "source": "https://zh.wikipedia.org/wiki/戴聯奎"
+    }
+  ],
   "heritage": [
     {
       "name": "盆景技艺（如皋盆景）",
@@ -112,25 +139,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/%E6%B0%B4%E7%BB%98%E5%9B%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320682-1.jpg",
       "caption": "水绘园（如皋市）",
       "credit": "Howhowforever",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E7%BB%98%E5%9B%AD.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E7%BB%98%E5%9B%AD.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/33/%E6%B0%B4%E7%BB%98%E5%9B%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/%E5%AE%9A%E6%85%A7%E5%AF%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320682-2.jpg",
       "caption": "定慧寺（如皋市）",
       "credit": "haier7917",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9A%E6%85%A7%E5%AF%BA.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9A%E6%85%A7%E5%AF%BA.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/73/%E5%AE%9A%E6%85%A7%E5%AF%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/2005-05-09_%E5%BD%B0%E5%8C%96%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320682-3.jpg",
       "caption": "大成殿（如皋市）",
       "credit": "蔡滄龍",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:2005-05-09_%E5%BD%B0%E5%8C%96%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:2005-05-09_%E5%BD%B0%E5%8C%96%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/14/2005-05-09_%E5%BD%B0%E5%8C%96%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

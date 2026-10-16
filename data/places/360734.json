@@ -1,0 +1,97 @@
+{
+  "adcode": "360734",
+  "name": "寻乌县",
+  "alias": "",
+  "level": "county",
+  "parent": "360700",
+  "center": [
+    115.651399,
+    24.954136
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "9.1℃（寻乌县气象数据（平均数据自1971年统计至2000年，极端数据自1956年统计至2000年））",
+    "七月均温": "27.2℃（寻乌县气象数据（平均数据自1971年统计至2000年，极端数据自1956年统计至2000年））",
+    "年平均气温": "19.0℃（寻乌县气象数据（平均数据自1971年统计至2000年，极端数据自1956年统计至2000年））（各月均温算术平均）",
+    "年降水量": "1642.1 毫米（寻乌县气象数据（平均数据自1971年统计至2000年，极端数据自1956年统计至2000年））（各月合计）",
+    "极端最高气温": "38.2℃（寻乌县气象数据（平均数据自1971年统计至2000年，极端数据自1956年统计至2000年））",
+    "极端最低气温": "-5.5℃（寻乌县气象数据（平均数据自1971年统计至2000年，极端数据自1956年统计至2000年））"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "寻乌调查旧址",
+      "level": "全国重点文物保护单位",
+      "where": "寻乌县",
+      "desc": "1930年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/360734-1.jpg",
+      "caption": "Xunwu Diaocha Jiuzhi 2018.10.07 07-45-04.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xunwu_Diaocha_Jiuzhi_2018.10.07_07-45-04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Xunwu_Diaocha_Jiuzhi_2018.10.07_07-45-04.jpg/1280px-Xunwu_Diaocha_Jiuzhi_2018.10.07_07-45-04.jpg"
+    },
+    {
+      "src": "assets/img/360734-2.jpg",
+      "caption": "Xunwu Diaocha Jiuzhi 2018.10.07 07-45-31.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xunwu_Diaocha_Jiuzhi_2018.10.07_07-45-31.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Xunwu_Diaocha_Jiuzhi_2018.10.07_07-45-31.jpg/1280px-Xunwu_Diaocha_Jiuzhi_2018.10.07_07-45-31.jpg"
+    },
+    {
+      "src": "assets/img/360734-3.jpg",
+      "caption": "Xunwu Diaocha Jiuzhi 2018.10.07 07-46-15.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xunwu_Diaocha_Jiuzhi_2018.10.07_07-46-15.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Xunwu_Diaocha_Jiuzhi_2018.10.07_07-46-15.jpg/1280px-Xunwu_Diaocha_Jiuzhi_2018.10.07_07-46-15.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "寻乌县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/寻乌县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "寻乌县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/360700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "寻乌县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:寻乌县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

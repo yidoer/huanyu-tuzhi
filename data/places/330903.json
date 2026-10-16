@@ -28,22 +28,22 @@
     {
       "period": "1953年",
       "event": "3月舟山专区成立，从定海县析出普陀县。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     },
     {
       "period": "1958年",
       "event": "11月舟山专区降为舟山县，普陀县撤销。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     },
     {
       "period": "1962年",
       "event": "4月舟山专区恢复，普陀县同步恢复。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     },
     {
       "period": "1987年",
       "event": "3月撤县设区，普陀县改为舟山市普陀区。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     }
   ],
   "layout": "普陀区地处舟山群岛东南部、长江三角洲经济区与舟山渔场中心，全区共有大小岛屿455个，有人居住的32个，海岸线总长831.43千米；主要岛屿有普陀山、桃花岛等，市域最高点对峙山安期峰（544.4米）在桃花岛上。区人民政府驻沈家门街道，沈家门渔港为著名渔港；329国道过境。",
@@ -54,49 +54,49 @@
       "level": "",
       "where": "普陀区",
       "desc": "佛教名山，区名由此而来。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     },
     {
       "name": "法雨寺",
       "level": "",
       "where": "普陀山",
       "desc": "普陀山名寺。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     },
     {
       "name": "普济寺",
       "level": "",
       "where": "普陀山",
       "desc": "普陀山名寺。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     },
     {
       "name": "桃花岛",
       "level": "",
       "where": "普陀区",
       "desc": "区内海岛景区。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     },
     {
       "name": "情人岛景区",
       "level": "",
       "where": "普陀区",
       "desc": "区内滨海景区。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     },
     {
       "name": "樟州湾景区",
       "level": "",
       "where": "普陀区",
       "desc": "区内滨海景区。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     },
     {
       "name": "白沙景区",
       "level": "",
       "where": "普陀区",
       "desc": "区内滨海景区。",
-      "source": "https://zh.wikipedia.org/wiki/普陀区"
+      "source": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)"
     }
   ],
   "people": [],
@@ -111,31 +111,34 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E6%B3%95%E9%9B%A8%E5%AF%BA1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330903-1.jpg",
       "caption": "法雨寺（普陀区）",
       "credit": "低碳一粒米",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E9%9B%A8%E5%AF%BA1.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E9%9B%A8%E5%AF%BA1.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E6%B3%95%E9%9B%A8%E5%AF%BA1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Fayu_Temple%2C_2019-05-11_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330903-2.jpg",
       "caption": "普陀山（普陀区）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Fayu_Temple,_2019-05-11_02.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Fayu_Temple,_2019-05-11_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Fayu_Temple%2C_2019-05-11_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E5%8D%AB%E6%98%9F%E6%B9%96%E6%A1%83%E8%8A%B1%E5%B2%9BS45%C2%B0E_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330903-3.jpg",
       "caption": "桃花岛（普陀区）",
       "credit": "JtWang",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%AB%E6%98%9F%E6%B9%96%E6%A1%83%E8%8A%B1%E5%B2%9BS45%C2%B0E_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%AB%E6%98%9F%E6%B9%96%E6%A1%83%E8%8A%B1%E5%B2%9BS45%C2%B0E_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E5%8D%AB%E6%98%9F%E6%B9%96%E6%A1%83%E8%8A%B1%E5%B2%9BS45%C2%B0E_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
     {
       "title": "普陀区 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/普陀区",
+      "url": "https://zh.wikipedia.org/wiki/普陀区 (舟山市)",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

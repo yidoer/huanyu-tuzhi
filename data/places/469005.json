@@ -1,0 +1,136 @@
+{
+  "adcode": "469005",
+  "name": "文昌市",
+  "alias": "",
+  "level": "city",
+  "parent": "460000",
+  "center": [
+    110.753975,
+    19.612986
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "18.7℃（文昌(平均數據1991–2020 極端數據1981至今)）",
+    "七月均温": "28.6℃（文昌(平均數據1991–2020 極端數據1981至今)）",
+    "年平均气温": "24.6℃（文昌(平均數據1991–2020 極端數據1981至今)）（各月均温算术平均）",
+    "年降水量": "1975.2 毫米（文昌(平均數據1991–2020 極端數據1981至今)）（各月合计）",
+    "极端最高气温": "38.7℃（文昌(平均數據1991–2020 極端數據1981至今)）",
+    "极端最低气温": "4.2℃（文昌(平均數據1991–2020 極端數據1981至今)）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "斗柄塔",
+      "level": "全国重点文物保护单位",
+      "where": "文昌市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "文昌学宫",
+      "level": "全国重点文物保护单位",
+      "where": "文昌市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩家宅",
+      "level": "全国重点文物保护单位",
+      "where": "文昌市",
+      "desc": "1938年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "溪北书院",
+      "level": "全国重点文物保护单位",
+      "where": "文昌市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "文昌符家宅",
+      "level": "全国重点文物保护单位",
+      "where": "文昌市",
+      "desc": "1917年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "木偶戏（文昌公仔戏）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-92，申报地区或单位：海南省文昌市，保护单位：文昌市文化馆。"
+    },
+    {
+      "name": "南海航道更路经",
+      "level": "国家级（第二批，2008）",
+      "note": "民俗类，项目编号 Ⅹ-120，申报地区或单位：海南省文昌市，保护单位：文昌市文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/469005-1.jpg",
+      "caption": "WenchangConfuciusTemple 02.jpg",
+      "credit": "STW932",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:WenchangConfuciusTemple_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/WenchangConfuciusTemple_02.jpg/1280px-WenchangConfuciusTemple_02.jpg"
+    },
+    {
+      "src": "assets/img/469005-2.jpg",
+      "caption": "WenchangConfuciusTemple 06.jpg",
+      "credit": "STW932",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:WenchangConfuciusTemple_06.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/WenchangConfuciusTemple_06.jpg/1280px-WenchangConfuciusTemple_06.jpg"
+    },
+    {
+      "src": "assets/img/469005-3.jpg",
+      "caption": "WenchangConfuciusTemple 07.jpg",
+      "credit": "STW932",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:WenchangConfuciusTemple_07.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/WenchangConfuciusTemple_07.jpg/1280px-WenchangConfuciusTemple_07.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "文昌市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/文昌市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "文昌市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "海南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

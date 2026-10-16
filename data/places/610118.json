@@ -1,0 +1,91 @@
+{
+  "adcode": "610118",
+  "name": "鄠邑区",
+  "alias": "",
+  "level": "county",
+  "parent": "610100",
+  "center": [
+    108.607385,
+    34.108668
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "0.4℃（鄠邑(1981−2010)）",
+    "七月均温": "26.8℃（鄠邑(1981−2010)）",
+    "年平均气温": "14.2℃（鄠邑(1981−2010)）（各月均温算术平均）",
+    "年降水量": "641.5 毫米（鄠邑(1981−2010)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "鸠摩罗什舍利塔",
+      "level": "全国重点文物保护单位",
+      "where": "户县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "公输堂",
+      "level": "全国重点文物保护单位",
+      "where": "户县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "重阳宫祖庵碑林",
+      "level": "全国重点文物保护单位",
+      "where": "户县",
+      "desc": "元—清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "敬德塔",
+      "level": "全国重点文物保护单位",
+      "where": "户县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "户县化羊庙东岳献殿",
+      "level": "全国重点文物保护单位",
+      "where": "西安市鄠邑区",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "鄠邑区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/鄠邑区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "鄠邑区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

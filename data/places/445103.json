@@ -19,7 +19,9 @@
     "方言": "潮州话",
     "特色产业": "有“中国食品第一镇”“中国软包装第一镇”庵埠镇、“中国不锈钢制品之乡”彩塘镇、“中国卫生陶瓷重镇”古巷镇"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带海洋性季风气候，紧靠北回归线；年平均气温21.4℃，日照1,986.1小时，雨量1,685.8毫米；冬无严寒，夏无酷暑（潮州市市域值）"
+  },
   "admin": "",
   "history": "先秦属闽越地，秦始皇三十三年（前214年）属南海郡揭阳戍。东晋咸和六年（331年）析揭阳县为海阳等四县，今境置海阳县，此为潮安置县之始。隋开皇十一年（591年）置潮州，州治海阳县，此后潮州管辖海阳县千余年。明成化十三年（1477年）析置饶平县，嘉靖四十二年（1563年）析置澄海县。1914年海阳县改称潮安县；1991年12月恢复潮安县建制，县政府驻枫溪镇后迁庵埠镇；2013年6月28日国务院批准撤县设潮安区，同年10月挂牌成立。",
   "timeline": [
@@ -122,11 +124,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E4%BB%8E%E7%86%99%E5%85%AC%E7%A5%A0.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/445103-1.jpg",
       "caption": "从熙公祠（潮安区）",
       "credit": "Haier7917",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E7%86%99%E5%85%AC%E7%A5%A0.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E7%86%99%E5%85%AC%E7%A5%A0.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E4%BB%8E%E7%86%99%E5%85%AC%E7%A5%A0.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -143,6 +146,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "潮州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/潮州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

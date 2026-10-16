@@ -18,7 +18,14 @@
     "邮政编码": "223200",
     "电话区号": "0517"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带—暖温带湿润季风气候",
+    "特征": "地处北亚热带北缘，四季分明；境内绝大部分为辽阔的江淮平原（里下河平原），地势极为平坦，仅盱眙县有丘陵地形，铁山寺森林公园海拔最高点接近200米；2008年淮安在市区北部古淮河河道上建筑「中国南北地理分界线标志物」",
+    "年均温": "15.1°C（14.1—14.8°C，最冷月均温 1.6°C）",
+    "年降水量": "993 毫米",
+    "年日照": "2,136—2,411 小时",
+    "说明": "以上为淮安市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "春秋战国时期先后归属吴、越、楚国；秦代属淮阴县地，汉武帝时析置射阳县。晋代祖逖在此筑城并设山阳县。隋炀帝开凿隋唐大运河后此地逐渐兴盛，隋唐、五代、北宋均置楚州治山阳县；靖康之变后改楚州为淮安州，元代改为淮安路。明清时漕运复兴，设淮安府，府治在山阳县，城内外人烟鼎沸、商贸繁荣，与扬州、苏州、杭州并称运河沿岸「四大都市」；新城西门外河下为纲盐屯积之所，淮北所产之盐经此运销六省，统称「淮盐」。1913年裁撤淮安府，1914年山阳县因与陕西山阳县重名改名淮安县；1987年撤县设市；2001年县级淮安市改设楚州区，2012年2月再次更名淮安区。",
   "timeline": [
@@ -163,18 +170,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E6%B7%AE%E5%AE%89%E5%BA%9C%E8%A1%99%E7%A4%BC%E7%A7%91%E7%A7%91%E6%88%BF2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320803-1.jpg",
       "caption": "淮安区",
       "credit": "ScareCriterion12",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B7%AE%E5%AE%89%E5%BA%9C%E8%A1%99%E7%A4%BC%E7%A7%91%E7%A7%91%E6%88%BF2019.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B7%AE%E5%AE%89%E5%BA%9C%E8%A1%99%E7%A4%BC%E7%A7%91%E7%A7%91%E6%88%BF2019.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E6%B7%AE%E5%AE%89%E5%BA%9C%E8%A1%99%E7%A4%BC%E7%A7%91%E7%A7%91%E6%88%BF2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%E9%95%87%E6%B7%AE%E6%A5%BC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320803-2.jpg",
       "caption": "镇淮楼（淮安区）",
       "credit": "No machine-readable author provided. TIY assumed (based on copyright claims).",
       "license": "Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:%E9%95%87%E6%B7%AE%E6%A5%BC.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%95%87%E6%B7%AE%E6%A5%BC.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%E9%95%87%E6%B7%AE%E6%A5%BC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

@@ -1,0 +1,129 @@
+{
+  "adcode": "512021",
+  "name": "安岳县",
+  "alias": "",
+  "level": "county",
+  "parent": "512000",
+  "center": [
+    105.336764,
+    30.099206
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.7℃（资阳市域值；1981年至2010年）",
+    "七月均温": "26.6℃（资阳市域值；1981年至2010年）",
+    "年平均气温": "17.3℃（资阳市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "859.8 毫米（资阳市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：石雕（安岳石刻）（传统美术，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "安岳石窟",
+      "level": "全国重点文物保护单位",
+      "where": "安岳县",
+      "desc": "唐；石窟寺。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "毗卢洞石刻造像",
+      "level": "全国重点文物保护单位",
+      "where": "安岳县",
+      "desc": "宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "木门寺",
+      "level": "全国重点文物保护单位",
+      "where": "安岳县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "铁佛寺崖墓群",
+      "level": "全国重点文物保护单位",
+      "where": "安岳县",
+      "desc": "东汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "石雕（安岳石刻）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-56，申报地区或单位：四川省安岳县，保护单位：安岳县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/512021-1.jpg",
+      "caption": "安岳石窟千佛寨.jpg",
+      "credit": "Nekitarc",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%B2%B3%E7%9F%B3%E7%AA%9F%E5%8D%83%E4%BD%9B%E5%AF%A8.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%E5%AE%89%E5%B2%B3%E7%9F%B3%E7%AA%9F%E5%8D%83%E4%BD%9B%E5%AF%A8.jpg"
+    },
+    {
+      "src": "assets/img/512021-2.jpg",
+      "caption": "安岳石窟华严洞.jpg",
+      "credit": "Nekitarc",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%B2%B3%E7%9F%B3%E7%AA%9F%E5%8D%8E%E4%B8%A5%E6%B4%9E.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E5%AE%89%E5%B2%B3%E7%9F%B3%E7%AA%9F%E5%8D%8E%E4%B8%A5%E6%B4%9E.jpg"
+    },
+    {
+      "src": "assets/img/512021-3.jpg",
+      "caption": "安岳石窟茗山寺.jpg",
+      "credit": "Nekitarc",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%B2%B3%E7%9F%B3%E7%AA%9F%E8%8C%97%E5%B1%B1%E5%AF%BA.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/90/%E5%AE%89%E5%B2%B3%E7%9F%B3%E7%AA%9F%E8%8C%97%E5%B1%B1%E5%AF%BA.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "安岳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安岳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "安岳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/512000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "资阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:资阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

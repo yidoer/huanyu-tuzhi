@@ -1,0 +1,72 @@
+{
+  "adcode": "430725",
+  "name": "桃源县",
+  "alias": "",
+  "level": "county",
+  "parent": "430700",
+  "center": [
+    111.484503,
+    28.902734
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "桃花源古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "桃源县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "采菱城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "桃源县",
+      "desc": "战国至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "星子宫古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "桃源县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "桃源县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/桃源县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "桃源县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/430700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

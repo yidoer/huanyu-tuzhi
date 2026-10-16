@@ -104,42 +104,42 @@
       "level": "国家5A级旅游景区",
       "where": "三亚市",
       "desc": "以南山寺与南山海上观音圣像著称，观音像 2005 年 4 月 24 日开光。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/海南省"
     },
     {
       "name": "南山大小洞天旅游区",
       "level": "国家5A级旅游景区",
       "where": "三亚市",
       "desc": "滨海山海奇观景区。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/海南省"
     },
     {
       "name": "蜈支洲岛旅游区",
       "level": "国家5A级旅游景区",
       "where": "三亚市",
       "desc": "热带海岛度假景区。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/海南省"
     },
     {
       "name": "天涯海角游览区",
       "level": "国家5A级旅游景区",
       "where": "三亚市",
       "desc": "以海滨巨石题刻著称。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/海南省"
     },
     {
       "name": "分界洲岛旅游区",
       "level": "国家5A级旅游景区",
       "where": "陵水黎族自治县",
       "desc": "热带海岛旅游景区。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/海南省"
     },
     {
       "name": "槟榔谷黎苗文化旅游区",
       "level": "国家5A级旅游景区",
       "where": "保亭黎族苗族自治县",
       "desc": "展示黎族、苗族传统文化的景区。",
-      "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+      "source": "https://zh.wikipedia.org/wiki/海南省"
     },
     {
       "name": "五公祠",
@@ -173,13 +173,13 @@
       "name": "海瑞",
       "era": "明（1514—1587）",
       "note": "明朝政治家，广东琼州琼山县（今海南省海口）人，曾任教谕、知县、应天巡抚、南京都察院右都御史等。",
-      "source": "https://zh.wikipedia.org/wiki/海瑞"
+      "source": "https://zh.wikipedia.org/wiki/海南省"
     },
     {
       "name": "丘濬",
       "era": "明（1421—1495）",
       "note": "明代政界人物、学者，官至户部尚书、武英殿大学士，著《大学衍义补》；广东琼州琼山下田村（今海口琼山区）人。",
-      "source": "https://zh.wikipedia.org/wiki/丘濬"
+      "source": "https://zh.wikipedia.org/wiki/海南省"
     },
     {
       "name": "陈济棠",
@@ -188,33 +188,7 @@
       "source": "https://zh.wikipedia.org/wiki/海南省"
     }
   ],
-  "heritage": [
-    {
-      "name": "黎族传统纺染织绣技艺",
-      "level": "省级",
-      "note": "分布于琼中、昌江、陵水、三亚等地，为省级非遗扩展名录项目。"
-    },
-    {
-      "name": "琼剧",
-      "level": "",
-      "note": "海南主要地方戏曲剧种。"
-    },
-    {
-      "name": "儋州调声",
-      "level": "",
-      "note": "儋州传统民间歌谣演唱形式。"
-    },
-    {
-      "name": "海南公仔戏",
-      "level": "",
-      "note": "海南传统木偶戏。"
-    },
-    {
-      "name": "黎族民歌",
-      "level": "",
-      "note": "黎族传统民歌。"
-    }
-  ],
+  "heritage": [],
   "foods": [
     {
       "name": "文昌鸡",
@@ -342,37 +316,23 @@
       "title": "海南省 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/海南省",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "海瑞 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/海瑞",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "丘濬 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/丘濬",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
-      "tier": "S2"
-    },
-    {
-      "title": "国家5A级旅游景区 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/国家5A级旅游景区",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
+      "accessed": "2026-10-14",
       "tier": "S2"
     },
     {
       "title": "海南省行政区划边界（DataV.GeoAtlas）",
       "url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
       "publisher": "阿里云 DataV",
-      "accessed": "2026-10-11",
+      "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "海南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     }
   ],
-  "updated": "2026-10-11"
+  "updated": "2026-10-14"
 }

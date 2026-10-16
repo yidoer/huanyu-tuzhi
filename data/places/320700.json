@@ -128,7 +128,26 @@
       "source": "https://zh.wikipedia.org/wiki/连云港市"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "麋竺",
+      "era": "汉",
+      "note": "字子仲，徐州東海朐（今江苏省连云港市）人，三國時期蜀漢官吏，官至安漢將軍，在世時是蜀漢地位及待遇最高的官員",
+      "source": "https://zh.wikipedia.org/wiki/麋竺"
+    },
+    {
+      "name": "吴通玄",
+      "era": "唐",
+      "note": "吴通玄（8世纪？—791年），唐朝海州（今江苏省连云港市西南）人。父亲吴道瓘为道士，善于教育诱导儿童。大历年间，唐代宗召他入宫，为太子诸王讲经。唐德宗在东宫为太子，以吴道瓘为师，而吴通玄兄弟，也出入宫庭，他们经常陪侍太子，待遇深厚。吴通玄与兄长吳通微，都博学善写文章，文彩绮丽。",
+      "source": "https://zh.wikipedia.org/wiki/吳通玄"
+    },
+    {
+      "name": "吴通微",
+      "era": "唐",
+      "note": "吴通微（?—?），唐朝海州（今江苏省连云港市西南）人。父亲吴道瓘为道士，善于教育诱导儿童。唐德宗在东宫为太子，以吴道瓘为师，而吴通微兄弟，也出入宫庭，他们经常陪侍太子，待遇深厚。建中四年（783年），吴通微自寿安县令入朝为金部员外郎，召任充当翰林学士。改任职方郎中，知制诰。",
+      "source": "https://zh.wikipedia.org/wiki/吳通微"
+    }
+  ],
   "heritage": [
     {
       "name": "徐福传说",
@@ -202,11 +221,12 @@
   ],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E5%B0%86%E5%86%9B%E5%B4%96%E5%B2%A9%E7%94%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320700-1.jpg",
       "caption": "将军崖岩画（连云港市）",
       "credit": "Maalikwong",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%B0%86%E5%86%9B%E5%B4%96%E5%B2%A9%E7%94%BB.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B0%86%E5%86%9B%E5%B4%96%E5%B2%A9%E7%94%BB.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E5%B0%86%E5%86%9B%E5%B4%96%E5%B2%A9%E7%94%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

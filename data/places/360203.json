@@ -1,0 +1,57 @@
+{
+  "adcode": "360203",
+  "name": "珠山区",
+  "alias": "",
+  "level": "county",
+  "parent": "360200",
+  "center": [
+    117.214814,
+    29.292812
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.6℃（景德镇市域值；1981年至2010年）",
+    "七月均温": "29.1℃（景德镇市域值；1981年至2010年）",
+    "年平均气温": "17.8℃（景德镇市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1805 毫米（景德镇市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "41.8℃（景德镇市域值；1981年至2010年）",
+    "极端最低气温": "-10.9℃（景德镇市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "珠山区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/珠山区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "珠山区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/360200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "景德镇市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:景德镇市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -19,7 +19,15 @@
     "车牌": "苏A",
     "政府驻地": "区人民政府驻太平南路69号"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "较典型的北亚热带季风气候",
+    "特征": "四季变化分明，冬夏温差较大，冬夏长而春秋短；离东海仅 300 公里但海洋性特征不明显；夏季分为初夏多雨的梅雨天和盛夏的伏旱天两段，梅雨期约 21 天（6 月 23 日入梅、7 月 14 日出梅）；曾与重庆、武汉并称「三大火炉」，近年高温程度和天数均少于重庆、武汉、九江，「火炉」已成历史",
+    "年均温": "16.4°C",
+    "1月均温": "3.1°C（市区极端最低 -14.0°C，1955 年 1 月 6 日；全市极端最低 -17.9°C，1955 年 1 月 11 日，高淳）",
+    "7月均温": "28.4°C（市区极端最高 40.7°C，1959 年 8 月 22 日；全市极端最高 41.6°C，2013 年 8 月 12 日，溧水）",
+    "年降水量": "1,144 毫米（年均降水 112.9 天）",
+    "说明": "以上为南京市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "伴随前472年越王勾践建越城，秦淮区人文始见史册；前210年秦始皇设秣陵县并开凿秦淮河。229年东吴定都建业后，秦淮地区逐渐发展成繁华地带，史称「六朝金粉」；589年陈被隋攻灭后一度衰落。明代定都南京后秦淮成为城市核心区域，商贾繁盛，成为中国东南各省的文化商业中心。1927年国民政府设南京特别市政府于江南贡院旧址；1933年现秦淮区大部分属第三区、第四区。1955年命名秦淮区，1966年文革中改为遵义区，1973年恢复。2013年2月国务院批复撤销原秦淮区、白下区，合并成立新的秦淮区。",
   "timeline": [
@@ -131,11 +139,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/%E5%8D%97%E4%BA%AC%E7%94%98%E7%86%99%E5%AE%85%E7%AC%AC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320104-1.jpg",
       "caption": "甘熙宅第（秦淮区）",
       "credit": "helkonig",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E7%94%98%E7%86%99%E5%AE%85%E7%AC%AC_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E7%94%98%E7%86%99%E5%AE%85%E7%AC%AC_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/84/%E5%8D%97%E4%BA%AC%E7%94%98%E7%86%99%E5%AE%85%E7%AC%AC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
       "src": "assets/img/320104-2.jpg",

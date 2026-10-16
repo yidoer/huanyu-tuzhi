@@ -1,0 +1,97 @@
+{
+  "adcode": "231282",
+  "name": "肇东市",
+  "alias": "",
+  "level": "county",
+  "parent": "231200",
+  "center": [
+    125.991402,
+    46.069471
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-20.9℃（绥化市域值；1971年至2000年）",
+    "七月均温": "22.3℃（绥化市域值；1971年至2000年）",
+    "年平均气温": "2.8℃（绥化市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "551 毫米（绥化市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "38.3℃（绥化市域值；1971年至2000年）",
+    "极端最低气温": "-41.8℃（绥化市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "八里城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "肇东市",
+      "desc": "金；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/231282-1.jpg",
+      "caption": "铁马镫，绥化市博物馆.jpg",
+      "credit": "Amarespeco",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%93%81%E9%A9%AC%E9%95%AB%EF%BC%8C%E7%BB%A5%E5%8C%96%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/%E9%93%81%E9%A9%AC%E9%95%AB%EF%BC%8C%E7%BB%A5%E5%8C%96%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86.jpg/1280px-%E9%93%81%E9%A9%AC%E9%95%AB%EF%BC%8C%E7%BB%A5%E5%8C%96%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86.jpg"
+    },
+    {
+      "src": "assets/img/231282-2.jpg",
+      "caption": "猪首瓷埙 八里城.jpg",
+      "credit": "Huanokinhejo",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8C%AA%E9%A6%96%E7%93%B7%E5%9F%99_%E5%85%AB%E9%87%8C%E5%9F%8E.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/%E7%8C%AA%E9%A6%96%E7%93%B7%E5%9F%99_%E5%85%AB%E9%87%8C%E5%9F%8E.jpg/1280px-%E7%8C%AA%E9%A6%96%E7%93%B7%E5%9F%99_%E5%85%AB%E9%87%8C%E5%9F%8E.jpg"
+    },
+    {
+      "src": "assets/img/231282-3.jpg",
+      "caption": "铁犁镜，绥化市博物馆.jpg",
+      "credit": "Amarespeco",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%93%81%E7%8A%81%E9%95%9C%EF%BC%8C%E7%BB%A5%E5%8C%96%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/%E9%93%81%E7%8A%81%E9%95%9C%EF%BC%8C%E7%BB%A5%E5%8C%96%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86.jpg/1280px-%E9%93%81%E7%8A%81%E9%95%9C%EF%BC%8C%E7%BB%A5%E5%8C%96%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "肇东市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/肇东市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "肇东市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/231200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "绥化市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:绥化市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "黑龙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -18,7 +18,15 @@
     "电话区号": "578",
     "车牌": "浙K"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（中亚热带季风气候）",
+    "特征": "夏季高温多雨，冬季温和少雨",
+    "年均温": "18.4°C",
+    "1月均温": "6.8°C",
+    "7月均温": "29.4°C",
+    "年降水量": "1,400—1,406 毫米",
+    "说明": "以上为丽水市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "松阳县始建于东汉建安四年（199年），分章安县南乡置县，属会稽郡，是丽水地区建置最早的县份。1958年11月21日撤销松阳县，原辖境域并入遂昌县；1982年1月30日复置松阳县，属丽水地区。",
   "timeline": [
@@ -68,18 +76,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%E6%9D%BE%E9%98%B3%E5%BB%B6%E5%BA%86%E5%AF%BA%E5%A1%94_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/331124-1.jpg",
       "caption": "松阳延庆寺塔（松阳县）",
       "credit": "江上清风1961",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E9%98%B3%E5%BB%B6%E5%BA%86%E5%AF%BA%E5%A1%94_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E9%98%B3%E5%BB%B6%E5%BA%86%E5%AF%BA%E5%A1%94_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%E6%9D%BE%E9%98%B3%E5%BB%B6%E5%BA%86%E5%AF%BA%E5%A1%94_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%E8%A9%B9%E5%AE%9D%E5%85%84%E5%BC%9F%E7%89%8C%E5%9D%8A%2C_2022-09-30_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/331124-2.jpg",
       "caption": "詹宝兄弟牌坊（松阳县）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E8%A9%B9%E5%AE%9D%E5%85%84%E5%BC%9F%E7%89%8C%E5%9D%8A,_2022-09-30_03.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%A9%B9%E5%AE%9D%E5%85%84%E5%BC%9F%E7%89%8C%E5%9D%8A,_2022-09-30_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%E8%A9%B9%E5%AE%9D%E5%85%84%E5%BC%9F%E7%89%8C%E5%9D%8A%2C_2022-09-30_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

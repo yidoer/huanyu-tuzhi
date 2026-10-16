@@ -15,12 +15,14 @@
     "人口": "103.54万（2020年第七次人口普查常住）",
     "别称由来": "因位于茂名市南部而得名"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "地处热带和亚热带过渡地带，属亚热带季风气候，年平均气温22.3-23度，年降雨量1500-1800毫米，基本无霜；旱涝风寒灾害性天气较多，主要为热带气旋、暴雨、低温阴雨等（茂名市市域值）"
+  },
   "admin": "",
   "history": "今茂南区历史上属茂名县地。1958年9月3日茂名工矿区市成立，将茂名县公馆乡全部和袂花、鳌头两乡部分划归管理；1959年5月9日茂名工矿区市更名茂名市。1985年4月18日经国务院批准，将茂名市城区及郊区设置为茂南区。2017年电白区羊角镇划归茂南区管辖。",
   "timeline": [],
   "layout": "属鉴江平原的一部分，地貌以台地、平原为主，地势平缓，境内最高点为金塘镇锡塘岭海拔152米。下辖8个街道办事处、9个镇。",
-  "customs": "",
+  "customs": "茂南区是茂名市党政机关所在地及经济、政治、文化中心，1958年因油页岩开发建市，境内油母页岩可供开采量44.62亿吨，是南方炼油基地和全国规模最大的罗非鱼良种生产基地。",
   "sights": [
     {
       "name": "露天矿生态公园",
@@ -57,11 +59,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/%E8%8C%82%E5%90%8D%E5%B8%82%E9%9C%B2%E5%A4%A9%E7%9F%BF%E7%94%9F%E6%80%81%E5%85%AC%E5%9B%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440902-1.jpg",
       "caption": "露天矿生态公园（茂南区）",
       "credit": "WU Zhitong",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E8%8C%82%E5%90%8D%E5%B8%82%E9%9C%B2%E5%A4%A9%E7%9F%BF%E7%94%9F%E6%80%81%E5%85%AC%E5%9B%AD.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8C%82%E5%90%8D%E5%B8%82%E9%9C%B2%E5%A4%A9%E7%9F%BF%E7%94%9F%E6%80%81%E5%85%AC%E5%9B%AD.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/52/%E8%8C%82%E5%90%8D%E5%B8%82%E9%9C%B2%E5%A4%A9%E7%9F%BF%E7%94%9F%E6%80%81%E5%85%AC%E5%9B%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -78,6 +81,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "茂名市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/茂名市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

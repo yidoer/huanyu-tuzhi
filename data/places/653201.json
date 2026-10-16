@@ -1,0 +1,68 @@
+{
+  "adcode": "653201",
+  "name": "和田市",
+  "alias": "",
+  "level": "county",
+  "parent": "653200",
+  "center": [
+    79.927542,
+    37.108944
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-3.9℃（1981−2010年间和田市的平均气象数据）",
+    "七月均温": "25.8℃（1981−2010年间和田市的平均气象数据）",
+    "年平均气温": "13.0℃（1981−2010年间和田市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "44.1 毫米（1981−2010年间和田市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：维吾尔医药（维药传统炮制技艺）（传统医药，第三批，2011，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [],
+  "people": [],
+  "heritage": [
+    {
+      "name": "维吾尔医药（维药传统炮制技艺）",
+      "level": "国家级（第三批，2011）",
+      "note": "传统医药类，项目编号 Ⅸ-21，申报地区或单位：新疆维吾尔医学高等专科学校，保护单位：新疆维吾尔医学专科学校。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "和田市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/和田市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "和田市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/653200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "和田市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:和田市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

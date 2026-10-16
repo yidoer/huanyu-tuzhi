@@ -1,0 +1,615 @@
+{
+  "adcode": "150400",
+  "name": "赤峰市",
+  "alias": "乌兰哈达（蒙古语意为“红色的山峰”，因城区东部英金河东岸乌兰哈达得名）；旧称昭乌达盟",
+  "level": "city",
+  "parent": "150000",
+  "center": [
+    118.956806,
+    42.275317
+  ],
+  "status": "草稿",
+  "summary": "赤峰市（蒙古语称乌兰哈达）是中华人民共和国内蒙古自治区下辖的地级市，前身为昭乌达盟。位于内蒙古自治区东南部、华北地区北部，市境西北接锡林郭勒盟，东北连通辽市，东南邻辽宁省朝阳市，西南界河北省承德市；地处内蒙古高原东南缘、大兴安岭余脉南麓，西拉木伦河源于市境西部并向东横贯全市，老哈河由南部入境、于东部与西拉木伦河汇合成西辽河。全市总面积 9 万平方公里，是内蒙古自治区人口最多的地级市；2022 年末常住人口 400.10 万人，其中汉族约占 75.88%、蒙古族约占 20.18%（2020 年第七次全国人口普查）。1983 年 10 月 10 日撤销昭乌达盟，建立地级赤峰市。",
+  "stats": {
+    "面积": "90,021 平方公里（行政区划表载 86,915.58 平方公里）",
+    "人口": "400.10 万人（2022 年末常住人口）",
+    "GDP": "2,148.4 亿元（2022 年）",
+    "人均GDP": "53,577 元（2022 年）",
+    "别称": "乌兰哈达（蒙古语意为“红色的山峰”）",
+    "方言": "汉语（北京官话朝峰片）；蒙古语（巴林土语、喀喇沁土语）",
+    "邻接": "锡林郭勒盟、通辽市、朝阳市（辽）、承德市（冀）",
+    "政府驻地": "松山区玉龙大街 1 号",
+    "最高点": "大光顶子山，2,067 米",
+    "边界长度": "2,123 公里",
+    "东西宽": "375 公里（南北长 457.5 公里）",
+    "城镇化率": "54.63%（2022 年末常住人口）",
+    "电话区号": "476",
+    "车牌": "蒙D"
+  },
+  "climate": {
+    "气候类型": "大陆性温带半干旱气候，四季分明，季风气候显著",
+    "四季特征": "冬季寒冷漫长，夏季闷热，春秋两季较短",
+    "气温": "最冷月（1 月）平均气温 −10.7℃，最热月（7 月）平均气温 23.6℃，年平均气温 7.5℃",
+    "一月均温": "-10.4℃（1981−2010年间赤峰市的平均气象数据）",
+    "七月均温": "23.7℃（1981−2010年间赤峰市的平均气象数据）",
+    "年平均气温": "7.8℃（1981−2010年间赤峰市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "370.2 毫米（1981−2010年间赤峰市的平均气象数据）（各月合计）"
+  },
+  "admin": "下辖 3 个市辖区（红山区、元宝山区、松山区）、2 个县（林西县、宁城县）、7 个旗（阿鲁科尔沁旗、巴林左旗、巴林右旗、克什克腾旗、翁牛特旗、喀喇沁旗、敖汉旗）。",
+  "history": "早在史前时代，赤峰辖境即有人类居住，红山文化遗址即发现于城市郊外的红山北坡。先秦时期活动于赤峰地区的主要是东胡，战国后期燕国在边境构筑的燕长城从赤峰南部穿过，赤峰南部为燕之右北平郡（治所在宁城黑城）；秦汉时期赤峰地区属辽西郡、右北平郡所辖，隋代属契丹、奚活动范围，唐朝在此设饶乐都督府和松漠都督府。五代十国时期耶律阿保机建立契丹国（后改国号为大辽），其国都上京临潢府及中京大定府都位于本地，金代今赤峰市全境属北京路，元代辖境属中书省的上都路与辽阳行省的大宁路、全宁路和应昌路。明初为宁王藩地，大宁卫位于今宁城县境，永乐后卫所内迁，由明朝羁縻的兀良哈三卫游牧；后金征服漠南蒙古各部，清朝将其划入盟旗体制，赤峰辖境大部属昭乌达盟（辖十一旗）、小部分属卓索图盟（辖五旗）。清乾隆三十九年（1774 年）清廷于赤峰境内置乌兰哈达厅，乾隆四十三年（1778 年）置赤峰县，“赤峰”之名由此为始，光绪三十三年（1907 年）升格为赤峰直隶州。民初赤峰又改为县，民国 3 年（1914 年）北洋政府设热河特别区，辖境包括今赤峰与朝阳、承德三市，民国 17 年（1928 年）被国民政府改为热河省；民国 22 年（1933 年）热河战役爆发，日军将其并入满洲国，南部地区属热河省、北部地区属兴安西省。民国 37 年（1948 年）9 月赤峰县（今松山区）析置赤峰市（今红山区），市县并存；1956 年 1 月 1 日撤销热河省，其所辖敖汉、喀喇沁、翁牛特 3 旗与宁城、赤峰、乌丹 3 县划入昭乌达盟，盟人民委员会由林东迁驻赤峰。1969 年 7 月 5 日昭乌达盟从内蒙古自治区划归辽宁省，1979 年 7 月 1 日由辽宁省划回内蒙古自治区；1983 年 10 月 10 日撤销昭乌达盟行政公署，建立地级赤峰市。",
+  "timeline": [
+    {
+      "period": "史前",
+      "event": "红山文化遗址发现于城市郊外的红山北坡，辖境早在史前时代即有人类居住",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "period": "辽代",
+      "event": "耶律阿保机建立契丹国（后改国号大辽），国都上京临潢府及中京大定府都位于本地",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "period": "1778年",
+      "event": "清乾隆四十三年置赤峰县，“赤峰”之名由此为始（乾隆三十九年先置乌兰哈达厅）",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "period": "1928年",
+      "event": "国民政府改热河特别区为热河省，赤峰辖境属之",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "period": "1933年",
+      "event": "热河战役后日军将其并入满洲国，南部属热河省、北部属兴安西省",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "period": "1948年",
+      "event": "赤峰县（今松山区）析置赤峰市（今红山区），市县并存",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "period": "1956年",
+      "event": "撤销热河省，其地划入昭乌达盟，盟人民委员会由林东迁驻赤峰",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "period": "1983年",
+      "event": "10 月 10 日撤销昭乌达盟行政公署，建立地级赤峰市",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    }
+  ],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：石雕（巴林石雕）（传统美术，第五批，2021，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "缸瓦窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "赤峰市",
+      "desc": "辽；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "红山遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "赤峰市",
+      "desc": "新石器至青铜时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "夏家店遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "赤峰市",
+      "desc": "新石器时代至战国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "魏家窝铺遗址",
+      "level": "全国重点文物保护单位",
+      "where": "赤峰市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三座店石城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "赤峰市",
+      "desc": "夏至商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "二道井子遗址",
+      "level": "全国重点文物保护单位",
+      "where": "赤峰市",
+      "desc": "夏至商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "太平庄遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "赤峰市",
+      "desc": "夏至商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "尹家店山城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "赤峰市",
+      "desc": "夏至商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "赤峰清真北大寺",
+      "level": "全国重点文物保护单位",
+      "where": "赤峰市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宝山、罕苏木墓群",
+      "level": "全国重点文物保护单位",
+      "where": "阿鲁科尔沁旗",
+      "desc": "辽；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "查干浩特城址",
+      "level": "全国重点文物保护单位",
+      "where": "阿鲁科尔沁旗",
+      "desc": "辽至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宝善寺",
+      "level": "全国重点文物保护单位",
+      "where": "阿鲁科尔沁旗",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "耶律祺家族墓",
+      "level": "全国重点文物保护单位",
+      "where": "阿鲁科尔沁旗",
+      "desc": "辽；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "沙日宝特墓群",
+      "level": "全国重点文物保护单位",
+      "where": "阿鲁科尔沁旗",
+      "desc": "辽；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "辽上京遗址",
+      "level": "全国重点文物保护单位",
+      "where": "巴林左旗",
+      "desc": "辽；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "辽陵及奉陵邑",
+      "level": "全国重点文物保护单位",
+      "where": "巴林左旗",
+      "desc": "辽；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩匡嗣家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "巴林左旗",
+      "desc": "辽；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "真寂之寺石窟",
+      "level": "全国重点文物保护单位",
+      "where": "巴林左旗",
+      "desc": "辽；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "富河沟门遗址",
+      "level": "全国重点文物保护单位",
+      "where": "巴林左旗",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "荟福寺",
+      "level": "全国重点文物保护单位",
+      "where": "巴林右旗",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大井古铜矿遗址",
+      "level": "全国重点文物保护单位",
+      "where": "林西县",
+      "desc": "青铜时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "白音长汗遗址",
+      "level": "全国重点文物保护单位",
+      "where": "林西县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "饶州故城址",
+      "level": "全国重点文物保护单位",
+      "where": "林西县",
+      "desc": "辽；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "应昌路故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "克什克腾旗",
+      "desc": "元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "克什克腾岩画群",
+      "level": "全国重点文物保护单位",
+      "where": "克什克腾旗",
+      "desc": "新石器时代至南北朝；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "侵华日军木石匣工事旧址",
+      "level": "全国重点文物保护单位",
+      "where": "克什克腾旗",
+      "desc": "1941～1943年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张应瑞家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "翁牛特旗",
+      "desc": "元；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "梵宗寺",
+      "level": "全国重点文物保护单位",
+      "where": "翁牛特旗",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "架子山遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "喀喇沁旗",
+      "desc": "青铜时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "福会寺",
+      "level": "全国重点文物保护单位",
+      "where": "喀喇沁旗",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "喀喇沁亲王府及家庙",
+      "level": "全国重点文物保护单位",
+      "where": "喀喇沁旗",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "锦山龙泉寺",
+      "level": "全国重点文物保护单位",
+      "where": "喀喇沁旗",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "灵悦寺",
+      "level": "全国重点文物保护单位",
+      "where": "喀喇沁旗",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "马架子遗址",
+      "level": "全国重点文物保护单位",
+      "where": "喀喇沁旗",
+      "desc": "新石器时代、夏、商、周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "耶律琮墓",
+      "level": "全国重点文物保护单位",
+      "where": "喀喇沁旗",
+      "desc": "辽；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "和硕端静公主墓",
+      "level": "全国重点文物保护单位",
+      "where": "喀喇沁旗",
+      "desc": "清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "辽中京遗址",
+      "level": "全国重点文物保护单位",
+      "where": "宁城县",
+      "desc": "辽；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "黑城城址",
+      "level": "全国重点文物保护单位",
+      "where": "宁城县",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南山根遗址",
+      "level": "全国重点文物保护单位",
+      "where": "宁城县",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小黑石沟墓群",
+      "level": "全国重点文物保护单位",
+      "where": "宁城县",
+      "desc": "西周至战国；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "法轮寺",
+      "level": "全国重点文物保护单位",
+      "where": "宁城县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "兴隆洼遗址",
+      "level": "全国重点文物保护单位",
+      "where": "敖汉旗",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "城子山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "敖汉旗",
+      "desc": "青铜时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "赵宝沟遗址",
+      "level": "全国重点文物保护单位",
+      "where": "敖汉旗",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "兴隆沟遗址",
+      "level": "全国重点文物保护单位",
+      "where": "敖汉旗",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "草帽山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "敖汉旗",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "武安州遗址",
+      "level": "全国重点文物保护单位",
+      "where": "敖汉旗",
+      "desc": "辽、金、元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宁昌路遗址",
+      "level": "全国重点文物保护单位",
+      "where": "敖汉旗",
+      "desc": "辽、金、元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "克什克腾国家地质公园",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "name": "乌兰布统古战场",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "name": "坝上草原",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "name": "第四纪冰川遗迹",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "name": "打虎石水库",
+      "where": "宁城县",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "name": "黑里河自然保护区",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "name": "赤峰市博物馆",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "name": "阿鲁科尔沁旗博物馆",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "name": "美林谷滑雪场",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    },
+    {
+      "name": "马鞍山森林公园",
+      "desc": "列入赤峰市旅游景点",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/赤峰市"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "石雕（巴林石雕）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统美术类，项目编号 Ⅶ-56，申报地区或单位：内蒙古自治区赤峰市，保护单位：赤峰博物院。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "150402",
+      "name": "红山区"
+    },
+    {
+      "adcode": "150403",
+      "name": "元宝山区"
+    },
+    {
+      "adcode": "150404",
+      "name": "松山区"
+    },
+    {
+      "adcode": "150421",
+      "name": "阿鲁科尔沁旗"
+    },
+    {
+      "adcode": "150422",
+      "name": "巴林左旗"
+    },
+    {
+      "adcode": "150423",
+      "name": "巴林右旗"
+    },
+    {
+      "adcode": "150424",
+      "name": "林西县"
+    },
+    {
+      "adcode": "150425",
+      "name": "克什克腾旗"
+    },
+    {
+      "adcode": "150426",
+      "name": "翁牛特旗"
+    },
+    {
+      "adcode": "150428",
+      "name": "喀喇沁旗"
+    },
+    {
+      "adcode": "150429",
+      "name": "宁城县"
+    },
+    {
+      "adcode": "150430",
+      "name": "敖汉旗"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/150400-1.jpg",
+      "caption": "赤峰二道井子遗址 2021-07-09.jpg",
+      "credit": "StefanTsingtauer",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E5%B3%B0%E4%BA%8C%E9%81%93%E4%BA%95%E5%AD%90%E9%81%97%E5%9D%80_2021-07-09.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/%E8%B5%A4%E5%B3%B0%E4%BA%8C%E9%81%93%E4%BA%95%E5%AD%90%E9%81%97%E5%9D%80_2021-07-09.jpg/1280px-%E8%B5%A4%E5%B3%B0%E4%BA%8C%E9%81%93%E4%BA%95%E5%AD%90%E9%81%97%E5%9D%80_2021-07-09.jpg"
+    },
+    {
+      "src": "assets/img/150400-2.jpg",
+      "caption": "赤峰二道井子遗址文保碑 2021-07-09.jpg",
+      "credit": "StefanTsingtauer",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E5%B3%B0%E4%BA%8C%E9%81%93%E4%BA%95%E5%AD%90%E9%81%97%E5%9D%80%E6%96%87%E4%BF%9D%E7%A2%91_2021-07-09.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/%E8%B5%A4%E5%B3%B0%E4%BA%8C%E9%81%93%E4%BA%95%E5%AD%90%E9%81%97%E5%9D%80%E6%96%87%E4%BF%9D%E7%A2%91_2021-07-09.jpg/1280px-%E8%B5%A4%E5%B3%B0%E4%BA%8C%E9%81%93%E4%BA%95%E5%AD%90%E9%81%97%E5%9D%80%E6%96%87%E4%BF%9D%E7%A2%91_2021-07-09.jpg"
+    },
+    {
+      "src": "assets/img/150400-3.jpg",
+      "caption": "赤峰二道井子遗址 01 2021-07-09.jpg",
+      "credit": "StefanTsingtauer",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E5%B3%B0%E4%BA%8C%E9%81%93%E4%BA%95%E5%AD%90%E9%81%97%E5%9D%80_01_2021-07-09.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/%E8%B5%A4%E5%B3%B0%E4%BA%8C%E9%81%93%E4%BA%95%E5%AD%90%E9%81%97%E5%9D%80_01_2021-07-09.jpg/1280px-%E8%B5%A4%E5%B3%B0%E4%BA%8C%E9%81%93%E4%BA%95%E5%AD%90%E9%81%97%E5%9D%80_01_2021-07-09.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "赤峰市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/赤峰市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "赤峰市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/150400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "赤峰市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:赤峰市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "内蒙古自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/内蒙古自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

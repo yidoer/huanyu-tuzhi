@@ -1,0 +1,56 @@
+{
+  "adcode": "632625",
+  "name": "久治县",
+  "alias": "",
+  "level": "county",
+  "parent": "632600",
+  "center": [
+    101.484884,
+    33.430217
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：藏族民间传说（年保玉则传说）（民间文学，第五批，2021，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [],
+  "people": [],
+  "heritage": [
+    {
+      "name": "藏族民间传说（年保玉则传说）",
+      "level": "国家级（第五批，2021）",
+      "note": "民间文学类，项目编号 Ⅰ-162，申报地区或单位：青海省果洛藏族自治州久治县，保护单位：久治县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "久治县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/久治县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "久治县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/632600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

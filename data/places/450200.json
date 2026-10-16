@@ -1,0 +1,222 @@
+{
+  "adcode": "450200",
+  "name": "柳州市",
+  "alias": "",
+  "level": "city",
+  "parent": "450000",
+  "center": [
+    109.411703,
+    24.314617
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "10.6℃（1981−2010年间柳州市的平均气象数据）",
+    "七月均温": "29℃（1981−2010年间柳州市的平均气象数据）",
+    "年平均气温": "21.0℃（1981−2010年间柳州市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "1431.1 毫米（1981−2010年间柳州市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：侗族大歌（传统音乐，第一批，2006，新增项目）、侗族木构建筑营造技艺（传统技艺，第一批，2006，新增项目）、米粉制作技艺（柳州螺蛳粉制作技艺）（传统技艺，第五批，2021，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "白莲洞遗址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "柳州市",
+      "desc": "旧石器至新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鲤鱼嘴遗址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "柳州市",
+      "desc": "旧石器至新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柳侯祠碑刻",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "柳州市",
+      "desc": "宋至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "胡志明旧居含： * 南洋客棧舊址 * 乐群社旧址 * 蟠龙山扣留所旧址 * 红楼旧址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "柳州市",
+      "desc": "1942～1954年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柳州旧机场及城防工事群旧址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "柳州市",
+      "desc": "1929年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柳城巨猿洞",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "柳城县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "程阳永济桥",
+      "level": "全国重点文物保护单位（第二批，1982）",
+      "where": "三江县",
+      "desc": "民国；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "岜团桥",
+      "level": "全国重点文物保护单位（第五批，2001）",
+      "where": "三江县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "马胖鼓楼",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "三江县",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "和里三王宫",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "三江侗族自治县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "侗族大歌",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐类，项目编号 Ⅱ-28，申报地区或单位：广西壮族自治区柳州市，保护单位：柳州市群众艺术馆。"
+    },
+    {
+      "name": "侗族木构建筑营造技艺",
+      "level": "国家级（第一批，2006）",
+      "note": "传统技艺类，项目编号 Ⅷ-30，申报地区或单位：广西壮族自治区柳州市，保护单位：柳州市群众艺术馆。"
+    },
+    {
+      "name": "米粉制作技艺（柳州螺蛳粉制作技艺）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-277，申报地区或单位：广西壮族自治区柳州市，保护单位：柳州市群众艺术馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "450202",
+      "name": "城中区"
+    },
+    {
+      "adcode": "450203",
+      "name": "鱼峰区"
+    },
+    {
+      "adcode": "450204",
+      "name": "柳南区"
+    },
+    {
+      "adcode": "450205",
+      "name": "柳北区"
+    },
+    {
+      "adcode": "450206",
+      "name": "柳江区"
+    },
+    {
+      "adcode": "450222",
+      "name": "柳城县"
+    },
+    {
+      "adcode": "450223",
+      "name": "鹿寨县"
+    },
+    {
+      "adcode": "450224",
+      "name": "融安县"
+    },
+    {
+      "adcode": "450225",
+      "name": "融水苗族自治县"
+    },
+    {
+      "adcode": "450226",
+      "name": "三江侗族自治县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/450200-1.jpg",
+      "caption": "Liuzhou Bailiandong Yizhi 2014.03.01 14-57-39.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Liuzhou_Bailiandong_Yizhi_2014.03.01_14-57-39.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Liuzhou_Bailiandong_Yizhi_2014.03.01_14-57-39.jpg/1280px-Liuzhou_Bailiandong_Yizhi_2014.03.01_14-57-39.jpg"
+    },
+    {
+      "src": "assets/img/450200-2.jpg",
+      "caption": "Liuzhou Bailiandong Yizhi 2014.03.01 14-58-22.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Liuzhou_Bailiandong_Yizhi_2014.03.01_14-58-22.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Liuzhou_Bailiandong_Yizhi_2014.03.01_14-58-22.jpg/1280px-Liuzhou_Bailiandong_Yizhi_2014.03.01_14-58-22.jpg"
+    },
+    {
+      "src": "assets/img/450200-3.jpg",
+      "caption": "Liuzhou Liyuzui Yizhi 2014.03.03 12-05-02.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Liuzhou_Liyuzui_Yizhi_2014.03.03_12-05-02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Liuzhou_Liyuzui_Yizhi_2014.03.03_12-05-02.jpg/1280px-Liuzhou_Liyuzui_Yizhi_2014.03.03_12-05-02.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "柳州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/柳州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "柳州市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "柳州市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:柳州市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

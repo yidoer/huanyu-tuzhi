@@ -1,0 +1,126 @@
+{
+  "adcode": "310120",
+  "name": "奉贤区",
+  "alias": "",
+  "level": "city",
+  "parent": "310000",
+  "center": [
+    121.458472,
+    30.912345
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（上海市域值）",
+    "常年平均气温": "17.5℃（上海市域值；郊区 16.2～17.2℃）",
+    "1月均温": "5.4℃（上海市域值）",
+    "平均降水量": "1336.6 毫米（上海市域值）",
+    "汛期": "5—9 月降水约占全年 60%（上海市域值）",
+    "平均高温": "21.4℃（上海市域值；1991—2020）",
+    "平均低温": "14.7℃（上海市域值；1991—2020）",
+    "降水天数": "130.7 天（上海市域值；1991—2020）",
+    "平均湿度": "72%（上海市域值；1991—2020）",
+    "年日照": "1775.8 小时（上海市域值；1991—2020）",
+    "极端气温": "徐家汇极端最高 40.9℃（上海市域值；2017-07-21、2022-07-13），极端最低 -12.1℃（1893-01-19）",
+    "一月均温": "5.4℃（上海市域值；1991年至2020年）",
+    "七月均温": "29.1℃（上海市域值；1991年至2020年）",
+    "年平均气温": "17.5℃（上海市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1336.6 毫米（上海市域值；1991年至2020年）（各月合计）",
+    "极端最高气温": "40.9℃（上海市域值；1991年至2020年）",
+    "极端最低气温": "-10.1℃（上海市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "华亭海塘奉贤段",
+      "level": "全国重点文物保护单位",
+      "where": "奉贤区",
+      "desc": "清；其他。",
+      "source": "https://zh.wikipedia.org/wiki/上海市境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "二胡艺术（江南孙氏二胡艺术）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统音乐类，项目编号 Ⅱ-184，申报地区或单位：上海市奉贤区，保护单位：上海市奉贤区文化馆（上海市奉贤区非物质文化遗产保护和传承中心）。"
+    },
+    {
+      "name": "滚灯（奉贤滚灯）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-16，申报地区或单位：上海市奉贤区，保护单位：上海市奉贤区柘林镇社区党群服务中心（上海市奉贤区柘林镇文化体育服务中心）。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/310120-1.jpg",
+      "caption": "Fengxian Huating Seawall - 25 Sept 2018 01.jpg",
+      "credit": "WQL",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fengxian_Huating_Seawall_-_25_Sept_2018_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Fengxian_Huating_Seawall_-_25_Sept_2018_01.jpg/1280px-Fengxian_Huating_Seawall_-_25_Sept_2018_01.jpg"
+    },
+    {
+      "src": "assets/img/310120-2.jpg",
+      "caption": "Fengxian Huating Seawall - 25 Sept 2018 03.jpg",
+      "credit": "WQL",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fengxian_Huating_Seawall_-_25_Sept_2018_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Fengxian_Huating_Seawall_-_25_Sept_2018_03.jpg/1280px-Fengxian_Huating_Seawall_-_25_Sept_2018_03.jpg"
+    },
+    {
+      "src": "assets/img/310120-3.jpg",
+      "caption": "Fengxian Huating Seawall - 25 Sept 2018 04.jpg",
+      "credit": "WQL",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fengxian_Huating_Seawall_-_25_Sept_2018_04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Fengxian_Huating_Seawall_-_25_Sept_2018_04.jpg/1280px-Fengxian_Huating_Seawall_-_25_Sept_2018_04.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "奉贤区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奉贤区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "奉贤区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "上海市境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/上海市境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    },
+    {
+      "title": "上海市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/上海市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-15",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

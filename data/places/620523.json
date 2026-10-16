@@ -1,0 +1,72 @@
+{
+  "adcode": "620523",
+  "name": "甘谷县",
+  "alias": "",
+  "level": "county",
+  "parent": "620500",
+  "center": [
+    105.332347,
+    34.747327
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-1.5℃（天水市域值；1981年至2010年）",
+    "七月均温": "23.2℃（天水市域值；1981年至2010年）",
+    "年平均气温": "11.4℃（天水市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "500.8 毫米（天水市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "38.2℃（天水市域值；1981年至2010年）",
+    "极端最低气温": "-19.2℃（天水市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "毛家坪遗址",
+      "level": "全国重点文物保护单位",
+      "where": "甘谷县",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "甘谷县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/甘谷县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "甘谷县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/620500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "天水市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:天水市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "甘肃省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

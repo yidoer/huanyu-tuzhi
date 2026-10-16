@@ -1,0 +1,109 @@
+{
+  "adcode": "530181",
+  "name": "安宁市",
+  "alias": "",
+  "level": "county",
+  "parent": "530100",
+  "center": [
+    102.485544,
+    24.921785
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "8.3℃（安宁市气象数据（1981−2010））",
+    "七月均温": "20.4℃（安宁市气象数据（1981−2010））",
+    "年平均气温": "15.3℃（安宁市气象数据（1981−2010））（各月均温算术平均）",
+    "年降水量": "909.9 毫米（安宁市气象数据（1981−2010））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "曹溪寺",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530181\" | 安宁市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "安宁文庙",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530181\" | 安宁市",
+      "desc": "元至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "王仁求碑",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530181\" | 安宁市",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "温泉摩崖石刻群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530181\" | 安宁市",
+      "desc": "明至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/530181-1.jpg",
+      "caption": "安宁文庙-大成殿 2025-08-05 01.jpg",
+      "credit": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99-%E5%A4%A7%E6%88%90%E6%AE%BF_2025-08-05_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99-%E5%A4%A7%E6%88%90%E6%AE%BF_2025-08-05_01.jpg/1280px-%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99-%E5%A4%A7%E6%88%90%E6%AE%BF_2025-08-05_01.jpg"
+    },
+    {
+      "src": "assets/img/530181-2.jpg",
+      "caption": "安宁文庙 2025-08-05 02.jpg",
+      "credit": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99_2025-08-05_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99_2025-08-05_02.jpg/1280px-%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99_2025-08-05_02.jpg"
+    },
+    {
+      "src": "assets/img/530181-3.jpg",
+      "caption": "安宁文庙 侧面 2025-08-05.jpg",
+      "credit": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99_%E4%BE%A7%E9%9D%A2_2025-08-05.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99_%E4%BE%A7%E9%9D%A2_2025-08-05.jpg/1280px-%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99_%E4%BE%A7%E9%9D%A2_2025-08-05.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "安宁市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安宁市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "安宁市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

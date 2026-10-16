@@ -1,0 +1,119 @@
+{
+  "adcode": "220400",
+  "name": "辽源市",
+  "alias": "",
+  "level": "city",
+  "parent": "220000",
+  "center": [
+    125.145349,
+    42.902692
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-15.8℃（1981年至2010年）",
+    "七月均温": "23℃（1981年至2010年）",
+    "年平均气温": "5.8℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "622.6 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "辽源矿工墓",
+      "level": "全国重点文物保护单位",
+      "where": "辽源市",
+      "desc": "1931年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "辽源二战盟军战俘营旧址",
+      "level": "全国重点文物保护单位",
+      "where": "辽源市西安区",
+      "desc": "1944～1945年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "220402",
+      "name": "龙山区"
+    },
+    {
+      "adcode": "220403",
+      "name": "西安区"
+    },
+    {
+      "adcode": "220421",
+      "name": "东丰县"
+    },
+    {
+      "adcode": "220422",
+      "name": "东辽县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/220400-1.jpg",
+      "caption": "辽源矿工墓 1.jpg",
+      "credit": "E2568",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E6%BA%90%E7%9F%BF%E5%B7%A5%E5%A2%93_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/%E8%BE%BD%E6%BA%90%E7%9F%BF%E5%B7%A5%E5%A2%93_1.jpg/1280px-%E8%BE%BD%E6%BA%90%E7%9F%BF%E5%B7%A5%E5%A2%93_1.jpg"
+    },
+    {
+      "src": "assets/img/220400-2.jpg",
+      "caption": "辽源矿工墓 3.jpg",
+      "credit": "E2568",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E6%BA%90%E7%9F%BF%E5%B7%A5%E5%A2%93_3.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/%E8%BE%BD%E6%BA%90%E7%9F%BF%E5%B7%A5%E5%A2%93_3.jpg/1280px-%E8%BE%BD%E6%BA%90%E7%9F%BF%E5%B7%A5%E5%A2%93_3.jpg"
+    },
+    {
+      "src": "assets/img/220400-3.jpg",
+      "caption": "辽源矿工墓 2.jpg",
+      "credit": "E2568",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E6%BA%90%E7%9F%BF%E5%B7%A5%E5%A2%93_2.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/%E8%BE%BD%E6%BA%90%E7%9F%BF%E5%B7%A5%E5%A2%93_2.jpg/1280px-%E8%BE%BD%E6%BA%90%E7%9F%BF%E5%B7%A5%E5%A2%93_2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "辽源市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/辽源市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "辽源市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/220400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "辽源市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:辽源市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吉林省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

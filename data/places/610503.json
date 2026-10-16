@@ -1,0 +1,100 @@
+{
+  "adcode": "610503",
+  "name": "华州区",
+  "alias": "",
+  "level": "county",
+  "parent": "610500",
+  "center": [
+    109.76141,
+    34.511958
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.3℃（渭南市域值；1981年至2010年）",
+    "七月均温": "26.8℃（渭南市域值；1981年至2010年）",
+    "年平均气温": "13.8℃（渭南市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "569.4 毫米（渭南市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "元君庙—泉护村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "渭华起义旧址",
+      "level": "全国重点文物保护单位",
+      "where": "华县",
+      "desc": "1927年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南沙遗址",
+      "level": "全国重点文物保护单位",
+      "where": "华县",
+      "desc": "新石器时代至商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "桥上桥",
+      "level": "全国重点文物保护单位",
+      "where": "华县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/610503-1.jpg",
+      "caption": "桥上桥（渭南）.jpg",
+      "credit": "Man muss schweigen",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%A1%A5%E4%B8%8A%E6%A1%A5%EF%BC%88%E6%B8%AD%E5%8D%97%EF%BC%89.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/%E6%A1%A5%E4%B8%8A%E6%A1%A5%EF%BC%88%E6%B8%AD%E5%8D%97%EF%BC%89.jpg/1280px-%E6%A1%A5%E4%B8%8A%E6%A1%A5%EF%BC%88%E6%B8%AD%E5%8D%97%EF%BC%89.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "华州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/华州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "华州区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "渭南市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:渭南市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

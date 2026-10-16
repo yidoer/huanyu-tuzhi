@@ -17,14 +17,16 @@
     "辖区": "7 个街道、3 个镇，区政府驻香洲街道",
     "方言": "闽南语海丰话、粤语"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，地处北回归线以南；年平均气温22.2℃左右，年平均降雨量约1,900毫米，夏季高温多雨，冬季温和少雨；是广东省三大暴雨中心之一，热带气旋影响频繁，霜冻罕见（汕尾市市域值）"
+  },
   "admin": "",
   "history": "汕尾建市之前，城区辖地原属海丰县。1988 年 1 月经国务院批准，在原海丰、陆丰两县行政区域上设置地级汕尾市，并析海丰县南部沿海的汕尾、红草、马宫、东涌、田墘、捷胜、遮浪 7 镇建置城区。",
   "timeline": [
     {
       "period": "1988年",
       "event": "国务院批准设立地级汕尾市，析海丰县南部沿海 7 镇建置城区。",
-      "source": "https://zh.wikipedia.org/wiki/城区"
+      "source": "https://zh.wikipedia.org/wiki/城区 (汕尾市)"
     }
   ],
   "layout": "地处汕尾市南部沿海，由原海丰县南部沿海的汕尾、红草、马宫、东涌、田墘、捷胜、遮浪 7 镇组成，面积 421 平方公里；遮浪街道所辖东沙群岛未实际管控。",
@@ -35,7 +37,7 @@
       "level": "",
       "where": "",
       "desc": "城区名胜，妈祖信仰场所。",
-      "source": "https://zh.wikipedia.org/wiki/城区"
+      "source": "https://zh.wikipedia.org/wiki/城区 (汕尾市)"
     }
   ],
   "people": [],
@@ -46,7 +48,7 @@
   "sources": [
     {
       "title": "城区 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/城区",
+      "url": "https://zh.wikipedia.org/wiki/城区 (汕尾市)",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"
@@ -57,6 +59,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "汕尾市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/汕尾市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

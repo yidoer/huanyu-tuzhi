@@ -1,0 +1,95 @@
+{
+  "adcode": "451030",
+  "name": "西林县",
+  "alias": "",
+  "level": "county",
+  "parent": "451000",
+  "center": [
+    105.095025,
+    24.492041
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "13.5℃（百色市域值；1981年至2010年）",
+    "七月均温": "28.4℃（百色市域值；1981年至2010年）",
+    "年平均气温": "22.1℃（百色市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1066.7 毫米（百色市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "西林岑氏家族建筑群",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "西林县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/451030-1.jpg",
+      "caption": "Gongbao Mansion in Nalao, Xilin - side gate.jpg",
+      "credit": "MspreilsCN",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gongbao_Mansion_in_Nalao,_Xilin_-_side_gate.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Gongbao_Mansion_in_Nalao%2C_Xilin_-_side_gate.jpg/1280px-Gongbao_Mansion_in_Nalao%2C_Xilin_-_side_gate.jpg"
+    },
+    {
+      "src": "assets/img/451030-2.jpg",
+      "caption": "Gongbao Mansion in Nalao, Xilin - 1.jpg",
+      "credit": "MspreilsCN",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gongbao_Mansion_in_Nalao,_Xilin_-_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Gongbao_Mansion_in_Nalao%2C_Xilin_-_1.jpg/1280px-Gongbao_Mansion_in_Nalao%2C_Xilin_-_1.jpg"
+    },
+    {
+      "src": "assets/img/451030-3.jpg",
+      "caption": "Gongbao Mansion in Nalao, Xilin - 3.jpg",
+      "credit": "MspreilsCN",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gongbao_Mansion_in_Nalao,_Xilin_-_3.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Gongbao_Mansion_in_Nalao%2C_Xilin_-_3.jpg/1280px-Gongbao_Mansion_in_Nalao%2C_Xilin_-_3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "西林县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西林县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "西林县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/451000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "百色市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:百色市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,55 @@
+{
+  "adcode": "450406",
+  "name": "龙圩区",
+  "alias": "",
+  "level": "county",
+  "parent": "450400",
+  "center": [
+    111.246035,
+    23.40996
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "12.2℃（梧州市域值；1981−2010年间梧州市的平均气象数据）",
+    "七月均温": "28.2℃（梧州市域值；1981−2010年间梧州市的平均气象数据）",
+    "年平均气温": "21.2℃（梧州市域值；1981−2010年间梧州市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "1452.9 毫米（梧州市域值；1981−2010年间梧州市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "龙圩区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/龙圩区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "龙圩区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "梧州市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:梧州市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

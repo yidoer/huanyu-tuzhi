@@ -1,0 +1,98 @@
+{
+  "adcode": "540521",
+  "name": "扎囊县",
+  "alias": "",
+  "level": "county",
+  "parent": "540500",
+  "center": [
+    91.338,
+    29.246476
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.6℃（扎囊(1981−2010)）",
+    "七月均温": "16.4℃（扎囊(1981−2010)）",
+    "年平均气温": "8.8℃（扎囊(1981−2010)）（各月均温算术平均）",
+    "年降水量": "397.1 毫米（扎囊(1981−2010)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "桑耶寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "787—799年；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "扎塘寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "1081—1093年；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "朗色林庄园",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "松卡石塔",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "敏竹林寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "康松桑卡林",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "扎囊县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/扎囊县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "扎囊县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/540500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "西藏自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

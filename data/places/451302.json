@@ -1,0 +1,70 @@
+{
+  "adcode": "451302",
+  "name": "兴宾区",
+  "alias": "",
+  "level": "county",
+  "parent": "451300",
+  "center": [
+    109.230541,
+    23.732926
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "11.1℃（来宾市域值；1981年至2010年）",
+    "七月均温": "28.6℃（来宾市域值；1981年至2010年）",
+    "年平均气温": "21.0℃（来宾市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1341.3 毫米（来宾市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "来宾文辉塔",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "来宾市兴宾区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "兴宾区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兴宾区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "兴宾区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/451300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "来宾市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:来宾市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -17,7 +17,14 @@
     "政府驻地": "润州路 5 号",
     "邮政编码": "212004"
   },
-  "climate": {},
+  "climate": {
+    "一月均温": "2.7℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "七月均温": "27.8℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "年平均气温": "15.7℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "年降水量": "1106.2 毫米（镇江市丹徒区气象数据（1981年至2010年））",
+    "气候类型": "北亚热带湿润季风气候",
+    "说明": "以上为镇江市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "西周时其地称「宜」，春秋名朱方属吴国，后更名谷阳；秦置丹徒县属会稽郡；东汉末年其地称京口。隋开皇十五年（595年）分蒋州置润州，州治丹徒县，润州区得名于此。1983年实行市管县体制后设镇江市郊区；1984年10月更名为镇江市润州区人民政府。",
   "timeline": [
@@ -98,25 +105,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zhao_guan_Tower_2011-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321111-1.jpg",
       "caption": "昭关石塔（润州区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Zhao_guan_Tower_2011-10.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Zhao_guan_Tower_2011-10.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zhao_guan_Tower_2011-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/%E9%87%91%E5%B1%B1_-_%E6%B1%9F%E5%A4%A9%E7%A6%85%E5%AF%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321111-2.jpg",
       "caption": "金山（润州区）",
       "credit": "Tiger@西北",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E5%B1%B1_-_%E6%B1%9F%E5%A4%A9%E7%A6%85%E5%AF%BA_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E5%B1%B1_-_%E6%B1%9F%E5%A4%A9%E7%A6%85%E5%AF%BA_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/af/%E9%87%91%E5%B1%B1_-_%E6%B1%9F%E5%A4%A9%E7%A6%85%E5%AF%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Former_Residence_of_Pearl_S._Buck_in_Zhenjiang_2011-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321111-3.jpg",
       "caption": "镇江赛珍珠故居（润州区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Pearl_S._Buck_in_Zhenjiang_2011-10.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Pearl_S._Buck_in_Zhenjiang_2011-10.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/76/Former_Residence_of_Pearl_S._Buck_in_Zhenjiang_2011-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

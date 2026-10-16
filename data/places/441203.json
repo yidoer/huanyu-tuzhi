@@ -16,12 +16,14 @@
     "政府驻地": "坑口街道",
     "别称": "鱼米之乡"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（肇庆市市域值）"
+  },
   "admin": "",
   "history": "鼎湖原属高要，汉武帝元鼎六年（前 111 年）设立，距今二千多年，民国时期到建国初为高要第四区。1988 年设鼎湖区，隶属肇庆市。",
   "timeline": [],
   "layout": "因境内的鼎湖山得名，鼎湖山是中国第一个国家级自然保护区，星湖旅游景区（国家 5A 级）鼎湖山片区即位于该区；区境濒临西江，西江上的肇庆新港是国家二类水路对外口岸、全国内河主要港口。",
-  "customs": "",
+  "customs": "鼎湖区素有「鱼米之乡」美誉，历朝贡品文庆鲤闻名于世；区名得自鼎湖山，鼎湖山是中国第一个国家级自然保护区，肇庆星湖旅游景区（国家 5A 级）鼎湖山片区位于区内。",
   "sights": [
     {
       "name": "鼎湖山",
@@ -49,11 +51,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E8%82%87%E5%BA%86%E9%BC%8E%E6%B9%96%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441203-1.jpg",
       "caption": "鼎湖山（鼎湖区）",
       "credit": "jiang-wen-jie",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E8%82%87%E5%BA%86%E9%BC%8E%E6%B9%96%E5%B1%B1_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%82%87%E5%BA%86%E9%BC%8E%E6%B9%96%E5%B1%B1_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E8%82%87%E5%BA%86%E9%BC%8E%E6%B9%96%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -70,6 +73,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "肇庆市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/肇庆市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

@@ -1,0 +1,57 @@
+{
+  "adcode": "210303",
+  "name": "铁西区",
+  "alias": "",
+  "level": "county",
+  "parent": "210300",
+  "center": [
+    122.971834,
+    41.11069
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-8.6℃（鞍山市域值；1971年至2000年）",
+    "七月均温": "25℃（鞍山市域值；1971年至2000年）",
+    "年平均气温": "9.6℃（鞍山市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "710 毫米（鞍山市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "36.5℃（鞍山市域值；1971年至2000年）",
+    "极端最低气温": "-26.9℃（鞍山市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "铁西区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/铁西区 (鞍山市)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "铁西区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/210300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "鞍山市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:鞍山市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

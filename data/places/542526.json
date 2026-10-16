@@ -1,0 +1,48 @@
+{
+  "adcode": "542526",
+  "name": "改则县",
+  "alias": "",
+  "level": "county",
+  "parent": "542500",
+  "center": [
+    84.062384,
+    32.302076
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-11.7℃（改则 (1981−2010)）",
+    "七月均温": "12.8℃（改则 (1981−2010)）",
+    "年平均气温": "0.4℃（改则 (1981−2010)）（各月均温算术平均）",
+    "年降水量": "171.3 毫米（改则 (1981−2010)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "改则县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/改则县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "改则县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/542500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

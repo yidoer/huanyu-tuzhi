@@ -1,0 +1,52 @@
+{
+  "adcode": "610627",
+  "name": "甘泉县",
+  "alias": "",
+  "level": "county",
+  "parent": "610600",
+  "center": [
+    109.34961,
+    36.277729
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "年降水量": "510.7 毫米（延安市域值；1971年至2000年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "甘泉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/甘泉县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "甘泉县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "延安市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:延安市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

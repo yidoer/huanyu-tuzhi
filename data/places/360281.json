@@ -1,0 +1,117 @@
+{
+  "adcode": "360281",
+  "name": "乐平市",
+  "alias": "",
+  "level": "county",
+  "parent": "360200",
+  "center": [
+    117.129376,
+    28.967361
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.6℃（景德镇市域值；1981年至2010年）",
+    "七月均温": "29.1℃（景德镇市域值；1981年至2010年）",
+    "年平均气温": "17.8℃（景德镇市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1805 毫米（景德镇市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "41.8℃（景德镇市域值；1981年至2010年）",
+    "极端最低气温": "-10.9℃（景德镇市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：古戏台营造技艺（传统技艺，第四批，2014，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "浒崦名分堂戏台",
+      "level": "全国重点文物保护单位",
+      "where": "乐平市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "乐平市",
+      "desc": "唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "古戏台营造技艺",
+      "level": "国家级（第四批，2014）",
+      "note": "传统技艺类，项目编号 Ⅷ-239，申报地区或单位：江西省乐平市，保护单位：乐平市文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/360281-1.jpg",
+      "caption": "Leping Hu'an Mingfentang Xitai 2018.08.05 12-12-39.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Leping_Hu%27an_Mingfentang_Xitai_2018.08.05_12-12-39.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Leping_Hu%27an_Mingfentang_Xitai_2018.08.05_12-12-39.jpg/1280px-Leping_Hu%27an_Mingfentang_Xitai_2018.08.05_12-12-39.jpg"
+    },
+    {
+      "src": "assets/img/360281-2.jpg",
+      "caption": "Leping Hu'an Mingfentang Xitai 2018.08.05 12-12-41.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Leping_Hu%27an_Mingfentang_Xitai_2018.08.05_12-12-41.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Leping_Hu%27an_Mingfentang_Xitai_2018.08.05_12-12-41.jpg/1280px-Leping_Hu%27an_Mingfentang_Xitai_2018.08.05_12-12-41.jpg"
+    },
+    {
+      "src": "assets/img/360281-3.jpg",
+      "caption": "Leping Hu'an Mingfentang Xitai 2018.08.05 12-12-46.jpg",
+      "credit": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Leping_Hu%27an_Mingfentang_Xitai_2018.08.05_12-12-46.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Leping_Hu%27an_Mingfentang_Xitai_2018.08.05_12-12-46.jpg/1280px-Leping_Hu%27an_Mingfentang_Xitai_2018.08.05_12-12-46.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "乐平市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/乐平市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "乐平市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/360200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "景德镇市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:景德镇市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

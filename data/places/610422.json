@@ -1,0 +1,93 @@
+{
+  "adcode": "610422",
+  "name": "三原县",
+  "alias": "",
+  "level": "county",
+  "parent": "610400",
+  "center": [
+    108.943481,
+    34.613996
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.9℃（咸阳市域值；1981年至2010年）",
+    "七月均温": "26.3℃（咸阳市域值；1981年至2010年）",
+    "年平均气温": "13.1℃（咸阳市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "521.9 毫米（咸阳市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "三原城隍庙",
+      "level": "全国重点文物保护单位",
+      "where": "三原县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永康陵",
+      "level": "全国重点文物保护单位",
+      "where": "三原县",
+      "desc": "唐；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宏道书院",
+      "level": "全国重点文物保护单位",
+      "where": "三原县",
+      "desc": "1938年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/610422-1.jpg",
+      "caption": "三原城隍庙 - panoramio.jpg",
+      "credit": "dayu490301",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%8E%9F%E5%9F%8E%E9%9A%8D%E5%BA%99_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/%E4%B8%89%E5%8E%9F%E5%9F%8E%E9%9A%8D%E5%BA%99_-_panoramio.jpg/1280px-%E4%B8%89%E5%8E%9F%E5%9F%8E%E9%9A%8D%E5%BA%99_-_panoramio.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "三原县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/三原县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "三原县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "咸阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:咸阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

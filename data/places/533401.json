@@ -1,0 +1,65 @@
+{
+  "adcode": "533401",
+  "name": "香格里拉市",
+  "alias": "",
+  "level": "county",
+  "parent": "533400",
+  "center": [
+    99.708667,
+    27.825804
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "中心镇公堂",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"533401\" | 香格里拉市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金沙江岩画",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"533401\" | 香格里拉市、玉龙纳西族自治县",
+      "desc": "旧石器时代至新石器时代；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "香格里拉市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/香格里拉市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "香格里拉市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/533400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

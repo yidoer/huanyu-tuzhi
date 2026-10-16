@@ -1,0 +1,70 @@
+{
+  "adcode": "431123",
+  "name": "双牌县",
+  "alias": "",
+  "level": "county",
+  "parent": "431100",
+  "center": [
+    111.662146,
+    25.959397
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.1℃（永州市域值；1981年至2010年）",
+    "七月均温": "29℃（永州市域值；1981年至2010年）",
+    "年平均气温": "18.0℃（永州市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1426.4 毫米（永州市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "岁圆楼古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "双牌县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "双牌县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/双牌县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "双牌县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/431100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "永州市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:永州市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

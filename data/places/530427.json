@@ -1,0 +1,76 @@
+{
+  "adcode": "530427",
+  "name": "新平彝族傣族自治县",
+  "alias": "",
+  "level": "county",
+  "parent": "530400",
+  "center": [
+    101.990903,
+    24.0664
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "11℃（新平县气象数据（1981－2010））",
+    "七月均温": "21.8℃（新平县气象数据（1981－2010））",
+    "年平均气温": "17.5℃（新平县气象数据（1981－2010））（各月均温算术平均）",
+    "年降水量": "951.6 毫米（新平县气象数据（1981－2010））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：傣族服饰（花腰傣服饰）（民俗，第五批，2021，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "陇西世族庄园",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530427\" | 新平彝族傣族自治县",
+      "desc": "1938年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "傣族服饰（花腰傣服饰）",
+      "level": "国家级（第五批，2021）",
+      "note": "民俗类，项目编号 Ⅹ-183，申报地区或单位：云南省玉溪市新平彝族傣族自治县，保护单位：新平彝族傣族自治县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "新平彝族傣族自治县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新平彝族傣族自治县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新平彝族傣族自治县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

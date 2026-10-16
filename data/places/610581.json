@@ -1,0 +1,223 @@
+{
+  "adcode": "610581",
+  "name": "韩城市",
+  "alias": "",
+  "level": "county",
+  "parent": "610500",
+  "center": [
+    110.452391,
+    35.475238
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.3℃（渭南市域值；1981年至2010年）",
+    "七月均温": "26.8℃（渭南市域值；1981年至2010年）",
+    "年平均气温": "13.8℃（渭南市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "569.4 毫米（渭南市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：锣鼓艺术（韩城行鼓）（传统音乐，第二批，2008，新增项目）、韩城秧歌（曲艺，第二批，2008，新增项目）、祭祖习俗（徐村司马迁祭祀）（民俗，第四批，2014，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "司马迁墓和祠",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "西汉—宋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城大禹庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城普照寺",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城文庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城城隍庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "党家村古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "梁带村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "法王庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北营庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "玉皇后土庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "韩城九郎庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "庆善寺大佛殿",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "紫云观三清殿",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "毓秀桥",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柳枝关帝庙",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "马庄华严寺",
+      "level": "全国重点文物保护单位",
+      "where": "韩城市",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "锣鼓艺术（韩城行鼓）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-123，申报地区或单位：陕西省韩城市，保护单位：韩城市文化馆。"
+    },
+    {
+      "name": "韩城秧歌",
+      "level": "国家级（第二批，2008）",
+      "note": "曲艺类，项目编号 Ⅴ-90，申报地区或单位：陕西省韩城市，保护单位：韩城市文化馆。"
+    },
+    {
+      "name": "祭祖习俗（徐村司马迁祭祀）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "民俗类，项目编号 Ⅹ-90，申报地区或单位：陕西省韩城市，保护单位：韩城市文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/610581-1.jpg",
+      "caption": "韩城司马迁祠 01.jpg",
+      "credit": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9F%A9%E5%9F%8E%E5%8F%B8%E9%A9%AC%E8%BF%81%E7%A5%A0_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/%E9%9F%A9%E5%9F%8E%E5%8F%B8%E9%A9%AC%E8%BF%81%E7%A5%A0_01.jpg/1280px-%E9%9F%A9%E5%9F%8E%E5%8F%B8%E9%A9%AC%E8%BF%81%E7%A5%A0_01.jpg"
+    },
+    {
+      "src": "assets/img/610581-2.jpg",
+      "caption": "韩城司马迁祠 02.jpg",
+      "credit": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9F%A9%E5%9F%8E%E5%8F%B8%E9%A9%AC%E8%BF%81%E7%A5%A0_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/%E9%9F%A9%E5%9F%8E%E5%8F%B8%E9%A9%AC%E8%BF%81%E7%A5%A0_02.jpg/1280px-%E9%9F%A9%E5%9F%8E%E5%8F%B8%E9%A9%AC%E8%BF%81%E7%A5%A0_02.jpg"
+    },
+    {
+      "src": "assets/img/610581-3.jpg",
+      "caption": "韩城司马迁祠 09.jpg",
+      "credit": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9F%A9%E5%9F%8E%E5%8F%B8%E9%A9%AC%E8%BF%81%E7%A5%A0_09.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%E9%9F%A9%E5%9F%8E%E5%8F%B8%E9%A9%AC%E8%BF%81%E7%A5%A0_09.jpg/1280px-%E9%9F%A9%E5%9F%8E%E5%8F%B8%E9%A9%AC%E8%BF%81%E7%A5%A0_09.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "韩城市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/韩城市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "韩城市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "渭南市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:渭南市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

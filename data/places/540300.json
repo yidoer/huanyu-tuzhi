@@ -1,0 +1,166 @@
+{
+  "adcode": "540300",
+  "name": "昌都市",
+  "alias": "",
+  "level": "city",
+  "parent": "540000",
+  "center": [
+    97.178452,
+    31.136875
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-1.6℃（1981年至2010年）",
+    "七月均温": "16.3℃（1981年至2010年）",
+    "年平均气温": "7.8℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "489.3 毫米（1981年至2010年）（各月合计）",
+    "极端最高气温": "32.7℃（1981年至2010年）",
+    "极端最低气温": "-20.7℃（1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "卡若遗址",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市卡若区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小恩达遗址",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市卡若区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "昌都强巴林寺",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市卡若区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "昌都地区人民解放委员会办公旧址",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市卡若区",
+      "desc": "1955～1959年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "达律王府",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市贡觉县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "查杰玛大殿",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市类乌齐县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "仁达摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市察雅县",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "芒康县盐井古盐田",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市芒康县",
+      "desc": "唐至中华人民共和国；其他。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "囊巴朗则石雕",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市芒康县",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "540302",
+      "name": "卡若区"
+    },
+    {
+      "adcode": "540321",
+      "name": "江达县"
+    },
+    {
+      "adcode": "540322",
+      "name": "贡觉县"
+    },
+    {
+      "adcode": "540323",
+      "name": "类乌齐县"
+    },
+    {
+      "adcode": "540324",
+      "name": "丁青县"
+    },
+    {
+      "adcode": "540325",
+      "name": "察雅县"
+    },
+    {
+      "adcode": "540326",
+      "name": "八宿县"
+    },
+    {
+      "adcode": "540327",
+      "name": "左贡县"
+    },
+    {
+      "adcode": "540328",
+      "name": "芒康县"
+    },
+    {
+      "adcode": "540329",
+      "name": "洛隆县"
+    },
+    {
+      "adcode": "540330",
+      "name": "边坝县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "昌都市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/昌都市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "昌都市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/540300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "西藏自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

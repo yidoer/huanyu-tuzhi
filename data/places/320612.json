@@ -23,7 +23,14 @@
     "车牌": "苏F",
     "市树": "银杏"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候",
+    "特征": "地处长江下游冲积平原，海洋性气候明显，季风影响明显，四季分明，气候温和，光照充足，雨水充沛，无霜期长，春秋两季较短；常见洪涝、干旱、梅雨、台风、暴雨、寒潮等气象灾害；6至7月常有一段梅雨，雨热同季",
+    "年均温": "15.1°C（近 30 年平均 15°C 左右）",
+    "年降水量": "1,040 毫米左右（近 30 年 1,000—1,100 毫米，夏季雨量约占全年 40—50%）",
+    "年日照": "2,000—2,200 小时",
+    "说明": "以上为南通市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "通州境域初为长江口海域中几块相邻沙洲，南北朝中期出水，居民煮盐为业。后周显德五年（958年）建通州，因东北有大海通辽海诸夷、西南有长江连吴越楚蜀、内运渠道达齐鲁燕冀而得名。清雍正二年（1724年）升为通州直隶州，俗称南通州；民国元年（1912年）废州改称南通县。1949年后历属南通专区、南通地区、南通市；1993年1月撤销南通县设立县级通州市，2009年7月经国务院批准撤销通州市，设立南通市通州区。2019年2月获评「中国曲艺之乡」。",
   "timeline": [
@@ -111,11 +118,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/%E4%B8%89%E4%BA%9A%E5%8D%97%E5%B1%B1%E5%AF%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320612-1.jpg",
       "caption": "南山寺（通州区）",
       "credit": "caoyadong",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E4%BA%9A%E5%8D%97%E5%B1%B1%E5%AF%BA_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E4%BA%9A%E5%8D%97%E5%B1%B1%E5%AF%BA_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/08/%E4%B8%89%E4%BA%9A%E5%8D%97%E5%B1%B1%E5%AF%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

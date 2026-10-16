@@ -1,0 +1,70 @@
+{
+  "adcode": "130822",
+  "name": "兴隆县",
+  "alias": "",
+  "level": "county",
+  "parent": "130800",
+  "center": [
+    117.507098,
+    40.418525
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-9.3℃（承德市域值；1981−2010年间承德市的平均气象数据）",
+    "七月均温": "24.2℃（承德市域值；1981−2010年间承德市的平均气象数据）",
+    "年平均气温": "8.9℃（承德市域值；1981−2010年间承德市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "503.5 毫米（承德市域值；1981−2010年间承德市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "付将沟遗址",
+      "level": "全国重点文物保护单位",
+      "where": "承德市兴隆县",
+      "desc": "战国至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "兴隆县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兴隆县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "兴隆县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "承德市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:承德市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

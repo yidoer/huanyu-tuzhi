@@ -1,0 +1,72 @@
+{
+  "adcode": "610921",
+  "name": "汉阴县",
+  "alias": "",
+  "level": "county",
+  "parent": "610900",
+  "center": [
+    108.510946,
+    32.891121
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "3.5℃（安康市域值；1971年至2000年）",
+    "七月均温": "26.9℃（安康市域值；1971年至2000年）",
+    "年平均气温": "15.6℃（安康市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "814.3 毫米（安康市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "41.3℃（安康市域值；1971年至2000年）",
+    "极端最低气温": "-9.7℃（安康市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "凤堰梯田",
+      "level": "全国重点文物保护单位",
+      "where": "汉阴县",
+      "desc": "清至今；其他。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "汉阴县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汉阴县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "汉阴县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "安康市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:安康市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

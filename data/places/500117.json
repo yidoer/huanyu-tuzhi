@@ -1,0 +1,116 @@
+{
+  "adcode": "500117",
+  "name": "合川区",
+  "alias": "",
+  "level": "city",
+  "parent": "500000",
+  "center": [
+    106.265554,
+    29.990993
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（重庆市域值）",
+    "年均气温": "约 14–20℃；主城区年平均 18.8℃，城口 14.1℃，酉阳 15.2℃（重庆市域值）",
+    "年降水量": "大部分地区 1000–1350 毫米，5–9 月占全年约 70%（重庆市域值）",
+    "四季特征": "夏热冬暖，多雾寡照；主城区最热月均温 26–30℃，最冷月 6–9℃（重庆市域值）",
+    "雾日": "年平均雾日约 104 天，故称「雾都」（重庆市域值）",
+    "日照": "年日照时数仅约 1000 小时，日照百分率 20%–25%，为「三大火炉」之一（重庆市域值）",
+    "一月均温": "8.1℃（重庆市域值；1991年至2020年）",
+    "七月均温": "28.9℃（重庆市域值；1991年至2020年）",
+    "年平均气温": "18.8℃（重庆市域值；1991年至2020年）（各月均温算术平均）",
+    "极端最高气温": "43.7℃（重庆市域值；1991年至2020年）",
+    "极端最低气温": "-1.8℃（重庆市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "钓鱼城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "合川区",
+      "desc": "宋、元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "涞滩二佛寺摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "合川区",
+      "desc": "宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "育才学校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "合川区",
+      "desc": "1939—1945年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/500117-1.jpg",
+      "caption": "Diaoyu Fortress, 2017-09-23 02.jpg",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Diaoyu_Fortress,_2017-09-23_02.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Diaoyu_Fortress%2C_2017-09-23_02.jpg/1280px-Diaoyu_Fortress%2C_2017-09-23_02.jpg"
+    },
+    {
+      "src": "assets/img/500117-2.jpg",
+      "caption": "Diaoyu Fortress, 2017-09-23 32.jpg",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Diaoyu_Fortress,_2017-09-23_32.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Diaoyu_Fortress%2C_2017-09-23_32.jpg/1280px-Diaoyu_Fortress%2C_2017-09-23_32.jpg"
+    },
+    {
+      "src": "assets/img/500117-3.jpg",
+      "caption": "Diaoyu Fortress, 2017-09-23 38.jpg",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Diaoyu_Fortress,_2017-09-23_38.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Diaoyu_Fortress%2C_2017-09-23_38.jpg/1280px-Diaoyu_Fortress%2C_2017-09-23_38.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "合川区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/合川区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "合川区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "重庆市境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "重庆市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/重庆市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-15",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

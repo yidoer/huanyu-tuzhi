@@ -1,0 +1,48 @@
+{
+  "adcode": "511824",
+  "name": "石棉县",
+  "alias": "",
+  "level": "county",
+  "parent": "511800",
+  "center": [
+    102.35962,
+    29.234063
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "8.3℃（石棉(1981−2010)）",
+    "七月均温": "24.5℃（石棉(1981−2010)）",
+    "年平均气温": "17.1℃（石棉(1981−2010)）（各月均温算术平均）",
+    "年降水量": "815.6 毫米（石棉(1981−2010)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "石棉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/石棉县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "石棉县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/511800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

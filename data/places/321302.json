@@ -18,7 +18,14 @@
     "电话区号": "0527",
     "车牌": "苏N"
   },
-  "climate": {},
+  "climate": {
+    "一月均温": "1.1℃（1991–2020年间宿迁市宿豫区的平均气象数据）",
+    "七月均温": "27.3℃（1991–2020年间宿迁市宿豫区的平均气象数据）",
+    "年平均气温": "15.0℃（1991–2020年间宿迁市宿豫区的平均气象数据）",
+    "年降水量": "922.2 毫米（1991–2020年间宿迁市宿豫区的平均气象数据）",
+    "气候类型": "暖温带湿润季风气候",
+    "说明": "以上为宿迁市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "宿城因是宿迁的主城区而得名。秦置下相县，属泗水郡，治所在今宿迁市西南古城，《史记》载「项籍者，下相人也」，项羽为下相人。东晋时置宿预县，县城遗址在今宿城区郑楼镇古城山南麓。1996年撤销县级宿迁市设立地级宿迁市，原县级宿迁市分为宿城区、宿豫县；2004年撤销宿豫县设立宿豫区，其原所辖7个乡镇和泗阳县的5个乡镇以及泗洪县的1个乡镇划入宿城区；2013年6月宿豫区蔡集镇、王官集镇交由宿城区托管，其中蔡集镇于2021年3月正式划归宿城区。",
   "timeline": [
@@ -97,18 +104,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E5%AE%BF%E8%BF%81%E9%A1%B9%E7%8E%8B%E6%95%85%E9%87%8C%E8%8B%B1%E9%A3%8E%E9%98%81_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321302-1.jpg",
       "caption": "项王故里（宿城区）",
       "credit": "WeelStone",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%BF%E8%BF%81%E9%A1%B9%E7%8E%8B%E6%95%85%E9%87%8C%E8%8B%B1%E9%A3%8E%E9%98%81_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%BF%E8%BF%81%E9%A1%B9%E7%8E%8B%E6%95%85%E9%87%8C%E8%8B%B1%E9%A3%8E%E9%98%81_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E5%AE%BF%E8%BF%81%E9%A1%B9%E7%8E%8B%E6%95%85%E9%87%8C%E8%8B%B1%E9%A3%8E%E9%98%81_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/1952-09_%E9%AA%86%E9%A9%AC%E6%B9%96%E6%B3%84%E6%B0%B4%E9%97%B8_1952%E5%B9%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321302-2.png",
       "caption": "骆马湖（宿城区）",
       "credit": "《人民画报》",
       "license": "Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:1952-09_%E9%AA%86%E9%A9%AC%E6%B9%96%E6%B3%84%E6%B0%B4%E9%97%B8_1952%E5%B9%B4.png"
+      "source": "https://commons.wikimedia.org/wiki/File:1952-09_%E9%AA%86%E9%A9%AC%E6%B9%96%E6%B3%84%E6%B0%B4%E9%97%B8_1952%E5%B9%B4.png",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/77/1952-09_%E9%AA%86%E9%A9%AC%E6%B9%96%E6%B3%84%E6%B0%B4%E9%97%B8_1952%E5%B9%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

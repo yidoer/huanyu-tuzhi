@@ -18,7 +18,11 @@
     "方言": "闽南语漳州话",
     "政府驻地": "东铺头街道南昌路96号"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "南亚热带湿润季风气候（漳州市域值）",
+    "年均温": "21.3°C（漳州市域值）",
+    "年降水量": "1,604.4 毫米（漳州市域值）"
+  },
   "admin": "",
   "history": "古属漳州府龙溪县。1949年解放军占领漳州，1950年成立龙溪专区，今芗城区属之。1951年析龙溪县城关设县级漳州市。1985年龙溪地区改设地级漳州市，原县级漳州市改设芗城区。1996年析芗城区和龙海市部分区域设龙文区。",
   "timeline": [
@@ -69,11 +73,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/%E4%B8%89%E4%BA%9A%E5%8D%97%E5%B1%B1%E5%AF%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/350602-1.jpg",
       "caption": "南山寺（芗城区）",
       "credit": "caoyadong",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E4%BA%9A%E5%8D%97%E5%B1%B1%E5%AF%BA_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E4%BA%9A%E5%8D%97%E5%B1%B1%E5%AF%BA_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/08/%E4%B8%89%E4%BA%9A%E5%8D%97%E5%B1%B1%E5%AF%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -96,6 +101,13 @@
       "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "漳州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/漳州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-15",
       "tier": "S2"
     }
   ],

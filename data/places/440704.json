@@ -17,7 +17,9 @@
     "政府驻地": "江南街道（区人民政府驻东海路338号）",
     "邮编": "529000"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "地处华南亚热带，属海洋性南亚热带季风气候，温暖多雨，四季常春。年均降水2,000毫米，年均气温21.8℃，日照平均在1,700小时以上，无霜期在360天以上，终年无雪；夏季会有台风和暴雨，冬天最低约5℃，夏天最高约38℃。（江门市市域值）"
+  },
   "admin": "",
   "history": "明清时期今江海区域地归新会县潮连司辖。新中国成立后，江南、滘头、滘北、外海先后划归江门市。1984年7月9日经广东省人民政府批准设置江门市城区（县级建制），1994年8月10日更名为江门市江海区。2010年11月经国务院批准，江门高新区升格为国家高新区；2013年6月江门高新区与江海区合署办公。2015年7月调整为下辖外海、礼乐、江南3个街道。",
   "timeline": [
@@ -99,18 +101,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E6%B1%9F%E9%97%A8%E8%8E%B2%E5%B9%B3%E8%B7%AF%E7%89%87%E5%8C%BA%E9%9B%AA%E5%B3%B0%E5%AF%BA%E6%97%A7%E5%9D%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440704-1.jpg",
       "caption": "白水带风景区（江海区）",
       "credit": "Limingqimonkey",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E9%97%A8%E8%8E%B2%E5%B9%B3%E8%B7%AF%E7%89%87%E5%8C%BA%E9%9B%AA%E5%B3%B0%E5%AF%BA%E6%97%A7%E5%9D%80.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E9%97%A8%E8%8E%B2%E5%B9%B3%E8%B7%AF%E7%89%87%E5%8C%BA%E9%9B%AA%E5%B3%B0%E5%AF%BA%E6%97%A7%E5%9D%80.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E6%B1%9F%E9%97%A8%E8%8E%B2%E5%B9%B3%E8%B7%AF%E7%89%87%E5%8C%BA%E9%9B%AA%E5%B3%B0%E5%AF%BA%E6%97%A7%E5%9D%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E6%B1%9F%E9%97%A8%E6%B1%9F%E6%B5%B7%E5%8C%BA%E7%9A%84%E7%99%BD%E6%B0%B4%E5%B8%A6%E9%A3%8E%E6%99%AF%E5%8C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440704-2.jpg",
       "caption": "江海区",
       "credit": "luchangjiang~鲁昌江",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E9%97%A8%E6%B1%9F%E6%B5%B7%E5%8C%BA%E7%9A%84%E7%99%BD%E6%B0%B4%E5%B8%A6%E9%A3%8E%E6%99%AF%E5%8C%BA_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E9%97%A8%E6%B1%9F%E6%B5%B7%E5%8C%BA%E7%9A%84%E7%99%BD%E6%B0%B4%E5%B8%A6%E9%A3%8E%E6%99%AF%E5%8C%BA_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E6%B1%9F%E9%97%A8%E6%B1%9F%E6%B5%B7%E5%8C%BA%E7%9A%84%E7%99%BD%E6%B0%B4%E5%B8%A6%E9%A3%8E%E6%99%AF%E5%8C%BA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -127,6 +131,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "江门市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/江门市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

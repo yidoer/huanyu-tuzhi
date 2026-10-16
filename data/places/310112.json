@@ -1,0 +1,105 @@
+{
+  "adcode": "310112",
+  "name": "闵行区",
+  "alias": "",
+  "level": "city",
+  "parent": "310000",
+  "center": [
+    121.375972,
+    31.111658
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "4.9℃（閔行區 (平均數據1991–2020 極端數據1951至今)）",
+    "七月均温": "28.8℃（閔行區 (平均數據1991–2020 極端數據1951至今)）",
+    "年平均气温": "17.1℃（閔行區 (平均數據1991–2020 極端數據1951至今)）（各月均温算术平均）",
+    "年降水量": "1245.5 毫米（閔行區 (平均數據1991–2020 極端數據1951至今)）（各月合计）",
+    "极端最高气温": "40.9℃（閔行區 (平均數據1991–2020 極端數據1951至今)）",
+    "极端最低气温": "-11℃（閔行區 (平均數據1991–2020 極端數據1951至今)）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "上海马桥遗址",
+      "level": "全国重点文物保护单位",
+      "where": "闵行区",
+      "desc": "新石器时代至商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/上海市境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "谚语（沪谚）",
+      "level": "国家级（第三批，2011）",
+      "note": "民间文学类，项目编号 Ⅰ-125，申报地区或单位：上海市闵行区，保护单位：上海市闵行区浦江镇文化体育事业发展中心。"
+    },
+    {
+      "name": "狮舞（马桥手狮舞）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-5，申报地区或单位：上海市闵行区，保护单位：上海市闵行区马桥镇文化体育事业发展中心。"
+    },
+    {
+      "name": "民族乐器制作技艺（上海民族乐器制作技艺）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统技艺类，项目编号 Ⅷ-124，申报地区或单位：上海市闵行区，保护单位：上海民族乐器一厂有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/310112-1.jpg",
+      "caption": "Maqiaowenhuazhanshiguan.jpg",
+      "credit": "Brookqi",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Maqiaowenhuazhanshiguan.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Maqiaowenhuazhanshiguan.jpg/1280px-Maqiaowenhuazhanshiguan.jpg"
+    },
+    {
+      "src": "assets/img/310112-2.jpg",
+      "caption": "Maqiao Site.JPG",
+      "credit": "Fayhoo",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Maqiao_Site.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Maqiao_Site.JPG/1280px-Maqiao_Site.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "title": "闵行区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/闵行区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "闵行区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "上海市境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/上海市境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

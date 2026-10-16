@@ -16,7 +16,9 @@
     "GDP": "237.71 亿元（2021年，增长6.2%）",
     "别称": "粤梅"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，是南亚热带和中亚热带气候区的过渡地带；夏日长、冬日短，全年气温高、光照充足、雨水丰盈且集中（梅州市市域值）"
+  },
   "admin": "",
   "history": "梅县地区历史悠久，新石器时代已有人类居住。南朝齐析海阳县置程乡县，南汉时为敬州州治，北宋开宝四年（971年）敬州改称梅州后仍为州治；明洪武二年梅州废，属潮州府；清雍正十一年（1733年）程乡县升为嘉应直隶州，民国元年（1912年）改梅县。1988年梅县市分析为梅县和梅江区。2013年12月8日撤销梅县设立梅州市梅县区。",
   "timeline": [
@@ -111,25 +113,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%E5%8F%B6%E5%89%91%E8%8B%B1%E6%95%85%E5%B1%85_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441403-1.jpg",
       "caption": "叶剑英故居（梅县区）",
       "credit": "gdczjkk",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%8F%B6%E5%89%91%E8%8B%B1%E6%95%85%E5%B1%85_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8F%B6%E5%89%91%E8%8B%B1%E6%95%85%E5%B1%85_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%E5%8F%B6%E5%89%91%E8%8B%B1%E6%95%85%E5%B1%85_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/%E7%81%B5%E5%85%89%E5%AF%BA_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441403-2.jpg",
       "caption": "灵光寺（梅县区）",
       "credit": "CundiP",
       "license": "CC0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E7%81%B5%E5%85%89%E5%AF%BA_01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%81%B5%E5%85%89%E5%AF%BA_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/83/%E7%81%B5%E5%85%89%E5%AF%BA_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E4%B8%B4%E6%B5%B7%E5%B8%82%E5%8D%83%E4%BD%9B%E5%A1%94.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441403-3.jpg",
       "caption": "千佛塔（梅县区）",
       "credit": "Marcus Hsu  talk",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%B4%E6%B5%B7%E5%B8%82%E5%8D%83%E4%BD%9B%E5%A1%94.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%B4%E6%B5%B7%E5%B8%82%E5%8D%83%E4%BD%9B%E5%A1%94.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E4%B8%B4%E6%B5%B7%E5%B8%82%E5%8D%83%E4%BD%9B%E5%A1%94.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -146,6 +151,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "梅州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/梅州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

@@ -1,0 +1,70 @@
+{
+  "adcode": "653222",
+  "name": "墨玉县",
+  "alias": "",
+  "level": "county",
+  "parent": "653200",
+  "center": [
+    79.736629,
+    37.271511
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-3.9℃（和田地区域值；1981−2010年间和田市的平均气象数据）",
+    "七月均温": "25.8℃（和田地区域值；1981−2010年间和田市的平均气象数据）",
+    "年平均气温": "13.0℃（和田地区域值；1981−2010年间和田市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "44.1 毫米（和田地区域值；1981−2010年间和田市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "麻扎塔格戍堡址",
+      "level": "全国重点文物保护单位",
+      "where": "墨玉县",
+      "desc": "；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "墨玉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/墨玉县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "墨玉县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/653200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "和田市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:和田市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新疆维吾尔自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

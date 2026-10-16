@@ -1,0 +1,259 @@
+{
+  "adcode": "361100",
+  "name": "上饶市",
+  "alias": "",
+  "level": "city",
+  "parent": "360000",
+  "center": [
+    117.971185,
+    28.44442
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.1℃（1981年至2010年）",
+    "七月均温": "28.9℃（1981年至2010年）",
+    "年平均气温": "17.9℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1848 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "上饶集中营旧址 * 茅家岭监狱旧址 * 周田监狱旧址 * 李村监狱旧址 * 七峰岩监狱旧址",
+      "level": "全国重点文物保护单位",
+      "where": "上饶市",
+      "desc": "1941—1942年；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "社山头遗址",
+      "level": "全国重点文物保护单位",
+      "where": "广丰县",
+      "desc": "新石器时代至周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙溪祝氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "广丰县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "十都王家大屋",
+      "level": "全国重点文物保护单位",
+      "where": "上饶市广丰区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "包家金矿遗址",
+      "level": "全国重点文物保护单位",
+      "where": "上饶县",
+      "desc": "唐至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龚氏宗祠两牌楼及浣纱记石雕",
+      "level": "全国重点文物保护单位",
+      "where": "上饶县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "五府山银铅矿遗址",
+      "level": "全国重点文物保护单位",
+      "where": "上饶市广信区",
+      "desc": "唐宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三清山古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "玉山县、德兴市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "官溪胡氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "玉山县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "玉山考棚",
+      "level": "全国重点文物保护单位",
+      "where": "玉山县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鹅湖书院",
+      "level": "全国重点文物保护单位",
+      "where": "铅山县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "闽浙赣省委机关旧址 含 * 闽浙赣省政府旧址 * 闽浙赣省军区司令部旧址 * 红场旧址 * 中国工农红军学校第五分校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "横峰县",
+      "desc": "1932—1934年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南岩石窟",
+      "level": "全国重点文物保护单位",
+      "where": "弋阳县",
+      "desc": "宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永福寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "鄱阳县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "仙人洞、吊桶环遗址",
+      "level": "全国重点文物保护单位",
+      "where": "万年县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "清华彩虹桥",
+      "level": "全国重点文物保护单位",
+      "where": "婺源县",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "婺源宗祠 * 篁村余氏宗祠 * 阳春方氏宗祠 * 汪口俞氏宗祠 * 黄村经义堂 * 洪村光裕堂 * 西冲敦伦堂 * 豸峰成义堂",
+      "level": "全国重点文物保护单位",
+      "where": "婺源县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "理坑村民居",
+      "level": "全国重点文物保护单位",
+      "where": "婺源县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "凤山查氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "婺源县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "新源俞氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "婺源县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "银山银矿遗址",
+      "level": "全国重点文物保护单位",
+      "where": "德兴市",
+      "desc": "唐、宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "361102",
+      "name": "信州区"
+    },
+    {
+      "adcode": "361103",
+      "name": "广丰区"
+    },
+    {
+      "adcode": "361104",
+      "name": "广信区"
+    },
+    {
+      "adcode": "361123",
+      "name": "玉山县"
+    },
+    {
+      "adcode": "361124",
+      "name": "铅山县"
+    },
+    {
+      "adcode": "361125",
+      "name": "横峰县"
+    },
+    {
+      "adcode": "361126",
+      "name": "弋阳县"
+    },
+    {
+      "adcode": "361127",
+      "name": "余干县"
+    },
+    {
+      "adcode": "361128",
+      "name": "鄱阳县"
+    },
+    {
+      "adcode": "361129",
+      "name": "万年县"
+    },
+    {
+      "adcode": "361130",
+      "name": "婺源县"
+    },
+    {
+      "adcode": "361181",
+      "name": "德兴市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "上饶市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/上饶市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "上饶市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/361100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "上饶市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:上饶市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

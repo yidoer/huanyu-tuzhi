@@ -1,0 +1,57 @@
+{
+  "adcode": "450327",
+  "name": "灌阳县",
+  "alias": "",
+  "level": "county",
+  "parent": "450300",
+  "center": [
+    111.160248,
+    25.489098
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "8.4℃（桂林市域值；1991年至2020年）",
+    "七月均温": "28.4℃（桂林市域值；1991年至2020年）",
+    "年平均气温": "19.5℃（桂林市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1988 毫米（桂林市域值；1991年至2020年）（各月合计）",
+    "极端最高气温": "40.3℃（桂林市域值；1991年至2020年）",
+    "极端最低气温": "-4.9℃（桂林市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "灌阳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/灌阳县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "灌阳县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "桂林市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/桂林市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

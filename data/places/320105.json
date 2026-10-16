@@ -20,7 +20,9 @@
     "车牌": "苏A",
     "政府驻地": "沙洲街道江东中路269号"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润气候"
+  },
   "admin": "",
   "history": "「建邺」是南京在西晋时的旧称，建邺区源于民国时期的第五区（城西区）。",
   "timeline": [],
@@ -92,11 +94,12 @@
       "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E5%8D%97%E4%BA%AC%E7%BB%BF%E5%8D%9A%E5%9B%AD%E5%AE%81%E6%B3%A2%E5%9B%AD_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E9%81%87%E9%9A%BE%E5%90%8C%E8%83%9E%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%A2%93%E5%9C%B0%E5%B9%BF%E5%9C%BA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320105-3.jpg",
       "caption": "侵华日军南京大屠杀遇难同胞纪念馆（建邺区）",
       "credit": "Litanwei",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E9%81%87%E9%9A%BE%E5%90%8C%E8%83%9E%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%A2%93%E5%9C%B0%E5%B9%BF%E5%9C%BA.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E9%81%87%E9%9A%BE%E5%90%8C%E8%83%9E%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%A2%93%E5%9C%B0%E5%B9%BF%E5%9C%BA.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E9%81%87%E9%9A%BE%E5%90%8C%E8%83%9E%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%A2%93%E5%9C%B0%E5%B9%BF%E5%9C%BA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

@@ -15,7 +15,13 @@
     "人口": "第七次人口普查 624,655 人（2020 年）",
     "GDP": "637.8 亿元"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候",
+    "年均温": "15.9°C",
+    "年降水量": "1,168.6 毫米",
+    "年日照": "2,017.0 小时",
+    "说明": "以上为嘉兴市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "南湖区原名秀城区。1993年11月嘉兴城区更名为秀城区，2005年5月17日更名为南湖区。2026年7月，原新兴街道、新嘉街道及解放街道部分社区合并为禾兴街道，原南湖街道、建设街道和解放街道剩余区域合并为新的南湖街道。",
   "timeline": [],
@@ -49,18 +55,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E5%98%89%E5%85%B4%E5%AD%90%E5%9F%8E%E9%81%97%E5%9D%80%2C_2021-10-30_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330402-1.jpg",
       "caption": "嘉兴子城遗址（南湖区）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E5%85%B4%E5%AD%90%E5%9F%8E%E9%81%97%E5%9D%80,_2021-10-30_01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E5%85%B4%E5%AD%90%E5%9F%8E%E9%81%97%E5%9D%80,_2021-10-30_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E5%98%89%E5%85%B4%E5%AD%90%E5%9F%8E%E9%81%97%E5%9D%80%2C_2021-10-30_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Former_Residence_of_Shen_Junru_02_2013-11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330402-2.jpg",
       "caption": "沈钧儒故居（南湖区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Shen_Junru_02_2013-11.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Shen_Junru_02_2013-11.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Former_Residence_of_Shen_Junru_02_2013-11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

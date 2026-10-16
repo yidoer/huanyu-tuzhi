@@ -17,7 +17,13 @@
     "政府驻地": "邗上街道邗江中路 338 号",
     "邮政编码": "225000"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候（亚热带季风气候）",
+    "特征": "四季分明，降雨充沛，气候温润，自然条件较为优越",
+    "年均温": "15.7°C",
+    "年降水量": "1,043.4 毫米",
+    "说明": "以上为扬州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "邗江因吴王夫差开邗沟、筑邗城而得名，已有2,500多年历史；区名得自邗沟——隋炀帝大业中贯通的隋唐大运河之南段。",
   "timeline": [],
@@ -53,31 +59,41 @@
       "source": "https://zh.wikipedia.org/wiki/邗江区"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "汪喜孙",
+      "era": "清",
+      "note": "一名喜苟，字孟慈，號甘泉，揚州府甘泉縣（今江蘇省揚州市邗江縣）人。汪中之子，汪中病逝時，年僅九歲。精於经学、史学，爲揚州學派人物。嘉慶十二年（1807年）舉人，因捐貲為內閣中書，後由戶部员外郎出京擔任懷慶（今河南省沁陽縣）知府，「只知忠爱，不恤身家」。",
+      "source": "https://zh.wikipedia.org/wiki/汪喜孫"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/%E8%8E%B2%E8%8A%B1%E6%A1%A5%E5%92%8C%E7%99%BD%E5%A1%94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321003-1.jpg",
       "caption": "莲花桥和白塔（邗江区）",
       "credit": "Zhou Guanhuai",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E8%8E%B2%E8%8A%B1%E6%A1%A5%E5%92%8C%E7%99%BD%E5%A1%94.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8E%B2%E8%8A%B1%E6%A1%A5%E5%92%8C%E7%99%BD%E5%A1%94.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/44/%E8%8E%B2%E8%8A%B1%E6%A1%A5%E5%92%8C%E7%99%BD%E5%A1%94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Daming_temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321003-2.jpg",
       "caption": "扬州大明寺（邗江区）",
       "credit": "Gisling",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Daming_temple.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Daming_temple.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Daming_temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/City_Study_of_Yangzhou%2C_Mingyue_Lake_at_night%2C_Aug_2022.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321003-3.webp",
       "caption": "明月湖（邗江区）",
       "credit": "内存溢出的猫",
       "license": "CC BY 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:City_Study_of_Yangzhou,_Mingyue_Lake_at_night,_Aug_2022.webp"
+      "source": "https://commons.wikimedia.org/wiki/File:City_Study_of_Yangzhou,_Mingyue_Lake_at_night,_Aug_2022.webp",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/02/City_Study_of_Yangzhou%2C_Mingyue_Lake_at_night%2C_Aug_2022.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

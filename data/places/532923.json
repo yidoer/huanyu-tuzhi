@@ -1,0 +1,84 @@
+{
+  "adcode": "532923",
+  "name": "祥云县",
+  "alias": "",
+  "level": "county",
+  "parent": "532900",
+  "center": [
+    100.554025,
+    25.477072
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "8.1℃（祥云县气象数据）",
+    "七月均温": "19.6℃（祥云县气象数据）",
+    "年平均气温": "14.8℃（祥云县气象数据）（各月均温算术平均）",
+    "年降水量": "822.5 毫米（祥云县气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "水目寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"532923\" | 祥云县",
+      "desc": "唐-明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "云南驿古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"532923\" | 祥云县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大波那遗址",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"532923\" | 祥云县",
+      "desc": "春秋至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天峰山古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"532923\" | 祥云县",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "祥云县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/祥云县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "祥云县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/532900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -17,7 +17,9 @@
     "下辖": "9 个街道、9 个镇、9 个乡（含金华经济技术开发区所辖部分）",
     "方言": "东部通用金华话，西部原汤溪县地区通用汤溪话，西南部山区有山客话"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候"
+  },
   "admin": "",
   "history": "区境春秋属越国，秦始皇时属会稽郡乌伤县。东汉献帝初平三年（192年）分乌伤南乡置长山县，因县东北长山（金华山）得名；三国吴宝鼎元年（266年）置东阳郡，郡治即在长山。隋开皇十八年（598年）县更名金华县，此后历为婺州、婺州路、宁越府、金华府治所在，明清五百五十年间均为金华府治。1949年5月解放军占领金华后设金华县，10月析城区设金华市。1985年撤地建市，原金华市分设婺城区与金华县；2000年撤销金华县扩大婺城区并设立金东区，汤溪等14个乡镇划入婺城区。2004年区政府驻地由城中街道西移至白龙桥镇婺城新区。",
   "timeline": [
@@ -110,18 +112,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/%E7%9F%B3%E6%A5%A0%E5%A1%98%E5%BE%90%E6%B0%8F%E5%AE%97%E7%A5%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330702-1.jpg",
       "caption": "石楠塘徐氏宗祠（婺城区）",
       "credit": "HorsefaCe",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E6%A5%A0%E5%A1%98%E5%BE%90%E6%B0%8F%E5%AE%97%E7%A5%A0.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E6%A5%A0%E5%A1%98%E5%BE%90%E6%B0%8F%E5%AE%97%E7%A5%A0.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/22/%E7%9F%B3%E6%A5%A0%E5%A1%98%E5%BE%90%E6%B0%8F%E5%AE%97%E7%A5%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E4%B9%9D%E5%B3%B0%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Jiufeng_Mountain_Park_-_2016.03_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330702-2.jpg",
       "caption": "九峰山（婺城区）",
       "credit": "Chen Huang",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E5%B3%B0%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Jiufeng_Mountain_Park_-_2016.03_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E5%B3%B0%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Jiufeng_Mountain_Park_-_2016.03_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E4%B9%9D%E5%B3%B0%E5%B1%B1%E5%85%AC%E5%9B%AD_-_Jiufeng_Mountain_Park_-_2016.03_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

@@ -1,0 +1,70 @@
+{
+  "adcode": "540328",
+  "name": "芒康县",
+  "alias": "",
+  "level": "county",
+  "parent": "540300",
+  "center": [
+    98.596444,
+    29.686615
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-5.3℃（芒康 (1981−2010)）",
+    "七月均温": "12℃（芒康 (1981−2010)）",
+    "年平均气温": "3.9℃（芒康 (1981−2010)）（各月均温算术平均）",
+    "年降水量": "590.2 毫米（芒康 (1981−2010)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "芒康县盐井古盐田",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市芒康县",
+      "desc": "唐至中华人民共和国；其他。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "囊巴朗则石雕",
+      "level": "全国重点文物保护单位",
+      "where": "昌都市芒康县",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "芒康县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/芒康县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "芒康县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/540300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "西藏自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

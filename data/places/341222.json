@@ -21,7 +21,13 @@
     "美誉": "中国书画艺术之乡",
     "物产": "全国重要的西药交易市场；出产中药材薄荷、桔梗、板蓝根"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "暖温带半湿润季风气候（阜阳市域值；地处亚热带和暖温带的过渡区域）",
+    "年均气温": "15℃ 左右（阜阳市域值）",
+    "年降水量": "910 毫米左右（阜阳市域值）",
+    "无霜期": "220 天（阜阳市域值）",
+    "四季特征": "四季分明，雨量适中，光照充足；降水、温度的年际与年内变化受季风影响较大（阜阳市域值）"
+  },
   "admin": "太和县下辖 30 个镇、1 个乡：城关镇、旧县镇、税镇镇、皮条孙镇、原墙镇、倪邱镇、李兴镇、大新镇、肖口镇、关集镇、三塔镇、双浮镇、蔡庙镇、三堂镇、苗老集镇、赵庙镇、宫集镇、坟台镇、洪山镇、清浅镇、五星镇、高庙镇、桑营镇、大庙集镇、阮桥镇、双庙镇、胡总镇、郭庙镇、二郎镇、马集镇；赵集乡。另有太和经济开发区。",
   "history": "太和古为豫州之域。春秋属宋，为鹿上，宋襄公十二年（公元前 639 年）宋与齐、楚为鹿上之盟；战国属魏，苏秦说魏襄王「南有新郪」，即指本地，后归楚。秦统一后置新阳县，属颍川郡。\n\n汉高祖二年（前 205 年）益封汝阴侯夏侯婴细阳千户；高后二年（前 182 年）封赵王张敖子寿为乐昌侯；宣帝地节四年（前 66 年）封外戚王武为乐昌侯；东汉光武建武十一年（35 年）封陈彭子陈遵为细阳侯，建武十七年（41 年）以军功封郭亮为新妻侯，章帝建初四年（79 年）徙封殷后宋公于新妻。三国时属魏，废宋公国为宋县，景初二年（238 年）隶属谯郡。晋废细阳，武帝泰始二年（266 年）将宋县改属汝阴郡。宋、齐属西汝阴郡，北魏太和间（477—499 年）废宋县，梁置陈留县，隋改陈留为颍阳县。\n\n唐贞观元年（627 年）废颍阳并入汝阴，境内置百尺镇（今原墙）。宋开宝六年（973 年）于汝阴县百尺镇置万寿县，属颍州；宣和元年（1119 年）更名泰和县，移县治于沙河北岸（今旧县镇）。元至元二年（1265 年）省泰和入颍州，大德八年（1304 年）复置县，改「泰」为「太」，寓意「太平祥和，政通人和」，县治迁于今地，属颍州，后属汝宁府。明属凤阳府颍州；清雍正二年改属亳州；民国三年（1914 年）属淮泗道，后改安徽省第七行政督察区。\n\n1946 年第二次国共内战开始，县境北部属鹿毫太县，东北部属阜北县；1948 年共产党军队占领全境，成立太和县。1949 年属皖北行署阜阳专区，1951 年属安徽省阜阳专区。1959 年 1 月与界首合为首太县，同年 4 月恢复太和县。",
   "timeline": [
@@ -260,21 +266,21 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Anhui_Fuyang_Taihe_Banmian.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/341222-1.jpg",
       "caption": "Anhui Fuyang Taihe Banmian（太和县）",
       "credit": "Huihermit",
       "license": "CC0",
       "source": "https://commons.wikimedia.org/wiki/File:Anhui_Fuyang_Taihe_Banmian.jpeg"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Anhui_Fuyang_Taihe_County_Goats.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/341222-2.jpg",
       "caption": "Anhui Fuyang Taihe County Goats（太和县）",
       "credit": "Huihermit",
       "license": "CC0",
       "source": "https://commons.wikimedia.org/wiki/File:Anhui_Fuyang_Taihe_County_Goats.jpeg"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Anhui_Fuyang_Taihe_County_Small_Rural_House.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/341222-3.jpg",
       "caption": "Anhui Fuyang Taihe County Small Rural House（太和县）",
       "credit": "Huihermit",
       "license": "CC0",
@@ -343,6 +349,13 @@
       "url": "https://zh.wikipedia.org/wiki/界首市",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-13",
+      "tier": "S2"
+    },
+    {
+      "title": "阜阳市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/阜阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-15",
       "tier": "S2"
     }
   ],

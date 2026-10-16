@@ -1,0 +1,186 @@
+{
+  "adcode": "130682",
+  "name": "定州市",
+  "alias": "",
+  "level": "county",
+  "parent": "130600",
+  "center": [
+    114.991389,
+    38.517602
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-3.2℃（保定市域值；1971年至2000年）",
+    "七月均温": "26.8℃（保定市域值；1971年至2000年）",
+    "年平均气温": "12.9℃（保定市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "512.5 毫米（保定市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "41.6℃（保定市域值；1971年至2000年）",
+    "极端最低气温": "-19.6℃（保定市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：冀中笙管乐（子位吹歌）（传统音乐，第二批，2008，扩展项目）、道教音乐（花张蒙道教音乐）（传统音乐，第四批，2014，扩展项目）、秧歌戏（定州秧歌戏）（传统戏剧，第一批，2006，新增项目）、缂丝织造技艺（定州缂丝织造技艺）（传统技艺，第五批，2021，新增项目）、中医传统制剂方法（金牛眼药制作技艺）（传统医药，第四批，2014，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "定县开元寺塔（料敌塔）",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "北宋；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "汉中山王墓",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "定州贡院",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "静志寺塔基地宫",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "净众院塔基地宫",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大道观玉皇殿",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "晏阳初旧居",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "1926—1936年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "定州清真寺",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "定州文庙",
+      "level": "全国重点文物保护单位",
+      "where": "保定市定州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "冀中笙管乐（子位吹歌）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-59，申报地区或单位：河北省定州市，保护单位：定州市文化馆。"
+    },
+    {
+      "name": "道教音乐（花张蒙道教音乐）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统音乐类，项目编号 Ⅱ-139，申报地区或单位：河北省定州市，保护单位：定州市文化馆。"
+    },
+    {
+      "name": "秧歌戏（定州秧歌戏）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-70，申报地区或单位：河北省定州市，保护单位：定州市文化馆。"
+    },
+    {
+      "name": "缂丝织造技艺（定州缂丝织造技艺）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-245，申报地区或单位：河北省保定市定州市，保护单位：定州市文化馆。"
+    },
+    {
+      "name": "中医传统制剂方法（金牛眼药制作技艺）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-4，申报地区或单位：河北省定州市，保护单位：河北金牛原大药业科技有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/130682-1.jpg",
+      "caption": "定州贡院 - panoramio.jpg",
+      "credit": "陈宏宇",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9A%E5%B7%9E%E8%B4%A1%E9%99%A2_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/%E5%AE%9A%E5%B7%9E%E8%B4%A1%E9%99%A2_-_panoramio.jpg/1280px-%E5%AE%9A%E5%B7%9E%E8%B4%A1%E9%99%A2_-_panoramio.jpg"
+    },
+    {
+      "src": "assets/img/130682-2.jpg",
+      "caption": "Dingzhou Examination Hall, 2020-09-07 04.jpg",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dingzhou_Examination_Hall,_2020-09-07_04.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Dingzhou_Examination_Hall%2C_2020-09-07_04.jpg/1280px-Dingzhou_Examination_Hall%2C_2020-09-07_04.jpg"
+    },
+    {
+      "src": "assets/img/130682-3.jpg",
+      "caption": "Dingzhou Examination Hall, 2020-09-07 03.jpg",
+      "credit": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dingzhou_Examination_Hall,_2020-09-07_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Dingzhou_Examination_Hall%2C_2020-09-07_03.jpg/1280px-Dingzhou_Examination_Hall%2C_2020-09-07_03.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "定州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/定州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "定州市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "保定市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:保定市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

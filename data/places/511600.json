@@ -1,0 +1,145 @@
+{
+  "adcode": "511600",
+  "name": "广安市",
+  "alias": "",
+  "level": "city",
+  "parent": "510000",
+  "center": [
+    106.633369,
+    30.456398
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.6℃（1981年至2010年）",
+    "七月均温": "27.2℃（1981年至2010年）",
+    "年平均气温": "17.3℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1095.1 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：滑竿（华蓥山滑竿抬幺妹）（传统体育、游艺与杂技，第五批，2021，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "邓小平故居",
+      "level": "全国重点文物保护单位",
+      "where": "广安市",
+      "desc": "近代；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "广安白塔",
+      "level": "全国重点文物保护单位",
+      "where": "广安市",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "冲相寺摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "广安市",
+      "desc": "隋至清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宝箴塞",
+      "level": "全国重点文物保护单位",
+      "where": "武胜县",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "安丙家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "华蓥市",
+      "desc": "南宋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "滑竿（华蓥山滑竿抬幺妹）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-100，申报地区或单位：四川省广安市，保护单位：华蓥市文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "511602",
+      "name": "广安区"
+    },
+    {
+      "adcode": "511603",
+      "name": "前锋区"
+    },
+    {
+      "adcode": "511621",
+      "name": "岳池县"
+    },
+    {
+      "adcode": "511622",
+      "name": "武胜县"
+    },
+    {
+      "adcode": "511623",
+      "name": "邻水县"
+    },
+    {
+      "adcode": "511681",
+      "name": "华蓥市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/511600-1.jpg",
+      "caption": "广安白塔照片.jpg",
+      "credit": "Nekitarc",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%AE%89%E7%99%BD%E5%A1%94%E7%85%A7%E7%89%87.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E5%B9%BF%E5%AE%89%E7%99%BD%E5%A1%94%E7%85%A7%E7%89%87.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "广安市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广安市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广安市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/511600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "广安市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:广安市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

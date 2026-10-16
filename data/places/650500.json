@@ -1,0 +1,185 @@
+{
+  "adcode": "650500",
+  "name": "哈密市",
+  "alias": "",
+  "level": "city",
+  "parent": "650000",
+  "center": [
+    93.51316,
+    42.833248
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-9.8℃（1981−2010年间哈密市的平均气象数据）",
+    "七月均温": "26.8℃（1981−2010年间哈密市的平均气象数据）",
+    "年平均气温": "10.2℃（1981−2010年间哈密市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "43.6 毫米（1981−2010年间哈密市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "白杨沟佛寺遗址",
+      "level": "全国重点文物保护单位",
+      "where": "哈密市",
+      "desc": "唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "焉不拉克古墓群",
+      "level": "全国重点文物保护单位",
+      "where": "哈密市",
+      "desc": "青铜时代；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "五堡墓群",
+      "level": "全国重点文物保护单位",
+      "where": "哈密市",
+      "desc": "；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "哈密回王墓",
+      "level": "全国重点文物保护单位",
+      "where": "哈密市",
+      "desc": "；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "哈密境内烽燧遗址",
+      "level": "全国重点文物保护单位",
+      "where": "哈密市、巴里坤哈萨克自治县、伊吾县",
+      "desc": "唐至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "拉甫却克古城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "哈密市伊州区",
+      "desc": "唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "焕彩沟石刻",
+      "level": "全国重点文物保护单位",
+      "where": "哈密市伊州区",
+      "desc": "东汉、唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大河古城",
+      "level": "全国重点文物保护单位",
+      "where": "巴里坤哈萨克自治县",
+      "desc": "唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "岳公台—西黑沟遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "巴里坤哈萨克自治县",
+      "desc": "春秋至战国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石人子沟遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "巴里坤哈萨克自治县",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "巴里坤故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "巴里坤哈萨克自治县",
+      "desc": "清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "拜其尔墓地",
+      "level": "全国重点文物保护单位",
+      "where": "伊吾县",
+      "desc": "青铜时代；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "650502",
+      "name": "伊州区"
+    },
+    {
+      "adcode": "650521",
+      "name": "巴里坤哈萨克自治县"
+    },
+    {
+      "adcode": "650522",
+      "name": "伊吾县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/650500-1.jpg",
+      "caption": "哈密回王墓.jpg",
+      "credit": "Yanxutong1215",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%AF%86%E5%9B%9E%E7%8E%8B%E5%A2%93.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/%E5%93%88%E5%AF%86%E5%9B%9E%E7%8E%8B%E5%A2%93.jpg/1280px-%E5%93%88%E5%AF%86%E5%9B%9E%E7%8E%8B%E5%A2%93.jpg"
+    },
+    {
+      "src": "assets/img/650500-2.jpg",
+      "caption": "哈密艾提尕尔清真寺.jpg",
+      "credit": "Yanxutong1215",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%AF%86%E8%89%BE%E6%8F%90%E5%B0%95%E5%B0%94%E6%B8%85%E7%9C%9F%E5%AF%BA.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%E5%93%88%E5%AF%86%E8%89%BE%E6%8F%90%E5%B0%95%E5%B0%94%E6%B8%85%E7%9C%9F%E5%AF%BA.jpg/1280px-%E5%93%88%E5%AF%86%E8%89%BE%E6%8F%90%E5%B0%95%E5%B0%94%E6%B8%85%E7%9C%9F%E5%AF%BA.jpg"
+    },
+    {
+      "src": "assets/img/650500-3.jpg",
+      "caption": "20220213-哈密境内烽燧遗址-砂墩子烽火台-01.png",
+      "credit": "Saigyouji-Noriko",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20220213-%E5%93%88%E5%AF%86%E5%A2%83%E5%86%85%E7%83%BD%E7%87%A7%E9%81%97%E5%9D%80-%E7%A0%82%E5%A2%A9%E5%AD%90%E7%83%BD%E7%81%AB%E5%8F%B0-01.png",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/20220213-%E5%93%88%E5%AF%86%E5%A2%83%E5%86%85%E7%83%BD%E7%87%A7%E9%81%97%E5%9D%80-%E7%A0%82%E5%A2%A9%E5%AD%90%E7%83%BD%E7%81%AB%E5%8F%B0-01.png/1280px-20220213-%E5%93%88%E5%AF%86%E5%A2%83%E5%86%85%E7%83%BD%E7%87%A7%E9%81%97%E5%9D%80-%E7%A0%82%E5%A2%A9%E5%AD%90%E7%83%BD%E7%81%AB%E5%8F%B0-01.png"
+    }
+  ],
+  "sources": [
+    {
+      "title": "哈密市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/哈密市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "哈密市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/650500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "哈密市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:哈密市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新疆维吾尔自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

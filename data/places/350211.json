@@ -15,7 +15,14 @@
     "人口": "2020年第七次全国人口普查常住人口1,036,987人",
     "行政建制": "下辖4个街道、2个镇、3个类似乡级单位"
   },
-  "climate": {},
+  "climate": {
+    "一月均温": "13.1℃（廈門(平均數據1991–2020 極端數據1951至今)）",
+    "七月均温": "28.3℃（廈門(平均數據1991–2020 極端數據1951至今)）",
+    "年平均气温": "21.1℃（廈門(平均數據1991–2020 極端數據1951至今)）（各月均温算术平均）",
+    "年降水量": "1301.2 毫米（廈門(平均數據1991–2020 極端數據1951至今)）（各月合计）",
+    "极端最高气温": "39.6℃（廈門(平均數據1991–2020 極端數據1951至今)）",
+    "极端最低气温": "0.1℃（廈門(平均數據1991–2020 極端數據1951至今)）"
+  },
   "admin": "",
   "history": "历史上长期属同安县，明洪武二十三年（1390年）设高浦守御千户所（今杏林街道高浦社区）。1987年8月厦门市郊区部分区域划给开元区、思明区及新设的湖里区，同时更名为集美区。2003年4月26日国务院批准杏林区更名海沧区，同时将杏林街道和杏林镇划归集美区管辖；2004年撤销杏林镇设立杏滨街道。",
   "timeline": [
@@ -95,11 +102,12 @@
       "origin": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E5%8D%97%E8%96%B0%E6%A5%BC%E5%A4%9C%E6%99%AF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E5%8E%A6%E9%97%A8%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/350211-2.jpg",
       "caption": "集美学村（集美区）",
       "credit": "DragonSamYU",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%8E%A6%E9%97%A8%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91_01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8E%A6%E9%97%A8%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E5%8E%A6%E9%97%A8%E9%9B%86%E7%BE%8E%E5%AD%A6%E6%9D%91_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
       "src": "assets/img/350211-3.jpg",
@@ -128,6 +136,13 @@
     {
       "title": "福建省境内的全国重点文物保护单位列表 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/福建省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "厦门市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/厦门市",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

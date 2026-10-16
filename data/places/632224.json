@@ -1,0 +1,55 @@
+{
+  "adcode": "632224",
+  "name": "刚察县",
+  "alias": "",
+  "level": "county",
+  "parent": "632200",
+  "center": [
+    100.138417,
+    37.326263
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-17.7℃（海北藏族自治州域值；1971年至2000年）",
+    "七月均温": "10.4℃（海北藏族自治州域值；1971年至2000年）",
+    "年平均气温": "-2.7℃（海北藏族自治州域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "292.9 毫米（海北藏族自治州域值；1971年至2000年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "刚察县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/刚察县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "刚察县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/632200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "海晏县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:海晏县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

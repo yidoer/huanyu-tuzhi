@@ -1,0 +1,137 @@
+{
+  "adcode": "652902",
+  "name": "库车市",
+  "alias": "",
+  "level": "county",
+  "parent": "652900",
+  "center": [
+    82.96304,
+    41.717141
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "年降水量": "74.6 毫米（1971年至2000年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "库木吐喇千佛洞 含托乎拉克艾肯石窟",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "南北朝—宋；石窟寺。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "苏巴什佛寺遗址 含阿艾石窟",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "南北朝—唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "森木塞姆千佛洞 含玛扎伯哈石窟",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "晋—宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "克孜尔尕哈烽燧",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "克孜尔尕哈石窟",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龟兹故城",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "西汉至宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "唐王城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "库车友谊路墓群",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "晋、十六国；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "默拉纳额什丁麻扎",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "明；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "库车大寺",
+      "level": "全国重点文物保护单位",
+      "where": "库车市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乌什吐尔和夏合吐尔遗址",
+      "level": "全国重点文物保护单位",
+      "where": "库车市、新和县",
+      "desc": "晋至宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "库车市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/库车市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "库车市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/652900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "库车县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:库车县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新疆维吾尔自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

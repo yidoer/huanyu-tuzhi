@@ -1,0 +1,88 @@
+{
+  "adcode": "450326",
+  "name": "永福县",
+  "alias": "",
+  "level": "county",
+  "parent": "450300",
+  "center": [
+    109.989208,
+    24.986692
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "8.4℃（桂林市域值；1991年至2020年）",
+    "七月均温": "28.4℃（桂林市域值；1991年至2020年）",
+    "年平均气温": "19.5℃（桂林市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1988 毫米（桂林市域值；1991年至2020年）（各月合计）",
+    "极端最高气温": "40.3℃（桂林市域值；1991年至2020年）",
+    "极端最低气温": "-4.9℃（桂林市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "永宁州城城墙",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "永福县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "百寿岩石刻",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "永福县",
+      "desc": "宋至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/450326-1.jpg",
+      "caption": "桂林永福的百寿古城 - panoramio.jpg",
+      "credit": "Joseph Yu",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%A1%82%E6%9E%97%E6%B0%B8%E7%A6%8F%E7%9A%84%E7%99%BE%E5%AF%BF%E5%8F%A4%E5%9F%8E_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%E6%A1%82%E6%9E%97%E6%B0%B8%E7%A6%8F%E7%9A%84%E7%99%BE%E5%AF%BF%E5%8F%A4%E5%9F%8E_-_panoramio.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "永福县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/永福县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "永福县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "桂林市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/桂林市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

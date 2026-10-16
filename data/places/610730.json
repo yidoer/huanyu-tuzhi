@@ -1,0 +1,57 @@
+{
+  "adcode": "610730",
+  "name": "佛坪县",
+  "alias": "",
+  "level": "county",
+  "parent": "610700",
+  "center": [
+    107.988582,
+    33.520745
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "2.8℃（汉中市域值；1981年至2010年）",
+    "七月均温": "25.6℃（汉中市域值；1981年至2010年）",
+    "年平均气温": "14.7℃（汉中市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "837.9 毫米（汉中市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "38.4℃（汉中市域值；1981年至2010年）",
+    "极端最低气温": "-10.1℃（汉中市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "佛坪县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/佛坪县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "佛坪县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "汉中市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:汉中市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

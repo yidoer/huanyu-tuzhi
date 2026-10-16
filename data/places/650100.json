@@ -1,0 +1,198 @@
+{
+  "adcode": "650100",
+  "name": "乌鲁木齐市",
+  "alias": "",
+  "level": "city",
+  "parent": "650000",
+  "center": [
+    87.617733,
+    43.792818
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-12.6℃（乌鲁木齐市气象数据）",
+    "七月均温": "23.7℃（乌鲁木齐市气象数据）",
+    "年平均气温": "6.9℃（乌鲁木齐市气象数据）（各月均温算术平均）",
+    "年降水量": "286.2 毫米（乌鲁木齐市气象数据）（各月合计）",
+    "极端最高气温": "42.1℃（乌鲁木齐市气象数据）",
+    "极端最低气温": "-41.5℃（乌鲁木齐市气象数据）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：玛纳斯（民间文学，第一批，2006，新增项目）、哈萨克族达斯坦（民间文学，第二批，2008，新增项目）、柯尔克孜约隆（民间文学，第二批，2008，新增项目）、满文、锡伯文书法（传统美术，第四批，2014，新增项目）、维吾尔医药（库西台法）（传统医药，第三批，2011，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "乌拉泊古城",
+      "level": "全国重点文物保护单位",
+      "where": "乌鲁木齐市",
+      "desc": "唐—元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乌鲁木齐陕西大寺大殿",
+      "level": "全国重点文物保护单位",
+      "where": "乌鲁木齐市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "八路军驻新疆办事处旧址",
+      "level": "全国重点文物保护单位",
+      "where": "乌鲁木齐市",
+      "desc": "1937~1942年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "新疆人民剧场",
+      "level": "全国重点文物保护单位",
+      "where": "乌鲁木齐市",
+      "desc": "1956年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乌鲁木齐文庙",
+      "level": "全国重点文物保护单位",
+      "where": "乌鲁木齐市天山区",
+      "desc": "1922年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "毛泽民办公室及宿舍旧址",
+      "level": "全国重点文物保护单位",
+      "where": "乌鲁木齐市天山区",
+      "desc": "1940～1941年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "玛纳斯",
+      "level": "国家级（第一批，2006）",
+      "note": "民间文学类，项目编号 Ⅰ-25，申报地区或单位：新疆维吾尔自治区艺术研究所（新疆维吾尔自治区非物质文化遗产保护研究中心），保护单位：新疆维吾尔自治区艺术研究所（新疆维吾尔自治区非物质文化遗产保护研究中心）。"
+    },
+    {
+      "name": "哈萨克族达斯坦",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-72，申报地区或单位：新疆维吾尔自治区文学艺术界联合会民间文艺家协会，保护单位：新疆维吾尔自治区民间文艺家协会。"
+    },
+    {
+      "name": "柯尔克孜约隆",
+      "level": "国家级（第二批，2008）",
+      "note": "民间文学类，项目编号 Ⅰ-83，申报地区或单位：新疆师范大学，保护单位：新疆师范大学。"
+    },
+    {
+      "name": "满文、锡伯文书法",
+      "level": "国家级（第四批，2014）",
+      "note": "传统美术类，项目编号 Ⅶ-119，申报地区或单位：新疆维吾尔自治区乌鲁木齐市，保护单位：察布查尔锡伯自治县文化馆。"
+    },
+    {
+      "name": "维吾尔医药（库西台法）",
+      "level": "国家级（第三批，2011）",
+      "note": "传统医药类，项目编号 Ⅸ-21，申报地区或单位：新疆维吾尔自治区维吾尔医药研究所，保护单位：新疆维吾尔自治区维吾尔医药研究所。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "650102",
+      "name": "天山区"
+    },
+    {
+      "adcode": "650103",
+      "name": "沙依巴克区"
+    },
+    {
+      "adcode": "650104",
+      "name": "新市区"
+    },
+    {
+      "adcode": "650105",
+      "name": "水磨沟区"
+    },
+    {
+      "adcode": "650106",
+      "name": "头屯河区"
+    },
+    {
+      "adcode": "650107",
+      "name": "达坂城区"
+    },
+    {
+      "adcode": "650109",
+      "name": "米东区"
+    },
+    {
+      "adcode": "650121",
+      "name": "乌鲁木齐县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/650100-1.jpg",
+      "caption": "乌鲁木齐陕西大寺展出的部分建筑构件.jpg",
+      "credit": "HaziiDozen",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E9%99%95%E8%A5%BF%E5%A4%A7%E5%AF%BA%E5%B1%95%E5%87%BA%E7%9A%84%E9%83%A8%E5%88%86%E5%BB%BA%E7%AD%91%E6%9E%84%E4%BB%B6.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E9%99%95%E8%A5%BF%E5%A4%A7%E5%AF%BA%E5%B1%95%E5%87%BA%E7%9A%84%E9%83%A8%E5%88%86%E5%BB%BA%E7%AD%91%E6%9E%84%E4%BB%B6.jpg/1280px-%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E9%99%95%E8%A5%BF%E5%A4%A7%E5%AF%BA%E5%B1%95%E5%87%BA%E7%9A%84%E9%83%A8%E5%88%86%E5%BB%BA%E7%AD%91%E6%9E%84%E4%BB%B6.jpg"
+    },
+    {
+      "src": "assets/img/650100-2.jpg",
+      "caption": "乌鲁木齐陕西大寺大殿.jpg",
+      "credit": "HaziiDozen",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E9%99%95%E8%A5%BF%E5%A4%A7%E5%AF%BA%E5%A4%A7%E6%AE%BF.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E9%99%95%E8%A5%BF%E5%A4%A7%E5%AF%BA%E5%A4%A7%E6%AE%BF.jpg/1280px-%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E9%99%95%E8%A5%BF%E5%A4%A7%E5%AF%BA%E5%A4%A7%E6%AE%BF.jpg"
+    },
+    {
+      "src": "assets/img/650100-3.jpg",
+      "caption": "乌鲁木齐陕西大寺.jpg",
+      "credit": "HaziiDozen",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E9%99%95%E8%A5%BF%E5%A4%A7%E5%AF%BA.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/db/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E9%99%95%E8%A5%BF%E5%A4%A7%E5%AF%BA.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "乌鲁木齐市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/乌鲁木齐市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "乌鲁木齐市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/650100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "乌鲁木齐市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:乌鲁木齐市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新疆维吾尔自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

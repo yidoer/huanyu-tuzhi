@@ -15,7 +15,16 @@
     "人口": "常住人口 65.85 万（2020 年第七次人口普查，占常州市 12.48%）",
     "政府驻地": "星港路88号"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候",
+    "特征": "季风影响显著，四季分明：冬季湿冷，夏季闷热；年降水量主要在春夏两季，通常 6 月前后梅雨带来的降雨量最多",
+    "年均温": "16.6°C",
+    "1月均温": "3.6°C",
+    "7月均温": "28.7°C",
+    "年降水量": "1,219 毫米",
+    "日照": "全年 1,967.4 小时",
+    "说明": "以上为常州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "",
   "timeline": [],
@@ -57,25 +66,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Qingguo_Lane_Modern_Art_Sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320404-1.jpg",
       "caption": "青果巷（钟楼区）",
       "credit": "Fumikas Sagisavas",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Qingguo_Lane_Modern_Art_Sculpture.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Qingguo_Lane_Modern_Art_Sculpture.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/73/Qingguo_Lane_Modern_Art_Sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tomb_of_Tang_Shunzhi_2012-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320404-2.jpg",
       "caption": "荆川公园（钟楼区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Tang_Shunzhi_2012-04.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Tang_Shunzhi_2012-04.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tomb_of_Tang_Shunzhi_2012-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%E7%9E%BF%E7%A7%8B%E7%99%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E9%9B%95%E5%83%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320404-3.jpg",
       "caption": "瞿秋白纪念馆（钟楼区）",
       "credit": "Cangminzho",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E7%9E%BF%E7%A7%8B%E7%99%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E9%9B%95%E5%83%8F.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%9E%BF%E7%A7%8B%E7%99%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E9%9B%95%E5%83%8F.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%E7%9E%BF%E7%A7%8B%E7%99%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E9%9B%95%E5%83%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

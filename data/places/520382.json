@@ -1,0 +1,70 @@
+{
+  "adcode": "520382",
+  "name": "仁怀市",
+  "alias": "",
+  "level": "county",
+  "parent": "520300",
+  "center": [
+    106.412476,
+    27.803377
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "4.5℃（遵义市域值；1971年至2000年）",
+    "七月均温": "25.1℃（遵义市域值；1971年至2000年）",
+    "年平均气温": "15.3℃（遵义市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "1074.4 毫米（遵义市域值；1971年至2000年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "茅台酒酿酒工业遗产群",
+      "level": "全国重点文物保护单位",
+      "where": "遵义市仁怀市",
+      "desc": "清至民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "仁怀市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/仁怀市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "仁怀市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/520300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "遵义市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:遵义市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "贵州省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贵州省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

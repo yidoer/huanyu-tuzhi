@@ -14,7 +14,10 @@
     "面积": "1,747.53 平方公里",
     "人口": "常住人口 373,920 人（2020 年第七次全国人口普查）"
   },
-  "climate": {},
+  "climate": {
+    "特征": "属亚热带季风气候区，四季分明，冬夏长、春秋短，光热充足、降水丰沛，具有\"春早秋短、夏冬长，温适、光足，旱涝明显\"的特征。年平均气温16.3℃（开化）～17.4℃（市区），1月平均气温4.5℃～5.3℃，7月平均气温27.6℃～29.2℃，无霜期251～261天。极端最高气温41.2℃（2013年8月11日），极端最低气温-10.4℃（1970年1月16日）。各地年平均降水量在1,500～2,300毫米之间，南北山区降水多于中部平原，西部降水多于东部。（衢州市市域值）",
+    "说明": "以上为衢州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "东汉初平三年（192年）开始设县，时名新安，西晋改为信安，唐代改为西安县，民国元年（1912年）始称衢县，至今已有1800多年。2001年设立衢江区。",
   "timeline": [],
@@ -35,11 +38,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Inscriptions_on_precipices_of_Xianyan_Cave_01_2015-06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330803-1.jpg",
       "caption": "仙岩洞摩崖题记（衢江区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Inscriptions_on_precipices_of_Xianyan_Cave_01_2015-06.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Inscriptions_on_precipices_of_Xianyan_Cave_01_2015-06.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Inscriptions_on_precipices_of_Xianyan_Cave_01_2015-06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -56,6 +60,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "衢州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/衢州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "浙江省境内的全国重点文物保护单位列表 — 维基百科",

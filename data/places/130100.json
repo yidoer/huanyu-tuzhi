@@ -1,0 +1,462 @@
+{
+  "adcode": "130100",
+  "name": "石家庄市",
+  "alias": "",
+  "level": "city",
+  "parent": "130000",
+  "center": [
+    114.502461,
+    38.045474
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-2.3℃（1971年至2000年）",
+    "七月均温": "26.8℃（1971年至2000年）",
+    "年平均气温": "13.4℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "517.1 毫米（1971年至2000年）（各月合计）",
+    "极端最高气温": "42.9℃（1971年至2000年）",
+    "极端最低气温": "-19.8℃（1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：耿村民间故事（民间文学，第一批，2006，新增项目）、石家庄丝弦（传统戏剧，第一批，2006，新增项目）、评剧（传统戏剧，第三批，2011，扩展项目）、中医诊疗法（中医络病诊疗方法）（传统医药，第四批，2014，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "东垣古城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市长安区",
+      "desc": "战国至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "毗卢寺",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市新华区",
+      "desc": "明；古建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中国人民银行总行旧址",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市新华区",
+      "desc": "1948年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天护陀罗尼经幢",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市井陉矿区",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "正丰矿工业建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市井陉矿区",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "台西遗址",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市藁城区",
+      "desc": "商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "井陉窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市井陉县",
+      "desc": "隋至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "井陉古驿道",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市井陉县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "福庆寺",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市井陉县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "井陉旧城城墙",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市井陉县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "广惠寺华塔",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "金；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "隆兴寺",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "宋；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开元寺",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "唐至清；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "凌霄塔",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "唐至宋；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "正定文庙大成殿",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "五代；古建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "临济寺澄灵塔",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "金；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大唐清河郡王纪功载政之颂碑",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "正定府文庙",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "正定城墙",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "正定梁氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市正定县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "幽居寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市灵寿县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "灵寿石牌坊",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市灵寿县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "治平寺石塔",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市赞皇县",
+      "desc": "唐；古建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "赞皇李氏墓群",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市赞皇县",
+      "desc": "北朝；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "无极甄氏墓群",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市无极县",
+      "desc": "东汉至北朝；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西柏坡中共中央旧址",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市平山县",
+      "desc": "1948年；革命遺址及革命紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中山古城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市平山县",
+      "desc": "战国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万寿寺塔林",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市平山县",
+      "desc": "五代至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "瑜伽山摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市平山县",
+      "desc": "宋、明；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "常山郡故城",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市元氏县",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西张村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市元氏县",
+      "desc": "西周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开化寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市元氏县",
+      "desc": "金至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "封龙山石窟",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市元氏县",
+      "desc": "南北朝至明；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "安济桥（大石桥）",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市赵县",
+      "desc": "隋；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永通桥（小石桥）",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市赵县",
+      "desc": "金；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "赵州陀罗尼经幢",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市赵县",
+      "desc": "北宋；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大观圣作之碑",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市赵县",
+      "desc": "宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柏林寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市赵县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "古宋城址",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市赵县",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "伏羲台遗址",
+      "level": "全国重点文物保护单位",
+      "where": "石家庄市新乐市",
+      "desc": "商、周、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "耿村民间故事",
+      "level": "国家级（第一批，2006）",
+      "note": "民间文学类，项目编号 Ⅰ-14，申报地区或单位：河北省藁城市，保护单位：石家庄市藁城区文化馆。"
+    },
+    {
+      "name": "石家庄丝弦",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-40，申报地区或单位：河北省石家庄市，保护单位：石家庄市丝弦剧团。"
+    },
+    {
+      "name": "评剧",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统戏剧类，项目编号 Ⅳ-51，申报地区或单位：河北省石家庄市，保护单位：石家庄市评剧院一团。"
+    },
+    {
+      "name": "中医诊疗法（中医络病诊疗方法）",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "传统医药类，项目编号 Ⅸ-2，申报地区或单位：河北省石家庄市，保护单位：河北以岭医院。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "130102",
+      "name": "长安区"
+    },
+    {
+      "adcode": "130104",
+      "name": "桥西区"
+    },
+    {
+      "adcode": "130105",
+      "name": "新华区"
+    },
+    {
+      "adcode": "130107",
+      "name": "井陉矿区"
+    },
+    {
+      "adcode": "130108",
+      "name": "裕华区"
+    },
+    {
+      "adcode": "130109",
+      "name": "藁城区"
+    },
+    {
+      "adcode": "130110",
+      "name": "鹿泉区"
+    },
+    {
+      "adcode": "130111",
+      "name": "栾城区"
+    },
+    {
+      "adcode": "130121",
+      "name": "井陉县"
+    },
+    {
+      "adcode": "130123",
+      "name": "正定县"
+    },
+    {
+      "adcode": "130125",
+      "name": "行唐县"
+    },
+    {
+      "adcode": "130126",
+      "name": "灵寿县"
+    },
+    {
+      "adcode": "130127",
+      "name": "高邑县"
+    },
+    {
+      "adcode": "130128",
+      "name": "深泽县"
+    },
+    {
+      "adcode": "130129",
+      "name": "赞皇县"
+    },
+    {
+      "adcode": "130130",
+      "name": "无极县"
+    },
+    {
+      "adcode": "130131",
+      "name": "平山县"
+    },
+    {
+      "adcode": "130132",
+      "name": "元氏县"
+    },
+    {
+      "adcode": "130133",
+      "name": "赵县"
+    },
+    {
+      "adcode": "130181",
+      "name": "辛集市"
+    },
+    {
+      "adcode": "130183",
+      "name": "晋州市"
+    },
+    {
+      "adcode": "130184",
+      "name": "新乐市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "石家庄市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/石家庄市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "石家庄市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "石家庄市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:石家庄市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

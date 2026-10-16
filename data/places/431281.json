@@ -1,0 +1,86 @@
+{
+  "adcode": "431281",
+  "name": "洪江市",
+  "alias": "",
+  "level": "county",
+  "parent": "431200",
+  "center": [
+    109.831765,
+    27.201876
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.5℃（洪江 (1981−2010)）",
+    "七月均温": "27.9℃（洪江 (1981−2010)）",
+    "年平均气温": "17.2℃（洪江 (1981−2010)）（各月均温算术平均）",
+    "年降水量": "1362.8 毫米（洪江 (1981−2010)）（各月合计）",
+    "极端最高气温": "40.3℃（洪江 (1981−2010)）",
+    "极端最低气温": "-4.8℃（洪江 (1981−2010)）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "高庙遗址",
+      "level": "全国重点文物保护单位",
+      "where": "洪江市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "安江农校纪念园",
+      "level": "全国重点文物保护单位",
+      "where": "洪江市",
+      "desc": "1950年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "黔城古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "洪江市",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "芙蓉楼",
+      "level": "全国重点文物保护单位",
+      "where": "洪江市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "洪江市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/洪江市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "洪江市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/431200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

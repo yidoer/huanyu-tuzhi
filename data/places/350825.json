@@ -129,11 +129,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Liancheng_Peitian_2013.10.07_09-09-57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/350825-1.jpg",
       "caption": "连城县",
       "credit": "Zhangzhugang",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Liancheng_Peitian_2013.10.07_09-09-57.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Liancheng_Peitian_2013.10.07_09-09-57.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/01/Liancheng_Peitian_2013.10.07_09-09-57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

@@ -1,0 +1,132 @@
+{
+  "adcode": "511000",
+  "name": "内江市",
+  "alias": "",
+  "level": "city",
+  "parent": "510000",
+  "center": [
+    105.066138,
+    29.58708
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.9℃（1981年至2010年）",
+    "七月均温": "27℃（1981年至2010年）",
+    "年平均气温": "17.6℃（1981年至2010年）（各月均温算术平均）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "顺河崖墓群",
+      "level": "全国重点文物保护单位",
+      "where": "内江市",
+      "desc": "东汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "圣水寺",
+      "level": "全国重点文物保护单位",
+      "where": "内江市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "翔龙山摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "内江市",
+      "desc": "唐至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "资中文庙和武庙",
+      "level": "全国重点文物保护单位",
+      "where": "资中县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "盐神庙",
+      "level": "全国重点文物保护单位",
+      "where": "资中县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "重龙山摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "资中县",
+      "desc": "唐至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "隆昌石牌坊",
+      "level": "全国重点文物保护单位",
+      "where": "隆昌县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "511002",
+      "name": "市中区"
+    },
+    {
+      "adcode": "511011",
+      "name": "东兴区"
+    },
+    {
+      "adcode": "511024",
+      "name": "威远县"
+    },
+    {
+      "adcode": "511025",
+      "name": "资中县"
+    },
+    {
+      "adcode": "511083",
+      "name": "隆昌市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "内江市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/内江市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "内江市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/511000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "内江市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:内江市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

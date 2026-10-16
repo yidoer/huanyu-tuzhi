@@ -1,0 +1,95 @@
+{
+  "adcode": "460300",
+  "name": "三沙市",
+  "alias": "",
+  "level": "city",
+  "parent": "460000",
+  "center": [
+    112.34882,
+    16.831039
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "甘泉岛遗址",
+      "level": "全国重点文物保护单位",
+      "where": "三沙市西沙区",
+      "desc": "；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "北礁沉船遗址",
+      "level": "全国重点文物保护单位",
+      "where": "三沙市西沙区",
+      "desc": "；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "华光礁沉船遗址",
+      "level": "全国重点文物保护单位",
+      "where": "三沙市西沙区",
+      "desc": "宋至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金银岛沉船遗址",
+      "level": "全国重点文物保护单位",
+      "where": "三沙市西沙区",
+      "desc": "南宋、明清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "珊瑚岛沉船遗址",
+      "level": "全国重点文物保护单位",
+      "where": "三沙市西沙区",
+      "desc": "清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "460301",
+      "name": "西沙区"
+    },
+    {
+      "adcode": "460302",
+      "name": "南沙区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "三沙市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/三沙市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "三沙市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/460300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "海南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

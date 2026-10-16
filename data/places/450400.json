@@ -1,0 +1,156 @@
+{
+  "adcode": "450400",
+  "name": "梧州市",
+  "alias": "",
+  "level": "city",
+  "parent": "450000",
+  "center": [
+    111.297604,
+    23.474803
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "12.2℃（1981−2010年间梧州市的平均气象数据）",
+    "七月均温": "28.2℃（1981−2010年间梧州市的平均气象数据）",
+    "年平均气温": "21.2℃（1981−2010年间梧州市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "1452.9 毫米（1981−2010年间梧州市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：龟苓膏配制技艺（传统技艺，第五批，2021，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "梧州中山纪念堂",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "梧州市",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "梧州近代建筑群",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "梧州市",
+      "desc": "清至民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "梧州市中共广西早期革命活动旧址",
+      "level": "全国重点文物保护单位（第八批，2019）",
+      "where": "梧州市万秀区",
+      "desc": "1926～1928年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李济深故居",
+      "level": "全国重点文物保护单位（第四批，1996）",
+      "where": "苍梧县",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中和窑址",
+      "level": "全国重点文物保护单位（第七批，2013）",
+      "where": "藤县",
+      "desc": "宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "太平天国永安活动旧址",
+      "level": "全国重点文物保护单位（第六批，2006）",
+      "where": "蒙山县",
+      "desc": "1851年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "龟苓膏配制技艺",
+      "level": "国家级（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-278，申报地区或单位：广西壮族自治区梧州市，保护单位：广西梧州双钱实业有限公司。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "450403",
+      "name": "万秀区"
+    },
+    {
+      "adcode": "450405",
+      "name": "长洲区"
+    },
+    {
+      "adcode": "450406",
+      "name": "龙圩区"
+    },
+    {
+      "adcode": "450421",
+      "name": "苍梧县"
+    },
+    {
+      "adcode": "450422",
+      "name": "藤县"
+    },
+    {
+      "adcode": "450423",
+      "name": "蒙山县"
+    },
+    {
+      "adcode": "450481",
+      "name": "岑溪市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/450400-1.jpg",
+      "caption": "中山纪念堂（梧州）.JPG",
+      "credit": "南海暖风",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%B1%B1%E7%BA%AA%E5%BF%B5%E5%A0%82%EF%BC%88%E6%A2%A7%E5%B7%9E%EF%BC%89.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/%E4%B8%AD%E5%B1%B1%E7%BA%AA%E5%BF%B5%E5%A0%82%EF%BC%88%E6%A2%A7%E5%B7%9E%EF%BC%89.JPG/1280px-%E4%B8%AD%E5%B1%B1%E7%BA%AA%E5%BF%B5%E5%A0%82%EF%BC%88%E6%A2%A7%E5%B7%9E%EF%BC%89.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "title": "梧州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梧州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "梧州市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "梧州市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:梧州市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/广西壮族自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

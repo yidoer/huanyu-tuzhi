@@ -1,0 +1,79 @@
+{
+  "adcode": "130828",
+  "name": "围场满族蒙古族自治县",
+  "alias": "",
+  "level": "county",
+  "parent": "130800",
+  "center": [
+    117.764086,
+    41.949404
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-12.5℃（1971年至2000年）",
+    "七月均温": "21.1℃（1971年至2000年）",
+    "年平均气温": "5.3℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "444.6 毫米（1971年至2000年）（各月合计）",
+    "极端最高气温": "39.4℃（1971年至2000年）",
+    "极端最低气温": "-27.7℃（1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "半截塔",
+      "level": "全国重点文物保护单位",
+      "where": "承德市围场满族蒙古族自治县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "木兰围场御制碑、摩崖石刻",
+      "level": "全国重点文物保护单位",
+      "where": "承德市围场满族蒙古族自治县、隆化县",
+      "desc": "清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "围场满族蒙古族自治县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/围场满族蒙古族自治县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "围场满族蒙古族自治县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "围场满族蒙古族自治县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:围场满族蒙古族自治县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

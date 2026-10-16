@@ -1,0 +1,245 @@
+{
+  "adcode": "130200",
+  "name": "唐山市",
+  "alias": "",
+  "level": "city",
+  "parent": "130000",
+  "center": [
+    118.175393,
+    39.635113
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-5.1℃（1971年至2000年）",
+    "七月均温": "25.7℃（1971年至2000年）",
+    "年平均气温": "11.5℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "610.3 毫米（1971年至2000年）（各月合计）",
+    "极端最高气温": "39.6℃（1971年至2000年）",
+    "极端最低气温": "-22.7℃（1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：秧歌（滦州地秧歌）（传统舞蹈，第五批，2021，扩展项目）、皮影戏（唐山皮影戏）（传统戏剧，第一批，2006，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "唐山大地震遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市路南区",
+      "desc": "1976年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开滦唐山矿早期工业遗存",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市路南区",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天宫寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "寿峰寺",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "丰润中学校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "1913—1925年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "潘家峪惨案遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "1941年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龟地遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市丰润区",
+      "desc": "夏至周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李大钊故居",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市乐亭县",
+      "desc": "1889年；革命遺址及革命紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西寨遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市迁西县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "净觉寺",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市玉田县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "孟家泉遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市玉田县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "清东陵",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市遵化市",
+      "desc": "清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "爪村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市迁安市",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万军山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市迁安市",
+      "desc": "新石器时代、商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "滦河铁桥",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市滦州市",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "秧歌（滦州地秧歌）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-2，申报地区或单位：河北省唐山市滦州市，保护单位：滦州市文化馆。"
+    },
+    {
+      "name": "皮影戏（唐山皮影戏）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-91，申报地区或单位：河北省唐山市，保护单位：唐山市群众艺术馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "130202",
+      "name": "路南区"
+    },
+    {
+      "adcode": "130203",
+      "name": "路北区"
+    },
+    {
+      "adcode": "130204",
+      "name": "古冶区"
+    },
+    {
+      "adcode": "130205",
+      "name": "开平区"
+    },
+    {
+      "adcode": "130207",
+      "name": "丰南区"
+    },
+    {
+      "adcode": "130208",
+      "name": "丰润区"
+    },
+    {
+      "adcode": "130209",
+      "name": "曹妃甸区"
+    },
+    {
+      "adcode": "130224",
+      "name": "滦南县"
+    },
+    {
+      "adcode": "130225",
+      "name": "乐亭县"
+    },
+    {
+      "adcode": "130227",
+      "name": "迁西县"
+    },
+    {
+      "adcode": "130229",
+      "name": "玉田县"
+    },
+    {
+      "adcode": "130281",
+      "name": "遵化市"
+    },
+    {
+      "adcode": "130283",
+      "name": "迁安市"
+    },
+    {
+      "adcode": "130284",
+      "name": "滦州市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "唐山市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/唐山市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "唐山市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "唐山市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:唐山市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

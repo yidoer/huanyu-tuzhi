@@ -1,0 +1,48 @@
+{
+  "adcode": "532823",
+  "name": "勐腊县",
+  "alias": "",
+  "level": "county",
+  "parent": "532800",
+  "center": [
+    101.567051,
+    21.479449
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "18.7℃（勐腊县气象数据（平均1981−2010年，极端1951－2010年））",
+    "七月均温": "26.2℃（勐腊县气象数据（平均1981−2010年，极端1951－2010年））",
+    "年平均气温": "23.4℃（勐腊县气象数据（平均1981−2010年，极端1951－2010年））（各月均温算术平均）",
+    "年降水量": "1512.9 毫米（勐腊县气象数据（平均1981−2010年，极端1951－2010年））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "勐腊县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/勐腊县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "勐腊县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/532800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

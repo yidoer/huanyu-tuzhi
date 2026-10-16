@@ -22,7 +22,9 @@
     "方言": "闽南语陆丰话为主，三甲地区潮州话，北部陆丰客家话、军话（3个方言岛约9,000人）",
     "车牌": "粤N"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，地处北回归线以南；年平均气温22.2℃左右，年平均降雨量约1,900毫米，夏季高温多雨，冬季温和少雨；是广东省三大暴雨中心之一，热带气旋影响频繁，霜冻罕见（汕尾市市域值）"
+  },
   "admin": "",
   "history": "清雍正九年四月己亥（1731年5月12日）陆丰自海丰县析出置县，属惠州府。民国时期属潮循道，1958年属汕头地区，1983年属惠阳地区，1988年改属汕尾市。1995年1月经国务院批准，陆丰撤县建市（县级市），由省政府直辖，委托汕尾市人民政府代管。2013年12月厦深铁路通车设陆丰站，2023年12月汕汕铁路通车设陆丰南站、陆丰东站。",
   "timeline": [
@@ -123,11 +125,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Lufeng_Yuanshan_Si_2014.02.15_13-16-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441581-1.jpg",
       "caption": "陆丰市",
       "credit": "Zhangzhugang",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Lufeng_Yuanshan_Si_2014.02.15_13-16-20.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Lufeng_Yuanshan_Si_2014.02.15_13-16-20.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/90/Lufeng_Yuanshan_Si_2014.02.15_13-16-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -144,6 +147,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "汕尾市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/汕尾市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

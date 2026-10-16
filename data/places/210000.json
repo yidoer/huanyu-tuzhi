@@ -28,7 +28,12 @@
     "年降水量": "400～969 毫米（沈阳平均 698.5 毫米）",
     "无霜期": "130～200 天",
     "年日照": "2120～2861 小时",
-    "极端气温": "极端最高 43.3℃（2000年7月14日，朝阳）；极端最低 -43.4℃（2001年1月13日，西丰）"
+    "极端气温": "极端最高 43.3℃（2000年7月14日，朝阳）；极端最低 -43.4℃（2001年1月13日，西丰）",
+    "一月均温": "-11.2℃（沈阳市气象数据（平均数据自1981年统计至2010年，极端数据自1961年统计至2000年））",
+    "七月均温": "24.6℃（沈阳市气象数据（平均数据自1981年统计至2010年，极端数据自1961年统计至2000年））",
+    "年平均气温": "8.5℃（沈阳市气象数据（平均数据自1981年统计至2010年，极端数据自1961年统计至2000年））（各月均温算术平均）",
+    "极端最高气温": "39.3℃（沈阳市气象数据（平均数据自1981年统计至2010年，极端数据自1961年统计至2000年））",
+    "极端最低气温": "-33.1℃（沈阳市气象数据（平均数据自1981年统计至2010年，极端数据自1961年统计至2000年））"
   },
   "admin": "辽宁省管辖 14 个地级市：沈阳、大连（均为副省级市）、鞍山、抚顺、本溪、丹东、锦州、营口、阜新、辽阳、盘锦、铁岭、朝阳、葫芦岛。全省下设 59 个市辖区、16 个县级市、17 个县、8 个自治县；1354 个乡级行政区（513 街道、640 镇、147 乡、54 民族乡）。",
   "history": "辽宁历史悠久。距今约28万年前已有金牛山文化。春秋战国时属燕地；秦置辽东、辽西、右北平郡；西汉属幽州，置玄菟郡；东汉设辽东属国。三国时公孙氏割据辽东，238年春降魏。东晋名义属营州，五胡乱华后历前赵、后赵、前燕、前秦、后燕、北燕等政权。337年慕容皝称燕王，建前燕，342年迁都龙城（今朝阳）；409年冯跋建北燕，436年北燕亡；404年辽东被高句丽占据。隋设辽东郡、柳城郡、燕郡；唐属河北道，645年、668年唐两度攻高句丽，668年灭高句丽后设安东都护府。五代时契丹占领，辽宁成为辽朝核心及发源地。\n\n明洪武年间设盖州、金州、复州、海州「南四卫」，永乐年间设辽阳、宁远、沈阳等，1434年奴儿干都司撤销，成化年间修筑辽东边墙。1616年努尔哈赤建立后金，1621年迁东京城，1625年迁都沈阳（后称盛京），1644年明势力退出辽宁。清代设盛京将军；清末设奉天省。1894年甲午战争中日军攻陷旅顺，制造旅顺大屠杀，超2万人遇害。1922年张作霖宣布东三省独立；1929年改奉天省为辽宁省。1931年九一八事变后，1932年满洲国成立，原辽宁区域被分设为安东、奉天、锦州三省。1945年东北分九省，1947年沈阳升为直辖市。1954年合并恢复辽宁省；1955年苏军撤离大连；1956年热河东部朝阳等6县划入；1969年昭乌达盟并入，1979年划回。1975年海城发生7.3级地震，死亡1328人。1981年旅大市改名大连市。",
@@ -36,97 +41,97 @@
     {
       "period": "距今约28万年前",
       "event": "金牛山文化，为辽宁境内已知最早的旧石器时代文化遗存。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "春秋战国",
       "event": "辽宁属燕国地。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "秦",
       "event": "置辽东、辽西、右北平郡。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "337年",
       "event": "慕容皝称燕王，建立前燕；342年迁都龙城（今朝阳）。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "404年",
       "event": "辽东被高句丽占据。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "668年",
       "event": "唐灭高句丽，设安东都护府。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "辽朝",
       "event": "契丹占领辽宁，辽宁成为辽朝核心及发源地，分属东京道等。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "明洪武年间",
       "event": "设盖州、金州、复州、海州「南四卫」。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1616年",
       "event": "努尔哈赤建立后金。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1625年",
       "event": "努尔哈赤迁都沈阳，后称盛京。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1894年",
       "event": "甲午战争中日军攻陷旅顺，制造旅顺大屠杀，超2万人遇害。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1922年",
       "event": "张作霖宣布东三省独立。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1929年",
       "event": "3月1日改奉天省为辽宁省。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1931年",
       "event": "九一八事变爆发。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1932年",
       "event": "满洲国成立，原辽宁区域被分设为安东、奉天、锦州三省。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1954年",
       "event": "合并恢复辽宁省。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1955年",
       "event": "苏军撤离大连。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1975年",
       "event": "海城发生7.3级地震，死亡1328人、重伤4292人、轻伤12688人。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "period": "1981年",
       "event": "旅大市改名大连市。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     }
   ],
   "layout": "辽宁地势北高南低，向海倾斜，东、西为山丘，中部为平原。东部山地丘陵约6.7万平方千米（占46%），西部约4.2万平方千米（占29%），中部辽河平原3.7万平方千米（占25%）。主要山脉有吉林哈达岭、龙岗山、千山、努鲁儿虎山、松岭、黑山、医巫闾山等。境内有河流390多条，总长约16万千米，主要河流有辽河、浑河、大凌河、太子河、绕阳河、鸭绿江。海岸线东起丹东鸭绿江入海口，西至山海关老龙头，全长2178千米，占中国海岸线12%；近海岛屿506个。",
@@ -137,49 +142,49 @@
       "level": "世界文化遗产",
       "where": "沈阳市",
       "desc": "清入关前的皇宫与皇家陵寝建筑群，为清朝发祥地的重要遗存。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "name": "千山",
       "level": "5A级景区、国家重点风景名胜区",
       "where": "鞍山市",
       "desc": "被称作「东北明珠」。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "name": "本溪水洞",
       "level": "国家重点风景名胜区",
       "where": "本溪市",
       "desc": "著名喀斯特溶洞景区。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "name": "鸭绿江",
       "level": "国家重点风景名胜区",
       "where": "丹东市",
       "desc": "中朝界河风景名胜区。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "name": "凤凰山",
       "level": "国家重点风景名胜区",
       "where": "丹东市",
       "desc": "丹东名山。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "name": "大连海滨—旅顺口",
       "level": "国家重点风景名胜区",
       "where": "大连市",
       "desc": "滨海与近代史迹风景名胜区。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "name": "兴城海滨",
       "level": "国家重点风景名胜区",
       "where": "葫芦岛市兴城市",
       "desc": "含兴城古城等景点。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     }
   ],
   "people": [
@@ -187,22 +192,33 @@
       "name": "努尔哈赤",
       "era": "明末（后金）",
       "note": "1616年建立后金，1625年迁都沈阳（后称盛京），为清朝奠基。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "name": "慕容皝",
       "era": "十六国",
       "note": "337年称燕王，建立前燕，342年迁都龙城（今朝阳）。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     },
     {
       "name": "张作霖",
       "era": "民国",
       "note": "1922年宣布东三省独立。",
-      "source": "https://zh.wikipedia.org/wiki/辽宁"
+      "source": "https://zh.wikipedia.org/wiki/辽宁省"
     }
   ],
-  "heritage": [],
+  "heritage": [
+    {
+      "name": "辽宁鼓乐",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐类，项目编号 Ⅱ-39，申报地区或单位：辽宁省，保护单位：辽宁省文化遗产保护中心（辽宁省非物质文化遗产保护中心）。"
+    },
+    {
+      "name": "京剧",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-28，申报地区或单位：辽宁省，保护单位：沈阳市公共文化服务中心（沈阳市文化演艺中心）。"
+    }
+  ],
   "foods": [
     {
       "name": "辽菜",
@@ -298,16 +314,37 @@
       "title": "辽宁省 — 维基百科",
       "url": "https://zh.wikipedia.org/wiki/辽宁省",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-11",
+      "accessed": "2026-10-14",
       "tier": "S2"
     },
     {
       "title": "辽宁省行政区划边界（DataV.GeoAtlas）",
       "url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
       "publisher": "阿里云 DataV",
-      "accessed": "2026-10-11",
+      "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "沈阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:沈阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "辽宁省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
     }
   ],
-  "updated": "2026-10-11"
+  "updated": "2026-10-14"
 }

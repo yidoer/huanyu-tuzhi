@@ -1,0 +1,48 @@
+{
+  "adcode": "530625",
+  "name": "永善县",
+  "alias": "",
+  "level": "county",
+  "parent": "530600",
+  "center": [
+    103.63732,
+    28.231526
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.9℃（永善县气象数据（1981－2010））",
+    "七月均温": "24.9℃（永善县气象数据（1981－2010））",
+    "年平均气温": "16.6℃（永善县气象数据（1981－2010））（各月均温算术平均）",
+    "年降水量": "684.8 毫米（永善县气象数据（1981－2010））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "永善县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/永善县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "永善县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

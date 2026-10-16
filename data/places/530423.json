@@ -1,0 +1,90 @@
+{
+  "adcode": "530423",
+  "name": "通海县",
+  "alias": "",
+  "level": "county",
+  "parent": "530400",
+  "center": [
+    102.760039,
+    24.112205
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "9.8℃（通海县气象数据（1981－2010））",
+    "七月均温": "20.3℃（通海县气象数据（1981－2010））",
+    "年平均气温": "16.0℃（通海县气象数据（1981－2010））（各月均温算术平均）",
+    "年降水量": "899.5 毫米（通海县气象数据（1981－2010））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：洞经音乐（妙善学女子洞经音乐）（传统音乐，第二批，2008，新增项目）、抬阁（通海高台）（民俗，第三批，2011，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "秀山古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530423\" | 通海县",
+      "desc": "元至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "洞经音乐（妙善学女子洞经音乐）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-128，申报地区或单位：云南省通海县，保护单位：通海县文化馆（通海县非物质文化遗产保护中心）。"
+    },
+    {
+      "name": "抬阁（通海高台）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "民俗类，项目编号 Ⅹ-87，申报地区或单位：云南省通海县，保护单位：通海县文化馆（通海县非物质文化遗产保护中心）。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/530423-1.jpg",
+      "caption": "Xiu Tonghai.JPG",
+      "credit": "Xin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Xiu_Tonghai.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Xiu_Tonghai.JPG/1280px-Xiu_Tonghai.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "title": "通海县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/通海县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "通海县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

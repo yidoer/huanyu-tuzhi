@@ -1,0 +1,282 @@
+{
+  "adcode": "610700",
+  "name": "汉中市",
+  "alias": "",
+  "level": "city",
+  "parent": "610000",
+  "center": [
+    107.028621,
+    33.077668
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "2.8℃（1981年至2010年）",
+    "七月均温": "25.6℃（1981年至2010年）",
+    "年平均气温": "14.7℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "837.9 毫米（1981年至2010年）（各月合计）",
+    "极端最高气温": "38.4℃（1981年至2010年）",
+    "极端最低气温": "-10.1℃（1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：蔡伦造纸传说（民间文学，第三批，2011，新增项目）、汉调桄桄（传统戏剧，第一批，2006，新增项目）、藤编（汉中藤编）（传统美术，第五批，2021，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "褒斜道石门及其摩崖石刻",
+      "level": "全国重点文物保护单位",
+      "where": "汉中市<!---、眉县--->",
+      "desc": "汉—宋；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "汉中东塔",
+      "level": "全国重点文物保护单位",
+      "where": "汉中市",
+      "desc": "南宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙岗寺遗址",
+      "level": "全国重点文物保护单位",
+      "where": "南郑县",
+      "desc": "旧石器时代至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张骞墓",
+      "level": "全国重点文物保护单位",
+      "where": "城固县",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "五门堰",
+      "level": "全国重点文物保护单位",
+      "where": "城固县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宝山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "城固县",
+      "desc": "新石器时代、商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "国立西北联合大学旧址",
+      "level": "全国重点文物保护单位",
+      "where": "城固县",
+      "desc": "1938～1946年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蔡伦墓和祠",
+      "level": "全国重点文物保护单位",
+      "where": "洋县",
+      "desc": "清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开明寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "洋县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "良马寺觉皇殿",
+      "level": "全国重点文物保护单位",
+      "where": "洋县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "智果寺",
+      "level": "全国重点文物保护单位",
+      "where": "洋县",
+      "desc": "元、明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李家村遗址",
+      "level": "全国重点文物保护单位",
+      "where": "西乡县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "何家湾遗址",
+      "level": "全国重点文物保护单位",
+      "where": "西乡县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "武侯墓",
+      "level": "全国重点文物保护单位",
+      "where": "勉县",
+      "desc": "三国；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "勉县武侯祠",
+      "level": "全国重点文物保护单位",
+      "where": "勉县",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宁强羌人墓地",
+      "level": "全国重点文物保护单位",
+      "where": "宁强县",
+      "desc": "宋至清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "青木川老街建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "宁强县",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "青木川魏氏庄园",
+      "level": "全国重点文物保护单位",
+      "where": "宁强县",
+      "desc": "1927~1934年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "灵岩寺摩崖",
+      "level": "全国重点文物保护单位",
+      "where": "略阳县",
+      "desc": "汉至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张良庙",
+      "level": "全国重点文物保护单位",
+      "where": "留坝县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "蔡伦造纸传说",
+      "level": "国家级（第三批，2011）",
+      "note": "民间文学类，项目编号 Ⅰ-102，申报地区或单位：陕西省汉中市，保护单位：汉中市民间文艺家协会。"
+    },
+    {
+      "name": "汉调桄桄",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-17，申报地区或单位：陕西省汉中市，保护单位：汉中市群众艺术馆（汉中市非物质文化遗产保护中心）。"
+    },
+    {
+      "name": "藤编（汉中藤编）",
+      "level": "国家级（第五批，2021）",
+      "note": "传统美术类，项目编号 Ⅶ-123，申报地区或单位：陕西省汉中市南郑区，保护单位：汉中市南郑区文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "610702",
+      "name": "汉台区"
+    },
+    {
+      "adcode": "610703",
+      "name": "南郑区"
+    },
+    {
+      "adcode": "610722",
+      "name": "城固县"
+    },
+    {
+      "adcode": "610723",
+      "name": "洋县"
+    },
+    {
+      "adcode": "610724",
+      "name": "西乡县"
+    },
+    {
+      "adcode": "610725",
+      "name": "勉县"
+    },
+    {
+      "adcode": "610726",
+      "name": "宁强县"
+    },
+    {
+      "adcode": "610727",
+      "name": "略阳县"
+    },
+    {
+      "adcode": "610728",
+      "name": "镇巴县"
+    },
+    {
+      "adcode": "610729",
+      "name": "留坝县"
+    },
+    {
+      "adcode": "610730",
+      "name": "佛坪县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/610700-1.jpg",
+      "caption": "Dongta, Hanzhong.jpg",
+      "credit": "Tyen-Shyang Chyu",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dongta,_Hanzhong.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Dongta%2C_Hanzhong.jpg/1280px-Dongta%2C_Hanzhong.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "汉中市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汉中市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "汉中市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "汉中市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:汉中市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

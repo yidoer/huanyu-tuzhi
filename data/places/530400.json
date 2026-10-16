@@ -1,0 +1,179 @@
+{
+  "adcode": "530400",
+  "name": "玉溪市",
+  "alias": "",
+  "level": "city",
+  "parent": "530000",
+  "center": [
+    102.543907,
+    24.350461
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "9.5℃（1981年至2010年）",
+    "七月均温": "21℃（1981年至2010年）",
+    "年平均气温": "16.3℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "908.9 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：花灯戏（玉溪花灯戏）（传统戏剧，第一批，2006，新增项目）、滇剧（传统戏剧，第二批，2008，新增项目）、关索戏（传统戏剧，第三批，2011，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "玉溪窑址",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530402\" | 玉溪市红塔区",
+      "desc": "元至明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "文兴祥商号旧址",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530402\" | 玉溪市红塔区",
+      "desc": "1934年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李家山古墓群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530403\" | 玉溪市江川区",
+      "desc": "战国至汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "甘棠箐遗址",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530403\" | 玉溪市江川区",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "江川文庙",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530403\" | 玉溪市江川区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "秀山古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530423\" | 通海县",
+      "desc": "元至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "陇西世族庄园",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530427\" | 新平彝族傣族自治县",
+      "desc": "1938年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金莲山、学山遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530481\" | 澄江市",
+      "desc": "春秋至汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "花灯戏（玉溪花灯戏）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-78，申报地区或单位：云南省玉溪市，保护单位：玉溪市文化馆。"
+    },
+    {
+      "name": "滇剧",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-132，申报地区或单位：云南省玉溪市滇剧团，保护单位：玉溪滇剧（国家非物质文化遗产）传承保护展演中心。"
+    },
+    {
+      "name": "关索戏",
+      "level": "国家级（第三批，2011）",
+      "note": "传统戏剧类，项目编号 Ⅳ-151，申报地区或单位：云南省澄江县，保护单位：澄江县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "530402",
+      "name": "红塔区"
+    },
+    {
+      "adcode": "530403",
+      "name": "江川区"
+    },
+    {
+      "adcode": "530423",
+      "name": "通海县"
+    },
+    {
+      "adcode": "530424",
+      "name": "华宁县"
+    },
+    {
+      "adcode": "530425",
+      "name": "易门县"
+    },
+    {
+      "adcode": "530426",
+      "name": "峨山彝族自治县"
+    },
+    {
+      "adcode": "530427",
+      "name": "新平彝族傣族自治县"
+    },
+    {
+      "adcode": "530428",
+      "name": "元江哈尼族彝族傣族自治县"
+    },
+    {
+      "adcode": "530481",
+      "name": "澄江市"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "玉溪市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/玉溪市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "玉溪市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "玉溪市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:玉溪市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

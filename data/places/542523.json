@@ -1,0 +1,72 @@
+{
+  "adcode": "542523",
+  "name": "噶尔县",
+  "alias": "",
+  "level": "county",
+  "parent": "542500",
+  "center": [
+    80.105005,
+    32.503373
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-12℃（1981年至2010年）",
+    "七月均温": "14.4℃（1981年至2010年）",
+    "年平均气温": "1.0℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "66.4 毫米（1981年至2010年）（各月合计）",
+    "极端最高气温": "32.1℃（1981年至2010年）",
+    "极端最低气温": "-36.6℃（1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "故如甲木墓地",
+      "level": "全国重点文物保护单位",
+      "where": "阿里地区噶尔县",
+      "desc": "汉晋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "噶尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/噶尔县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "噶尔县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/542500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "噶尔县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:噶尔县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "西藏自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

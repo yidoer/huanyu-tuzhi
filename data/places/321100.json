@@ -29,7 +29,15 @@
     "车牌": "苏L",
     "政府驻地": "润州区南山路 68 号"
   },
-  "climate": {},
+  "climate": {
+    "一月均温": "2.7℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "七月均温": "27.8℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "年平均气温": "15.7℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "年降水量": "1106.2 毫米（镇江市丹徒区气象数据（1981年至2010年））",
+    "极端最高气温": "39.5℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "极端最低气温": "-12℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "气候类型": "北亚热带湿润季风气候"
+  },
   "admin": "下辖 3 个市辖区（京口、润州、丹徒），代管 3 个县级市（丹阳、扬中、句容）",
   "history": "西周时周康王分封「夨」为宜侯，镇江即为「宜」地，1954年大港烟墩山出土的宜侯夨簋铭文证明镇江至少有3,000多年文明。春秋时属吴称朱方，楚灭越后改称谷阳；前210年秦始皇命囚徒凿断京岘山，改名丹徒。东汉末孙权于209年在北固山筑京城（铁瓮城），镇江称京口；东晋时京口为南渡侨民重要渡口，侨置南徐州等18郡。隋开皇十五年（595年）置润州；宋政和三年（1113年）升润州为镇江府，镇江之名始于此。1842年镇江之战是第一次鸦片战争中最惨烈的战斗之一；1858年《天津条约》开镇江为通商口岸，此后约50年间镇江成为长江下游近代化程度仅次于上海的商业城市。1906年沪宁铁路通车、1911年津浦铁路通车及长江主泓改变后，镇江贸易地位急剧衰落。1929年改丹徒县为镇江县，为江苏省省会；1949年设镇江市；1983年撤地区设地级镇江市。",
   "timeline": [
@@ -264,18 +272,20 @@
   ],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E7%84%A6%E5%B1%B1%E7%A2%91%E6%9E%97.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321100-1.jpg",
       "caption": "焦山碑林（镇江市）",
       "credit": "Howhowforever",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E7%84%A6%E5%B1%B1%E7%A2%91%E6%9E%97.jpeg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%84%A6%E5%B1%B1%E7%A2%91%E6%9E%97.jpeg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E7%84%A6%E5%B1%B1%E7%A2%91%E6%9E%97.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E9%95%87%E6%B1%9F%E8%8B%B1%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%80_-_Site_of_British_Consulate_-_2015.04_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321100-2.jpg",
       "caption": "镇江英国领事馆旧址（镇江市）",
       "credit": "rheins",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E9%95%87%E6%B1%9F%E8%8B%B1%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%80_-_Site_of_British_Consulate_-_2015.04_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%95%87%E6%B1%9F%E8%8B%B1%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%80_-_Site_of_British_Consulate_-_2015.04_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E9%95%87%E6%B1%9F%E8%8B%B1%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%80_-_Site_of_British_Consulate_-_2015.04_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

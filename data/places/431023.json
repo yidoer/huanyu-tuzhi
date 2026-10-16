@@ -1,0 +1,77 @@
+{
+  "adcode": "431023",
+  "name": "永兴县",
+  "alias": "",
+  "level": "county",
+  "parent": "431000",
+  "center": [
+    113.114819,
+    26.129392
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.6℃（郴州市域值；1991年至2020年）",
+    "七月均温": "29.6℃（郴州市域值；1991年至2020年）",
+    "年平均气温": "18.7℃（郴州市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1510.1 毫米（郴州市域值；1991年至2020年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "侍郎坦摩崖石刻群",
+      "level": "全国重点文物保护单位",
+      "where": "永兴县",
+      "desc": "南北朝至清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "板梁村古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "永兴县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "永兴县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/永兴县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "永兴县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/431000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "郴州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/郴州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

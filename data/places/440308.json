@@ -16,7 +16,12 @@
     "GDP": "658.15亿元（2020年）",
     "邻接": "西接罗湖区，东连大鹏新区，北邻龙岗区与坪山区，南与香港新界山水相接"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，长夏短冬，年均温约23.0℃（深圳市市域值）",
+    "气温": "最冷月（1月）平均15.7℃，最热月（7月）平均29.0℃；极端最高38.7℃（1980年7月10日），极端最低0.2℃（1957年2月11日）（深圳市市域值）",
+    "降水": "年均降水量约1,930毫米，约86%集中于4—9月汛期（深圳市市域值）",
+    "台风": "每年7—9月为台风多发季，年均受影响台风约4至5个，市区遭正面袭击约两年一次（深圳市市域值）"
+  },
   "admin": "",
   "history": "据《宝安县志》载，宋开宝四年（971年）设官富盐场（含盐田、叠福分场），盐田因此得名。大梅沙海湾沙丘遗址考古表明新石器时代已有人类在此繁衍生息。盐田区域历史上长期属宝安（新安）县，1924—1932年间设沙头角、盐田两乡，1933年合并为东和乡。1997年11月7日国务院批复从罗湖区分出沙头角镇和梅沙、盐田两个街道成立盐田区。",
   "timeline": [
@@ -110,25 +115,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E4%B8%AD%E8%8B%B1%E8%A1%972%E5%8F%B7%E7%95%8C%E7%A2%91_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440308-1.jpg",
       "caption": "中英街（盐田区）",
       "credit": "mengyeyue",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8B%B1%E8%A1%972%E5%8F%B7%E7%95%8C%E7%A2%91_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8B%B1%E8%A1%972%E5%8F%B7%E7%95%8C%E7%A2%91_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E4%B8%AD%E8%8B%B1%E8%A1%972%E5%8F%B7%E7%95%8C%E7%A2%91_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E7%9B%90%E7%94%B0_%E4%B8%AD%E8%8B%B1%E8%A1%97%E7%95%8C%E7%A2%91%E7%AC%AC%E4%B8%83%E5%8F%B7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440308-2.jpg",
       "caption": "盐田区",
       "credit": "Liuxingy",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E7%9B%90%E7%94%B0_%E4%B8%AD%E8%8B%B1%E8%A1%97%E7%95%8C%E7%A2%91%E7%AC%AC%E4%B8%83%E5%8F%B7.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%9B%90%E7%94%B0_%E4%B8%AD%E8%8B%B1%E8%A1%97%E7%95%8C%E7%A2%91%E7%AC%AC%E4%B8%83%E5%8F%B7.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E7%9B%90%E7%94%B0_%E4%B8%AD%E8%8B%B1%E8%A1%97%E7%95%8C%E7%A2%91%E7%AC%AC%E4%B8%83%E5%8F%B7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/20250928_%E4%B8%AD%E8%8B%B1%E8%A1%97%E7%95%8C%E7%A2%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440308-3.jpg",
       "caption": "中英街界碑（盐田区）",
       "credit": "Yumeto",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:20250928_%E4%B8%AD%E8%8B%B1%E8%A1%97%E7%95%8C%E7%A2%91.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:20250928_%E4%B8%AD%E8%8B%B1%E8%A1%97%E7%95%8C%E7%A2%91.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/29/20250928_%E4%B8%AD%E8%8B%B1%E8%A1%97%E7%95%8C%E7%A2%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -145,6 +153,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "深圳市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/深圳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

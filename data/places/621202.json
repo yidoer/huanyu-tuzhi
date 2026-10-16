@@ -1,0 +1,72 @@
+{
+  "adcode": "621202",
+  "name": "武都区",
+  "alias": "",
+  "level": "county",
+  "parent": "621200",
+  "center": [
+    104.929866,
+    33.388155
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "3.7℃（陇南市域值；1981−2010年间陇南市[[武都区]]的平均气象数据）",
+    "七月均温": "25.2℃（陇南市域值；1981−2010年间陇南市[[武都区]]的平均气象数据）",
+    "年平均气温": "14.9℃（陇南市域值；1981−2010年间陇南市[[武都区]]的平均气象数据）（各月均温算术平均）",
+    "年降水量": "460.8 毫米（陇南市域值；1981−2010年间陇南市[[武都区]]的平均气象数据）（各月合计）",
+    "极端最高气温": "38.6℃（陇南市域值；1981−2010年间陇南市[[武都区]]的平均气象数据）",
+    "极端最低气温": "-8.6℃（陇南市域值；1981−2010年间陇南市[[武都区]]的平均气象数据）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "福津广严院",
+      "level": "全国重点文物保护单位",
+      "where": "陇南市武都区",
+      "desc": "南宋、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "武都区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/武都区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "武都区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/621200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "陇南市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:陇南市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "甘肃省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

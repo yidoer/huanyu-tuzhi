@@ -1,0 +1,348 @@
+{
+  "adcode": "431100",
+  "name": "永州市",
+  "alias": "",
+  "level": "city",
+  "parent": "430000",
+  "center": [
+    111.608019,
+    26.434516
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.1℃（1981年至2010年）",
+    "七月均温": "29℃（1981年至2010年）",
+    "年平均气温": "18.0℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "1426.4 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "柳子庙",
+      "level": "全国重点文物保护单位",
+      "where": "永州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "回龙塔",
+      "level": "全国重点文物保护单位",
+      "where": "永州市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "涧岩头周家大院古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "永州市",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "零陵文武双庙",
+      "level": "全国重点文物保护单位",
+      "where": "永州市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "朝阳岩石刻",
+      "level": "全国重点文物保护单位",
+      "where": "永州市",
+      "desc": "唐至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "淡岩石刻",
+      "level": "全国重点文物保护单位",
+      "where": "永州市",
+      "desc": "宋至民国；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "李达故居",
+      "level": "全国重点文物保护单位",
+      "where": "永州市",
+      "desc": "1890年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "许家桥将军府",
+      "level": "全国重点文物保护单位",
+      "where": "永州市零陵区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杉木桥胡家大院",
+      "level": "全国重点文物保护单位",
+      "where": "永州市零陵区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "浯溪摩崖石刻",
+      "level": "全国重点文物保护单位",
+      "where": "祁阳县",
+      "desc": "唐—清；石刻及其他。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙溪李家大院",
+      "level": "全国重点文物保护单位",
+      "where": "祁阳县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "树德山庄",
+      "level": "全国重点文物保护单位",
+      "where": "东安县",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "广利桥",
+      "level": "全国重点文物保护单位",
+      "where": "东安县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "岁圆楼古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "双牌县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "玉蟾岩遗址",
+      "level": "全国重点文物保护单位",
+      "where": "道县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鬼崽岭遗址",
+      "level": "全国重点文物保护单位",
+      "where": "道县",
+      "desc": "宋至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "湘桂古道永州段",
+      "level": "全国重点文物保护单位",
+      "where": "道县、江华瑶族自治县、江永县",
+      "desc": "战国至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "濂溪故里古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "道县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "上甘棠村古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "江永县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "允山玉井古窑址",
+      "level": "全国重点文物保护单位",
+      "where": "江永县",
+      "desc": "宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "勾蓝瑶寨",
+      "level": "全国重点文物保护单位",
+      "where": "江永县",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宁远文庙",
+      "level": "全国重点文物保护单位",
+      "where": "宁远县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "舜帝庙遗址",
+      "level": "全国重点文物保护单位",
+      "where": "宁远县",
+      "desc": "宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "舂陵侯城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "宁远县",
+      "desc": "秦至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "泠道故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "宁远县",
+      "desc": "西汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "云龙坊与王氏虚堂",
+      "level": "全国重点文物保护单位",
+      "where": "宁远县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "久安背翰林祠",
+      "level": "全国重点文物保护单位",
+      "where": "宁远县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "神下李氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "宁远县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东安头翰林祠",
+      "level": "全国重点文物保护单位",
+      "where": "宁远县",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "虎溪黄氏宗祠",
+      "level": "全国重点文物保护单位",
+      "where": "蓝山县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙家大院",
+      "level": "全国重点文物保护单位",
+      "where": "新田县",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "阳华岩摩崖",
+      "level": "全国重点文物保护单位",
+      "where": "江华县",
+      "desc": "唐至清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宝镜何家大院",
+      "level": "全国重点文物保护单位",
+      "where": "江华瑶族自治县",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "431102",
+      "name": "零陵区"
+    },
+    {
+      "adcode": "431103",
+      "name": "冷水滩区"
+    },
+    {
+      "adcode": "431121",
+      "name": "祁阳市"
+    },
+    {
+      "adcode": "431122",
+      "name": "东安县"
+    },
+    {
+      "adcode": "431123",
+      "name": "双牌县"
+    },
+    {
+      "adcode": "431124",
+      "name": "道县"
+    },
+    {
+      "adcode": "431125",
+      "name": "江永县"
+    },
+    {
+      "adcode": "431126",
+      "name": "宁远县"
+    },
+    {
+      "adcode": "431127",
+      "name": "蓝山县"
+    },
+    {
+      "adcode": "431128",
+      "name": "新田县"
+    },
+    {
+      "adcode": "431129",
+      "name": "江华瑶族自治县"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/431100-1.jpg",
+      "caption": "Hunan Yongzhou Xiaoshui close to Liuzi Temple.jpg",
+      "credit": "Wahsaw",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hunan_Yongzhou_Xiaoshui_close_to_Liuzi_Temple.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Hunan_Yongzhou_Xiaoshui_close_to_Liuzi_Temple.jpg/1280px-Hunan_Yongzhou_Xiaoshui_close_to_Liuzi_Temple.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "永州市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/永州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "永州市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/431100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "永州市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:永州市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

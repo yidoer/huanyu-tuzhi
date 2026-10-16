@@ -18,7 +18,12 @@
     "别称": "深圳高新技术产业基地、高等教育基地",
     "邻接": "东临深圳湾接福田区，西濒珠江口与珠海市隔海相望，北靠阳台山，南隔后海湾与香港元朗区一水相隔"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，长夏短冬，年均温约23.0℃（深圳市市域值）",
+    "气温": "最冷月（1月）平均15.7℃，最热月（7月）平均29.0℃；极端最高38.7℃（1980年7月10日），极端最低0.2℃（1957年2月11日）（深圳市市域值）",
+    "降水": "年均降水量约1,930毫米，约86%集中于4—9月汛期（深圳市市域值）",
+    "台风": "每年7—9月为台风多发季，年均受影响台风约4至5个，市区遭正面袭击约两年一次（深圳市市域值）"
+  },
   "admin": "",
   "history": "月亮湾新石器时期遗址证明6000多年前已有先民在此繁衍生息；屋背岭商代遗址是岭南地区发现最大的商时期墓葬群，列入2001年度全国十大考古新发现。东晋咸和六年（331年）东官郡治与宝安县治同在今南头古城一带，长期作为历代郡县治所，被誉为“深港历史之根”。1979年招商局开发蛇口工业区，1983年设南头区，1990年国务院批准设立南山区。2010年国务院批复前海深港现代服务业合作区规划。",
   "timeline": [
@@ -119,25 +124,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/SZ_Tour_Windows_of_World_%E4%B8%96%E7%95%8C%E4%B9%8B%E7%AA%97_Shenzhen_night_Metro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440305-1.jpg",
       "caption": "世界之窗（南山区）",
       "credit": "Hwangxiheng",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:SZ_Tour_Windows_of_World_%E4%B8%96%E7%95%8C%E4%B9%8B%E7%AA%97_Shenzhen_night_Metro.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:SZ_Tour_Windows_of_World_%E4%B8%96%E7%95%8C%E4%B9%8B%E7%AA%97_Shenzhen_night_Metro.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/13/SZ_Tour_Windows_of_World_%E4%B8%96%E7%95%8C%E4%B9%8B%E7%AA%97_Shenzhen_night_Metro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%E6%B7%B1%E5%9C%B3%E6%AC%A2%E4%B9%90%E8%B0%B7%E2%80%94%E6%AD%A3%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440305-2.jpg",
       "caption": "深圳欢乐谷（南山区）",
       "credit": "古海岸遗址",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B7%B1%E5%9C%B3%E6%AC%A2%E4%B9%90%E8%B0%B7%E2%80%94%E6%AD%A3%E9%97%A8.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B7%B1%E5%9C%B3%E6%AC%A2%E4%B9%90%E8%B0%B7%E2%80%94%E6%AD%A3%E9%97%A8.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%E6%B7%B1%E5%9C%B3%E6%AC%A2%E4%B9%90%E8%B0%B7%E2%80%94%E6%AD%A3%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E6%B7%B1%E5%9C%B3%E9%94%A6%E7%BB%A3%E4%B8%AD%E5%8D%8E_jin_xiu_zhong_hua_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440305-3.jpg",
       "caption": "锦绣中华（南山区）",
       "credit": "wanghongliu",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B7%B1%E5%9C%B3%E9%94%A6%E7%BB%A3%E4%B8%AD%E5%8D%8E_jin_xiu_zhong_hua_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B7%B1%E5%9C%B3%E9%94%A6%E7%BB%A3%E4%B8%AD%E5%8D%8E_jin_xiu_zhong_hua_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E6%B7%B1%E5%9C%B3%E9%94%A6%E7%BB%A3%E4%B8%AD%E5%8D%8E_jin_xiu_zhong_hua_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -154,6 +162,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "深圳市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/深圳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

@@ -17,7 +17,17 @@
     "别称": "千年古县（2006 年）、中国电器之都（柳市镇）",
     "政府驻地": "城东街道伯乐东路888号"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候",
+    "特征": "冬夏季风交替显著，四季分明，雨量充沛，冬无严寒、夏无酷暑；春夏之交有梅雨，7-9 月间有热带气旋（台风），台风频繁年份每年可达 5-7 次；年内降水差异大，汛期降水量约占全年三分之二；干旱以伏旱最常见且危害最大",
+    "年均温": "17.3—19.4°C",
+    "1月均温": "4.9—9.9°C",
+    "7月均温": "26.7—29.6°C",
+    "年降水量": "1,113—2,494 毫米",
+    "无霜期": "241—326 天",
+    "年日照": "1,442—2,264 小时",
+    "说明": "以上为温州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "东晋宁康二年（374年）置乐成县，得名源于传说周灵王太子王子晋在箫台山顶垒石弄箫奏乐。五代后梁开平二年（908年）为避朱诚名讳改称乐清县。宋以后历属温州；1949年5月解放后属浙江省第五专区（后温州专区）。1993年9月18日撤县设市。1978年改革开放后乐清人率先进行市场取向改革，大力发展个体、私营经济；1988年被国务院列为新增沿海经济开放县，成为全国百名财政超亿元县。",
   "timeline": [],
@@ -101,25 +111,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E5%8D%97%E9%98%81%E7%89%8C%E6%A5%BC%E7%BE%A4%E5%9B%BD%E4%BF%9D%E7%A2%91%2C_2021-05-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330382-1.jpg",
       "caption": "南阁牌楼群（乐清市）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E9%98%81%E7%89%8C%E6%A5%BC%E7%BE%A4%E5%9B%BD%E4%BF%9D%E7%A2%91,_2021-05-01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E9%98%81%E7%89%8C%E6%A5%BC%E7%BE%A4%E5%9B%BD%E4%BF%9D%E7%A2%91,_2021-05-01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E5%8D%97%E9%98%81%E7%89%8C%E6%A5%BC%E7%BE%A4%E5%9B%BD%E4%BF%9D%E7%A2%91%2C_2021-05-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Tombs_of_the_Gao_Family_in_Yueqing%2C_2021-05-01_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330382-2.jpg",
       "caption": "高氏家族墓地（乐清市）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Tombs_of_the_Gao_Family_in_Yueqing,_2021-05-01_03.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Tombs_of_the_Gao_Family_in_Yueqing,_2021-05-01_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/83/Tombs_of_the_Gao_Family_in_Yueqing%2C_2021-05-01_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%E4%B9%90%E6%B8%85%E4%B8%9C%E5%A1%943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330382-3.jpg",
       "caption": "乐清东塔（乐清市）",
       "credit": "三猎",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%90%E6%B8%85%E4%B8%9C%E5%A1%943.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%90%E6%B8%85%E4%B8%9C%E5%A1%943.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%E4%B9%90%E6%B8%85%E4%B8%9C%E5%A1%943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

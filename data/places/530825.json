@@ -1,0 +1,48 @@
+{
+  "adcode": "530825",
+  "name": "镇沅彝族哈尼族拉祜族自治县",
+  "alias": "",
+  "level": "county",
+  "parent": "530800",
+  "center": [
+    101.108512,
+    24.005712
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "12.9℃（镇沅县气象数据（1981−2010））",
+    "七月均温": "24℃（镇沅县气象数据（1981−2010））",
+    "年平均气温": "19.6℃（镇沅县气象数据（1981−2010））（各月均温算术平均）",
+    "年降水量": "1254.5 毫米（镇沅县气象数据（1981−2010））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "镇沅彝族哈尼族拉祜族自治县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/镇沅彝族哈尼族拉祜族自治县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "镇沅彝族哈尼族拉祜族自治县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-14"
+}

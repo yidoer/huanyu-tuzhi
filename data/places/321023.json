@@ -19,7 +19,13 @@
     "名称由来": "唐肃宗时女尼真如献八宝，取「胜宝应真」之意改年号宝应并改县名",
     "荣誉": "中国荷藕之乡、中国慈姑之乡、国家园林县城、国家卫生县城、首批生态示范区"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候（亚热带季风气候）",
+    "特征": "四季分明，降雨充沛，气候温润，自然条件较为优越",
+    "年均温": "15.7°C",
+    "年降水量": "1,043.4 毫米",
+    "说明": "以上为扬州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "宝应于秦时建县，始名东阳县、平安县、安宜县、山阳县，距今已有2,200多年历史。东汉后期因兵灾及自然灾害废县；晋灭吴后复置东阳县、射阳县。隋初县境统一为安宜县；唐肃宗上元三年（762年）因女尼真如于安宜县境内获八宝献于帝，唐肃宗取「胜宝应真」之意改年号为宝应，同时改县名为宝应。",
   "timeline": [
@@ -78,18 +84,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E9%A3%8E%E8%8D%B7%E5%9B%AD%E5%B0%8F%E5%8C%BA%E5%86%85_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321023-1.jpg",
       "caption": "荷园（宝应县）",
       "credit": "SwirlyLand",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E9%A3%8E%E8%8D%B7%E5%9B%AD%E5%B0%8F%E5%8C%BA%E5%86%85_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%A3%8E%E8%8D%B7%E5%9B%AD%E5%B0%8F%E5%8C%BA%E5%86%85_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E9%A3%8E%E8%8D%B7%E5%9B%AD%E5%B0%8F%E5%8C%BA%E5%86%85_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E5%91%A8%E6%81%A9%E6%9D%A5%E5%B0%91%E5%B9%B4%E8%AF%BB%E4%B9%A6%E5%A4%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321023-2.jpg",
       "caption": "宝应县",
       "credit": "Huangchenhai",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%91%A8%E6%81%A9%E6%9D%A5%E5%B0%91%E5%B9%B4%E8%AF%BB%E4%B9%A6%E5%A4%84.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%91%A8%E6%81%A9%E6%9D%A5%E5%B0%91%E5%B9%B4%E8%AF%BB%E4%B9%A6%E5%A4%84.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E5%91%A8%E6%81%A9%E6%9D%A5%E5%B0%91%E5%B9%B4%E8%AF%BB%E4%B9%A6%E5%A4%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

@@ -1,0 +1,57 @@
+{
+  "adcode": "500156",
+  "name": "武隆区",
+  "alias": "",
+  "level": "city",
+  "parent": "500000",
+  "center": [
+    107.75655,
+    29.32376
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "8.1℃（重庆市域值；1991年至2020年）",
+    "七月均温": "28.9℃（重庆市域值；1991年至2020年）",
+    "年平均气温": "18.8℃（重庆市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1151.7 毫米（重庆市域值；1991年至2020年）（各月合计）",
+    "极端最高气温": "43.7℃（重庆市域值；1991年至2020年）",
+    "极端最低气温": "-1.8℃（重庆市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "武隆区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/武隆区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "武隆区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "重庆市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:重庆市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

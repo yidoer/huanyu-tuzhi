@@ -1,0 +1,465 @@
+{
+  "adcode": "130700",
+  "name": "张家口市",
+  "alias": "",
+  "level": "city",
+  "parent": "130000",
+  "center": [
+    114.884091,
+    40.811901
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-8.3℃（1971年至2000年）",
+    "七月均温": "23.7℃（1971年至2000年）",
+    "年平均气温": "8.8℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "403.6 毫米（1971年至2000年）（各月合计）",
+    "极端最高气温": "39.2℃（1971年至2000年）",
+    "极端最低气温": "-24.6℃（1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：晋剧（传统戏剧，第二批，2008，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "晋察冀军区司令部旧址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市桥东区",
+      "desc": "1945—1946年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "察哈尔都统署旧址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市桥西区",
+      "desc": "1914—1928年；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张家口堡",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市桥西区",
+      "desc": "汉、魏晋南北朝、唐、明、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宣化城",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市宣化区",
+      "desc": "明；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "下八里墓群",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市宣化区",
+      "desc": "辽；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "时恩寺",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市宣化区",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "佛真猞猁迤逻尼塔",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市宣化区",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宣化柏林寺",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市宣化区",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "察哈尔民主政府旧址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市宣化区",
+      "desc": "清至民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万全右卫城",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市万全区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "洗马林玉皇阁",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市万全区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "洗马林城墙",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市万全区",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "太子城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市崇礼区",
+      "desc": "金；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "元中都遗址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市张北县",
+      "desc": "元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西土城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市康保县",
+      "desc": "金；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "梳妆楼元墓",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市沽源县",
+      "desc": "元；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "九连城城址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市沽源县",
+      "desc": "金至元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小宏城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市沽源县",
+      "desc": "元；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "土城子城址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市尚义县",
+      "desc": "南北朝；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蔚州玉皇阁",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明；古建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "代王城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "春秋至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "南安寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "辽；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "释迦寺",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "元、明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西古堡",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "暖泉华严寺",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "真武庙",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "常平仓",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蔚州灵岩寺",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "筛子绫罗遗址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "庄窠遗址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "新石器时代、商；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "三关遗址",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "新石器时代、商、战国；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杨赟家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "元至清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金河寺悬空庵塔群",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "元至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蔚县关帝庙",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天齐庙",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蔚州古城墙",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "故城寺",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "卜北堡玉泉寺",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "沙子坡老君观",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蔚县重泰寺",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市蔚县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "许家窑—侯家窑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "山西省大同市阳高县、河北省张家口市阳原县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "泥河湾遗址群",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市阳原县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "澍鹫寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市阳原县",
+      "desc": "金至元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "昭化寺",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市怀安县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "鸡鸣驿城",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市怀来县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "重光塔",
+      "level": "全国重点文物保护单位",
+      "where": "张家口市赤城县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "晋剧",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-18，申报地区或单位：河北省张家口市，保护单位：张家口戏曲艺术研究院。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "130702",
+      "name": "桥东区"
+    },
+    {
+      "adcode": "130703",
+      "name": "桥西区"
+    },
+    {
+      "adcode": "130705",
+      "name": "宣化区"
+    },
+    {
+      "adcode": "130706",
+      "name": "下花园区"
+    },
+    {
+      "adcode": "130708",
+      "name": "万全区"
+    },
+    {
+      "adcode": "130709",
+      "name": "崇礼区"
+    },
+    {
+      "adcode": "130722",
+      "name": "张北县"
+    },
+    {
+      "adcode": "130723",
+      "name": "康保县"
+    },
+    {
+      "adcode": "130724",
+      "name": "沽源县"
+    },
+    {
+      "adcode": "130725",
+      "name": "尚义县"
+    },
+    {
+      "adcode": "130726",
+      "name": "蔚县"
+    },
+    {
+      "adcode": "130727",
+      "name": "阳原县"
+    },
+    {
+      "adcode": "130728",
+      "name": "怀安县"
+    },
+    {
+      "adcode": "130730",
+      "name": "怀来县"
+    },
+    {
+      "adcode": "130731",
+      "name": "涿鹿县"
+    },
+    {
+      "adcode": "130732",
+      "name": "赤城县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "张家口市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/张家口市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "张家口市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "张家口市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:张家口市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

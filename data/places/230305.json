@@ -1,0 +1,55 @@
+{
+  "adcode": "230305",
+  "name": "梨树区",
+  "alias": "",
+  "level": "county",
+  "parent": "230300",
+  "center": [
+    130.697781,
+    45.092195
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-16℃（鸡西市域值；1981−2010年间鸡西市的平均气象数据）",
+    "七月均温": "21.7℃（鸡西市域值；1981−2010年间鸡西市的平均气象数据）",
+    "年平均气温": "4.5℃（鸡西市域值；1981−2010年间鸡西市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "541.9 毫米（鸡西市域值；1981−2010年间鸡西市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "梨树区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梨树区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "梨树区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/230300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "鸡西市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:鸡西市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

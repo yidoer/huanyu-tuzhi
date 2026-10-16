@@ -17,7 +17,15 @@
     "邮政编码": "323700",
     "电话区号": "578"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（中亚热带季风气候）",
+    "特征": "夏季高温多雨，冬季温和少雨",
+    "年均温": "18.4°C",
+    "1月均温": "6.8°C",
+    "7月均温": "29.4°C",
+    "年降水量": "1,400—1,406 毫米",
+    "说明": "以上为丽水市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "新石器时代龙泉土地上就有人类活动。东晋太宁元年（323年）属永嘉郡松阳县，建置龙渊乡；唐武德三年（620年）因避高祖李渊讳改龙渊乡为龙泉乡，乾元二年（759年）建立龙泉县，县治黄鹤镇（今龙渊镇）。宋徽宗宣和三年（1121年）诏天下县镇凡有龙字者皆避，改名剑川县；绍兴元年（1131年）复名龙泉县。庆元三年（1197年）析松源乡及延庆乡部分地置庆元县。1958年11月庆元县并入龙泉，1973年7月复建。1990年12月26日撤销龙泉县设立县级龙泉市。",
   "timeline": [
@@ -132,18 +140,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Longquan_Zhejiang_Daxue_Longquan_Fenxiao_Jiuzhi_2018.08.19_09-27-40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/331181-1.jpg",
       "caption": "浙江大学龙泉分校旧址（龙泉市）",
       "credit": "Zhangzhugang",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Longquan_Zhejiang_Daxue_Longquan_Fenxiao_Jiuzhi_2018.08.19_09-27-40.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Longquan_Zhejiang_Daxue_Longquan_Fenxiao_Jiuzhi_2018.08.19_09-27-40.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/78/Longquan_Zhejiang_Daxue_Longquan_Fenxiao_Jiuzhi_2018.08.19_09-27-40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E9%BE%99%E6%B3%89%E5%B1%B1%E5%9E%AD%E5%8F%A3-%E6%B5%81%E6%B5%AA%E7%9A%84%E7%8B%97%E7%8B%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/331181-2.jpg",
       "caption": "龙泉山（龙泉市）",
       "credit": "aisccd",
       "license": "CC BY 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E6%B3%89%E5%B1%B1%E5%9E%AD%E5%8F%A3-%E6%B5%81%E6%B5%AA%E7%9A%84%E7%8B%97%E7%8B%97_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E6%B3%89%E5%B1%B1%E5%9E%AD%E5%8F%A3-%E6%B5%81%E6%B5%AA%E7%9A%84%E7%8B%97%E7%8B%97_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E9%BE%99%E6%B3%89%E5%B1%B1%E5%9E%AD%E5%8F%A3-%E6%B5%81%E6%B5%AA%E7%9A%84%E7%8B%97%E7%8B%97_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

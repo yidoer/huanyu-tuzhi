@@ -1,0 +1,120 @@
+{
+  "adcode": "210782",
+  "name": "北镇市",
+  "alias": "",
+  "level": "county",
+  "parent": "210700",
+  "center": [
+    121.795962,
+    41.598764
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "年降水量": "567.8 毫米（锦州市域值；1971年至2000年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "北镇庙",
+      "level": "全国重点文物保护单位",
+      "where": "北镇市",
+      "desc": "明—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "崇兴寺双塔",
+      "level": "全国重点文物保护单位",
+      "where": "北镇市",
+      "desc": "辽；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "广宁城",
+      "level": "全国重点文物保护单位",
+      "where": "北镇市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙岗墓群",
+      "level": "全国重点文物保护单位",
+      "where": "北镇市",
+      "desc": "辽；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "医巫闾山辽陵",
+      "level": "全国重点文物保护单位",
+      "where": "北镇市",
+      "desc": "辽；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/210782-1.jpg",
+      "caption": "锦州北镇庙.JPG",
+      "credit": "Nemo-captian",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%94%A6%E5%B7%9E%E5%8C%97%E9%95%87%E5%BA%99.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/%E9%94%A6%E5%B7%9E%E5%8C%97%E9%95%87%E5%BA%99.JPG/1280px-%E9%94%A6%E5%B7%9E%E5%8C%97%E9%95%87%E5%BA%99.JPG"
+    },
+    {
+      "src": "assets/img/210782-2.jpg",
+      "caption": "Beizhen Temple 2011-08.JPG",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beizhen_Temple_2011-08.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Beizhen_Temple_2011-08.JPG/1280px-Beizhen_Temple_2011-08.JPG"
+    },
+    {
+      "src": "assets/img/210782-3.jpg",
+      "caption": "The East Tower in Chong Xing Temple 2010-11.jpg",
+      "credit": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_East_Tower_in_Chong_Xing_Temple_2010-11.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/The_East_Tower_in_Chong_Xing_Temple_2010-11.jpg/1280px-The_East_Tower_in_Chong_Xing_Temple_2010-11.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "北镇市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北镇市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "北镇市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/210700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "锦州市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:锦州市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "辽宁省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

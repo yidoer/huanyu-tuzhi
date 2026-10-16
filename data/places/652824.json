@@ -1,0 +1,113 @@
+{
+  "adcode": "652824",
+  "name": "若羌县",
+  "alias": "",
+  "level": "county",
+  "parent": "652800",
+  "center": [
+    88.168807,
+    39.023807
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-7℃（巴音郭楞蒙古自治州域值；1971年至2000年）",
+    "七月均温": "26.4℃（巴音郭楞蒙古自治州域值；1971年至2000年）",
+    "年平均气温": "11.7℃（巴音郭楞蒙古自治州域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "57.4 毫米（巴音郭楞蒙古自治州域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "40℃（巴音郭楞蒙古自治州域值；1971年至2000年）",
+    "极端最低气温": "-25.3℃（巴音郭楞蒙古自治州域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：赛乃姆（若羌赛乃姆）（传统舞蹈，第三批，2011，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "楼兰故城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "巴音郭楞蒙古自治州若羌县",
+      "desc": "汉—晋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "罗布泊南古城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "若羌县",
+      "desc": "汉—晋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "米兰遗址",
+      "level": "全国重点文物保护单位",
+      "where": "若羌县",
+      "desc": "汉—唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "楼兰墓群",
+      "level": "全国重点文物保护单位",
+      "where": "若羌县",
+      "desc": "；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小河墓地",
+      "level": "全国重点文物保护单位",
+      "where": "若羌县",
+      "desc": "公元前2000年~公元前1500年；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "赛乃姆（若羌赛乃姆）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-96，申报地区或单位：新疆维吾尔自治区若羌县，保护单位：若羌县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "若羌县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/若羌县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "若羌县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/652800_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "库尔勒市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:库尔勒市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新疆维吾尔自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

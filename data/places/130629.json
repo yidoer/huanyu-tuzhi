@@ -1,0 +1,72 @@
+{
+  "adcode": "130629",
+  "name": "容城县",
+  "alias": "",
+  "level": "county",
+  "parent": "130600",
+  "center": [
+    115.866247,
+    39.05282
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-3.2℃（保定市域值；1971年至2000年）",
+    "七月均温": "26.8℃（保定市域值；1971年至2000年）",
+    "年平均气温": "12.9℃（保定市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "512.5 毫米（保定市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "41.6℃（保定市域值；1971年至2000年）",
+    "极端最低气温": "-19.6℃（保定市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "南阳遗址",
+      "level": "全国重点文物保护单位",
+      "where": "保定市容城县",
+      "desc": "周；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "容城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/容城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "容城县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "保定市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:保定市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

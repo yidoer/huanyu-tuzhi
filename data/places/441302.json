@@ -16,7 +16,12 @@
     "别称": "鹅城",
     "电话区号": "0752"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，北回归线横贯全市，阳光充足、雨量充沛（惠州市市域值）",
+    "年平均气温": "19.5℃-22.2℃，最热月7月平均28.3℃，最冷月1月平均13.0℃（惠州市市域值）",
+    "年平均降水量": "1,700-2,000 毫米，雨量主要集中在4月和9月（惠州市市域值）",
+    "年平均日照时数": "2,023 小时（惠州市市域值）"
+  },
   "admin": "",
   "history": "惠城古称循州、祯州，早在新石器时代已有人类活动。北宋天禧四年（1020年）由祯州改为惠州，始有惠州之名。1988年撤销惠阳地区分拆为四个地级市，原惠州市改称惠城区，成为新惠州市的政府所在地。惠城本地居民都是汉人，先秦时期有南越人生活在东江两岸，之后秦人、明代珠玑巷移民、客家移民先后迁入。",
   "timeline": [
@@ -75,11 +80,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/West_Lake_in_Huizhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441302-1.jpg",
       "caption": "惠州西湖（惠城区）",
       "credit": "Chintunglee",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:West_Lake_in_Huizhou.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:West_Lake_in_Huizhou.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/8/85/West_Lake_in_Huizhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -96,6 +102,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "惠州市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/惠州市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

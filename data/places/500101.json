@@ -1,0 +1,95 @@
+{
+  "adcode": "500101",
+  "name": "万州区",
+  "alias": "",
+  "level": "city",
+  "parent": "500000",
+  "center": [
+    108.380246,
+    30.807807
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "7.3℃（万州区(平均数据1981−2010，极端数据1951-2010)）",
+    "七月均温": "28.4℃（万州区(平均数据1981−2010，极端数据1951-2010)）",
+    "年平均气温": "18.2℃（万州区(平均数据1981−2010，极端数据1951-2010)）（各月均温算术平均）",
+    "年降水量": "1184.6 毫米（万州区(平均数据1981−2010，极端数据1951-2010)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "天生城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "万州区",
+      "desc": "南宋至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西山钟楼",
+      "level": "全国重点文物保护单位",
+      "where": "万州区",
+      "desc": "1931年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "瀼渡电厂",
+      "level": "全国重点文物保护单位",
+      "where": "万州区",
+      "desc": "1944年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "四川竹琴",
+      "level": "国家级（第二批，2008）",
+      "note": "曲艺类，项目编号 Ⅴ-76，申报地区或单位：重庆市三峡曲艺团，保护单位：重庆市三峡曲艺保护传承中心（重庆市三峡曲艺团）。"
+    },
+    {
+      "name": "金钱板",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "曲艺类，项目编号 Ⅴ-91，申报地区或单位：重庆市万州区，保护单位：重庆市万州区文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "万州区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/万州区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "万州区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "重庆市境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

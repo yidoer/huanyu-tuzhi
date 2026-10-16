@@ -1,0 +1,343 @@
+{
+  "adcode": "220200",
+  "name": "吉林市",
+  "alias": "",
+  "level": "city",
+  "parent": "220000",
+  "center": [
+    126.55302,
+    43.843577
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-16.7℃（1981年至2010年）",
+    "七月均温": "22.9℃（1981年至2010年）",
+    "年平均气温": "5.4℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "644.6 毫米（1981年至2010年）（各月合计）",
+    "极端最高气温": "35.7℃（1981年至2010年）",
+    "极端最低气温": "-40.3℃（1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：森林号子（长白山森林号子）（传统音乐，第二批，2008，新增项目）、秧歌（乌拉满族秧歌）（传统舞蹈，第五批，2021，扩展项目）、鼓舞（乌拉陈汉军旗单鼓舞）（传统舞蹈，第三批，2011，扩展项目）、满族珍珠球（传统体育、游艺与杂技，第二批，2008，新增项目）、朝鲜族尤茨（传统体育、游艺与杂技，第五批，2021，新增项目）、中式服装制作技艺（满族旗袍制作技艺）（传统技艺，第五批，2021，扩展项目）、庙会（北山庙会）（民俗，第三批，2011，扩展项目）、放河灯（松花江放河灯）（民俗，第五批，2021，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "帽儿山墓地",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西团山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "青铜时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙潭山城",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "晋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吉林文庙",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "阿什哈达摩崖",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "明；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乌拉街沿江古城址",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "金、明、清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乌拉部故城",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "明至清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乌拉街清代建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吉林天主教堂",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "1926年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吉海铁路总站旧址",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "1929年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吉林大学教学楼旧址",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市",
+      "desc": "1929年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吉林机器局旧址",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市昌邑区",
+      "desc": "1881年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大海猛遗址",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市龙潭区",
+      "desc": "周至唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东团山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市丰满区",
+      "desc": "汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "丰满万人坑遗址",
+      "level": "全国重点文物保护单位",
+      "where": "吉林市丰满区",
+      "desc": "1937～1943年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "前进古城址",
+      "level": "全国重点文物保护单位",
+      "where": "蛟河市",
+      "desc": "金；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "苏密城",
+      "level": "全国重点文物保护单位",
+      "where": "桦甸市",
+      "desc": "唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "寿山仙人洞遗址",
+      "level": "全国重点文物保护单位",
+      "where": "桦甸市",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "完颜希尹家族墓地",
+      "level": "全国重点文物保护单位",
+      "where": "舒兰市",
+      "desc": "金；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "嘎呀河城址",
+      "level": "全国重点文物保护单位",
+      "where": "舒兰市",
+      "desc": "辽、金；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "老黑沟惨案遗址",
+      "level": "全国重点文物保护单位",
+      "where": "舒兰市",
+      "desc": "1935年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "余富遗址",
+      "level": "全国重点文物保护单位",
+      "where": "磐石市",
+      "desc": "周至汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "小西山石棺墓群",
+      "level": "全国重点文物保护单位",
+      "where": "磐石市",
+      "desc": "商至周；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "红石砬子抗日根据地遗址",
+      "level": "全国重点文物保护单位",
+      "where": "磐石市",
+      "desc": "1932～1933年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "森林号子（长白山森林号子）",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-100，申报地区或单位：吉林省文学艺术界联合会民间文艺家协会，保护单位：白山市文化遗产保护中心（白山市博物馆）。"
+    },
+    {
+      "name": "秧歌（乌拉满族秧歌）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-2，申报地区或单位：吉林省吉林市，保护单位：吉林市艺术研究所（吉林市非物质文化遗产保护研究中心）。"
+    },
+    {
+      "name": "鼓舞（乌拉陈汉军旗单鼓舞）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-42，申报地区或单位：吉林省吉林市，保护单位：吉林市艺术研究所（吉林市非物质文化遗产保护研究中心）。"
+    },
+    {
+      "name": "满族珍珠球",
+      "level": "国家级（第二批，2008）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-38，申报地区或单位：吉林省吉林市，保护单位：吉林市艺术研究所(吉林市非物质文化遗产保护研究中心)。"
+    },
+    {
+      "name": "朝鲜族尤茨",
+      "level": "国家级（第五批，2021）",
+      "note": "传统体育、游艺与杂技类，项目编号 Ⅵ-104，申报地区或单位：吉林省吉林市，保护单位：吉林市朝鲜族群众艺术馆。"
+    },
+    {
+      "name": "中式服装制作技艺（满族旗袍制作技艺）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统技艺类，项目编号 Ⅷ-193，申报地区或单位：吉林省吉林市，保护单位：吉林市艺术研究所（吉林市非物质文化遗产保护研究中心）。"
+    },
+    {
+      "name": "庙会（北山庙会）",
+      "level": "国家级扩展（第三批，2011）",
+      "note": "民俗类，项目编号 Ⅹ-84，申报地区或单位：吉林省吉林市，保护单位：吉林市艺术研究所(吉林市非物质文化遗产保护研究中心)。"
+    },
+    {
+      "name": "放河灯（松花江放河灯）",
+      "level": "国家级（第五批，2021）",
+      "note": "民俗类，项目编号 Ⅹ-173，申报地区或单位：吉林省吉林市，保护单位：吉林市艺术研究所（吉林市非物质文化遗产保护研究中心）。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "220202",
+      "name": "昌邑区"
+    },
+    {
+      "adcode": "220203",
+      "name": "龙潭区"
+    },
+    {
+      "adcode": "220204",
+      "name": "船营区"
+    },
+    {
+      "adcode": "220211",
+      "name": "丰满区"
+    },
+    {
+      "adcode": "220221",
+      "name": "永吉县"
+    },
+    {
+      "adcode": "220281",
+      "name": "蛟河市"
+    },
+    {
+      "adcode": "220282",
+      "name": "桦甸市"
+    },
+    {
+      "adcode": "220283",
+      "name": "舒兰市"
+    },
+    {
+      "adcode": "220284",
+      "name": "磐石市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/220200-1.jpg",
+      "caption": "吉林文庙大成门 1.jpg",
+      "credit": "H2v5o68z",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E6%9E%97%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E9%97%A8_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/%E5%90%89%E6%9E%97%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E9%97%A8_1.jpg/1280px-%E5%90%89%E6%9E%97%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E9%97%A8_1.jpg"
+    },
+    {
+      "src": "assets/img/220200-2.jpg",
+      "caption": "吉林文庙大成殿 1.jpg",
+      "credit": "H2v5o68z",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E6%9E%97%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E6%AE%BF_1.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/%E5%90%89%E6%9E%97%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E6%AE%BF_1.jpg/1280px-%E5%90%89%E6%9E%97%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E6%AE%BF_1.jpg"
+    },
+    {
+      "src": "assets/img/220200-3.jpg",
+      "caption": "吉林文庙大成殿 3.jpg",
+      "credit": "H2v5o68z",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E6%9E%97%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E6%AE%BF_3.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/%E5%90%89%E6%9E%97%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E6%AE%BF_3.jpg/1280px-%E5%90%89%E6%9E%97%E6%96%87%E5%BA%99%E5%A4%A7%E6%88%90%E6%AE%BF_3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "吉林市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉林市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吉林市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/220200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "吉林市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:吉林市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吉林省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

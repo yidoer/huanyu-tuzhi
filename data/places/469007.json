@@ -1,0 +1,81 @@
+{
+  "adcode": "469007",
+  "name": "东方市",
+  "alias": "",
+  "level": "city",
+  "parent": "460000",
+  "center": [
+    108.653789,
+    19.10198
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "19.5℃（東方(平均數據1991–2020 極端數據1981至今)）",
+    "七月均温": "29.5℃（東方(平均數據1991–2020 極端數據1981至今)）",
+    "年平均气温": "25.5℃（東方(平均數據1991–2020 極端數據1981至今)）（各月均温算术平均）",
+    "年降水量": "1042.1 毫米（東方(平均數據1991–2020 極端數據1981至今)）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "侵华日军侵琼八所死难劳工纪念地",
+      "level": "全国重点文物保护单位",
+      "where": "东方市",
+      "desc": "1939～1942年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "黎族传统纺染织绣技艺",
+      "level": "国家级（第一批，2006）",
+      "note": "传统技艺类，项目编号 Ⅷ-19，申报地区或单位：海南省东方市，保护单位：东方市文化馆。"
+    },
+    {
+      "name": "黎族船型屋营造技艺",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-182，申报地区或单位：海南省东方市，保护单位：东方市文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "东方市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东方市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "东方市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "海南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/海南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

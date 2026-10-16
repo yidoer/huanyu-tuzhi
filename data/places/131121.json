@@ -1,0 +1,55 @@
+{
+  "adcode": "131121",
+  "name": "枣强县",
+  "alias": "",
+  "level": "county",
+  "parent": "131100",
+  "center": [
+    115.726499,
+    37.511512
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-2.7℃（衡水市域值；1981年至2010年）",
+    "七月均温": "27.1℃（衡水市域值；1981年至2010年）",
+    "年平均气温": "13.3℃（衡水市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "496.9 毫米（衡水市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "枣强县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/枣强县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "枣强县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/131100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "衡水市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:衡水市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,115 @@
+{
+  "adcode": "500109",
+  "name": "北碚区",
+  "alias": "",
+  "level": "city",
+  "parent": "500000",
+  "center": [
+    106.437868,
+    29.82543
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（重庆市域值）",
+    "年均气温": "约 14–20℃；主城区年平均 18.8℃，城口 14.1℃，酉阳 15.2℃（重庆市域值）",
+    "年降水量": "大部分地区 1000–1350 毫米，5–9 月占全年约 70%（重庆市域值）",
+    "四季特征": "夏热冬暖，多雾寡照；主城区最热月均温 26–30℃，最冷月 6–9℃（重庆市域值）",
+    "雾日": "年平均雾日约 104 天，故称「雾都」（重庆市域值）",
+    "日照": "年日照时数仅约 1000 小时，日照百分率 20%–25%，为「三大火炉」之一（重庆市域值）",
+    "一月均温": "8.1℃（重庆市域值；1991年至2020年）",
+    "七月均温": "28.9℃（重庆市域值；1991年至2020年）",
+    "年平均气温": "18.8℃（重庆市域值；1991年至2020年）（各月均温算术平均）",
+    "极端最高气温": "43.7℃（重庆市域值；1991年至2020年）",
+    "极端最低气温": "-1.8℃（重庆市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "中国西部科学院旧址",
+      "level": "全国重点文物保护单位",
+      "where": "北碚区",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "嘉陵江三峡乡村建设旧址群 * 峽防局舊址 * 紅樓舊址 * 清涼亭舊址 * 農莊舊址 * 磐室舊址 * 竹樓舊址 * 柏林樓 * 數帆樓舊址 * 中國鄉村建設學院舊址 * 花房子",
+      "level": "全国重点文物保护单位",
+      "where": "北碚区",
+      "desc": "民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "世界佛学苑汉藏教理院旧址",
+      "level": "全国重点文物保护单位",
+      "where": "北碚区",
+      "desc": "1932年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张自忠将军墓",
+      "level": "全国重点文物保护单位",
+      "where": "北碚区",
+      "desc": "1940年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/500109-1.jpg",
+      "caption": "张自忠将军墓.jpg",
+      "credit": "Lkjidm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E8%87%AA%E5%BF%A0%E5%B0%86%E5%86%9B%E5%A2%93.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/%E5%BC%A0%E8%87%AA%E5%BF%A0%E5%B0%86%E5%86%9B%E5%A2%93.jpg/1280px-%E5%BC%A0%E8%87%AA%E5%BF%A0%E5%B0%86%E5%86%9B%E5%A2%93.jpg"
+    },
+    {
+      "src": "assets/img/500109-2.jpg",
+      "caption": "张自忠将军墓（梅花山）.jpg",
+      "credit": "Lkjidm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E8%87%AA%E5%BF%A0%E5%B0%86%E5%86%9B%E5%A2%93%EF%BC%88%E6%A2%85%E8%8A%B1%E5%B1%B1%EF%BC%89.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/%E5%BC%A0%E8%87%AA%E5%BF%A0%E5%B0%86%E5%86%9B%E5%A2%93%EF%BC%88%E6%A2%85%E8%8A%B1%E5%B1%B1%EF%BC%89.jpg/1280px-%E5%BC%A0%E8%87%AA%E5%BF%A0%E5%B0%86%E5%86%9B%E5%A2%93%EF%BC%88%E6%A2%85%E8%8A%B1%E5%B1%B1%EF%BC%89.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "北碚区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北碚区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "北碚区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "重庆市境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "重庆市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/重庆市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-15",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

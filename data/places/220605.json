@@ -1,0 +1,72 @@
+{
+  "adcode": "220605",
+  "name": "江源区",
+  "alias": "",
+  "level": "county",
+  "parent": "220600",
+  "center": [
+    126.584229,
+    42.048109
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-15.2℃（白山市域值；1981年至2010年）",
+    "七月均温": "21.4℃（白山市域值；1981年至2010年）",
+    "年平均气温": "4.7℃（白山市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "859.6 毫米（白山市域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "35.8℃（白山市域值；1981年至2010年）",
+    "极端最低气温": "-35.5℃（白山市域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "石人血泪山死难矿工纪念地",
+      "level": "全国重点文物保护单位",
+      "where": "白山市江源区",
+      "desc": "1938～1945年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "江源区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江源区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江源区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/220600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "白山市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:白山市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "吉林省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/吉林省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

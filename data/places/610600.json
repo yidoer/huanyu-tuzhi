@@ -1,0 +1,358 @@
+{
+  "adcode": "610600",
+  "name": "延安市",
+  "alias": "",
+  "level": "city",
+  "parent": "610000",
+  "center": [
+    109.49081,
+    36.596537
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "年降水量": "510.7 毫米（1971年至2000年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：唢呐艺术（子长唢呐）（传统音乐，第五批，2021，扩展项目）、陕北民歌（传统音乐，第二批，2008，新增项目）、安塞腰鼓（传统舞蹈，第一批，2006，新增项目）、陕北说书（曲艺，第一批，2006，新增项目）、陕北道情（曲艺，第二批，2008，新增项目）、剪纸（安塞剪纸）（传统美术，第一批，2006，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "延安革命遗址",
+      "level": "全国重点文物保护单位",
+      "where": "延安市",
+      "desc": "1937—1947年；革命遗址及革命纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "清凉山万佛洞石窟及琉璃塔",
+      "level": "全国重点文物保护单位",
+      "where": "延安市",
+      "desc": "宋、元、明；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "芦山峁遗址",
+      "level": "全国重点文物保护单位",
+      "where": "延安市宝塔区",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金盆湾八路军三五九旅旅部旧址",
+      "level": "全国重点文物保护单位",
+      "where": "延安市宝塔区",
+      "desc": "1941～1944年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "陕甘宁边区高等法院旧址",
+      "level": "全国重点文物保护单位",
+      "where": "延安市宝塔区",
+      "desc": "1941～1949年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "延安陕甘宁晋绥联防军司令部旧址",
+      "level": "全国重点文物保护单位",
+      "where": "延安市宝塔区",
+      "desc": "1942～1947年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "美军驻延安观察组驻地旧址",
+      "level": "全国重点文物保护单位",
+      "where": "延安市宝塔区",
+      "desc": "1944～1947年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "张思德牺牲纪念地",
+      "level": "全国重点文物保护单位",
+      "where": "延安市安塞区",
+      "desc": "1944年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "延一井旧址",
+      "level": "全国重点文物保护单位",
+      "where": "延长县",
+      "desc": "清；其他。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "保安革命旧址",
+      "level": "全国重点文物保护单位",
+      "where": "志丹县",
+      "desc": "1936年～1937年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "城台石窟",
+      "level": "全国重点文物保护单位",
+      "where": "志丹县",
+      "desc": "宋金；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吴旗革命旧址",
+      "level": "全国重点文物保护单位",
+      "where": "吴起县",
+      "desc": "1935年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "铁边城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "吴起县",
+      "desc": "北宋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石泓寺石窟",
+      "level": "全国重点文物保护单位",
+      "where": "富县",
+      "desc": "隋至明；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "开元寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "富县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柏山寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "富县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "福严院塔",
+      "level": "全国重点文物保护单位",
+      "where": "富县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "洛川会议旧址",
+      "level": "全国重点文物保护单位",
+      "where": "洛川县",
+      "desc": "1937年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万凤塔",
+      "level": "全国重点文物保护单位",
+      "where": "洛川县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "龙王辿遗址",
+      "level": "全国重点文物保护单位",
+      "where": "宜川县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杨家坟山遗址",
+      "level": "全国重点文物保护单位",
+      "where": "黄龙县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "黄帝陵",
+      "level": "全国重点文物保护单位",
+      "where": "延安市黄陵县",
+      "desc": "；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "万安禅院石窟",
+      "level": "全国重点文物保护单位",
+      "where": "黄陵县",
+      "desc": "宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "秦直道遗址延安段",
+      "level": "全国重点文物保护单位",
+      "where": "黄陵县、富县、甘泉县、志丹县",
+      "desc": "秦；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "瓦窑堡革命旧址",
+      "level": "全国重点文物保护单位",
+      "where": "子长县",
+      "desc": "1935年；革命遗址及革命纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "钟山石窟",
+      "level": "全国重点文物保护单位",
+      "where": "子长县",
+      "desc": "北宋；石窟寺。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "唢呐艺术（子长唢呐）",
+      "level": "国家级扩展（第五批，2021）",
+      "note": "传统音乐类，项目编号 Ⅱ-37，申报地区或单位：陕西省延安市子长市，保护单位：子长市文化馆。"
+    },
+    {
+      "name": "陕北民歌",
+      "level": "国家级（第二批，2008）",
+      "note": "传统音乐类，项目编号 Ⅱ-73，申报地区或单位：陕西省延安市，保护单位：延安市文化文艺中心（延安市群众艺术馆）。"
+    },
+    {
+      "name": "安塞腰鼓",
+      "level": "国家级（第一批，2006）",
+      "note": "传统舞蹈类，项目编号 Ⅲ-13，申报地区或单位：陕西省安塞县，保护单位：延安市安塞区文化文物馆（延安市安塞区非物质文化遗产保护中心）。"
+    },
+    {
+      "name": "陕北说书",
+      "level": "国家级（第一批，2006）",
+      "note": "曲艺类，项目编号 Ⅴ-14，申报地区或单位：陕西省延安市，保护单位：延安市曲艺馆。"
+    },
+    {
+      "name": "陕北道情",
+      "level": "国家级（第二批，2008）",
+      "note": "曲艺类，项目编号 Ⅴ-79，申报地区或单位：陕西省延安市，保护单位：延安市文化文艺中心（延安市群众艺术馆）。"
+    },
+    {
+      "name": "剪纸（安塞剪纸）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统美术类，项目编号 Ⅶ-16，申报地区或单位：陕西省安塞县，保护单位：延安市安塞区文化文物馆（延安市安塞区非物质文化遗产保护中心）。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "610602",
+      "name": "宝塔区"
+    },
+    {
+      "adcode": "610603",
+      "name": "安塞区"
+    },
+    {
+      "adcode": "610621",
+      "name": "延长县"
+    },
+    {
+      "adcode": "610622",
+      "name": "延川县"
+    },
+    {
+      "adcode": "610625",
+      "name": "志丹县"
+    },
+    {
+      "adcode": "610626",
+      "name": "吴起县"
+    },
+    {
+      "adcode": "610627",
+      "name": "甘泉县"
+    },
+    {
+      "adcode": "610628",
+      "name": "富县"
+    },
+    {
+      "adcode": "610629",
+      "name": "洛川县"
+    },
+    {
+      "adcode": "610630",
+      "name": "宜川县"
+    },
+    {
+      "adcode": "610631",
+      "name": "黄龙县"
+    },
+    {
+      "adcode": "610632",
+      "name": "黄陵县"
+    },
+    {
+      "adcode": "610681",
+      "name": "子长市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/610600-1.jpg",
+      "caption": "延安宝塔夜景.png",
+      "credit": "Sunatnight",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%B6%E5%AE%89%E5%AE%9D%E5%A1%94%E5%A4%9C%E6%99%AF.png",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/%E5%BB%B6%E5%AE%89%E5%AE%9D%E5%A1%94%E5%A4%9C%E6%99%AF.png/1280px-%E5%BB%B6%E5%AE%89%E5%AE%9D%E5%A1%94%E5%A4%9C%E6%99%AF.png"
+    },
+    {
+      "src": "assets/img/610600-2.jpg",
+      "caption": "宝塔 中共中央西北局旧址.jpg",
+      "credit": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9D%E5%A1%94_%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E8%A5%BF%E5%8C%97%E5%B1%80%E6%97%A7%E5%9D%80.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/%E5%AE%9D%E5%A1%94_%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E8%A5%BF%E5%8C%97%E5%B1%80%E6%97%A7%E5%9D%80.jpg/1280px-%E5%AE%9D%E5%A1%94_%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E8%A5%BF%E5%8C%97%E5%B1%80%E6%97%A7%E5%9D%80.jpg"
+    },
+    {
+      "src": "assets/img/610600-3.jpg",
+      "caption": "Yanan Shaanxi maoist city IMG 8406.JPG",
+      "credit": "Wuyouyuan",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yanan_Shaanxi_maoist_city_IMG_8406.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Yanan_Shaanxi_maoist_city_IMG_8406.JPG/1280px-Yanan_Shaanxi_maoist_city_IMG_8406.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "title": "延安市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/延安市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "延安市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610600_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "延安市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:延安市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

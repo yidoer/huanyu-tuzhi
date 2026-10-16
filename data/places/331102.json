@@ -17,7 +17,15 @@
     "人均GDP": "6.97 万元（2017 年）",
     "电话区号": "578"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（中亚热带季风气候）",
+    "特征": "夏季高温多雨，冬季温和少雨",
+    "年均温": "18.4°C",
+    "1月均温": "6.8°C",
+    "7月均温": "29.4°C",
+    "年降水量": "1,400—1,406 毫米",
+    "说明": "以上为丽水市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "莲都历史可分两支：东汉时属松阳县，隋开皇九年（589年）析置括苍县，唐大历十四年（779年）改括苍县为丽水县。1986年撤销丽水县设立县级丽水市；2000年7月19日地级丽水市设立，原县级丽水市改为莲都区。",
   "timeline": [
@@ -65,11 +73,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Pagodas_of_Lingjiu_Temple%2C_2022-09-28_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/331102-1.jpg",
       "caption": "灵鹫寺石塔（莲都区）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Pagodas_of_Lingjiu_Temple,_2022-09-28_03.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Pagodas_of_Lingjiu_Temple,_2022-09-28_03.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Pagodas_of_Lingjiu_Temple%2C_2022-09-28_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

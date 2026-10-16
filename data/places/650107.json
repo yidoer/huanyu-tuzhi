@@ -1,0 +1,57 @@
+{
+  "adcode": "650107",
+  "name": "达坂城区",
+  "alias": "",
+  "level": "county",
+  "parent": "650100",
+  "center": [
+    88.30994,
+    43.36181
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-12.6℃（乌鲁木齐市域值；乌鲁木齐市气象数据）",
+    "七月均温": "23.7℃（乌鲁木齐市域值；乌鲁木齐市气象数据）",
+    "年平均气温": "6.9℃（乌鲁木齐市域值；乌鲁木齐市气象数据）（各月均温算术平均）",
+    "年降水量": "286.2 毫米（乌鲁木齐市域值；乌鲁木齐市气象数据）（各月合计）",
+    "极端最高气温": "42.1℃（乌鲁木齐市域值；乌鲁木齐市气象数据）",
+    "极端最低气温": "-41.5℃（乌鲁木齐市域值；乌鲁木齐市气象数据）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "达坂城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/达坂城区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "达坂城区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/650100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "乌鲁木齐市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:乌鲁木齐市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

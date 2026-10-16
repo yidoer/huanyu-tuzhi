@@ -1,0 +1,57 @@
+{
+  "adcode": "230407",
+  "name": "兴山区",
+  "alias": "",
+  "level": "county",
+  "parent": "230400",
+  "center": [
+    130.30534,
+    47.35997
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-17.2℃（鹤岗市域值；1971年至2000年）",
+    "七月均温": "21.7℃（鹤岗市域值；1971年至2000年）",
+    "年平均气温": "3.4℃（鹤岗市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "612.4 毫米（鹤岗市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "37.7℃（鹤岗市域值；1971年至2000年）",
+    "极端最低气温": "-38.5℃（鹤岗市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "兴山区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兴山区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "兴山区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/230400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "鹤岗市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:鹤岗市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

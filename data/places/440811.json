@@ -15,7 +15,9 @@
     "人口": "32.61万（2020年第七次人口普查常住）",
     "别名由来": "因多有剑麻及章鱼而得名"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "大部属热带季风气候，北部属亚热带季风气候，雨季主要集中于5到9月，冬季平均高温约19-20度、低温约14度，夏季平均高温约32-34度、低温约26度（湛江市市域值）"
+  },
   "admin": "",
   "history": "麻章区前身为湛江市郊区。1959年吴川县坡头区、龙头区和遂溪县麻章区划入市郊区，1984年9月由郊区划出五区两乡成立市辖区，1994年10月郊区更名麻章区。",
   "timeline": [],
@@ -42,11 +44,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Huguangyan_Maar_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440811-1.jpg",
       "caption": "湖光岩（麻章区）",
       "credit": "ViaHarry",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Huguangyan_Maar_Lake.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Huguangyan_Maar_Lake.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Huguangyan_Maar_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -63,6 +66,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "湛江市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/湛江市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

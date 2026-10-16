@@ -115,7 +115,26 @@
       "source": "https://zh.wikipedia.org/wiki/盱眙县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "王荫槐",
+      "era": "清",
+      "note": "王荫槐（1782年—1855年），字子和，号味兰。盱眙（今江苏省盱眙县）人。清朝詩人",
+      "source": "https://zh.wikipedia.org/wiki/王蔭槐_(詩人)"
+    },
+    {
+      "name": "冯应京",
+      "era": "明",
+      "note": "馮應京（1555年—1606年），字可大，號慕岡，安徽鳳陽府泗州卫人。生于凤阳盱眙县（今属江苏省），萬曆進士，曾任湖廣監察御史，在湖北以「维护风化」为名彈劾泉州思想家李卓吾，又指使歹徒焚毁李卓吾所居之龙湖芝佛院，毁坏李预为藏骨的灵骨塔。後因案入獄，以利瑪竇勸告，归依天主教",
+      "source": "https://zh.wikipedia.org/wiki/馮應京"
+    },
+    {
+      "name": "李贞",
+      "era": "明",
+      "note": "李貞（1304年—1379年），盱眙（今屬江蘇省）人，元朝末年政治人物，明朝開國功臣，朱元璋姐夫",
+      "source": "https://zh.wikipedia.org/wiki/李貞_(曹国公)"
+    }
+  ],
   "heritage": [],
   "foods": [
     {
@@ -126,11 +145,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%E6%96%B0%E5%BB%BA%E6%98%8E%E7%A5%96%E9%99%B5%E5%8D%97%E7%BA%A2%E9%97%A8_%E8%A1%8C%E6%91%84%E6%A2%93%E5%9C%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320830-1.jpg",
       "caption": "明祖陵（盱眙县）",
       "credit": "梓地",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%BB%BA%E6%98%8E%E7%A5%96%E9%99%B5%E5%8D%97%E7%BA%A2%E9%97%A8_%E8%A1%8C%E6%91%84%E6%A2%93%E5%9C%B0.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%BB%BA%E6%98%8E%E7%A5%96%E9%99%B5%E5%8D%97%E7%BA%A2%E9%97%A8_%E8%A1%8C%E6%91%84%E6%A2%93%E5%9C%B0.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%E6%96%B0%E5%BB%BA%E6%98%8E%E7%A5%96%E9%99%B5%E5%8D%97%E7%BA%A2%E9%97%A8_%E8%A1%8C%E6%91%84%E6%A2%93%E5%9C%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

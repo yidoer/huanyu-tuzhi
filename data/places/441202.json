@@ -27,7 +27,7 @@
   "history": "秦属南海郡，汉武帝元鼎六年（前 111 年）置高要县，城区为高要县治。隋开皇九年（589 年）设端州，此后历为郡、州、府、路治所。北宋重和元年（1118 年）设肇庆府。1949 年后两次短暂设县级肇庆市，1988 年 3 月以原肇庆市为基础设立端州区。",
   "timeline": [],
   "layout": "因山、湖、江三者形成狭长型市区：北部为北岭山，西南部有以象山为代表的小型丘陵，东北部有石山岩群，中部有大面积湖塘，形成石林、溶洞、孤峰等地貌。城区「一江绕城、两湖相连、三峡争险、四塔对峙、五楼斗丽」。",
-  "customs": "",
+  "customs": "端州古为端州治所，端砚即因「端」为端州简称而得名，端砚产于肇庆市东郊羚羊峡南麓的斧柯山（又称烂柯山）以及城北北岭山南坡一带，是国家地理标志产品。",
   "sights": [
     {
       "name": "叶挺独立团团部旧址",
@@ -78,25 +78,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Zhaoqing_Yuejiang_Lou_2013.11.16_12-21-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441202-1.jpg",
       "caption": "阅江楼（端州区）",
       "credit": "Zhangzhugang",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Zhaoqing_Yuejiang_Lou_2013.11.16_12-21-01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Zhaoqing_Yuejiang_Lou_2013.11.16_12-21-01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Zhaoqing_Yuejiang_Lou_2013.11.16_12-21-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Zhaoqing_Yuejiang_Lou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441202-2.jpg",
       "caption": "叶挺独立团团部旧址（端州区）",
       "credit": "星星",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Zhaoqing_Yuejiang_Lou.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Zhaoqing_Yuejiang_Lou.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Zhaoqing_Yuejiang_Lou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/View_from_Observation_Deck_of_Zhaoqing_Railway_Station%2C_Star_Lake_of_Zhaoqing_20251208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/441202-3.jpg",
       "caption": "星湖（端州区）",
       "credit": "Jasonjiang.1998",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:View_from_Observation_Deck_of_Zhaoqing_Railway_Station,_Star_Lake_of_Zhaoqing_20251208.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:View_from_Observation_Deck_of_Zhaoqing_Railway_Station,_Star_Lake_of_Zhaoqing_20251208.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b1/View_from_Observation_Deck_of_Zhaoqing_Railway_Station%2C_Star_Lake_of_Zhaoqing_20251208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

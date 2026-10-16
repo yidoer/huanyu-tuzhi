@@ -21,7 +21,14 @@
     "车牌": "苏M",
     "政府驻地": "靖城街道"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候（亚热带季风气候）",
+    "特征": "受季风环流影响，季风性特征明显；四季分明，夏季以梅雨伏旱为主，冬季冷空气活动频繁、易受寒潮侵袭，无霜期长，热量充裕，降水丰沛，雨热同期；常年主导风向为东南风，夏秋季常受台风侵害",
+    "年均温": "15°C 左右（7 月最高、1 月最低）",
+    "年降水量": "1,037.7 毫米（降雨日 113 天），受季风影响变率较大",
+    "四季": "约 3 月底 4 月初入春，6 月上中旬入夏，9 月中旬入秋，11 月中旬入冬；冬约 4 个多月，夏 3 个多月，春秋各 2 个多月",
+    "说明": "以上为泰州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "靖江原是长江中的一片沙洲，宋代移民垦殖，后逐渐与北岸连接。明成化七年（1471年）建县，由江阴县析置，隶属南直隶常州府，为常州五邑之一。清代属江苏省常州府，为常州八邑之一。民国初年属江苏省苏常道；1949年属苏北行政公署，1952年以后属扬州地区及扬州市；1993年撤县建市，1996年改由泰州市代管。",
   "timeline": [
@@ -92,25 +99,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E6%9F%8F%E5%B1%B1%E4%B8%9C%E5%B2%B3%E5%BA%99%E4%B8%8B%E9%99%A2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321282-1.jpg",
       "caption": "岳庙（靖江市）",
       "credit": "三猎",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%9F%8F%E5%B1%B1%E4%B8%9C%E5%B2%B3%E5%BA%99%E4%B8%8B%E9%99%A2.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9F%8F%E5%B1%B1%E4%B8%9C%E5%B2%B3%E5%BA%99%E4%B8%8B%E9%99%A2.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E6%9F%8F%E5%B1%B1%E4%B8%9C%E5%B2%B3%E5%BA%99%E4%B8%8B%E9%99%A2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/%E6%BE%8E%E6%B9%96%E9%A6%AC%E5%85%AC%E5%9B%9B%E7%9C%BC%E4%BA%95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321282-2.jpg",
       "caption": "四眼井（靖江市）",
       "credit": "Polyxyz",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%BE%8E%E6%B9%96%E9%A6%AC%E5%85%AC%E5%9B%9B%E7%9C%BC%E4%BA%95.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%BE%8E%E6%B9%96%E9%A6%AC%E5%85%AC%E5%9B%9B%E7%9C%BC%E4%BA%95.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/35/%E6%BE%8E%E6%B9%96%E9%A6%AC%E5%85%AC%E5%9B%9B%E7%9C%BC%E4%BA%95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E9%AD%81%E6%98%9F%E9%98%81_9167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321282-3.jpg",
       "caption": "魁星阁（靖江市）",
       "credit": "Cangminzho",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E9%AD%81%E6%98%9F%E9%98%81_9167.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%AD%81%E6%98%9F%E9%98%81_9167.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E9%AD%81%E6%98%9F%E9%98%81_9167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

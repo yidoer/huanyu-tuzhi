@@ -17,7 +17,11 @@
     "别称": "龙乡、泷州、泷水；广东省首批历史文化名城",
     "方言": "白话（粤语，约61%）、㑷古话（约26%）、客家话（约13%）、闽南话等4种（2003年）"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "副热带（亚热带）季风气候（云浮市市域值）",
+    "气温": "年平均气温 22.1℃，因地势偏高，全年大部份气温一般比附近城市为低（云浮市市域值）",
+    "降水": "年降水量 1,546.5 毫米（云浮市市域值）"
+  },
   "admin": "",
   "history": "春秋时罗定为百越地，秦始皇三十三年（前214年）地属南海郡。汉元鼎六年（前111年）地属苍梧郡端溪县。南朝梁天监六年（507年）置泷州。隋开皇十八年（598年）改平原县为泷水县。明万历五年（1577年）升泷水县为罗定直隶州，因平定罗旁瑶乱以罗定为州名，领东安、西宁二县。1913年罗定州改为罗定县。1993年4月8日撤县设立县级罗定市，1994年4月5日起由地级云浮市代管。",
   "timeline": [
@@ -176,18 +180,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Luoding_Wen_Ta_2013.11.17_17-34-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/445381-1.jpg",
       "caption": "罗定文塔（罗定市）",
       "credit": "Zhangzhugang",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Luoding_Wen_Ta_2013.11.17_17-34-21.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Luoding_Wen_Ta_2013.11.17_17-34-21.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Luoding_Wen_Ta_2013.11.17_17-34-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Luoding_Xuegong_2013.11.17_16-18-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/445381-2.jpg",
       "caption": "罗定学宫（罗定市）",
       "credit": "Zhangzhugang",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Luoding_Xuegong_2013.11.17_16-18-23.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Luoding_Xuegong_2013.11.17_16-18-23.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Luoding_Xuegong_2013.11.17_16-18-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -204,6 +210,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "云浮市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/云浮市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

@@ -1,0 +1,88 @@
+{
+  "adcode": "610481",
+  "name": "兴平市",
+  "alias": "",
+  "level": "county",
+  "parent": "610400",
+  "center": [
+    108.488493,
+    34.297134
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.3℃（兴平(1981−2010)）",
+    "七月均温": "26.4℃（兴平(1981−2010)）",
+    "年平均气温": "13.3℃（兴平(1981−2010)）（各月均温算术平均）",
+    "年降水量": "553.8 毫米（兴平(1981−2010)）（各月合计）",
+    "极端最高气温": "41.5℃（兴平(1981−2010)）",
+    "极端最低气温": "-18.4℃（兴平(1981−2010)）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "茂陵",
+      "level": "全国重点文物保护单位",
+      "where": "兴平市",
+      "desc": "西汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "霍去病墓",
+      "level": "全国重点文物保护单位",
+      "where": "兴平市",
+      "desc": "西汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "清梵寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "兴平市",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/610481-1.jpg",
+      "caption": "汉武帝茂陵.png",
+      "credit": "申威隆",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E6%AD%A6%E5%B8%9D%E8%8C%82%E9%99%B5.png",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d7/%E6%B1%89%E6%AD%A6%E5%B8%9D%E8%8C%82%E9%99%B5.png"
+    }
+  ],
+  "sources": [
+    {
+      "title": "兴平市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兴平市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "兴平市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

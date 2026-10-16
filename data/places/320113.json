@@ -20,7 +20,9 @@
     "车牌": "苏A",
     "政府驻地": "仙林街道文枢东路1号"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候"
+  },
   "admin": "",
   "history": "栖霞区源于中华民国时期的第九区（燕子矶区）和第十区（孝陵区）。",
   "timeline": [],
@@ -85,11 +87,12 @@
       "origin": "https://upload.wikimedia.org/wikipedia/commons/9/92/%E9%92%B1%E7%BB%B4%E5%9F%8E%E6%A0%96%E9%9C%9E%E5%B1%B1%E5%85%A8%E5%9B%BE%E5%8D%B7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Swallow_Rock_in_Nanjing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320113-3.jpg",
       "caption": "燕子矶（栖霞区）",
       "credit": "Sinopitt",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Swallow_Rock_in_Nanjing.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Swallow_Rock_in_Nanjing.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Swallow_Rock_in_Nanjing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

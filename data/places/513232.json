@@ -1,0 +1,70 @@
+{
+  "adcode": "513232",
+  "name": "若尔盖县",
+  "alias": "",
+  "level": "county",
+  "parent": "513200",
+  "center": [
+    102.963726,
+    33.575934
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-0.3℃（阿坝藏族羌族自治州域值；1981年至2010年）",
+    "七月均温": "16.4℃（阿坝藏族羌族自治州域值；1981年至2010年）",
+    "年平均气温": "8.8℃（阿坝藏族羌族自治州域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "783.9 毫米（阿坝藏族羌族自治州域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "达扎寺",
+      "level": "全国重点文物保护单位",
+      "where": "若尔盖县",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "若尔盖县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/若尔盖县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "若尔盖县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/513200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "马尔康县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:马尔康县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

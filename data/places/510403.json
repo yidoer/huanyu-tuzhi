@@ -1,0 +1,55 @@
+{
+  "adcode": "510403",
+  "name": "西区",
+  "alias": "",
+  "level": "county",
+  "parent": "510400",
+  "center": [
+    101.637969,
+    26.596776
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "13.6℃（攀枝花市域值；1981年至2010年）",
+    "七月均温": "25.3℃（攀枝花市域值；1981年至2010年）",
+    "年平均气温": "20.9℃（攀枝花市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "838.8 毫米（攀枝花市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "西区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "西区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/510400_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "攀枝花市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:攀枝花市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

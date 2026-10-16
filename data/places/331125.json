@@ -18,7 +18,15 @@
     "电话区号": "578",
     "车牌": "浙K"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候（中亚热带季风气候）",
+    "特征": "夏季高温多雨，冬季温和少雨",
+    "年均温": "18.4°C",
+    "1月均温": "6.8°C",
+    "7月均温": "29.4°C",
+    "年降水量": "1,400—1,406 毫米",
+    "说明": "以上为丽水市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "明正统年间叶宗留等聚众进入云和、龙泉等地开采银矿并于正统十年起义，震动朝野；明景泰三年（1452年）兵部尚书孙元贞（孙原贞）以去县僻远难治，奏析丽水县浮云、元和二乡置云和县。明嘉靖元年（1522年）起设置城门，清康熙二十七年（1688年）建筑城门并环以墙墉，古城框架至此基本形成。1941年6月至1944年10月抗战期间为浙江省临时省会所在地。1958年云和并入丽水县，1962年划出原云和、景宁两县辖地复建云和县，1984年又分为云和、景宁两县。",
   "timeline": [
@@ -78,11 +86,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/%E4%BA%91%E5%92%8C%E6%A2%AF%E7%94%B0%E6%9F%90%E5%A4%84%E7%9A%84%E7%80%91%E5%B8%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/331125-1.jpg",
       "caption": "云和梯田（云和县）",
       "credit": "唐代吉",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%92%8C%E6%A2%AF%E7%94%B0%E6%9F%90%E5%A4%84%E7%9A%84%E7%80%91%E5%B8%83.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%92%8C%E6%A2%AF%E7%94%B0%E6%9F%90%E5%A4%84%E7%9A%84%E7%80%91%E5%B8%83.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/93/%E4%BA%91%E5%92%8C%E6%A2%AF%E7%94%B0%E6%9F%90%E5%A4%84%E7%9A%84%E7%80%91%E5%B8%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

@@ -1,0 +1,193 @@
+{
+  "adcode": "630200",
+  "name": "海东市",
+  "alias": "",
+  "level": "city",
+  "parent": "630000",
+  "center": [
+    102.10327,
+    36.502916
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-6.2℃（1981年至2010年）",
+    "七月均温": "18.7℃（1981年至2010年）",
+    "年平均气温": "7.3℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "338.5 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "瞿昙寺",
+      "level": "全国重点文物保护单位",
+      "where": "乐都县",
+      "desc": "明；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "柳湾遗址",
+      "level": "全国重点文物保护单位",
+      "where": "乐都县",
+      "desc": "新石器至青铜时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "洪水泉清真寺",
+      "level": "全国重点文物保护单位",
+      "where": "平安县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "马厂塬遗址",
+      "level": "全国重点文物保护单位",
+      "where": "民和县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "喇家遗址",
+      "level": "全国重点文物保护单位",
+      "where": "民和县",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "却藏寺",
+      "level": "全国重点文物保护单位",
+      "where": "互助县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "佑宁寺",
+      "level": "全国重点文物保护单位",
+      "where": "互助土族自治县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "天佑德酒作坊",
+      "level": "全国重点文物保护单位",
+      "where": "互助土族自治县",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "夏琼寺",
+      "level": "全国重点文物保护单位",
+      "where": "化隆回族自治县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "旦斗寺",
+      "level": "全国重点文物保护单位",
+      "where": "化隆回族自治县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "阿河滩清真寺",
+      "level": "全国重点文物保护单位",
+      "where": "化隆回族自治县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "循化西路红军革命旧址",
+      "level": "全国重点文物保护单位",
+      "where": "循化县",
+      "desc": "1939～1946年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "街子拱北",
+      "level": "全国重点文物保护单位",
+      "where": "循化撒拉族自治县",
+      "desc": "清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "文都寺及班禅大师故居",
+      "level": "全国重点文物保护单位",
+      "where": "循化撒拉族自治县",
+      "desc": "元至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "撒拉族清真寺古建筑群 *清水河东清真寺 *孟达清真寺 *塔沙坡清真寺 *张尕清真寺 *科哇清真寺",
+      "level": "全国重点文物保护单位",
+      "where": "循化撒拉族自治县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "630202",
+      "name": "乐都区"
+    },
+    {
+      "adcode": "630203",
+      "name": "平安区"
+    },
+    {
+      "adcode": "630222",
+      "name": "民和回族土族自治县"
+    },
+    {
+      "adcode": "630223",
+      "name": "互助土族自治县"
+    },
+    {
+      "adcode": "630224",
+      "name": "化隆回族自治县"
+    },
+    {
+      "adcode": "630225",
+      "name": "循化撒拉族自治县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "海东市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/海东市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "海东市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/630200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "海东市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:海东市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "青海省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

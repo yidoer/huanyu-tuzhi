@@ -1,0 +1,184 @@
+{
+  "adcode": "211000",
+  "name": "辽阳市",
+  "alias": "",
+  "level": "city",
+  "parent": "210000",
+  "center": [
+    123.18152,
+    41.269402
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-10.4℃（1981年至2010年）",
+    "七月均温": "24.7℃（1981年至2010年）",
+    "年平均气温": "9.0℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "714.3 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：辽宁鼓乐（传统音乐，第一批，2006，新增项目）、二人转（曲艺，第四批，2014，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "辽阳壁画墓群",
+      "level": "全国重点文物保护单位",
+      "where": "辽阳市",
+      "desc": "汉、魏；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "辽阳白塔",
+      "level": "全国重点文物保护单位",
+      "where": "辽阳市",
+      "desc": "辽—金；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东京城城址",
+      "level": "全国重点文物保护单位",
+      "where": "辽阳市",
+      "desc": "明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "辽阳苗圃汉墓群",
+      "level": "全国重点文物保护单位",
+      "where": "辽阳市",
+      "desc": "汉、魏；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "东京陵",
+      "level": "全国重点文物保护单位",
+      "where": "辽阳市",
+      "desc": "明；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "冮官屯窑址",
+      "level": "全国重点文物保护单位",
+      "where": "辽阳县",
+      "desc": "辽、金；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "燕州城山城",
+      "level": "全国重点文物保护单位",
+      "where": "灯塔市",
+      "desc": "汉至唐；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "辽宁鼓乐",
+      "level": "国家级（第一批，2006）",
+      "note": "传统音乐类，项目编号 Ⅱ-39，申报地区或单位：辽宁省辽阳市，保护单位：辽阳市公共文化和体育事务服务中心。"
+    },
+    {
+      "name": "二人转",
+      "level": "国家级扩展（第四批，2014）",
+      "note": "曲艺类，项目编号 Ⅴ-35，申报地区或单位：辽宁省辽阳市，保护单位：辽阳市公共文化和体育事务服务中心。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "211002",
+      "name": "白塔区"
+    },
+    {
+      "adcode": "211003",
+      "name": "文圣区"
+    },
+    {
+      "adcode": "211004",
+      "name": "宏伟区"
+    },
+    {
+      "adcode": "211005",
+      "name": "弓长岭区"
+    },
+    {
+      "adcode": "211011",
+      "name": "太子河区"
+    },
+    {
+      "adcode": "211021",
+      "name": "辽阳县"
+    },
+    {
+      "adcode": "211081",
+      "name": "灯塔市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/211000-1.jpg",
+      "caption": "辽阳汉魏壁画 06.jpg",
+      "credit": "红烧腰果",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E9%98%B3%E6%B1%89%E9%AD%8F%E5%A3%81%E7%94%BB_06.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/%E8%BE%BD%E9%98%B3%E6%B1%89%E9%AD%8F%E5%A3%81%E7%94%BB_06.jpg/1280px-%E8%BE%BD%E9%98%B3%E6%B1%89%E9%AD%8F%E5%A3%81%E7%94%BB_06.jpg"
+    },
+    {
+      "src": "assets/img/211000-2.jpg",
+      "caption": "辽阳汉魏壁画 05.jpg",
+      "credit": "红烧腰果",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E9%98%B3%E6%B1%89%E9%AD%8F%E5%A3%81%E7%94%BB_05.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/%E8%BE%BD%E9%98%B3%E6%B1%89%E9%AD%8F%E5%A3%81%E7%94%BB_05.jpg/1280px-%E8%BE%BD%E9%98%B3%E6%B1%89%E9%AD%8F%E5%A3%81%E7%94%BB_05.jpg"
+    },
+    {
+      "src": "assets/img/211000-3.jpg",
+      "caption": "辽阳汉魏壁画 07.jpg",
+      "credit": "红烧腰果",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E9%98%B3%E6%B1%89%E9%AD%8F%E5%A3%81%E7%94%BB_07.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/%E8%BE%BD%E9%98%B3%E6%B1%89%E9%AD%8F%E5%A3%81%E7%94%BB_07.jpg/1280px-%E8%BE%BD%E9%98%B3%E6%B1%89%E9%AD%8F%E5%A3%81%E7%94%BB_07.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "辽阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/辽阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "辽阳市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/211000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "辽阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:辽阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "辽宁省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/辽宁省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

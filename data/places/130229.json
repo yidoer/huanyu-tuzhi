@@ -1,0 +1,92 @@
+{
+  "adcode": "130229",
+  "name": "玉田县",
+  "alias": "",
+  "level": "county",
+  "parent": "130200",
+  "center": [
+    117.753665,
+    39.887323
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-5.1℃（唐山市域值；1971年至2000年）",
+    "七月均温": "25.7℃（唐山市域值；1971年至2000年）",
+    "年平均气温": "11.5℃（唐山市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "610.3 毫米（唐山市域值；1971年至2000年）（各月合计）",
+    "极端最高气温": "39.6℃（唐山市域值；1971年至2000年）",
+    "极端最低气温": "-22.7℃（唐山市域值；1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：泥塑（玉田泥塑）（传统美术，第二批，2008，扩展项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "净觉寺",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市玉田县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "孟家泉遗址",
+      "level": "全国重点文物保护单位",
+      "where": "唐山市玉田县",
+      "desc": "旧石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "泥塑（玉田泥塑）",
+      "level": "国家级扩展（第二批，2008）",
+      "note": "传统美术类，项目编号 Ⅶ-47，申报地区或单位：河北省玉田县，保护单位：河北省玉田县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "玉田县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/玉田县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "玉田县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "唐山市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:唐山市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

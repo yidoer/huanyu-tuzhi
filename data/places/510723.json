@@ -1,0 +1,86 @@
+{
+  "adcode": "510723",
+  "name": "盐亭县",
+  "alias": "",
+  "level": "county",
+  "parent": "510700",
+  "center": [
+    105.391991,
+    31.22318
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.3℃（绵阳市域值；1971年至2000年）",
+    "七月均温": "25.7℃（绵阳市域值；1971年至2000年）",
+    "年平均气温": "16.2℃（绵阳市域值；1971年至2000年）（各月均温算术平均）",
+    "年降水量": "865.5 毫米（绵阳市域值；1971年至2000年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "花林寺大殿",
+      "level": "全国重点文物保护单位",
+      "where": "盐亭县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "盐亭文星庙",
+      "level": "全国重点文物保护单位",
+      "where": "盐亭县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/510723-1.jpg",
+      "caption": "盐亭文星庙.jpg",
+      "credit": "Nekitarc",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%9B%90%E4%BA%AD%E6%96%87%E6%98%9F%E5%BA%99.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/42/%E7%9B%90%E4%BA%AD%E6%96%87%E6%98%9F%E5%BA%99.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "盐亭县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/盐亭县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "盐亭县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/510700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "绵阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:绵阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

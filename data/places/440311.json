@@ -16,7 +16,12 @@
     "GDP": "1,020.92亿元（2018年）",
     "邻接": "东接龙华区观澜街道，西接宝安区松岗街道，南接宝安区石岩街道，北接东莞市黄江镇"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候，长夏短冬，年均温约23.0℃（深圳市市域值）",
+    "气温": "最冷月（1月）平均15.7℃，最热月（7月）平均29.0℃；极端最高38.7℃（1980年7月10日），极端最低0.2℃（1957年2月11日）（深圳市市域值）",
+    "降水": "年均降水量约1,930毫米，约86%集中于4—9月汛期（深圳市市域值）",
+    "台风": "每年7—9月为台风多发季，年均受影响台风约4至5个，市区遭正面袭击约两年一次（深圳市市域值）"
+  },
   "admin": "",
   "history": "光明区原属宝安区，名字源自光明农场——1957年9月广东省农垦局在宝安县公明区开设农场，取“光荣公明”寓意定名。2007年5月31日成立光明新区（功能区），管辖公明、光明两街道。2018年5月25日国务院批复同意设立光明区，同年9月19日正式挂牌。",
   "timeline": [
@@ -41,7 +46,7 @@
       "source": "https://zh.wikipedia.org/wiki/光明区"
     }
   ],
-  "layout": "",
+  "layout": "位于深圳市西北部：东接龙华区观澜街道，西接宝安区松岗街道，南接宝安区石岩街道，北接东莞市黄江镇，区人民政府驻广场路1号；辖区总面积156.1平方公里，是生态型高新技术产业新城，位于广深港发展中轴、广深科技创新走廊重要节点，也是粤港澳大湾区核心区域之一。",
   "customs": "光明区承袭光明农场的垦殖传统，是深圳的都市农业基地：拥有亚洲最大的养鸽基地、国内最大的鲜奶出口基地和广东最大的西式肉制品生产基地，光明乳鸽、光明牛奶由此成为深圳知名物产。",
   "sights": [
     {
@@ -88,11 +93,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E5%85%AC%E6%98%8E%E7%BA%A2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/440311-1.jpg",
       "caption": "红花山公园（光明区）",
       "credit": "wanghongliu",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%85%AC%E6%98%8E%E7%BA%A2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%85%AC%E6%98%8E%E7%BA%A2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E5%85%AC%E6%98%8E%E7%BA%A2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [
@@ -109,6 +115,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "深圳市 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/深圳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "广东省境内的全国重点文物保护单位列表 — 维基百科",

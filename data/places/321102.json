@@ -17,7 +17,14 @@
     "政府驻地": "学府路 31 号",
     "邮政编码": "212001"
   },
-  "climate": {},
+  "climate": {
+    "一月均温": "2.7℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "七月均温": "27.8℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "年平均气温": "15.7℃（镇江市丹徒区气象数据（1981年至2010年））",
+    "年降水量": "1106.2 毫米（镇江市丹徒区气象数据（1981年至2010年））",
+    "气候类型": "北亚热带湿润季风气候",
+    "说明": "以上为镇江市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "西周时其地属宜的封地，春秋时京口属朱方邑。秦始皇三十七年（前210年）东巡途经京岘山，见有王者气，命三千赭衣徒凿断龙脉，改名丹徒县。东汉末年孙权于公元209年将根据地迁至京口，在北固山前峰筑铁瓮城。六朝时京口是长江下游军事重镇。1984年10月镇江市城区、郊区分别更名为京口区、润州区。",
   "timeline": [
@@ -96,25 +103,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Zhenjiang_Bus_Route_10_at_ZJI_North_Bus_Stop_in_Jiangsu%2C_China_20250712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321102-1.jpg",
       "caption": "焦山风景区（京口区）",
       "credit": "4084470 0.smil",
       "license": "CC BY 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Zhenjiang_Bus_Route_10_at_ZJI_North_Bus_Stop_in_Jiangsu,_China_20250712.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Zhenjiang_Bus_Route_10_at_ZJI_North_Bus_Stop_in_Jiangsu,_China_20250712.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Zhenjiang_Bus_Route_10_at_ZJI_North_Bus_Stop_in_Jiangsu%2C_China_20250712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Mengxi_Garden_01_2013-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321102-2.jpg",
       "caption": "梦溪园（京口区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mengxi_Garden_01_2013-04.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Mengxi_Garden_01_2013-04.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/9/94/Mengxi_Garden_01_2013-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Wuliu_Tang_in_Zhenjiang_02_2011-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321102-3.jpg",
       "caption": "五柳堂（京口区）",
       "credit": "猫猫的日记本",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Wuliu_Tang_in_Zhenjiang_02_2011-10.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Wuliu_Tang_in_Zhenjiang_02_2011-10.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/79/Wuliu_Tang_in_Zhenjiang_02_2011-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

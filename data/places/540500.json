@@ -1,0 +1,240 @@
+{
+  "adcode": "540500",
+  "name": "山南市",
+  "alias": "",
+  "level": "city",
+  "parent": "540000",
+  "center": [
+    91.766529,
+    29.236023
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "0.4℃（山南市[[乃东区]]气象数据（平均数据自1981年统计至2010年，极端数据自1953年统计至2010年））",
+    "七月均温": "16.4℃（山南市[[乃东区]]气象数据（平均数据自1981年统计至2010年，极端数据自1953年统计至2010年））",
+    "年平均气温": "9.2℃（山南市[[乃东区]]气象数据（平均数据自1981年统计至2010年，极端数据自1953年统计至2010年））（各月均温算术平均）",
+    "年降水量": "384.7 毫米（山南市[[乃东区]]气象数据（平均数据自1981年统计至2010年，极端数据自1953年统计至2010年））（各月合计）",
+    "极端最高气温": "30.3℃（山南市[[乃东区]]气象数据（平均数据自1981年统计至2010年，极端数据自1953年统计至2010年））",
+    "极端最低气温": "-18.2℃（山南市[[乃东区]]气象数据（平均数据自1981年统计至2010年，极端数据自1953年统计至2010年））"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "昌珠寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市乃东区",
+      "desc": "7世纪；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吉如拉康",
+      "level": "全国重点文物保护单位",
+      "where": "山南市乃东区",
+      "desc": "唐—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "达杰林寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市乃东区",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "桑耶寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "787—799年；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "扎塘寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "1081—1093年；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "朗色林庄园",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "松卡石塔",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "敏竹林寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "康松桑卡林",
+      "level": "全国重点文物保护单位",
+      "where": "山南市扎囊县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "贡嘎曲德寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市贡嘎县",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "藏王墓",
+      "level": "全国重点文物保护单位",
+      "where": "山南市琼结县",
+      "desc": "7世纪；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "拉加里王宫遗址",
+      "level": "全国重点文物保护单位",
+      "where": "山南市曲松县",
+      "desc": "13—18世纪；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吉堆吐蕃墓群",
+      "level": "全国重点文物保护单位",
+      "where": "山南市洛扎县",
+      "desc": "唐；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "色喀古托寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市洛扎县",
+      "desc": "1080年；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "拉隆寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市洛扎县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杰顿珠宗遗址",
+      "level": "全国重点文物保护单位",
+      "where": "山南市洛扎县",
+      "desc": "元明；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "曲西碉楼群",
+      "level": "全国重点文物保护单位",
+      "where": "山南市洛扎县",
+      "desc": "北宋至明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "仲嘎曲德寺",
+      "level": "全国重点文物保护单位",
+      "where": "山南市隆子县",
+      "desc": "宋、明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "540502",
+      "name": "乃东区"
+    },
+    {
+      "adcode": "540521",
+      "name": "扎囊县"
+    },
+    {
+      "adcode": "540522",
+      "name": "贡嘎县"
+    },
+    {
+      "adcode": "540523",
+      "name": "桑日县"
+    },
+    {
+      "adcode": "540524",
+      "name": "琼结县"
+    },
+    {
+      "adcode": "540525",
+      "name": "曲松县"
+    },
+    {
+      "adcode": "540526",
+      "name": "措美县"
+    },
+    {
+      "adcode": "540527",
+      "name": "洛扎县"
+    },
+    {
+      "adcode": "540528",
+      "name": "加查县"
+    },
+    {
+      "adcode": "540529",
+      "name": "隆子县"
+    },
+    {
+      "adcode": "540530",
+      "name": "错那县"
+    },
+    {
+      "adcode": "540531",
+      "name": "浪卡子县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "山南市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山南市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "山南市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/540500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "乃东县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:乃东县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "西藏自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

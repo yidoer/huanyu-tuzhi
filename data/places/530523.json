@@ -1,0 +1,70 @@
+{
+  "adcode": "530523",
+  "name": "龙陵县",
+  "alias": "",
+  "level": "county",
+  "parent": "530500",
+  "center": [
+    98.693567,
+    24.591912
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "7.6℃（龙陵县气象数据（1981－2010））",
+    "七月均温": "19.9℃（龙陵县气象数据（1981－2010））",
+    "年平均气温": "15.0℃（龙陵县气象数据（1981－2010））（各月均温算术平均）",
+    "年降水量": "2112.5 毫米（龙陵县气象数据（1981－2010））（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "松山战役旧址",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530523\" | 龙陵县",
+      "desc": "1944年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "滇缅公路惠通桥",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530523\" | 龙陵县",
+      "desc": "1935年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "龙陵县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/龙陵县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "龙陵县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

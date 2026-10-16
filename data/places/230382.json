@@ -1,0 +1,95 @@
+{
+  "adcode": "230382",
+  "name": "密山市",
+  "alias": "",
+  "level": "county",
+  "parent": "230300",
+  "center": [
+    131.874137,
+    45.54725
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-16℃（鸡西市域值；1981−2010年间鸡西市的平均气象数据）",
+    "七月均温": "21.7℃（鸡西市域值；1981−2010年间鸡西市的平均气象数据）",
+    "年平均气温": "4.5℃（鸡西市域值；1981−2010年间鸡西市的平均气象数据）（各月均温算术平均）",
+    "年降水量": "541.9 毫米（鸡西市域值；1981−2010年间鸡西市的平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "新开流遗址",
+      "level": "全国重点文物保护单位",
+      "where": "密山市",
+      "desc": "新石器时代；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/230382-1.jpg",
+      "caption": "新开流遗址 骨雕鹰首.jpg",
+      "credit": "Huanokinhejo",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%BC%80%E6%B5%81%E9%81%97%E5%9D%80_%E9%AA%A8%E9%9B%95%E9%B9%B0%E9%A6%96.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/%E6%96%B0%E5%BC%80%E6%B5%81%E9%81%97%E5%9D%80_%E9%AA%A8%E9%9B%95%E9%B9%B0%E9%A6%96.jpg/1280px-%E6%96%B0%E5%BC%80%E6%B5%81%E9%81%97%E5%9D%80_%E9%AA%A8%E9%9B%95%E9%B9%B0%E9%A6%96.jpg"
+    },
+    {
+      "src": "assets/img/230382-2.jpg",
+      "caption": "新开流遗址 鱼卡子.jpg",
+      "credit": "Huanokinhejo",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%BC%80%E6%B5%81%E9%81%97%E5%9D%80_%E9%B1%BC%E5%8D%A1%E5%AD%90.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/%E6%96%B0%E5%BC%80%E6%B5%81%E9%81%97%E5%9D%80_%E9%B1%BC%E5%8D%A1%E5%AD%90.jpg/1280px-%E6%96%B0%E5%BC%80%E6%B5%81%E9%81%97%E5%9D%80_%E9%B1%BC%E5%8D%A1%E5%AD%90.jpg"
+    },
+    {
+      "src": "assets/img/230382-3.jpg",
+      "caption": "新开流 菱格纹筒形陶罐.jpg",
+      "credit": "Huanokinhejo",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%BC%80%E6%B5%81_%E8%8F%B1%E6%A0%BC%E7%BA%B9%E7%AD%92%E5%BD%A2%E9%99%B6%E7%BD%90.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/%E6%96%B0%E5%BC%80%E6%B5%81_%E8%8F%B1%E6%A0%BC%E7%BA%B9%E7%AD%92%E5%BD%A2%E9%99%B6%E7%BD%90.jpg/1280px-%E6%96%B0%E5%BC%80%E6%B5%81_%E8%8F%B1%E6%A0%BC%E7%BA%B9%E7%AD%92%E5%BD%A2%E9%99%B6%E7%BD%90.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "密山市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/密山市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "密山市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/230300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "鸡西市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:鸡西市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "黑龙江省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黑龙江省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

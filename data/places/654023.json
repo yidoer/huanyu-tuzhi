@@ -1,0 +1,86 @@
+{
+  "adcode": "654023",
+  "name": "霍城县",
+  "alias": "",
+  "level": "county",
+  "parent": "654000",
+  "center": [
+    80.872508,
+    44.049912
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "伊犁将军府",
+      "level": "全国重点文物保护单位",
+      "where": "霍城县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吐虎鲁克·铁木尔汗麻扎",
+      "level": "全国重点文物保护单位",
+      "where": "霍城县",
+      "desc": "元；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "惠远新、老古城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "霍城县",
+      "desc": "清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "伊犁清代卡伦遗址",
+      "level": "全国重点文物保护单位",
+      "where": "霍城县、察布查尔锡伯自治县",
+      "desc": "清；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "惠远钟鼓楼",
+      "level": "全国重点文物保护单位",
+      "where": "霍城县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "霍城县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/霍城县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "霍城县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/654000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "新疆维吾尔自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

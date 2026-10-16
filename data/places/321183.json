@@ -106,7 +106,38 @@
       "source": "https://zh.wikipedia.org/wiki/句容市"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "笪重光",
+      "era": "清",
+      "note": "字在辛，号君宜，又号江上外史、郁冈扫雪道人等，晚年自署蟾光，清初政治人物，书画家。江南句容东荆（今白兔镇）人",
+      "source": "https://zh.wikipedia.org/wiki/笪重光"
+    },
+    {
+      "name": "陈立",
+      "era": "清",
+      "note": "陳立（1809年—1869年），字卓人，又字默齋，江蘇句容人。清代經學家，以公羊學聞名",
+      "source": "https://zh.wikipedia.org/wiki/陳立_(清朝)"
+    },
+    {
+      "name": "紫柏真可",
+      "era": "明",
+      "note": "明代句容人，俗姓沈，法名達觀，中年後改名為真可，號紫柏老人，後世尊稱他為紫柏尊者，為明末四大高僧之一",
+      "source": "https://zh.wikipedia.org/wiki/紫柏真可"
+    },
+    {
+      "name": "巫伋",
+      "era": "宋",
+      "note": "字子先，建康府句容县（今江苏省句容县）人。南宋大臣，宋高宗时参知政事。巫彦徽十六世孙，父巫必有五子，巫伋為幼子。元符二年（1099年）生。南宋绍兴八年（1138年）戊午科登黄公度榜进士，任秀州华亭县青墩（今上海松江西）盐场水路盐运官。",
+      "source": "https://zh.wikipedia.org/wiki/巫伋"
+    },
+    {
+      "name": "许谧",
+      "era": "晋",
+      "note": "許穆（305年—376年），字思玄，又名許謐，自號上清真人，丹阳郡句容县（今江苏省句容）人，東晉官員、道教人物",
+      "source": "https://zh.wikipedia.org/wiki/許穆_(晉朝)"
+    }
+  ],
   "heritage": [
     {
       "name": "道教音乐（茅山道教音乐）",
@@ -128,11 +159,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Longchang1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/321183-1.jpg",
       "caption": "隆昌寺（句容市）",
       "credit": "Sh1019",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Longchang1.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:Longchang1.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Longchang1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

@@ -1,0 +1,57 @@
+{
+  "adcode": "450903",
+  "name": "福绵区",
+  "alias": "",
+  "level": "county",
+  "parent": "450900",
+  "center": [
+    110.054155,
+    22.58163
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "13.6℃（玉林市域值；1991年至2020年）",
+    "七月均温": "28.5℃（玉林市域值；1991年至2020年）",
+    "年平均气温": "22.4℃（玉林市域值；1991年至2020年）（各月均温算术平均）",
+    "年降水量": "1567.8 毫米（玉林市域值；1991年至2020年）（各月合计）",
+    "极端最高气温": "38.2℃（玉林市域值；1991年至2020年）",
+    "极端最低气温": "0.8℃（玉林市域值；1991年至2020年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "福绵区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福绵区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "福绵区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/450900_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "玉林市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:玉林市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

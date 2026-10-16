@@ -1,0 +1,95 @@
+{
+  "adcode": "130303",
+  "name": "山海关区",
+  "alias": "",
+  "level": "county",
+  "parent": "130300",
+  "center": [
+    119.753591,
+    39.998023
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-5.5℃（1991年至2018年）",
+    "七月均温": "25.8℃（1991年至2018年）",
+    "年平均气温": "11.2℃（1991年至2018年）（各月均温算术平均）",
+    "年降水量": "613.2 毫米（1991年至2018年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "万里长城—山海关",
+      "level": "全国重点文物保护单位",
+      "where": "秦皇岛市山海关区",
+      "desc": "明；古建築及歷史紀念建築物。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "山海关八国联军营盘旧址",
+      "level": "全国重点文物保护单位",
+      "where": "秦皇岛市山海关区",
+      "desc": "清；近現代重要史跡及代表性建築。",
+      "source": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/130303-1.jpg",
+      "caption": "Gatehouse for Shanhai Pass.jpg",
+      "credit": "PQ77wd",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gatehouse_for_Shanhai_Pass.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Gatehouse_for_Shanhai_Pass.jpg/1280px-Gatehouse_for_Shanhai_Pass.jpg"
+    },
+    {
+      "src": "assets/img/130303-2.jpg",
+      "caption": "Shanhai Pass.JPG",
+      "credit": "Regina800809",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shanhai_Pass.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Shanhai_Pass.JPG/1280px-Shanhai_Pass.JPG"
+    },
+    {
+      "src": "assets/img/130303-3.jpg",
+      "caption": "Great Wall of Shanhaiguan 20090809.jpg",
+      "credit": "颐园新居",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_Shanhaiguan_20090809.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Great_Wall_of_Shanhaiguan_20090809.jpg/1280px-Great_Wall_of_Shanhaiguan_20090809.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "山海关区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/山海关区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "山海关区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/130300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "河北省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/河北省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

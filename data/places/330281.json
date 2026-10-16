@@ -15,7 +15,15 @@
     "常住人口": "126.5 万（2023 年末，城镇化率 82.5%）",
     "地区生产总值": "887.1 亿元（2016 年）"
   },
-  "climate": {},
+  "climate": {
+    "类型": "亚热带季风气候",
+    "年平均气温": "16.5 ℃",
+    "1月平均气温": "5.3 ℃（1981–2010 年鄞州）",
+    "7月平均气温": "28.8 ℃（1981–2010 年鄞州）",
+    "年降水量": "约 1,432 毫米（1981–2010 年鄞州）",
+    "年日照时数": "约 1,910 小时（1981–2010 年鄞州）",
+    "说明": "以上为宁波市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "境内已知最早的人类活动为距今约8300年的井头山遗址，距今7000年的河姆渡文化因余姚河姆渡遗址得名，以大量栽培稻谷和干栏式建筑闻名。秦置余姚县，唐武德四年（621年）一度升为姚州，宋为「望县」，元元贞元年（1295年）改州，明洪武二年（1369年）废州复县。1985年7月撤县设市。",
   "timeline": [
@@ -150,25 +158,28 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Pottery_sherd_decorated_with_rice_motif%2C_Hemudu_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330281-1.jpg",
       "caption": "河姆渡遗址（余姚市）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Pottery_sherd_decorated_with_rice_motif,_Hemudu_Site.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Pottery_sherd_decorated_with_rice_motif,_Hemudu_Site.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Pottery_sherd_decorated_with_rice_motif%2C_Hemudu_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/%E6%B2%B3%E5%A7%86%E6%B8%A1%E9%81%97%E5%9D%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330281-2.jpg",
       "caption": "余姚市",
       "credit": "Hxtecai",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%A7%86%E6%B8%A1%E9%81%97%E5%9D%80.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%A7%86%E6%B8%A1%E9%81%97%E5%9D%80.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/4/41/%E6%B2%B3%E5%A7%86%E6%B8%A1%E9%81%97%E5%9D%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%E7%94%B0%E8%9E%BA%E5%B1%B1%E9%81%97%E5%9D%80%E5%87%BA%E5%9C%9F%E7%A2%B3%E5%8C%96%E7%A8%BB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330281-3.jpg",
       "caption": "田螺山遗址（余姚市）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E7%94%B0%E8%9E%BA%E5%B1%B1%E9%81%97%E5%9D%80%E5%87%BA%E5%9C%9F%E7%A2%B3%E5%8C%96%E7%A8%BB.JPG"
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%94%B0%E8%9E%BA%E5%B1%B1%E9%81%97%E5%9D%80%E5%87%BA%E5%9C%9F%E7%A2%B3%E5%8C%96%E7%A8%BB.JPG",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%E7%94%B0%E8%9E%BA%E5%B1%B1%E9%81%97%E5%9D%80%E5%87%BA%E5%9C%9F%E7%A2%B3%E5%8C%96%E7%A8%BB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

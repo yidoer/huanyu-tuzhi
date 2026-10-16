@@ -1,0 +1,239 @@
+{
+  "adcode": "430500",
+  "name": "邵阳市",
+  "alias": "",
+  "level": "city",
+  "parent": "430000",
+  "center": [
+    111.46923,
+    27.237842
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.2℃（1971年至2000年）",
+    "七月均温": "28.2℃（1971年至2000年）",
+    "年平均气温": "17.1℃（1971年至2000年）（各月均温算术平均）",
+    "年降水量": "1344.4 毫米（1971年至2000年）（各月合计）",
+    "极端最高气温": "39.5℃（1971年至2000年）",
+    "极端最低气温": "-10.5℃（1971年至2000年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：木偶戏（邵阳布袋戏）（传统戏剧，第一批，2006，新增项目）、花鼓戏（传统戏剧，第二批，2008，新增项目）、竹刻（宝庆竹刻）（传统美术，第一批，2006，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "邵阳北塔",
+      "level": "全国重点文物保护单位",
+      "where": "邵阳市",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "蔡锷故居、公馆和墓",
+      "level": "全国重点文物保护单位",
+      "where": "邵阳市、洞口县、长沙市",
+      "desc": "清至民国；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宝庆府古城墙",
+      "level": "全国重点文物保护单位",
+      "where": "邵阳市",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "塘田战时讲学院旧址",
+      "level": "全国重点文物保护单位",
+      "where": "邵阳县",
+      "desc": "1938～1939年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "魏源故居",
+      "level": "全国重点文物保护单位",
+      "where": "隆回县",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "洞口宗祠建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "洞口县",
+      "desc": "明至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中国工农红军第七军指挥所旧址",
+      "level": "全国重点文物保护单位",
+      "where": "绥宁县",
+      "desc": "1930年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "丹口苗文石刻群",
+      "level": "全国重点文物保护单位",
+      "where": "城步苗族自治县",
+      "desc": "明清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "武冈城墙",
+      "level": "全国重点文物保护单位",
+      "where": "武冈市",
+      "desc": "宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "黄埔军校第二分校旧址",
+      "level": "全国重点文物保护单位",
+      "where": "武冈市",
+      "desc": "1938年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "荫家堂",
+      "level": "全国重点文物保护单位",
+      "where": "邵东县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "木偶戏（邵阳布袋戏）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统戏剧类，项目编号 Ⅳ-92，申报地区或单位：湖南省邵阳县，保护单位：邵阳县文化馆。"
+    },
+    {
+      "name": "花鼓戏",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-112，申报地区或单位：湖南省邵阳市，保护单位：邵阳市花鼓戏保护传承中心。"
+    },
+    {
+      "name": "竹刻（宝庆竹刻）",
+      "level": "国家级（第一批，2006）",
+      "note": "传统美术类，项目编号 Ⅶ-46，申报地区或单位：湖南省邵阳市，保护单位：邵阳市宝庆竹刻研究所。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "430502",
+      "name": "双清区"
+    },
+    {
+      "adcode": "430503",
+      "name": "大祥区"
+    },
+    {
+      "adcode": "430511",
+      "name": "北塔区"
+    },
+    {
+      "adcode": "430522",
+      "name": "新邵县"
+    },
+    {
+      "adcode": "430523",
+      "name": "邵阳县"
+    },
+    {
+      "adcode": "430524",
+      "name": "隆回县"
+    },
+    {
+      "adcode": "430525",
+      "name": "洞口县"
+    },
+    {
+      "adcode": "430527",
+      "name": "绥宁县"
+    },
+    {
+      "adcode": "430528",
+      "name": "新宁县"
+    },
+    {
+      "adcode": "430529",
+      "name": "城步苗族自治县"
+    },
+    {
+      "adcode": "430581",
+      "name": "武冈市"
+    },
+    {
+      "adcode": "430582",
+      "name": "邵东市"
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/img/430500-1.jpg",
+      "caption": "宝庆府古城墙 邵阳 (9).jpg",
+      "credit": "FreeePedia",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9D%E5%BA%86%E5%BA%9C%E5%8F%A4%E5%9F%8E%E5%A2%99_%E9%82%B5%E9%98%B3_(9).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/%E5%AE%9D%E5%BA%86%E5%BA%9C%E5%8F%A4%E5%9F%8E%E5%A2%99_%E9%82%B5%E9%98%B3_%289%29.jpg/1280px-%E5%AE%9D%E5%BA%86%E5%BA%9C%E5%8F%A4%E5%9F%8E%E5%A2%99_%E9%82%B5%E9%98%B3_%289%29.jpg"
+    },
+    {
+      "src": "assets/img/430500-2.jpg",
+      "caption": "宝庆府古城墙 邵阳 (121).jpg",
+      "credit": "FreeePedia",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9D%E5%BA%86%E5%BA%9C%E5%8F%A4%E5%9F%8E%E5%A2%99_%E9%82%B5%E9%98%B3_(121).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/%E5%AE%9D%E5%BA%86%E5%BA%9C%E5%8F%A4%E5%9F%8E%E5%A2%99_%E9%82%B5%E9%98%B3_%28121%29.jpg/1280px-%E5%AE%9D%E5%BA%86%E5%BA%9C%E5%8F%A4%E5%9F%8E%E5%A2%99_%E9%82%B5%E9%98%B3_%28121%29.jpg"
+    },
+    {
+      "src": "assets/img/430500-3.jpg",
+      "caption": "宝庆府古城墙 邵阳 (10).jpg",
+      "credit": "FreeePedia",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9D%E5%BA%86%E5%BA%9C%E5%8F%A4%E5%9F%8E%E5%A2%99_%E9%82%B5%E9%98%B3_(10).jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/%E5%AE%9D%E5%BA%86%E5%BA%9C%E5%8F%A4%E5%9F%8E%E5%A2%99_%E9%82%B5%E9%98%B3_%2810%29.jpg/1280px-%E5%AE%9D%E5%BA%86%E5%BA%9C%E5%8F%A4%E5%9F%8E%E5%A2%99_%E9%82%B5%E9%98%B3_%2810%29.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "邵阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/邵阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "邵阳市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/430500_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "邵阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:邵阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "湖南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

@@ -1,0 +1,128 @@
+{
+  "adcode": "530112",
+  "name": "西山区",
+  "alias": "",
+  "level": "county",
+  "parent": "530100",
+  "center": [
+    102.705904,
+    25.02436
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "9.3℃（1991年至2020年）",
+    "七月均温": "20.5℃（1991年至2020年）",
+    "年平均气温": "16.0℃（1991年至2020年）（各月均温算术平均）",
+    "年降水量": "991 毫米（1991年至2020年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：滇剧（传统戏剧，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "聂耳墓",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530112\" | 昆明市西山区",
+      "desc": "1980年；革命遗址及革命纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "惠光寺塔和常乐寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530112\" | 昆明市西山区",
+      "desc": "唐、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石龙坝水电站",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530112\" | 昆明市西山区",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大观楼",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530112\" | 昆明市西山区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "海口川字闸",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530112\" | 昆明市西山区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "中央电工器材厂一厂旧址",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530112\" | 昆明市西山区",
+      "desc": "1939年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "滇剧",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-132，申报地区或单位：云南省滇剧院，保护单位：云南省滇剧院。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/530112-1.jpg",
+      "caption": "中央电工器材厂一厂旧址.jpg",
+      "credit": "Zhangmoon618",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%AE%E7%94%B5%E5%B7%A5%E5%99%A8%E6%9D%90%E5%8E%82%E4%B8%80%E5%8E%82%E6%97%A7%E5%9D%80.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/%E4%B8%AD%E5%A4%AE%E7%94%B5%E5%B7%A5%E5%99%A8%E6%9D%90%E5%8E%82%E4%B8%80%E5%8E%82%E6%97%A7%E5%9D%80.jpg/1280px-%E4%B8%AD%E5%A4%AE%E7%94%B5%E5%B7%A5%E5%99%A8%E6%9D%90%E5%8E%82%E4%B8%80%E5%8E%82%E6%97%A7%E5%9D%80.jpg"
+    },
+    {
+      "src": "assets/img/530112-2.jpg",
+      "caption": "Nie Er Tomb in Western Mountain of Kunming.jpg",
+      "credit": "Zhangmoon618",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nie_Er_Tomb_in_Western_Mountain_of_Kunming.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Nie_Er_Tomb_in_Western_Mountain_of_Kunming.jpg/1280px-Nie_Er_Tomb_in_Western_Mountain_of_Kunming.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "西山区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西山区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "西山区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

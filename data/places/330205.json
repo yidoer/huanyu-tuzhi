@@ -19,29 +19,37 @@
     "邮政编码": "315020",
     "电话区号": "0574"
   },
-  "climate": {},
+  "climate": {
+    "类型": "亚热带季风气候",
+    "年平均气温": "16.5 ℃",
+    "1月平均气温": "5.3 ℃（1981–2010 年鄞州）",
+    "7月平均气温": "28.8 ℃（1981–2010 年鄞州）",
+    "年降水量": "约 1,432 毫米（1981–2010 年鄞州）",
+    "年日照时数": "约 1,910 小时（1981–2010 年鄞州）",
+    "说明": "以上为宁波市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "江北历史可追溯到春秋时期越王勾践建立的句章城。唐武德四年（621年）废句章置姚州、鄞州，武德八年全境始隶于鄮县；开元二十六年（738年）立明州后，区境西部属慈溪县，东部属鄮县（后改鄞县），此后至1951年一直分隶慈溪、鄞、镇海三地。1951年5月江北区建立，1956年2月改为江北街道，1969年改区；同年划镇海县白沙、压赛地区建立郊区，1960年10月慈城并入郊区。1984年2月郊区与江北区合并为今江北区。2020年6月调整街道区划，中马、白沙两街道合并为外滩街道，并从洪塘街道析置前江街道。",
   "timeline": [
     {
       "period": "春秋",
       "event": "越王勾践建立句章城，江北历史由此发端。",
-      "source": "https://zh.wikipedia.org/wiki/江北区"
+      "source": "https://zh.wikipedia.org/wiki/江北区 (宁波市)"
     },
     {
       "period": "1951年",
       "event": "5月江北区建立，同时以镇海县白沙、压赛地区设郊区。",
-      "source": "https://zh.wikipedia.org/wiki/江北区"
+      "source": "https://zh.wikipedia.org/wiki/江北区 (宁波市)"
     },
     {
       "period": "1984年",
       "event": "2月郊区与江北区合并为今江北区。",
-      "source": "https://zh.wikipedia.org/wiki/江北区"
+      "source": "https://zh.wikipedia.org/wiki/江北区 (宁波市)"
     },
     {
       "period": "2020年",
       "event": "6月中马、白沙街道合并为外滩街道，析置前江街道。",
-      "source": "https://zh.wikipedia.org/wiki/江北区"
+      "source": "https://zh.wikipedia.org/wiki/江北区 (宁波市)"
     }
   ],
   "layout": "地形以平原为主，北部多丘陵，境内河网密布、水资源丰富。杭州湾跨海大桥南岸连接线设慈城出口并经宁波北枢纽接宁波绕城高速；萧甬铁路穿境并设白沙支线，洪塘编组站是宁波铁路枢纽重要节点和北环线起点，庄桥站办理客运；解放桥、新江桥、甬江大桥、外滩大桥等多座桥梁连接宁波城区。下辖7个街道、1个镇，慈城镇是宁波市卫星城市试点，拥有部分县级经济社会管理权限。江北工业园区是宁波重要的制造业基地，塑机、模具、汽车零部件为产业支柱。",
@@ -52,21 +60,21 @@
       "level": "全国重点文物保护单位（慈城古建筑群之外另提）",
       "where": "江北区",
       "desc": "始建于北宋，是江南第二古老、保存最完整、规模最大的木结构佛教建筑。",
-      "source": "https://zh.wikipedia.org/wiki/江北区"
+      "source": "https://zh.wikipedia.org/wiki/江北区 (宁波市)"
     },
     {
       "name": "宁波老外滩",
       "level": "",
       "where": "甬江北岸",
       "desc": "宁波开埠与五口通商的见证，以洋房、教堂和欧式长廊为特色，是近现代宁波对外航运、贸易的重要起点。",
-      "source": "https://zh.wikipedia.org/wiki/江北区"
+      "source": "https://zh.wikipedia.org/wiki/江北区 (宁波市)"
     },
     {
       "name": "慈城古建筑群",
       "level": "全国重点文物保护单位",
       "where": "慈城镇",
       "desc": "千年古镇慈城自唐代至中华人民共和国成立均为慈溪县县治，留有大量历史建筑。",
-      "source": "https://zh.wikipedia.org/wiki/江北区"
+      "source": "https://zh.wikipedia.org/wiki/江北区 (宁波市)"
     }
   ],
   "people": [
@@ -74,7 +82,7 @@
       "name": "董黯",
       "era": "汉代",
       "note": "「汲水奉母」事迹为慈溪县名来源。",
-      "source": "https://zh.wikipedia.org/wiki/江北区"
+      "source": "https://zh.wikipedia.org/wiki/江北区 (宁波市)"
     }
   ],
   "heritage": [],
@@ -109,7 +117,7 @@
   "sources": [
     {
       "title": "江北区 — 维基百科",
-      "url": "https://zh.wikipedia.org/wiki/江北区",
+      "url": "https://zh.wikipedia.org/wiki/江北区 (宁波市)",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

@@ -1,0 +1,171 @@
+{
+  "adcode": "621200",
+  "name": "陇南市",
+  "alias": "",
+  "level": "city",
+  "parent": "620000",
+  "center": [
+    104.929379,
+    33.388598
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "3.7℃（1981−2010年间陇南市[[武都区]]的平均气象数据）",
+    "七月均温": "25.2℃（1981−2010年间陇南市[[武都区]]的平均气象数据）",
+    "年平均气温": "14.9℃（1981−2010年间陇南市[[武都区]]的平均气象数据）（各月均温算术平均）",
+    "年降水量": "460.8 毫米（1981−2010年间陇南市[[武都区]]的平均气象数据）（各月合计）",
+    "极端最高气温": "38.6℃（1981−2010年间陇南市[[武都区]]的平均气象数据）",
+    "极端最低气温": "-8.6℃（1981−2010年间陇南市[[武都区]]的平均气象数据）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：武都高山戏（传统戏剧，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "福津广严院",
+      "level": "全国重点文物保护单位",
+      "where": "陇南市武都区",
+      "desc": "南宋、清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "西狭颂摩崖石刻",
+      "level": "全国重点文物保护单位",
+      "where": "成县",
+      "desc": "汉；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "吴挺墓",
+      "level": "全国重点文物保护单位",
+      "where": "成县",
+      "desc": "南宋；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "哈达铺会议旧址",
+      "level": "全国重点文物保护单位",
+      "where": "宕昌县",
+      "desc": "1935年至1936年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大堡子山遗址及墓群",
+      "level": "全国重点文物保护单位",
+      "where": "礼县",
+      "desc": "西周至春秋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "石沟坪遗址",
+      "level": "全国重点文物保护单位",
+      "where": "礼县",
+      "desc": "新石器时代、西周、春秋、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "《新修白水路记》摩崖",
+      "level": "全国重点文物保护单位",
+      "where": "徽县",
+      "desc": "；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "栗川砖塔",
+      "level": "全国重点文物保护单位",
+      "where": "徽县",
+      "desc": "宋；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "武都高山戏",
+      "level": "国家级（第二批，2008）",
+      "note": "传统戏剧类，项目编号 Ⅳ-134，申报地区或单位：甘肃省陇南市，保护单位：陇南市武都区高山戏研究中心（陇南市武都区非物质文化遗产保护中心）。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "621202",
+      "name": "武都区"
+    },
+    {
+      "adcode": "621221",
+      "name": "成县"
+    },
+    {
+      "adcode": "621222",
+      "name": "文县"
+    },
+    {
+      "adcode": "621223",
+      "name": "宕昌县"
+    },
+    {
+      "adcode": "621224",
+      "name": "康县"
+    },
+    {
+      "adcode": "621225",
+      "name": "西和县"
+    },
+    {
+      "adcode": "621226",
+      "name": "礼县"
+    },
+    {
+      "adcode": "621227",
+      "name": "徽县"
+    },
+    {
+      "adcode": "621228",
+      "name": "两当县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "陇南市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陇南市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陇南市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/621200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "陇南市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:陇南市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "甘肃省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

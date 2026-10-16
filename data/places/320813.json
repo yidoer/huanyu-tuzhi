@@ -18,7 +18,14 @@
     "邮政编码": "223100",
     "电话区号": "0517"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带—暖温带湿润季风气候",
+    "特征": "地处北亚热带北缘，四季分明；境内绝大部分为辽阔的江淮平原（里下河平原），地势极为平坦，仅盱眙县有丘陵地形，铁山寺森林公园海拔最高点接近200米；2008年淮安在市区北部古淮河河道上建筑「中国南北地理分界线标志物」",
+    "年均温": "15.1°C（14.1—14.8°C，最冷月均温 1.6°C）",
+    "年降水量": "993 毫米",
+    "年日照": "2,136—2,411 小时",
+    "说明": "以上为淮安市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "洪泽因洪泽湖得名：洪泽湖旧名破釜塘，隋炀帝幸江都道经此地，久旱遇雨，因改今名。1956年重建洪泽县，县政府设在高良涧镇，属淮阴行署；1957年由淮阴、泗洪、盱眙三县析置。1983年1月江苏省实行市管县体制，洪泽县隶属淮阴市；2016年6月撤销洪泽县设立淮安市洪泽区。",
   "timeline": [
@@ -60,11 +67,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E5%B9%BF%E5%B7%9E%EF%BC%8C%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%8C%E6%B4%AA%E6%B3%BD%E6%B9%96a_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320813-1.jpg",
       "caption": "洪泽湖（洪泽区）",
       "credit": "zengsx",
       "license": "CC BY-SA 3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%EF%BC%8C%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%8C%E6%B4%AA%E6%B3%BD%E6%B9%96a_-_panoramio.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%EF%BC%8C%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%8C%E6%B4%AA%E6%B3%BD%E6%B9%96a_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E5%B9%BF%E5%B7%9E%EF%BC%8C%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%8C%E6%B4%AA%E6%B3%BD%E6%B9%96a_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

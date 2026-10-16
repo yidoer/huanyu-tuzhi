@@ -1,0 +1,93 @@
+{
+  "adcode": "632701",
+  "name": "玉树市",
+  "alias": "",
+  "level": "county",
+  "parent": "632700",
+  "center": [
+    97.008762,
+    33.00393
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-6.8℃（玉树藏族自治州域值；1981年至2010年）",
+    "七月均温": "13.3℃（玉树藏族自治州域值；1981年至2010年）",
+    "年平均气温": "3.8℃（玉树藏族自治州域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "485.8 毫米（玉树藏族自治州域值；1981年至2010年）（各月合计）",
+    "极端最高气温": "36.8℃（玉树藏族自治州域值；1981年至2010年）",
+    "极端最低气温": "-30℃（玉树藏族自治州域值；1981年至2010年）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "藏娘佛塔及桑周寺",
+      "level": "全国重点文物保护单位",
+      "where": "玉树县",
+      "desc": "北宋—清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "贝大日如来佛石窟寺和勒巴沟摩崖",
+      "level": "全国重点文物保护单位",
+      "where": "玉树县",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "新寨嘉那嘛呢",
+      "level": "全国重点文物保护单位",
+      "where": "玉树县",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "杂涅墓群",
+      "level": "全国重点文物保护单位",
+      "where": "玉树县",
+      "desc": "唐；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "玉树市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/玉树市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "玉树市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/632700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "玉树县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:玉树县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "青海省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/青海省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

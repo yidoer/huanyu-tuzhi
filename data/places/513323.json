@@ -1,0 +1,99 @@
+{
+  "adcode": "513323",
+  "name": "丹巴县",
+  "alias": "",
+  "level": "county",
+  "parent": "513300",
+  "center": [
+    101.886125,
+    30.877083
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-1.9℃（甘孜藏族自治州域值；1981年至2010年）",
+    "七月均温": "15.7℃（甘孜藏族自治州域值；1981年至2010年）",
+    "年平均气温": "7.3℃（甘孜藏族自治州域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "858.4 毫米（甘孜藏族自治州域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：藏族碉楼营造技艺（传统技艺，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "丹巴古碉群",
+      "level": "全国重点文物保护单位",
+      "where": "丹巴县",
+      "desc": "唐至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "罕额依新石器时代文化遗址和汉代石棺葬墓群",
+      "level": "全国重点文物保护单位",
+      "where": "丹巴县",
+      "desc": "新石器时代、汉；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "藏族碉楼营造技艺",
+      "level": "国家级（第二批，2008）",
+      "note": "传统技艺类，项目编号 Ⅷ-186，申报地区或单位：四川省丹巴县，保护单位：丹巴县文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [],
+  "images": [
+    {
+      "src": "assets/img/513323-1.jpg",
+      "caption": "四川 丹巴-梭坡古碉群 - panoramio.jpg",
+      "credit": "Nyx Ning",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D_%E4%B8%B9%E5%B7%B4-%E6%A2%AD%E5%9D%A1%E5%8F%A4%E7%A2%89%E7%BE%A4_-_panoramio.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/%E5%9B%9B%E5%B7%9D_%E4%B8%B9%E5%B7%B4-%E6%A2%AD%E5%9D%A1%E5%8F%A4%E7%A2%89%E7%BE%A4_-_panoramio.jpg/1280px-%E5%9B%9B%E5%B7%9D_%E4%B8%B9%E5%B7%B4-%E6%A2%AD%E5%9D%A1%E5%8F%A4%E7%A2%89%E7%BE%A4_-_panoramio.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "丹巴县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/丹巴县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "丹巴县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/513300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "康定县气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:康定县气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}

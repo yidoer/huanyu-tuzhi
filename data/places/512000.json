@@ -1,0 +1,125 @@
+{
+  "adcode": "512000",
+  "name": "资阳市",
+  "alias": "",
+  "level": "city",
+  "parent": "510000",
+  "center": [
+    104.641917,
+    30.122211
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.7℃（1981年至2010年）",
+    "七月均温": "26.6℃（1981年至2010年）",
+    "年平均气温": "17.3℃（1981年至2010年）（各月均温算术平均）",
+    "年降水量": "859.8 毫米（1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "半月山摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "资阳市",
+      "desc": "唐；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "安岳石窟",
+      "level": "全国重点文物保护单位",
+      "where": "安岳县",
+      "desc": "唐；石窟寺。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "毗卢洞石刻造像",
+      "level": "全国重点文物保护单位",
+      "where": "安岳县",
+      "desc": "宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "木门寺",
+      "level": "全国重点文物保护单位",
+      "where": "安岳县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "铁佛寺崖墓群",
+      "level": "全国重点文物保护单位",
+      "where": "安岳县",
+      "desc": "东汉；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "陈毅故居",
+      "level": "全国重点文物保护单位",
+      "where": "乐至县",
+      "desc": "清；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "-{睏}-佛寺摩崖造像",
+      "level": "全国重点文物保护单位",
+      "where": "乐至县",
+      "desc": "隋至宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "512002",
+      "name": "雁江区"
+    },
+    {
+      "adcode": "512021",
+      "name": "安岳县"
+    },
+    {
+      "adcode": "512022",
+      "name": "乐至县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "资阳市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/资阳市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "资阳市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/512000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "资阳市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:资阳市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

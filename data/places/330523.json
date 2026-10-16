@@ -17,7 +17,13 @@
     "称号": "中国竹乡、中国竹子之乡、国家级生态县、国家森林城市、国家全域旅游示范区",
     "特产": "安吉白茶"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带湿润季风气候（亚热带季风气候）",
+    "年均温": "16.3°C",
+    "年降水": "1,303.4 毫米",
+    "特点": "四季分明，温和湿润，雨热同期",
+    "说明": "以上为湖州市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "春秋时期始筑故鄣城（今安城镇古城村），曾一度作为越国首都，至秦代设鄣郡于此。汉武帝元狩二年（前121年）改鄣郡为丹阳郡，并在故地设故鄣县。汉灵帝中平二年（185年）析故鄣县南境分设安吉县，治天目乡（今孝丰镇），取《诗经》「安且吉兮」句得名。明成化二十三年（1487年）析置孝丰县，正德元年（1546年）升安吉县为安吉州领孝丰县，清乾隆三十九年（1774年）复降为县，1958年孝丰县并入安吉县。",
   "timeline": [
@@ -160,18 +166,20 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/City_wall_of_Anji_in_1874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330523-1.jpg",
       "caption": "安吉县",
       "credit": "汪荣、刘兰敏、张行孚、丁宝书",
       "license": "Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:City_wall_of_Anji_in_1874.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:City_wall_of_Anji_in_1874.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d6/City_wall_of_Anji_in_1874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Shangmakan_Site%2C_2022-02-20_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/330523-2.jpg",
       "caption": "上马坎遗址（安吉县）",
       "credit": "Siyuwj",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Shangmakan_Site,_2022-02-20_01.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Shangmakan_Site,_2022-02-20_01.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Shangmakan_Site%2C_2022-02-20_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

@@ -21,7 +21,10 @@
     "政府驻地": "杨舍镇人民中路33号",
     "过境交通": "346 国道（张杨公路）、204 国道；沪通铁路、通苏嘉甬城际、沪宁沿江高铁设张家港站；张家港港万吨级以上泊位 65 个"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "亚热带季风气候",
+    "特征": "张家港属长江下游冲积平原，属亚热带季风气候，海洋性强，年平均气温15.5℃。"
+  },
   "admin": "",
   "history": "张家港市所在区域北部原是长江的一部分，成陆较晚；最早的人类活动在新石器时代马家浜文化以前，自殷商末起属吴国，秦属会稽郡，晋朝置暨阳县，南朝梁设梁丰县。隋唐之后今市地分属常熟县和江阴县；清朝时北部为长江南岸沙洲，由江北数县移民跨江开垦。1962年由江阴县划出九个公社、常熟县划出十四个公社及常阴沙农场重建沙洲县，隶属苏州地区，张家港从此成为县级行政单位。1986年9月国务院批准撤销沙洲县改设张家港市，隶属地级苏州市。",
   "timeline": [
@@ -92,11 +95,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/SUZHOU_MUSEUM_WEST_-_%E9%9D%92%E9%87%89%E7%A2%97%2C_%E5%AE%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320582-1.jpg",
       "caption": "张家港市",
       "credit": "颐园居",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:SUZHOU_MUSEUM_WEST_-_%E9%9D%92%E9%87%89%E7%A2%97,_%E5%AE%8B.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:SUZHOU_MUSEUM_WEST_-_%E9%9D%92%E9%87%89%E7%A2%97,_%E5%AE%8B.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/6/68/SUZHOU_MUSEUM_WEST_-_%E9%9D%92%E9%87%89%E7%A2%97%2C_%E5%AE%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

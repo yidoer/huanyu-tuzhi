@@ -1,0 +1,88 @@
+{
+  "adcode": "620300",
+  "name": "金昌市",
+  "alias": "",
+  "level": "city",
+  "parent": "620000",
+  "center": [
+    102.187888,
+    38.514238
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "三角城遗址",
+      "level": "全国重点文物保护单位",
+      "where": "金昌市",
+      "desc": "西周至春秋；古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "圣容寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "永昌县",
+      "desc": "唐；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永昌钟鼓楼",
+      "level": "全国重点文物保护单位",
+      "where": "永昌县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "永昌北海子塔",
+      "level": "全国重点文物保护单位",
+      "where": "永昌县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "620302",
+      "name": "金川区"
+    },
+    {
+      "adcode": "620321",
+      "name": "永昌县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "金昌市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/金昌市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "金昌市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/620300_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "甘肃省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

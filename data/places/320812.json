@@ -17,7 +17,14 @@
     "邮政编码": "223200",
     "电话区号": "0517"
   },
-  "climate": {},
+  "climate": {
+    "气候类型": "北亚热带—暖温带湿润季风气候",
+    "特征": "地处北亚热带北缘，四季分明；境内绝大部分为辽阔的江淮平原（里下河平原），地势极为平坦，仅盱眙县有丘陵地形，铁山寺森林公园海拔最高点接近200米；2008年淮安在市区北部古淮河河道上建筑「中国南北地理分界线标志物」",
+    "年均温": "15.1°C（14.1—14.8°C，最冷月均温 1.6°C）",
+    "年降水量": "993 毫米",
+    "年日照": "2,136—2,411 小时",
+    "说明": "以上为淮安市市域气候背景值；本条目维基语料未记本地单独气候数据，故不冒充本区实测。"
+  },
   "admin": "",
   "history": "清江浦前身为清河县治所所在，民国以后一直到1972年清江浦均是淮阴县治所。1983年淮阴地区改设地级市，原县级清江市一分为二，分为清浦区和清河区；2016年7月由清河区、清浦区合并组成新的清江浦区。钵池街道、徐杨街道、南马厂街道、枚乘街道由淮安开发区代管。",
   "timeline": [
@@ -49,11 +56,12 @@
   "districts": [],
   "images": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E6%B0%B4%E6%B8%A1%E5%8F%A3%E5%B9%BF%E5%9C%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "assets/img/320812-1.jpg",
       "caption": "水渡口广场（清江浦区）",
       "credit": "Cz2018764171",
       "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E6%B8%A1%E5%8F%A3%E5%B9%BF%E5%9C%BA.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E6%B8%A1%E5%8F%A3%E5%B9%BF%E5%9C%BA.jpg",
+      "origin": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E6%B0%B4%E6%B8%A1%E5%8F%A3%E5%B9%BF%E5%9C%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "sources": [

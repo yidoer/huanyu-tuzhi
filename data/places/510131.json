@@ -1,0 +1,70 @@
+{
+  "adcode": "510131",
+  "name": "蒲江县",
+  "alias": "",
+  "level": "county",
+  "parent": "510100",
+  "center": [
+    103.511541,
+    30.194359
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "5.6℃（成都市域值；1981年至2010年）",
+    "七月均温": "25.4℃（成都市域值；1981年至2010年）",
+    "年平均气温": "16.3℃（成都市域值；1981年至2010年）（各月均温算术平均）",
+    "年降水量": "855.7 毫米（成都市域值；1981年至2010年）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "蒲江石窟",
+      "level": "全国重点文物保护单位",
+      "where": "蒲江县",
+      "desc": "南北朝至清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "蒲江县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蒲江县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "蒲江县行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/510100_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "成都市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:成都市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

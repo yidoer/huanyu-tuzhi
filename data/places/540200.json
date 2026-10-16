@@ -1,0 +1,241 @@
+{
+  "adcode": "540200",
+  "name": "日喀则市",
+  "alias": "",
+  "level": "city",
+  "parent": "540000",
+  "center": [
+    88.885148,
+    29.267519
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "-3.7℃（日喀则市平均气象数据）",
+    "七月均温": "14.7℃（日喀则市平均气象数据）",
+    "年平均气温": "6.5℃（日喀则市平均气象数据）（各月均温算术平均）",
+    "年降水量": "422 毫米（日喀则市平均气象数据）（各月合计）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "扎什伦布寺",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市桑珠孜区",
+      "desc": "明初—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "夏鲁寺",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市桑珠孜区",
+      "desc": "元—清；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "江孜宗山抗英遗址",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市江孜县",
+      "desc": "1904年；革命遗址及革命纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "白居寺",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市江孜县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "帕拉庄园",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市江孜县",
+      "desc": "1955年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "萨迦寺",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市萨迦县",
+      "desc": "元；古建筑及历史纪念建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "查木钦墓群",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市拉孜县",
+      "desc": "唐；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "平措林寺",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市拉孜县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "林恩摩崖石刻",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市昂仁县",
+      "desc": "明；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乃宁曲德寺",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市康马县",
+      "desc": "北宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "艾旺寺",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市康马县",
+      "desc": "北宋至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "亚东海关遗址",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市亚东县",
+      "desc": "1894～1903年；近现代重要史迹及代表性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "曲德寺、卓玛拉康、大唐天竺使出铭",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市吉隆县",
+      "desc": "10世纪、1274年、658年；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "帕巴寺",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市吉隆县",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "乃甲切木石窟",
+      "level": "全国重点文物保护单位",
+      "where": "日喀则市岗巴县",
+      "desc": "宋；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "540202",
+      "name": "桑珠孜区"
+    },
+    {
+      "adcode": "540221",
+      "name": "南木林县"
+    },
+    {
+      "adcode": "540222",
+      "name": "江孜县"
+    },
+    {
+      "adcode": "540223",
+      "name": "定日县"
+    },
+    {
+      "adcode": "540224",
+      "name": "萨迦县"
+    },
+    {
+      "adcode": "540225",
+      "name": "拉孜县"
+    },
+    {
+      "adcode": "540226",
+      "name": "昂仁县"
+    },
+    {
+      "adcode": "540227",
+      "name": "谢通门县"
+    },
+    {
+      "adcode": "540228",
+      "name": "白朗县"
+    },
+    {
+      "adcode": "540229",
+      "name": "仁布县"
+    },
+    {
+      "adcode": "540230",
+      "name": "康马县"
+    },
+    {
+      "adcode": "540231",
+      "name": "定结县"
+    },
+    {
+      "adcode": "540232",
+      "name": "仲巴县"
+    },
+    {
+      "adcode": "540233",
+      "name": "亚东县"
+    },
+    {
+      "adcode": "540234",
+      "name": "吉隆县"
+    },
+    {
+      "adcode": "540235",
+      "name": "聂拉木县"
+    },
+    {
+      "adcode": "540236",
+      "name": "萨嘎县"
+    },
+    {
+      "adcode": "540237",
+      "name": "岗巴县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "日喀则市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/日喀则市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "日喀则市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/540200_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "日喀则市气候数据 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:日喀则市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "西藏自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西藏自治区境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-10-14"
+}

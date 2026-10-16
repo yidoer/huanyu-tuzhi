@@ -1,0 +1,162 @@
+{
+  "adcode": "530700",
+  "name": "丽江市",
+  "alias": "",
+  "level": "city",
+  "parent": "530000",
+  "center": [
+    100.233026,
+    26.872108
+  ],
+  "status": "草稿",
+  "summary": "",
+  "stats": {},
+  "climate": {
+    "一月均温": "6.7℃（麗江市 {{convert）",
+    "七月均温": "18.4℃（麗江市 {{convert）",
+    "年平均气温": "13.3℃（麗江市 {{convert）（各月均温算术平均）",
+    "年降水量": "968.1 毫米（麗江市 {{convert）（各月合计）",
+    "极端最高气温": "32.8℃（麗江市 {{convert）",
+    "极端最低气温": "-10.3℃（麗江市 {{convert）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：纳西族东巴画（传统美术，第一批，2006，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
+  "sights": [
+    {
+      "name": "黑龙潭古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530702\" | 丽江市古城区",
+      "desc": "明至清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "金龙桥",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530702\" | 丽江市古城区",
+      "desc": "清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大觉宫壁画",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530702\" | 丽江市古城区",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "丽江普济寺",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530702\" | 丽江市古城区",
+      "desc": "清至民国；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大宝积宫与琉璃殿",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530721\" | 玉龙纳西族自治县",
+      "desc": "明；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宝山石头城",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530721\" | 玉龙纳西族自治县",
+      "desc": "元；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "营盘村墓群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530722\" | 永胜县",
+      "desc": "明至清；古墓葬。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "观音阁石刻造像",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530722\" | 永胜县",
+      "desc": "北宋、清；石窟寺及石刻。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "期纳古建筑群",
+      "level": "全国重点文物保护单位",
+      "where": "data-sort-value=\"530722\" | 永胜县",
+      "desc": "明清；古建筑。",
+      "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    }
+  ],
+  "people": [],
+  "heritage": [
+    {
+      "name": "纳西族东巴画",
+      "level": "国家级（第一批，2006）",
+      "note": "传统美术类，项目编号 Ⅶ-13，申报地区或单位：云南省丽江市，保护单位：丽江市文化馆。"
+    }
+  ],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "530702",
+      "name": "古城区"
+    },
+    {
+      "adcode": "530721",
+      "name": "玉龙纳西族自治县"
+    },
+    {
+      "adcode": "530722",
+      "name": "永胜县"
+    },
+    {
+      "adcode": "530723",
+      "name": "华坪县"
+    },
+    {
+      "adcode": "530724",
+      "name": "宁蒗彝族自治县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "丽江市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/丽江市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "丽江市行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/530700_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "麗江市氣候數據 — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/Template:麗江市氣候數據",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "国家级非物质文化遗产代表性项目名录",
+      "url": "https://www.ihchina.cn/project.html",
+      "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆（文化和旅游部）",
+      "accessed": "2026-10-14",
+      "tier": "S1"
+    }
+  ],
+  "updated": "2026-10-14"
+}
