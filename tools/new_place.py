@@ -95,10 +95,20 @@ def is_province_direct(adcode: str) -> bool:
             and not adcode.endswith("00") and adcode[2:4] >= "90")
 
 
+# 直辖市与特别行政区：省之下直接就是区（县），中间没有地级市这一层。
+# 北京 110101 东城区、上海 310101 黄浦区、澳门 820001 花地玛堂区……
+# 它们在体系里占的是 `city` 层的位置（world→country→province→city→county），
+# 否则下钻会在省这一层断掉——省界文件的每个 feature 都是 district。
+DIRECT_ADMIN = {"110000", "120000", "310000", "500000", "810000", "820000"}
+
+
 def level_of(adcode: str) -> str:
     if adcode.endswith("0000"):
         return "province"
     if adcode.endswith("00") or is_province_direct(adcode):
+        return "city"
+    # 直辖市/特区的区县直接挂在省下，占 city 层（无中间地级市）。
+    if adcode[:2] + "0000" in DIRECT_ADMIN:
         return "city"
     return "county"
 
@@ -121,10 +131,44 @@ def county_adcodes(cities: list[str]) -> list[str]:
     return codes
 
 
+def province_cities(province: str) -> list[str]:
+    """省级 adcode -> 该省下辖的市级 adcode（含省直辖县级行政区）。
+
+    以 geo/{province}.json（省界文件，本身就是「省 + 全部下级」的
+    FeatureCollection）为唯一依据，而不是为每个省再抄一份硬编码市列表：
+    那些常量（HENAN_CITIES 等）会随区划调整腐坏，而 geo/ 本身就是抓取结果。
+
+    关键是必须把省直辖县级行政区也算进来——海南的 469001–469030（五指山市、
+    琼海市、儋州市、澄迈县…）与新疆的 659001–659010（石河子市…）在行政级别上
+    与地级市同级、直接隶属省，但它们**没有自己的 geo/{adcode}.json**
+    （DataV 对它们返回 404），所以不能靠扫 geo/ 文件名发现；漏掉它们会让
+    海南省保名录里 17 条记录全部 unmatched，而条目其实本该存在。
+    """
+    f = GEO / f"{province}.json"
+    if not f.exists():
+        return []
+    try:
+        obj = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out = []
+    for feat in obj.get("features", []):
+        ad = str((feat.get("properties") or {}).get("adcode") or "").strip()
+        if len(ad) == 6 and ad.isdigit() and ad != province:
+            # 直辖市/特区的下级区县同样直接挂在省下，须一并算作 city 层。
+            if ad.endswith("00") or is_province_direct(ad) \
+                    or province in DIRECT_ADMIN:
+                out.append(ad)
+    return sorted(out)
+
+
 def parent_of(adcode: str) -> str:
     if adcode.endswith("0000"):
         return "100000"
     if adcode.endswith("00") or is_province_direct(adcode):
+        return adcode[:2] + "0000"
+    # 直辖市/特区的区县：父级是省本身，不是不存在的「市」。
+    if adcode[:2] + "0000" in DIRECT_ADMIN:
         return adcode[:2] + "0000"
     return adcode[:4] + "00"
 
@@ -204,6 +248,10 @@ def main() -> int:
     ap.add_argument("--all-shandong", action="store_true", help="为山东 16 市生成骨架")
     ap.add_argument("--all-shanxi", action="store_true", help="为山西 11 市生成骨架")
     ap.add_argument("--all-provinces", action="store_true", help="为全国 34 个省级行政区生成骨架")
+    ap.add_argument("--province", metavar="ADCODE",
+                    help="任意省级 adcode：为该省及其下辖各市生成骨架")
+    ap.add_argument("--province-counties", metavar="ADCODE",
+                    help="任意省级 adcode：为该省下辖各市的全部区县生成骨架")
     ap.add_argument("--henan-counties", action="store_true", help="为河南 17 市下辖的全部区县生成骨架")
     ap.add_argument("--hubei-counties", action="store_true", help="为湖北 17 市/州下辖的全部区县生成骨架")
     ap.add_argument("--anhui-counties", action="store_true", help="为安徽 16 市下辖的全部区县生成骨架")
@@ -224,6 +272,10 @@ def main() -> int:
         targets = ["140000"] + SHANXI_CITIES
     elif args.all_provinces:
         targets = PROVINCES
+    elif args.province:
+        targets = [args.province] + province_cities(args.province)
+    elif args.province_counties:
+        targets = county_adcodes(province_cities(args.province_counties))
     elif args.henan_counties:
         targets = county_adcodes(HENAN_CITIES)
     elif args.hubei_counties:

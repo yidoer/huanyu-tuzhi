@@ -4,6 +4,8 @@
     uv run python fetch_geo.py --adcode 410000
     uv run python fetch_geo.py --adcode 410000 410100 411500
     uv run python fetch_geo.py --henan          # 河南全省 + 18 市
+    uv run python fetch_geo.py --province-cities 360000 430000
+                                                # 任意省：省界 + 其下辖各市
 """
 from __future__ import annotations
 
@@ -74,6 +76,33 @@ def fetch(adcode: str) -> bool:
     return False
 
 
+def children_of(adcode: str) -> list[str]:
+    """省级 adcode -> 下辖市的 adcode 列表。
+
+    直接读 DataV 的 {adcode}_full.json（该文件本身就是「省 + 其下辖市」的
+    FeatureCollection），因此不必为 25 个省各写一份硬编码的市列表——那种写法
+    会随行政区划调整而腐坏。710000 台湾省 DataV 返回 404（无下级数据），
+    此处按空列表返回，由调用方决定如何交代。
+    """
+    url = BASE.format(adcode=adcode)
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "huanyu-tuzhi/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            obj = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        print(f"  ! {adcode} 无下级数据 HTTP {e.code}（台湾省属已知情况）")
+        return []
+    except Exception as e:
+        print(f"  ! {adcode} 读取失败 {e}")
+        return []
+    out = []
+    for f in obj.get("features", []):
+        ad = str((f.get("properties") or {}).get("adcode") or "")
+        if len(ad) == 6 and ad != adcode:
+            out.append(ad)
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="抓取行政区边界到 geo/")
     ap.add_argument("--adcode", nargs="*", default=[], help="要抓取的 adcode")
@@ -83,6 +112,9 @@ def main() -> int:
     ap.add_argument("--provinces", action="store_true", help="抓取全国 34 个省级行政区边界")
     ap.add_argument("--china", action="store_true",
                     help="抓取中国 + 34 省 + 河南各市（全国下钻骨架）")
+    ap.add_argument("--province-cities", nargs="*", default=None, metavar="ADCODE",
+                    help="任意省级 adcode：抓省界 + 其下辖各市边界；"
+                         "不带值时抓全部尚无市界的省")
     args = ap.parse_args()
 
     targets = list(args.adcode)
@@ -96,7 +128,23 @@ def main() -> int:
         targets = [CHINA] + PROVINCES
     if args.china:
         targets = [CHINA] + PROVINCES + HENAN_CITIES
-
+    if args.province_cities is not None:
+        provs = args.province_cities
+        if not provs:
+            # 「还没有任何市界」的省。判据是 geo/ 里没有任何 {p[:2]}xx00.json
+            # 形式的文件——注意 Path.glob 的字符类写法不可靠，这里用文件名
+            # 正则判断；台港澳一并列入，尝试后 DataV 无下级自然跳过。
+            have: set[str] = set()
+            for f in GEO.glob("*.json"):
+                if len(f.stem) == 6 and f.stem.isdigit() and f.stem.endswith("00") \
+                        and not f.stem.endswith("0000"):
+                    have.add(f.stem[:2])
+            provs = [p for p in PROVINCES if p[:2] not in have]
+            print(f"待补市界的省：{len(provs)} 个 -> {' '.join(provs)}")
+        targets = list(provs)
+        for p in provs:
+            targets += children_of(p)
+    
     if not targets:
         ap.print_help()
         return 1

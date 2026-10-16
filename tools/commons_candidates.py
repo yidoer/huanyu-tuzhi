@@ -14,6 +14,7 @@ import argparse
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -32,13 +33,23 @@ REJECT_EXT = re.compile(r"\.(pdf|djvu|svg|tif|tiff|ogv|webm)$", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 
 
-def api(params: dict) -> dict:
+def api(params: dict, tries: int = 5) -> dict:
+    """调用 Commons API。带重试：该站在本机偶发 SSL UNEXPECTED_EOF
+    （与 zh.wikipedia.org 同类的网络中断），一次失败就让整批抓取丢掉一个条目，
+    故退避重试；真正持续不可达时才抛出。"""
     q = {"action": "query", "format": "json", "formatversion": "2"}
     q.update(params)
     url = API + "?" + urllib.parse.urlencode(q)
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return json.loads(r.read().decode("utf-8"))
+    last: Exception | None = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(2 + 2 * i)
+    raise RuntimeError(f"Commons API 连续 {tries} 次失败: {last}")
 
 
 def clean(html: str) -> str:

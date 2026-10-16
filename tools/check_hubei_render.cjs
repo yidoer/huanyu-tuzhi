@@ -100,6 +100,37 @@ async function openEntry(page, adcode) {
     ok("无 console/page 错误", errors.length === 0, errors.slice(0, 2).join(" | "));
   }
 
+  // --- 本轮补入的气候与民俗：条目自身数据（兴山=本县气候表；黄州区=市域民俗） ---
+  console.log("气候（兴山县 420526 = 本县气候表；东宝区 420802）");
+  {
+    const { text, errors } = await openEntry(page, "420526");
+    ok("渲染「气候」小节", text.includes("气候"));
+    ok("列出兴山本县年均温 16.9℃", text.includes("16.9"));
+    ok("气候标注本县来源而非市域值", !text.includes("市域值"));
+    ok("无 console/page 错误", errors.length === 0, errors.slice(0, 2).join(" | "));
+  }
+  {
+    const { text, errors } = await openEntry(page, "420802");
+    ok("东宝区气候渲染市域值标注", text.includes("市域值"));
+    ok("东宝区气候来自荆门市", text.includes("荆门市市域值"));
+    ok("无 console/page 错误", errors.length === 0, errors.slice(0, 2).join(" | "));
+  }
+  console.log("民俗（黄州区 421102 = 市域民俗标注；阳新县 420222 = 本县非遗）");
+  {
+    const { text, errors } = await openEntry(page, "421102");
+    ok("渲染「风土人情」小节", text.includes("风土人情"));
+    ok("民俗带「黄冈市市域民俗」标注", text.includes("黄冈市市域民俗"));
+    ok("无 console/page 错误", errors.length === 0, errors.slice(0, 2).join(" | "));
+  }
+  {
+    const { text, errors } = await openEntry(page, "420222");
+    ok("阳新民俗列出本县国家级非遗「阳新布贴」", text.includes("阳新布贴"));
+    ok("阳新民俗不误标市域值", !text.includes("市域民俗"));
+    ok("民俗来源可点开（湖北省文旅厅）",
+       text.includes("非物质文化遗产代表性项目名录"));
+    ok("无 console/page 错误", errors.length === 0, errors.slice(0, 2).join(" | "));
+  }
+
   // --- 有图的条目：断言图片真的解码成功 ---
   console.log("图片解码（强制 eager，规避懒加载）");
   {
