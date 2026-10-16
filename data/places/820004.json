@@ -8,9 +8,13 @@
     113.5536475,
     22.18853944
   ],
-  "status": "待补充",
-  "summary": "",
-  "stats": {},
+  "status": "草稿",
+  "summary": "大堂区（葡语 Freguesia da Sé）位于澳门半岛东南部，是澳门半岛面积最大的堂区，得名自俗称「大堂」（Sé Catedral）的圣母诞辰主教座堂。面积约 3.4 平方公里（占澳门半岛 36.6%），人口约 43,800 人（占全澳门人口 8.0%），人口密度约 12,900 人每平方公里。区内的商业中心集中了澳门所有银行的据点以及名店、高级餐厅、四星与五星级酒店，澳门半岛的赌场均坐落于此。",
+  "stats": {
+    "面积": "3.4 平方千米（占澳门半岛 36.6%，澳门半岛最大）",
+    "人口": "约 43,800 人（占全澳门 8.0%）",
+    "人口密度": "约 12,900 人/平方千米"
+  },
   "climate": {
     "气候类型": "海洋性副热带季风气候（澳门特别行政区域值）",
     "年均气温": "22.8℃（澳门特别行政区域值；平均高温 25.9℃、平均低温 20.5℃）",
@@ -22,9 +26,45 @@
   "admin": "",
   "history": "",
   "timeline": [],
-  "layout": "",
+  "layout": "大堂区位于澳门半岛东南部。西北部的新马路、中部的南湾以及东部的新口岸、皇朝共同构成澳门半岛的商业中心；澳门所有银行都在此区设有据点，名店、高级餐厅、四星与五星级酒店多数位于此堂区，澳门半岛的赌场均坐落于此，包括著名的葡京娱乐场和金沙娱乐场。外港码头位于堂区东部。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "圣母诞辰主教座堂",
+      "level": "主教座堂",
+      "where": "大堂区",
+      "desc": "俗称「大堂」，堂区得名于此。",
+      "source": "https://zh.wikipedia.org/wiki/大堂区"
+    },
+    {
+      "name": "葡京娱乐场",
+      "level": "娱乐场",
+      "where": "大堂区",
+      "desc": "澳门半岛著名赌场。",
+      "source": "https://zh.wikipedia.org/wiki/大堂区"
+    },
+    {
+      "name": "金沙娱乐场",
+      "level": "娱乐场",
+      "where": "大堂区",
+      "desc": "澳门半岛著名赌场。",
+      "source": "https://zh.wikipedia.org/wiki/大堂区"
+    },
+    {
+      "name": "外港码头",
+      "level": "码头",
+      "where": "大堂区东部",
+      "desc": "澳门对外海上交通门户。",
+      "source": "https://zh.wikipedia.org/wiki/大堂区"
+    },
+    {
+      "name": "新马路",
+      "level": "街道",
+      "where": "大堂区西北部",
+      "desc": "澳门半岛商业中心街区之一。",
+      "source": "https://zh.wikipedia.org/wiki/大堂区"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -32,10 +72,24 @@
   "images": [],
   "sources": [
     {
-      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
-      "url": "https://zh.wikipedia.org/wiki/澳门特别行政区",
+      "title": "大堂区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大堂区",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-15",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "大堂区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/820000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/澳门",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
       "tier": "S2"
     }
   ],

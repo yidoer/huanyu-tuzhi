@@ -8,9 +8,13 @@
     113.5489608,
     22.1992075
   ],
-  "status": "待补充",
-  "summary": "",
-  "stats": {},
+  "status": "草稿",
+  "summary": "花王堂区又称圣安多尼堂区（葡语 Freguesia de Santo António），位于澳门半岛西部，是全澳门人口密度最高的堂区。面积约 1.1 平方公里（占澳门半岛 11.8%），人口约 122,800 人（占全澳门人口 22.2%），人口密度约 111,636 人每平方公里。区内主要为住宅区和商业区，亦夹杂一些小规模的工厂。",
+  "stats": {
+    "面积": "1.1 平方千米（占澳门半岛 11.8%）",
+    "人口": "约 122,800 人（占全澳门 22.2%）",
+    "人口密度": "约 111,636 人/平方千米（全澳最高）"
+  },
   "climate": {
     "气候类型": "海洋性副热带季风气候（澳门特别行政区域值）",
     "年均气温": "22.8℃（澳门特别行政区域值；平均高温 25.9℃、平均低温 20.5℃）",
@@ -22,9 +26,38 @@
   "admin": "",
   "history": "",
   "timeline": [],
-  "layout": "",
+  "layout": "花王堂区位于澳门半岛西部，处于大堂区以北、花地玛堂区以南、望德堂区以西，包括新桥、沙梨头等地。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "大三巴牌坊",
+      "level": "",
+      "where": "花王堂区",
+      "desc": "圣保禄教堂正面前壁遗迹，澳门地标。",
+      "source": "https://zh.wikipedia.org/wiki/花王堂区"
+    },
+    {
+      "name": "大炮台",
+      "level": "",
+      "where": "花王堂区",
+      "desc": "早于 17 世纪建成的炮台，毗邻大三巴牌坊。",
+      "source": "https://zh.wikipedia.org/wiki/花王堂区"
+    },
+    {
+      "name": "白鸽巢公园",
+      "level": "公园",
+      "where": "花王堂区",
+      "desc": "又称贾梅士花园，澳门最古老的公园之一。",
+      "source": "https://zh.wikipedia.org/wiki/花王堂区"
+    },
+    {
+      "name": "圣安多尼堂",
+      "level": "",
+      "where": "花王堂区",
+      "desc": "堂区主保教堂，为澳门三大古堂之一。",
+      "source": "https://zh.wikipedia.org/wiki/花王堂区"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -32,10 +65,24 @@
   "images": [],
   "sources": [
     {
-      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
-      "url": "https://zh.wikipedia.org/wiki/澳门特别行政区",
+      "title": "花王堂区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/花王堂区",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-15",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "花王堂区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/820000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/澳门",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
       "tier": "S2"
     }
   ],

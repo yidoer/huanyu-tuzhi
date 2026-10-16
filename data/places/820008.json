@@ -8,9 +8,13 @@
     113.5599542,
     22.12348639
   ],
-  "status": "待补充",
-  "summary": "",
-  "stats": {},
+  "status": "草稿",
+  "summary": "圣方济各堂区（葡语 Freguesia de São Francisco Xavier）是澳门堂区之一，占地 7.6 平方公里，属澳门土地面积第二大的堂区。2021 年澳门人口普查中人口为 36,384 人，是澳门堂区中倒数第二。堂区包括路环全境，路环最大的特点是自然风光保持得较为完好，鸟语花香，是澳门人休闲度假的热门地点。",
+  "stats": {
+    "面积": "7.6 平方千米（全澳第二大堂区）",
+    "人口": "36,384 人（2021 年人口普查）",
+    "人口位次": "澳门堂区中倒数第二"
+  },
   "climate": {
     "气候类型": "海洋性副热带季风气候（澳门特别行政区域值）",
     "年均气温": "22.8℃（澳门特别行政区域值；平均高温 25.9℃、平均低温 20.5℃）",
@@ -20,11 +24,63 @@
     "极值": "历史最高 38.9℃、最低 −1.8℃（澳门特别行政区域值）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "路环岛原是独立的岛屿，属广东香山县管辖范围。19 世纪中叶葡萄牙人向路环扩张，至 20 世纪初完全控制路环，各类公共设施相继设立，现在则透过路氹城与氹仔连成一体。建于 1938 年的天主教圣方济各堂是路环最出名的景点，教堂内曾存放着圣方济各的臂骨。堂区范围还包括路氹城的离岛医疗综合体、澳门自来水石排湾水厂、小型赛车场和澳门凯撒高尔夫球场。",
+  "timeline": [
+    {
+      "period": "19世纪中叶",
+      "event": "葡萄牙人向路环扩张（路环原属广东香山县管辖范围）。",
+      "source": "https://zh.wikipedia.org/wiki/圣方济各堂区"
+    },
+    {
+      "period": "20世纪初",
+      "event": "葡萄牙完全控制路环，各类公共设施相继设立。",
+      "source": "https://zh.wikipedia.org/wiki/圣方济各堂区"
+    },
+    {
+      "period": "1938年",
+      "event": "天主教圣方济各堂建成，现为路环最出名的景点。",
+      "source": "https://zh.wikipedia.org/wiki/圣方济各堂区"
+    }
+  ],
+  "layout": "圣方济各堂区包括路环全境，以及路氹城的离岛医疗综合体、澳门自来水石排湾水厂、小型赛车场和澳门凯撒高尔夫球场。西北隔水与澳门大学新校区相望，北邻路氹城，西与横琴粤澳深度合作区隔海相望。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "圣方济各堂",
+      "level": "教堂",
+      "where": "路环村",
+      "desc": "建于 1938 年，路环最出名的景点，教堂内曾存放圣方济各的臂骨。",
+      "source": "https://zh.wikipedia.org/wiki/圣方济各堂区"
+    },
+    {
+      "name": "黑沙海滩",
+      "level": "海滩",
+      "where": "路环",
+      "desc": "澳门著名的天然海滩。",
+      "source": "https://zh.wikipedia.org/wiki/圣方济各堂区"
+    },
+    {
+      "name": "石排湾郊野公园",
+      "level": "郊野公园",
+      "where": "路环",
+      "desc": "澳门大型郊野公园。",
+      "source": "https://zh.wikipedia.org/wiki/圣方济各堂区"
+    },
+    {
+      "name": "路环村",
+      "level": "村落",
+      "where": "路环",
+      "desc": "路环的传统聚落。",
+      "source": "https://zh.wikipedia.org/wiki/圣方济各堂区"
+    },
+    {
+      "name": "荔枝碗村",
+      "level": "村落",
+      "where": "路环",
+      "desc": "以造船业历史闻名的村落。",
+      "source": "https://zh.wikipedia.org/wiki/圣方济各堂区"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -32,10 +88,24 @@
   "images": [],
   "sources": [
     {
-      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
-      "url": "https://zh.wikipedia.org/wiki/澳门特别行政区",
+      "title": "圣方济各堂区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/圣方济各堂区",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-15",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "圣方济各堂区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/820000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/澳门",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
       "tier": "S2"
     }
   ],

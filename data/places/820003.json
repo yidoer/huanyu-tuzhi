@@ -8,9 +8,14 @@
     113.5501828,
     22.19372083
   ],
-  "status": "待补充",
-  "summary": "",
-  "stats": {},
+  "status": "草稿",
+  "summary": "望德堂区（葡语 Freguesia de São Lázaro）位于澳门半岛中部，是澳门半岛五个堂区中最小的一个，也是澳门唯一的内陆堂区。面积约 0.64 平方公里（占澳门半岛 6.9%），人口约 33,400 人（占全澳门人口 6.1%），人口密度约 52,000 人每平方公里。区内保留很多古旧的葡式建筑，最具代表性的是婆仔屋。",
+  "stats": {
+    "面积": "0.64 平方千米（占澳门半岛 6.9%）",
+    "人口": "约 33,400 人（占全澳门 6.1%）",
+    "人口密度": "约 52,000 人/平方千米",
+    "特点": "澳门唯一的内陆堂区"
+  },
   "climate": {
     "气候类型": "海洋性副热带季风气候（澳门特别行政区域值）",
     "年均气温": "22.8℃（澳门特别行政区域值；平均高温 25.9℃、平均低温 20.5℃）",
@@ -22,9 +27,24 @@
   "admin": "",
   "history": "",
   "timeline": [],
-  "layout": "",
+  "layout": "望德堂区被花地玛堂区、圣安多尼堂区和大堂区包围，三分之一面积为东望洋山。南部为商业区，中部为普通住宅区，北部和东部则有很多高层住宅。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "东望洋山",
+      "level": "山丘",
+      "where": "望德堂区",
+      "desc": "占堂区三分之一面积，山上有东望洋灯塔。",
+      "source": "https://zh.wikipedia.org/wiki/望德堂区"
+    },
+    {
+      "name": "婆仔屋",
+      "level": "历史建筑群",
+      "where": "望德堂区",
+      "desc": "区内最具代表性的保留下来的葡式建筑。",
+      "source": "https://zh.wikipedia.org/wiki/望德堂区"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -32,10 +52,24 @@
   "images": [],
   "sources": [
     {
-      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
-      "url": "https://zh.wikipedia.org/wiki/澳门特别行政区",
+      "title": "望德堂区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/望德堂区",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-15",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "望德堂区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/820000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/澳门",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
       "tier": "S2"
     }
   ],

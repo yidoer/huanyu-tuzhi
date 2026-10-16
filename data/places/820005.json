@@ -8,9 +8,12 @@
     113.5419278,
     22.18736806
   ],
-  "status": "待补充",
-  "summary": "",
-  "stats": {},
+  "status": "草稿",
+  "summary": "风顺堂区又称圣老愣佐堂区（葡语 Freguesia de São Lourenço），位于澳门半岛西南部，北面沿新马路与大堂区相邻。面积约 1.0 平方公里（占澳门半岛 10.8%），人口约 51,900 人（占全澳门人口 9.5%）。澳门特区政府总部（前澳门总督府）和一些政府部门位于此堂区，东部西湾半山一带是澳门的高尚住宅区，澳门最著名的庙宇妈阁庙也坐落于此。",
+  "stats": {
+    "面积": "1.0 平方千米（占澳门半岛 10.8%）",
+    "人口": "约 51,900 人（占全澳门 9.5%）"
+  },
   "climate": {
     "气候类型": "海洋性副热带季风气候（澳门特别行政区域值）",
     "年均气温": "22.8℃（澳门特别行政区域值；平均高温 25.9℃、平均低温 20.5℃）",
@@ -20,11 +23,56 @@
     "极值": "历史最高 38.9℃、最低 −1.8℃（澳门特别行政区域值）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "区内的风顺堂（圣老楞佐教堂）是中国最古老的一批西方教堂，大约建于 1558 年至 1560 年间，属耶稣会所，初时仅是一所简陋的木屋；1618 年第一次重修奠定今日规模，其后又经 1803、1846、1892 年几次重修，外形内观没有明显改动。西望洋山和妈阁山在堂区南部，西部和北部的下环、司打口为传统华人居住区。",
+  "timeline": [
+    {
+      "period": "1558–1560年",
+      "event": "风顺堂（圣老楞佐教堂）始建，属耶稣会所。",
+      "source": "https://zh.wikipedia.org/wiki/风顺堂区"
+    },
+    {
+      "period": "1618年",
+      "event": "风顺堂第一次重修，奠定今日规模。",
+      "source": "https://zh.wikipedia.org/wiki/风顺堂区"
+    },
+    {
+      "period": "1803–1892年",
+      "event": "风顺堂经 1803、1846、1892 年几次重修，外形内观没有明显改动。",
+      "source": "https://zh.wikipedia.org/wiki/风顺堂区"
+    }
+  ],
+  "layout": "风顺堂区位于澳门半岛西南部，北面沿新马路与大堂区相邻。西望洋山和妈阁山在南部，澳门特区政府总部（前澳门总督府）和一些政府部门位于区内，东部西湾半山一带是澳门的高尚住宅区，西部和北部的下环、司打口为传统华人居住区。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "妈阁庙",
+      "level": "庙宇",
+      "where": "风顺堂区妈阁山",
+      "desc": "澳门最著名的庙宇。",
+      "source": "https://zh.wikipedia.org/wiki/风顺堂区"
+    },
+    {
+      "name": "风顺堂",
+      "level": "教堂",
+      "where": "风顺堂区",
+      "desc": "又称圣老楞佐教堂，中国最古老的一批西方教堂之一。",
+      "source": "https://zh.wikipedia.org/wiki/风顺堂区"
+    },
+    {
+      "name": "西望洋山",
+      "level": "山丘",
+      "where": "风顺堂区南部",
+      "desc": "山顶有西望洋圣堂及主教府。",
+      "source": "https://zh.wikipedia.org/wiki/风顺堂区"
+    },
+    {
+      "name": "澳门特区政府总部",
+      "level": "政府建筑",
+      "where": "风顺堂区",
+      "desc": "前澳门总督府所在地。",
+      "source": "https://zh.wikipedia.org/wiki/风顺堂区"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -32,10 +80,24 @@
   "images": [],
   "sources": [
     {
-      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
-      "url": "https://zh.wikipedia.org/wiki/澳门特别行政区",
+      "title": "风顺堂区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/风顺堂区",
       "publisher": "维基百科（中文）",
-      "accessed": "2026-10-15",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "风顺堂区行政区划边界（DataV.GeoAtlas）",
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/820000_full.json",
+      "publisher": "阿里云 DataV",
+      "accessed": "2026-10-14",
+      "tier": "S0"
+    },
+    {
+      "title": "澳门特别行政区 — 维基百科（气候数据来源）",
+      "url": "https://zh.wikipedia.org/wiki/澳门",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
       "tier": "S2"
     }
   ],
