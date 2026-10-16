@@ -9,8 +9,10 @@
     29.367136
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "大安区原名大坟堡区，位于自贡市东北部、四川盆地南部，是四川省自贡市下属的市辖区，工业和旅游业都较发达，以大山铺恐龙化石群遗址闻名。2020 年常住人口 29.16 万人。",
+  "stats": {
+    "人口": "29.16 万人（2020 年）"
+  },
   "climate": {
     "一月均温": "7.6℃（自贡市域值；1981年至2010年）",
     "七月均温": "26.9℃（自贡市域值；1981年至2010年）",
@@ -22,10 +24,30 @@
   "timeline": [],
   "layout": "",
   "customs": "",
-  "sights": [],
-  "people": [],
+  "sights": [
+    {
+      "name": "长山岭硅化木",
+      "level": "",
+      "where": "大安区",
+      "desc": "已埋藏 1.6 亿年。",
+      "source": "https://zh.wikipedia.org/wiki/大安区"
+    }
+  ],
+  "people": [
+    {
+      "name": "江竹筠",
+      "era": "民国",
+      "note": "民国时期中共重庆市委地下党员。",
+      "source": "https://zh.wikipedia.org/wiki/大安区"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "自贡火边子牛肉",
+      "note": "中国地理标志产品。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -46,6 +68,13 @@
     {
       "title": "自贡市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:自贡市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

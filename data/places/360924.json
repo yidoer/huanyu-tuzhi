@@ -1,7 +1,7 @@
 {
   "adcode": "360924",
   "name": "宜丰县",
-  "alias": "",
+  "alias": "新昌",
   "level": "county",
   "parent": "360900",
   "center": [
@@ -9,8 +9,14 @@
     28.388289
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "宜丰县在中国江西省西北部，是宜春市所辖的一个县，位于赣西北九岭山脉中段之南麓，县域状呈菱形。东临高安市，南界上高县，西接万载县，西北连铜鼓县，北与修水县、奉新县接壤。总面积约 1,935 平方公里，县人民政府驻新昌镇，2019 年末总人口 29.98 万人。",
+  "stats": {
+    "面积": "1,934.11 平方公里（条目正文作 1,935 平方公里）",
+    "总人口": "29.9843 万人（2019年末）",
+    "城镇人口": "11.6403 万人（2019年末）",
+    "乡村人口": "18.3440 万人（2019年末）",
+    "邻接": "东临高安市，南界上高县，西接万载县，西北连铜鼓县，北与修水县、奉新县接壤"
+  },
   "climate": {
     "一月均温": "5.4℃（宜春市域值；1971年至2000年）",
     "七月均温": "28.3℃（宜春市域值；1971年至2000年）",
@@ -20,9 +26,30 @@
     "极端最低气温": "-8.5℃（宜春市域值；1971年至2000年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "宜丰在春秋战国时期先后属吴、越、楚三国，秦属九江郡。汉高祖设豫章郡置建城县，宜丰地属之。东汉灵帝中平年间（184～189）析建城增置上蔡县，宜丰地分属两县。三国吴黄武年间（222～229）析建成县（今高安市）置宜丰县，后又并入高安。宋太平兴国六年（981年）以宜丰旧地立新昌县。1914 年因与浙江省的新昌县同名，又复名宜丰县。",
+  "timeline": [
+    {
+      "period": "东汉中平年间",
+      "event": "析建城增置上蔡县，宜丰地分属建城、上蔡两县",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "period": "三国吴黄武年间",
+      "event": "析建成县（今高安市）置宜丰县，后又并入高安",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "period": "981年",
+      "event": "宋太平兴国六年以宜丰旧地立新昌县",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "period": "1914年",
+      "event": "因与浙江省新昌县同名，复名宜丰县",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    }
+  ],
+  "layout": "县域西北部为九岭山，南部为锦江，地势由西北向东南倾斜。",
   "customs": "",
   "sights": [
     {
@@ -31,6 +58,62 @@
       "where": "宜丰县",
       "desc": "宋；古建筑。",
       "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "官山自然保护区",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "name": "天宝村",
+      "level": "江西省历史文化名村",
+      "where": "天宝乡",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "name": "洞山",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "name": "黄檗山",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "name": "文昌阁",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "name": "龙岗塔",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "name": "三层塔",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
+    },
+    {
+      "name": "仙隐洞",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/宜丰县"
     }
   ],
   "people": [],

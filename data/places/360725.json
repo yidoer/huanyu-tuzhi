@@ -1,7 +1,7 @@
 {
   "adcode": "360725",
   "name": "崇义县",
-  "alias": "",
+  "alias": "中国竹子之乡、中国南酸枣之乡",
   "level": "county",
   "parent": "360700",
   "center": [
@@ -9,8 +9,13 @@
     25.687911
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "崇义县是中国江西省赣州市所辖的一个县，县人民政府驻横水镇。1996 年 3 月，国家林业部授予崇义「中国竹子之乡」称号；2004 年国家林业局授予「中国南酸枣之乡」称号。全县面积 2,197 平方千米，2020 年 11 月 1 日第七次全国人口普查常住人口 177,831 人。",
+  "stats": {
+    "面积": "2,197 平方千米",
+    "人口": "177,831 人（2020 年 11 月 1 日第七次全国人口普查常住人口）",
+    "行政区划": "6 个镇、10 个乡",
+    "政府驻地": "横水镇"
+  },
   "climate": {
     "一月均温": "8.2℃（赣州市域值；1981年至2010年）",
     "七月均温": "29.5℃（赣州市域值；1981年至2010年）",
@@ -20,14 +25,61 @@
     "极端最低气温": "-6℃（赣州市域值；1981年至2010年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "元朝时，崇义为南安路辖区；明朝初年为南安府辖区，分属大庾县、南康县、上犹县。明正德十四年（1519 年）三月，以上犹县崇义里置县，又以南康县和大庾县地划入。",
+  "timeline": [
+    {
+      "period": "1519 年（明正德十四年）三月",
+      "event": "以上犹县崇义里置县，析大庾、南康二县地益之",
+      "source": "https://zh.wikipedia.org/wiki/崇义县"
+    }
+  ],
+  "layout": "崇义县位于诸广山脉南端，境内以山地为主。有 357 国道过境，厦蓉高速横贯东西。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "阳岭",
+      "level": "省级自然保护区、国家森林公园",
+      "where": "崇义县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/崇义县"
+    },
+    {
+      "name": "上堡梯田",
+      "level": "自然景观",
+      "where": "崇义县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/崇义县"
+    },
+    {
+      "name": "聂都溶洞群",
+      "level": "自然景观",
+      "where": "崇义县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/崇义县"
+    },
+    {
+      "name": "齐云山",
+      "level": "自然景观",
+      "where": "崇义县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/崇义县"
+    },
+    {
+      "name": "平茶寮碑",
+      "level": "明代摩崖石刻",
+      "where": "崇义县",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/崇义县"
+    }
+  ],
   "people": [],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "南酸枣",
+      "note": "崇义有「中国南酸枣之乡」之称"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -48,6 +100,13 @@
     {
       "title": "赣州市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:赣州市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

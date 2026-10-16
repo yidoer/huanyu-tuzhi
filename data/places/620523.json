@@ -9,9 +9,18 @@
     34.747327
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "甘谷县是中华人民共和国甘肃省天水市下辖的一个县，位于甘肃东部、天水西北部，渭河流域。秦宣公八年（前 668 年）春秋时期秦国始置冀县，素有「华夏第一县」之称，是华夏中土最早的县级建制。面积 1,582.02 平方公里，2020 年第七次全国人口普查常住人口 506,801 人，县人民政府驻大像山镇。",
+  "stats": {
+    "面积": "1,582.02 平方千米",
+    "常住人口": "506,801 人（2020 年第七次全国人口普查）",
+    "政府驻地": "大像山镇",
+    "行政区划": "13 个镇、2 个乡",
+    "矿产资源": "石灰石、花岗岩、磷矿、赤铁矿等二十多种",
+    "邮政编码": "741200",
+    "所属": "甘肃省天水市"
+  },
   "climate": {
+    "气候类型": "温带大陆性半湿润季风气候",
     "一月均温": "-1.5℃（天水市域值；1981年至2010年）",
     "七月均温": "23.2℃（天水市域值；1981年至2010年）",
     "年平均气温": "11.4℃（天水市域值；1981年至2010年）（各月均温算术平均）",
@@ -20,8 +29,39 @@
     "极端最低气温": "-19.2℃（天水市域值；1981年至2010年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "秦宣公八年（前 668 年）春秋时期秦国始置冀县，素有「华夏第一县」之称，是华夏中土最早的县级建制。汉朝时隶属凉州，为该州汉阳郡的郡治。唐朝时改为伏羌县；金朝时为甘谷城的所在地，改置甘谷县；元朝时废除县治；民国十七年（1928 年）重新设置甘谷县至今。",
+  "timeline": [
+    {
+      "period": "前668年",
+      "event": "秦宣公八年，春秋时期秦国始置冀县。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "period": "汉朝",
+      "event": "隶属凉州，为汉阳郡的郡治。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "period": "唐朝",
+      "event": "改为伏羌县。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "period": "金朝",
+      "event": "为甘谷城的所在地，改置甘谷县。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "period": "元朝",
+      "event": "废除县治。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "period": "1928年",
+      "event": "民国十七年重新设置甘谷县至今。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    }
+  ],
   "layout": "",
   "customs": "",
   "sights": [
@@ -31,11 +71,89 @@
       "where": "甘谷县",
       "desc": "周；古遗址。",
       "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "华盖寺石窟",
+      "level": "",
+      "where": "甘谷县",
+      "desc": "甘谷县石窟景点。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "name": "天门山",
+      "level": "",
+      "where": "甘谷县",
+      "desc": "甘谷县山岳景点。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "name": "蔡家寺",
+      "level": "",
+      "where": "甘谷县",
+      "desc": "甘谷县寺庙景点。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "name": "姜维墓",
+      "level": "",
+      "where": "甘谷县",
+      "desc": "三国蜀汉名将姜维之墓。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "name": "巩建丰纪念馆",
+      "level": "",
+      "where": "甘谷县",
+      "desc": "甘谷县纪念馆。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "name": "尖山寺森林公园",
+      "level": "森林公园",
+      "where": "甘谷县",
+      "desc": "甘谷县森林公园。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "姜维",
+      "era": "三国",
+      "note": "天水冀人，三国时代初期出身魏国，后归降诸葛亮北伐军，成为蜀汉名将。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "name": "尹守贞",
+      "era": "唐",
+      "note": "甘谷县冀人，唐代明经入仕，国子监四门学助教。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "name": "尹愔",
+      "era": "唐",
+      "note": "尹守贞之子，唐代谏议大夫、集贤院学士兼修国史。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "name": "武绍文",
+      "era": "唐",
+      "note": "伏羌县（今甘谷县）人，唐代刑部左侍郎。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    },
+    {
+      "name": "释演觉",
+      "era": "当代",
+      "note": "中国佛教协会代理会长，北京广济寺方丈。",
+      "source": "https://zh.wikipedia.org/wiki/甘谷县"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "甘谷辣椒",
+      "note": "中国地理标志产品。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

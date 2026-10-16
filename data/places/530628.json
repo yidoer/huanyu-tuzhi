@@ -9,8 +9,15 @@
     27.627425
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "彝良县是中华人民共和国云南省昭通市下属的一个县。全县面积 2799 平方千米，2020 年总人口 50.34 万人。",
+  "stats": {
+    "面积": "2799 平方千米",
+    "人口": "50.34 万人（2020 年第七次全国人口普查，503,376 人）",
+    "GDP": "122.09 亿元（2022 年），人均生产总值 24,795 元",
+    "政府驻地": "角奎街道",
+    "城镇化率": "29.42%（2020 年）",
+    "备注": "原国家级贫困县"
+  },
   "climate": {
     "一月均温": "7.5℃（彝良县气象数据（1981－2010））",
     "七月均温": "25.2℃（彝良县气象数据（1981－2010））",
@@ -19,11 +26,37 @@
   },
   "admin": "",
   "history": "",
-  "timeline": [],
+  "timeline": [
+    {
+      "period": "2012年9月7日",
+      "event": "彝良县与贵州省毕节市威宁县交界连发两次 5 级以上地震，造成 81 人死亡、821 人受伤。",
+      "source": "https://zh.wikipedia.org/wiki/彝良县"
+    },
+    {
+      "period": "2012年10月4日",
+      "event": "龙海乡发生山体滑坡，造成 800 余人受灾，油房小学 18 名小学生遇难。",
+      "source": "https://zh.wikipedia.org/wiki/彝良县"
+    }
+  ],
   "layout": "",
   "customs": "",
-  "sights": [],
-  "people": [],
+  "sights": [
+    {
+      "name": "罗炳辉将军纪念馆",
+      "level": "纪念馆",
+      "where": "昭通市彝良县",
+      "desc": "彝良县境内以罗炳辉将军命名的纪念馆。",
+      "source": "https://zh.wikipedia.org/wiki/彝良县"
+    }
+  ],
+  "people": [
+    {
+      "name": "罗炳辉",
+      "note": "彝良县建有以其命名的罗炳辉将军纪念馆。",
+      "era": "",
+      "source": "https://zh.wikipedia.org/wiki/彝良县"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -42,6 +75,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "彝良县条目内 {Weather box}（彝良县气象数据（1981－2010）） — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/彝良县条目内_{Weather_box}（彝良县气象数据（1981－2010））",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-14"

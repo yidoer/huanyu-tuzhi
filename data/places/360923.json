@@ -9,9 +9,17 @@
     28.234789
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "上高县位于中国江西省西北部，是宜春市下辖的一个县，地处赣江支流锦江中游；东与高安市为邻，西南同袁州区、西同万载县接壤，南和新余市渝水区、分宜县交界，北跟宜丰县相连。县人民政府驻敖阳街道。全县面积 1,350.25 平方公里，2020 年常住人口 34.37 万人。",
+  "stats": {
+    "面积": "1,350.25 平方公里",
+    "常住人口": "343,767 人（2020年，第七次全国人口普查）",
+    "地区生产总值": "43.88 亿元（2007年）",
+    "县境尺度": "东西最大长度 68 公里，南北最大宽度 45 公里",
+    "邻接": "东邻高安市，西南接袁州区、西接万载县，南界新余市渝水区与分宜县，北连宜丰县",
+    "矿产资源": "钴、石灰石、硅灰石"
+  },
   "climate": {
+    "气候类型": "中亚热带季风气候",
     "一月均温": "5.4℃（宜春市域值；1971年至2000年）",
     "七月均温": "28.3℃（宜春市域值；1971年至2000年）",
     "年平均气温": "17.2℃（宜春市域值；1971年至2000年）（各月均温算术平均）",
@@ -20,8 +28,39 @@
     "极端最低气温": "-8.5℃（宜春市域值；1971年至2000年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "东汉中平年间汝南上蔡百姓迁到此地，故析建成县置上蔡县。西晋太康元年（280年）改为望蔡县。隋开皇九年（589年）并入建城县。唐中和年间置上高镇。南唐升元年间置上高场，保大十年（952年）置上高县，属筠州（后改称瑞州）。明清属瑞州府，现隶属于宜春市。",
+  "timeline": [
+    {
+      "period": "东汉中平年间",
+      "event": "汝南上蔡百姓迁来，析建成县置上蔡县",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    },
+    {
+      "period": "280年",
+      "event": "西晋太康元年改为望蔡县",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    },
+    {
+      "period": "589年",
+      "event": "隋开皇九年并入建城县",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    },
+    {
+      "period": "唐中和年间",
+      "event": "置上高镇",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    },
+    {
+      "period": "952年",
+      "event": "南唐保大十年置上高县，属筠州（后改称瑞州）",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    },
+    {
+      "period": "明清",
+      "event": "属瑞州府",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    }
+  ],
   "layout": "",
   "customs": "",
   "sights": [
@@ -38,6 +77,41 @@
       "where": "上高县",
       "desc": "1941年；近现代重要史迹及代表性建筑。",
       "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "狮子垴遗址",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    },
+    {
+      "name": "唐代瓷器遗址",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    },
+    {
+      "name": "九峰崇福寺",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    },
+    {
+      "name": "葫芦石",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
+    },
+    {
+      "name": "大观塔",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/上高县"
     }
   ],
   "people": [],

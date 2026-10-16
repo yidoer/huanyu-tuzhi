@@ -1,7 +1,7 @@
 {
   "adcode": "360902",
   "name": "袁州区",
-  "alias": "",
+  "alias": "赣西重镇",
   "level": "county",
   "parent": "360900",
   "center": [
@@ -9,8 +9,12 @@
     27.800117
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "袁州区是中国江西省宜春市所辖的一个市辖区，地处江西省西部，东邻新余，南接吉安，西毗萍乡，西北连湖南腹地，素有“赣西重镇”之称。区人民政府驻袁山东路。2020 年总人口 112.17 万人。",
+  "stats": {
+    "人口": "112.17 万人（2020年，第七次全国人口普查）",
+    "方言": "赣语宜浏片宜春小片宜春话中南路方言",
+    "邻接": "东邻新余、南接吉安、西毗萍乡、西北连湖南腹地"
+  },
   "climate": {
     "一月均温": "5.4℃（宜春市域值；1971年至2000年）",
     "七月均温": "28.3℃（宜春市域值；1971年至2000年）",
@@ -20,12 +24,74 @@
     "极端最低气温": "-8.5℃（宜春市域值；1971年至2000年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "2000 年 5 月 22 日，经国务院批准，撤销宜春地区和宜春市，设立地级宜春市，原宜春市改袁州区，市人民政府驻新设立的袁州区。",
+  "timeline": [
+    {
+      "period": "2000年5月22日",
+      "event": "国务院批准撤销宜春地区和宜春市，设立地级宜春市，原宜春市改袁州区",
+      "source": "https://zh.wikipedia.org/wiki/袁州区"
+    }
+  ],
   "layout": "",
   "customs": "",
-  "sights": [],
-  "people": [],
+  "sights": [
+    {
+      "name": "化成岩",
+      "desc": "韩愈在此留下“莫以宜春远，江山多胜游”。",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/袁州区"
+    },
+    {
+      "name": "状元洲",
+      "desc": "江西省第二个状元卢肇在此读书。",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/袁州区"
+    },
+    {
+      "name": "春台公园",
+      "desc": "园内存放慈禧御笔“宜春”石碑。",
+      "level": "",
+      "where": "",
+      "source": "https://zh.wikipedia.org/wiki/袁州区"
+    },
+    {
+      "name": "明月山",
+      "level": "国家森林公园",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/袁州区"
+    },
+    {
+      "name": "温汤镇",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/袁州区"
+    },
+    {
+      "name": "袁州公园",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/袁州区"
+    }
+  ],
+  "people": [
+    {
+      "name": "卢肇",
+      "era": "唐代",
+      "note": "江西省第二个状元，曾在境内状元洲读书。",
+      "source": "https://zh.wikipedia.org/wiki/袁州区"
+    },
+    {
+      "name": "韩愈",
+      "note": "在境内化成岩留下“莫以宜春远，江山多胜游”诗句。",
+      "era": "",
+      "source": "https://zh.wikipedia.org/wiki/袁州区"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -48,6 +114,13 @@
     {
       "title": "宜春市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:宜春市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

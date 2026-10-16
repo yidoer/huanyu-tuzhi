@@ -1,7 +1,7 @@
 {
   "adcode": "360603",
   "name": "余江区",
-  "alias": "",
+  "alias": "古称安仁（北宋端拱元年置安仁县，1914年易名余江）。",
   "level": "county",
   "parent": "360600",
   "center": [
@@ -9,16 +9,103 @@
     28.206177
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "余江区是中国江西省鹰潭市的一个市辖区，地处江西省东北部、信江中下游，东与月湖区、贵溪市接壤，南和金溪县相通，西界抚州市东乡区，北邻万年县、余干县。2018年末户籍总人口39.98万人，2020年末常住人口32.61万人，区人民政府驻邓埠街道鹰南大道1号。",
+  "stats": {
+    "面积": "937 平方公里",
+    "户籍人口": "39.98 万人（2018年末）",
+    "常住人口": "32.61 万人（2020年末）",
+    "城镇化率": "52.27%（2018年末）",
+    "电话区号": "0701"
+  },
   "climate": {},
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "西晋元康元年（291年）置晋兴县，后改兴安县，不久撤县并入余干县。南朝陈天嘉年间设安仁县。隋并入余干县。北宋端拱元年（988年）又置安仁县。民国三年（1914年）易名余江县。1949年后隶属贵溪专署领导，后又改隶上饶专署。1983年隶属鹰潭市。2018年5月2日撤销余江县设立鹰潭市余江区。",
+  "timeline": [
+    {
+      "period": "291年",
+      "event": "西晋元康元年置晋兴县，后改兴安县，不久撤县并入余干县",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "period": "南朝陈天嘉年间",
+      "event": "设安仁县，隋并入余干县",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "period": "988年",
+      "event": "北宋端拱元年又置安仁县",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "period": "1914年",
+      "event": "民国三年易名余江县",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "period": "1983年",
+      "event": "余江县隶属鹰潭市",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "period": "2018年",
+      "event": "5月2日撤销余江县，设立鹰潭市余江区",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    }
+  ],
+  "layout": "区境位于江西省东北部、信江中下游，南北长达75公里，东西宽28.65公里，最狭蜂腰地段仅17.5公里；320国道过境。",
   "customs": "",
-  "sights": [],
-  "people": [],
+  "sights": [
+    {
+      "name": "马祖岩",
+      "level": "",
+      "where": "余江区",
+      "desc": "文章列为余江风景名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "name": "香炉峰",
+      "level": "",
+      "where": "余江区",
+      "desc": "文章列为余江风景名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "name": "锦江古镇",
+      "level": "",
+      "where": "余江区",
+      "desc": "文章列为余江风景名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "name": "安仁城垣",
+      "level": "",
+      "where": "余江区",
+      "desc": "文章列为余江风景名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "name": "锦江天主教堂",
+      "level": "江西省文物保护单位",
+      "where": "余江区",
+      "desc": "文章列为余江风景名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    },
+    {
+      "name": "邹韬奋故居",
+      "level": "",
+      "where": "余江区",
+      "desc": "文章列为余江风景名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    }
+  ],
+  "people": [
+    {
+      "name": "邹韬奋",
+      "era": "近代",
+      "note": "文章风景名胜中列有境内的邹韬奋故居。",
+      "source": "https://zh.wikipedia.org/wiki/余江区"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -37,6 +124,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "江西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-14"

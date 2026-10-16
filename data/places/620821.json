@@ -9,8 +9,15 @@
     35.335283
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "泾川县在中华人民共和国甘肃省东北部、泾河中游，是平凉市下属的一个县。地处东经 107°15′—107°45′、北纬 35°11′—35°31′。面积 1,461.28 平方公里，2020 年第七次全国人口普查常住人口 222,210 人，县人民政府驻城关镇。",
+  "stats": {
+    "面积": "1,461.28 平方千米",
+    "常住人口": "222,210 人（2020 年第七次全国人口普查）",
+    "政府驻地": "城关镇",
+    "行政区划": "11 个镇、3 个乡",
+    "邮政编码": "744300",
+    "所属": "甘肃省平凉市"
+  },
   "climate": {
     "一月均温": "-4.2℃（平凉市域值；1981年至2010年）",
     "七月均温": "21.5℃（平凉市域值；1981年至2010年）",
@@ -20,9 +27,40 @@
     "极端最低气温": "-24.3℃（平凉市域值；1981年至2010年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "汉朝置安定县，唐朝改保定县，金改泾川县，明朝入泾州，1913 年改泾州县，1914 年复改泾川县。",
+  "timeline": [
+    {
+      "period": "汉朝",
+      "event": "置安定县。",
+      "source": "https://zh.wikipedia.org/wiki/泾川县"
+    },
+    {
+      "period": "唐朝",
+      "event": "改保定县。",
+      "source": "https://zh.wikipedia.org/wiki/泾川县"
+    },
+    {
+      "period": "金",
+      "event": "改泾川县。",
+      "source": "https://zh.wikipedia.org/wiki/泾川县"
+    },
+    {
+      "period": "明朝",
+      "event": "入泾州。",
+      "source": "https://zh.wikipedia.org/wiki/泾川县"
+    },
+    {
+      "period": "1913年",
+      "event": "改泾州县。",
+      "source": "https://zh.wikipedia.org/wiki/泾川县"
+    },
+    {
+      "period": "1914年",
+      "event": "复改泾川县。",
+      "source": "https://zh.wikipedia.org/wiki/泾川县"
+    }
+  ],
+  "layout": "泾川县地处泾河中游，312 国道过境。",
   "customs": "境内列入国家级非物质文化遗产代表性项目名录的有：民间信俗（西王母信俗）（民俗，第二批，2008，新增项目）。以上项目为文化和旅游部公布的国家级名录项目（数据源 ihchina.cn）；本节只据名录写明项目名称、类别与批次，未据地方志补叙其活动方式。",
   "sights": [
     {
@@ -45,9 +83,29 @@
       "where": "泾川县",
       "desc": "旧石器时代；古遗址。",
       "source": "https://zh.wikipedia.org/wiki/甘肃省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "大云寺",
+      "level": "",
+      "where": "泾川县",
+      "desc": "泾川县著名佛寺。",
+      "source": "https://zh.wikipedia.org/wiki/泾川县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "完颜承麟",
+      "era": "金",
+      "note": "金朝末代皇帝，女真名呼敦。",
+      "source": "https://zh.wikipedia.org/wiki/泾川县"
+    },
+    {
+      "name": "朱贯三",
+      "era": "中华民国",
+      "note": "政治人物，1949 年夏赴台湾。",
+      "source": "https://zh.wikipedia.org/wiki/泾川县"
+    }
+  ],
   "heritage": [
     {
       "name": "民间信俗（西王母信俗）",

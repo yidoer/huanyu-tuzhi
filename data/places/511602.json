@@ -9,8 +9,14 @@
     30.456462
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "广安区是四川省广安市市辖区，位于广安市中北部，地处四川盆地东部、华蓥山中段西麓，与前锋区、华蓥市、岳池县、渠县、蓬安县等 5 县（区、市）相邻。区内地形地貌复杂，山地、丘陵、平坝交错，以丘陵为主；总人口 120 万人，非农业人口 17.94 万。",
+  "stats": {
+    "人口": "120 万人",
+    "非农业人口": "17.94 万人",
+    "地貌": "山地、丘陵、平坝交错，以丘陵为主",
+    "邻接": "前锋区、华蓥市、岳池县、渠县、蓬安县",
+    "乡级区划": "6 个街道、13 个镇、3 个乡"
+  },
   "climate": {
     "一月均温": "6.6℃（广安市域值；1981年至2010年）",
     "七月均温": "27.2℃（广安市域值；1981年至2010年）",
@@ -18,14 +24,129 @@
     "年降水量": "1095.1 毫米（广安市域值；1981年至2010年）（各月合计）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "南朝建县，初名始安，后改名賨城、丰乐、渠江。宋朝取「广土安辑」之意设广安军，广安由此得名。元朝升为广安府，明、清为广安州。民国初年设广安县。1998 年，改广安县为广安区。2013 年，由广安区析置前锋区。",
+  "timeline": [
+    {
+      "period": "南朝",
+      "event": "建县，初名始安，后改名賨城、丰乐、渠江。",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "period": "宋",
+      "event": "取「广土安辑」之意设广安军，广安由此得名。",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "period": "元",
+      "event": "升为广安府。",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "period": "明、清",
+      "event": "为广安州。",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "period": "民国初年",
+      "event": "设广安县。",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "period": "1998年",
+      "event": "改广安县为广安区。",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "period": "2013年",
+      "event": "由广安区析置前锋区。",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    }
+  ],
   "layout": "",
   "customs": "",
-  "sights": [],
-  "people": [],
+  "sights": [
+    {
+      "name": "佛手山",
+      "where": "广安区",
+      "desc": "位于广安区协兴镇。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "name": "万春瀑布",
+      "where": "广安区",
+      "desc": "广安区景观。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "name": "大良抗蒙古城",
+      "where": "广安区",
+      "desc": "广安区古迹。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "name": "奎阁",
+      "where": "广安区",
+      "desc": "广安区古迹。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "name": "肖溪古镇",
+      "where": "广安区",
+      "desc": "广安区古镇。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "name": "思源广场",
+      "where": "广安区",
+      "desc": "广安城区广场。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "name": "北辰人工湖",
+      "where": "广安区",
+      "desc": "广安区人工湖。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "name": "邓小平纪念馆",
+      "where": "广安区",
+      "desc": "纪念邓小平的展馆。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    }
+  ],
+  "people": [
+    {
+      "name": "邓小平",
+      "era": "近现代",
+      "note": "中国改革开放的总设计师。",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    },
+    {
+      "name": "陈启礼",
+      "era": "近现代",
+      "note": "竹联帮领袖。",
+      "source": "https://zh.wikipedia.org/wiki/广安区"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "龙安柚",
+      "note": "中国地理标志产品。"
+    },
+    {
+      "name": "广安蜜梨",
+      "note": "中国地理标志产品。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -46,6 +167,13 @@
     {
       "title": "广安市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:广安市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

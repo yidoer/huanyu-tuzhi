@@ -1,7 +1,7 @@
 {
   "adcode": "360921",
   "name": "奉新县",
-  "alias": "",
+  "alias": "新吴",
   "level": "county",
   "parent": "360900",
   "center": [
@@ -9,20 +9,74 @@
     28.700672
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "奉新县在江西省西北部，为宜春市下辖的一个县。县境东连安义县、南接高安市、西南毗宜丰县、西北邻修水县、北靠靖安县，潦河水流贯境内。全县面积 1,642 平方公里，2020 年常住人口 26.86 万人。境内以山地为主，三面环山、地势西高东低，是国家商品粮、毛竹林基地和省猕猴桃开发基地。",
+  "stats": {
+    "面积": "1,642 平方公里",
+    "常住人口": "26.86 万人（2020年）",
+    "地区生产总值": "74.6729 亿元（2011年）",
+    "旧名": "新吴",
+    "邻接": "东连安义县、南接高安市、西南毗宜丰县、西北邻修水县、北靠靖安县",
+    "最高峰": "五梅山 1,516.3 米",
+    "最低点": "宋埠中堡 27 米"
+  },
   "climate": {
+    "气候类型": "中亚热带潮湿气候（文章作“属中亚热带潮湿天气”）",
+    "年平均气温": "17.3℃",
+    "年降雨量": "1,612 毫米",
+    "年相对湿度": "79%",
+    "无霜期": "260 天左右",
+    "年日照时数": "1,803 小时",
     "一月均温": "5.4℃（宜春市域值；1971年至2000年）",
     "七月均温": "28.3℃（宜春市域值；1971年至2000年）",
-    "年平均气温": "17.2℃（宜春市域值；1971年至2000年）（各月均温算术平均）",
     "年降水量": "1629.9 毫米（宜春市域值；1971年至2000年）（各月合计）",
     "极端最高气温": "39.6℃（宜春市域值；1971年至2000年）",
     "极端最低气温": "-8.5℃（宜春市域值；1971年至2000年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "奉新县春秋时属吴国，战国时属楚国，秦属九江郡，汉初属豫章郡。汉景帝三年（前154年）置海昏县。汉和帝永元十六年（104年）分海昏置建昌县。汉灵帝中平二年（185年）分海昏、建昌两地设置新吴县，县治在今会埠故县，属豫章郡。唐中宗神龙二年（706年）县衙由故县迁至冯川。南唐保大元年杨吴把帝位让于南唐，南唐嫌“吴”字，遂改新吴为奉新。1958 年前属南昌专区管辖，1959 年 1 月始划归宜春地区管辖；2000 年 8 月宜春撤地设市，仍辖奉新县。",
+  "timeline": [
+    {
+      "period": "前154年",
+      "event": "汉景帝三年置海昏县",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "period": "104年",
+      "event": "汉和帝永元十六年分海昏置建昌县",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "period": "185年",
+      "event": "汉灵帝中平二年分海昏、建昌设新吴县，县治在今会埠故县，属豫章郡",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "period": "706年",
+      "event": "唐中宗神龙二年县衙由故县迁至冯川",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "period": "南唐保大元年",
+      "event": "杨吴让位于南唐，南唐嫌“吴”字，改新吴为奉新",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "period": "1949年7月8日",
+      "event": "奉新解放",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "period": "1959年1月",
+      "event": "由南昌专区划归宜春地区管辖",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "period": "2000年8月",
+      "event": "宜春撤地设市，仍辖奉新县",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    }
+  ],
+  "layout": "县境位于修水支流潦水上游，境内以山地为主，三面环山，地势西高东低：西部为中低山地、中部多丘陵、东部为低丘河谷平原，属典型的丘陵山区地形地貌。潦河水流贯境内，自西向东。最高峰五梅山海拔 1,516.3 米，最低点宋埠中堡海拔 27 米，全县平均海拔 300 米。",
   "customs": "",
   "sights": [
     {
@@ -31,11 +85,155 @@
       "where": "奉新县",
       "desc": "明；古建筑。",
       "source": "https://zh.wikipedia.org/wiki/江西省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "宋应星纪念馆",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "奉新森林公园",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "百丈山",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "越山",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "浮云八百洞",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "四方牌楼",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "青云塔",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "百丈寺",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "九仙汤温泉",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "萝卜潭瀑布",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "天工开物园",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "余城",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "大成殿",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "故县古县城",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "岳纳堂",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "张勋庄园",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "万年宫牌坊",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "八百洞天",
+      "level": "",
+      "where": "",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "宋应星",
+      "note": "县内设有宋应星纪念馆与天工开物园。",
+      "era": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    },
+    {
+      "name": "张勋",
+      "note": "县内有张勋庄园。",
+      "era": "",
+      "source": "https://zh.wikipedia.org/wiki/奉新县"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "猕猴桃",
+      "note": "县为省猕猴桃开发基地。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

@@ -1,7 +1,7 @@
 {
   "adcode": "431225",
   "name": "会同县",
-  "alias": "",
+  "alias": "广木之乡",
   "level": "county",
   "parent": "431200",
   "center": [
@@ -9,13 +9,46 @@
     26.870789
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "会同县位于中国湖南省西南边缘、怀化市南部，为怀化市辖县，县治林城镇。辖域总面积2,245平方公里，2020年末常住人口291,067人，是驰名全国的“广木之乡”。地处雪峰山脉和云贵高原边缘，渠水、巫水两大水系由南向北纵贯全境。",
+  "stats": {
+    "面积": "2,245 平方公里（条目 infobox）",
+    "面积（怀化市区划表）": "2,258.72 平方公里",
+    "常住人口": "291,067 人（2020年末）",
+    "城镇人口": "112,469 人（2020年末，占 38.64%）",
+    "GDP": "161,924 万元（2004年）",
+    "政府驻地": "林城镇"
+  },
   "climate": {},
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "春秋战国时属楚国地；两汉、三国为镡成县地，属武陵郡；东晋为舞阳县地，梁为龙檦县地。唐贞观八年析龙标县置朗溪县，属巫州。北宋崇宁元年置三江县，次年（1103年）改名会同县，属靖州。县名取自《周礼》：“时见曰会，殷见曰同。”",
+  "timeline": [
+    {
+      "period": "春秋战国",
+      "event": "属楚国地",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    },
+    {
+      "period": "两汉、三国",
+      "event": "为镡成县地，属武陵郡",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    },
+    {
+      "period": "唐贞观八年",
+      "event": "析龙标县置朗溪县，属巫州",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    },
+    {
+      "period": "北宋崇宁元年",
+      "event": "置三江县，属靖州",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    },
+    {
+      "period": "北宋崇宁二年（1103年）",
+      "event": "三江县改名会同县",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    }
+  ],
+  "layout": "地处雪峰山脉和云贵高原边缘。西邻贵州天柱县，南界靖州苗族侗族自治县，东与绥宁县接壤，北部和洪江市相连。渠水（位于县境西部）和巫水（位于县境东部）两大水系由南向北纵贯全境，分别在洪江市托口镇和洪江区汇入沅江。主要山峰有雪峰山（1,477.4米）、金龙山（1,075米）、八仙山（744米）、山盆坡（935米）。焦柳铁路和209国道纵贯全境。",
   "customs": "",
   "sights": [
     {
@@ -24,9 +57,58 @@
       "where": "会同县",
       "desc": "明至清；古建筑。",
       "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "炎帝故里",
+      "level": "",
+      "where": "会同县",
+      "desc": "文章称境内有“华夏同始祖，天下共连山”的炎帝故里",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    },
+    {
+      "name": "粟裕故居和纪念馆",
+      "level": "",
+      "where": "会同县",
+      "desc": "纪念近现代重要历史人物粟裕的场所",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    },
+    {
+      "name": "鹰嘴界国家级自然保护区",
+      "level": "国家级自然保护区",
+      "where": "会同县",
+      "desc": "文章称为“中国南方生物基因库”“小张家界”",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    },
+    {
+      "name": "诸葛井",
+      "level": "",
+      "where": "会同县",
+      "desc": "文章风景名胜节列出",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    },
+    {
+      "name": "九洞",
+      "level": "",
+      "where": "会同县",
+      "desc": "文章风景名胜节列出",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    },
+    {
+      "name": "金龙宝顶",
+      "level": "",
+      "where": "会同县",
+      "desc": "文章风景名胜节列出",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "粟裕",
+      "era": "近现代",
+      "note": "文章“名人”节列出的会同人，县内建有粟裕故居和纪念馆",
+      "source": "https://zh.wikipedia.org/wiki/会同县"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],

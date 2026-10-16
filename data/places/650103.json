@@ -9,8 +9,12 @@
     43.788872
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "沙依巴克区是新疆维吾尔自治区乌鲁木齐市所辖的市辖区。总面积 377.57 平方公里，常住人口约 80 万人（2020 年）。",
+  "stats": {
+    "面积": "377.57 平方千米",
+    "人口": "799,539 人（2020 年末第七次全国人口普查）",
+    "行政区划": "17 个街道办事处"
+  },
   "climate": {
     "一月均温": "-12.6℃（乌鲁木齐市域值；乌鲁木齐市气象数据）",
     "七月均温": "23.7℃（乌鲁木齐市域值；乌鲁木齐市气象数据）",
@@ -22,9 +26,38 @@
   "admin": "",
   "history": "",
   "timeline": [],
-  "layout": "",
+  "layout": "沙依巴克区是乌鲁木齐的中心城区之一，兰新铁路、兰新客运专线过境并设乌鲁木齐站，乌鲁木齐地铁 1 号线在八楼设站；G30、G3003 高速公路与 216、312 国道过境。",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "雅玛里克山",
+      "level": "山水名胜",
+      "where": "沙依巴克区",
+      "desc": "区内的著名旅游景点。",
+      "source": "https://zh.wikipedia.org/wiki/沙依巴克区"
+    },
+    {
+      "name": "西山老君庙",
+      "level": "庙宇",
+      "where": "沙依巴克区",
+      "desc": "区内的著名旅游景点。",
+      "source": "https://zh.wikipedia.org/wiki/沙依巴克区"
+    },
+    {
+      "name": "巩宁城",
+      "level": "古城遗址",
+      "where": "沙依巴克区",
+      "desc": "清代在迪化城西所筑的满城（老满城）遗址。",
+      "source": "https://zh.wikipedia.org/wiki/沙依巴克区"
+    },
+    {
+      "name": "观音山镇龙宝塔",
+      "level": "古塔",
+      "where": "沙依巴克区",
+      "desc": "观音山上的镇龙宝塔。",
+      "source": "https://zh.wikipedia.org/wiki/沙依巴克区"
+    }
+  ],
   "people": [],
   "heritage": [],
   "foods": [],
@@ -48,6 +81,13 @@
     {
       "title": "乌鲁木齐市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:乌鲁木齐市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "新疆维吾尔自治区境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新疆维吾尔自治区境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

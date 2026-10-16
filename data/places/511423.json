@@ -9,8 +9,14 @@
     29.904867
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "洪雅县是四川省眉山市下辖的县，位于四川省中部、青衣江中游、小相岭北端。全县最高海拔 3,090 米，最低海拔 417.5 米，面积 1,896.49 平方公里，2016 年总人口 35.08 万。因地处青衣江边，水利资源丰富，境内修建有很多水电站，电力资源充沛。",
+  "stats": {
+    "面积": "1,896.49 平方公里",
+    "人口": "35.08 万人（2016年）",
+    "最高海拔": "3,090 米",
+    "最低海拔": "417.5 米",
+    "乡级区划": "12 个镇"
+  },
   "climate": {
     "一月均温": "6.6℃（眉山市域值；1981年至2010年）",
     "七月均温": "26.2℃（眉山市域值；1981年至2010年）",
@@ -20,7 +26,7 @@
   "admin": "",
   "history": "",
   "timeline": [],
-  "layout": "",
+  "layout": "洪雅县位于小相岭北端青衣江畔，最高海拔 3,090 米，最低海拔 417.5 米。全县下辖 12 个镇。",
   "customs": "",
   "sights": [
     {
@@ -29,11 +35,58 @@
       "where": "洪雅县",
       "desc": "1937年；近现代重要史迹及代表性建筑。",
       "source": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "瓦屋山",
+      "where": "洪雅县",
+      "desc": "县内名山。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/洪雅县"
+    },
+    {
+      "name": "槽渔滩",
+      "where": "洪雅县",
+      "desc": "县内风景区。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/洪雅县"
+    },
+    {
+      "name": "柳江古镇",
+      "where": "洪雅县",
+      "desc": "县内古镇。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/洪雅县"
+    },
+    {
+      "name": "七里坪",
+      "where": "洪雅县",
+      "desc": "县内景区。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/洪雅县"
+    },
+    {
+      "name": "高庙古镇",
+      "where": "洪雅县",
+      "desc": "县内古镇。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/洪雅县"
+    },
+    {
+      "name": "玉屏山",
+      "where": "洪雅县",
+      "desc": "县内山体。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/洪雅县"
     }
   ],
   "people": [],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "洪雅藤椒油",
+      "note": "中国地理标志产品。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

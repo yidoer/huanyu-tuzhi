@@ -9,8 +9,14 @@
     26.412861
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "会泽县是中华人民共和国云南省曲靖市下属的一个县，国家历史文化名城，位于云南省东北部，北与昭通市相邻。全县面积 5886 平方千米，2020 年常住人口 79.43 万人，县人民政府驻古城街道。国务院于 2013 年 5 月 18 日将会泽县列为国家历史文化名城。",
+  "stats": {
+    "面积": "5886 平方千米",
+    "人口": "79.43 万人（2020 年第七次全国人口普查）",
+    "GDP": "372.89 亿元（2022 年）",
+    "政府驻地": "古城街道",
+    "称号": "国家历史文化名城（国务院 2013 年 5 月 18 日公布）"
+  },
   "climate": {
     "一月均温": "5℃（会泽县气象数据（1971－2000））",
     "七月均温": "18.9℃（会泽县气象数据（1971－2000））",
@@ -31,9 +37,58 @@
       "where": "data-sort-value=\"530326\" | 会泽县",
       "desc": "清；古建筑。",
       "source": "https://zh.wikipedia.org/wiki/云南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "会泽古城",
+      "level": "国家历史文化名城",
+      "where": "曲靖市会泽县",
+      "desc": "会泽境内的民居、会馆、名人故居群，会泽县于 2013 年被列为国家历史文化名城。",
+      "source": "https://zh.wikipedia.org/wiki/会泽县"
+    },
+    {
+      "name": "娜姑镇白雾村",
+      "level": "历史文化名村",
+      "where": "曲靖市会泽县娜姑镇",
+      "desc": "会泽县境内的古村落。",
+      "source": "https://zh.wikipedia.org/wiki/会泽县"
+    },
+    {
+      "name": "会泽大地缝",
+      "level": "地质景观",
+      "where": "曲靖市会泽县",
+      "desc": "会泽县境内的地缝峡谷景观。",
+      "source": "https://zh.wikipedia.org/wiki/会泽县"
+    },
+    {
+      "name": "大海草山",
+      "level": "高山草甸景观",
+      "where": "曲靖市会泽县",
+      "desc": "会泽县境内的草山景观。",
+      "source": "https://zh.wikipedia.org/wiki/会泽县"
+    },
+    {
+      "name": "以礼河风景区",
+      "level": "风景区",
+      "where": "曲靖市会泽县",
+      "desc": "以礼河流域的风景区。",
+      "source": "https://zh.wikipedia.org/wiki/会泽县"
+    },
+    {
+      "name": "毛家村大坝",
+      "level": "水利工程景观",
+      "where": "曲靖市会泽县",
+      "desc": "以礼河上的水坝工程景观。",
+      "source": "https://zh.wikipedia.org/wiki/会泽县"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "唐继尧",
+      "era": "清末民国",
+      "note": "1883 年—1927 年 5 月 23 日，字蓂赓，滇军创始人与领导者，云南大学的创立者，会泽人。",
+      "source": "https://zh.wikipedia.org/wiki/会泽县"
+    }
+  ],
   "heritage": [],
   "foods": [],
   "districts": [],
@@ -61,6 +116,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "会泽县条目内 {Weather box}（会泽县气象数据（1971－2000）） — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/会泽县条目内_{Weather_box}（会泽县气象数据（1971－2000））",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     },
     {
       "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",

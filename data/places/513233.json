@@ -9,8 +9,13 @@
     32.793902
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "红原县是中国四川省阿坝藏族羌族自治州所辖的一个县。总面积 8,398 平方公里，2002 年人口 4 万人。红原县地处四川省北部，传统地名麦洼，因纪念红军长征过草地而得名。",
+  "stats": {
+    "面积": "8,398 平方公里",
+    "人口": "4 万人（2002年）",
+    "乡级区划": "6 个镇、4 个乡",
+    "名称由来": "地处四川省北部，传统地名麦洼；因纪念红军长征过草地，故名红原"
+  },
   "climate": {
     "一月均温": "-9.4℃（红原 (1981−2010)）",
     "七月均温": "11.2℃（红原 (1981−2010)）",
@@ -18,14 +23,47 @@
     "年降水量": "743.1 毫米（红原 (1981−2010)）（各月合计）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "红原县原属松潘。新中国成立前，境内散居着茸塘玛、南木洛、安曲等 20 多个游牧部落。新中国成立后，南属马尔康县，北属阿坝县。1960 年 8 月，析置红原县。",
+  "timeline": [
+    {
+      "period": "新中国成立前",
+      "event": "境内散居着茸塘玛、南木洛、安曲等 20 多个游牧部落。",
+      "source": "https://zh.wikipedia.org/wiki/红原县"
+    },
+    {
+      "period": "新中国成立后",
+      "event": "南属马尔康县，北属阿坝县。",
+      "source": "https://zh.wikipedia.org/wiki/红原县"
+    },
+    {
+      "period": "1960年8月",
+      "event": "析置红原县。",
+      "source": "https://zh.wikipedia.org/wiki/红原县"
+    }
+  ],
   "layout": "",
   "customs": "",
-  "sights": [],
+  "sights": [
+    {
+      "name": "月亮湾",
+      "where": "红原县",
+      "desc": "境内草原河曲景观。",
+      "level": "",
+      "source": "https://zh.wikipedia.org/wiki/红原县"
+    }
+  ],
   "people": [],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "红原牦牛奶",
+      "note": "中国地理标志产品。"
+    },
+    {
+      "name": "红原牦牛奶粉",
+      "note": "中国地理标志产品。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -42,6 +80,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "红原县条目内 {Weather box}（红原 (1981−2010)） — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/红原县条目内_{Weather_box}（红原_(1981−2010)）",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "四川省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/四川省境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-14"

@@ -9,8 +9,13 @@
     26.406773
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "常宁市位于中国湖南省南部、湘江中游南岸，隶属于地级衡阳市，为县级市。区域总面积2,046平方公里，常住总人口约80万人。境内丘陵广布，属南岭余脉，湘江及其支流舂陵水流经东、北边境，全市约一半土地为森林覆盖。市人民政府驻宜阳街道青阳北路。",
+  "stats": {
+    "面积": "2,046平方公里（区条目信息框）；2,047.90平方公里（衡阳市区划表）",
+    "常住人口": "790,676人（2020年第七次全国人口普查）",
+    "下辖": "4个街道办事处、14个镇、3个乡、1个民族乡",
+    "矿产": "有色金属蕴藏丰富，水口山铅锌矿储量极其巨大，是世界最大的铅锌产地之一"
+  },
   "climate": {
     "一月均温": "6℃（衡阳市域值；1981年至2010年）",
     "七月均温": "29.8℃（衡阳市域值；1981年至2010年）",
@@ -18,8 +23,44 @@
     "年降水量": "1353.9 毫米（衡阳市域值；1981年至2010年）（各月合计）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "汉属耒阳县地，三国时析置新平、新宁二县。晋时新平县并入新宁县。唐天宝年间，新宁县更名为常宁县。元升为州，明复降为县。1996年撤县设市。",
+  "timeline": [
+    {
+      "period": "汉",
+      "event": "属耒阳县地",
+      "source": "https://zh.wikipedia.org/wiki/常宁市"
+    },
+    {
+      "period": "三国",
+      "event": "析置新平、新宁二县",
+      "source": "https://zh.wikipedia.org/wiki/常宁市"
+    },
+    {
+      "period": "晋",
+      "event": "新平县并入新宁县",
+      "source": "https://zh.wikipedia.org/wiki/常宁市"
+    },
+    {
+      "period": "唐天宝年间",
+      "event": "新宁县更名为常宁县",
+      "source": "https://zh.wikipedia.org/wiki/常宁市"
+    },
+    {
+      "period": "元",
+      "event": "升为州",
+      "source": "https://zh.wikipedia.org/wiki/常宁市"
+    },
+    {
+      "period": "明",
+      "event": "复降为县",
+      "source": "https://zh.wikipedia.org/wiki/常宁市"
+    },
+    {
+      "period": "1996年",
+      "event": "撤县设市",
+      "source": "https://zh.wikipedia.org/wiki/常宁市"
+    }
+  ],
   "layout": "",
   "customs": "",
   "sights": [
@@ -40,7 +81,12 @@
   ],
   "people": [],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "油茶",
+      "note": "常宁农业特产"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [

@@ -1,7 +1,7 @@
 {
   "adcode": "430381",
   "name": "湘乡市",
-  "alias": "",
+  "alias": "龙城",
   "level": "county",
   "parent": "430300",
   "center": [
@@ -9,8 +9,19 @@
     27.734918
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "湘乡市是位于中国湖南省中部偏东的一座县级市，隶属于地级湘潭市。湘江的支流涟水和沪昆铁路横贯市境，市人民政府驻东山街道人民路 1 号。区域总面积 1,967.7 平方公里（信息框作 1,966.21 平方公里），常住人口 730,103 人（2020 年）。",
+  "stats": {
+    "面积": "1,967.7 平方公里（正文）；1,966.21 平方公里（信息框）；1,966.10 平方公里（湘潭市区划表）",
+    "人口": "73.01 万人（2020 年，信息框）；常住人口 730,103 人（2020 年普查）",
+    "GDP": "619.39 亿元（2024 年）",
+    "政府驻地": "东山街道人民路 1 号（湘潭市区划表作望春门街道）",
+    "行政区划": "4 个街道、15 个镇、3 个乡",
+    "别称": "龙城",
+    "行政区划代码": "430381",
+    "邮政编码": "411400",
+    "电话区号": "0731",
+    "车牌代码": "湘C"
+  },
   "climate": {
     "一月均温": "5.1℃（湘潭市域值；1981年至2010年）",
     "七月均温": "29.1℃（湘潭市域值；1981年至2010年）",
@@ -18,8 +29,49 @@
     "年降水量": "1377 毫米（湘潭市域值；1981年至2010年）（各月合计）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
+  "history": "湘乡的名字来源于西汉时所封的湘乡侯，到东汉时便以爵名为县名，属零陵郡。三国吴改属衡阳郡。南朝宋省连道县入湘乡县，隋朝省湘乡县入衡山县，属长沙郡。唐朝武德四年（621 年）复置湘乡县，属潭州。元朝升为湘乡州，至明朝初复置县，属长沙府。1952 年析西南境置双峰县，析西境入蓝田县（因与陕西省蓝田县同名，后更名涟源县，再更名涟源市）。1983 年后属湘潭市，1986 年 9 月撤县设县级市。",
+  "timeline": [
+    {
+      "period": "西汉",
+      "event": "封湘乡侯，湘乡之名即源于此。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "period": "唐武德四年（621年）",
+      "event": "复置湘乡县，属潭州。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "period": "元朝",
+      "event": "升为湘乡州。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "period": "明朝初年",
+      "event": "复置湘乡县，属长沙府。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "period": "1952年",
+      "event": "析西南境置双峰县，析西境入蓝田县（今涟源市）。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "period": "1983年",
+      "event": "改属湘潭市。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "period": "1986年9月",
+      "event": "撤县设县级市。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "period": "2015年",
+      "event": "三眼井中发掘出记载战国晚期楚国政府档案的简牍 700 余枚。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    }
+  ],
   "layout": "",
   "customs": "",
   "sights": [
@@ -29,11 +81,61 @@
       "where": "湘乡市",
       "desc": "清至民国；近现代重要史迹及代表性建筑。",
       "source": "https://zh.wikipedia.org/wiki/湖南省境内的全国重点文物保护单位列表"
+    },
+    {
+      "name": "岱子坪遗址",
+      "level": "",
+      "where": "湘乡市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "name": "云门寺",
+      "level": "",
+      "where": "湘乡市",
+      "desc": "",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "蒋琬",
+      "era": "三国",
+      "note": "蜀汉丞相，语料列为湘乡名人。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "name": "曾国藩",
+      "era": "晚清",
+      "note": "晚清重臣，语料列为湘乡名人。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "name": "蔡和森",
+      "era": "近现代",
+      "note": "语料列为湘乡近现代名人之一。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "name": "陈赓",
+      "era": "近现代",
+      "note": "语料列为湘乡近现代名人之一。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    },
+    {
+      "name": "黄公略",
+      "era": "近现代",
+      "note": "语料列为湘乡近现代名人之一。",
+      "source": "https://zh.wikipedia.org/wiki/湘乡市"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "湘乡烘糕",
+      "note": "湘乡的特产。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
