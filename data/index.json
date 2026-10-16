@@ -47,7 +47,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "210000",
@@ -55,7 +55,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "220000",
@@ -63,7 +63,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230000",
@@ -71,7 +71,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "310000",
@@ -79,7 +79,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "320000",
@@ -119,7 +119,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "370000",
@@ -151,7 +151,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "440000",
@@ -167,7 +167,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "460000",
@@ -175,7 +175,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "500000",
@@ -183,7 +183,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "510000",
@@ -215,7 +215,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "610000",
@@ -223,7 +223,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "620000",
@@ -231,7 +231,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "630000",
@@ -239,7 +239,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640000",
@@ -247,7 +247,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "650000",
@@ -255,7 +255,7 @@
       "level": "province",
       "parent": "100000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "710000",
@@ -375,7 +375,7 @@
       "level": "city",
       "parent": "110000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "110116",
@@ -383,7 +383,7 @@
       "level": "city",
       "parent": "110000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "110117",
@@ -463,7 +463,7 @@
       "level": "city",
       "parent": "120000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "120111",
@@ -479,7 +479,7 @@
       "level": "city",
       "parent": "120000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "120113",
@@ -487,7 +487,7 @@
       "level": "city",
       "parent": "120000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "120114",
@@ -495,7 +495,7 @@
       "level": "city",
       "parent": "120000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "120115",
@@ -503,7 +503,7 @@
       "level": "city",
       "parent": "120000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "120116",
@@ -527,7 +527,7 @@
       "level": "city",
       "parent": "120000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "120119",
@@ -543,7 +543,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130200",
@@ -551,7 +551,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130300",
@@ -567,7 +567,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130500",
@@ -575,7 +575,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130600",
@@ -583,7 +583,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130700",
@@ -591,7 +591,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130800",
@@ -599,7 +599,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130900",
@@ -607,7 +607,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "131000",
@@ -615,7 +615,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "131100",
@@ -623,7 +623,7 @@
       "level": "city",
       "parent": "130000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "140100",
@@ -735,7 +735,7 @@
       "level": "city",
       "parent": "150000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150400",
@@ -751,7 +751,7 @@
       "level": "city",
       "parent": "150000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150600",
@@ -775,7 +775,7 @@
       "level": "city",
       "parent": "150000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150900",
@@ -783,7 +783,7 @@
       "level": "city",
       "parent": "150000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152200",
@@ -791,7 +791,7 @@
       "level": "city",
       "parent": "150000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152500",
@@ -799,7 +799,7 @@
       "level": "city",
       "parent": "150000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152900",
@@ -807,7 +807,7 @@
       "level": "city",
       "parent": "150000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "210100",
@@ -895,7 +895,7 @@
       "level": "city",
       "parent": "210000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "211200",
@@ -975,7 +975,7 @@
       "level": "city",
       "parent": "220000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "220800",
@@ -1023,7 +1023,7 @@
       "level": "city",
       "parent": "230000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230500",
@@ -1047,7 +1047,7 @@
       "level": "city",
       "parent": "230000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230800",
@@ -1055,7 +1055,7 @@
       "level": "city",
       "parent": "230000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230900",
@@ -1063,7 +1063,7 @@
       "level": "city",
       "parent": "230000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "231000",
@@ -1079,7 +1079,7 @@
       "level": "city",
       "parent": "230000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "231200",
@@ -1087,7 +1087,7 @@
       "level": "city",
       "parent": "230000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "232700",
@@ -1095,7 +1095,7 @@
       "level": "city",
       "parent": "230000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "310101",
@@ -1223,7 +1223,7 @@
       "level": "city",
       "parent": "310000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "320100",
@@ -2127,7 +2127,7 @@
       "level": "city",
       "parent": "430000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "430300",
@@ -2215,7 +2215,7 @@
       "level": "city",
       "parent": "430000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "433100",
@@ -2223,7 +2223,7 @@
       "level": "city",
       "parent": "430000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "440100",
@@ -2455,7 +2455,7 @@
       "level": "city",
       "parent": "450000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "450900",
@@ -2463,7 +2463,7 @@
       "level": "city",
       "parent": "450000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "451000",
@@ -2495,7 +2495,7 @@
       "level": "city",
       "parent": "450000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "451400",
@@ -2503,7 +2503,7 @@
       "level": "city",
       "parent": "450000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "460100",
@@ -2511,7 +2511,7 @@
       "level": "city",
       "parent": "460000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "460200",
@@ -2519,7 +2519,7 @@
       "level": "city",
       "parent": "460000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "460300",
@@ -2527,7 +2527,7 @@
       "level": "city",
       "parent": "460000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "460400",
@@ -2655,7 +2655,7 @@
       "level": "city",
       "parent": "460000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "500101",
@@ -2959,7 +2959,7 @@
       "level": "city",
       "parent": "500000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "510100",
@@ -3111,7 +3111,7 @@
       "level": "city",
       "parent": "510000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513300",
@@ -3119,7 +3119,7 @@
       "level": "city",
       "parent": "510000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513400",
@@ -3127,7 +3127,7 @@
       "level": "city",
       "parent": "510000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520100",
@@ -3143,7 +3143,7 @@
       "level": "city",
       "parent": "520000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520300",
@@ -3159,7 +3159,7 @@
       "level": "city",
       "parent": "520000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520500",
@@ -3183,7 +3183,7 @@
       "level": "city",
       "parent": "520000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522600",
@@ -3191,7 +3191,7 @@
       "level": "city",
       "parent": "520000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522700",
@@ -3199,7 +3199,7 @@
       "level": "city",
       "parent": "520000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530100",
@@ -3207,7 +3207,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530300",
@@ -3215,7 +3215,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530400",
@@ -3223,7 +3223,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530500",
@@ -3231,7 +3231,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530600",
@@ -3239,7 +3239,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530700",
@@ -3247,7 +3247,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530800",
@@ -3255,7 +3255,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530900",
@@ -3263,7 +3263,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532300",
@@ -3271,7 +3271,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532500",
@@ -3279,7 +3279,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532600",
@@ -3287,7 +3287,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532800",
@@ -3295,7 +3295,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532900",
@@ -3303,7 +3303,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "533100",
@@ -3311,7 +3311,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "533300",
@@ -3319,7 +3319,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "533400",
@@ -3327,7 +3327,7 @@
       "level": "city",
       "parent": "530000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "540100",
@@ -3335,7 +3335,7 @@
       "level": "city",
       "parent": "540000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "540200",
@@ -3343,7 +3343,7 @@
       "level": "city",
       "parent": "540000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "540300",
@@ -3351,7 +3351,7 @@
       "level": "city",
       "parent": "540000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "540400",
@@ -3359,7 +3359,7 @@
       "level": "city",
       "parent": "540000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "540500",
@@ -3367,7 +3367,7 @@
       "level": "city",
       "parent": "540000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "540600",
@@ -3375,7 +3375,7 @@
       "level": "city",
       "parent": "540000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "542500",
@@ -3383,7 +3383,7 @@
       "level": "city",
       "parent": "540000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "610100",
@@ -3495,7 +3495,7 @@
       "level": "city",
       "parent": "620000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "620500",
@@ -3551,7 +3551,7 @@
       "level": "city",
       "parent": "620000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "621200",
@@ -3559,7 +3559,7 @@
       "level": "city",
       "parent": "620000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "622900",
@@ -3567,7 +3567,7 @@
       "level": "city",
       "parent": "620000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "623000",
@@ -3575,7 +3575,7 @@
       "level": "city",
       "parent": "620000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "630100",
@@ -3591,7 +3591,7 @@
       "level": "city",
       "parent": "630000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632200",
@@ -3599,7 +3599,7 @@
       "level": "city",
       "parent": "630000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632300",
@@ -3607,7 +3607,7 @@
       "level": "city",
       "parent": "630000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632500",
@@ -3615,7 +3615,7 @@
       "level": "city",
       "parent": "630000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632600",
@@ -3623,7 +3623,7 @@
       "level": "city",
       "parent": "630000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632700",
@@ -3631,7 +3631,7 @@
       "level": "city",
       "parent": "630000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632800",
@@ -3639,7 +3639,7 @@
       "level": "city",
       "parent": "630000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640100",
@@ -3719,7 +3719,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "652700",
@@ -3727,7 +3727,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "652800",
@@ -3735,7 +3735,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "652900",
@@ -3743,7 +3743,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653000",
@@ -3751,7 +3751,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653100",
@@ -3759,7 +3759,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653200",
@@ -3767,7 +3767,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "654000",
@@ -3775,7 +3775,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "654200",
@@ -3783,7 +3783,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "654300",
@@ -3791,7 +3791,7 @@
       "level": "city",
       "parent": "650000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "659001",
@@ -4103,7 +4103,7 @@
       "level": "county",
       "parent": "130100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130107",
@@ -4183,7 +4183,7 @@
       "level": "county",
       "parent": "130100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130128",
@@ -4191,7 +4191,7 @@
       "level": "county",
       "parent": "130100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130129",
@@ -4311,7 +4311,7 @@
       "level": "county",
       "parent": "130200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130224",
@@ -4319,7 +4319,7 @@
       "level": "county",
       "parent": "130200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130225",
@@ -4527,7 +4527,7 @@
       "level": "county",
       "parent": "130400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130432",
@@ -4535,7 +4535,7 @@
       "level": "county",
       "parent": "130400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130433",
@@ -4543,7 +4543,7 @@
       "level": "county",
       "parent": "130400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130434",
@@ -4551,7 +4551,7 @@
       "level": "county",
       "parent": "130400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130435",
@@ -4559,7 +4559,7 @@
       "level": "county",
       "parent": "130400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130481",
@@ -4647,7 +4647,7 @@
       "level": "county",
       "parent": "130500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130530",
@@ -4663,7 +4663,7 @@
       "level": "county",
       "parent": "130500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130532",
@@ -4823,7 +4823,7 @@
       "level": "county",
       "parent": "130600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130633",
@@ -4871,7 +4871,7 @@
       "level": "county",
       "parent": "130600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130681",
@@ -5063,7 +5063,7 @@
       "level": "county",
       "parent": "130800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130822",
@@ -5103,7 +5103,7 @@
       "level": "county",
       "parent": "130800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130828",
@@ -5127,7 +5127,7 @@
       "level": "county",
       "parent": "130900",
       "status": "草稿",
-      "has_content": true
+      "has_content": false
     },
     {
       "adcode": "130903",
@@ -5167,7 +5167,7 @@
       "level": "county",
       "parent": "130900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130925",
@@ -5175,7 +5175,7 @@
       "level": "county",
       "parent": "130900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130926",
@@ -5191,7 +5191,7 @@
       "level": "county",
       "parent": "130900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130928",
@@ -5199,7 +5199,7 @@
       "level": "county",
       "parent": "130900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "130929",
@@ -5271,7 +5271,7 @@
       "level": "county",
       "parent": "131000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "131023",
@@ -5287,7 +5287,7 @@
       "level": "county",
       "parent": "131000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "131025",
@@ -5303,7 +5303,7 @@
       "level": "county",
       "parent": "131000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "131028",
@@ -5311,7 +5311,7 @@
       "level": "county",
       "parent": "131000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "131081",
@@ -5319,7 +5319,7 @@
       "level": "county",
       "parent": "131000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "131082",
@@ -5367,7 +5367,7 @@
       "level": "county",
       "parent": "131100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "131124",
@@ -5375,7 +5375,7 @@
       "level": "county",
       "parent": "131100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "131125",
@@ -6359,7 +6359,7 @@
       "level": "county",
       "parent": "150100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150103",
@@ -6367,7 +6367,7 @@
       "level": "county",
       "parent": "150100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150104",
@@ -6375,7 +6375,7 @@
       "level": "county",
       "parent": "150100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150105",
@@ -6423,7 +6423,7 @@
       "level": "county",
       "parent": "150100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150202",
@@ -6431,7 +6431,7 @@
       "level": "county",
       "parent": "150200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150203",
@@ -6447,7 +6447,7 @@
       "level": "county",
       "parent": "150200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150205",
@@ -6455,7 +6455,7 @@
       "level": "county",
       "parent": "150200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150206",
@@ -6463,7 +6463,7 @@
       "level": "county",
       "parent": "150200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150207",
@@ -6471,7 +6471,7 @@
       "level": "county",
       "parent": "150200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150221",
@@ -6503,7 +6503,7 @@
       "level": "county",
       "parent": "150300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150303",
@@ -6511,7 +6511,7 @@
       "level": "county",
       "parent": "150300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150304",
@@ -6519,7 +6519,7 @@
       "level": "county",
       "parent": "150300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150402",
@@ -6527,7 +6527,7 @@
       "level": "county",
       "parent": "150400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150403",
@@ -6535,7 +6535,7 @@
       "level": "county",
       "parent": "150400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150404",
@@ -6543,7 +6543,7 @@
       "level": "county",
       "parent": "150400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150421",
@@ -6623,7 +6623,7 @@
       "level": "county",
       "parent": "150500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150521",
@@ -6679,7 +6679,7 @@
       "level": "county",
       "parent": "150500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150602",
@@ -6687,7 +6687,7 @@
       "level": "county",
       "parent": "150600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150603",
@@ -6695,7 +6695,7 @@
       "level": "county",
       "parent": "150600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150621",
@@ -6703,7 +6703,7 @@
       "level": "county",
       "parent": "150600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150622",
@@ -6759,7 +6759,7 @@
       "level": "county",
       "parent": "150700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150703",
@@ -6767,7 +6767,7 @@
       "level": "county",
       "parent": "150700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150721",
@@ -6775,7 +6775,7 @@
       "level": "county",
       "parent": "150700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150722",
@@ -6783,7 +6783,7 @@
       "level": "county",
       "parent": "150700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150723",
@@ -6815,7 +6815,7 @@
       "level": "county",
       "parent": "150700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150727",
@@ -6823,7 +6823,7 @@
       "level": "county",
       "parent": "150700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150781",
@@ -6839,7 +6839,7 @@
       "level": "county",
       "parent": "150700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150783",
@@ -6847,7 +6847,7 @@
       "level": "county",
       "parent": "150700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150784",
@@ -6863,7 +6863,7 @@
       "level": "county",
       "parent": "150700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150802",
@@ -6871,7 +6871,7 @@
       "level": "county",
       "parent": "150800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150821",
@@ -6879,7 +6879,7 @@
       "level": "county",
       "parent": "150800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150822",
@@ -6911,7 +6911,7 @@
       "level": "county",
       "parent": "150800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150826",
@@ -6919,7 +6919,7 @@
       "level": "county",
       "parent": "150800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150902",
@@ -6935,7 +6935,7 @@
       "level": "county",
       "parent": "150900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150922",
@@ -6943,7 +6943,7 @@
       "level": "county",
       "parent": "150900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150923",
@@ -6951,7 +6951,7 @@
       "level": "county",
       "parent": "150900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150924",
@@ -6959,7 +6959,7 @@
       "level": "county",
       "parent": "150900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150925",
@@ -6983,7 +6983,7 @@
       "level": "county",
       "parent": "150900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "150928",
@@ -7007,7 +7007,7 @@
       "level": "county",
       "parent": "150900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152201",
@@ -7031,7 +7031,7 @@
       "level": "county",
       "parent": "152200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152222",
@@ -7047,7 +7047,7 @@
       "level": "county",
       "parent": "152200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152224",
@@ -7055,7 +7055,7 @@
       "level": "county",
       "parent": "152200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152501",
@@ -7063,7 +7063,7 @@
       "level": "county",
       "parent": "152500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152502",
@@ -7079,7 +7079,7 @@
       "level": "county",
       "parent": "152500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152523",
@@ -7095,7 +7095,7 @@
       "level": "county",
       "parent": "152500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152525",
@@ -7111,7 +7111,7 @@
       "level": "county",
       "parent": "152500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152527",
@@ -7119,7 +7119,7 @@
       "level": "county",
       "parent": "152500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152528",
@@ -7127,7 +7127,7 @@
       "level": "county",
       "parent": "152500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152529",
@@ -7135,7 +7135,7 @@
       "level": "county",
       "parent": "152500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "152530",
@@ -7295,7 +7295,7 @@
       "level": "county",
       "parent": "210200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "210204",
@@ -7359,7 +7359,7 @@
       "level": "county",
       "parent": "210200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "210302",
@@ -7575,7 +7575,7 @@
       "level": "county",
       "parent": "210700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "210703",
@@ -7599,7 +7599,7 @@
       "level": "county",
       "parent": "210700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "210727",
@@ -8047,7 +8047,7 @@
       "level": "county",
       "parent": "220100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "220183",
@@ -8167,7 +8167,7 @@
       "level": "county",
       "parent": "220300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "220382",
@@ -8399,7 +8399,7 @@
       "level": "county",
       "parent": "222400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "222402",
@@ -8431,7 +8431,7 @@
       "level": "county",
       "parent": "222400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "222406",
@@ -8471,7 +8471,7 @@
       "level": "county",
       "parent": "230100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230104",
@@ -8479,7 +8479,7 @@
       "level": "county",
       "parent": "230100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230108",
@@ -8543,7 +8543,7 @@
       "level": "county",
       "parent": "230100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230125",
@@ -8599,7 +8599,7 @@
       "level": "county",
       "parent": "230100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230202",
@@ -8727,7 +8727,7 @@
       "level": "county",
       "parent": "230200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230302",
@@ -8975,7 +8975,7 @@
       "level": "county",
       "parent": "230600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230622",
@@ -8991,7 +8991,7 @@
       "level": "county",
       "parent": "230600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230624",
@@ -8999,7 +8999,7 @@
       "level": "county",
       "parent": "230600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230717",
@@ -9143,7 +9143,7 @@
       "level": "county",
       "parent": "230800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "230882",
@@ -9295,7 +9295,7 @@
       "level": "county",
       "parent": "231100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "231181",
@@ -9335,7 +9335,7 @@
       "level": "county",
       "parent": "231200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "231222",
@@ -9375,7 +9375,7 @@
       "level": "county",
       "parent": "231200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "231281",
@@ -9399,7 +9399,7 @@
       "level": "county",
       "parent": "231200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "232701",
@@ -12423,7 +12423,7 @@
       "level": "county",
       "parent": "360100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "360103",
@@ -12447,7 +12447,7 @@
       "level": "county",
       "parent": "360100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "360112",
@@ -12543,7 +12543,7 @@
       "level": "county",
       "parent": "360300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "360322",
@@ -12591,7 +12591,7 @@
       "level": "county",
       "parent": "360400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "360424",
@@ -12615,7 +12615,7 @@
       "level": "county",
       "parent": "360400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "360428",
@@ -12775,7 +12775,7 @@
       "level": "county",
       "parent": "360700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "360729",
@@ -12783,7 +12783,7 @@
       "level": "county",
       "parent": "360700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "360730",
@@ -12831,7 +12831,7 @@
       "level": "county",
       "parent": "360700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "360781",
@@ -13039,7 +13039,7 @@
       "level": "county",
       "parent": "361000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "361003",
@@ -16383,7 +16383,7 @@
       "level": "county",
       "parent": "430100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "430112",
@@ -16567,7 +16567,7 @@
       "level": "county",
       "parent": "430400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "430421",
@@ -16631,7 +16631,7 @@
       "level": "county",
       "parent": "430500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "430503",
@@ -16655,7 +16655,7 @@
       "level": "county",
       "parent": "430500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "430523",
@@ -16695,7 +16695,7 @@
       "level": "county",
       "parent": "430500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "430529",
@@ -16743,7 +16743,7 @@
       "level": "county",
       "parent": "430600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "430621",
@@ -16871,7 +16871,7 @@
       "level": "county",
       "parent": "430800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "430811",
@@ -16991,7 +16991,7 @@
       "level": "county",
       "parent": "431000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "431025",
@@ -17023,7 +17023,7 @@
       "level": "county",
       "parent": "431000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "431081",
@@ -17031,7 +17031,7 @@
       "level": "county",
       "parent": "431000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "431102",
@@ -17127,7 +17127,7 @@
       "level": "county",
       "parent": "431200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "431221",
@@ -17151,7 +17151,7 @@
       "level": "county",
       "parent": "431200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "431224",
@@ -17183,7 +17183,7 @@
       "level": "county",
       "parent": "431200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "431228",
@@ -17199,7 +17199,7 @@
       "level": "county",
       "parent": "431200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "431230",
@@ -17247,7 +17247,7 @@
       "level": "county",
       "parent": "431300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "431382",
@@ -17255,7 +17255,7 @@
       "level": "county",
       "parent": "431300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "433101",
@@ -17287,7 +17287,7 @@
       "level": "county",
       "parent": "433100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "433125",
@@ -17303,7 +17303,7 @@
       "level": "county",
       "parent": "433100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "433127",
@@ -18343,7 +18343,7 @@
       "level": "county",
       "parent": "450100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "450110",
@@ -18367,7 +18367,7 @@
       "level": "county",
       "parent": "450100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "450125",
@@ -18383,7 +18383,7 @@
       "level": "county",
       "parent": "450100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "450127",
@@ -18463,7 +18463,7 @@
       "level": "county",
       "parent": "450200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "450226",
@@ -18575,7 +18575,7 @@
       "level": "county",
       "parent": "450300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "450329",
@@ -18727,7 +18727,7 @@
       "level": "county",
       "parent": "450600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "450702",
@@ -18791,7 +18791,7 @@
       "level": "county",
       "parent": "450800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "450881",
@@ -18839,7 +18839,7 @@
       "level": "county",
       "parent": "450900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "450924",
@@ -18903,7 +18903,7 @@
       "level": "county",
       "parent": "451000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "451028",
@@ -19015,7 +19015,7 @@
       "level": "county",
       "parent": "451200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "451222",
@@ -19047,7 +19047,7 @@
       "level": "county",
       "parent": "451200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "451226",
@@ -19063,7 +19063,7 @@
       "level": "county",
       "parent": "451200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "451228",
@@ -19071,7 +19071,7 @@
       "level": "county",
       "parent": "451200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "451229",
@@ -19119,7 +19119,7 @@
       "level": "county",
       "parent": "451300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "451381",
@@ -19175,7 +19175,7 @@
       "level": "county",
       "parent": "451400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "451481",
@@ -19215,7 +19215,7 @@
       "level": "county",
       "parent": "460100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "460202",
@@ -19287,7 +19287,7 @@
       "level": "county",
       "parent": "510100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "510107",
@@ -19519,7 +19519,7 @@
       "level": "county",
       "parent": "510500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "510503",
@@ -19887,7 +19887,7 @@
       "level": "county",
       "parent": "511100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "511132",
@@ -20103,7 +20103,7 @@
       "level": "county",
       "parent": "511500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "511529",
@@ -20319,7 +20319,7 @@
       "level": "county",
       "parent": "511900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "512002",
@@ -20359,7 +20359,7 @@
       "level": "county",
       "parent": "513200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513222",
@@ -20391,7 +20391,7 @@
       "level": "county",
       "parent": "513200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513226",
@@ -20415,7 +20415,7 @@
       "level": "county",
       "parent": "513200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513230",
@@ -20479,7 +20479,7 @@
       "level": "county",
       "parent": "513300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513325",
@@ -20487,7 +20487,7 @@
       "level": "county",
       "parent": "513300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513326",
@@ -20503,7 +20503,7 @@
       "level": "county",
       "parent": "513300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513328",
@@ -20551,7 +20551,7 @@
       "level": "county",
       "parent": "513300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513334",
@@ -20567,7 +20567,7 @@
       "level": "county",
       "parent": "513300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513336",
@@ -20583,7 +20583,7 @@
       "level": "county",
       "parent": "513300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513338",
@@ -20591,7 +20591,7 @@
       "level": "county",
       "parent": "513300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513401",
@@ -20615,7 +20615,7 @@
       "level": "county",
       "parent": "513400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513424",
@@ -20663,7 +20663,7 @@
       "level": "county",
       "parent": "513400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513430",
@@ -20671,7 +20671,7 @@
       "level": "county",
       "parent": "513400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513431",
@@ -20687,7 +20687,7 @@
       "level": "county",
       "parent": "513400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513433",
@@ -20695,7 +20695,7 @@
       "level": "county",
       "parent": "513400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513434",
@@ -20719,7 +20719,7 @@
       "level": "county",
       "parent": "513400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "513437",
@@ -20775,7 +20775,7 @@
       "level": "county",
       "parent": "520100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520121",
@@ -20807,7 +20807,7 @@
       "level": "county",
       "parent": "520100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520201",
@@ -20823,7 +20823,7 @@
       "level": "county",
       "parent": "520200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520221",
@@ -20831,7 +20831,7 @@
       "level": "county",
       "parent": "520200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520281",
@@ -20895,7 +20895,7 @@
       "level": "county",
       "parent": "520300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520326",
@@ -20983,7 +20983,7 @@
       "level": "county",
       "parent": "520400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520424",
@@ -20991,7 +20991,7 @@
       "level": "county",
       "parent": "520400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520425",
@@ -20999,7 +20999,7 @@
       "level": "county",
       "parent": "520400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520502",
@@ -21047,7 +21047,7 @@
       "level": "county",
       "parent": "520500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520526",
@@ -21055,7 +21055,7 @@
       "level": "county",
       "parent": "520500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520527",
@@ -21095,7 +21095,7 @@
       "level": "county",
       "parent": "520600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520623",
@@ -21127,7 +21127,7 @@
       "level": "county",
       "parent": "520600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "520627",
@@ -21183,7 +21183,7 @@
       "level": "county",
       "parent": "522300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522326",
@@ -21191,7 +21191,7 @@
       "level": "county",
       "parent": "522300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522327",
@@ -21199,7 +21199,7 @@
       "level": "county",
       "parent": "522300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522328",
@@ -21215,7 +21215,7 @@
       "level": "county",
       "parent": "522600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522622",
@@ -21231,7 +21231,7 @@
       "level": "county",
       "parent": "522600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522624",
@@ -21255,7 +21255,7 @@
       "level": "county",
       "parent": "522600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522627",
@@ -21279,7 +21279,7 @@
       "level": "county",
       "parent": "522600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522630",
@@ -21287,7 +21287,7 @@
       "level": "county",
       "parent": "522600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522631",
@@ -21327,7 +21327,7 @@
       "level": "county",
       "parent": "522600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522636",
@@ -21335,7 +21335,7 @@
       "level": "county",
       "parent": "522600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522701",
@@ -21343,7 +21343,7 @@
       "level": "county",
       "parent": "522700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522702",
@@ -21359,7 +21359,7 @@
       "level": "county",
       "parent": "522700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522723",
@@ -21367,7 +21367,7 @@
       "level": "county",
       "parent": "522700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522725",
@@ -21383,7 +21383,7 @@
       "level": "county",
       "parent": "522700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522727",
@@ -21391,7 +21391,7 @@
       "level": "county",
       "parent": "522700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "522728",
@@ -21511,7 +21511,7 @@
       "level": "county",
       "parent": "530100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530127",
@@ -21663,7 +21663,7 @@
       "level": "county",
       "parent": "530400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530427",
@@ -21679,7 +21679,7 @@
       "level": "county",
       "parent": "530400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530481",
@@ -21767,7 +21767,7 @@
       "level": "county",
       "parent": "530600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530625",
@@ -21855,7 +21855,7 @@
       "level": "county",
       "parent": "530700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530802",
@@ -21863,7 +21863,7 @@
       "level": "county",
       "parent": "530800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530821",
@@ -21935,7 +21935,7 @@
       "level": "county",
       "parent": "530800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530902",
@@ -21975,7 +21975,7 @@
       "level": "county",
       "parent": "530900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530925",
@@ -21983,7 +21983,7 @@
       "level": "county",
       "parent": "530900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "530926",
@@ -22015,7 +22015,7 @@
       "level": "county",
       "parent": "532300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532323",
@@ -22023,7 +22023,7 @@
       "level": "county",
       "parent": "532300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532324",
@@ -22071,7 +22071,7 @@
       "level": "county",
       "parent": "532300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532331",
@@ -22175,7 +22175,7 @@
       "level": "county",
       "parent": "532500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532532",
@@ -22207,7 +22207,7 @@
       "level": "county",
       "parent": "532600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532624",
@@ -22247,7 +22247,7 @@
       "level": "county",
       "parent": "532600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532801",
@@ -22319,7 +22319,7 @@
       "level": "county",
       "parent": "532900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "532927",
@@ -22367,7 +22367,7 @@
       "level": "county",
       "parent": "532900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "533102",
@@ -22383,7 +22383,7 @@
       "level": "county",
       "parent": "533100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "533122",
@@ -22407,7 +22407,7 @@
       "level": "county",
       "parent": "533100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "533301",
@@ -22423,7 +22423,7 @@
       "level": "county",
       "parent": "533300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "533324",
@@ -22431,7 +22431,7 @@
       "level": "county",
       "parent": "533300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "533325",
@@ -22511,7 +22511,7 @@
       "level": "county",
       "parent": "540100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "540124",
@@ -22527,7 +22527,7 @@
       "level": "county",
       "parent": "540100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "540202",
@@ -23071,7 +23071,7 @@
       "level": "county",
       "parent": "610100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "610104",
@@ -23407,7 +23407,7 @@
       "level": "county",
       "parent": "610500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "610503",
@@ -23519,7 +23519,7 @@
       "level": "county",
       "parent": "610600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "610625",
@@ -23663,7 +23663,7 @@
       "level": "county",
       "parent": "610700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "610729",
@@ -23831,7 +23831,7 @@
       "level": "county",
       "parent": "610900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "610927",
@@ -23847,7 +23847,7 @@
       "level": "county",
       "parent": "610900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "610929",
@@ -24095,7 +24095,7 @@
       "level": "county",
       "parent": "620600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "620621",
@@ -24231,7 +24231,7 @@
       "level": "county",
       "parent": "620900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "620921",
@@ -24263,7 +24263,7 @@
       "level": "county",
       "parent": "620900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "620981",
@@ -24399,7 +24399,7 @@
       "level": "county",
       "parent": "621100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "621202",
@@ -24423,7 +24423,7 @@
       "level": "county",
       "parent": "621200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "621223",
@@ -24447,7 +24447,7 @@
       "level": "county",
       "parent": "621200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "621226",
@@ -24471,7 +24471,7 @@
       "level": "county",
       "parent": "621200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "622901",
@@ -24487,7 +24487,7 @@
       "level": "county",
       "parent": "622900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "622922",
@@ -24519,7 +24519,7 @@
       "level": "county",
       "parent": "622900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "622926",
@@ -24559,7 +24559,7 @@
       "level": "county",
       "parent": "623000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "623023",
@@ -24567,7 +24567,7 @@
       "level": "county",
       "parent": "623000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "623024",
@@ -24583,7 +24583,7 @@
       "level": "county",
       "parent": "623000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "623026",
@@ -24591,7 +24591,7 @@
       "level": "county",
       "parent": "623000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "623027",
@@ -24647,7 +24647,7 @@
       "level": "county",
       "parent": "630100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "630123",
@@ -24719,7 +24719,7 @@
       "level": "county",
       "parent": "632200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632223",
@@ -24767,7 +24767,7 @@
       "level": "county",
       "parent": "632300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632521",
@@ -24807,7 +24807,7 @@
       "level": "county",
       "parent": "632500",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632621",
@@ -24847,7 +24847,7 @@
       "level": "county",
       "parent": "632600",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632626",
@@ -24879,7 +24879,7 @@
       "level": "county",
       "parent": "632700",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632724",
@@ -24919,7 +24919,7 @@
       "level": "county",
       "parent": "632800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632803",
@@ -24951,7 +24951,7 @@
       "level": "county",
       "parent": "632800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "632825",
@@ -24967,7 +24967,7 @@
       "level": "county",
       "parent": "640100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640105",
@@ -24975,7 +24975,7 @@
       "level": "county",
       "parent": "640100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640106",
@@ -24983,7 +24983,7 @@
       "level": "county",
       "parent": "640100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640121",
@@ -25015,7 +25015,7 @@
       "level": "county",
       "parent": "640200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640205",
@@ -25023,7 +25023,7 @@
       "level": "county",
       "parent": "640200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640221",
@@ -25039,7 +25039,7 @@
       "level": "county",
       "parent": "640300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640303",
@@ -25047,7 +25047,7 @@
       "level": "county",
       "parent": "640300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640323",
@@ -25079,7 +25079,7 @@
       "level": "county",
       "parent": "640400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640422",
@@ -25103,7 +25103,7 @@
       "level": "county",
       "parent": "640400",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "640425",
@@ -25167,7 +25167,7 @@
       "level": "county",
       "parent": "650100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "650106",
@@ -25295,7 +25295,7 @@
       "level": "county",
       "parent": "652300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "652323",
@@ -25375,7 +25375,7 @@
       "level": "county",
       "parent": "652800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "652822",
@@ -25439,7 +25439,7 @@
       "level": "county",
       "parent": "652800",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "652901",
@@ -25447,7 +25447,7 @@
       "level": "county",
       "parent": "652900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "652902",
@@ -25463,7 +25463,7 @@
       "level": "county",
       "parent": "652900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "652924",
@@ -25503,7 +25503,7 @@
       "level": "county",
       "parent": "652900",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "652929",
@@ -25527,7 +25527,7 @@
       "level": "county",
       "parent": "653000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653023",
@@ -25535,7 +25535,7 @@
       "level": "county",
       "parent": "653000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653024",
@@ -25543,7 +25543,7 @@
       "level": "county",
       "parent": "653000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653101",
@@ -25575,7 +25575,7 @@
       "level": "county",
       "parent": "653100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653124",
@@ -25607,7 +25607,7 @@
       "level": "county",
       "parent": "653100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653128",
@@ -25615,7 +25615,7 @@
       "level": "county",
       "parent": "653100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653129",
@@ -25623,7 +25623,7 @@
       "level": "county",
       "parent": "653100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653130",
@@ -25631,7 +25631,7 @@
       "level": "county",
       "parent": "653100",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653131",
@@ -25647,7 +25647,7 @@
       "level": "county",
       "parent": "653200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "653221",
@@ -25783,7 +25783,7 @@
       "level": "county",
       "parent": "654000",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "654028",
@@ -25807,7 +25807,7 @@
       "level": "county",
       "parent": "654200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "654221",
@@ -25823,7 +25823,7 @@
       "level": "county",
       "parent": "654200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "654224",
@@ -25831,7 +25831,7 @@
       "level": "county",
       "parent": "654200",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "654225",
@@ -25871,7 +25871,7 @@
       "level": "county",
       "parent": "654300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "654323",
@@ -25879,7 +25879,7 @@
       "level": "county",
       "parent": "654300",
       "status": "草稿",
-      "has_content": false
+      "has_content": true
     },
     {
       "adcode": "654324",
