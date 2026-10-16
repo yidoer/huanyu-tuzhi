@@ -9,8 +9,15 @@
     31.946293
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "城口县位于重庆市最北端，地处大巴山南麓，因居三省之门户名「城」、扼四方咽喉称「口」而得名。东邻陕西省镇坪、平利，西与四川省宣汉、万源相交，南连重庆市开州区、巫溪，北接陕西省岚皋、紫阳。幅员面积 3292.4 平方千米，全县辖 2 个街道、10 个镇、13 个乡，县政府驻葛城街道。",
+  "stats": {
+    "面积": "3292.4 平方千米",
+    "人口": "户籍 22.26 万人，实际居住人口 19.3 万人；2010 年常住人口 19.30 万人",
+    "行政区划": "2 个街道、10 个镇、13 个乡",
+    "邻接": "陕西省镇坪、平利、岚皋、紫阳，四川省宣汉、万源，重庆市开州区、巫溪",
+    "政府驻地": "葛城街道",
+    "区位": "距重庆主城区 334 公里，公路距离 404 公里"
+  },
   "climate": {
     "一月均温": "2.8℃（城口 (1981−2010)）",
     "七月均温": "24.2℃（城口 (1981−2010)）",
@@ -18,14 +25,126 @@
     "年降水量": "1221.8 毫米（城口 (1981−2010)）（各月合计）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "城口在明、清时期曾先后划归陕西行省和四川行省。清道光年间置城口厅，民国二年（1913 年）改为城口县。1950 年起历属万县专区、万县地区、万县市；1997 年撤销万县市，随之划入重庆市。城口是川陕革命根据地的重要组成部分。",
+  "timeline": [
+    {
+      "period": "明、清",
+      "event": "城口曾先后被划归陕西行省和四川行省。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "period": "清道光年间",
+      "event": "置城口厅。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "period": "1913年（民国二年）",
+      "event": "改为城口县。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "period": "1932年",
+      "event": "中国工农红军第四方面军入川，点燃革命烽火。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "period": "1933年10月",
+      "event": "李先念、徐向前、王维舟等率部东进，解放城口县城；县内建立中共城口县委与各级苏维埃政权。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "period": "1950年起",
+      "event": "历属万县专区、万县地区、万县市。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "period": "1997年",
+      "event": "撤销万县市，城口县划入重庆市。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    }
+  ],
+  "layout": "城口县地处大巴山南麓，是重庆市位置最北的县。境内有大巴山国家级自然保护区，动植物资源丰富，珍稀树种有水杉、光叶珙桐、银杏，珍稀动物有华南虎、豹、白唇鹿、川金丝猴、梅花鹿、金雕。",
   "customs": "",
-  "sights": [],
-  "people": [],
+  "sights": [
+    {
+      "name": "大巴山国家级自然保护区",
+      "level": "国家级自然保护区",
+      "where": "城口县",
+      "desc": "境内动植物资源丰富，有数千种珍稀物种。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "name": "黄安坝草场",
+      "level": "",
+      "where": "城口县",
+      "desc": "县内主要风景之一的高山草场。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "name": "九重山风景区",
+      "level": "",
+      "where": "城口县",
+      "desc": "县内主要风景名胜之一。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "name": "青龙峡",
+      "level": "",
+      "where": "城口县",
+      "desc": "县内主要风景之一。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "name": "鸡鸣寺",
+      "level": "",
+      "where": "城口县",
+      "desc": "县内主要名胜古迹之一。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    }
+  ],
+  "people": [
+    {
+      "name": "李先念",
+      "era": "1933年",
+      "note": "与徐向前、王维舟等率红军东进，解放城口县城。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "name": "徐向前",
+      "era": "1933年",
+      "note": "与李先念、王维舟等率红军东进，解放城口县城。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    },
+    {
+      "name": "王维舟",
+      "era": "1933年",
+      "note": "与李先念、徐向前等率红军东进，解放城口县城。",
+      "source": "https://zh.wikipedia.org/wiki/城口县"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "核桃",
+      "note": "城口林特土特产品之一。"
+    },
+    {
+      "name": "板栗",
+      "note": "城口林特土特产品之一。"
+    },
+    {
+      "name": "猕猴桃",
+      "note": "城口林特土特产品之一。"
+    },
+    {
+      "name": "竹笋",
+      "note": "城口林特土特产品之一。"
+    },
+    {
+      "name": "茶叶",
+      "note": "城口林特土特产品之一。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -42,6 +161,20 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "城口县条目内 {Weather box}（城口 (1981−2010)） — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/城口县条目内_{Weather_box}（城口_(1981−2010)）",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "重庆市境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/重庆市境内的全国重点文物保护单位列表",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-14"
