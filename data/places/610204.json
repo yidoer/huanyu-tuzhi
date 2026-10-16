@@ -9,8 +9,14 @@
     34.910206
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "耀州区是中国陕西省铜川市所辖的一个市辖区，为市政府驻地，有「北山锁钥」「关辅襟喉」之誉。区域总面积为1617平方公里。农历每年二月初二举行为期十天的古庙会，以纪念孙思邈。",
+  "stats": {
+    "面积": "1,617 平方千米",
+    "常住人口": "35.73 万人（2020 年第七次全国人口普查 357,370 人）",
+    "行政区划": "6 个街道办事处、8 个镇",
+    "政府驻地": "永安路街道",
+    "别称": "北山锁钥，关辅襟喉"
+  },
   "climate": {
     "一月均温": "-2.8℃（铜川市域值；1981年至2010年）",
     "七月均温": "23.2℃（铜川市域值；1981年至2010年）",
@@ -20,14 +26,121 @@
     "极端最低气温": "-21.8℃（铜川市域值；1981年至2010年）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
-  "customs": "",
-  "sights": [],
-  "people": [],
+  "history": "西汉景帝二年（公元前155年）始设祋祤县，属左内史；西晋改为泥阳县，北魏改为宜州；隋开皇六年（586年）改名为华原县。唐天祐元年（904年），凤翔节度使李茂贞改县为耀州，耀州一名始于此。辛亥革命后废州改县，1913年改称耀县。民国38年（1949年）4月28日耀州全境解放，先后归三原军分区、咸阳地区、渭南地区管辖；1958年归铜川管辖；1961年8月恢复耀县县制，归渭南地区管辖；1980年1月又归铜川管辖；2002年6月18日撤销耀县，设立铜川市耀州区。耀州区曾为国家级贫困县，2020年2月27日经陕西省人民政府批准脱贫摘帽。",
+  "timeline": [
+    {
+      "period": "公元前155年",
+      "event": "西汉景帝二年始设祋祤县，属左内史。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "period": "586年",
+      "event": "隋开皇六年改名华原县。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "period": "904年",
+      "event": "唐天祐元年凤翔节度使李茂贞改县为耀州，耀州之名始于此。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "period": "1913年",
+      "event": "辛亥革命后废州改县，改称耀县。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "period": "1949年4月28日",
+      "event": "耀州全境解放。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "period": "1958年",
+      "event": "耀县归铜川管辖（1961年8月恢复县制，1980年1月再归铜川）。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "period": "2002年6月18日",
+      "event": "撤销耀县，设立铜川市耀州区。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "period": "2020年2月27日",
+      "event": "经陕西省人民政府批准，撤销耀州区国家级贫困县称号。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    }
+  ],
+  "layout": "铁路有咸铜铁路、梅七铁路；高速公路有G65包茂高速及支线G6522延西高速、G35支线G3511菏宝高速；公路有西铜一级公路、210国道。境内河流有漆水河、沮水河、赵氏河、浊浴河、清浴河。资源有水泥、煤炭、苹果、耀州窑、樱桃。",
+  "customs": "农历每年二月初二举行为期十天的古庙会，以纪念孙思邈（药王山庙会列入国家级非遗名录）。",
+  "sights": [
+    {
+      "name": "药王山",
+      "level": "名胜",
+      "where": "耀州区",
+      "desc": "耀州区文物古迹，山上存药王山石刻（全国重点文物保护单位）。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "name": "大香山寺",
+      "level": "古寺",
+      "where": "耀州区",
+      "desc": "耀州区文物古迹。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "name": "神德寺塔",
+      "level": "全国重点文物保护单位",
+      "where": "耀州区",
+      "desc": "神德寺塔遗迹。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    }
+  ],
+  "people": [
+    {
+      "name": "范宽",
+      "era": "",
+      "note": "耀州（今耀州区）著名人物，条目人物列表所载。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "name": "孙思邈",
+      "era": "",
+      "note": "耀州著名人物，当地每年农历二月初二举行十天古庙会以纪念之。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "name": "柳公权",
+      "era": "",
+      "note": "耀州著名人物，条目人物列表所载。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "name": "傅玄",
+      "era": "",
+      "note": "耀州著名人物，条目人物列表所载。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    },
+    {
+      "name": "令狐德棻",
+      "era": "",
+      "note": "耀州著名人物，条目人物列表所载。",
+      "source": "https://zh.wikipedia.org/wiki/耀州区"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "咸汤面",
+      "note": "耀州区特产。"
+    },
+    {
+      "name": "窝窝面",
+      "note": "耀州区特产。"
+    },
+    {
+      "name": "雪花糖",
+      "note": "俗名渣子糖，耀州区特产。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -48,6 +161,13 @@
     {
       "title": "铜川市气候数据 — 维基百科模板",
       "url": "https://zh.wikipedia.org/wiki/Template:铜川市气候数据",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

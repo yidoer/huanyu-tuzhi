@@ -171,7 +171,32 @@
       "source": "https://zh.wikipedia.org/wiki/陕西省"
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "name": "黄帝",
+      "era": "上古",
+      "note": "传说葬于陕西（今黄陵县黄帝陵），陕西上古为雍州所在，是黄帝的葬地。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省"
+    },
+    {
+      "name": "华胥氏",
+      "era": "上古",
+      "note": "华胥古国所在，传在今西安蓝田一带，被奉为中华民族元祖。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省"
+    },
+    {
+      "name": "李自成",
+      "era": "明",
+      "note": "崇祯十六年（1643年）率民变军攻入西安，改西安为长安，建立大顺政权。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省"
+    },
+    {
+      "name": "赫连勃勃",
+      "era": "十六国",
+      "note": "在陕北建立夏国，初期都城为统万城。",
+      "source": "https://zh.wikipedia.org/wiki/陕西省"
+    }
+  ],
   "heritage": [
     {
       "name": "古琴艺术",

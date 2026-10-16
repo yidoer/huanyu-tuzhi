@@ -9,8 +9,13 @@
     34.662141
   ],
   "status": "草稿",
-  "summary": "",
-  "stats": {},
+  "summary": "阎良区是陕西省西安市的一个市辖区，位于西安市的东北部。北接渭南市富平县，西接咸阳市三原县，南接西安市临潼区，东接渭南市，是西安市乃至中国的重要航空工业中心。其名称由「闾阎良善」转化而来。区人民政府驻延安路。",
+  "stats": {
+    "常住人口": "28.15 万人（2020 年第七次全国人口普查 281,536 人）",
+    "行政区划": "7 个街道办事处",
+    "政府驻地": "延安路",
+    "名称由来": "由「闾阎良善」转化而来"
+  },
   "climate": {
     "一月均温": "-0.5℃（西安市域值；西安市長安區氣候數據）",
     "七月均温": "26.9℃（西安市域值；西安市長安區氣候數據）",
@@ -20,14 +25,90 @@
     "极端最低气温": "-20.6℃（西安市域值；西安市長安區氣候數據）"
   },
   "admin": "",
-  "history": "",
-  "timeline": [],
-  "layout": "",
+  "history": "1956年172厂（即后来的西安飞机工业集团）及飞行中心在阎良建立，连带使大量人口迁入，为其今后经济发展埋下伏笔。自改革开放以来，阎良经济快速发展，尤其是零售业在西安市亦占有重要地位。近年来大量商品房进一步提升了房地产业在本地经济中的地位。中国飞行试验研究院位于此地。",
+  "timeline": [
+    {
+      "period": "1956年",
+      "event": "172厂（后来的西安飞机工业集团）及飞行中心在阎良建立，大量人口迁入。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    },
+    {
+      "period": "1958年",
+      "event": "阎良区西安一四一医院成立（2018年11月30日并入西安交通大学第一附属医院）。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    },
+    {
+      "period": "1979年",
+      "event": "阎良区人民医院成立，原名西安市东红区人民医院。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    }
+  ],
+  "layout": "阎良区是西安市乃至中国重要的航空工业中心，飞机制造业涵盖歼-20战斗机、FBC-1战斗轰炸机、轰-6轰炸机、运-20运输机、运-7、运-8运输机等机型的设计、试验、生产、维修、改装及相关业务；中国飞行试验研究院设于此。",
   "customs": "",
-  "sights": [],
-  "people": [],
+  "sights": [
+    {
+      "name": "中国飞行试验研究院",
+      "level": "科研机构",
+      "where": "阎良区",
+      "desc": "位于阎良的飞行试验研究机构。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    }
+  ],
+  "people": [
+    {
+      "name": "景丹",
+      "era": "东汉",
+      "note": "云台二十八将之一，骠骑大将军。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    },
+    {
+      "name": "寇谦之",
+      "era": "北魏",
+      "note": "道士，宗教改革家。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    },
+    {
+      "name": "武之望",
+      "era": "明代",
+      "note": "医学家。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    },
+    {
+      "name": "王孙蔚",
+      "era": "清初",
+      "note": "诗人。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    },
+    {
+      "name": "徐舜寿",
+      "era": "现代",
+      "note": "飞机设计师。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    },
+    {
+      "name": "陈一坚",
+      "era": "当代",
+      "note": "中国工程院院士。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    },
+    {
+      "name": "唐长红",
+      "era": "当代",
+      "note": "中国工程院院士。",
+      "source": "https://zh.wikipedia.org/wiki/阎良区"
+    }
+  ],
   "heritage": [],
-  "foods": [],
+  "foods": [
+    {
+      "name": "阎良甜瓜",
+      "note": "阎良区地方特产。"
+    },
+    {
+      "name": "阎良相枣",
+      "note": "阎良区地方特产。"
+    }
+  ],
   "districts": [],
   "images": [],
   "sources": [
@@ -46,8 +127,15 @@
       "tier": "S0"
     },
     {
-      "title": "西安市 — 维基百科（气候数据来源）",
-      "url": "https://zh.wikipedia.org/wiki/西安市",
+      "title": "西安市条目内 {Weather box}（西安市長安區氣候數據） — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/西安市条目内_{Weather_box}（西安市長安區氣候數據）",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
+    },
+    {
+      "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陕西省境内的全国重点文物保护单位列表",
       "publisher": "维基百科（中文）",
       "accessed": "2026-10-14",
       "tier": "S2"

@@ -20,7 +20,7 @@
   "admin": "",
   "history": "",
   "timeline": [],
-  "layout": "",
+  "layout": "{{Weather box|width=auto。|collapsed = 1。|metric first=y。|single line=y。",
   "customs": "",
   "sights": [],
   "people": [],
@@ -42,6 +42,13 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
+    },
+    {
+      "title": "陇县条目内 {Weather box}（陇县(1981−2010)） — 维基百科模板",
+      "url": "https://zh.wikipedia.org/wiki/陇县条目内_{Weather_box}（陇县(1981−2010)）",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-10-14",
+      "tier": "S2"
     }
   ],
   "updated": "2026-10-14"
