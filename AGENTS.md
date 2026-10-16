@@ -96,12 +96,24 @@ cd tools/_corpus
 $UV run --project .. python build_index.py        # 从 S1 名录重建共享索引
 $UV run --project .. python audit_ich_coverage.py # 名录里的国家级非遗是否都落到了条目上
 $UV run --project .. python audit_heritage.py     # 条目里的国家级非遗是否都真在名录里
+$UV run --project .. python audit_new_provinces.py  # 25 个新省的**双向**名录审计
 $UV run --project .. python verify_images.py      # 图片是否存在、授权是否确实自由
 ```
 
 `audit_ich_coverage.py` 查**漏**（名录有、条目无），`audit_heritage.py` 查**错**
 （条目有、名录无或年份不符）。两者方向相反，缺一不可——只查一个方向时，
 漏掉的项目看起来和一个本来就没有项目的县一模一样。
+`audit_new_provinces.py` 对 25 个新省把这两个方向一起做，数据源换成各省的
+`_index/{prefix}_nhi_by_county.json` 与 `{prefix}_ich_by_county.json`（引擎落库时
+读的同一份），可传省份前缀只查一省：`... audit_new_provinces.py 36 43`。
+
+`tools/check_25p_render.cjs` 是这 25 个新省的浏览器冒烟测试，断言的是用户看得见的
+结果（名录名称真的在 DOM 里、分档标注与资料来源段渲染、下钻链路不断、无
+pageerror/console.error/失败请求），需要先起 `python -m http.server 8777`：
+
+```bash
+node tools/check_25p_render.cjs    # 不符即退出码 1
+```
 
 `check_sun.cjs` 是 `assets/js/sun.js` 的回归检查（纯数学，不需要浏览器），
 用公开的日出日落、二分二至与二十四节气时刻做基准：
@@ -109,6 +121,23 @@ $UV run --project .. python verify_images.py      # 图片是否存在、授权�
 ```bash
 node tools/check_sun.cjs    # 不符即退出码 1
 ```
+
+`check_lane_images.cjs` 断言**图片真的渲染出来了**：条目图区确实有 `<img>`，
+且每张都解码成功（`naturalWidth > 0`）。只查文件存在是不够的——本仓库两次被
+这件事咬到：一次字段名写成 `file` 而 `place.js` 读 `src`（9 张图全是空 `<img>`），
+一次 `src` 写成远程 URL 而缩略图取不到（太和县 3 张全 0 宽）。文件都在、字节数
+正常、文件头也对，只有渲染结果是错的。
+
+```bash
+node tools/check_lane_images.cjs              # 默认抽查 18 个代表条目
+node tools/check_lane_images.cjs 510100 46    # 指定 adcode 或省前缀
+```
+
+它只加载 `store.js` + `place.js`（取图路径与真实页面一致），因为 `index.html`
+从 CDN 引 d3——**本机无外网时 `d3 is not defined`，地图不画、app.js 渲染链中断，
+页面上一张图都不会出现**。那是环境的限制，不是项目缺陷；但因此
+`check_25p_render.cjs` 与任何「看截图」的验证都会退化成在检查一个没渲染的页面，
+故视觉验证以本脚本为准。
 
 Then serve locally and check the drill-down:
 
@@ -152,6 +181,32 @@ Required steps:
 Anything assertable belongs in `tools/` as a repeatable check (`validate.py`, `qa_sources.py`,
 and the `tools/_corpus/` audits); a one-off manual look is the fallback, not the goal. When a
 manual check finds a defect, that is the signal to add the automated one.
+
+## 并行分工与进度（多 agent 同时在本工作区）
+
+曾经有两个 agent 同时改这个仓库。`tools/_corpus/` 在 `.gitignore` 里，所以给彼此看的
+便条写在那个目录中**不会被提交**；跨 agent 的约定与进度摘要放这里，才在版本库里。
+
+当前进度摘要（2026-10-15，全部实测；详细版见 `tools/_corpus/SYNC_FROM_DEEPS.md`）：
+
+- 行政区划骨架**完备**：34 省 / 475 市 / 2728 县 / 1 国 = 3238 条，adcode 与 geo/ 齐全。
+- 名录层**完备**：含全国重点文物保护单位（`sights`）2196 条、含国家级非遗（`heritage`）
+  1583 条；22 省双向审计 0 差（漏落 0、可疑 0）。注意这两个数字容易记反：
+  2196 是国保，1583 是非遗。
+- **正文层只完成 35%**（1146/3238 条有 customs/climate/layout/history/timeline/foods/people
+  任一）。有正文的是河南 175/175、山东 153/153、广东 144/144、山西 129/129、
+  安徽 119/121、湖北 117/117、江苏 109/109、浙江 102/102、福建 94/94；
+  **其余 22 省全部 0%**，只有骨架 + 名录 + 部分图片。香港 1/19、澳门 1/9 不是正文，
+  那 1 条是省份条目本身；台湾 1/1 是就其自身而言（DataV 对 710000 返回 404，
+  没有市县级，无法下钻——数据源限制，非缺陷）。
+- 图片 974/3238（30%）。
+- 若要继续铺正文：这 22 省约 1600 条有 ≥3KB 现成语料，不必重新采集。
+
+分工遗留的边界：原「25 省 lane」的前缀是
+`11 12 13 15 21 22 23 31 36 43 45 46 50 51 52 53 54 61 62 63 64 65 71 81 82`；
+其余（`14 32 33 34 35 37 41 42 44`）由另一方负责。规矩来自两次真实事故：
+不整体重写 `content_*.py` / `data/places/*.json`（先 Read 再 Edit）、
+一个字典文件只由一个 agent 写（按 adcode 前 4 位切分）、改字典必须重跑引擎。
 
 ## Changelog
 

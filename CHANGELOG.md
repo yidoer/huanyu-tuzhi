@@ -9,6 +9,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Progress snapshot for whoever picks this up next (in-repo, not in a note).**
+  Measured 2026-10-15, because the honest answer to "is China complete?" is no, and
+  the shape of what is missing matters more than the headline number:
+  - The administrative skeleton **is** complete — 34 provinces, 475 cities,
+    2,728 counties, 1 country; adcodes and `geo/` boundaries all present.
+  - The register layer **is** complete — 2,196 entries carry national protected
+    sites (`sights`) and 1,583 carry national-level ICH (`heritage`); ICH audited
+    bidirectionally across 22 provinces with 0 discrepancies. Getting these two
+    the right way round matters — an earlier draft of this same note swapped them.
+  - **The prose layer is 35% done** — 1,146 of 3,238 entries have any of
+    `customs` / `climate` / `layout` / `history` / `timeline` / `foods` / `people`.
+    Ten provinces are at or near 100% (河南 175/175, 山东 153/153, 广东 144/144,
+    山西 129/129, 安徽 119/121, 湖北 117/117, 江苏 109/109, 浙江 102/102,
+    福建 94/94); **the other 22 are at exactly 0%** and show "待补充" when opened.
+    香港 (1/19) and 澳门 (1/9) are nominally non-zero only because their province
+    entries carry prose; their districts do not. 台湾 is 1/1 by definition — see below.
+  - Images 974/3,238 (30%). 台湾 has only its province entry — DataV returns 404
+    for 710000, so it cannot be drilled into; that is a source limit, not a bug,
+    and it is why 台湾 counts as "complete" at n=1.
+  - ~1,600 of those 24 provinces' entries already have ≥3KB of corpus available,
+    so the prose layer needs running the pipeline, not more collection.
+  This is recorded here and in `AGENTS.md` rather than in `tools/_corpus/`
+  because that directory is gitignored (`.gitignore:14`) — a handoff note written
+  there is invisible to a fresh checkout, which is how an earlier coordination
+  file came to claim a lane was writing content dictionaries that no lane was
+  actually writing.
+
 - **The remaining 25 provinces built out: 2,066 entries carrying the national
   register layer** — 1,105 with 全国重点文物保护单位 `sights` and 883 with
   国家级非物质文化遗产 `heritage`. `data/places/` went from 1,170 to **3,238
@@ -43,6 +70,42 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     are outside both national registers, so their register layer is legitimately
     empty.
 
+### Added (Shandong to the Henan standard, 37)
+
+- **Shandong's `customs` went 66% → 100% and `layout` 96% → 99%** (63 entries
+  touched). Shandong is a direct-JSON province — `"37"` is absent from
+  `build_province_city.py`'s `PROV`, and the ten existing `content_37*.py`
+  dictionaries hold only ten keys between them, which that engine's
+  whole-field-replacement merge would turn into wipes — so the patch writes
+  `data/places/37*.json` directly (`_sd_customs_layout.py`), the same lane as
+  Henan (41). Every sentence was traced to one of four evidence classes before
+  being written, and re-verified afterwards by re-reading the written text:
+  - own-article prose (dialect, 名称由来, 特产, 非遗, 古镇, 历史沿革);
+  - the **parent city's** article where it names the division — always labelled
+    「（X市域）」/「（X市域值）」, the convention 89 Shandong entries already use;
+  - the **national ICH register** (`_ih_shandong.json`, S1) for 13 entries whose
+    `申报地区` is the division itself (莱芜梆子/锡雕/孟姜女传说, 徐福传说/茂腔,
+    鲁派内画/淄博花灯会, 蓝关戏/莱州草辫/掖县滑石雕刻, 黄金溜槽堆石砌灶冶炼技艺,
+    孙膑拳/景芝酒, 陶朱公传说/定陶皮影/二夹弦, 商羊舞/鄄城砖塑/鲁锦织造技艺,
+    庄子传说/大平调/佛汉拳, 一勾勾, 沾化渔鼓戏/徐氏中医正骨, 阳信鼓子秧歌,
+    临沭柳编);
+  - the article infobox (`dialect`, `nameorigin`, `usedname`).
+  Everything the corpus did not carry was left empty — 370685 招远市 has no
+  geography section in either its own or its parent's article, so its `layout`
+  stays blank rather than being padded from outside knowledge. Facts that were
+  *checked and found absent*, and therefore not written, include 王羲之/洗砚池
+  (371302 兰山区), 荀子/兰陵酒 (371324 兰陵县), 东昌湖/光岳楼 (371502 东昌府区),
+  and the 峄县治所 claim for 370404 峄城区 — that one was written, then removed
+  on re-check when the corpus turned out not to support it.
+- **The 13 genuinely missing `climate` dicts were filled**, 91% → 100%. These
+  divisions have no climate section and no `Template:<地名>气候数据` transclusion
+  in their crawls (verified per file, not inferred), so the parent city's
+  `climate` is copied with 「（X市域值）」 appended to every value
+  (`_sd_climate_gap.py`) — the parent's numbers labelled as the parent's, never
+  passed off as the division's own measurement. 环翠区 ← 威海市, 东港区/岚山区/
+  五莲县/莒县 ← 日照市, and eight Linyi divisions ← 临沂市. Each parent value
+  was confirmed present in the parent's own corpus first.
+
 ### Fixed
 
 - **`store.js` no longer requests a boundary file it knows is absent.**
@@ -65,6 +128,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   dictionary (Hainan ended up with 29 of 30 entries unrewritten). The rounds are
   now planned as `(city, its own children)` up front, with a province never
   claiming its grandchildren and orphaned entries reported rather than dropped.
+  One casualty of the intermediate state survived into a committed write —
+  130105 新华区 (石家庄) lost both its national protected sites — and was caught
+  **only** by `audit_new_provinces.py`, which flagged it simultaneously as an
+  omission (毗卢寺 and 中国人民银行总行旧址 present in the register, absent from
+  the entry) and a false claim. Rebuilding Hebei (179 entries) restored it, and a
+  subsequent scan of all 22 provinces for "register rows exist but the entry's
+  corresponding array is empty" reported 0. The lesson worth keeping: the
+  bidirectional audit found a real content loss that `validate.py` and
+  `qa_sources.py` both passed clean, because an empty `sights` array is a
+  perfectly valid entry.
 
 - **`commons_candidates.py` retries on transient TLS failure.** Wikimedia
   intermittently aborts with `SSL: UNEXPECTED_EOF_WHILE_READING` on this host
@@ -94,6 +167,105 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   verifies each download decodes before writing. Hainan: 3 of 5 pooled entries
   qualified, 40 candidates discarded as mismatched; 陵水 correctly stays without
   images rather than taking a wrong one.
+  Three further defects were found by asserting the *rendered* result rather than
+  the file's existence, and each is worth recording because the file-level check
+  passed:
+  - **Originals were being written, 20-50x too large.** The first pass put the
+    4-10 MB Commons originals on disk (nine images, 57 MB) where existing entries
+    average 211 KB. Now the 1280px thumbnail is fetched instead (~3.5 MB total).
+    Getting the thumbnail URL right took two corrections: the `imageinfo` `url`
+    carries a `?utm_source=…` query string that a `$`-anchored regex rejected, so
+    `thumb_url()` silently returned the *original* URL and the size fix appeared
+    to work while changing nothing; and Commons accepts only fixed widths
+    (320/640/800/1024/1280/1920/2560), returning 400 for anything else.
+  - **The image field was named `file`, but `place.js` reads `src`.** All nine
+    images were on disk with correct credits and licences, and every one rendered
+    as an empty `<img src="">` — invisible to a check that looked for the files.
+    Now matches `docs/数据规范.md` and the existing entries, `origin` included.
+  - **Download validation required Pillow, which this venv does not have.** Moved
+    to the project's existing convention (`fetch_images.py`: Content-Type plus
+    magic bytes), which also catches the case a length check misses — an HTML
+    error page is non-empty and would have been written as a `.jpg`.
+  - **The candidate collector reported progress with two different rulers, and
+    could lose an hour of work on interruption.** Three faults, found by asking
+    why the job looked like it was slowing down when the per-province timings
+    showed the opposite (Hebei's 179 entries finished faster than Beijing's 17):
+    - `done` only incremented when an entry *yielded* candidates, so the 81% that
+      yield nothing printed no progress at all — Inner Mongolia showed `20/116`
+      while 94 entries passed silently.
+    - The print condition `done % 10 == 0` stays true while `done` is unchanged,
+      so the same `20/116` line repeated five or six times, reading as a stall.
+    - The checkpoint was also keyed to `done % 10`, so a run of fruitless entries
+      wrote **nothing** to disk; and `todo` was `entries - pool`, which treats
+      "tried, found nothing" as "never tried" and re-scrapes it on every restart.
+      Measured on the stop-and-resume: Beijing had run all 17 entries but only 11
+      were recorded as tried, Hebei 65 of 179, Inner Mongolia 22 of 116.
+    Now the pool file carries `{_tried, _pool}`, every entry logs `有图`/`空`
+    against real attempts, and checkpoints are written by attempt count.
+  - **Text search was doing almost all the work and returning almost nothing.**
+    Each entry unconditionally ran one geosearch plus six sight-name text
+    searches. Measuring first: of Hebei's 112 place-matching candidates, 108 came
+    from geosearch and the text stage rescued only 4 entries — while 39 of 65
+    entries got nothing but cross-province noise from it. Text search is now a
+    fallback that runs only when geosearch found no matching candidate, and stops
+    early once five are in hand. Measured on Liaoning: 1-2 API calls per entry
+    instead of 7, ~6 s/entry against ~14 s. Raising the geosearch radius from
+    15 km to 40 km was also tested and did **not** help — 平山县, 井陉县 and
+    元氏县 return zero candidates at either radius, because Commons geosearch
+    only sees geotagged photos and those counties have none. That is a limit of
+    the source, not a tunable parameter, so the fix was to stop paying for
+    searches that cannot succeed.
+  - **Satellite and aerial imagery passed the place-name rule.** 平陆县's only
+    "match" was `File:Yuban Ancient Salt Road in 1970 by CORONA satellite.jpg` —
+    a 1970 reconnaissance satellite frame, admitted because its description
+    happens to contain the county name. These are not photographs of the place,
+    so `CORONA`/`satellite`/`aerial`/`NASA`/`Landsat`/`Sentinel` titles are now
+    rejected outright; 平陆县 drops from 1 image to none. 山西's other three picks
+    verified as correct against the register (砥洎城坩埚城墙→阳城,
+    崔府君庙→陵川, 二仙庙/定林寺→高平).
+  - **Four more classes of wrong image, found by reading the picks instead of
+    trusting the count.** After the 25-province download, 13 images were wrong and
+    each type is now excluded:
+    - **Wikipedia page banners and station photos.** 铁岭市's only image was
+      `File:Tieling banner.jpg`, a category banner; 双塔区's were
+      `File:Exit A of Shuangta Station` and `Platform of L1 Shuangta Station` —
+      **Shenyang metro** exits, matched only because the station shares the name
+      of 朝阳's 双塔区. A homonym the name rule structurally cannot see. Blank
+      numbering now also spans 怀宁县/明光市/无为市 railway stations.
+    - **Museum interiors holding objects from elsewhere.** 武安市 and 安乡县 both
+      matched `National Museum of China`, and 大同市's `永固陵石券门（现藏中国国家博物馆）`
+      — photographs of cases in Beijing, admitted because the description records
+      where the artefact ended up. Deliberately **not** a blanket `博物馆` ban:
+      合肥市's 安徽省博物馆陈列大楼, 北关区's 中国文字博物馆（安阳市北关区）and
+      万柏林区's 中国煤炭博物馆 are all buildings that really are in those places,
+      so only national-level collections and "现藏国家博物馆" phrasing are filtered.
+    - **Schematic diagrams.** 西安市's `西安城墙各城门平面图示.png`,
+      玛纳斯县's `玛纳斯古城遗址示意图.jpg`, 合浦县's `合浦汉墓群分布图` — maps and
+      line drawings, not photographs.
+    - One over-correction avoided: an earlier attempt to require the match on the
+      **title alone** would have discarded 永年区's 弘济桥, 定州市's 定州贡院 and
+      山海关区's 天下第一关 photographs. Commons names those in pinyin while the
+      description carries the Chinese, and `PINYIN` only covers some 45 cities. The
+      rule keeps title-or-description; the exclusions above do the real work.
+    13 files and their references were removed; the six entries left with no image
+    are correct rather than incomplete.
+- **`tools/check_lane_images.cjs`** — asserts the *rendered* result for every image
+  in the lane: that the figure area really contains `<img>` elements and that each
+  one decodes (`naturalWidth > 0`), waiting on `load`/`error` rather than sleeping.
+  Covers 252 entries / 563 images. It exists because two earlier defects were
+  invisible to a file-existence check, and it immediately caught two more things a
+  manual look would have missed.
+  - Writing it surfaced a trap in the test itself: `page.evaluate` wiping
+    `document.body` removed `#panel-body`, so `render()` threw at
+    `title.textContent` and every image read as broken — a harness bug that looked
+    exactly like a data bug. It now creates only the missing nodes.
+  - **`d3 is not defined` is a sandbox artifact, not a defect.** `index.html`
+    loads d3 from jsDelivr and this environment has no outbound network, so
+    `map.js`/`app.js` abort and no images appear. `place.js` and `store.js` use no
+    d3 on the image path, so the check drives `Store.place()` + `PlaceView.render()`
+    directly — the same code path the page uses. Worth stating plainly: the earlier
+    "93 assertions all passing" browser runs predate the network being cut, and any
+    visual check claiming a screenshot today would be checking an unrendered page.
 
 ### Added (fields)
 
