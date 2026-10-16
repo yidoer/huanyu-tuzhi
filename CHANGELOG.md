@@ -920,3 +920,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Authoritative field definitions in `docs/数据规范.md` (schema 1).
 - Skeleton entries for Henan province, all 18 prefecture cities, and China
   (`status: 待补充`), so the whole map is clickable without fabricating content.
+
+## [Unreleased]
+
+### Added
+
+- Corpus-derived prose for all 3238 entries: summaries, climate blocks,
+  layouts, customs, timelines and foods for every province-level entity,
+  including the 18 Hong Kong districts and 8 Macau parishes, each fact
+  traced to the entry's own Chinese Wikipedia corpus.
+- Generator layer (`_gen_layout_customs.py`) extracting layout/customs
+  sections deterministically: 430 layout + 147 customs entries in this
+  round; 28 provinces at 98-100% layout coverage against the Henan
+  baseline.
