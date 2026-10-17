@@ -26,3 +26,6 @@ desktop.ini
 # Local scratch
 /tmp/
 *.log
+
+# terrain tile cache (regenerable via tools/fetch_terrain.py)
+tools/_terrain_cache/

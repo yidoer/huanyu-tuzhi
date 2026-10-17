@@ -346,7 +346,9 @@
     if (isLeaf) {
       // 直接深链到末端条目（如 #/429004）时图面还是空的：先把父级地图画出来，
       // 再把这块「钉住」高亮，读者才知道自己在哪。
-      if (!MapView.hasContent()) {
+      // 判断条件是 key 而不只是 hasContent：从世界图深链到区县时画布上
+      // 仍有 177 个国家板块（hasContent 为真），但那不是父级省图。
+      if (!MapView.hasContent() || MapView.currentMapKey() !== parentOf(id)) {
         await renderParentMap(id);
       }
       MapView.markActive(id);
@@ -425,6 +427,16 @@
         hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
         onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
       });
+      // 地势底图：省/市级 mercator 视图下垫预生成山影（assets/terrain/）。
+      // 当前视图本身就是某个省（id 为省级 adcode）→ 用它自己的地形；
+      // 否则（中国/世界/无地形）不贴。meta 404 时 setTerrain(null) 即静默。
+      if (!isWorld && /^[0-9]{6}$/.test(id)) {
+        const tmeta = await Store.terrainMeta(id);
+        MapView.setTerrain(tmeta ? id : null, tmeta);
+      } else {
+        MapView.setTerrain(null, null);
+      }
+      MapView.renderTerrain && MapView.renderTerrain();
 
       // 昼夜控制只在「面向地球」的球体视图出现；平面图与省市图一律收起
       dlShowBar(isWorld && dl.globe);
@@ -478,6 +490,18 @@
       hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
       onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
     });
+    // 深链末端时画的是父级省图：地势底图跟父级走。
+    // 区县末端（如 410102 中原区）的 pid 是市 410100，市图没有自己的
+    // 省级地形 PNG——沿 parentOf 再上一层找省级 adcode。
+    if (!isWorld && /^[0-9]{6}$/.test(pid)) {
+      const provAd = pid.endsWith("0000") ? pid : parentOf(pid);
+      const tmeta = (provAd && /^[0-9]{6}$/.test(provAd))
+        ? await Store.terrainMeta(provAd) : null;
+      MapView.setTerrain(tmeta ? provAd : null, tmeta);
+    } else {
+      MapView.setTerrain(null, null);
+    }
+    MapView.renderTerrain && MapView.renderTerrain();
   }
 
   /**
@@ -543,6 +567,14 @@
     if (globeBtn) globeBtn.addEventListener("click", async () => {
       dl.globe = !dl.globe;
       if (parseHash() === "world") await render("world");
+    });
+
+    // 地势底图开关：只影响省/市级 mercator 视图的垫图
+    const terrainBtn = document.getElementById("btn-terrain");
+    if (terrainBtn) terrainBtn.addEventListener("click", () => {
+      const on = MapView.toggleTerrain();
+      terrainBtn.setAttribute("aria-pressed", on ? "true" : "false");
+      terrainBtn.classList.toggle("is-off", !on);
     });
 
     // 条目浮窗：地图旁按钮开合，关闭按钮收起，Esc 亦可关闭

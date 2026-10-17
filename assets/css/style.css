@@ -130,8 +130,9 @@ body::before {
 /* ---------- 板块（地图区域）---------- */
 .region {
   fill: var(--region);
-  stroke: var(--edge-soft);
-  stroke-width: .45px;
+  /* 轮廓要压得住地势底图：太浅（.075）会被山影吃掉，读不出政区 */
+  stroke: var(--edge);
+  stroke-width: .9px;
   cursor: pointer;
   transform-box: fill-box;
   transform-origin: center;
@@ -183,6 +184,10 @@ body::before {
  * 故窄屏下隐藏提示。 */
 @media (max-width: 900px) {
   .map-container.is-globe ~ .map-hint { display: none; }
+  /* 窄屏头部：面包屑可横向滚动，按钮收紧，避免「地势」挤掉当前层级名 */
+  .header-inner { gap: 10px; padding: 0 12px; }
+  .header-actions { gap: 6px; }
+  .ghost-btn { padding: 6px 10px; font-size: 12px; }
 }
 .map-label {
   fill: var(--ink); font-size: 11px; pointer-events: none;
@@ -200,6 +205,17 @@ body::before {
 .dl-band-0 { opacity: calc(var(--dl-strength, .55) * 0.28); }
 .dl-band-1 { opacity: calc(var(--dl-strength, .55) * 0.48); }
 .dl-band-2 { opacity: calc(var(--dl-strength, .55) * 0.70); }
+
+/* ---------- 地势底图 ---------- */
+/* fetch_terrain.py 预生成的山影+高程着色 PNG，垫在政区板块之下。
+   板块本身是半透明的（--region），山影透过它显出地势起伏。
+   浓度用变量控制，与昼夜层同一手法；关闭即 display:none（app.js 切换）。 */
+.map-terrain { pointer-events: none; }
+.map-terrain image { opacity: var(--terrain-strength, .62); }
+/* 全国 z7 底图铺满视口，淡一些——它只负责「省界之外不是空白」，
+ * 视觉主角永远是省级 z9 精图与政区板块 */
+.map-terrain image.terrain-backdrop { opacity: calc(var(--terrain-strength, .62) * .72); }
+#btn-terrain.is-off { opacity: .45; text-decoration: line-through; }
 
 /* ---------- 球体视图 ---------- */
 .globe-sphere { fill: #DDE7F3; stroke: var(--edge); stroke-width: .8px; }

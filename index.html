@@ -35,6 +35,7 @@ if (location.protocol === "file:") {
     </a>
     <nav class="breadcrumb" id="breadcrumb" aria-label="面包屑导航"></nav>
     <div class="header-actions">
+      <button id="btn-terrain" class="ghost-btn" title="切换省/市地图下的地势底图（山影+高程着色）" aria-pressed="true">地势</button>
       <button id="btn-globe" class="ghost-btn" title="在世界图上切换球体 / 平面" hidden>球体</button>
       <button id="btn-reset" class="ghost-btn" title="回到世界地图">世界</button>
     </div>
@@ -133,7 +134,7 @@ if (location.protocol === "file:") {
 </main>
 
 <footer class="site-footer">
-  <span>寰宇图志 · 边界数据 <a href="https://geo.datav.aliyun.com/" target="_blank" rel="noopener">DataV GeoAtlas</a> · 世界边界 <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a></span>
+  <span>寰宇图志 · 边界数据 <a href="https://geo.datav.aliyun.com/" target="_blank" rel="noopener">DataV GeoAtlas</a> · 世界边界 <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · 地势 <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen Terrain Tiles (AWS Open Data; SRTM/GMTED2010 © USGS, ETOPO1 © NOAA)</a></span>
   <span id="footer-stat"></span>
 </footer>
 

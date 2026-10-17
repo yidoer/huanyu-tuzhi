@@ -30,6 +30,7 @@ const Store = (() => {
   ]);
 
   const geoCache = new Map();
+  const terrainCache = new Map();
   const geoMiss = new Set();   // 已确认无下级边界的 adcode
   const placeCache = new Map();
   let index = null;
@@ -64,6 +65,16 @@ const Store = (() => {
     }
     seedGeoMiss(index);
     return index;
+  }
+
+  /** 地势底图 meta（assets/terrain/{ad}.meta.json）。无文件返回 null。 */
+  async function terrainMeta(ad) {
+    if (terrainCache.has(ad)) return terrainCache.get(ad);
+    let meta = null;
+    try { meta = await getJSON(`assets/terrain/${ad}.meta.json`); }
+    catch { meta = null; }
+    terrainCache.set(ad, meta);
+    return meta;
   }
 
   /**
@@ -188,5 +199,5 @@ const Store = (() => {
     return WORLD_TO_ADCODE[String(id)] || null;
   }
 
-  return { geo, hasGeo, getIndex, place, childGeo, isTerminal, canDrill, toFeatureCollection, worldIdToAdcode, getJSON };
+  return { geo, hasGeo, getIndex, place, childGeo, isTerminal, canDrill, toFeatureCollection, worldIdToAdcode, getJSON, terrainMeta };
 })();

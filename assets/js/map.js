@@ -95,9 +95,10 @@ const MapView = (() => {
       .attr("preserveAspectRatio", "xMidYMid meet");
 
     const root = svg.append("g").attr("class", "map-root");
-    // 顺序即层序：球面 → 经纬网 → 陆块 → 昼夜 → 标注
+    // 顺序即层序：球面 → 经纬网 → 地势底图 → 陆块 → 昼夜 → 标注
     const sphere = root.append("path").attr("class", "globe-sphere");
     const grat = root.append("path").attr("class", "globe-graticule");
+    const terrain = root.append("g").attr("class", "map-terrain");
     const plates = root.append("g").attr("class", "map-plates");
     const daylight = root.append("g").attr("class", "map-daylight");
     const labels = root.append("g").attr("class", "map-labels");
@@ -115,8 +116,9 @@ const MapView = (() => {
     svg.call(zoom).on("dblclick.zoom", null);
 
     Object.assign(state, {
-      svg, root, sphere, grat, plates, daylight, labels, zoom, drag, el,
+      svg, root, sphere, grat, terrain, plates, daylight, labels, zoom, drag, el,
       gratData: d3.geoGraticule10(),
+      terrainOn: true,          // 地势底图默认开（app.js 的按钮可切换）
     });
   }
 
@@ -241,8 +243,10 @@ const MapView = (() => {
       projection = d3.geoEquirectangular()
         .fitExtent([[20, 20], [w - 20, h - 20]], WORLD_FRAME);
     } else {
+      // fitExtent 只留小边距（不再 20px）：viewBox 已是全视口，
+      // 大边距会让省份在画面里缩成一小块
       projection = d3.geoMercator()
-        .fitExtent([[20, 20], [w - 20, h - 20]], fc);
+        .fitExtent([[10, 10], [w - 10, h - 10]], fc);
     }
     state.proj = projection;
 
@@ -257,13 +261,14 @@ const MapView = (() => {
       applyProjection();
     }
 
-    // 把 viewBox 收到内容外框（+内边距），使 SVG 自身的宽高比等于图形本身的宽高比。
-    // 否则 preserveAspectRatio 会在图内留出大片信箱式空白：手机上尤其明显。
-    // 球体视图以正球的外接方形为准，图幅恒为 1:1。
-    const PAD = state.globe ? 2 : 20;
+    // viewBox 一律取**整个容器矩形**（再收 1px 防止边缘裁切），让地图铺满
+    // 视口——不做「按内容收窄」：那会把宽屏上的省图挤成居中一小块，
+    // 四周全是留白。球体视图以正球外接方形为准（图幅恒 1:1）。
+    // 平面图填不满的部分（如省界之外）由地势底图层垫满，见 drawTerrain。
+    const PAD = state.globe ? 2 : 1;
     const bounds = state.globe
       ? path.bounds({ type: "Sphere" })
-      : path.bounds(fc);
+      : [[0, 0], [w, h]];
     const vx = bounds[0][0] - PAD;
     const vy = bounds[0][1] - PAD;
     const vw = Math.max(bounds[1][0] - bounds[0][0] + PAD * 2, 1);
@@ -271,8 +276,9 @@ const MapView = (() => {
     state.svg.attr("viewBox", [vx, vy, vw, vh]);
     state.vb = [vx, vy, vw, vh];
     el.style.setProperty("--map-aspect", String(vw / vh));
-    // 平面视图的 w/h 供 flyToRegion 用；球体视图仍以容器尺寸为准
-    if (!state.globe) { state.w = vw; state.h = vh; }
+    // 平面视图的 w/h 即容器尺寸（fitExtent 已按它摆好投影）；
+    // 球体视图仍以容器尺寸为准
+    if (!state.globe) { state.w = w; state.h = h; }
 
     const idOf = opts.idOf || (f => String(f.properties.adcode || f.id));
     const labelOf = opts.labelOf || (f => f.properties.name || "");
@@ -287,6 +293,11 @@ const MapView = (() => {
       .attr("d", state.globe ? path({ type: "Sphere" }) : null);
     state.grat.style("display", state.globe ? "" : "none")
       .attr("d", state.globe ? path(state.gratData) : null);
+
+    // ---- 地势底图（仅省/市级 mercator 平面视图）----
+    // 由 fetch_terrain.py 预生成：{ad}.png 的 bbox 记录在同名 meta.json，
+    // 这里按当前投影把图贴到对应位置。球体/世界图不显示。
+    drawTerrain();
 
     // ---- 板块 ----
     const sel = state.plates.selectAll("path.region")
@@ -449,6 +460,119 @@ const MapView = (() => {
     return state.path.centroid(d);
   }
 
+  /* ---------- 地势底图 ---------- */
+  /**
+   * 把预生成地形 PNG 贴进 mercator 视图。图片自身是 Web Mercator 平面
+   * 渲染（fetch_terrain.py 直拼），所以只需把 bbox 四角经投影定位即可。
+   * 球体/世界图不贴；加载失败静默（地图仍可看）。
+   *
+   * 两层：全国 z7 底图（100000.png）垫满整个视口，其上叠省级 z9 精图。
+   * 只有省图时宽屏上省界之外是空页；全国图分辨率低但足以把画面铺满，
+   * 也让市/县级视图（无自己的地形）保住省级地势细节。
+   */
+  function drawTerrain() {
+    if (!state.terrain) return;
+    state.terrain.selectAll("*").remove();
+    const ad = state.terrainAd;
+    const meta = state.terrainMeta;
+    if (!meta || state.globe || state.level === WORLD_LEVEL) return;
+    if (!state.terrainOn) return;
+    const back = placeTerrainImage("100000", true);   // 全国底图（铺满视口）
+    if (ad) cutBackdropUnder(placeTerrainImage(ad, false), back);
+  }
+
+  /** 按投影贴一张地形 PNG；meta 缺失时异步取回再画（仅全国底图需要）。
+   *  返回所贴矩形（用户坐标），供底图挖洞定位。 */
+  function placeTerrainImage(ad, isBackdrop) {
+    const meta = isBackdrop ? (state.terrainBackdropMeta || null) : state.terrainMeta;
+    if (!meta) {
+      // 全国底图的 meta 由 setTerrainBackdrop 异步带入；拿到后重画一次
+      if (isBackdrop && !state.terrainBackdropPending) {
+        state.terrainBackdropPending = true;
+        setTerrainBackdrop();
+      }
+      return null;
+    }
+    // 图片覆盖完整瓦片范围（meta.tileBbox），不是政区 bbox——按 tileBbox
+    // 定位才与投影逐像素对齐；按政区 bbox 会拉伸错位（小政区尤其明显）。
+    const b = meta.tileBbox || meta.bbox;      // [west, south, east, north]
+    const p = [[b[0], b[3]], [b[2], b[3]], [b[2], b[1]], [b[0], b[1]]].map(
+      c => state.proj(c));
+    if (p.some(c => !c || isNaN(c[0]) || isNaN(c[1]))) return null;
+    // mercator 下 bbox 投影即矩形：取左上角 + 宽高
+    const xs = p.map(c => c[0]), ys = p.map(c => c[1]);
+    const x = Math.min(...xs), y = Math.min(...ys);
+    const w = Math.max(...xs) - x, h = Math.max(...ys) - y;
+    if (w <= 0 || h <= 0) return null;
+    const img = state.terrain.append("image")
+      .attr("href", `assets/terrain/${ad}.png`)
+      .attr("x", x).attr("y", y).attr("width", w).attr("height", h)
+      .attr("preserveAspectRatio", "none")
+      .attr("class", isBackdrop ? "terrain-backdrop" : null);
+    return { x, y, w, h, img };
+  }
+
+  /**
+   * 让全国底图在省级精图处让位：用精图自身的 alpha 通道取反后作为
+   * 底图的亮度遮罩。两条渐变曲线来自同一张图，空间上完全对齐，
+   * 覆盖度在两层之间单调过渡，不会出现两层都半透而露出页面底色。
+   */
+  function cutBackdropUnder(rect, back) {
+    if (!rect || !back) return;
+    const defs = state.terrain.append("defs");
+    const mask = defs.append("mask")
+      .attr("id", "terrain-cut")
+      .attr("maskUnits", "userSpaceOnUse")
+      .attr("x", back.x).attr("y", back.y)
+      .attr("width", back.w).attr("height", back.h);
+    mask.append("rect")
+      .attr("x", back.x).attr("y", back.y)
+      .attr("width", back.w).attr("height", back.h)
+      .attr("fill", "white");
+    // 精图 alpha 取反（RGB := 1−A, A := 1）作为亮度遮罩：
+    // 精图越不透明处底图越隐形。sRGB 插值保证矩阵系数按原值算。
+    mask.append("image")
+      .attr("href", `assets/terrain/${state.terrainAd}.png`)
+      .attr("x", rect.x).attr("y", rect.y)
+      .attr("width", rect.w).attr("height", rect.h)
+      .attr("preserveAspectRatio", "none")
+      .attr("filter", "url(#terrain-inv-alpha)");
+    defs.append("filter")
+      .attr("id", "terrain-inv-alpha")
+      .attr("color-interpolation-filters", "sRGB")
+      .append("feColorMatrix")
+      .attr("type", "matrix")
+      .attr("values",
+        "0 0 0 -1 1  0 0 0 -1 1  0 0 0 -1 1  0 0 0 0 1");
+    back.img.attr("mask", "url(#terrain-cut)");
+  }
+
+  /** 取全国地形 meta 并重画底图（一次；404 时静默不垫）。 */
+  async function setTerrainBackdrop() {
+    let meta = null;
+    try { meta = await Store.terrainMeta("100000"); } catch (_) { meta = null; }
+    state.terrainBackdropMeta = meta || null;
+    state.terrainBackdropPending = false;
+    if (meta && state.terrainOn && !state.globe && state.level !== WORLD_LEVEL) {
+      drawTerrain();
+    }
+  }
+
+  /** app.js：传入当前层级对应的省 adcode 与 meta，切换层级时先 setTerrain 再 render。 */
+  function setTerrain(ad, meta) {
+    state.terrainAd = ad || null;
+    state.terrainMeta = meta || null;
+  }
+  /** 地势开关（默认开）。返回切换后的状态。 */
+  function toggleTerrain() {
+    state.terrainOn = !state.terrainOn;
+    if (state.terrain) {
+      state.terrain.style("display", state.terrainOn ? null : "none");
+    }
+    return state.terrainOn;
+  }
+  function isTerrainOn() { return !!state.terrainOn; }
+
   /** 球体旋转/缩放后重绘所有依赖投影的图元。 */
   function redraw() {
     if (!state.path) return;
@@ -559,6 +683,7 @@ const MapView = (() => {
     if (state.plates) state.plates.selectAll("*").interrupt().remove();
     if (state.labels) state.labels.selectAll("*").interrupt().remove();
     if (state.daylight) state.daylight.selectAll("*").remove();
+    if (state.terrain) state.terrain.selectAll("*").remove();
     if (state.sphere) state.sphere.attr("d", null).style("display", "none");
     if (state.grat) state.grat.attr("d", null).style("display", "none");
   }
@@ -578,8 +703,15 @@ const MapView = (() => {
     return !!(state.plates && state.plates.selectAll("path.region").size());
   }
 
+  /** 当前画的是哪张图（opts.key），供 app.js 判断是否需要重画父级。 */
+  function currentMapKey() {
+    return state.currentKey || null;
+  }
+
   /** 当前是否为球体视图（供 UI 同步按钮状态）。 */
   function isGlobe() { return !!state.globe; }
 
-  return { render, flyToRegion, markActive, clear, hasContent, daylightHost, isGlobe };
+  return { render, flyToRegion, markActive, clear, hasContent, daylightHost, isGlobe,
+           setTerrain, toggleTerrain, isTerrainOn, renderTerrain: drawTerrain,
+           currentMapKey };
 })();

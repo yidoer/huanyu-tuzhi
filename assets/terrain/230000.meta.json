@@ -1,0 +1,32 @@
+{
+  "name": "230000",
+  "bbox": [
+    121.1824,
+    43.4258,
+    135.0946,
+    53.5636
+  ],
+  "zoom": 9,
+  "tiles": {
+    "x": [
+      428,
+      448
+    ],
+    "y": [
+      165,
+      187
+    ]
+  },
+  "size": [
+    2688,
+    2944
+  ],
+  "attribution": "Terrain data: Mapzen terrain tiles (AWS Open Data), containing SRTM/GMTED2010 courtesy of the U.S. Geological Survey and ETOPO1 courtesy of NOAA.",
+  "generated": "2026-10-17",
+  "tileBbox": [
+    120.9375,
+    43.068888,
+    135.703125,
+    53.748711
+  ]
+}
