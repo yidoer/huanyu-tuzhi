@@ -94,8 +94,12 @@ const MapView = (() => {
     const svg = d3.select(el).append("svg")
       .attr("preserveAspectRatio", "xMidYMid meet");
 
+    // 层序：海洋底（svg 直接子节点，不吃缩放）→ root 内的球面 → 经纬网
+    // → 地势底图 → 陆块 → 昼夜 → 标注。
+    // 海洋底不能放进 root：root 吃 zoom 的 transform，平移/缩放时底色会
+    // 跟着走，边缘又露出页面米色。它铺的是 viewBox，与缩放无关。
+    const ocean = svg.append("rect").attr("class", "map-ocean");
     const root = svg.append("g").attr("class", "map-root");
-    // 顺序即层序：球面 → 经纬网 → 地势底图 → 陆块 → 昼夜 → 标注
     const sphere = root.append("path").attr("class", "globe-sphere");
     const grat = root.append("path").attr("class", "globe-graticule");
     const terrain = root.append("g").attr("class", "map-terrain");
@@ -116,7 +120,7 @@ const MapView = (() => {
     svg.call(zoom).on("dblclick.zoom", null);
 
     Object.assign(state, {
-      svg, root, sphere, grat, terrain, plates, daylight, labels, zoom, drag, el,
+      svg, root, ocean, sphere, grat, terrain, plates, daylight, labels, zoom, drag, el,
       gratData: d3.geoGraticule10(),
       terrainOn: true,          // 地势底图默认开（app.js 的按钮可切换）
     });
@@ -240,8 +244,12 @@ const MapView = (() => {
     if (state.globe) {
       projection = d3.geoOrthographic().clipAngle(90).precision(0.5);
     } else if (opts.level === WORLD_LEVEL) {
+      // 世界平面图：等距圆柱的世界框是 2.65:1（裁到 ±62° 左右），
+      // 宽屏容器约 1.75:1，fitExtent 保比例适配后上下必然留带。
+      // 留带由 .map-ocean 矩形铺成海色（见 style.css），不露页面底色；
+      // 不用非等比拉伸填满——那会把陆地压扁，轮廓失真。
       projection = d3.geoEquirectangular()
-        .fitExtent([[20, 20], [w - 20, h - 20]], WORLD_FRAME);
+        .fitExtent([[0, 0], [w, h]], WORLD_FRAME);
     } else {
       // fitExtent 只留小边距（不再 20px）：viewBox 已是全视口，
       // 大边距会让省份在画面里缩成一小块
@@ -275,7 +283,6 @@ const MapView = (() => {
     const vh = Math.max(bounds[1][1] - bounds[0][1] + PAD * 2, 1);
     state.svg.attr("viewBox", [vx, vy, vw, vh]);
     state.vb = [vx, vy, vw, vh];
-    el.style.setProperty("--map-aspect", String(vw / vh));
     // 平面视图的 w/h 即容器尺寸（fitExtent 已按它摆好投影）；
     // 球体视图仍以容器尺寸为准
     if (!state.globe) { state.w = w; state.h = h; }
@@ -288,7 +295,12 @@ const MapView = (() => {
 
     const reduce = prefersReduce();
 
-    // ---- 球面 / 经纬网 ----
+    // ---- 海洋底 / 球面 / 经纬网 ----
+    // 平面视图统一垫一层海色：世界图上下留带、超宽屏（21:9）上全国底图
+    // 过不了 180° 经线的那一条，都靠它收边，不会露出页面米色底。
+    state.ocean
+      .attr("x", vx).attr("y", vy).attr("width", vw).attr("height", vh)
+      .style("display", state.globe ? "none" : "");
     state.sphere.style("display", state.globe ? "" : "none")
       .attr("d", state.globe ? path({ type: "Sphere" }) : null);
     state.grat.style("display", state.globe ? "" : "none")
@@ -463,12 +475,16 @@ const MapView = (() => {
   /* ---------- 地势底图 ---------- */
   /**
    * 把预生成地形 PNG 贴进 mercator 视图。图片自身是 Web Mercator 平面
-   * 渲染（fetch_terrain.py 直拼），所以只需把 bbox 四角经投影定位即可。
+   * 渲染（fetch_terrain.py 直拼），所以只需把瓦片 bbox 四角经投影定位即可。
    * 球体/世界图不贴；加载失败静默（地图仍可看）。
    *
-   * 两层：全国 z7 底图（100000.png）垫满整个视口，其上叠省级 z9 精图。
-   * 只有省图时宽屏上省界之外是空页；全国图分辨率低但足以把画面铺满，
-   * 也让市/县级视图（无自己的地形）保住省级地势细节。
+   * 两层：全国 z6 底图（100000.png，覆盖东亚与西太平洋）垫满整个视口，
+   * 其上叠省级 z9 精图。
+   *
+   * 市级视图只垫全国底图、不叠省级精图：市域比省小一个量级，z9 精图
+   * 在市级视角被放大 4~5 倍，山影退化成明显的马赛克格子，比纯色底更难看。
+   * 全国 z6 放大后同样模糊，但它只是低对比度的底色，视觉上像一层淡纹理，
+   * 不会喧宾夺主——整屏有地势感且不露白边。
    */
   function drawTerrain() {
     if (!state.terrain) return;
@@ -477,13 +493,23 @@ const MapView = (() => {
     const meta = state.terrainMeta;
     if (!meta || state.globe || state.level === WORLD_LEVEL) return;
     if (!state.terrainOn) return;
-    const back = placeTerrainImage("100000", true);   // 全国底图（铺满视口）
-    if (ad) cutBackdropUnder(placeTerrainImage(ad, false), back);
+    // 两层先在全不透明下合成，再整组半透：底图铺满，精图按自身 alpha
+    // 羽化盖上去。这样整幅图的不透明度处处相同。
+    //
+    // 曾经的做法是两层各自 0.62 半透、底图再用精图 alpha 取反做遮罩——
+    // 过渡带里两层同时半透，合成覆盖率 1-(1-.62)²≈0.86，比两侧更实，
+    // 画面上是一条暗线（实测跨缝 190→188→199）。整组半透没有这个问题。
+    const g = state.terrain.append("g").attr("class", "terrain-layer");
+    placeTerrainImage("100000", true, g);             // 全国底图（铺满视口）
+    // 仅省级视图叠精图（meta 与本视图 adcode 一致才算）；全国视图两层
+    // 是同一张图，没必要叠。
+    if (ad && ad !== "100000" && state.terrainSharp !== false) {
+      placeTerrainImage(ad, false, g);
+    }
   }
 
-  /** 按投影贴一张地形 PNG；meta 缺失时异步取回再画（仅全国底图需要）。
-   *  返回所贴矩形（用户坐标），供底图挖洞定位。 */
-  function placeTerrainImage(ad, isBackdrop) {
+  /** 按投影贴一张地形 PNG；meta 缺失时异步取回再画（仅全国底图需要）。 */
+  function placeTerrainImage(ad, isBackdrop, parent) {
     const meta = isBackdrop ? (state.terrainBackdropMeta || null) : state.terrainMeta;
     if (!meta) {
       // 全国底图的 meta 由 setTerrainBackdrop 异步带入；拿到后重画一次
@@ -504,47 +530,11 @@ const MapView = (() => {
     const x = Math.min(...xs), y = Math.min(...ys);
     const w = Math.max(...xs) - x, h = Math.max(...ys) - y;
     if (w <= 0 || h <= 0) return null;
-    const img = state.terrain.append("image")
+    return (parent || state.terrain).append("image")
       .attr("href", `assets/terrain/${ad}.png`)
       .attr("x", x).attr("y", y).attr("width", w).attr("height", h)
       .attr("preserveAspectRatio", "none")
       .attr("class", isBackdrop ? "terrain-backdrop" : null);
-    return { x, y, w, h, img };
-  }
-
-  /**
-   * 让全国底图在省级精图处让位：用精图自身的 alpha 通道取反后作为
-   * 底图的亮度遮罩。两条渐变曲线来自同一张图，空间上完全对齐，
-   * 覆盖度在两层之间单调过渡，不会出现两层都半透而露出页面底色。
-   */
-  function cutBackdropUnder(rect, back) {
-    if (!rect || !back) return;
-    const defs = state.terrain.append("defs");
-    const mask = defs.append("mask")
-      .attr("id", "terrain-cut")
-      .attr("maskUnits", "userSpaceOnUse")
-      .attr("x", back.x).attr("y", back.y)
-      .attr("width", back.w).attr("height", back.h);
-    mask.append("rect")
-      .attr("x", back.x).attr("y", back.y)
-      .attr("width", back.w).attr("height", back.h)
-      .attr("fill", "white");
-    // 精图 alpha 取反（RGB := 1−A, A := 1）作为亮度遮罩：
-    // 精图越不透明处底图越隐形。sRGB 插值保证矩阵系数按原值算。
-    mask.append("image")
-      .attr("href", `assets/terrain/${state.terrainAd}.png`)
-      .attr("x", rect.x).attr("y", rect.y)
-      .attr("width", rect.w).attr("height", rect.h)
-      .attr("preserveAspectRatio", "none")
-      .attr("filter", "url(#terrain-inv-alpha)");
-    defs.append("filter")
-      .attr("id", "terrain-inv-alpha")
-      .attr("color-interpolation-filters", "sRGB")
-      .append("feColorMatrix")
-      .attr("type", "matrix")
-      .attr("values",
-        "0 0 0 -1 1  0 0 0 -1 1  0 0 0 -1 1  0 0 0 0 1");
-    back.img.attr("mask", "url(#terrain-cut)");
   }
 
   /** 取全国地形 meta 并重画底图（一次；404 时静默不垫）。 */
@@ -558,10 +548,19 @@ const MapView = (() => {
     }
   }
 
-  /** app.js：传入当前层级对应的省 adcode 与 meta，切换层级时先 setTerrain 再 render。 */
-  function setTerrain(ad, meta) {
+  /** app.js：传入当前层级对应的省 adcode 与 meta，切换层级时先 setTerrain 再 render。
+   *  sharp=false 表示当前视图比该省更细（市级）：只垫全国底图，不叠 z9 精图
+   *  （放大 4~5 倍会成马赛克）。 */
+  function setTerrain(ad, meta, sharp = true) {
     state.terrainAd = ad || null;
     state.terrainMeta = meta || null;
+    state.terrainSharp = sharp !== false;
+    // 样式钩子：省级视图叠 z9 精图，市级只垫全国底图（据此压低浓度）。
+    // 必须在这里设——app.js 是先 render 再 setTerrain，放在 render 里会慢一拍。
+    if (state.el) {
+      state.el.classList.toggle("is-province",
+        !state.globe && state.level !== WORLD_LEVEL && state.terrainSharp);
+    }
   }
   /** 地势开关（默认开）。返回切换后的状态。 */
   function toggleTerrain() {

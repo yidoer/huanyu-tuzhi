@@ -108,6 +108,106 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **The terrain basemap no longer leaves white space, and no longer turns the
+  sea into noise.** Thirteen separate user-visible defects, each found by
+  looking at a screenshot rather than at a flag:
+  - **Narrow screens left most of the viewport blank.** `.site-main` was
+    `height: calc(100vh - 58px - 44px)` and, under 900px, `.map-container` was
+    collapsed to `aspect-ratio: var(--map-aspect)`. On a 420x900 viewport the
+    map ended at ~390px and the rest of the page was bare background. The page
+    is now a flex column (header / map / footer) and the map takes whatever
+    height remains — measured at 420x900: 0px above, 0px below, map 758px tall.
+    `tools/check_terrain.cjs` asserts those two gaps.
+  - **The national view still showed beige bands left and right.** The backdrop
+    covered only China's own tile bounding box, and `fitExtent` fits that box to
+    the viewport, so fitting by aspect left the page background showing on both
+    sides (~20% at 1400x900) — the original complaint, unaddressed for the
+    national view. The backdrop now covers East Asia and the western Pacific
+    (`NATIONAL_EXTENT`, 11.25°E–180°E, 20°S–70°N) at z6 (3840x2816) instead of
+    China at z7: z6 covers four times the area for 9.6 MB rather than 30, and
+    still oversamples a 1400–1920px viewport about 1.8x. The western edge is a
+    z6 tile boundary chosen so the backdrop still covers a 3440x1440 (21:9)
+    viewport. Past 180°E the image simply stops (Web Mercator tiles cannot
+    cross the antimeridian), so on ultra-wide screens the remaining sliver is
+    covered by the `.map-ocean` rect, now shown under every flat view (it used
+    to be world-map only).
+  - **A missing source tile rendered as a solid sea-coloured rectangle.** The
+    grid's initial value is 0.0, which reads as sea, so one 404 among the z6
+    tiles put a 256px grey-blue box in the corner. Missing tiles are now filled
+    from the z−1 parent, upscaled 2x: half the resolution, but the right place
+    and the right tone. (In the event AWS was only failing intermittently — a
+    re-run with the tiles then cached built all 660/660 — but the fill stays as
+    the safety net.)
+  - **The flat world map left bands of page background top and bottom.** The
+    world frame is 2.65:1 and a widescreen container is ~1.75:1, so fitting by
+    aspect necessarily leaves bands. They are now painted with `.map-ocean`
+    (`#DDE7F3`) instead of the page background. The frame is **not** stretched
+    to fill — that would squash every landmass by 12%.
+  - **Bathymetry rendered as hillshade.** terrarium encodes the sea floor as
+    negative elevation (ETOPO1), and the generator shaded it like terrain; at
+    z9 the result was a grey-green speckle that dominated coastal provinces
+    (Hainan's whole frame was speckle). The sea is now flat `SEA`, matching
+    `.map-ocean` so the seam is invisible.
+  - **Coastlines were a dashed line of sea-coloured holes.** The sea test was
+    plain `e <= 0`, but terrarium quantises 0–1 m land to exactly 0 (Hong Kong's
+    New Territories and the Pearl River Delta reclamation are full of it) and
+    its near-shore plains carry ±1 m pixel noise with spurious −3/−9 blips
+    (Jiangsu). A sea pixel is now one that is `e <= 0` **and** 4-connected to
+    the image border: flood from the four edges, so inland depressions
+    (Turpan, −154 m) stay land. Hong Kong alone had 1,827 sea-coloured holes
+    before this; the remaining single-pixel fringe is removed by one 3×3
+    majority vote over the mask.
+  - **The hillshade ignored the slope it computed.** Horn's formula had
+    `cos(az)·sin(alt)` where `sin(alt)·cos(slope)` belongs, so `slope` was
+    calculated and never used — every non-flat pixel got the full 0–1 lighting
+    swing, and the 0/1 elevation alternation along a coast turned into
+    salt-and-pepper. It now uses the standard Lambert form and is normalised so
+    flat ground sits at 0.5 (the old formula's average, so overall brightness is
+    unchanged; the relief finally follows the terrain).
+  - **Downsampling was point sampling, which re-imported the noise.** The
+    render loop took every second pixel of a grid that had been filtered at full
+    resolution, so half the pixels — noise included — were simply dropped.
+    Analysis now happens at output resolution: 2×2 **block mean** first, then a
+    5×5 median restricted to the ±20 m band, then the sea flood and hillshade.
+    This is what actually removed the Hong Kong / Jiangsu dashed coast; the
+    filters alone did not.
+  - **Macau was a 11x upscale.** Every province used z9, but Macau spans 0.07°
+    — 128px of source stretched across 1400px. `pick_zoom()` now raises the
+    zoom until the source is at least 700px wide (capped at z9+6 = z15):
+    Beijing/Ningxia (z10), Tianjin/Shanghai (z11), Hong Kong (z12) and
+    Macau (z15) change; the other 28 provinces stay at z9, so the repository
+    does not grow tenfold.
+  - **The corrected hillshade was nearly invisible — the map looked blurry.**
+    Normalising the Lambert output to flat = 0.5 divided the shading by
+    `2·cos(alt)`, which cut its standard deviation from 0.354 (the old buggy
+    formula's, which was too strong for the wrong reason) to 0.032: a 1:1
+    scale pixel is ~4,300 m of ground at z6 and ~500 m at z9, so true slopes
+    are only a few degrees. The generator now applies a vertical exaggeration
+    that scales with pixel ground distance, `z_factor = 8·cell_m/500` — about
+    69 at z6 (plateaus and basins on the national map), 8 at z9 (province
+    ridges and valleys), 1 at z12 — and normalises by `2·sin(alt)` so flat
+    ground still sits at 0.5 and overall brightness is unchanged.
+  - **Macau's coastline was a white mesh.** From z13 the terrarium data is a
+    DSM that includes building roofs and streets, and reclaimed-land streets
+    sit at exactly 0 m, connected to the sea — the border flood painted whole
+    blocks sea-coloured. The sea mask is now decided at a coarser scale
+    (~60–70 m block mean) and then refined by the full-resolution `e <= 0`
+    test, so the flood cannot leak down a street while the coastline keeps its
+    real detail. Hillshade at z13+ is computed from a 3×3 mean of the grid, so
+    building-scale relief does not show up as a dirty pattern.
+  - **The city-level terrain was a mosaic.** City views were overlaying the
+    province's z9 image upscaled 4-5x. They now show only the national backdrop,
+    at 0.42 of the province opacity. A CSS class (`is-province`, set in
+    `setTerrain`) drives the difference.
+  - **The tile boundary showed as a dark vertical line.** The national
+    backdrop and the province image were each drawn at 0.62 opacity and the
+    backdrop was punched out by the province image's inverted alpha. In the
+    feather band both were semi-transparent at once, so their coverage summed
+    to `1-(1-0.62)² ≈ 0.86` — darker than either side (sampled across the seam:
+    190 → 188 → 199). Both images now live in one `<g class="terrain-layer">`
+    that is composited opaque and made translucent as a group, so opacity is
+    uniform everywhere; the seam sample is flat at 197.
+
 - **`store.js` no longer requests a boundary file it knows is absent.**
   `NO_CHILD` was a hand-maintained allowlist covering only Taiwan and Hubei's
   four province-direct units, and the request was otherwise suppressed by

@@ -54,6 +54,12 @@ html, body {
   text-rendering: optimizeLegibility;
 }
 
+/* 页面按「页头 / 地图 / 页脚」三段竖排：地图段吃掉剩余高度，
+ * 图幅永远等于可见区域，不会出现「地图缩成一条、下面大片空白」。
+ * 用 flex 而非 calc(100vh - 58px - 44px)：窄屏页脚会换行变高，
+ * 固定减法的结果会与实际不符。 */
+body { display: flex; flex-direction: column; }
+
 /* 背景柔光：两团低饱和光晕，给玻璃面板提供可折射的底 */
 body::before {
   content: "";
@@ -71,6 +77,7 @@ body::before {
 /* ---------- header ---------- */
 .site-header {
   height: 58px;
+  flex: 0 0 auto;
   background: var(--glass);
   -webkit-backdrop-filter: blur(20px) saturate(1.6);
   backdrop-filter: blur(20px) saturate(1.6);
@@ -116,7 +123,8 @@ body::before {
 /* ---------- layout ---------- */
 .site-main {
   display: block;
-  height: calc(100vh - 58px - 44px);   /* header + footer */
+  flex: 1 1 auto;          /* 吃掉页头与页脚之间的全部高度 */
+  min-height: 0;           /* flex 子项默认 min-height:auto 会被内容撑破 */
   overflow: hidden;
 }
 .map-stage {
@@ -211,10 +219,19 @@ body::before {
    板块本身是半透明的（--region），山影透过它显出地势起伏。
    浓度用变量控制，与昼夜层同一手法；关闭即 display:none（app.js 切换）。 */
 .map-terrain { pointer-events: none; }
-.map-terrain image { opacity: var(--terrain-strength, .62); }
-/* 全国 z7 底图铺满视口，淡一些——它只负责「省界之外不是空白」，
- * 视觉主角永远是省级 z9 精图与政区板块 */
-.map-terrain image.terrain-backdrop { opacity: calc(var(--terrain-strength, .62) * .72); }
+/* 浓度加在整组上，不加在每张图上：两层（全国 z6 底图 + 省级 z9 精图）
+ * 先在不透明状态合成，再整组半透。若各图分别半透，过渡带里两层叠加
+ * 的覆盖率是 1-(1-a)²，比两侧更实，画面上是一条暗线。 */
+.map-terrain .terrain-layer { opacity: var(--terrain-strength, .62); }
+/* 市级视图只垫全国底图（z6 放大十来倍，细节已不可辨）：再压低一档，
+ * 让它只作一层极淡的纹理，避免模糊的山影把板块和标注搅浑。 */
+.map-container:not(.is-province) .map-terrain .terrain-layer {
+  opacity: calc(var(--terrain-strength, .62) * .42);
+}
+/* 平面视图的底色：与地势图里的海面同色（fetch_terrain.py 的 SEA）。
+ * 世界图的上下留带、超宽屏上全国底图过不了 180° 经线的那一条，都靠它
+ * 收边；地势层关闭时，它也是整幅图的底。球体视图里由球面自己上色。 */
+.map-ocean { fill: #DDE7F3; }
 #btn-terrain.is-off { opacity: .45; text-decoration: line-through; }
 
 /* ---------- 球体视图 ---------- */
@@ -538,6 +555,7 @@ body::before {
 /* ---------- footer ---------- */
 .site-footer {
   height: 44px;
+  flex: 0 0 auto;
   background: var(--glass);
   -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
   border-top: 1px solid var(--edge);
@@ -549,15 +567,11 @@ body::before {
 
 /* ---------- 响应式 ---------- */
 @media (max-width: 900px) {
-  .site-main { height: auto; }
-  /* 地图多为宽扁形（省/市图 aspect ≈ 1.7）。竖屏下若让容器占满 76vh，
-   * 图会在中间缩成一条、上下留出几百像素空白。这里让地图区按内容宽高比
-   * 收拢（--map-aspect 由 map.js 写入），图幅即容器。 */
-  .map-stage { height: auto; }
-  .map-container {
-    aspect-ratio: var(--map-aspect, 1.6);
-    height: auto; max-height: 62vh; min-height: 240px;
-  }
+  /* 窄屏仍让地图吃掉全部剩余高度。投影按容器实时适配（map.js 的
+   * fitExtent），竖屏下省图只会变窄、不会缩成一条；此前按
+   * --map-aspect 收拢容器的做法会把视口下方整块留白。 */
+  .map-stage { height: 100%; }
+  .map-container { height: 100%; }
   /* 浮窗与背景虚化层脱离地图区，改为占满视口——
    * 否则地图区收窄后，对话框会被压在一条很矮的区域里。 */
   .place-panel {

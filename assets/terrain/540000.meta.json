@@ -6,6 +6,12 @@
     99.1162,
     36.4833
   ],
+  "tileBbox": [
+    78.046875,
+    26.431228,
+    99.140625,
+    36.597889
+  ],
   "zoom": 9,
   "tiles": {
     "x": [
@@ -22,11 +28,5 @@
     2176
   ],
   "attribution": "Terrain data: Mapzen terrain tiles (AWS Open Data), containing SRTM/GMTED2010 courtesy of the U.S. Geological Survey and ETOPO1 courtesy of NOAA.",
-  "generated": "2026-10-17",
-  "tileBbox": [
-    78.046875,
-    26.431228,
-    99.140625,
-    36.597889
-  ]
+  "generated": "2026-10-17"
 }

@@ -6,27 +6,27 @@
     117.5146,
     41.0608
   ],
-  "zoom": 9,
-  "tiles": {
-    "x": [
-      420,
-      423
-    ],
-    "y": [
-      191,
-      194
-    ]
-  },
-  "size": [
-    512,
-    512
-  ],
-  "attribution": "Terrain data: Mapzen terrain tiles (AWS Open Data), containing SRTM/GMTED2010 courtesy of the U.S. Geological Survey and ETOPO1 courtesy of NOAA.",
-  "generated": "2026-10-17",
   "tileBbox": [
     115.3125,
     39.368279,
-    118.125,
-    41.508577
-  ]
+    117.773438,
+    41.244772
+  ],
+  "zoom": 10,
+  "tiles": {
+    "x": [
+      840,
+      846
+    ],
+    "y": [
+      383,
+      389
+    ]
+  },
+  "size": [
+    896,
+    896
+  ],
+  "attribution": "Terrain data: Mapzen terrain tiles (AWS Open Data), containing SRTM/GMTED2010 courtesy of the U.S. Geological Survey and ETOPO1 courtesy of NOAA.",
+  "generated": "2026-10-17"
 }

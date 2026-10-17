@@ -29,3 +29,6 @@ desktop.ini
 
 # terrain tile cache (regenerable via tools/fetch_terrain.py)
 tools/_terrain_cache/
+
+# 本机 CDN 不可达时的离线验证缓存（tools/route_cdn.cjs 使用）
+tools/_cdn/

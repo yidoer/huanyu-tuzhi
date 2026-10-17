@@ -307,9 +307,21 @@
     return "world";
   }
 
-  function nameOf(id) {    if (id === "world") return "世界";
+  function nameOf(id) {
+    if (id === "world") return "世界";
     const it = indexMap.get(id);
     return it ? it.name : id;
+  }
+
+  /** 任一 adcode 所属的省级 adcode（410102 → 410000）。用于找地形 PNG。 */
+  function provinceOf(id) {
+    if (!/^\d{6}$/.test(String(id))) return null;
+    let cur = String(id);
+    for (let i = 0; i < 3 && cur && cur !== "world"; i++) {
+      if (cur.endsWith("0000")) return cur;
+      cur = parentOf(cur);
+    }
+    return null;
   }
 
   // ---------- 面包屑 ----------
@@ -427,12 +439,15 @@
         hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
         onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
       });
-      // 地势底图：省/市级 mercator 视图下垫预生成山影（assets/terrain/）。
-      // 当前视图本身就是某个省（id 为省级 adcode）→ 用它自己的地形；
-      // 否则（中国/世界/无地形）不贴。meta 404 时 setTerrain(null) 即静默。
+      // 地势底图：任何平面视图都用全国底图铺满视口，省界之外不再露白底。
+      // 省级视图叠本省 z9 精图（sharp=true）；市/县级视图只垫全国底图——
+      // z9 在市级视角被放大 4~5 倍，山影会退化成马赛克格子。
+      // meta 404 时 setTerrain(null) 即静默，只剩全国底图。
       if (!isWorld && /^[0-9]{6}$/.test(id)) {
-        const tmeta = await Store.terrainMeta(id);
-        MapView.setTerrain(tmeta ? id : null, tmeta);
+        const provAd = provinceOf(id);
+        const sharp = provAd === id;          // 视图本身就是省 → 叠精图
+        const tmeta = provAd ? await Store.terrainMeta(provAd) : null;
+        MapView.setTerrain(tmeta ? provAd : null, tmeta, sharp);
       } else {
         MapView.setTerrain(null, null);
       }
@@ -494,10 +509,10 @@
     // 区县末端（如 410102 中原区）的 pid 是市 410100，市图没有自己的
     // 省级地形 PNG——沿 parentOf 再上一层找省级 adcode。
     if (!isWorld && /^[0-9]{6}$/.test(pid)) {
-      const provAd = pid.endsWith("0000") ? pid : parentOf(pid);
-      const tmeta = (provAd && /^[0-9]{6}$/.test(provAd))
-        ? await Store.terrainMeta(provAd) : null;
-      MapView.setTerrain(tmeta ? provAd : null, tmeta);
+      const provAd = provinceOf(pid);
+      const sharp = provAd === pid;          // 父级本身就是省 → 叠精图
+      const tmeta = provAd ? await Store.terrainMeta(provAd) : null;
+      MapView.setTerrain(tmeta ? provAd : null, tmeta, sharp);
     } else {
       MapView.setTerrain(null, null);
     }
