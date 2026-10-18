@@ -7,7 +7,98 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (interface polish)
+
+- **The map now uses the paper palette.** The sea is `--map-sea` (`#E7E6DC`)
+  on the flat map and `--globe-sea` (`#E1DFD1`) on the globe — the globe is
+  darker so its edge still reads without a terrain image behind it. The
+  pre-rendered terrain tiles are warmed at display time with
+  `saturate(.7) sepia(.25) hue-rotate(10deg) brightness(.94) contrast(1.02)`
+  instead of being re-encoded: the 366 tiles stay byte-identical, and the
+  unfilled area around the tiles matches the sea inside them (the filter takes
+  the tiles' `221,231,243` to about `231,230,220`). Terrain opacity is
+  `--terrain-strength` (`.66`), multiplied by `.42` when the view has no sharp
+  image of its own.
+- **Floating surfaces are liquid glass on rice paper.** The header, footer,
+  place panel, map tooltip, map hint and daylight bar share `--glass`
+  (`rgba(251,248,240,.70)`) over `backdrop-filter: blur(18px) saturate(1.45)`,
+  with `blur(26px) saturate(1.55)` for the two large panels. The paper body
+  itself stays opaque; the glass is only the layer that floats over the map.
+- **The header is 52 px and mostly transparent.** Down from 58 px. Ghost
+  buttons lost their borders until hover, so the bar reads as one strip of
+  paper over the map. `z-index` is 20 rather than 30 so that on narrow screens
+  the place panel (`25`) and its scrim (`24`) still cover the header.
+- **The footer no longer carries the attribution list.** Three long source
+  links moved to `about.html`; the footer is a single glass strip, 38 px, with
+  one link (「关于本志与数据来源」) and the entry count.
+- **On the globe, only a drag that starts on the sphere rotates it.** With the
+  sphere pinned to the centre of the viewport there is no pan to perform on
+  blank space, and the old behaviour — every drag rotating, because
+  `geoOrthographic.invert()` returns a finite coordinate outside the disc —
+  felt like grabbing air. `dragStart()` now tests the pointer against the
+  projected radius and does nothing outside it; the cursor is `default` off
+  the sphere, `pointer` over regions, and `grabbing` only during a real drag.
+  The tooltip is hidden at drag start instead of hanging over ground that has
+  moved away. Touch events, which carry no `clientX/Y`, fall back to d3's
+  element coordinates rather than throwing.
+- **The daylight panel withdraws after 12 s of inactivity.** Activity means
+  pointer, wheel, keyboard or control input *on the panel*; rotating the globe
+  next to it does not keep it open. Movement is throttled to one timer rebuild
+  per 0.9 s. Playback suspends the timer (collapsing mid-animation would cut
+  the animation), and stopping playback restarts it.
+- **The map hint fades to 28% after eight seconds**, and returns on hover or
+  after a view switch. Its globe wording now matches the interaction:
+  「拖动球面旋转 · 滚轮缩放 · 点击下钻」.
+- **Header state is set in every render branch.** Deep links to a leaf county
+  and entries without boundaries used to keep the world view's button state —
+  the globe toggle stayed visible after leaving the world, and 「世界」 stayed
+  hidden. Both branches now call `updateViewBtn(false)` and `dlShowBar(false)`,
+  and 「世界」 is hidden on the world view itself, where it is a no-op.
+
+### Added (interface polish)
+
+- **`about.html`, a standalone project page.** The attribution that used to
+  sit in the footer now has room: what the project is, the source for each
+  data layer (S0 boundaries from DataV and Natural Earth, Taiwan from the
+  Ministry of the Interior via `taiwan-atlas`, terrain from Mapzen's AWS open
+  data over SRTM/GMTED2010/ETOPO1, S1 registers from ihchina.cn, S2 prose from
+  Chinese Wikipedia, images from Wikimedia Commons, D3 and topojson-client),
+  the three status levels and the fact that no entry has reached 已核实 yet,
+  current progress, and a full licence and acknowledgement list with links. It
+  shares `style.css` and is reachable from the header and the footer.
+- **Narrow-screen header rules.** Under 640 px the logo text and the header's
+  「关于」 link are hidden, and the ghost buttons tighten their padding, so the
+  breadcrumb keeps about 195–225 px instead of overflowing.
+
 ### Added
+
+- **Taiwan drill-down: 22 county-level units, generated from the Ministry of the
+  Interior's boundaries.** DataV has no `710000` file, so Taiwan used to dead-end
+  at the province. `tools/build_taiwan.py` decodes taiwan-atlas's TopoJSON
+  (`counties-10t.json`, derived from data.gov.tw dataset 7442 at 1:10000), rewinds
+  the quantized arcs into GeoJSON, derives each unit's center from its largest
+  polygon, and writes `geo/710000.json` plus 22 `data/places/7100xx.json` entries.
+  The units occupy the `city` level (Taiwan has no prefecture tier), matching the
+  Hong Kong/Macau precedent. Adcodes `710001`–`710022` are site-local — GB/T 2260
+  has no codes for Taiwan's counties — ordered by the official 5-digit COUNTYCODE,
+  which is preserved in each feature's `countyCode`. `store.js` no longer lists
+  710000 as terminal.
+- **City-level terrain images.** `fetch_terrain.py --cities` renders 331 city
+  images at a 900px target width (z9×6, z10×29, z11×106, z12×32, z13×2; median
+  140 KB). Province images are no longer stretched 4–5× when drilling into a city,
+  which is what made county views look like mosaic tiles.
+- **WebP terrain (Pillow `method=5`, quality 88).** PNG's RGBA rate of ~1 B/px put
+  province images at 139 MB and would have put 331 city images at a further
+  380 MB. WebP drops the province/national set to 16 MB and the whole
+  `assets/terrain/` directory to about 100 MB, with a lossless alpha channel and
+  1–2 RGB mean error. `meta.file` records the extension, and `map.js` reads it
+  instead of concatenating `.png`.
+- **Claude rice-paper theme.** A paper-coloured base (`--bg` #F4EFE4 and
+  `--paper` #FBF8F0), an SVG `feTurbulence` grain at 4%, serif headings, ink
+  `#2A251F`, terracotta `#C2603C` and olive `#77805F`, and 10/6 px radii. The
+  terrain layer's opacity is a single variable (`--terrain-strength`),
+  multiplied by 0.42 when the view has no sharp image of its own
+  (`has-sharp-terrain`).
 
 - **Progress snapshot for whoever picks this up next (in-repo, not in a note).**
   Measured 2026-10-15, because the honest answer to "is China complete?" is no, and

@@ -1,58 +1,90 @@
-/* 寰宇图志 — 全站样式（Claude 浅色系 · 液态玻璃）
+/* 寰宇图志 — 全站样式（Claude 米纸 · 液态玻璃）
  *
- * 配色取 Claude 的暖调浅色：奶油底 + 墨色文字 + Claude 橙点缀。
- * 半透明磨砂玻璃面板，光影层次分明、界面干净。
+ * 底色取米纸的暖白，正文用墨色，分隔线是一道淡褐色的纸边。
+ * 纸面纹理由 body::before 的一层极淡噪点铺成。
+ * 悬浮在画面上的一层（页头、条目浮窗、提示、昼夜面板）用半透明米纸
+ * + backdrop-filter 做液态玻璃：下面的地图仍隐约可见，纸的暖调不丢。
+ * 标题用宋体，正文仍用黑体——像一册纸本图志。
  * 仅用 transform / opacity 做过渡，遵守 prefers-reduced-motion。
  */
 
 :root {
-  /* 底色与文字（Claude 暖白） */
-  --bg:          #FAF9F5;
-  --bg-deep:     #F0EEE6;
-  --ink:         #1F1E1D;
-  --ink-dim:     #6B6862;
-  --ink-faint:   #9A968D;
+  /* 纸与墨 */
+  --bg:          #F4EFE4;
+  --bg-deep:     #EAE3D3;
+  --paper:       #FBF8F0;
+  --paper-2:     #F7F2E6;
+  --ink:         #2A251F;
+  --ink-dim:     #6E6559;
+  --ink-faint:   #A79C8A;
 
-  /* 玻璃 */
-  --glass:       rgba(255, 255, 255, .62);
-  --glass-2:     rgba(255, 255, 255, .84);
-  --glass-line:  rgba(255, 255, 255, .92);
-  --edge:        rgba(31, 30, 29, .13);
-  --edge-soft:   rgba(31, 30, 29, .075);
+  /* 纸边与投影 */
+  --rule:        #D9CFBA;
+  --rule-soft:   #E7DFCE;
+  --edge:        rgba(42, 37, 31, .18);
+  --edge-soft:   rgba(42, 37, 31, .09);
 
-  /* 主题色：Claude 橙 / 柔和橄榄 */
-  --accent:      #D97757;
-  --accent-soft: rgba(217, 119, 87, .14);
-  --accent-2:    #7C8B6F;
-  --accent-2-soft: rgba(124, 139, 111, .16);
-  --danger:      #B4573F;
+  /* 主题色：陶土红（Claude 橙）/ 橄榄 */
+  --accent:      #C2603C;
+  --accent-deep: #9E4A2C;
+  --accent-soft: rgba(194, 96, 60, .12);
+  --accent-2:    #77805F;
+  --accent-2-soft: rgba(119, 128, 95, .14);
+  --danger:      #A9442E;
 
   /* 板块 */
-  --region:      rgba(186, 176, 158, .30);
-  --region-hi:   rgba(255, 255, 255, .95);
-  --region-on:   rgba(217, 119, 87, .9);
+  --region:      rgba(150, 132, 104, .26);
+  --region-hi:   rgba(194, 96, 60, .16);
+  --region-on:   rgba(194, 96, 60, .34);
 
-  /* 形状与阴影（暖调阴影） */
-  --radius:      16px;
-  --radius-sm:   10px;
-  --shadow-lg:   0 20px 50px -20px rgba(60, 50, 40, .38), 0 2px 8px rgba(60, 50, 40, .05);
-  --shadow-sm:   0 6px 18px -8px rgba(60, 50, 40, .28);
-  --ring:        0 0 0 3px rgba(217, 119, 87, .35);
+  /* 地图用色：与米纸同一暖调，不再用冷蓝海面。
+   * --map-sea 取地势图经 CSS 暖色滤镜后的海色（fetch_terrain.py 的 SEA
+   * 221,231,243 经 saturate(.7) sepia(.25) hue-rotate(10deg) brightness(.94)
+   * contrast(1.02) 后约为 231,230,220），平面图未铺到的地方与图内海面
+   * 因此没有色差。球体没有地势图，海色再压深一档，才看得出球缘。 */
+  --map-sea:     #E7E6DC;
+  --globe-sea:   #E1DFD1;
+  --map-filter:  saturate(.7) sepia(.25) hue-rotate(10deg) brightness(.94) contrast(1.02);
+  /* 地势层的浓度。暖色滤镜把海面与平原的色差从 49 压到约 30，
+   * 略提一档，海岸线与河谷仍读得出来。 */
+  --terrain-strength: .66;
+
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", "STSong", Georgia, serif;
+  --sans:  "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, sans-serif;
+
+  /* 形状与阴影（纸页的轻投影） */
+  --radius:      10px;
+  --radius-sm:   6px;
+  --shadow-lg:   0 22px 52px -30px rgba(70, 52, 30, .55), 0 2px 0 rgba(255, 255, 255, .5) inset;
+  --shadow-sm:   0 4px 14px -8px rgba(70, 52, 30, .42);
+  --ring:        0 0 0 2px var(--paper), 0 0 0 4px rgba(194, 96, 60, .45);
+
+  /* 液态玻璃：半透明米纸 + 背景模糊。只用于「浮在图上」的那一层，
+   * 纸本正文仍是实心纸页——两层质感各司其职。 */
+  --glass:        rgba(251, 248, 240, .70);
+  --glass-2:      rgba(251, 248, 240, .84);
+  --glass-line:   rgba(217, 207, 186, .72);
+  --glass-blur:   blur(18px) saturate(1.45);
+  --glass-blur-lg: blur(26px) saturate(1.55);
+  --glass-shadow: 0 16px 40px -26px rgba(70, 52, 30, .52),
+                  0 1px 0 rgba(255, 255, 255, .55) inset;
 }
 
 * { box-sizing: border-box; }
 
+html { background: var(--bg); }
+
 html, body {
   margin: 0; padding: 0;
   height: 100%;
-  background: var(--bg);
   color: var(--ink);
-  font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, sans-serif;
+  font-family: var(--sans);
   font-size: 15px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
+body { background: transparent; }
 
 /* 页面按「页头 / 地图 / 页脚」三段竖排：地图段吃掉剩余高度，
  * 图幅永远等于可见区域，不会出现「地图缩成一条、下面大片空白」。
@@ -60,45 +92,57 @@ html, body {
  * 固定减法的结果会与实际不符。 */
 body { display: flex; flex-direction: column; }
 
-/* 背景柔光：两团低饱和光晕，给玻璃面板提供可折射的底 */
+/* 米纸底：一层极淡的噪点（feTurbulence，180px 拼贴）+ 两团几乎看不见的暖光。
+ * 噪点压在 3.5% 不透明度，只提供纸面的颗粒感，不参与任何布局。 */
 body::before {
   content: "";
   position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    radial-gradient(58% 46% at 16% 12%, rgba(217, 119, 87, .12), transparent 62%),
-    radial-gradient(52% 48% at 88% 82%, rgba(124, 139, 111, .12), transparent 60%),
-    linear-gradient(160deg, var(--bg), var(--bg-deep));
+  background-color: var(--bg);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23p)' opacity='.04'/%3E%3C/svg%3E"),
+    radial-gradient(46% 38% at 14% 8%, rgba(194, 96, 60, .05), transparent 64%),
+    radial-gradient(44% 40% at 86% 92%, rgba(119, 128, 95, .05), transparent 62%),
+    linear-gradient(165deg, rgba(255, 253, 246, .55), rgba(234, 227, 211, .35));
 }
 
-::selection { background: var(--accent-soft); }
+::selection { background: rgba(194, 96, 60, .22); }
 
 :focus-visible { outline: none; box-shadow: var(--ring); border-radius: 6px; }
 
 /* ---------- header ---------- */
+/* 页头收窄一档（58 → 52）并做成半透明玻璃：地图向上多出一条，
+ * 纸的底色与噪点透过来，页头不再像一条实心色带压在图册上。 */
 .site-header {
-  height: 58px;
+  height: 52px;
   flex: 0 0 auto;
   background: var(--glass);
-  -webkit-backdrop-filter: blur(20px) saturate(1.6);
-  backdrop-filter: blur(20px) saturate(1.6);
-  border-bottom: 1px solid var(--edge);
-  position: sticky; top: 0; z-index: 30;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--glass-line);
+  box-shadow: 0 14px 34px -30px rgba(70, 52, 30, .7),
+              0 1px 0 rgba(255, 255, 255, .6) inset;
+  /* 20 而非更高：窄屏上条目浮窗改为 position:fixed 会盖住页头，
+   * 层序必须是 页头(20) < 遮罩(24) < 浮窗(25)。 */
+  position: sticky; top: 0; z-index: 20;
 }
 .header-inner {
   height: 100%; max-width: 1680px; margin: 0 auto; padding: 0 18px;
   display: flex; align-items: center; gap: 16px;
 }
 .site-logo {
-  display: flex; align-items: center; gap: 9px;
-  text-decoration: none; color: var(--ink); font-weight: 700; letter-spacing: .06em;
+  display: flex; align-items: center; gap: 8px;
+  text-decoration: none; color: var(--ink);
+  font-family: var(--serif); font-weight: 700; font-size: 16px; letter-spacing: .12em;
   flex-shrink: 0;
 }
 .logo-mark {
-  width: 30px; height: 30px; border-radius: 9px;
-  background: linear-gradient(145deg, #E08E6E, var(--accent));
-  color: #FFF7F2;
-  display: grid; place-items: center; font-size: 17px; font-weight: 900;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55), 0 4px 10px -3px rgba(217, 119, 87, .55);
+  width: 27px; height: 27px; border-radius: 6px;
+  background: var(--accent);
+  color: #FFF9F1;
+  display: grid; place-items: center;
+  font-family: var(--serif); font-size: 15px; font-weight: 700;
+  border: 1px solid var(--accent-deep);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .28) inset;
 }
 .breadcrumb { flex: 1; display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--ink-dim); overflow-x: auto; white-space: nowrap; }
 .breadcrumb::-webkit-scrollbar { display: none; }
@@ -107,18 +151,19 @@ body::before {
 .breadcrumb .sep { opacity: .45; }
 .breadcrumb .cur { color: var(--ink); font-weight: 600; }
 
-.header-actions { display: flex; gap: 8px; flex-shrink: 0; }
+.header-actions { display: flex; gap: 6px; flex-shrink: 0; }
 .ghost-btn {
-  background: var(--glass-2);
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  background: transparent;
   color: var(--ink-dim);
-  border: 1px solid var(--glass-line); border-radius: 10px;
-  padding: 6px 14px; font-size: 13px; cursor: pointer; font-family: inherit;
-  box-shadow: 0 1px 2px rgba(60, 50, 40, .05);
-  transition: color .18s, border-color .18s, transform .18s, box-shadow .18s;
+  border: 1px solid transparent; border-radius: var(--radius-sm);
+  padding: 5px 11px; font-size: 12.5px; cursor: pointer; font-family: inherit;
+  text-decoration: none;            /* about.html 里用 <a> 扮成同样的按钮 */
+  transition: color .18s, border-color .18s, background .18s;
 }
-.ghost-btn:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); box-shadow: var(--shadow-sm); }
-.ghost-btn:active { transform: translateY(0); }
+.ghost-btn:hover { color: var(--accent); border-color: var(--rule); background: var(--accent-soft); }
+.ghost-btn:active { background: rgba(194, 96, 60, .2); }
+/* 处于「已开启」状态的按钮（地势）给一层很淡的纸色，与普通按钮区分 */
+.ghost-btn[aria-pressed="true"] { color: var(--ink); background: var(--paper-2); border-color: var(--rule-soft); }
 
 /* ---------- layout ---------- */
 .site-main {
@@ -129,17 +174,21 @@ body::before {
 }
 .map-stage {
   position: relative; width: 100%; height: 100%;
-  background:
-    radial-gradient(70% 60% at 50% 40%, rgba(255, 255, 255, .35), transparent 70%);
+  background: var(--bg-deep);
 }
 .map-container { width: 100%; height: 100%; }
 .map-container svg { display: block; width: 100%; height: 100%; }
+/* 球体：只有球面上按下才抓起地球（map.js 的 dragStart 判定落点），
+ * 球外空白不响应，光标也不该给抓取的暗示。 */
+.map-container.is-globe svg { cursor: default; }
+.map-container.is-globe .region { cursor: pointer; }
+.map-container.is-globe.is-grabbing svg { cursor: grabbing; }
 
 /* ---------- 板块（地图区域）---------- */
 .region {
   fill: var(--region);
   /* 轮廓要压得住地势底图：太浅（.075）会被山影吃掉，读不出政区 */
-  stroke: var(--edge);
+  stroke: rgba(60, 48, 34, .34);
   stroke-width: .9px;
   cursor: pointer;
   transform-box: fill-box;
@@ -148,29 +197,29 @@ body::before {
 }
 .region:hover {
   fill: var(--region-hi);
-  stroke: var(--edge);
-  stroke-width: .8px;
+  stroke: var(--accent);
+  stroke-width: .9px;
   transform: translateY(-2px);
-  filter: drop-shadow(0 8px 16px rgba(60, 50, 40, .24));
+  filter: drop-shadow(0 6px 12px rgba(70, 52, 30, .26));
 }
 .region.active {
   fill: var(--region-on);
-  stroke: var(--accent);
+  stroke: var(--accent-deep);
   stroke-width: 1.1px;
 }
 /* 未收录条目：降饱和到「纸面」层级，与可点击区域明确区分。
  * 只调 fill，不调 opacity——opacity 由入场动画内联控制，
  * 且 .region:hover 的 fill 需要能盖回来（同属性、后者优先）。 */
-.region.no-entry { cursor: default; fill: rgba(186, 176, 158, .13); stroke: var(--edge-soft); }
-.region.no-entry:hover { transform: none; filter: none; fill: rgba(186, 176, 158, .13); }
+.region.no-entry { cursor: default; fill: rgba(150, 132, 104, .10); stroke: var(--edge-soft); }
+.region.no-entry:hover { transform: none; filter: none; fill: rgba(150, 132, 104, .10); }
 
 .map-tooltip {
   position: absolute; pointer-events: none; z-index: 20;
   background: var(--glass-2); color: var(--ink);
-  -webkit-backdrop-filter: blur(14px) saturate(1.5);
-  backdrop-filter: blur(14px) saturate(1.5);
-  border: 1px solid var(--glass-line); border-radius: 9px;
-  padding: 4px 11px; font-size: 13px; box-shadow: var(--shadow-sm);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-line); border-radius: var(--radius-sm);
+  padding: 4px 11px; font-size: 13px; box-shadow: var(--glass-shadow);
   transform: translate(-50%, -140%);
 }
 .map-status {
@@ -184,10 +233,18 @@ body::before {
 .map-hint {
   position: absolute; right: 14px; bottom: 14px; z-index: 10;
   font-size: 12px; color: var(--ink-dim);
-  background: var(--glass); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
-  border: 1px solid var(--glass-line); border-radius: 10px; padding: 4px 12px;
-  box-shadow: var(--shadow-sm);
+  background: var(--glass-2);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-line); border-radius: var(--radius-sm);
+  padding: 4px 12px; box-shadow: var(--glass-shadow);
+  transition: opacity .5s ease;
 }
+/* 提示只给新读者看：切换视图后亮 8 秒，然后自己淡下去（app.js 的 flashHint）。
+ * 仍留一层很淡的影子，鼠标移上去即恢复；不直接 display:none，
+ * 免得读者回头找它时以为提示没了。 */
+.map-hint.is-faded { opacity: .28; }
+.map-hint.is-faded:hover { opacity: 1; }
 /* 昼夜按钮在左下角、提示在右下角，二者不再相叠；窄屏面板会铺满，
  * 故窄屏下隐藏提示。 */
 @media (max-width: 900px) {
@@ -197,15 +254,23 @@ body::before {
   .header-actions { gap: 6px; }
   .ghost-btn { padding: 6px 10px; font-size: 12px; }
 }
+/* 手机宽度：顶栏放不下「logo 文字 + 面包屑 + 四个按钮」。面包屑是方位感，
+ * 留下；logo 只留方印，「关于」只在页脚出现（页脚入口仍在）。 */
+@media (max-width: 640px) {
+  .logo-text { display: none; }
+  .header-actions a[href="about.html"] { display: none; }
+  .ghost-btn { padding: 6px 9px; }
+  .site-logo { letter-spacing: 0; }
+}
 .map-label {
   fill: var(--ink); font-size: 11px; pointer-events: none;
   text-anchor: middle; paint-order: stroke;
-  stroke: rgba(255, 255, 255, .9); stroke-width: 2.6px; stroke-linejoin: round;
+  stroke: rgba(251, 248, 240, .92); stroke-width: 2.6px; stroke-linejoin: round;
 }
 
 /* ---------- 昼夜图层 ---------- */
 /* 夜色与晨昏蒙影叠在陆块之上、标注之下。用深蓝墨色而非纯黑，
- * 与暖白底子调和，读起来像「入夜」而不是「蒙了一层灰」。 */
+ * 与暖纸底子调和，读起来像「入夜」而不是「蒙了一层灰」。 */
 .daylight { pointer-events: none; }
 .dl-night { fill: #16233C; opacity: calc(var(--dl-strength, .55) * 1); }
 /* 蒙影三层：从昼夜界线向内逐层加深，交界处因此有柔和的过渡带。 */
@@ -219,31 +284,39 @@ body::before {
    板块本身是半透明的（--region），山影透过它显出地势起伏。
    浓度用变量控制，与昼夜层同一手法；关闭即 display:none（app.js 切换）。 */
 .map-terrain { pointer-events: none; }
-/* 浓度加在整组上，不加在每张图上：两层（全国 z6 底图 + 省级 z9 精图）
+/* 浓度加在整组上，不加在每张图上：两层（全国 z6 底图 + 本级精图）
  * 先在不透明状态合成，再整组半透。若各图分别半透，过渡带里两层叠加
  * 的覆盖率是 1-(1-a)²，比两侧更实，画面上是一条暗线。 */
-.map-terrain .terrain-layer { opacity: var(--terrain-strength, .62); }
-/* 市级视图只垫全国底图（z6 放大十来倍，细节已不可辨）：再压低一档，
- * 让它只作一层极淡的纹理，避免模糊的山影把板块和标注搅浑。 */
-.map-container:not(.is-province) .map-terrain .terrain-layer {
-  opacity: calc(var(--terrain-strength, .62) * .42);
+/* 暖色滤镜：地势图按冷蓝海面渲染（fetch_terrain.py 的 SEA），与米纸底子
+ * 撞色。这里整体拉到暖灰（海 #E7E6DC、平原 #CACBB6、千米 #D3C6A1），
+ * 与 --map-sea 同色，图内图外看不出接缝。
+ * 滤镜只改显示，不改文件——check_terrain.cjs 的海岸线断言读的是 WebP
+ * 原始像素，因此不受影响；若要改图片本身，须同步那份断言。 */
+.map-terrain .terrain-layer {
+  opacity: var(--terrain-strength, .66);
+  filter: var(--map-filter);
 }
-/* 平面视图的底色：与地势图里的海面同色（fetch_terrain.py 的 SEA）。
+/* 没有本级精图时（回退到省图、或只有全国底图）再压低一档：
+ * 从上一级放大的山影只作淡纹理，避免模糊的明暗把板块和标注搅浑。 */
+.map-container:not(.has-sharp-terrain) .map-terrain .terrain-layer {
+  opacity: calc(var(--terrain-strength, .66) * .42);
+}
+/* 平面视图的底色：与地势图里的海面同色（见 :root 的 --map-sea）。
  * 世界图的上下留带、超宽屏上全国底图过不了 180° 经线的那一条，都靠它
  * 收边；地势层关闭时，它也是整幅图的底。球体视图里由球面自己上色。 */
-.map-ocean { fill: #DDE7F3; }
+.map-ocean { fill: var(--map-sea); }
 #btn-terrain.is-off { opacity: .45; text-decoration: line-through; }
 
 /* ---------- 球体视图 ---------- */
-.globe-sphere { fill: #DDE7F3; stroke: var(--edge); stroke-width: .8px; }
-.globe-graticule { fill: none; stroke: rgba(31, 30, 29, .10); stroke-width: .4px; }
+.globe-sphere { fill: var(--globe-sea); stroke: rgba(90, 74, 52, .26); stroke-width: .8px; }
+.globe-graticule { fill: none; stroke: rgba(42, 37, 31, .10); stroke-width: .4px; }
 /* 球体上陆海对比要更明显：平面图靠 stroke 分辨区域，球体上没有边框可依。
  * 未收录的国家也画成陆地色——它们是地图的一部分，不该因为「本站还没有它的
  * 条目」而显得像空白。但「有条目、可点进去」的国家要更暖更深一档，
  * 否则读者无从知道哪里能点（球体上只有中国等极少数国家有条目）。 */
-.map-container.is-globe .region { fill: rgba(150, 136, 112, .50); stroke: rgba(31, 30, 29, .22); }
-.map-container.is-globe .region:not(.no-entry) { fill: rgba(198, 150, 106, .78); stroke: rgba(140, 92, 56, .45); }
-.map-container.is-globe .region:hover { fill: rgba(217, 119, 87, .72); }
+.map-container.is-globe .region { fill: rgba(150, 136, 112, .50); stroke: rgba(42, 37, 31, .22); }
+.map-container.is-globe .region:not(.no-entry) { fill: rgba(190, 147, 104, .78); stroke: rgba(120, 76, 44, .45); }
+.map-container.is-globe .region:hover { fill: rgba(194, 96, 60, .72); }
 .map-container.is-globe .region.no-entry { fill: rgba(150, 136, 112, .50); cursor: default; }
 .map-container.is-globe .region.no-entry:hover { fill: rgba(150, 136, 112, .50); }
 .map-container.is-globe .region.active { fill: var(--region-on); }
@@ -264,13 +337,13 @@ body::before {
   display: inline-flex; align-items: center; gap: 6px;
   padding: 7px 13px; font-size: 12px; font-family: inherit; cursor: pointer;
   color: var(--ink); background: var(--glass-2);
-  -webkit-backdrop-filter: blur(14px) saturate(1.5);
-  backdrop-filter: blur(14px) saturate(1.5);
-  border: 1px solid var(--glass-line); border-radius: 11px;
-  box-shadow: var(--shadow-sm);
-  transition: color .18s, border-color .18s, transform .18s;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-line); border-radius: var(--radius-sm);
+  box-shadow: var(--glass-shadow);
+  transition: color .18s, border-color .18s, background .18s;
 }
-.dl-toggle:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); }
+.dl-toggle:hover { color: var(--accent); border-color: var(--accent); }
 .dl-toggle[aria-expanded="true"] { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 
 .daylight-bar {
@@ -278,26 +351,26 @@ body::before {
   display: flex; flex-direction: column; gap: 7px;
   padding: 11px 13px;
   background: var(--glass-2);
-  -webkit-backdrop-filter: blur(18px) saturate(1.6);
-  backdrop-filter: blur(18px) saturate(1.6);
-  border: 1px solid var(--glass-line); border-radius: 14px;
-  box-shadow: var(--shadow-lg);
+  -webkit-backdrop-filter: var(--glass-blur-lg);
+  backdrop-filter: var(--glass-blur-lg);
+  border: 1px solid var(--glass-line); border-radius: var(--radius);
+  box-shadow: var(--glass-shadow);
   transform-origin: left bottom;
   animation: dl-in .22s cubic-bezier(.22, .61, .36, 1);
 }
 @keyframes dl-in {
-  from { opacity: 0; transform: translateY(6px) scale(.97); }
+  from { opacity: 0; transform: translateY(6px); }
   to   { opacity: 1; transform: none; }
 }
 .dl-head { display: flex; align-items: center; }
-.dl-title { font-size: 12px; font-weight: 600; color: var(--ink); letter-spacing: .04em; }
+.dl-title { font-family: var(--serif); font-size: 13px; font-weight: 700; color: var(--ink); letter-spacing: .1em; }
 .dl-close {
   margin-left: auto; width: 22px; height: 22px; display: grid; place-items: center;
   background: transparent; color: var(--ink-dim); font-size: 12px;
-  border: 1px solid transparent; border-radius: 7px; cursor: pointer;
+  border: 1px solid transparent; border-radius: 4px; cursor: pointer;
   transition: color .18s, background .18s, border-color .18s;
 }
-.dl-close:hover { color: var(--ink); background: var(--glass-2); border-color: var(--glass-line); }
+.dl-close:hover { color: var(--ink); background: var(--paper-2); border-color: var(--rule); }
 
 .dl-row { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
 .dl-row-2 { gap: 7px 12px; }
@@ -305,11 +378,11 @@ body::before {
 
 .dl-btn {
   flex-shrink: 0; width: 28px; height: 28px; display: grid; place-items: center;
-  color: var(--ink); background: var(--glass-2);
-  border: 1px solid var(--glass-line); border-radius: 9px; cursor: pointer;
-  transition: color .18s, border-color .18s, transform .18s;
+  color: var(--ink); background: transparent;
+  border: 1px solid var(--rule); border-radius: 4px; cursor: pointer;
+  transition: color .18s, border-color .18s, background .18s;
 }
-.dl-btn:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); }
+.dl-btn:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 
 .dl-time { flex: 1; min-width: 110px; }
 .dl-clock {
@@ -321,55 +394,58 @@ body::before {
 .dl-k { white-space: nowrap; }
 .dl-date, .dl-term {
   font-family: inherit; font-size: 12px; color: var(--ink);
-  background: var(--glass-2); border: 1px solid var(--glass-line);
-  border-radius: 8px; padding: 3px 6px;
+  background: var(--paper); border: 1px solid var(--rule);
+  border-radius: 4px; padding: 3px 6px;
 }
 .dl-strength { width: 68px; }
 
 .dl-chip {
   font-family: inherit; font-size: 12px; color: var(--ink);
-  background: var(--glass-2); border: 1px solid var(--glass-line);
-  border-radius: 9px; padding: 4px 11px; cursor: pointer;
-  transition: color .18s, border-color .18s, background .18s, transform .18s;
+  background: transparent; border: 1px solid var(--rule);
+  border-radius: 4px; padding: 4px 11px; cursor: pointer;
+  transition: color .18s, border-color .18s, background .18s;
 }
-.dl-chip:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); }
+.dl-chip:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 .dl-chip.on { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 
 .dl-readout {
   font-size: 11px; color: var(--ink-dim); line-height: 1.6;
-  border-top: 1px solid var(--edge-soft); padding-top: 6px;
+  border-top: 1px solid var(--rule-soft); padding-top: 6px;
 }
 .dl-readout b { color: var(--ink); font-weight: 600; }
 
-/* 滑杆统一观感（Claude 橙） */
+/* 滑杆统一观感（陶土红） */
 .dl-time, .dl-strength {
-  -webkit-appearance: none; appearance: none; height: 4px; border-radius: 3px;
-  background: var(--edge); outline: none; cursor: pointer;
+  -webkit-appearance: none; appearance: none; height: 3px; border-radius: 2px;
+  background: var(--rule); outline: none; cursor: pointer;
 }
 .dl-time::-webkit-slider-thumb, .dl-strength::-webkit-slider-thumb {
   -webkit-appearance: none; appearance: none;
-  width: 14px; height: 14px; border-radius: 50%;
-  background: var(--accent); border: 2px solid #FFF7F2;
-  box-shadow: 0 1px 4px rgba(60, 50, 40, .3);
+  width: 13px; height: 13px; border-radius: 50%;
+  background: var(--accent); border: 2px solid var(--paper);
+  box-shadow: 0 0 0 1px var(--accent-deep);
 }
 .dl-time::-moz-range-thumb, .dl-strength::-moz-range-thumb {
-  width: 14px; height: 14px; border-radius: 50%;
-  background: var(--accent); border: 2px solid #FFF7F2;
+  width: 13px; height: 13px; border-radius: 50%;
+  background: var(--accent); border: 2px solid var(--paper);
 }
 
-/* ---------- 条目浮窗（居中）+ 背景虚化 + 地图旁按钮 ---------- */
-/* 背景虚化层：浮窗打开时遮住并模糊地图 */
+/* ---------- 条目浮窗（居中）+ 纸色遮罩 + 地图旁按钮 ---------- */
+/* 遮罩：一层半透明米纸 + 很轻的模糊。纸页叠上来，下面的图仍在，只是退远；
+ * 模糊只给到 3px，地图轮廓还认得出方位。 */
 .panel-scrim {
   position: absolute; inset: 0; z-index: 24;
-  background: color-mix(in srgb, var(--bg) 34%, transparent);
-  -webkit-backdrop-filter: blur(14px) saturate(1.15);
-  backdrop-filter: blur(14px) saturate(1.15);
+  background: rgba(244, 239, 228, .55);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
   opacity: 0; pointer-events: none;
   transition: opacity .3s ease;
 }
 .panel-scrim.show { opacity: 1; pointer-events: auto; }
 
-/* 居中浮窗：上下左右留白，内容超高时自身滚动 */
+/* 居中浮窗：上下左右留白，内容超高时自身滚动。
+ * 玻璃层里透明度最高的一处——整页正文都读在这里，底子仍要够实：
+ * .84 的米纸 + 26px 模糊，字压得住，图也还透得过来。 */
 .place-panel {
   position: absolute;
   top: 50%; left: 50%;
@@ -378,11 +454,11 @@ body::before {
   max-height: calc(100% - 48px);
   z-index: 25;
   background: var(--glass-2);
-  -webkit-backdrop-filter: blur(30px) saturate(1.7);
-  backdrop-filter: blur(30px) saturate(1.7);
+  -webkit-backdrop-filter: var(--glass-blur-lg);
+  backdrop-filter: var(--glass-blur-lg);
   border: 1px solid var(--glass-line);
   border-radius: var(--radius);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--glass-shadow);
   display: flex; flex-direction: column;
   overflow: hidden;
   transition: opacity .3s cubic-bezier(.22, .61, .36, 1),
@@ -390,7 +466,7 @@ body::before {
 }
 .place-panel.closed {
   opacity: 0;
-  transform: translate(-50%, -50%) scale(.96);
+  transform: translate(-50%, -50%) scale(.97);
   pointer-events: none;
 }
 
@@ -399,41 +475,47 @@ body::before {
   display: inline-flex; align-items: center; gap: 7px;
   padding: 8px 14px; font-size: 13px; font-family: inherit; cursor: pointer;
   color: var(--ink); background: var(--glass-2);
-  -webkit-backdrop-filter: blur(16px) saturate(1.5);
-  backdrop-filter: blur(16px) saturate(1.5);
-  border: 1px solid var(--glass-line); border-radius: 11px;
-  box-shadow: var(--shadow-sm);
-  transition: color .18s, border-color .18s, transform .18s, box-shadow .18s, opacity .22s;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-line); border-radius: var(--radius-sm);
+  box-shadow: var(--glass-shadow);
+  transition: color .18s, border-color .18s, background .18s, opacity .22s;
 }
-.panel-fab:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); box-shadow: var(--shadow-lg); }
+.panel-fab:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 .panel-fab svg { display: block; }
 .panel-fab[aria-expanded="true"] { opacity: 0; pointer-events: none; }
 
+/* 抬头用一层更淡的纸（而不是实色）：浮窗整体的玻璃质感在顶端也连续，
+ * 只靠一道发丝线把「标题」与「正文」分开。 */
 .panel-head {
-  padding: 16px 18px; border-bottom: 1px solid var(--edge-soft);
+  padding: 15px 18px; border-bottom: 1px solid var(--glass-line);
   display: flex; align-items: center; gap: 10px;
+  background: rgba(251, 248, 240, .55);
 }
-.panel-head h2 { margin: 0; font-size: 18px; letter-spacing: .02em; }
+.panel-head h2 {
+  margin: 0; font-family: var(--serif); font-size: 20px;
+  letter-spacing: .06em; font-weight: 700;
+}
 .panel-close {
   margin-left: auto; flex-shrink: 0;
   width: 30px; height: 30px; display: grid; place-items: center;
   background: transparent; color: var(--ink-dim);
-  border: 1px solid transparent; border-radius: 9px; cursor: pointer;
+  border: 1px solid transparent; border-radius: 4px; cursor: pointer;
   transition: color .18s, background .18s, border-color .18s;
 }
-.panel-close:hover { color: var(--ink); background: var(--glass-2); border-color: var(--glass-line); }
+.panel-close:hover { color: var(--ink); background: var(--paper); border-color: var(--rule); }
 .panel-body { flex: 1; overflow-y: auto; padding: 16px 20px 44px; }
 .panel-body::-webkit-scrollbar { width: 9px; }
 .panel-body::-webkit-scrollbar-thumb {
-  background: var(--edge); border-radius: 9px;
+  background: var(--rule); border-radius: 9px;
   border: 2px solid transparent; background-clip: padding-box;
 }
 .panel-body::-webkit-scrollbar-thumb:hover { background: var(--ink-faint); background-clip: padding-box; }
 
 .status-chip {
-  font-size: 11px; padding: 3px 10px; border-radius: 20px;
-  border: 1px solid var(--edge); color: var(--ink-dim); white-space: nowrap;
-  background: var(--glass-2);
+  font-size: 11px; padding: 2px 9px; border-radius: 3px;
+  border: 1px solid var(--rule); color: var(--ink-dim); white-space: nowrap;
+  background: transparent;
 }
 .status-chip.s-待补充, .status-chip.s-stub     { color: var(--ink-dim); }
 .status-chip.s-草稿,    .status-chip.s-draft    { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
@@ -443,23 +525,31 @@ body::before {
 .placeholder-note {
   margin-top: 12px; padding: 11px 14px;
   border-left: 3px solid var(--accent); background: var(--accent-soft);
-  border-radius: 0 10px 10px 0; font-size: 13px; color: var(--ink-dim);
+  border-radius: 0 4px 4px 0; font-size: 13px; color: var(--ink-dim);
 }
 
 .meta-row { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--ink-dim); margin: 6px 0 16px; }
-.meta-row code { background: var(--glass-2); padding: 1px 7px; border-radius: 5px; color: var(--ink); border: 1px solid var(--edge-soft); }
+.meta-row code {
+  background: var(--paper-2); padding: 1px 7px; border-radius: 3px;
+  color: var(--ink); border: 1px solid var(--rule-soft);
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
 
 .section { margin-bottom: 22px; }
 .section h3 {
-  font-size: 13px; letter-spacing: .08em;
-  color: var(--accent); margin: 0 0 9px; padding-bottom: 6px;
-  border-bottom: 1px solid var(--edge-soft);
+  font-family: var(--serif); font-size: 14px; font-weight: 700; letter-spacing: .14em;
+  color: var(--ink); margin: 0 0 10px; padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule-soft);
 }
-.section p { margin: 0 0 8px; }
+.section h3::before {
+  content: ""; display: inline-block; width: 5px; height: 5px; margin-right: 8px;
+  background: var(--accent); vertical-align: 2px;
+}
+.section p { margin: 0 0 8px; text-align: justify; }
 .section .blank { color: var(--ink-faint); font-style: italic; font-size: 13px; }
 
 .sight-list { list-style: none; padding: 0; margin: 0; }
-.sight-list li { padding: 11px 0; border-bottom: 1px dashed var(--edge-soft); }
+.sight-list li { padding: 11px 0; border-bottom: 1px dashed var(--rule-soft); }
 .sight-list li:last-child { border-bottom: none; }
 .sight-name { font-weight: 600; }
 .sight-where { font-size: 12px; color: var(--ink-dim); margin-left: 8px; }
@@ -472,21 +562,20 @@ body::before {
 .src-list a { color: var(--accent-2); text-decoration: none; word-break: break-all; }
 .src-list a:hover { text-decoration: underline; }
 
-/* 下级区域：玻璃药丸 */
+/* 下级区域：纸标签 */
 .child-grid { display: flex; flex-wrap: wrap; gap: 7px; }
 .child-chip {
-  font-size: 12px; padding: 4px 11px; border-radius: 9px;
-  background: var(--glass-2); border: 1px solid var(--glass-line);
+  font-size: 12px; padding: 4px 11px; border-radius: 4px;
+  background: var(--paper-2); border: 1px solid var(--rule);
   color: var(--ink); text-decoration: none; cursor: pointer;
-  box-shadow: 0 1px 2px rgba(60, 50, 40, .05);
-  transition: color .18s, border-color .18s, transform .18s, box-shadow .18s;
+  transition: color .18s, border-color .18s, background .18s;
 }
-.child-chip:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); box-shadow: var(--shadow-sm); }
-.child-chip.static { cursor: default; opacity: .85; }
-.child-chip.static:hover { transform: none; color: var(--ink); border-color: var(--glass-line); box-shadow: 0 1px 2px rgba(40,60,95,.05); }
+.child-chip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.child-chip.static { cursor: default; opacity: .9; }
+.child-chip.static:hover { color: var(--ink); border-color: var(--rule); background: var(--paper-2); }
 
-.alias { font-size: 13px; color: var(--accent); margin: 2px 0 4px; letter-spacing: .05em; }
-.section .cnt { font-size: 11px; color: var(--ink-faint); font-weight: 400; }
+.alias { font-size: 13px; color: var(--accent); margin: 2px 0 4px; letter-spacing: .08em; }
+.section .cnt { font-size: 11px; color: var(--ink-faint); font-weight: 400; letter-spacing: 0; }
 .admin-line { font-size: 13px; color: var(--ink); }
 .admin-line .lbl { color: var(--ink-dim); margin-right: 8px; font-size: 12px; }
 
@@ -494,8 +583,8 @@ body::before {
 .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 12px; margin: 8px 0; }
 .stat {
   display: flex; flex-direction: column; padding: 7px 10px;
-  background: var(--glass-2); border: 1px solid var(--glass-line);
-  border-radius: 9px;
+  background: var(--paper-2); border: 1px solid var(--rule-soft);
+  border-radius: 4px;
 }
 .stat-k { font-size: 11px; color: var(--ink-dim); }
 .stat-v { font-size: 13px; color: var(--ink); }
@@ -503,13 +592,13 @@ body::before {
 /* 名胜 */
 .sight-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .badge {
-  font-size: 10px; padding: 1px 8px; border-radius: 5px;
-  background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(217, 119, 87, .35);
+  font-size: 10px; padding: 1px 7px; border-radius: 3px;
+  background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(194, 96, 60, .35);
 }
 
 /* 键值列表（名人/非遗/饮食） */
 .kv-list { list-style: none; padding: 0; margin: 0; }
-.kv-list li { padding: 8px 0; border-bottom: 1px dashed var(--edge-soft); font-size: 13px; }
+.kv-list li { padding: 8px 0; border-bottom: 1px dashed var(--rule-soft); font-size: 13px; }
 .kv-list li:last-child { border-bottom: none; }
 .kv-k { font-weight: 600; margin-right: 8px; }
 .kv-era { font-size: 11px; color: var(--accent-2); margin-right: 8px; }
@@ -518,15 +607,15 @@ body::before {
 /* 历史变迁时间轴 */
 .timeline { list-style: none; padding: 0; margin: 0; position: relative; }
 .timeline li {
-  position: relative; padding: 0 0 14px 18px; border-left: 2px solid var(--edge);
+  position: relative; padding: 0 0 14px 18px; border-left: 1px solid var(--rule);
   font-size: 13px;
 }
 .timeline li:last-child { border-left-color: transparent; padding-bottom: 0; }
 .timeline li::before {
-  content: ""; position: absolute; left: -6px; top: 5px;
-  width: 10px; height: 10px; border-radius: 50%;
-  background: var(--accent); border: 2px solid var(--glass-2);
-  box-shadow: 0 0 0 1px var(--edge);
+  content: ""; position: absolute; left: -5px; top: 5px;
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--accent); border: 2px solid var(--paper);
+  box-shadow: 0 0 0 1px var(--accent);
 }
 .tl-period { display: block; font-weight: 600; color: var(--accent); font-size: 12px; }
 .tl-event { color: var(--ink); }
@@ -536,34 +625,112 @@ body::before {
 .gallery { display: grid; grid-template-columns: 1fr; gap: 14px; }
 .fig { margin: 0; }
 .fig img {
-  width: 100%; border-radius: 12px; border: 1px solid var(--glass-line);
-  background: var(--glass-2); display: block; min-height: 40px;
+  width: 100%; border-radius: 4px; border: 1px solid var(--rule);
+  background: var(--paper-2); display: block; min-height: 40px;
   box-shadow: var(--shadow-sm);
 }
 .fig figcaption { font-size: 11px; color: var(--ink-dim); margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
 .fig-cap { color: var(--ink); font-size: 12px; }
-.fig-lic { padding: 0 6px; border: 1px solid var(--edge); border-radius: 5px; }
+.fig-lic { padding: 0 6px; border: 1px solid var(--rule); border-radius: 3px; }
 .fig-src { color: var(--accent-2); text-decoration: none; }
 .fig-src:hover { text-decoration: underline; }
 
 .tier {
-  font-size: 9px; padding: 0 5px; border-radius: 4px;
-  background: var(--glass-2); color: var(--ink-dim); border: 1px solid var(--edge);
+  font-size: 9px; padding: 0 5px; border-radius: 3px;
+  background: transparent; color: var(--ink-dim); border: 1px solid var(--rule);
 }
 .acc { opacity: .6; font-size: 11px; }
 
 /* ---------- footer ---------- */
+/* 页脚只留一句版权与一个入口；第三方项目与授权清单移到 about.html，
+ * 不再把一长串致谢挤在这一条里。 */
 .site-footer {
-  height: 44px;
+  height: 38px;
   flex: 0 0 auto;
   background: var(--glass);
-  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
-  border-top: 1px solid var(--edge);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border-top: 1px solid var(--glass-line);
   display: flex; align-items: center; justify-content: space-between;
   padding: 0 18px; font-size: 12px; color: var(--ink-dim);
 }
 .site-footer a { color: var(--ink-dim); text-decoration: none; }
 .site-footer a:hover { color: var(--accent); }
+
+/* ---------- 项目介绍页（about.html）---------- */
+/* 与主页面共用页头/页脚与纸面底纹，正文是一篇可滚动的长文。
+ * 版心收在 860px：这段文字要读，不跟着地图铺满屏宽。 */
+.about-main { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+.about-wrap { max-width: 860px; margin: 0 auto; padding: 46px 24px 80px; }
+
+.about-hero {
+  padding-bottom: 26px; margin-bottom: 34px;
+  border-bottom: 1px solid var(--rule);
+}
+.about-kicker {
+  font-size: 11px; letter-spacing: .3em; color: var(--accent-2);
+}
+.about-hero h1 {
+  font-family: var(--serif); font-weight: 700;
+  font-size: clamp(25px, 4vw, 33px); letter-spacing: .08em;
+  margin: 10px 0 12px;
+}
+.about-lead { margin: 0; color: var(--ink-dim); font-size: 15px; line-height: 1.95; }
+
+.about-stats {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(126px, 1fr));
+  gap: 10px; margin-top: 22px;
+}
+.about-stat {
+  background: var(--paper); border: 1px solid var(--rule-soft);
+  border-radius: var(--radius-sm); padding: 10px 14px;
+}
+.about-stat b {
+  display: block; font-family: var(--serif); font-size: 23px; line-height: 1.3;
+  color: var(--ink); font-variant-numeric: tabular-nums;
+}
+.about-stat span { font-size: 12px; color: var(--ink-dim); }
+
+.about-section { margin: 0 0 34px; }
+.about-section h2 {
+  font-family: var(--serif); font-size: 18px; font-weight: 700;
+  letter-spacing: .08em; line-height: 1.4;
+  margin: 0 0 13px; padding-left: 10px;
+  border-left: 3px solid var(--accent);
+}
+.about-section p { margin: 0 0 10px; line-height: 1.9; }
+.about-wrap .muted { color: var(--ink-dim); }
+.about-wrap code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: .88em; color: var(--ink);
+  background: var(--paper-2); border: 1px solid var(--rule-soft);
+  border-radius: 3px; padding: 0 5px;
+}
+.about-list { margin: 0; padding-left: 1.2em; line-height: 1.9; }
+.about-list li { margin-bottom: 5px; }
+.about-list b { font-weight: 700; }
+
+.src-card {
+  background: var(--paper); border: 1px solid var(--rule-soft);
+  border-radius: var(--radius-sm); padding: 12px 15px; margin-bottom: 9px;
+}
+.src-card h3 { margin: 0 0 3px; font-size: 14px; font-weight: 700; }
+.src-card p { margin: 0; font-size: 13px; color: var(--ink-dim); line-height: 1.75; }
+.src-card a, .about-section a { color: var(--accent-2); text-decoration: none; }
+.src-card a:hover, .about-section a:hover { color: var(--accent); text-decoration: underline; }
+
+.about-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.about-table th, .about-table td {
+  text-align: left; vertical-align: top;
+  padding: 8px 10px; border-bottom: 1px solid var(--rule-soft); line-height: 1.7;
+}
+.about-table th { color: var(--ink-dim); font-weight: 600; white-space: nowrap; }
+.about-table td:first-child { white-space: nowrap; color: var(--ink); font-weight: 600; }
+
+@media (max-width: 640px) {
+  .about-wrap { padding: 30px 18px 60px; }
+  .about-table th, .about-table td { padding: 7px 6px; }
+}
 
 /* ---------- 响应式 ---------- */
 @media (max-width: 900px) {
@@ -572,7 +739,7 @@ body::before {
    * --map-aspect 收拢容器的做法会把视口下方整块留白。 */
   .map-stage { height: 100%; }
   .map-container { height: 100%; }
-  /* 浮窗与背景虚化层脱离地图区，改为占满视口——
+  /* 浮窗与遮罩脱离地图区，改为占满视口——
    * 否则地图区收窄后，对话框会被压在一条很矮的区域里。 */
   .place-panel {
     position: fixed;
@@ -586,12 +753,12 @@ body::before {
   /* 昼夜面板在窄屏改为贴底浮层——与 .place-panel 同样的处理。
    * 竖屏下地图区只有约 390px 高，而面板本身约 200px，放在地图区内
    * 会把地球压掉一半。固定到视口底部、自身可滚动，收起时仍只是地图上那枚小按钮。
-   * z-index 取 23：低于背景虚化层（24）与条目浮窗（25），
+   * z-index 取 23：低于遮罩（24）与条目浮窗（25），
    * 这样打开条目浮窗时它会被正常盖住，不会压在对话框上面。 */
   .daylight-bar {
     position: fixed; left: 8px; right: 8px; bottom: 8px;
     width: auto; max-height: calc(100vh - 24px); overflow-y: auto;
-    z-index: 23; padding: 9px 11px; border-radius: 12px;
+    z-index: 23; padding: 9px 11px; border-radius: 8px;
   }
   .dl-dock { left: 8px; bottom: 8px; right: 8px; }
   /* 面板固定到视口底部后会盖住那枚小按钮，展开时把它收起（同 .panel-fab 的做法），

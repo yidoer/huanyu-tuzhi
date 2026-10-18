@@ -115,7 +115,8 @@ const MapView = (() => {
 
     const drag = d3.drag()
       .on("start", dragStart)
-      .on("drag", dragMove);
+      .on("drag", dragMove)
+      .on("end", dragEnd);
 
     svg.call(zoom).on("dblclick.zoom", null);
 
@@ -137,6 +138,8 @@ const MapView = (() => {
   function toLocal(event) {
     const node = state.svg.node();
     const src = event.sourceEvent || event;
+    // 触摸事件没有 clientX/Y；退回 d3.drag 给的元素内坐标（不完美，但不至于抛错）
+    if (src.clientX == null) return [event.x, event.y];
     const pt = node.createSVGPoint();
     pt.x = src.clientX; pt.y = src.clientY;
     const m = node.getScreenCTM();
@@ -145,12 +148,29 @@ const MapView = (() => {
     return [p.x, p.y];
   }
 
+  /** 该点是否落在球面上（含缩放后的球缘）。球外是空白，不是地球。 */
+  function onGlobe(p) {
+    if (!state.proj) return false;
+    const t = state.proj.translate();
+    return Math.hypot(p[0] - t[0], p[1] - t[1]) <= state.proj.scale();
+  }
+
   function dragStart(event) {
-    if (!state.globe) return;
+    if (!state.globe) { v0 = null; return; }
+    const p = toLocal(event);
+    // 空白处起手不旋转。地球恒在屏幕中央（applyProjection 固定 translate），
+    // 球外的拖动没有「平移」可做——旧行为把它也当成旋转，因为
+    // proj.invert() 在球外照样返回有限的经纬度，于是拖着空白地球也跟着转，
+    // 手感像是「抓空了还在动」。旋转只认落在球面上的起手点。
+    if (!onGlobe(p)) { v0 = null; return; }
     stopSpin();
-    v0 = versor.cartesian(state.proj.invert(toLocal(event)));
+    // 拖动开始即收起悬停提示：拖过之后它停在旧位置、指着一个地方，
+    // 而地球已经转到别处，读起来是错的
+    hideTooltip();
+    v0 = versor.cartesian(state.proj.invert(p));
     r0 = state.proj.rotate();
     q0 = versor(r0);
+    if (state.el) state.el.classList.add("is-grabbing");
   }
   function dragMove(event) {
     if (!state.globe || !v0) return;
@@ -159,6 +179,10 @@ const MapView = (() => {
     state.proj.rotate(versor.rotation(q1));
     state.rotation = state.proj.rotate();
     redraw();
+  }
+  function dragEnd() {
+    v0 = null;
+    if (state.el) state.el.classList.remove("is-grabbing");
   }
 
   function onWheel(event) {
@@ -183,12 +207,10 @@ const MapView = (() => {
       svg.on(".zoom", null);                          // 摘掉 zoom 的全部监听（含 mousedown.zoom）
       svg.call(state.drag);
       svg.on("wheel", onWheel, { passive: false });
-      svg.style("cursor", "grab");
     } else {
       svg.on(".drag", null);                          // 同理，摘掉 drag 的全部监听
       svg.on("wheel", null);
       svg.call(state.zoom);
-      svg.style("cursor", null);
     }
   }
 
@@ -239,6 +261,7 @@ const MapView = (() => {
     state.level = opts.level || null;
     // 让样式能区分球体/平面（球体上陆地需要更高的对比度才看得清）
     el.classList.toggle("is-globe", state.globe);
+    el.classList.remove("is-grabbing");
 
     let projection;
     if (state.globe) {
@@ -307,8 +330,8 @@ const MapView = (() => {
       .attr("d", state.globe ? path(state.gratData) : null);
 
     // ---- 地势底图（仅省/市级 mercator 平面视图）----
-    // 由 fetch_terrain.py 预生成：{ad}.png 的 bbox 记录在同名 meta.json，
-    // 这里按当前投影把图贴到对应位置。球体/世界图不显示。
+    // 由 fetch_terrain.py 预生成：图片文件名记在 meta.file，bbox/tileBbox
+    // 在同名 meta.json，这里按当前投影把图贴到对应位置。球体/世界图不显示。
     drawTerrain();
 
     // ---- 板块 ----
@@ -474,17 +497,17 @@ const MapView = (() => {
 
   /* ---------- 地势底图 ---------- */
   /**
-   * 把预生成地形 PNG 贴进 mercator 视图。图片自身是 Web Mercator 平面
+   * 把预生成地形图贴进 mercator 视图。图片自身是 Web Mercator 平面
    * 渲染（fetch_terrain.py 直拼），所以只需把瓦片 bbox 四角经投影定位即可。
    * 球体/世界图不贴；加载失败静默（地图仍可看）。
    *
-   * 两层：全国 z6 底图（100000.png，覆盖东亚与西太平洋）垫满整个视口，
-   * 其上叠省级 z9 精图。
+   * 两层：全国 z6 底图（100000，覆盖东亚与西太平洋）垫满整个视口，
+   * 其上叠当前视图自己的精图——省图（z9 起）或市图（z9–z12）。
    *
-   * 市级视图只垫全国底图、不叠省级精图：市域比省小一个量级，z9 精图
-   * 在市级视角被放大 4~5 倍，山影退化成明显的马赛克格子，比纯色底更难看。
-   * 全国 z6 放大后同样模糊，但它只是低对比度的底色，视觉上像一层淡纹理，
-   * 不会喧宾夺主——整屏有地势感且不露白边。
+   * 市图是后加的一层：以前市级只垫全国底图，因为省图在市域尺度被放大
+   * 4~5 倍，山影退化成马赛克格子。现在每个市都有自己的成品图，省图不再
+   * 跨级使用；市图缺失时才退回省图并压低浓度（见 style.css 的
+   * has-sharp-terrain）。
    */
   function drawTerrain() {
     if (!state.terrain) return;
@@ -501,14 +524,15 @@ const MapView = (() => {
     // 画面上是一条暗线（实测跨缝 190→188→199）。整组半透没有这个问题。
     const g = state.terrain.append("g").attr("class", "terrain-layer");
     placeTerrainImage("100000", true, g);             // 全国底图（铺满视口）
-    // 仅省级视图叠精图（meta 与本视图 adcode 一致才算）；全国视图两层
-    // 是同一张图，没必要叠。
-    if (ad && ad !== "100000" && state.terrainSharp !== false) {
+    // 当前视图自己的精图；全国视图两层是同一张图，没必要叠。
+    // sharp=false（退回省图）时仍然画，靠 has-sharp-terrain 缺省把整组
+    // 浓度压到 .42 倍——放大的省图只当淡底纹，不参与清晰度。
+    if (ad && ad !== "100000") {
       placeTerrainImage(ad, false, g);
     }
   }
 
-  /** 按投影贴一张地形 PNG；meta 缺失时异步取回再画（仅全国底图需要）。 */
+  /** 按投影贴一张地形图；meta 缺失时异步取回再画（仅全国底图需要）。 */
   function placeTerrainImage(ad, isBackdrop, parent) {
     const meta = isBackdrop ? (state.terrainBackdropMeta || null) : state.terrainMeta;
     if (!meta) {
@@ -530,8 +554,10 @@ const MapView = (() => {
     const x = Math.min(...xs), y = Math.min(...ys);
     const w = Math.max(...xs) - x, h = Math.max(...ys) - y;
     if (w <= 0 || h <= 0) return null;
+    // 扩展名以 meta.file 为准（PNG → WebP 迁移期间两种都在）
+    const src = meta.file ? `assets/terrain/${meta.file}` : `assets/terrain/${ad}.png`;
     return (parent || state.terrain).append("image")
-      .attr("href", `assets/terrain/${ad}.png`)
+      .attr("href", src)
       .attr("x", x).attr("y", y).attr("width", w).attr("height", h)
       .attr("preserveAspectRatio", "none")
       .attr("class", isBackdrop ? "terrain-backdrop" : null);
@@ -548,17 +574,18 @@ const MapView = (() => {
     }
   }
 
-  /** app.js：传入当前层级对应的省 adcode 与 meta，切换层级时先 setTerrain 再 render。
-   *  sharp=false 表示当前视图比该省更细（市级）：只垫全国底图，不叠 z9 精图
-   *  （放大 4~5 倍会成马赛克）。 */
+  /** app.js：传入当前视图自己的地形 adcode 与 meta，切换层级时先 setTerrain 再 render。
+   *  sharp=false 表示没有与本视图同级的成品图（如某市缺图、退回省图），
+   *  此时只垫全国底图并压低浓度（见 style.css 的 has-sharp-terrain）。 */
   function setTerrain(ad, meta, sharp = true) {
     state.terrainAd = ad || null;
     state.terrainMeta = meta || null;
     state.terrainSharp = sharp !== false;
-    // 样式钩子：省级视图叠 z9 精图，市级只垫全国底图（据此压低浓度）。
+    // 样式钩子：当前视图有自己的精图（省图或市图）时用全浓度，
+    // 只有全国底图时压低一档（见 style.css 的 has-sharp-terrain）。
     // 必须在这里设——app.js 是先 render 再 setTerrain，放在 render 里会慢一拍。
     if (state.el) {
-      state.el.classList.toggle("is-province",
+      state.el.classList.toggle("has-sharp-terrain",
         !state.globe && state.level !== WORLD_LEVEL && state.terrainSharp);
     }
   }

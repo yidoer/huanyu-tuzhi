@@ -28,12 +28,31 @@
       btn.textContent = dl.globe ? "平面" : "球体";
       btn.title = dl.globe ? "切换为平面世界地图" : "切换为球体地球（可拖动旋转）";
     }
+    // 「回到世界」在世界图上是一个空操作，不摆在那里占位置
+    const reset = document.getElementById("btn-reset");
+    if (reset) reset.hidden = isWorld;
     const hint = document.getElementById("map-hint");
     if (hint) {
+      // 球面上拖才旋转（球外空白处不响应，见 map.js 的 dragStart），
+      // 提示要与实际手感一致
       hint.textContent = (isWorld && dl.globe)
-        ? "拖动旋转 · 滚轮缩放 · 点击下钻"
+        ? "拖动球面旋转 · 滚轮缩放 · 点击下钻"
         : "点击区域下钻 · 滚轮缩放 · 拖拽平移";
+      flashHint(hint);
     }
+  }
+
+  /* 操作提示只在切换视图后亮一会儿：它是给新读者的，不是常驻界面。
+   * 8 秒后压到很淡（仍可悬停看），鼠标移上去立刻恢复。 */
+  const HINT_MS = 8000;
+  let hintTimer = null;
+  function flashHint(hint) {
+    hint.classList.remove("is-faded");
+    if (hintTimer) clearTimeout(hintTimer);
+    hintTimer = setTimeout(() => {
+      hintTimer = null;
+      hint.classList.add("is-faded");
+    }, HINT_MS);
   }
 
   // ---------- 昼夜控制 ----------
@@ -116,6 +135,36 @@
     if (!show) dlExpand(false);
   }
 
+  /* 面板闲置自动收起：展开后 12 秒内没有操作就收回左下角那枚按钮。
+   * 只认面板上的操作（指针、滚轮、键盘、改控件）；地图上的拖动不算——
+   * 读者转地球时面板本就在旁边，没必要因此常亮。
+   * 播放中不收起：按下播放就是要看昼夜推进，收掉面板等于把动画打断。
+   * 停止播放后重新计时。 */
+  const DL_IDLE_MS = 12000;
+  let dlIdleTimer = null;
+  let dlIdleSeen = 0;         // 最近一次活动的时刻，避免 pointermove 每帧重建定时器
+
+  function dlClearIdle() {
+    if (dlIdleTimer) { clearTimeout(dlIdleTimer); dlIdleTimer = null; }
+  }
+
+  function dlNoteActivity() {
+    if (!dl.expanded) { dlClearIdle(); return; }
+    if (dl.playing) { dlClearIdle(); return; }   // 播放中不收起，也不必计时
+    const now = Date.now();
+    // 指针移动以约 0.9 秒为粒度重置：连续移动时没必要每帧 clearTimeout。
+    // 注意不能在提前返回的分支里更新 dlIdleSeen，否则每帧都刷新它，
+    // 计时器再也不会被重建，面板仍会在第一次移动后 12 秒被收走。
+    if (dlIdleTimer && now - dlIdleSeen < 900) return;
+    dlIdleSeen = now;
+    dlClearIdle();
+    dlIdleTimer = setTimeout(function () {
+      dlIdleTimer = null;
+      if (!dl.expanded || dl.playing) return;
+      dlExpand(false);
+    }, DL_IDLE_MS);
+  }
+
   /** 展开 / 收起昼夜面板（收起时只留左下角一枚小按钮）。 */
   function dlExpand(on) {
     const bar = dl.bar || (dl.bar = document.getElementById("daylight-bar"));
@@ -126,6 +175,7 @@
     if (btn) btn.setAttribute("aria-expanded", on ? "true" : "false");
     if (!on) dlPlay(false);          // 收起即停，别在背后空转
     dlDraw();
+    dlNoteActivity();
   }
 
   function dlSyncInputs() {
@@ -168,6 +218,8 @@
     if (dl.raf) { cancelAnimationFrame(dl.raf); dl.raf = null; }
     dl.last = 0;
     if (on) dl.raf = requestAnimationFrame(dlTick);
+    // 播放期间不收起面板；停播后重新开始计闲置时间
+    dlNoteActivity();
   }
 
   function dlInit() {
@@ -238,6 +290,16 @@
         dlPreset(chip.dataset.preset);
       });
     });
+
+    // 面板上的任何操作都推迟自动收起；指针移入也让计时归零，
+    // 免得手停在面板上思考时它突然消失。
+    const barEl = dl.bar || (dl.bar = document.getElementById("daylight-bar"));
+    if (barEl) {
+      ["pointerdown", "pointermove", "wheel", "keydown", "input", "change"].forEach((ev) => {
+        barEl.addEventListener(ev, dlNoteActivity, { passive: true });
+      });
+      barEl.addEventListener("pointerleave", dlNoteActivity);
+    }
 
     // 键盘：仅面板展开时响应，避免与地图交互抢键
     document.addEventListener("keydown", (e) => {
@@ -364,6 +426,11 @@
         await renderParentMap(id);
       }
       MapView.markActive(id);
+      // 末端视图也要同步顶栏与昼夜入口：从世界图深链/下钻到区县时，
+      // 若沿用世界图的按钮态，「球体」会留在一个已经离开的视图上，
+      // 「回到世界」又恰好被藏起来——两头都不对。
+      updateViewBtn(false);
+      dlShowBar(false);
       const self = await Store.place(id);
       PlaceView.render(self, {
         adcode: id,
@@ -387,6 +454,8 @@
     // 无下级边界（未收录，或本身是末端区县）：只显示条目，不报错
     if (!raw) {
       if (!MapView.hasContent()) MapView.clear();
+      updateViewBtn(false);
+      dlShowBar(false);
       const self = indexMap.has(id) ? await Store.place(id) : null;
       if (!self) showStatus(`「${nameOf(id)}」暂无边界数据，条目亦未建立。`, false);
       PlaceView.render(self, {
@@ -440,14 +509,18 @@
         onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
       });
       // 地势底图：任何平面视图都用全国底图铺满视口，省界之外不再露白底。
-      // 省级视图叠本省 z9 精图（sharp=true）；市/县级视图只垫全国底图——
-      // z9 在市级视角被放大 4~5 倍，山影会退化成马赛克格子。
+      // 视图自己有成品图（省图或市图）就叠上去（sharp=true）；市图缺失时
+      // 退回省图但 sharp=false——省图在市域尺度被放大 4~5 倍，只能当淡底纹。
       // meta 404 时 setTerrain(null) 即静默，只剩全国底图。
       if (!isWorld && /^[0-9]{6}$/.test(id)) {
-        const provAd = provinceOf(id);
-        const sharp = provAd === id;          // 视图本身就是省 → 叠精图
-        const tmeta = provAd ? await Store.terrainMeta(provAd) : null;
-        MapView.setTerrain(tmeta ? provAd : null, tmeta, sharp);
+        const own = await Store.terrainMeta(id);
+        if (own) {
+          MapView.setTerrain(id, own, true);
+        } else {
+          const provAd = provinceOf(id);
+          const pmeta = provAd && provAd !== id ? await Store.terrainMeta(provAd) : null;
+          MapView.setTerrain(pmeta ? provAd : null, pmeta, false);
+        }
       } else {
         MapView.setTerrain(null, null);
       }
@@ -505,14 +578,18 @@
       hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
       onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
     });
-    // 深链末端时画的是父级省图：地势底图跟父级走。
-    // 区县末端（如 410102 中原区）的 pid 是市 410100，市图没有自己的
-    // 省级地形 PNG——沿 parentOf 再上一层找省级 adcode。
+    // 深链末端时画的是父级地图：地势底图跟父级走。
+    // 父级是市（区县末端，如 410102 的 pid=410100）时优先用市图；
+    // 市图缺失才退回省图并压低浓度。
     if (!isWorld && /^[0-9]{6}$/.test(pid)) {
-      const provAd = provinceOf(pid);
-      const sharp = provAd === pid;          // 父级本身就是省 → 叠精图
-      const tmeta = provAd ? await Store.terrainMeta(provAd) : null;
-      MapView.setTerrain(tmeta ? provAd : null, tmeta, sharp);
+      const own = await Store.terrainMeta(pid);
+      if (own) {
+        MapView.setTerrain(pid, own, true);
+      } else {
+        const provAd = provinceOf(pid);
+        const pmeta = provAd && provAd !== pid ? await Store.terrainMeta(provAd) : null;
+        MapView.setTerrain(pmeta ? provAd : null, pmeta, false);
+      }
     } else {
       MapView.setTerrain(null, null);
     }
@@ -574,7 +651,6 @@
     (idx.places || []).forEach(p => indexMap.set(String(p.adcode), p));
     document.getElementById("footer-stat").textContent =
       `已收录 ${indexMap.size} 个条目`;
-
     document.getElementById("btn-reset").addEventListener("click", () => { location.hash = "#/"; });
 
     // 球体 / 平面切换：只影响世界图，留在当前视图重绘
