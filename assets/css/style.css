@@ -31,6 +31,11 @@
   --accent-2:    #77805F;
   --accent-2-soft: rgba(119, 128, 95, .14);
   --danger:      #A9442E;
+  /* 「纸面上的字」专用：--accent / --accent-2 在米纸底上只有约 3.7:1，作描边、
+   * 色块、圆点没问题，作 10–13px 的链接与标签就读不清（WCAG AA 要 4.5:1）。
+   * 文字另取深一档的同色系（约 5.5:1），形状仍用上面两个亮色。 */
+  --accent-text:   #A04528;
+  --accent-2-text: #5C6647;
 
   /* 板块 */
   --region:      rgba(150, 132, 104, .26);
@@ -108,6 +113,12 @@ body::before {
 ::selection { background: rgba(194, 96, 60, .22); }
 
 :focus-visible { outline: none; box-shadow: var(--ring); border-radius: 6px; }
+/* 组件自己声明的 box-shadow（液态玻璃的投影）与上面这条同权重，位置更靠后，
+ * 于是玻璃按钮上的焦点环被整个盖掉——键盘 Tab 到「条目」「昼夜」时看不见焦点。
+ * 这两处把投影与焦点环一起画。 */
+.panel-fab:focus-visible, .dl-toggle:focus-visible {
+  box-shadow: var(--glass-shadow), var(--ring);
+}
 
 /* ---------- header ---------- */
 /* 页头收窄一档（58 → 52）并做成半透明玻璃：地图向上多出一条，
@@ -137,17 +148,26 @@ body::before {
 }
 .logo-mark {
   width: 27px; height: 27px; border-radius: 6px;
-  background: var(--accent);
+  /* 方印里是对比色（#FFF9F1）的字，底色取 deep 一档才够 4.5:1；
+   * 圆润的亮色留给描边与色块。 */
+  background: var(--accent-deep);
   color: #FFF9F1;
   display: grid; place-items: center;
   font-family: var(--serif); font-size: 15px; font-weight: 700;
   border: 1px solid var(--accent-deep);
   box-shadow: 0 1px 0 rgba(255, 255, 255, .28) inset;
 }
-.breadcrumb { flex: 1; display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--ink-dim); overflow-x: auto; white-space: nowrap; }
+.breadcrumb {
+  flex: 1; display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--ink-dim);
+  overflow-x: auto; white-space: nowrap;
+  scrollbar-width: none;            /* Firefox：与下方 WebKit 规则一起隐藏横滚条 */
+  /* 右端渐隐：窄屏下面包屑可横滚，给一点「后面还有」的视觉提示 */
+  mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent);
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent);
+}
 .breadcrumb::-webkit-scrollbar { display: none; }
 .breadcrumb a { color: var(--ink-dim); text-decoration: none; transition: color .18s; }
-.breadcrumb a:hover { color: var(--accent); }
+.breadcrumb a:hover { color: var(--accent-text); }
 .breadcrumb .sep { opacity: .45; }
 .breadcrumb .cur { color: var(--ink); font-weight: 600; }
 
@@ -160,10 +180,15 @@ body::before {
   text-decoration: none;            /* about.html 里用 <a> 扮成同样的按钮 */
   transition: color .18s, border-color .18s, background .18s;
 }
-.ghost-btn:hover { color: var(--accent); border-color: var(--rule); background: var(--accent-soft); }
+.ghost-btn:hover { color: var(--accent-text); border-color: var(--rule); background: var(--accent-soft); }
 .ghost-btn:active { background: rgba(194, 96, 60, .2); }
 /* 处于「已开启」状态的按钮（地势）给一层很淡的纸色，与普通按钮区分 */
 .ghost-btn[aria-pressed="true"] { color: var(--ink); background: var(--paper-2); border-color: var(--rule-soft); }
+/* [hidden] 的 UA 规则（display:none）与作者样式里的 display 同权重，靠后的作者
+ * 规则会盖掉它。窄屏那段 `.ghost-btn { display: inline-flex }` 一写，顶栏两枚按钮
+ * （球体/平面、世界）的 hidden 就形同虚设：省视图上仍留着「平面」，世界图上仍留着
+ * 「世界」。本文件已踩过两次同类坑（.map-status、.dl-dock），这里用更高权重恢复。 */
+.ghost-btn[hidden] { display: none; }
 
 /* ---------- layout ---------- */
 .site-main {
@@ -207,6 +232,15 @@ body::before {
   stroke: var(--accent-deep);
   stroke-width: 1.1px;
 }
+/* 板块的「选中/聚焦」提示只许贴着轮廓走（app.js wireRegionKeyboard 给内联
+ * theme 色描边），一律不要 UA 的矩形焦点框：SVG path 的 UA 轮廓是按**包围盒**
+ * 画的一圈大黑框，选中郑州这种不规则板块时，外面会多出一个把邻市也圈进去的
+ * 长方形。上面全局那条 :focus-visible 只管「键盘可见焦点」，而部分浏览器
+ * （Safari）在鼠标点选的 :focus 上就画，故 :focus 与 :focus-visible 都要关；
+ * 支持 SVG box-shadow 的引擎同样按包围盒画，一并压掉。 */
+.region:focus, .region:focus-visible { outline: none; box-shadow: none; }
+/* 键盘焦点给一层跟着形状剪影走的微光，补足「描边只是 1.6px」的可见度 */
+.region:focus-visible { fill: var(--region-hi); filter: drop-shadow(0 0 3px rgba(194, 96, 60, .5)); }
 /* 未收录条目：降饱和到「纸面」层级，与可点击区域明确区分。
  * 只调 fill，不调 opacity——opacity 由入场动画内联控制，
  * 且 .region:hover 的 fill 需要能盖回来（同属性、后者优先）。 */
@@ -224,7 +258,14 @@ body::before {
 }
 .map-status {
   position: absolute; inset: 0; display: grid; place-items: center;
-  color: var(--ink-dim); font-size: 14px; text-align: center; padding: 24px;
+  /* 这层没有自己的底：状态文字直接压在地势图/球面上，底色随地形从浅滩到
+   * 深谷都在变，按纸色算出的对比度在图上并不成立（浅色地形上 --ink-dim
+   * 实测约 4.5:1，擦着 AA 线）。故用正文色 + 一圈纸色光晕：
+   * 文字与任何地形之间都隔着一层纸，读数不再看运气。 */
+  color: var(--ink);
+  text-shadow: 0 1px 0 rgba(251, 248, 240, .95), 0 0 3px rgba(251, 248, 240, .92),
+               0 0 10px rgba(251, 248, 240, .8);
+  font-size: 14px; text-align: center; padding: 24px;
   pointer-events: none;   /* 即便显示也不遮挡地图交互 */
 }
 /* 注意：display:grid 会覆盖 [hidden] 的 UA 规则，必须显式恢复 */
@@ -243,16 +284,20 @@ body::before {
 /* 提示只给新读者看：切换视图后亮 8 秒，然后自己淡下去（app.js 的 flashHint）。
  * 仍留一层很淡的影子，鼠标移上去即恢复；不直接 display:none，
  * 免得读者回头找它时以为提示没了。 */
-.map-hint.is-faded { opacity: .28; }
+.map-hint.is-faded { opacity: .45; }
 .map-hint.is-faded:hover { opacity: 1; }
-/* 昼夜按钮在左下角、提示在右下角，二者不再相叠；窄屏面板会铺满，
- * 故窄屏下隐藏提示。 */
+/* 触屏没有 hover：淡下去就再也调不回来，等于把提示弄丢。触屏上只轻微压暗，
+ * 始终保持可读。 */
+@media (hover: none) {
+  .map-hint.is-faded { opacity: .82; }
+}
+/* 昼夜按钮在左下角、提示在右下角，二者不再相叠；窄屏上提示缩短文案
+ * 继续可见（球体上「拖动旋转」是新读者最需要的一句），不再整条隐藏。 */
 @media (max-width: 900px) {
-  .map-container.is-globe ~ .map-hint { display: none; }
-  /* 窄屏头部：面包屑可横向滚动，按钮收紧，避免「地势」挤掉当前层级名 */
   .header-inner { gap: 10px; padding: 0 12px; }
   .header-actions { gap: 6px; }
   .ghost-btn { padding: 6px 10px; font-size: 12px; }
+  .map-hint { right: 10px; bottom: 10px; font-size: 11px; padding: 3px 9px; }
 }
 /* 手机宽度：顶栏放不下「logo 文字 + 面包屑 + 四个按钮」。面包屑是方位感，
  * 留下；logo 只留方印，「关于」只在页脚出现（页脚入口仍在）。 */
@@ -343,8 +388,8 @@ body::before {
   box-shadow: var(--glass-shadow);
   transition: color .18s, border-color .18s, background .18s;
 }
-.dl-toggle:hover { color: var(--accent); border-color: var(--accent); }
-.dl-toggle[aria-expanded="true"] { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.dl-toggle:hover { color: var(--accent-text); border-color: var(--accent); }
+.dl-toggle[aria-expanded="true"] { color: var(--accent-text); border-color: var(--accent); background: var(--accent-soft); }
 
 .daylight-bar {
   width: min(430px, calc(100vw - 28px));
@@ -383,6 +428,15 @@ body::before {
   transition: color .18s, border-color .18s, background .18s;
 }
 .dl-btn:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+/* 播放/暂停两个图标原本靠 <path hidden> 切换，但这条对 SVG 不成立：
+ * hidden 属性只对 HTML 元素生效（UA 的 [hidden]{display:none} 限定在 HTML 命名空间），
+ * 脚本给 path 赋 .hidden 也只是挂了个普通属性、并不写回 DOM。结果两个图标始终同时
+ * 绘制，按钮上的图形是「三角+双竖条」，按下播放也不会变。这里改用脚本确实会改的
+ * 状态——按钮的 aria-label（app.js 的 dlPlay 置为「播放」/「暂停」，初始标记为
+ * 「播放/暂停」）——默认只画三角，标注为「暂停」时才换成双竖条。 */
+.dl-play .dl-ico-pause { display: none; }
+#dl-play[aria-label="暂停"] .dl-ico-play { display: none; }
+#dl-play[aria-label="暂停"] .dl-ico-pause { display: inline; }
 
 .dl-time { flex: 1; min-width: 110px; }
 .dl-clock {
@@ -405,8 +459,8 @@ body::before {
   border-radius: 4px; padding: 4px 11px; cursor: pointer;
   transition: color .18s, border-color .18s, background .18s;
 }
-.dl-chip:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
-.dl-chip.on { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.dl-chip:hover { color: var(--accent-text); border-color: var(--accent); background: var(--accent-soft); }
+.dl-chip.on { color: var(--accent-text); border-color: var(--accent); background: var(--accent-soft); }
 
 .dl-readout {
   font-size: 11px; color: var(--ink-dim); line-height: 1.6;
@@ -481,7 +535,7 @@ body::before {
   box-shadow: var(--glass-shadow);
   transition: color .18s, border-color .18s, background .18s, opacity .22s;
 }
-.panel-fab:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.panel-fab:hover { color: var(--accent-text); border-color: var(--accent); background: var(--accent-soft); }
 .panel-fab svg { display: block; }
 .panel-fab[aria-expanded="true"] { opacity: 0; pointer-events: none; }
 
@@ -518,8 +572,8 @@ body::before {
   background: transparent;
 }
 .status-chip.s-待补充, .status-chip.s-stub     { color: var(--ink-dim); }
-.status-chip.s-草稿,    .status-chip.s-draft    { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
-.status-chip.s-已核实,  .status-chip.s-verified { color: var(--accent-2); border-color: var(--accent-2); background: var(--accent-2-soft); }
+.status-chip.s-草稿,    .status-chip.s-draft    { color: var(--accent-text); border-color: var(--accent); background: var(--accent-soft); }
+.status-chip.s-已核实,  .status-chip.s-verified { color: var(--accent-2-text); border-color: var(--accent-2); background: var(--accent-2-soft); }
 
 .empty-state { color: var(--ink-dim); font-size: 14px; }
 .placeholder-note {
@@ -546,7 +600,7 @@ body::before {
   background: var(--accent); vertical-align: 2px;
 }
 .section p { margin: 0 0 8px; text-align: justify; }
-.section .blank { color: var(--ink-faint); font-style: italic; font-size: 13px; }
+.section .blank { color: var(--ink-dim); font-style: italic; font-size: 13px; }
 
 .sight-list { list-style: none; padding: 0; margin: 0; }
 .sight-list li { padding: 11px 0; border-bottom: 1px dashed var(--rule-soft); }
@@ -554,12 +608,12 @@ body::before {
 .sight-name { font-weight: 600; }
 .sight-where { font-size: 12px; color: var(--ink-dim); margin-left: 8px; }
 .sight-desc { font-size: 13px; color: var(--ink); margin: 4px 0 0; }
-.sight-src { font-size: 11px; }
-.sight-src a { color: var(--accent-2); }
+.sight-src { font-size: 11px; color: var(--ink-dim); }
+.sight-src a { color: var(--accent-2-text); }
 
 .src-list { list-style: none; padding: 0; margin: 0; font-size: 12px; }
 .src-list li { margin-bottom: 5px; }
-.src-list a { color: var(--accent-2); text-decoration: none; word-break: break-all; }
+.src-list a { color: var(--accent-2-text); text-decoration: none; word-break: break-all; }
 .src-list a:hover { text-decoration: underline; }
 
 /* 下级区域：纸标签 */
@@ -570,12 +624,12 @@ body::before {
   color: var(--ink); text-decoration: none; cursor: pointer;
   transition: color .18s, border-color .18s, background .18s;
 }
-.child-chip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.child-chip:hover { border-color: var(--accent); color: var(--accent-text); background: var(--accent-soft); }
 .child-chip.static { cursor: default; opacity: .9; }
 .child-chip.static:hover { color: var(--ink); border-color: var(--rule); background: var(--paper-2); }
 
-.alias { font-size: 13px; color: var(--accent); margin: 2px 0 4px; letter-spacing: .08em; }
-.section .cnt { font-size: 11px; color: var(--ink-faint); font-weight: 400; letter-spacing: 0; }
+.alias { font-size: 13px; color: var(--accent-text); margin: 2px 0 4px; letter-spacing: .08em; }
+.section .cnt { font-size: 11px; color: var(--ink-dim); font-weight: 400; letter-spacing: 0; }
 .admin-line { font-size: 13px; color: var(--ink); }
 .admin-line .lbl { color: var(--ink-dim); margin-right: 8px; font-size: 12px; }
 
@@ -593,7 +647,7 @@ body::before {
 .sight-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .badge {
   font-size: 10px; padding: 1px 7px; border-radius: 3px;
-  background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(194, 96, 60, .35);
+  background: var(--accent-soft); color: var(--accent-text); border: 1px solid rgba(194, 96, 60, .35);
 }
 
 /* 键值列表（名人/非遗/饮食） */
@@ -601,7 +655,7 @@ body::before {
 .kv-list li { padding: 8px 0; border-bottom: 1px dashed var(--rule-soft); font-size: 13px; }
 .kv-list li:last-child { border-bottom: none; }
 .kv-k { font-weight: 600; margin-right: 8px; }
-.kv-era { font-size: 11px; color: var(--accent-2); margin-right: 8px; }
+.kv-era { font-size: 11px; color: var(--accent-2-text); margin-right: 8px; }
 .kv-note { color: var(--ink-dim); }
 
 /* 历史变迁时间轴 */
@@ -617,9 +671,9 @@ body::before {
   background: var(--accent); border: 2px solid var(--paper);
   box-shadow: 0 0 0 1px var(--accent);
 }
-.tl-period { display: block; font-weight: 600; color: var(--accent); font-size: 12px; }
+.tl-period { display: block; font-weight: 600; color: var(--accent-text); font-size: 12px; }
 .tl-event { color: var(--ink); }
-.tl-src { font-size: 10px; color: var(--accent-2); margin-left: 6px; text-decoration: none; }
+.tl-src { font-size: 10px; color: var(--accent-2-text); margin-left: 6px; text-decoration: none; }
 
 /* 实物图 */
 .gallery { display: grid; grid-template-columns: 1fr; gap: 14px; }
@@ -632,14 +686,14 @@ body::before {
 .fig figcaption { font-size: 11px; color: var(--ink-dim); margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
 .fig-cap { color: var(--ink); font-size: 12px; }
 .fig-lic { padding: 0 6px; border: 1px solid var(--rule); border-radius: 3px; }
-.fig-src { color: var(--accent-2); text-decoration: none; }
+.fig-src { color: var(--accent-2-text); text-decoration: none; }
 .fig-src:hover { text-decoration: underline; }
 
 .tier {
   font-size: 9px; padding: 0 5px; border-radius: 3px;
   background: transparent; color: var(--ink-dim); border: 1px solid var(--rule);
 }
-.acc { opacity: .6; font-size: 11px; }
+.acc { color: var(--ink-dim); font-size: 11px; }
 
 /* ---------- footer ---------- */
 /* 页脚只留一句版权与一个入口；第三方项目与授权清单移到 about.html，
@@ -655,7 +709,7 @@ body::before {
   padding: 0 18px; font-size: 12px; color: var(--ink-dim);
 }
 .site-footer a { color: var(--ink-dim); text-decoration: none; }
-.site-footer a:hover { color: var(--accent); }
+.site-footer a:hover { color: var(--accent-text); }
 
 /* ---------- 项目介绍页（about.html）---------- */
 /* 与主页面共用页头/页脚与纸面底纹，正文是一篇可滚动的长文。
@@ -668,7 +722,7 @@ body::before {
   border-bottom: 1px solid var(--rule);
 }
 .about-kicker {
-  font-size: 11px; letter-spacing: .3em; color: var(--accent-2);
+  font-size: 11px; letter-spacing: .3em; color: var(--accent-2-text);
 }
 .about-hero h1 {
   font-family: var(--serif); font-weight: 700;
@@ -716,8 +770,8 @@ body::before {
 }
 .src-card h3 { margin: 0 0 3px; font-size: 14px; font-weight: 700; }
 .src-card p { margin: 0; font-size: 13px; color: var(--ink-dim); line-height: 1.75; }
-.src-card a, .about-section a { color: var(--accent-2); text-decoration: none; }
-.src-card a:hover, .about-section a:hover { color: var(--accent); text-decoration: underline; }
+.src-card a, .about-section a { color: var(--accent-2-text); text-decoration: none; }
+.src-card a:hover, .about-section a:hover { color: var(--accent-text); text-decoration: underline; }
 
 .about-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .about-table th, .about-table td {
@@ -766,7 +820,24 @@ body::before {
   .dl-toggle[aria-expanded="true"] { display: none; }
   .dl-row-2 { gap: 6px 10px; }
   .dl-readout { font-size: 10px; }
-  .dl-chip { padding: 3px 9px; }
+}
+
+/* ---------- 触控与表单（窄屏加大命中区与字号）---------- */
+/* 触控目标 ≥40px（WCAG 2.5.5 AAA 为 44px，这里取 40px 作底线，配合间距达标）；
+ * 表单控件字号提到 16px，避免 iOS Safari 聚焦时自动放大页面。 */
+@media (max-width: 900px) {
+  .dl-close { width: 36px; height: 36px; }
+  .panel-close { width: 40px; height: 40px; }
+  .dl-btn { width: 40px; height: 40px; }
+  .dl-chip { padding: 8px 12px; min-height: 36px; }
+  .child-chip { padding: 8px 12px; min-height: 36px; display: inline-flex; align-items: center; }
+  .ghost-btn { padding: 8px 11px; min-height: 36px; display: inline-flex; align-items: center; }
+  .dl-toggle { padding: 10px 14px; min-height: 40px; }
+  .panel-fab { padding: 10px 15px; min-height: 40px; }
+  /* 滑块放大，便于手指拖动 */
+  .dl-time::-webkit-slider-thumb, .dl-strength::-webkit-slider-thumb { width: 22px; height: 22px; }
+  .dl-time::-moz-range-thumb, .dl-strength::-moz-range-thumb { width: 22px; height: 22px; }
+  .dl-date, .dl-term { font-size: 16px; }
 }
 
 /* ---------- 动效偏好 ---------- */

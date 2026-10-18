@@ -7,7 +7,201 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed (interaction)
+
+- **Render races are fenced by a token.** Each `render()` increments a
+  monotonic token; every `await` in the function re-checks it and bails out
+  if a newer render has started. Hash mashing and double-clicking across
+  regions can no longer leave the map half-cleared or the panel showing a
+  stale place.
+- **Esc closes the daylight bar before the place panel.** The daylight bar
+  is the shallower layer; previously Esc bubbled straight to the panel and
+  closed it from underneath the bar.
+- **`flyToRegion` failure can no longer wedge `navigating`.** Both click
+  paths wrap the await in `try/finally`, so a thrown projection error
+  releases the click lock instead of disabling the map for the rest of the
+  session.
+- **Clicking an unrecorded country no longer zooms into an empty panel.**
+  A transient status line names the place and says it is not yet covered.
+- **The daylight "now" / solstice / terminator presets stop playback
+  first.** While playing, the animation would otherwise re-advance the
+  clock on the very next frame and the preset looked dead.
+- **`dlPreset` uses the Beijing-time year (`dl.y`)**, not
+  `dl.date.getUTCFullYear()` — the latter reads the UTC year of Beijing
+  midnight and rolls back to the previous year between 00:00 and 08:00
+  Beijing time on 1 January, picking the wrong year's solar-term table.
+- **The solar-term dropdown clears when the date or time is changed
+  manually**, so the label no longer claims the view is at a term it has
+  drifted away from.
+- **Returning to the world view resets it to the globe.** Only when the
+  previous view was not the world — re-triggering `#/` while already on
+  the world map keeps the user's flat-map choice. The flat projection is
+  an alternative view of the world, not a state that should stick across
+  drill-downs and back-navigations; daylight and the idle spin only exist
+  on the globe.
+- **The map hint survives on narrow screens** with shorter copy
+  ("拖动旋转 · 点击下钻" / "点击下钻 · 双指缩放") instead of being
+  hidden on the globe view — "drag to rotate" is the single hint a
+  first-time reader most needs there.
+- **The time slider steps by 5 minutes on narrow screens.** 1440
+  one-minute stops over ~250 px of track were too fine to aim; desktop
+  keeps the 1-minute resolution.
+- **The daylight clock's day-rollover comment now says what it does:**
+  the loop body runs at most once because `dt` is clamped to 0.25 s, and
+  the `while` is for clarity, not multi-day support.
+
+- **The hover tooltip is clamped inside the map canvas.** It is placed with
+  `translate(-50%, -140%)`, so a region touching the canvas top pushed the
+  whole bubble above `.site-main`, whose `overflow: hidden` clipped it:
+  hovering 安阳市 (410500) on the Henan view showed only a 15 px sliver, and
+  anchors closer to the edge showed nothing at all. The rendered box is now
+  clamped to the canvas with a 4 px margin on all four sides; mid-canvas
+  placement is unchanged.
+- **A selected region no longer gets a black box drawn around it.** The focus
+  ring on an SVG `path` is the UA's *bounding-box* rectangle, so focusing an
+  irregular region framed the neighbouring ones too; browsers that apply the
+  UA ring on mouse focus (Safari) showed it after a plain click. Map regions
+  now suppress `outline`/`box-shadow` on both `:focus` and `:focus-visible`
+  and keep the shape-following theme stroke plus a soft glow, so the
+  indicator hugs the actual boundary.
+- **The globe resumes its idle rotation after a drill-down.** `state.spun`
+  was a one-way latch: any visit to a province stopped the spin permanently.
+  It is now set only when the reader drags or zooms the globe, and a new map
+  view clears it — returning to the world starts the slow rotation again,
+  while re-rendering the *same* view (terrain toggle, resize) leaves a
+  manually stopped globe stopped.
+- **A transient 5xx no longer reads as "this place was never created".**
+  `Store.place()` still resolves to `null` when it cannot load an entry, but
+  now records *why* (404 vs 5xx/network). The status line says "条目暂时加载
+  失败（服务端 503）" for the latter and keeps the "条目亦未建立" wording only
+  for a real 404, which is the only case where it is true.
+- **The map hint stays readable without hover.** The 8-second fade dropped
+  it to 28% opacity, which a touch device can never undo (no hover) and which
+  was marginal on a busy terrain anyway; it now fades to 45%, and devices
+  with `hover: none` keep it at 82%. The map status line switched from the
+  dim ink token to full-strength ink with a paper-coloured halo, because it
+  sits directly on the terrain, where a ratio computed against paper does
+  not hold.
+
+### Fixed (terrain)
+
+- **The coastal plain no longer renders as sea.** terrarium is a *surface*
+  model whose zero datum sits above parts of the Jiangsu coast: at z9 the
+  Yancheng plain reads 0 to −1 m, and the flood-fill sea test (`e <= 0`,
+  4-connected from the image borders) walked inland and painted the plain
+  blue — most visible in Yancheng, and the reason the coastline looked wrong
+  there. Elevation alone cannot separate plain from shallow sea (both read
+  −1..−3 m), so the fix cross-checks each sea pixel against the view's own
+  vector polygons and a bathymetry reference taken from the deepest level
+  that still carries water depth (terrarium fills the ocean with exactly
+  0.00 from z11 up). Inside the vector union, a sea pixel is reclaimed as
+  land only when that reference is shallow (> −2 m); genuine water at
+  −2 m and deeper — Taihu at −30 m, the Yangtze estuary, Hangzhou Bay, the
+  Zhoushan channels — is left alone. A blanket "clip everything inside the
+  union" was tried first and wrongly filled Shanghai's estuary and Hangzhou
+  Bay; the depth gate keeps them.
+- **The rendered coastline now sits on the drawn plate edge.** After the fix,
+  the image's land/sea edge and the vector boundary agree within 0–1 px at
+  every sampled latitude in both Jiangsu (z9) and Yancheng (z11), where the
+  plain used to be flooded tens of kilometres inland.
+- **The depth gate now also reclaims shallow platforms below −2 m.** After
+  the first fix, two large sea-coloured patches still sat 20–30 km inland in
+  Yancheng: the coastal plain is quantized into −2/−3/−4 m steps, so patches
+  of farmland read deeper than the −2 m threshold and escaped the per-pixel
+  reclaim. What separates them from genuine water is not depth but
+  connectivity: a real river channel or estuary is always continuous with
+  water at ≤ −8 m (the Yangtze mouth reads −10..−30 m, the open Yellow Sea
+  −13 m), while a flooded platform is shallow on all sides. The reclaim now
+  floods from every ≤ −8 m reference pixel through the in-union sea and
+  reclaims any component it cannot reach — 137k px of plain in Yancheng z11
+  alone. Verified against the negative cases: Shanghai's estuary channels
+  (59.7k px), Nantong's Yangtze channel and the coastal tidal sloughs all
+  connect to deep water and are kept.
+- **The national map reclaims its fake sea too, at a threshold that fits its
+  grid.** `100000` had been left out of the reclaim above, on the reasoning
+  that a national union invites deleting water outside China. It does not —
+  the union is the China polygon — and the fake sea inside it was the most
+  visible instance of all: a white notch reaching some 60 km inland at
+  Yancheng, the one the province views had already lost. Enabling the gate
+  was not enough on its own, because z6's 4 km cells quantize that same
+  coastal plain to −1..−7 m, the band where genuine shallow sea also sits, so
+  the −2 m threshold stopped separating them and a 159 px block stayed.
+  Measured in the Jiangsu window: −2 reclaims 352 px, −4 reclaims 529 px,
+  −6 only 24 px more — and those last pixels are the Guan River mouth and
+  Haizhou Bay, which are water. The national view therefore reclaims at
+  −4 m, giving 1,441 px in all (1,153 px at the old threshold).
+- **A third criterion reclaims the blocks that are sealed inside the land.**
+  z6 also defeats the deep-water rule: the plain's DEM noise dips below
+  −8 m here and there, which seeds the flood and rescues a whole fake block.
+  What still separates real from fake at this scale is topology — a real
+  bay, estuary or lake always reaches open sea through the union's own
+  coastline, while fake sea is sealed inside it. Components that never touch
+  a pixel outside the union are now reclaimed (65 px at the −4 m gate).
+  Checked both ways: Bohai, Laizhou Bay, Haizhou Bay, Hangzhou Bay, the
+  Yangtze estuary and the South China Sea water inside Hainan's polygon all
+  reach outside the union and are kept.
+- **Verified on the rendered image, not on the counters.** The new mask
+  differs from the previous one in 288 px, all inside the union and all
+  sea→land; no sea is introduced anywhere on the map. (The WebP files
+  differ in a further ~2.5k isolated 1–2 px colour crossings scattered over
+  the whole map — Australia included, where the mask is provably identical;
+  those are lossy-encoder quantisation, not terrain.) Every disputed point —
+  Yancheng 120.16E 33.72N, the Guan River mouth, the shallow north shore of
+  Hangzhou Bay, the water off the Yellow River delta, Hainan's west coast —
+  reads as *land* in the corresponding province view (z9), which is what the
+  national map now agrees with.
+
+### Fixed (data & tooling)
+
+- **Taiwan's 13 counties stop being labelled 市.** The 22 county-level units
+  all occupy the `city` layer on purpose (see the header of
+  `tools/build_taiwan.py`: there is no 地级市 tier, the same treatment as
+  Hong Kong's 18 districts), but the panel printed the layer name, so
+  「宜兰县」 read as 市. The label now prefers the name's 通名 when a `city`-layer
+  entry ends in 县; 台北市 still reads 市.
+- **`has_content` has one definition instead of two.** `build_index.py` kept
+  its own copy (summary/history/layout/customs/sights) that disagreed with
+  `validate.py`'s (which also counts stats, climate and the list fields), so
+  632825 was "no content" in the index and "has content" in the validator.
+  The builder now imports the validator's function, and the regenerated index
+  changes exactly that one entry.
+- **Climate data that sat in `stats` is now in `climate`** (230900 七台河市,
+  654003 奎屯市, 654004 霍尔果斯市, 654022 察布查尔锡伯自治县) — the panel has
+  a 气候 section, and these four rendered none while their 气候类型/年平均气温
+  values sat among the general stats. No text was altered, only relocated.
+- **Two heritage rows gained levels from primary sources, two are documented as
+  unsourced.** 汉剧 (420000) is 国家级（第一批，2006）, 项目编号 Ⅳ-30,
+  申报地区湖北省武汉市 (《国家级非物质文化遗产代表性项目名录》); 沔阳皮影戏
+  (420000) is 省级 — the 仙桃市文化和旅游局 list carries it as 「渔鼓皮影」,
+  and that list is now a source on the entry. 张公艺百忍治家故事 (410927) and
+  长阳巴山舞 (420000) stay level-less because no official list could be found
+  that registers either as an ICH project: searches reach only social media and
+  family-culture articles for the former, and the latter's government pages
+  describe a 1980s 全民健身 dance and a 2025 中华体育文化 award, not an ICH
+  listing. Guessing a level would have been worse than the empty field.
+
 ### Changed (interface polish)
+
+- **Touch targets on narrow screens are 36–40 px minimum.** Close buttons,
+  chips, ghost buttons, the panel FAB and the daylight toggle all grow
+  inside the `max-width: 900px` query; the two range thumbs go from 13 px
+  to 22 px so a finger can actually grab them. Date/select inputs in the
+  daylight bar switch to 16 px so iOS Safari stops auto-zooming on focus.
+- **Faint caption text reaches AA contrast.** `.cnt`, `.sight-src` and
+  `.acc` move from `--ink-faint` (≈2.4:1) to `--ink-dim` (≈4.9:1) on the
+  paper background; `.acc` also drops its `opacity: .6` double-dimming.
+- **The breadcrumb fades out on its right edge** (a `mask-image` gradient)
+  so the horizontal scroll affordance is visible on narrow screens, and
+  hides its scrollbar in Firefox as well as WebKit
+  (`scrollbar-width: none`).
+- **The place panel traps initial focus on the dialog itself**
+  (`tabindex="-1"` on the `<aside>`), so screen readers announce the
+  dialog label before the user reaches the close button. Closing the
+  panel returns focus to the FAB that opened it.
+- **`geo/*.json` and `assets/terrain/*.meta.json` now ride the browser's
+  HTTP cache** (`cache: "default"`) instead of `no-cache` — they are
+  large and stable; `data/index.json` and `data/places/*.json` stay
+  `no-cache` so content edits show up on refresh during authoring.
 
 - **The map now uses the paper palette.** The sea is `--map-sea` (`#E7E6DC`)
   on the flat map and `--globe-sea` (`#E1DFD1`) on the globe — the globe is

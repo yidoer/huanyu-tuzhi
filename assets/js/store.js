@@ -16,8 +16,8 @@ const Store = (() => {
     "156": "100000",   // China → 中国
     "158": "710000",   // Taiwan → 台湾省（中国）
   };
-  // 反向：adcode → 世界地图 id
-  const ADCODE_TO_WORLD = { "100000": "156", "710000": "158" };
+  // 曾有一个反向表 ADCODE_TO_WORLD，但世界图的标识方向只需要正向查
+  // （见 worldIdToAdcode），反向表从未被读取，已删除以免它与正向表漂移。
 
   // 已知没有下级边界文件的 adcode（DataV 对无下级者返回 404），避免无谓请求
   const NO_CHILD = new Set([
@@ -33,21 +33,52 @@ const Store = (() => {
   const terrainCache = new Map();
   const geoMiss = new Set();   // 已确认无下级边界的 adcode
   const placeCache = new Map();
+  // adcode → 上次失败的原因（HTTP status，0 表示网络层失败）。**只供文案用**：
+  // place() 的契约仍是「拿不到就 null」，但 null 有两种含义——「这条目确实不
+  // 存在」（404）与「这次没拿下来」（5xx/断网），页面上的措辞必须分开，否则
+  // 一次服务端抖动会被说成「条目亦未建立」。
+  const placeFail = new Map();
+  // 同一 key 的并发请求共用同一个 Promise。没有它时，Promise.all 里
+  // 5 次 place("410100") 会实打实发 5 个请求（实测）。
+  const geoInflight = new Map();
+  const terrainInflight = new Map();
+  const placeInflight = new Map();
   let index = null;
+  let indexInflight = null;
 
-  async function getJSON(url) {
-    const res = await fetch(url, { cache: "no-cache" });
-    if (!res.ok) throw new Error(`${res.status} ${res.statusText} — ${url}`);
+  async function getJSON(url, opts) {
+    // geo 边界与地势 meta 内容稳定、文件大，交给浏览器 HTTP 缓存；
+    // data/ 下的条目在开发期会反复改，保留 no-cache 以便刷新即生效。
+    const cache = (opts && opts.cache) || "default";
+    let res;
+    try { res = await fetch(url, { cache }); }
+    catch (err) {
+      // 网络层失败（离线、连接被重置）没有 status，用 0 表示「暂时性」
+      const e = new Error(`network — ${url}`);
+      e.status = 0;
+      e.cause = err;
+      throw e;
+    }
+    if (!res.ok) {
+      // 带上 status，调用方据此区分「确实不存在（404）」与「暂时失败（5xx）」
+      const e = new Error(`${res.status} ${res.statusText} — ${url}`);
+      e.status = res.status;
+      throw e;
+    }
     return res.json();
   }
 
   /** 加载边界数据。key 为 "world" 或 adcode 字符串。 */
   async function geo(key) {
     if (geoCache.has(key)) return geoCache.get(key);
-    const file = key === "world" ? "world-110m.json" : `${key}.json`;
-    const data = await getJSON(`geo/${file}`);
-    geoCache.set(key, data);
-    return data;
+    if (!geoInflight.has(key)) {
+      const file = key === "world" ? "world-110m.json" : `${key}.json`;
+      const p = getJSON(`geo/${file}`, { cache: "default" })
+        .then((data) => { geoCache.set(key, data); return data; })
+        .finally(() => geoInflight.delete(key));
+      geoInflight.set(key, p);
+    }
+    return geoInflight.get(key);
   }
 
   /** 该 key 是否已有本地边界缓存（不发起网络请求）。 */
@@ -58,23 +89,33 @@ const Store = (() => {
   /** 加载条目索引（只含已建条目）。 */
   async function getIndex() {
     if (index) return index;
-    try {
-      index = await getJSON("data/index.json");
-    } catch {
-      index = { places: [] };
+    if (!indexInflight) {
+      indexInflight = getJSON("data/index.json", { cache: "no-cache" })
+        .then((data) => { index = data; seedGeoMiss(index); return index; })
+        .catch(() => null)
+        .finally(() => { indexInflight = null; });
     }
-    seedGeoMiss(index);
-    return index;
+    const got = await indexInflight;
+    // 失败时返回空索引但**不写缓存**：旧实现把 {places: []} 永久存下，
+    // 一次网络抖动就让整站停在「已收录 0 个条目」，只能刷新页面才能恢复。
+    return got || { places: [] };
   }
 
   /** 地势底图 meta（assets/terrain/{ad}.meta.json）。无文件返回 null。 */
   async function terrainMeta(ad) {
     if (terrainCache.has(ad)) return terrainCache.get(ad);
-    let meta = null;
-    try { meta = await getJSON(`assets/terrain/${ad}.meta.json`); }
-    catch { meta = null; }
-    terrainCache.set(ad, meta);
-    return meta;
+    if (!terrainInflight.has(ad)) {
+      const p = getJSON(`assets/terrain/${ad}.meta.json`, { cache: "default" })
+        .then((meta) => { terrainCache.set(ad, meta); return meta; })
+        .catch((err) => {
+          // 404 = 这张图就是没有，可以记住；5xx/网络错误不缓存，等下次再取
+          if (err && err.status === 404) terrainCache.set(ad, null);
+          return null;
+        })
+        .finally(() => terrainInflight.delete(ad));
+      terrainInflight.set(ad, p);
+    }
+    return terrainInflight.get(ad);
   }
 
   /**
@@ -110,14 +151,27 @@ const Store = (() => {
   /** 加载单个条目，不存在返回 null。 */
   async function place(adcode) {
     if (placeCache.has(adcode)) return placeCache.get(adcode);
-    let data = null;
-    try {
-      data = await getJSON(`data/places/${adcode}.json`);
-    } catch {
-      data = null;
+    if (!placeInflight.has(adcode)) {
+      const p = getJSON(`data/places/${adcode}.json`, { cache: "no-cache" })
+        .then((data) => { placeCache.set(adcode, data); placeFail.delete(adcode); return data; })
+        .catch((err) => {
+          const status = err && typeof err.status === "number" ? err.status : 0;
+          // 只有 404 才说明「这个条目确实不存在」，可以永久记住；
+          // 网络错误 / 5xx / JSON 解析失败都是暂时的，不能写负缓存——
+          // 旧实现把 null 记死，一次抖动就让该条目在整个会话里永远为空。
+          if (status === 404) placeCache.set(adcode, null);
+          placeFail.set(adcode, status);
+          return null;
+        })
+        .finally(() => placeInflight.delete(adcode));
+      placeInflight.set(adcode, p);
     }
-    placeCache.set(adcode, data);
-    return data;
+    return placeInflight.get(adcode);
+  }
+
+  /** 上次 place() 失败的原因：404 = 确实没有；0/5xx = 暂时没拿下来。 */
+  function placeFailReason(adcode) {
+    return placeFail.has(adcode) ? placeFail.get(adcode) : null;
   }
 
   /**
@@ -133,8 +187,10 @@ const Store = (() => {
     if (NO_CHILD.has(adcode) || geoMiss.has(adcode)) return null;
     try {
       return await geo(adcode);
-    } catch {
-      geoMiss.add(adcode);
+    } catch (err) {
+      // 只有 404 才是「确实没有下级边界」，可以永久跳过；
+      // 网络/5xx 是暂时的，若也记进 geoMiss，这个地在本会话里就再也点不开了。
+      if (err && err.status === 404) geoMiss.add(adcode);
       return null;
     }
   }
@@ -199,5 +255,5 @@ const Store = (() => {
     return WORLD_TO_ADCODE[String(id)] || null;
   }
 
-  return { geo, hasGeo, getIndex, place, childGeo, isTerminal, canDrill, toFeatureCollection, worldIdToAdcode, getJSON, terrainMeta };
+  return { geo, hasGeo, getIndex, place, placeFailReason, childGeo, isTerminal, canDrill, toFeatureCollection, worldIdToAdcode, getJSON, terrainMeta };
 })();

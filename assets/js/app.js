@@ -19,6 +19,10 @@
   let indexMap = new Map();   // adcode → 索引项
   let currentId = "world";
   let navigating = false;     // 翻页/推近期间抑制重复点击
+  // 渲染令牌：每次 render 换一个新令牌，await 之后若令牌已换，说明有更新的
+  // 渲染在路上，本次结果直接丢弃。挡住「连点两块区域 / 连击前进后退」时
+  // 两个 render 交错执行（后到的 clear 抹掉先到的板块）那一类竞态。
+  let renderToken = 0;
 
   /** 球体/平面按钮只在世界图上出现，文案显示「将切换到」的视图。 */
   function updateViewBtn(isWorld) {
@@ -34,10 +38,13 @@
     const hint = document.getElementById("map-hint");
     if (hint) {
       // 球面上拖才旋转（球外空白处不响应，见 map.js 的 dragStart），
-      // 提示要与实际手感一致
-      hint.textContent = (isWorld && dl.globe)
-        ? "拖动球面旋转 · 滚轮缩放 · 点击下钻"
-        : "点击区域下钻 · 滚轮缩放 · 拖拽平移";
+      // 提示要与实际手感一致；窄屏用短文案（CSS 已不再整条隐藏，
+      // 「拖动旋转」恰是新读者最需要的一句，藏起来反而找不到入口）。
+      const narrow = window.matchMedia && window.matchMedia("(max-width: 900px)").matches;
+      const globe = isWorld && dl.globe;
+      hint.textContent = globe
+        ? (narrow ? "拖动旋转 · 点击下钻" : "拖动球面旋转 · 滚轮缩放 · 点击下钻")
+        : (narrow ? "点击下钻 · 双指缩放" : "点击区域下钻 · 滚轮缩放 · 拖拽平移");
       flashHint(hint);
     }
   }
@@ -170,10 +177,17 @@
     const bar = dl.bar || (dl.bar = document.getElementById("daylight-bar"));
     const btn = document.getElementById("dl-toggle");
     if (!bar) return;
+    const hadFocus = bar.contains(document.activeElement);
     bar.hidden = !on;
     dl.expanded = on;
     if (btn) btn.setAttribute("aria-expanded", on ? "true" : "false");
     if (!on) dlPlay(false);          // 收起即停，别在背后空转
+    // 收起时若焦点还在面板里（Esc / ✕），交回那枚开关——元素一藏，焦点会掉到
+    // <body>，键盘读者得从头 Tab。dock 本身被藏起时（离开球体视图）不这么做，
+    // 免得把焦点丢到一个看不见的按钮上。
+    if (!on && hadFocus && btn && dl.dock && !dl.dock.hidden) {
+      btn.focus({ preventScroll: true });
+    }
     dlDraw();
     dlNoteActivity();
   }
@@ -196,7 +210,9 @@
     const dt = Math.min((ts - dl.last) / 1000, 0.25);   // 掉帧时不过冲
     dl.last = ts;
     let m = dl.minutes + dt * DL_MIN_PER_SEC;
-    while (m >= 1440) {                                  // 跨日则进位
+    // 跨日进位。dt 被钳在 0.25s（=3 分钟），m 最多 1442 左右，循环体
+    // 实际只跑一次；写成 while 是为了语义明确而非支持跨多天。
+    while (m >= 1440) {
       m -= 1440;
       const nx = new Date(Date.UTC(dl.y, dl.mo, dl.d) + 86400000);
       dlSetDate(nx.getUTCFullYear(), nx.getUTCMonth(), nx.getUTCDate());
@@ -235,6 +251,12 @@
     const termEl = document.getElementById("dl-term");
     const playEl = document.getElementById("dl-play");
 
+    // 窄屏上 1440 级滑杆行程太短、1 分钟步进拖不准；放宽到 5 分钟，
+    // 桌面端仍保留 1 分钟细粒度。
+    if (timeEl && window.matchMedia && window.matchMedia("(max-width: 900px)").matches) {
+      timeEl.step = "5";
+    }
+
     // 日期范围：去年 1 月 1 日 – 明年 12 月 31 日
     const y = dl.date.getUTCFullYear();
     if (dateEl) {
@@ -256,10 +278,13 @@
       const [yy, mm, dd] = dateEl.value.split("-").map(Number);
       if (!yy) return;
       dlSetDate(yy, mm - 1, dd);
+      // 手动改日期后，节气下拉里的旧选择已不对应画面，清空避免误导
+      if (termEl) termEl.value = "";
       dlDraw();
     });
     if (timeEl) timeEl.addEventListener("input", () => {
       dl.minutes = Number(timeEl.value);
+      if (termEl) termEl.value = "";   // 时刻偏离节气时刻，下拉不再对应
       dlSyncInputs();
       dlDraw();
     });
@@ -304,18 +329,26 @@
     // 键盘：仅面板展开时响应，避免与地图交互抢键
     document.addEventListener("keydown", (e) => {
       if (!dl.expanded) return;
+      // Esc 优先关本面板（比条目浮窗更浅一层）；条目浮窗的 Esc 监听里
+      // 也判了 dl.expanded，两处都不会重复关
+      if (e.key === "Escape") { dlExpand(false); return; }
       const tag = (e.target.tagName || "").toLowerCase();
       if (tag === "input" || tag === "select" || tag === "textarea") return;
       if (e.key === " " || e.code === "Space") { e.preventDefault(); dlPlay(!dl.playing); }
-      else if (e.key === "ArrowLeft") { dl.minutes = Math.max(0, dl.minutes - 10); dlSyncInputs(); dlDraw(); }
-      else if (e.key === "ArrowRight") { dl.minutes = Math.min(1439, dl.minutes + 10); dlSyncInputs(); dlDraw(); }
+      else if (e.key === "ArrowLeft") { dl.minutes = Math.max(0, dl.minutes - 10); if (termEl) termEl.value = ""; dlSyncInputs(); dlDraw(); }
+      else if (e.key === "ArrowRight") { dl.minutes = Math.min(1439, dl.minutes + 10); if (termEl) termEl.value = ""; dlSyncInputs(); dlDraw(); }
     });
 
     dlSyncInputs();
   }
 
   function dlPreset(name) {
-    const y = dl.date.getUTCFullYear();
+    // 按预设即停播：播放每秒推进 12 分钟，若不停，下一帧立刻把刚设的
+    // 「此刻/夏至/晨昏线」冲掉，看起来像没点上。
+    dlPlay(false);
+    // 年要用北京时间的年（dl.y）：dl.date 是北京 0 点的 UTC 基准，
+    // getUTCFullYear 在北京 1 月 1 日 0–8 点之间会退回前一年，节气表用错年。
+    const y = dl.y;
     if (name === "now") {
       const bj = new Date(Date.now() + 8 * 3600000);
       dlSetDate(bj.getUTCFullYear(), bj.getUTCMonth(), bj.getUTCDate());
@@ -341,16 +374,54 @@
   }
   function hideStatus() { statusEl.hidden = true; }
 
+  /**
+   * 条目拿不到时该说什么。`place()` 的 null 有两种含义，必须分开：
+   * 404 是「这条目确实没建」，5xx / 断网是「这次没拿下来」——后者若照旧说成
+   * 「条目亦未建立」，读者会以为自己点错了地方，而实际上刷一下就有。
+   * 返回 { msg, isError } 供 showStatus 使用。
+   */
+  function entryMissing(id) {
+    const st = Store.placeFailReason ? Store.placeFailReason(id) : 404;
+    if (st !== null && st !== 404) {
+      return {
+        msg: `「${nameOf(id)}」条目暂时加载失败（${st ? "服务端 " + st : "网络中断"}），稍后刷新重试即可。`,
+        isError: true,
+      };
+    }
+    return { msg: `「${nameOf(id)}」暂无边界数据，条目亦未建立。`, isError: false };
+  }
+
   // ---------- 条目浮窗 ----------
+  // 焦点管理：打开时把焦点交给面板关闭按钮（键盘/读屏用户能立即知道
+  // 自己进了一个对话框，Esc 关闭也在此处生效）；关闭时焦点归还给触发它的
+  // FAB，避免「焦点丢进虚空」。
   function openPanel() {
     panelEl.classList.remove("closed");
+    // 关闭态是用 opacity 收起的（见 style.css 的 .place-panel.closed），display 仍是
+    // flex；只读 hidden/class 会以为它「关上了」，其实里面的按钮和链接仍能被 Tab
+    // 走到、读屏器也照念。inert 让它真正退出交互与无障碍树。
+    panelEl.inert = false;
+    panelEl.removeAttribute("aria-hidden");
     scrimEl.classList.add("show");
     fabEl.setAttribute("aria-expanded", "true");
+    // 面板打开时 FAB 被 CSS 淡出（aria-expanded=true → opacity:0），
+    // 不该再占一个 Tab 位；关闭时恢复。
+    fabEl.tabIndex = -1;
+    // 浮窗后方的地图不再参与焦点（scrim 已经挡住指针，键盘也一致）。
+    mapEl.inert = true;
+    // 焦点交给 dialog 本身（tabindex=-1），读屏器会先念「地点条目 dialog」，
+    // 用户随即可以 Esc 或 Tab 到关闭按钮——比直接落在 ✕ 上更交代上下文。
+    panelEl.focus({ preventScroll: true });
   }
-  function closePanel() {
+  function closePanel(opts) {
     panelEl.classList.add("closed");
+    panelEl.inert = true;
+    panelEl.setAttribute("aria-hidden", "true");
     scrimEl.classList.remove("show");
     fabEl.setAttribute("aria-expanded", "false");
+    fabEl.tabIndex = 0;
+    mapEl.inert = false;
+    if (!opts || !opts.keepFocus) fabEl.focus({ preventScroll: true });
   }
   function panelOpen() { return !panelEl.classList.contains("closed"); }
 
@@ -360,11 +431,15 @@
     const it = indexMap.get(String(id));
     if (it && it.parent) return it.parent;
     if (PARENT[id]) return PARENT[id];
-    // 兜底：中国 adcode 规则 410000→100000；410100→410000；410105→410100
+    // 兜底：中国 adcode 规则 410000→100000；410100→410000；410105→410100。
+    // 只有推出来的上级**确实存在于索引**时才采用：否则 #/999999 这类不存在的
+    // 代码会凭空长出一条「中国 › 990000 › 999900 › 999999」的面包屑。
     if (/^\d{6}$/.test(id)) {
-      if (id.endsWith("0000")) return "100000";        // 省级
-      if (id.endsWith("00")) return id.slice(0, 2) + "0000";  // 市级 → 省
-      return id.slice(0, 4) + "00";                    // 区县 → 市
+      let cand;
+      if (id.endsWith("0000")) cand = "100000";        // 省级
+      else if (id.endsWith("00")) cand = id.slice(0, 2) + "0000";  // 市级 → 省
+      else cand = id.slice(0, 4) + "00";               // 区县 → 市
+      if (indexMap.has(cand)) return cand;
     }
     return "world";
   }
@@ -406,8 +481,38 @@
     }).join("");
   }
 
+  /**
+   * 让「本站有条目」的板块能被键盘选中：Tab 到它，Enter/Space 等同于点一下。
+   * 板块本身由 map.js 画，但无障碍属性属于视图装配这一层，故在这里补。
+   * 无条目的板块不进 Tab 顺序——世界图上 177 块里只有中国与台湾两处有内容，
+   * 全塞进去读者要按一百多次 Tab 才过得了地图。map.js 已按同一个判据给它们
+   * 加了 .no-entry，直接沿用，避免两处判断分叉。
+   */
+  function wireRegionKeyboard() {
+    mapEl.querySelectorAll("path.region").forEach((el) => {
+      if (!el.__id || el.classList.contains("no-entry")) return;
+      if (el.getAttribute("tabindex") === "0") return;   // 同一块板块重复 render 时别重复绑定
+      el.setAttribute("tabindex", "0");
+      el.setAttribute("role", "button");
+      const t = el.querySelector("title");
+      if (t && !el.getAttribute("aria-label")) {
+        el.setAttribute("aria-label", `${t.textContent}（回车下钻）`);
+      }
+      el.addEventListener("keydown", (e) => {
+        if (e.key !== "Enter" && e.key !== " " && e.code !== "Space") return;
+        e.preventDefault();          // 空格别把页面滚下去
+        el.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, view: window }));
+      });
+      // 键盘焦点要看得见：SVG path 没有默认焦点框，用一圈主题色描边代替。
+      el.addEventListener("focus", () => { el.style.stroke = "#C2603C"; el.style.strokeWidth = "1.6"; });
+      el.addEventListener("blur", () => { el.style.stroke = ""; el.style.strokeWidth = ""; });
+    });
+  }
+
   // ---------- 主渲染 ----------
   async function render(id) {
+    const token = ++renderToken;
+    const stale = () => token !== renderToken;   // await 后调用，true 即丢弃
     currentId = id;
     hideStatus();
     renderBreadcrumb(id);
@@ -424,6 +529,7 @@
       // 仍有 177 个国家板块（hasContent 为真），但那不是父级省图。
       if (!MapView.hasContent() || MapView.currentMapKey() !== parentOf(id)) {
         await renderParentMap(id);
+        if (stale()) return;
       }
       MapView.markActive(id);
       // 末端视图也要同步顶栏与昼夜入口：从世界图深链/下钻到区县时，
@@ -432,38 +538,57 @@
       updateViewBtn(false);
       dlShowBar(false);
       const self = await Store.place(id);
+      if (stale()) return;
+      if (!self) {
+        const m = entryMissing(id);
+        showStatus(m.msg, m.isError);
+      }
       PlaceView.render(self, {
         adcode: id,
         fallbackName: nameOf(id),
         knownAdcodes: indexMap,
         onNavigate: (ad) => { location.hash = "#/" + ad; },
       });
-      if (self) openPanel(); else closePanel();
+      if (self) openPanel(); else closePanel({ keepFocus: true });
       return;
     }
 
     let raw = null;
-    if (id !== "world") {
+    // 索引里没有的 adcode（#/999999、#/abc）不发边界请求：那必然是一个 404，
+    // 每个不存在的深链都在控制台留一条红字，且在无外网/慢网络下要等一个来回。
+    if (id === "world" || indexMap.has(id)) {
       try {
         raw = await Store.childGeo(id);
       } catch (_) { raw = null; }
-    } else {
-      raw = await Store.childGeo("world");
     }
+    if (stale()) return;
 
     // 无下级边界（未收录，或本身是末端区县）：只显示条目，不报错
     if (!raw) {
-      if (!MapView.hasContent()) MapView.clear();
+      const known = indexMap.has(id);
+      if (!known) {
+        // 索引里根本没有这条：画布上无论留着什么板块都与 URL 无关
+        //（#/999999 停在上一张河南图上），留着会让人以为这里真有一块地。
+        MapView.setTerrain(null, null);
+        MapView.clear();
+        MapView.renderTerrain && MapView.renderTerrain();
+      } else if (!MapView.hasContent()) {
+        MapView.clear();
+      }
       updateViewBtn(false);
       dlShowBar(false);
-      const self = indexMap.has(id) ? await Store.place(id) : null;
-      if (!self) showStatus(`「${nameOf(id)}」暂无边界数据，条目亦未建立。`, false);
+      const self = known ? await Store.place(id) : null;
+      if (stale()) return;
+      if (!self) {
+        const m = entryMissing(id);
+        showStatus(m.msg, m.isError);
+      }
       PlaceView.render(self, {
         adcode: id,
         fallbackName: nameOf(id),
         onNavigate: (ad) => { location.hash = "#/" + ad; },
       });
-      if (self) openPanel(); else closePanel();
+      if (self) openPanel(); else closePanel({ keepFocus: true });
       return;
     }
 
@@ -508,17 +633,20 @@
         hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
         onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
       });
+      wireRegionKeyboard();
       // 地势底图：任何平面视图都用全国底图铺满视口，省界之外不再露白底。
       // 视图自己有成品图（省图或市图）就叠上去（sharp=true）；市图缺失时
       // 退回省图但 sharp=false——省图在市域尺度被放大 4~5 倍，只能当淡底纹。
       // meta 404 时 setTerrain(null) 即静默，只剩全国底图。
       if (!isWorld && /^[0-9]{6}$/.test(id)) {
         const own = await Store.terrainMeta(id);
+        if (stale()) return;
         if (own) {
           MapView.setTerrain(id, own, true);
         } else {
           const provAd = provinceOf(id);
           const pmeta = provAd && provAd !== id ? await Store.terrainMeta(provAd) : null;
+          if (stale()) return;
           MapView.setTerrain(pmeta ? provAd : null, pmeta, false);
         }
       } else {
@@ -533,6 +661,7 @@
 
       // 浮窗：显示当前区域自身的条目（若有）
       const self = indexMap.has(id) ? await Store.place(id) : null;
+      if (stale()) return;
       PlaceView.render(self, {
         adcode: id,
         fallbackName: nameOf(id),
@@ -543,9 +672,10 @@
         onNavigate: (ad) => { location.hash = "#/" + ad; },
       });
       // 仅当浮窗已经打开时才随导航刷新内容；默认保持关闭，地图不被遮挡
-      if (panelOpen()) openPanel(); else closePanel();
+      if (panelOpen()) openPanel(); else closePanel({ keepFocus: true });
 
     } catch (err) {
+      if (stale()) return;
       showStatus(`无法加载该区域的边界数据（${id}）。\n${err.message}`, true);
       PlaceView.render(null, { adcode: id, fallbackName: nameOf(id), onNavigate: (ad) => { location.hash = "#/" + ad; } });
     }
@@ -578,6 +708,7 @@
       hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
       onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
     });
+    wireRegionKeyboard();
     // 深链末端时画的是父级地图：地势底图跟父级走。
     // 父级是市（区县末端，如 410102 的 pid=410100）时优先用市图；
     // 市图缺失才退回省图并压低浓度。
@@ -605,25 +736,51 @@
 
     // rid 已由 idOf 归一化：世界地图上返回的是 adcode（中国 100000、台湾 710000）。
     const targetId = rid;
+    const fromId = currentId;   // 飞行动画期间若导航已变，下面不再覆盖它
 
     // 是否可下钻：仅对「已建条目、且还能往下钻」者下钻。
     // 同步判断，不发请求——避免点选国家/区县时产生 404。
     const it = indexMap.get(targetId);
     const drill = Store.canDrill(targetId, it);
+    // 无条目也不可下钻（世界图上点了一块没收录的国家）：别放大别弹窗，
+    // 给个轻提示即可——放大了读者会以为「这里有内容」。
+    if (!drill && !it && !indexMap.has(targetId)) {
+      const label = (feature && feature.properties && feature.properties.name) || nameOf(targetId);
+      showStatus(`「${label}」尚未收录。`, false);
+      clearTimeout(showStatus._t);
+      showStatus._t = setTimeout(hideStatus, 2200);
+      return;
+    }
     if (feature && drill) {
       navigating = true;
-      await MapView.flyToRegion(feature);
-      navigating = false;
+      try {
+        await MapView.flyToRegion(feature);
+      } finally {
+        navigating = false;   // flyToRegion 抛错也不能把点击永久锁死
+      }
+      if (parseHash() !== fromId) return;   // 动画期间已经导航到别处了
       location.hash = "#/" + targetId;
       return;
     }
 
-    // 2) 末端区域（区县 / 无下级）：放大后「钉住」高亮，右侧展开详情
+    // 2) 末端区域（区县 / 无下级）：放大后交给路由。URL 必须跟着这次选择走，
+    //    否则刷新/后退会丢掉它（以前在这里直接渲染面板，#/410100 上点中原区，
+    //    地址栏仍停在郑州市）。render 的 isLeaf 分支会「钉住」高亮并展开详情。
     if (feature) {
       navigating = true;
-      await MapView.flyToRegion(feature, 520);
-      navigating = false;
+      try {
+        await MapView.flyToRegion(feature, 520);
+      } finally {
+        navigating = false;
+      }
+      // 动画期间读者按了后退/点了别处：别用这次旧点击把新导航盖掉。
+      if (parseHash() !== fromId) return;
     }
+    if (parseHash() !== targetId) {
+      location.hash = "#/" + targetId;
+      return;
+    }
+    // hash 没变（同一条目再点一次）不会触发 route，就地刷新面板。
     MapView.markActive(targetId);
     const p = indexMap.has(targetId) ? await Store.place(targetId) : null;
     PlaceView.render(p, {
@@ -636,12 +793,19 @@
 
   // ---------- 路由 ----------
   function parseHash() {
-    const h = location.hash.replace(/^#\/?/, "").trim();
+    // 末尾多余的斜杠（#/410000/、#/）不该改变层级；粘错一个斜杠就落到
+    // 「暂无边界数据」上是没必要的。
+    const h = location.hash.replace(/^#\/?/, "").replace(/\/+$/, "").trim();
     return h === "" ? "world" : h;
   }
 
   async function route() {
     const id = parseHash();
+    // 从非世界图返回世界图（浏览器后退、面包屑「世界」、顶栏「世界」按钮）
+    // 时回到默认球体：昼夜/自转都只在球上，平面世界图只是它的一种替代
+    // 视图，不该被「上次离开时的状态」粘住。若用户就停留在世界图上
+    // 重复触发 route（hash 没变），currentId 已是 world，不动它的选择。
+    if (id === "world" && currentId !== "world" && !dl.globe) dl.globe = true;
     await render(id);
   }
 
@@ -675,12 +839,19 @@
     closePanelEl.addEventListener("click", closePanel);
     scrimEl.addEventListener("click", closePanel);
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && panelOpen()) closePanel();
+      if (e.key !== "Escape") return;
+      // 昼夜面板展开时由它先吃 Esc（它的 listener 后注册，靠 stopPropagation
+      // 拦不住先跑的本监听，所以在这里判断）。面板是更浅的一层，先关它。
+      if (dl.expanded) return;
+      if (panelOpen()) closePanel();
     });
 
     window.addEventListener("hashchange", route);
 
     dlInit();
+    // 首屏就把浮窗置为「真关闭」（inert + aria-hidden）：HTML 里只带了 .closed，
+    // 那只是 opacity:0，Tab 仍然走得进去。
+    closePanel({ keepFocus: true });
 
     await route();
   }

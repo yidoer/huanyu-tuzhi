@@ -7,6 +7,16 @@ const PlaceView = (() => {
   };
   const STATUS_CLASS = { "待补充": "s-stub", "草稿": "s-draft", "已核实": "s-verified" };
 
+  /**
+   * 层级的中文标签。台湾 22 县市与香港 18 区、澳门 8 堂区都落在 `city` 这一层
+   * （数据层是刻意如此，见 tools/build_taiwan.py 的文件头），照 level 表直译
+   * 会把「宜兰县」标成「市」。通名比层级表更准：名字以「县」结尾就标「县」。
+   */
+  function levelCn(place) {
+    if (place.level === "city" && /县$/.test(place.name || "")) return "县";
+    return LEVEL_CN[place.level] || place.level;
+  }
+
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -36,7 +46,7 @@ const PlaceView = (() => {
     if (place) {
       if (place.alias) html += `<p class="alias">${esc(place.alias)}</p>`;
       const bits = [];
-      if (place.level) bits.push(`<span>${esc(LEVEL_CN[place.level] || place.level)}</span>`);
+      if (place.level) bits.push(`<span>${esc(levelCn(place))}</span>`);
       if (place.adcode) bits.push(`<span>代码 <code>${esc(place.adcode)}</code></span>`);
       if (place.updated) bits.push(`<span>更新 ${esc(place.updated)}</span>`);
       html += `<div class="meta-row">${bits.join("")}</div>`;
@@ -56,7 +66,7 @@ const PlaceView = (() => {
     if (ctx.children && ctx.children.length && !ctx.mapShowsChildren) {
       html += `<div class="section"><h3>下辖区域 <span class="cnt">${ctx.children.length}</span></h3><div class="child-grid">`;
       html += ctx.children.map(c =>
-        `<a class="child-chip" data-adcode="${esc(c.adcode)}">${esc(c.name)}</a>`
+        `<a class="child-chip" href="#/${esc(c.adcode)}" data-adcode="${esc(c.adcode)}">${esc(c.name)}</a>`
       ).join("");
       html += `</div></div>`;
     }
@@ -126,14 +136,14 @@ const PlaceView = (() => {
     // 名人
     if (place && (place.people || []).length) {
       html += `<div class="section"><h3>历史名人</h3><ul class="kv-list">` +
-        place.people.map(p => `<li><span class="kv-k">${esc(p.name)}</span>${p.era ? `<span class="kv-era">${esc(p.era)}</span>` : ""}<span class="kv-note">${esc(p.note || "")}</span></li>`).join("") +
+        place.people.map(p => `<li><span class="kv-k">${esc(p.name)}</span>${p.era ? `<span class="kv-era">${esc(p.era)}</span>` : ""}<span class="kv-note">${esc(p.note || "")}</span>${p.source ? `<a class="tl-src" href="${esc(safeUrl(p.source))}" target="_blank" rel="noopener">来源</a>` : ""}</li>`).join("") +
         `</ul></div>`;
     }
 
     // 非遗
     if (place && (place.heritage || []).length) {
       html += `<div class="section"><h3>非物质文化遗产</h3><ul class="kv-list">` +
-        place.heritage.map(h => `<li><span class="kv-k">${esc(h.name)}</span>${h.level ? `<span class="kv-era">${esc(h.level)}</span>` : ""}<span class="kv-note">${esc(h.note || "")}</span></li>`).join("") +
+        place.heritage.map(h => `<li><span class="kv-k">${esc(h.name)}</span>${h.level ? `<span class="kv-era">${esc(h.level)}</span>` : ""}<span class="kv-note">${esc(h.note || "")}</span>${h.source ? `<a class="tl-src" href="${esc(safeUrl(h.source))}" target="_blank" rel="noopener">来源</a>` : ""}</li>`).join("") +
         `</ul></div>`;
     }
 
@@ -151,7 +161,7 @@ const PlaceView = (() => {
         place.districts.map(d => {
           const clickable = ctx.knownAdcodes && ctx.knownAdcodes.has(String(d.adcode));
           return clickable
-            ? `<a class="child-chip" data-adcode="${esc(d.adcode)}">${esc(d.name)}</a>`
+            ? `<a class="child-chip" href="#/${esc(d.adcode)}" data-adcode="${esc(d.adcode)}">${esc(d.name)}</a>`
             : `<span class="child-chip static">${esc(d.name)}</span>`;
         }).join("") +
         `</div></div>`;

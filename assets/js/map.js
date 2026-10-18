@@ -31,7 +31,6 @@ const MapView = (() => {
     spin: null,                  // 自转 timer
     spun: false,                 // 是否已因交互停转
     level: null,
-    visibleFn: null,
   };
 
   const WORLD_LEVEL = "world";
@@ -259,6 +258,11 @@ const MapView = (() => {
     // 世界图可用球体；其余层级一律平面
     state.globe = !!opts.globe && opts.level === WORLD_LEVEL;
     state.level = opts.level || null;
+    // 换了图才把「用户已接管自转」的闸复位：同一个视图里重绘（切地势、
+    // 改窗口大小）不该把读者刚拖停的地球又转起来，而从省图返回世界图
+    // 是一次新视图，自转该重新起手。旧代码只有一个永不复位的 state.spun，
+    // 于是只要下钻过一次，世界图的自动旋转就再也不出现。
+    if ((opts.key || null) !== state.currentKey) state.spun = false;
     // 让样式能区分球体/平面（球体上陆地需要更高的对比度才看得清）
     el.classList.toggle("is-globe", state.globe);
     el.classList.remove("is-grabbing");
@@ -335,6 +339,11 @@ const MapView = (() => {
     drawTerrain();
 
     // ---- 板块 ----
+    // 注意：九段线这一类的要素 properties 是 {adchar:"JD", adcode:"100000_JD",
+    // name:""}——它没有条目、也不该被点开。无名要素若照绑交互，悬停会弹出
+    // 一个**空白提示框**、点击会报「「100000_JD」尚未收录。」。装饰照画，
+    // 只是 mousemove/click/<title> 三处都跳过（见下）。
+    const named = (d) => !!labelOf(d);
     const sel = state.plates.selectAll("path.region")
       .data(fc.features, d => idOf(d) || Math.random())
       .join(
@@ -346,22 +355,27 @@ const MapView = (() => {
       .classed("no-entry", d => opts.hasEntryOf ? !opts.hasEntryOf(idOf(d)) : false)
       .classed("active", d => String(idOf(d)) === String(opts.activeId))
       .each(function (d) { this.__id = String(idOf(d)); })
-      .on("mousemove", (event, d) => showTooltip(event, labelOf(d)))
+      .on("mousemove", (event, d) => {
+        const label = labelOf(d);
+        if (label) showTooltip(event, label); else hideTooltip();
+      })
       .on("mouseleave", hideTooltip)
       .on("click", (event, d) => {
         const id = idOf(d);
-        if (!id) return;
+        if (!id || !named(d)) return;       // 无名装饰不触发下钻/提示
         if (opts.onSelect) opts.onSelect(String(id), d);
       });
 
-    // 原生 <title>：无障碍与浏览器默认提示
+    // 原生 <title>：无障碍与浏览器默认提示（无名装饰不加空提示）
     sel.each(function (d) {
       let t = this.querySelector("title");
+      const label = labelOf(d);
+      if (!label) { if (t) t.remove(); return; }
       if (!t) {
         t = document.createElementNS("http://www.w3.org/2000/svg", "title");
         this.appendChild(t);
       }
-      t.textContent = labelOf(d);
+      t.textContent = label;
     });
 
     sel.interrupt("plate-in");
@@ -413,7 +427,7 @@ const MapView = (() => {
       maybeSpin();
     } else {
       state.svg.call(state.zoom.transform, d3.zoomIdentity);
-      stopSpin();
+      pauseSpin();
     }
     state.currentKey = opts.key || null;
   }
@@ -435,6 +449,9 @@ const MapView = (() => {
       feats = fc.features.filter(f => hasEntry && idOf && hasEntry(idOf(f)));
       if (!feats.length) return;
     }
+    // 无名要素（九段线）不生成标注：空 <text> 会以 0 尺寸参与去重叠，
+    // 既占一个位次又可能挡住旁边真名的标注
+    feats = feats.filter(f => labelOf(f));
 
     const labs = state.labels.selectAll("text.map-label")
       .data(feats)
@@ -618,7 +635,7 @@ const MapView = (() => {
     if (state.spun || prefersReduce() || state.spin) return;
     let last = null;
     state.spin = d3.timer((t) => {
-      if (!state.globe) { stopSpin(); return; }
+      if (!state.globe) { pauseSpin(); return; }
       if (last == null) { last = t; return; }
       const dt = (t - last) / 1000; last = t;
       state.rotation = [state.rotation[0] + SPIN_DEG_PER_SEC * dt, state.rotation[1], state.rotation[2]];
@@ -626,9 +643,14 @@ const MapView = (() => {
       redraw();
     });
   }
+  /** 只停计时器，不下「用户已接管」的闸。换图、飞行动画、清空用这个。 */
+  function pauseSpin() {
+    if (state.spin) { state.spin.stop(); state.spin = null; }
+  }
+  /** 用户拖动/缩放之后才算接管：本视图内不再自动转。 */
   function stopSpin() {
     state.spun = true;
-    if (state.spin) { state.spin.stop(); state.spin = null; }
+    pauseSpin();
   }
 
   /* ---------- 聚焦 ---------- */
@@ -641,7 +663,7 @@ const MapView = (() => {
     if (prefersReduce()) return Promise.resolve();
 
     if (state.globe) {
-      stopSpin();
+      pauseSpin();
       const c = d3.geoCentroid(feature);
       const from = state.proj.rotate();
       const fromCenter = [-from[0], -from[1]];
@@ -695,8 +717,17 @@ const MapView = (() => {
     el.hidden = false;
     el.textContent = text;
     const stage = el.parentElement.getBoundingClientRect();
-    el.style.left = (event.clientX - stage.left) + "px";
-    el.style.top = (event.clientY - stage.top) + "px";
+    // 提示框的 transform 是 translate(-50%, -140%)，即渲染后的左上角在
+    // (left - w/2, top - 1.4h)。板块贴近画布上缘时这个位置会落到画布外，而
+    // .site-main 是 overflow:hidden——整块提示被裁掉（河南 410500 实测顶边
+    // 37px vs 画布 52px，越靠上裁得越多）。故先按渲染后位置取夹，再反算回
+    // left/top；极端位置提示会离开光标一点，但不会消失。
+    const w = el.offsetWidth, h = el.offsetHeight, pad = 4;
+    const x = event.clientX - stage.left, y = event.clientY - stage.top;
+    const left = Math.min(Math.max(x - w / 2, pad), Math.max(pad, stage.width - w - pad));
+    const top = Math.min(Math.max(y - h * 1.4, pad), Math.max(pad, stage.height - h - pad));
+    el.style.left = (left + w / 2) + "px";
+    el.style.top = (top + h * 1.4) + "px";
   }
   function hideTooltip() {
     const el = document.getElementById("map-tooltip");
@@ -705,7 +736,7 @@ const MapView = (() => {
 
   /** 清空当前图面内容（保留 svg / 分组结构）。 */
   function clear() {
-    stopSpin();
+    pauseSpin();
     if (state.plates) state.plates.selectAll("*").interrupt().remove();
     if (state.labels) state.labels.selectAll("*").interrupt().remove();
     if (state.daylight) state.daylight.selectAll("*").remove();

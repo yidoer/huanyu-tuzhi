@@ -15,7 +15,6 @@ const Daylight = (() => {
     el: null,        // <g class="daylight">
     night: null,     // 夜色层
     bands: [],       // 蒙影渐层
-    time: null,
   };
 
   /** 建好图层骨架（幂等）。 */
@@ -51,7 +50,6 @@ const Daylight = (() => {
     if (!opts.parent || !opts.path) return;
     ensure(opts.parent);
 
-    state.time = opts.time;
     const active = !!opts.show;
     state.el.style.display = active ? "" : "none";
     if (!active) return;
@@ -62,8 +60,10 @@ const Daylight = (() => {
 
     // 夜半球（太阳高度角 ≤ 0）→ 最浅的一层
     state.night.setAttribute("d", opts.path(Sun.nightCap(t, 0)) || "");
-    // 晨昏蒙影：-6 → -12 → -18，半径依次缩小，逐层加深
-    [-6, -12, -18].forEach((a, i) => {
+    // 晨昏蒙影：-6 → -12 → -18，半径依次缩小，逐层加深。
+    // 阈值取自 Sun.TWILIGHT，不要在这里另写一份字面量——否则改了一处、
+    // 另一处仍是旧值，图层与天文定义会悄悄不一致。
+    [Sun.TWILIGHT.civil, Sun.TWILIGHT.nautical, Sun.TWILIGHT.astronomical].forEach((a, i) => {
       const p = state.bands[i + 1];
       if (p) p.setAttribute("d", opts.path(Sun.nightCap(t, a)) || "");
     });

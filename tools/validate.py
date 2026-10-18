@@ -5,6 +5,8 @@
   - level ∈ {province, city, county}
   - status ∈ {待补充, 草稿, 已核实}
   - center 为 [经度, 纬度]
+  - 规范字段齐全（docs/数据规范.md 的字段表；空值写 "" / [] / {}）
+  - stats / climate 为「中文标签 → 字符串」的对象
   - 有实质内容（summary/history/layout/customs/sights）时，sources 不得为空
   - status == 已核实 时，sources 必须非空
   - 若 geo/ 中存在该 adcode 的边界，则 adcode 应能在其中找到
@@ -30,6 +32,12 @@ LEVELS = {"world", "country", "province", "city", "county"}
 STATUSES = {"待补充", "草稿", "已核实"}
 CONTENT_KEYS = ["summary", "history", "layout", "customs"]
 LIST_KEYS = ["sights", "people", "heritage", "foods", "timeline"]
+# docs/数据规范.md 的字段表：所有条目都应齐全（空值写 "" / [] / {}）。
+SCHEMA_KEYS = ["adcode", "name", "alias", "level", "parent", "center",
+               "status", "summary", "stats", "climate", "admin", "history",
+               "timeline", "layout", "customs", "sights", "people",
+               "heritage", "foods", "districts", "images", "sources",
+               "updated"]
 
 
 def has_content(o: dict) -> bool:
@@ -57,6 +65,27 @@ def validate_file(f: Path) -> list[str]:
     c = o.get("center")
     if not (isinstance(c, list) and len(c) == 2 and all(isinstance(x, (int, float)) for x in c)):
         errs.append(f"center 应为 [经度, 纬度]，实际: {c!r}")
+
+    # 规范字段齐全。漏掉一个键（如 340822 缺 images）不会让页面报错，但任何按下标
+    # 取键的脚本都会 KeyError，而「缺键」在人工抽查里几乎看不见。
+    for k in SCHEMA_KEYS:
+        if k not in o:
+            errs.append(f"缺少规范字段: {k}")
+
+    # 结构化字段的类型。stats / climate 是「中文标签 → 字符串」的对象；写成字符串
+    # 时页面照样加载，但 place.js 以 Object.entries 逐键渲染，会把每个汉字渲染成
+    # 一格（2026-10 实测：衢州 227 字 → 227 个 stat 方块，气候正文读不出来）。
+    # 这类错误 validate.py 与 qa_sources.py 都曾放过，故在此拦住。
+    for k in ("stats", "climate"):
+        v = o.get(k)
+        if v is None:
+            continue
+        if not isinstance(v, dict):
+            errs.append(f"{k} 应为对象，实际是 {type(v).__name__}")
+        else:
+            bad = [kk for kk, vv in v.items() if not isinstance(vv, str)]
+            if bad:
+                errs.append(f"{k} 的值应为字符串: {bad[:3]}")
 
     srcs = o.get("sources") or []
     if has_content(o) and not srcs:
