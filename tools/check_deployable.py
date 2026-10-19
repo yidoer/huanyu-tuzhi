@@ -90,6 +90,20 @@ def main() -> int:
     for rel in drillable_geo:
         want(rel)
 
+    # 2c) 条目里的实物图：images[].src 是仓库相对路径。站点按这个路径直取，
+    # 文件没入库就是一个静默的破图——图片体积大，最容易被遗忘在 .gitignore 或
+    # 工作区里（本机显示正常，线上 404）。
+    image_refs: set[str] = set()
+    for p in idx.get("places") or []:
+        d = load(PLACES / f"{p.get('adcode')}.json")
+        if not d:
+            continue
+        for im in d.get("images") or []:
+            src = im.get("src") if isinstance(im, dict) else None
+            if isinstance(src, str) and src:
+                image_refs.add(src)
+                want(src)
+
     # 3) 每个地势 meta 点名的图片
     referenced_images = set()
     for meta_path in sorted(TERRAIN.glob("*.meta.json")):
@@ -131,6 +145,7 @@ def main() -> int:
         candidates = {f"data/places/{p.get('adcode')}.json" for p in idx.get("places") or []}
         candidates |= {"geo/world-110m.json", "data/search.json"}
         candidates |= set(drillable_geo)
+        candidates |= image_refs
         candidates |= referenced_images
         if c3_idx:
             for ad in c3_idx.get("adcodes") or []:
@@ -162,7 +177,8 @@ def main() -> int:
     if missing or untracked:
         return 1
     print(f"✓ {checked} 个被引用资源全部存在且已入库"
-          f"（{len(referenced_images)} 张地势图 · "
+          f"（{len(drillable_geo)} 个下钻边界 · {len(image_refs)} 张实物图 · "
+          f"{len(referenced_images)} 张地势图 · "
           f"{len(c3_idx.get('adcodes') or []) if c3_idx else 0} 个城市立体产物）")
     return 0
 
