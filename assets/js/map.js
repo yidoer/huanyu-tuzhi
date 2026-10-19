@@ -263,6 +263,11 @@ const MapView = (() => {
     // 是一次新视图，自转该重新起手。旧代码只有一个永不复位的 state.spun，
     // 于是只要下钻过一次，世界图的自动旋转就再也不出现。
     if ((opts.key || null) !== state.currentKey) state.spun = false;
+    // 当前正在渲染的图 key。drawTerrain 用它判断手上的地形图属于哪一级：
+    // app.js 是「先 render，再 await meta 并 setTerrain，最后 renderTerrain」，
+    // 所以 render 期间的 state.terrainAd 还是**上一张图**的；不先更新 key
+    // 就会把上一座城市的地形图按新投影贴上来（实测慢网下停留数秒）。
+    state.currentKey = opts.key || null;
     // 让样式能区分球体/平面（球体上陆地需要更高的对比度才看得清）
     el.classList.toggle("is-globe", state.globe);
     el.classList.remove("is-grabbing");
@@ -429,7 +434,7 @@ const MapView = (() => {
       state.svg.call(state.zoom.transform, d3.zoomIdentity);
       pauseSpin();
     }
-    state.currentKey = opts.key || null;
+    // currentKey 已在函数开头设好（地形图层要靠它判断新旧），此处不再重复
   }
 
   /** 画/更新标注。
@@ -544,7 +549,11 @@ const MapView = (() => {
     // 当前视图自己的精图；全国视图两层是同一张图，没必要叠。
     // sharp=false（退回省图）时仍然画，靠 has-sharp-terrain 缺省把整组
     // 浓度压到 .42 倍——放大的省图只当淡底纹，不参与清晰度。
-    if (ad && ad !== "100000") {
+    // 只画属于**当前 key** 的那张：setTerrain 尚未被 app.js 调用时，
+    // state.terrainMeta 还是上一级的，贴上来就是错位的地形（全国底图
+    // 与视图无关，仍可先垫上）。
+    const stale = state.terrainKey != null && state.terrainKey !== state.currentKey;
+    if (!stale && ad && ad !== "100000") {
       placeTerrainImage(ad, false, g);
     }
   }
@@ -571,10 +580,13 @@ const MapView = (() => {
     const x = Math.min(...xs), y = Math.min(...ys);
     const w = Math.max(...xs) - x, h = Math.max(...ys) - y;
     if (w <= 0 || h <= 0) return null;
-    // 扩展名以 meta.file 为准（PNG → WebP 迁移期间两种都在）
-    const src = meta.file ? `assets/terrain/${meta.file}` : `assets/terrain/${ad}.png`;
+    // 只用 meta.file。曾有一条 `assets/terrain/${ad}.png` 的兜底，是 PNG→WebP
+    // 迁移期留下的；迁移早已完成（366 个 meta 全带 file，目录里 0 个 PNG），
+    // 那条兜底只可能拼出一个必然 404 的地址，让「meta 缺字段」表现为
+    // 一张静默破图。缺字段就不画，宁可什么都不垫。
+    if (!meta.file) return null;
     return (parent || state.terrain).append("image")
-      .attr("href", src)
+      .attr("href", `assets/terrain/${meta.file}`)
       .attr("x", x).attr("y", y).attr("width", w).attr("height", h)
       .attr("preserveAspectRatio", "none")
       .attr("class", isBackdrop ? "terrain-backdrop" : null);
@@ -591,13 +603,17 @@ const MapView = (() => {
     }
   }
 
-  /** app.js：传入当前视图自己的地形 adcode 与 meta，切换层级时先 setTerrain 再 render。
+  /** app.js：传入当前视图自己的地形 adcode 与 meta。调用次序是
+   *  render → （await meta）→ setTerrain → renderTerrain，所以 render 期间的
+   *  地形状态属于上一张图；drawTerrain 靠 terrainKey/currentKey 这一对把它挡住。
    *  sharp=false 表示没有与本视图同级的成品图（如某市缺图、退回省图），
    *  此时只垫全国底图并压低浓度（见 style.css 的 has-sharp-terrain）。 */
   function setTerrain(ad, meta, sharp = true) {
     state.terrainAd = ad || null;
     state.terrainMeta = meta || null;
     state.terrainSharp = sharp !== false;
+    // 记下这套地形属于哪张图，供 drawTerrain 识别「render 期间手里还是上一张」
+    state.terrainKey = state.currentKey;
     // 样式钩子：当前视图有自己的精图（省图或市图）时用全浓度，
     // 只有全国底图时压低一档（见 style.css 的 has-sharp-terrain）。
     // 必须在这里设——app.js 是先 render 再 setTerrain，放在 render 里会慢一拍。
@@ -611,6 +627,10 @@ const MapView = (() => {
     state.terrainOn = !state.terrainOn;
     if (state.terrain) {
       state.terrain.style("display", state.terrainOn ? null : "none");
+      // 关着的时候 drawTerrain 会把图层清空并直接返回（见其 !terrainOn 分支），
+      // 所以「关掉 → 切到别的层级 → 再打开」时必须补画一次，
+      // 否则图层虽然 display 回来了却空无一物（实测：terrChildren=0）。
+      if (state.terrainOn) drawTerrain();
     }
     return state.terrainOn;
   }
