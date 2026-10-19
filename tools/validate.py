@@ -119,12 +119,14 @@ def validate_file(f: Path) -> list[str]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="校验地点条目")
-    ap.add_argument("--quiet", action="store_true")
+    ap.add_argument("--quiet", action="store_true",
+                    help="只输出错误；没有错误时不输出")
     args = ap.parse_args()
 
     files = sorted(PLACES.glob("*.json"))
     if not files:
-        print("data/places/ 下没有条目。先运行 new_place.py。")
+        if not args.quiet:
+            print("data/places/ 下没有条目。先运行 new_place.py。")
         return 0
 
     total_err = 0
@@ -136,7 +138,8 @@ def main() -> int:
             for e in errs:
                 print(f"    - {e}")
 
-    print(f"\n校验 {len(files)} 个条目，{total_err} 个问题")
+    if not args.quiet:
+        print(f"\n校验 {len(files)} 个条目，{total_err} 个问题")
     return 1 if total_err else 0
 
 

@@ -6,16 +6,49 @@ venv/
 tools/.venv/
 
 # uv
-tools/uv.lock
+# tools/uv.lock 必须入库：CI 用 `uv sync --frozen` 复现同一套依赖解析。
+# （旧规则 tools/uv.lock 曾把它排除，新克隆上无法复现依赖树。）
 
 # scratch files from tools / one-off fetch scripts
 tools/*.json
+# 溯源清单是构建期产物，必须入库，否则会被上面的通配误伤。
+!tools/provenance.json
 tools/*.txt
-tools/_corpus/
+
+# 语料管线：源码、名录索引与少量快照入库；原始语料、备份与临时目录不入库。
+#
+# git 的目录排除规则：一个目录被排除后，git 不会进去看它的内容，后面的
+# `!` 规则也救不回来。所以这里先排除 `tools/_corpus/*`（只作用于直接子项），
+# 再逐类放行需要的文件。`*` 不跨 `/`，因此下列放行不会把子目录里的备份
+# 脚本带进来。
+tools/_corpus/*
+!tools/_corpus/*.py
+# _index 先放行目录本身，再排除其内容、只放行两类名录索引。
+!tools/_corpus/_index/
+tools/_corpus/_index/*
+!tools/_corpus/_index/*_by_county.json
+!tools/_corpus/_index/*_by_name.json
+!tools/_corpus/_climate_prop_*.json
+!tools/_corpus/_pre_*_snapshot.json
+
+# 以下内容继续忽略（即使上面的通配将来放宽，也仍应排除）：
+# - _corpus/：约 63 MB 的第三方原始语料，许可与体积都不适合入库；
+# - _bak* / _backup* / _tmp* / shots/：历史备份、临时文件与截图；
+# - __pycache__/：解释器缓存。
+tools/_corpus/_corpus/
+tools/_corpus/_bak*/
+tools/_corpus/_backup*/
+tools/_corpus/_tmp*/
+tools/_corpus/shots/
+tools/_corpus/__pycache__/
+
+# Node（只用于浏览器回归的 Playwright；站点本身没有构建步骤）
+node_modules/
+# Pages 部署时 rsync 出来的暂存目录（见 .github/workflows/pages.yml）
+_site/
 
 # OS
-.DS_Store
-Thumbs.db
+.DS_StoreThumbs.db
 desktop.ini
 
 # Editor
