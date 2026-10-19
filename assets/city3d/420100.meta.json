@@ -1,0 +1,79 @@
+{
+  "name": "420100",
+  "kind": "city3d",
+  "schema": 2,
+  "center": [
+    114.298572,
+    30.584355
+  ],
+  "window": {
+    "bbox": [
+      114.235963264,
+      30.539439441,
+      114.361180736,
+      30.629270559
+    ],
+    "size_m": [
+      12000,
+      10000
+    ],
+    "origin": "window-center"
+  },
+  "grid": {
+    "w": 384,
+    "h": 320,
+    "cell_m": 31.25,
+    "file": "420100.terrain.bin"
+  },
+  "buildings": {
+    "file": "420100.buildings.bin",
+    "count": 6434,
+    "ring_vertices": 48084,
+    "height_source": {
+      "osm": 1098,
+      "estimated": 5336
+    },
+    "height_default_m": 9.0
+  },
+  "roads": {
+    "file": "420100.roads.bin",
+    "count": 9431,
+    "polyline_vertices": 70375
+  },
+  "transit": {
+    "file": "420100.transit.bin",
+    "routes": 18,
+    "polyline_vertices": 2412,
+    "schematic": true,
+    "route_names": [
+      "武汉地铁1号线",
+      "武汉地铁2号线 : 天河机场 → 佛祖岭",
+      "武汉地铁4号线: 柏林 -> 武汉火车站",
+      "武汉地铁3号线",
+      "武汉地铁8号线: 金潭路 -> 军运村",
+      "武汉地铁6号线",
+      "武汉地铁7号线: 黄陂广场 → 青龙山地铁小镇",
+      "武汉地铁8号线: 军运村 -> 金潭路",
+      "武汉地铁1号线",
+      "武汉地铁3号线",
+      "武汉地铁2号线 : 佛祖岭 → 天河机场",
+      "武汉地铁7号线: 青龙山地铁小镇 → 黄陂广场",
+      "武汉地铁6号线",
+      "武汉地铁4号线: 武汉火车站 -> 柏林",
+      "武汉地铁5号线",
+      "武汉地铁5号线",
+      "武汉地铁12号线",
+      "武汉地铁12号线"
+    ]
+  },
+  "texture": "assets/city3d/420100.ground.webp",
+  "texture_bbox": [
+    114.235963264,
+    30.539439441,
+    114.361180736,
+    30.629270559
+  ],
+  "truncated": false,
+  "attribution": "建筑轮廓、道路与轨道线路 © OpenStreetMap 贡献者（ODbL，经 Overpass API）；地面高程与贴图 Terrain data: Mapzen terrain tiles (AWS Open Data), containing SRTM/GMTED2010 courtesy of the U.S. Geological Survey and ETOPO1 courtesy of NOAA；建筑高度含估算：1098 栋取 OSM height/building:levels 标签，5336 栋无标签、取默认 9 m。（道路 9431 条、轨道线路 18 条；轨道运动为示意。）",
+  "generated": "2026-10-19"
+}

@@ -517,6 +517,30 @@
     hideStatus();
     renderBreadcrumb(id);
 
+    // 3D 子视图与平面图共用一个 hash 空间。可用性取自索引（一次取回，
+    // 不是每个地点探一次 meta——那会让每次翻页都留一条 404）。
+    // 有产物就交给 CityView；没有就纠正 hash 后照常画平面图：深链到
+    // #/410100/3d 而该市没有产物时，不该停在空画布上，也不该把这个
+    // hash 留在地址栏里骗人。
+    const want3d = hashWants3d() && id !== "world";
+    const has3d = id !== "world" && (await Store.city3dIndex()).has(id);
+    if (stale()) return;
+    if (want3d && has3d) {
+      const meta = await Store.city3dMeta(id);
+      if (stale()) return;
+      if (meta) { update3dBtn(true); await render3d(id, meta); return; }
+      // 索引说有、meta 却读不到（产物被删/传坏）：不留在空画布上，
+      // 退回平面图并说明——这不是「没有 3D」而是「3D 没能载入」。
+      showStatus("立体视图的产物读取失败，已退回平面图。", true);
+      history.replaceState(null, "", "#/" + id);
+    } else if (want3d) {
+      history.replaceState(null, "", "#/" + id);
+    }
+    // 按钮态必须在**纠正 hash 之后**才定：否则上面那条回退路径会把按钮
+    // 留在一个已经不成立的「开」上——画面是平面图，按钮却说 3D 开着。
+    update3dBtn(has3d);
+    leave3d();
+
     const selfItem = indexMap.get(id);
     // 末端条目（区县，以及无下级边界的省直辖县级市/台湾省）：只显示条目，
     // 保留地图现状（不 clear、不重绘），并高亮它——否则从市下钻到区县时
@@ -792,13 +816,133 @@
   }
 
   // ---------- 路由 ----------
+  // 3D 子视图的 hash 后缀。写成 #/{adcode}/3d 而不是内存里的一个开关，
+  // 是为了它能被深链、也能被后退休掉。与「球体/平面」那种同图换投影不同，
+  // 3D 换的是整套渲染器：按返回键时应当回到这个地点的平面图，
+  // 而不是直接退出这个地点。
+  const SUFFIX_3D = /\/3d$/;
+
+  function hashPath() {
+    return location.hash.replace(/^#\/?/, "").replace(/\/+$/, "").trim();
+  }
+
+  function hashWants3d() {
+    return SUFFIX_3D.test(hashPath());
+  }
+
   function parseHash() {
     // 末尾多余的斜杠（#/410000/、#/）不该改变层级；粘错一个斜杠就落到
-    // 「暂无边界数据」上是没必要的。
-    const h = location.hash.replace(/^#\/?/, "").replace(/\/+$/, "").trim();
+    // 「暂无边界数据」上是没必要的。/3d 只是子视图后缀，不代表另一个地点。
+    const h = hashPath().replace(SUFFIX_3D, "").replace(/\/+$/, "").trim();
     return h === "" ? "world" : h;
   }
 
+  // ---------- 城市 3D ----------
+  // 与 SVG 地图互斥的两套渲染器：同一时刻只有一个往 #map 里画。
+
+  /** 「立体」按钮：只在当前地点确有 3D 产物时出现（没有产物就没有入口）。 */
+  function update3dBtn(available) {
+    const btn = document.getElementById("btn-3d");
+    if (!btn) return;
+    btn.hidden = !available;
+    const on = available && hashWants3d();
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    btn.classList.toggle("is-off", !on);
+  }
+
+  /** 退出 3D：连渲染循环带 GPU 资源一起拆掉，否则 canvas 会压在 SVG 上继续空转。 */
+  function leave3d() {
+    if (window.CityView && window.CityView.isActive()) window.CityView.unmount();
+    const credit = mapEl.querySelector(".city3d-credit");
+    if (credit) credit.remove();
+    mapEl.classList.remove("is-3d");
+  }
+
+  /**
+   * 3D 署名条。ODbL 要求署名，而建筑高度里的估算部分同样必须写明——
+   * 把估算当实测是本站的硬红线，所以这条常驻画布下沿，不随视角收起。
+   * 文案取产物头里的 attribution，只在拿到实际数字时才补一句估算说明，
+   * 拿不到就只写 attribution，不替它编一句话。
+   *
+   * `degraded` 是渲染方报的「产物声明了这一层、但没画成」（读坏了/长度不符）。
+   * 也要写在这里：署名条已经写着「建筑 14740 栋」，若建筑层其实没画出来，
+   * 读者对着空地和这行字只能得出「这城没楼」的错结论。少画一层不是假话，
+   * 但不说就是误导——层缺失必须落到同一行可见文字里。
+   */
+  const LAYER_NAME = {
+    grid: "地面高程", buildings: "建筑", roads: "道路", transit: "轨道",
+  };
+  function show3dCredit(meta, degraded) {
+    let el = mapEl.querySelector(".city3d-credit");
+    if (!el) {
+      el = document.createElement("div");
+      el.className = "city3d-credit";
+      mapEl.appendChild(el);   // 挂在 canvas 之后，才压得住画布
+    }
+    const b = meta.buildings || {};
+    const total = b.count || 0;
+    const est = (b.height_source && b.height_source.estimated) || 0;
+    const missing = (degraded || []).filter((k) => LAYER_NAME[k]).map((k) => LAYER_NAME[k]);
+    el.textContent = (meta.attribution || "")
+      + (total ? ` 建筑 ${total} 栋，其中 ${est} 栋高度为估算（OSM 未标 height/levels）。` : "")
+      + (missing.length
+        ? ` 本次未画出：${missing.join("、")}（该层产物读取失败，不是当地没有）。`
+        : "");
+  }
+
+  /**
+   * 进入 3D：先拆掉 SVG 那一套（场景、地势层、昼夜控件），把 #map 交给 CityView。
+   * 面包屑与条目浮窗照旧渲染——3D 是同一个地点的另一种看法，不是新的导航面。
+   */
+  async function render3d(id, meta) {
+    MapView.setTerrain(null, null);
+    MapView.clear();
+    updateViewBtn(false);
+    dlShowBar(false);
+    mapEl.classList.add("is-3d");
+    update3dBtn(true);
+
+    const r = await window.CityView.mount(mapEl, {
+      adcode: id,
+      meta,
+      level: (indexMap.get(id) || {}).level,
+    });
+
+    if (!r || !r.ok) {
+      // WebGL 不可用（老机器、关掉硬件加速、远程桌面）或产物读坏了：
+      // 不留在一个空画布上，退回平面图并说明原因。#map 是一整块空白
+      // 比一句解释难懂得多。hash 先纠正，render 里就不会再要 3D（只递归一层）。
+      leave3d();
+      history.replaceState(null, "", "#/" + id);
+      const msg = r && r.reason === "webgl"
+        ? "这台设备无法启用 WebGL，已退回平面图。"
+        : "立体视图载入失败，已退回平面图。";
+      await render(id);
+      // render() 一进来就 hideStatus()。上面若先 showStatus 再 render，这条说明
+      // 会在同一帧里被抹掉——用户看到的是「点了立体，画面变回平面图，没有任何解释」。
+      // 所以要等 render 画完再写；且只在 render 自己没报更具体的原因时才覆盖它
+      // （比如条目确实不存在时，那条信息比「立体载入失败」有用）。
+      if (statusEl.hidden) showStatus(msg, true);
+      return;
+    }
+
+    show3dCredit(meta, r.degraded);
+
+    const self = await Store.place(id);
+    PlaceView.render(self, {
+      adcode: id,
+      fallbackName: nameOf(id),
+      knownAdcodes: indexMap,
+      onNavigate: (ad) => { location.hash = "#/" + ad; },
+    });
+    // 与平面图同一条规矩（见上面那条注释）：只刷新内容，不替读者把浮窗打开。
+    // 3D 是要用鼠标转、用滚轮推的视图，一进来就压一层模态浮窗、还把 #map 置为
+    // inert，等于把刚要看的东西挡住、把指针全吃掉——读者得先关掉浮窗才能转视角。
+    // 深链 #/{ad}/3d 更是如此：地址栏里只有一个「看这座城市立体」的意图。
+    if (panelOpen()) openPanel(); else closePanel({ keepFocus: true });
+  }
+
+  // ---------- 路由 ----------
   async function route() {
     const id = parseHash();
     // 从非世界图返回世界图（浏览器后退、面包屑「世界」、顶栏「世界」按钮）
@@ -830,6 +974,19 @@
       const on = MapView.toggleTerrain();
       terrainBtn.setAttribute("aria-pressed", on ? "true" : "false");
       terrainBtn.classList.toggle("is-off", !on);
+    });
+
+    // 立体视图开关：只改 hash，渲染统一走 route()，免得开关状态在两处各说各话
+    const btn3d = document.getElementById("btn-3d");
+    if (btn3d) btn3d.addEventListener("click", () => {
+      const id = parseHash();
+      if (id === "world") return;
+      location.hash = hashWants3d() ? "#/" + id : "#/" + id + "/3d";
+    });
+
+    // WebGL 画布不像 SVG 有 viewBox 兜底，窗口一变就得自己去量容器
+    window.addEventListener("resize", () => {
+      if (window.CityView && window.CityView.isActive()) window.CityView.resize();
     });
 
     // 条目浮窗：地图旁按钮开合，关闭按钮收起，Esc 亦可关闭

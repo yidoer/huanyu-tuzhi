@@ -24,6 +24,19 @@ if (location.protocol === "file:") {
   });
 }
 </script>
+
+<!-- 城市 3D 的模块映射。three.js 自带进仓库（assets/vendor/，MIT），不依赖 CDN：
+ * 本机 jsDelivr 不可达，而 3D 是站上唯一需要 WebGL 的功能，不该被 CDN 卡住。
+ * 这里只声明映射；真正的 import 推迟到用户点「立体」时才发生（见 city3d.js），
+ * 否则 three 的 758 KB 会压在每个页面的首屏上。 -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "./assets/vendor/three.module.min.js",
+    "three/addons/controls/OrbitControls.js": "./assets/vendor/OrbitControls.js"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -37,6 +50,7 @@ if (location.protocol === "file:") {
     <div class="header-actions">
       <a href="about.html" class="ghost-btn" title="项目说明与数据来源">关于</a>
       <button id="btn-terrain" class="ghost-btn" title="切换省/市地图下的地势底图（山影+高程着色）" aria-pressed="true">地势</button>
+      <button id="btn-3d" class="ghost-btn" title="切换城市立体视图（建筑体块、地形与街道）" aria-pressed="false" hidden>立体</button>
       <button id="btn-globe" class="ghost-btn" title="在世界图上切换球体 / 平面" hidden>球体</button>
       <button id="btn-reset" class="ghost-btn" title="回到世界地图">世界</button>
     </div>
@@ -116,7 +130,7 @@ if (location.protocol === "file:") {
     <div id="panel-scrim" class="panel-scrim"></div>
 
     <!-- 居中条目浮窗 -->
-    <aside id="panel" class="place-panel closed" role="dialog" aria-modal="true" aria-label="地点条目">
+    <aside id="panel" class="place-panel closed" role="dialog" aria-modal="true" aria-label="地点条目" tabindex="-1">
       <div class="panel-head">
         <h2 id="panel-title">地点条目</h2>
         <span id="panel-status" class="status-chip"></span>
@@ -147,6 +161,7 @@ if (location.protocol === "file:") {
 <script src="assets/js/daylight.js"></script>
 <script src="assets/js/store.js"></script>
 <script src="assets/js/map.js"></script>
+<script src="assets/js/city3d.js"></script>
 <script src="assets/js/place.js"></script>
 <script src="assets/js/app.js"></script>
 </body>

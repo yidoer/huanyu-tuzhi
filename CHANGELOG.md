@@ -7,6 +7,67 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (city 3D, three.js vendored)
+
+A `#/{adcode}/3d` sub-view renders a mini-tokyo-3d-style city: tilted orbit
+camera, terrain ground mesh, extruded building massing, and — for cities
+whose OSM data supports it — traffic animated along real route geometry.
+Reached by a `立体` header toggle, which appears only where an artifact
+exists.
+
+- **three.js is vendored, not CDN-loaded.** `assets/vendor/` carries
+  `three.module.min.js` + `three.core.min.js` + `OrbitControls.js` +
+  `three.LICENSE` (MIT, r180, ~758 KB total), resolved through an
+  `importmap` in `index.html`. This machine cannot reach jsDelivr, and 3D is
+  the only feature on the site that needs WebGL — it should not be gated on
+  a CDN that may be unreachable. The library is **dynamically imported on
+  the first `立体` click**, so the first paint is no heavier than before.
+  Note the current three.js has no UMD build (`build/three.min.js` is gone)
+  and its module build re-exports from a separate `three.core.min.js`, so
+  both files are required.
+- **Building and road geometry comes from OpenStreetMap via the Overpass
+  API**, which on this machine is reachable **only over GET** (POST returns
+  406/500). `api.openstreetmap.org` and `download.geofabrik.de` are both
+  unreachable, so Overpass GET is the sole OSM path.
+- **Roads and rail lines are their own layers**, each optional and each
+  fetched separately: `{ad}.roads.bin` (7,416 polylines for Zhengzhou,
+  classed `motorway`…`footway` for width and colour) and `{ad}.transit.bin`
+  (20 lines). A city without a layer declares `file: null` and simply draws
+  without it; a layer whose file is declared but fails to load is reported
+  in the credit strip rather than silently omitted.
+- **The artifact format is schema 2 — building outlines plus a height, not
+  pre-triangulated geometry.** v1 baked each building into ~74 vertices of
+  triangles; Zhengzhou came to 7.9 MB, which blew the 8 MB per-city budget
+  and silently dropped **more than half the city** (6,655 of 14,740
+  buildings). v2 stores the outer ring and one height per building and lets
+  the renderer extrude it (walls plus a `ShapeUtils.triangulateShape` roof
+  cap), which is ~1/6 the size for buildings alone and needs no truncation.
+  The renderer refuses a v1 header instead of misreading its bytes. Format
+  frozen in `docs/城市3D产物规范.md`.
+- **Estimated building heights are labelled, never passed off as measured.**
+  Only buildings tagged `height` / `building:levels` use a real value; the
+  rest take one documented default. The artifact header records the count of
+  each, and the on-canvas credit strip states it — the site's standing rule
+  is that a gap in the data is not silently rendered as fact.
+- **A city with no OSM coverage gets no 3D entry point at all**, rather than
+  synthetic geometry invented to fill the view.
+- **Availability is read from one index** (`assets/city3d/index.json`), not
+  by probing `{adcode}.meta.json` per place. With a handful of cities having
+  artifacts out of 3299 entries, per-place probing logged a console 404 on
+  nearly every page view — which would have broken the existing
+  "no console.error" browser assertions.
+- **3D and the SVG map are mutually exclusive renderers** over the same
+  `#map`, and the view lives in the hash so it deep-links and survives
+  back/forward. Drill-down, breadcrumb, and the entry panel are untouched:
+  3D is another way of looking at the same place, not a new navigation
+  surface. A place with no artifact silently corrects `#/{adcode}/3d` back
+  to `#/{adcode}` instead of stranding the reader on an empty canvas, and a
+  WebGL failure falls back to the flat map with a visible explanation.
+- **Known gap, stated rather than papered over:** keyboard region navigation
+  (`wireRegionKeyboard`) is driven by `path.region` elements, which do not
+  exist in 3D. In the 3D sub-view there is no equivalent keyboard traversal
+  of regions; the toggle button itself remains focusable.
+
 ### Fixed (interaction)
 
 - **Render races are fenced by a token.** Each `render()` increments a

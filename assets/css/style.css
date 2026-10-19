@@ -209,6 +209,27 @@ body::before {
 .map-container.is-globe .region { cursor: pointer; }
 .map-container.is-globe.is-grabbing svg { cursor: grabbing; }
 
+/* ---------- 城市 3D（立体视图）----------
+ * 与 SVG 互斥：同一时刻只有一个往 #map 里画。3D 时把 SVG 整棵隐去而不是删掉，
+ * 退出时不必重建 DOM，也省掉一次重排。
+ * touch-action: none 是必须的——环绕相机要吃掉拖拽与双指手势，
+ * 否则手机上会变成页面滚动，相机根本转不动。 */
+.map-container.is-3d { position: relative; cursor: grab; touch-action: none; }
+.map-container.is-3d.is-grabbing { cursor: grabbing; }
+.map-container.is-3d svg { display: none; }
+.map-container.is-3d canvas { display: block; width: 100%; height: 100%; }
+
+/* 署名条：OSM 的 ODbL 要求署名，建筑高度里的估算部分也必须写明，
+ * 所以它常驻画布下沿，不随视角收起、不随昼夜面板开合。 */
+.city3d-credit {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 3;
+  padding: 5px 12px; font-size: 11px; line-height: 1.5;
+  color: rgba(255, 255, 255, .82); background: rgba(28, 26, 24, .46);
+  backdrop-filter: blur(6px);
+  pointer-events: none;   /* 别挡住画布上的拖拽 */
+}
+.city3d-credit a { color: inherit; text-decoration: underline; pointer-events: auto; }
+
 /* ---------- 板块（地图区域）---------- */
 .region {
   fill: var(--region);
@@ -351,6 +372,8 @@ body::before {
  * 收边；地势层关闭时，它也是整幅图的底。球体视图里由球面自己上色。 */
 .map-ocean { fill: var(--map-sea); }
 #btn-terrain.is-off { opacity: .45; text-decoration: line-through; }
+/* 「立体」未开启时同样压暗划线，与「地势」保持一致的开关语义 */
+#btn-3d.is-off { opacity: .45; text-decoration: line-through; }
 
 /* ---------- 球体视图 ---------- */
 .globe-sphere { fill: var(--globe-sea); stroke: rgba(90, 74, 52, .26); stroke-width: .8px; }

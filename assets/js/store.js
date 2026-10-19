@@ -31,6 +31,7 @@ const Store = (() => {
 
   const geoCache = new Map();
   const terrainCache = new Map();
+  const city3dCache = new Map();
   const geoMiss = new Set();   // 已确认无下级边界的 adcode
   const placeCache = new Map();
   // adcode → 上次失败的原因（HTTP status，0 表示网络层失败）。**只供文案用**：
@@ -42,6 +43,9 @@ const Store = (() => {
   // 5 次 place("410100") 会实打实发 5 个请求（实测）。
   const geoInflight = new Map();
   const terrainInflight = new Map();
+  const city3dInflight = new Map();
+  let city3dIdx = null;
+  let city3dIdxInflight = null;
   const placeInflight = new Map();
   let index = null;
   let indexInflight = null;
@@ -116,6 +120,55 @@ const Store = (() => {
       terrainInflight.set(ad, p);
     }
     return terrainInflight.get(ad);
+  }
+
+  /**
+   * 有 3D 产物的 adcode 集合（assets/city3d/index.json）。
+   *
+   * 刻意不是「每个地点去探一次 {ad}.meta.json」：3299 个条目里只有极少数有产物，
+   * 那样做等于每次翻页都往控制台丢一条 404，而本站的浏览器检查是断言
+   * 「无 console.error」的（见 tools/check_terrain.cjs）。一次取回索引、
+   * 全会话复用，既没有噪声也少 3000 个请求——与 data/index.json 同一个思路。
+   */
+  async function city3dIndex() {
+    if (city3dIdx) return city3dIdx;
+    if (!city3dIdxInflight) {
+      city3dIdxInflight = getJSON("assets/city3d/index.json", { cache: "no-cache" })
+        .then((d) => {
+          // 404 是确定答案：这个站确实还没有任何 3D 产物，可以记住。
+          city3dIdx = new Set(((d && d.adcodes) || []).map(String));
+          return city3dIdx;
+        })
+        .catch((err) => {
+          // 5xx / 断网是暂时的，不写缓存，下次再试（半张索引比没有更糟：
+          // 一个有的城市会被判成「没有」，按钮就此消失）
+          if (err && err.status === 404) city3dIdx = new Set();
+          return city3dIdx || new Set();
+        })
+        .finally(() => { city3dIdxInflight = null; });
+    }
+    return city3dIdxInflight;
+  }
+
+  /**
+   * 城市 3D 产物 meta（assets/city3d/{ad}.meta.json）。无文件返回 null。
+   *
+   * 只在 city3dIndex() 说这座城市有产物时才调用，因此正常路径下不会 404。
+   * 缓存纪律与 terrainMeta 相同：只有 404 是确定答案，5xx / 断网绝不写负缓存。
+   */
+  async function city3dMeta(ad) {
+    if (city3dCache.has(ad)) return city3dCache.get(ad);
+    if (!city3dInflight.has(ad)) {
+      const p = getJSON(`assets/city3d/${ad}.meta.json`, { cache: "default" })
+        .then((meta) => { city3dCache.set(ad, meta); return meta; })
+        .catch((err) => {
+          if (err && err.status === 404) city3dCache.set(ad, null);
+          return null;
+        })
+        .finally(() => city3dInflight.delete(ad));
+      city3dInflight.set(ad, p);
+    }
+    return city3dInflight.get(ad);
   }
 
   /**
@@ -255,5 +308,5 @@ const Store = (() => {
     return WORLD_TO_ADCODE[String(id)] || null;
   }
 
-  return { geo, hasGeo, getIndex, place, placeFailReason, childGeo, isTerminal, canDrill, toFeatureCollection, worldIdToAdcode, getJSON, terrainMeta };
+  return { geo, hasGeo, getIndex, place, placeFailReason, childGeo, isTerminal, canDrill, toFeatureCollection, worldIdToAdcode, getJSON, terrainMeta, city3dIndex, city3dMeta };
 })();

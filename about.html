@@ -106,6 +106,30 @@
       </div>
 
       <div class="src-card">
+        <h3>城市立体视图</h3>
+        <p>
+          城市 3D 视图的建筑轮廓、街道与轨道线路取自
+          <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a>
+          贡献者（<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">ODbL</a>），
+          经 Overpass API 按建成区窗口取几何；地面高程复用同一套 Mapzen terrarium 瓦片。
+          本站不逐城收录，只对确有 OSM 覆盖的城市生成产物，没有覆盖的城市不出现「立体」入口——
+          宁可没有，也不用合成几何凑一个。
+        </p>
+        <p>
+          <b>建筑高度含估算。</b>只有 OSM 标注了 <code>height</code> 或
+          <code>building:levels</code> 的建筑才用真值，其余取一个统一默认层高；
+          每座城的产物头里记着两者的实际栋数，页面上的署名条也照实写出来。
+          这是数据本身的缺口，不该被读成实测高度。
+        </p>
+        <p>
+          <b>轨道上的列车只是示意。</b>车体沿真实的 OSM 线路几何匀速行驶，
+          用来让人看见「这里有一条线」；速度是固定常量，
+          <b>不代表真实车速、班次或发车间隔</b>——本站没有时刻表数据，也不编一个。
+          线路名照抄 OSM 关系标签，缺名就留空。
+        </p>
+      </div>
+
+      <div class="src-card">
         <h3>名录层（S1）</h3>
         <p>
           全国重点文物保护单位名录、中国非物质文化遗产网（文化和旅游部，
@@ -140,6 +164,13 @@
           <a href="https://d3js.org/" target="_blank" rel="noopener">D3.js</a> v7.9.0 与
           <a href="https://github.com/topojson/topojson-client" target="_blank" rel="noopener">topojson-client</a>
           v3.0.2（均为 ISC 许可），经 jsDelivr CDN 引入，无构建步骤。
+        </p>
+        <p>
+          城市立体视图另用 <a href="https://threejs.org/" target="_blank" rel="noopener">three.js</a>
+          r180（MIT）及其 <code>OrbitControls</code>。它<b>不走 CDN，构建产物直接放在
+          <code>assets/vendor/</code> 里</b>（约 758 KB，含 MIT 授权原文）——3D 是整站唯一需要
+          WebGL 的功能，不该因为一个 CDN 抽风就进不去；而且它只在读者点「立体」时才动态载入，
+          不占首屏。
         </p>
       </div>
     </section>
@@ -209,6 +240,7 @@
         <li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> — 世界边界原始数据</li>
         <li><a href="https://www.npmjs.com/package/world-atlas" target="_blank" rel="noopener">world-atlas</a> — Natural Earth 的 TopoJSON 重制</li>
         <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen Terrain Tiles</a>（AWS Open Data）— 高程瓦片</li>
+        <li><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a> 贡献者（ODbL）— 城市 3D 的建筑轮廓、街道与轨道线路</li>
         <li>USGS — SRTM / GMTED2010（公有领域）</li>
         <li>NOAA — ETOPO1（公有领域）</li>
         <li><a href="https://data.gov.tw/dataset/7442" target="_blank" rel="noopener">内政部</a> / <a href="https://github.com/dkaoster/taiwan-atlas" target="_blank" rel="noopener">taiwan-atlas</a> — 台湾县市边界</li>
@@ -216,6 +248,7 @@
         <li><a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文维基百科</a> — 正文层语料（S2）</li>
         <li><a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> — 实物图</li>
         <li><a href="https://d3js.org/" target="_blank" rel="noopener">D3.js</a> / <a href="https://github.com/topojson/topojson-client" target="_blank" rel="noopener">topojson-client</a> — 地图渲染</li>
+        <li><a href="https://threejs.org/" target="_blank" rel="noopener">three.js</a>（MIT，构建产物随本站分发）— 城市 3D 渲染</li>
       </ul>
     </section>
 

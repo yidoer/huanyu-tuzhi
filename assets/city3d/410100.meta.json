@@ -1,0 +1,81 @@
+{
+  "name": "410100",
+  "kind": "city3d",
+  "schema": 2,
+  "center": [
+    113.665412,
+    34.757975
+  ],
+  "window": {
+    "bbox": [
+      113.599807,
+      34.713059,
+      113.731017,
+      34.802891
+    ],
+    "size_m": [
+      12000,
+      10000
+    ],
+    "origin": "window-center"
+  },
+  "grid": {
+    "w": 384,
+    "h": 320,
+    "cell_m": 31.25,
+    "file": "410100.terrain.bin"
+  },
+  "buildings": {
+    "file": "410100.buildings.bin",
+    "count": 14740,
+    "ring_vertices": 138626,
+    "height_source": {
+      "osm": 459,
+      "estimated": 14281
+    },
+    "height_default_m": 9.0
+  },
+  "roads": {
+    "file": "410100.roads.bin",
+    "count": 7416,
+    "polyline_vertices": 50853
+  },
+  "transit": {
+    "file": "410100.transit.bin",
+    "routes": 20,
+    "polyline_vertices": 1392,
+    "schematic": true,
+    "route_names": [
+      "郑州地铁1号线: 河南工业大学→河南大学新区",
+      "郑州地铁2号线: 贾河→南四环",
+      "郑州地铁5号线",
+      "郑州地铁4号线: 老鸦陈→郎庄",
+      "郑州地铁2号线: 南四环→贾河",
+      "郑州地铁1号线: 河南大学新区→河南工业大学",
+      "郑州地铁5号线",
+      "郑州地铁3号线: 省体育中心→滨河新城南",
+      "郑州地铁4号线: 郎庄→老鸦陈",
+      "郑州地铁3号线: 营岗→省体育中心",
+      "Z164/5：上海 -> 拉萨",
+      "1148：宝鸡 -> 连云港东",
+      "郑州地铁6号线: 常庄→贾峪",
+      "郑州地铁6号线: 贾峪→常庄",
+      "郑州地铁10号线 : 郑州西站 → 郑州火车站",
+      "郑州地铁10号线 : 郑州火车站 → 郑州西站",
+      "郑州地铁7号线: 南岗刘 → 东赵",
+      "郑州地铁7号线: 东赵 → 南岗刘",
+      "郑州地铁8号线: 鲁庙 → 天健湖",
+      "郑州地铁8号线: 天健湖 → 鲁庙"
+    ]
+  },
+  "texture": "assets/city3d/410100.ground.webp",
+  "texture_bbox": [
+    113.599807,
+    34.713059,
+    113.731017,
+    34.802891
+  ],
+  "truncated": false,
+  "attribution": "建筑轮廓、道路与轨道线路 © OpenStreetMap 贡献者（ODbL，经 Overpass API）；地面高程与贴图 Terrain data: Mapzen terrain tiles (AWS Open Data), containing SRTM/GMTED2010 courtesy of the U.S. Geological Survey and ETOPO1 courtesy of NOAA；建筑高度含估算：459 栋取 OSM height/building:levels 标签，14281 栋无标签、取默认 9 m。（道路 7416 条、轨道线路 20 条；轨道运动为示意。）",
+  "generated": "2026-10-19"
+}

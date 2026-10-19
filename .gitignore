@@ -32,3 +32,6 @@ tools/_terrain_cache/
 
 # 本机 CDN 不可达时的离线验证缓存（tools/route_cdn.cjs 使用）
 tools/_cdn/
+
+# Overpass 原始响应缓存（build_city3d.py 用；可随时重下，不进版本库）
+tools/_osm_cache/
