@@ -11,6 +11,9 @@
 /* 直接双击打开（file://）时，浏览器会因 CORS 拦截本地 JSON 的 fetch，
  * 页面将空白。这里提前拦截并给出明确指引，而不是让人对着空页面发懵。 */
 if (location.protocol === "file:") {
+  // 同步置位：boot() 在下面的脚本里可能比 DOMContentLoaded 更早拿到数据，
+  // 而那时 body 还没被换掉——不置位的话，boot() 会去写一个即将消失的节点。
+  window.__bootBlocked = "file";
   document.addEventListener("DOMContentLoaded", function () {
     document.body.innerHTML =
       '<div style="max-width:640px;margin:14vh auto;padding:0 24px;font-family:\'Microsoft YaHei\',system-ui,sans-serif;line-height:1.9;color:#1b2430">' +
@@ -25,8 +28,7 @@ if (location.protocol === "file:") {
 }
 </script>
 
-<!-- 城市 3D 的模块映射。three.js 自带进仓库（assets/vendor/，MIT），不依赖 CDN：
- * 本机 jsDelivr 不可达，而 3D 是站上唯一需要 WebGL 的功能，不该被 CDN 卡住。
+<!-- 城市 3D 的模块映射。three.js 自带进仓库（assets/vendor/，MIT）。
  * 这里只声明映射；真正的 import 推迟到用户点「立体」时才发生（见 city3d.js），
  * 否则 three 的 758 KB 会压在每个页面的首屏上。 -->
 <script type="importmap">
@@ -48,6 +50,7 @@ if (location.protocol === "file:") {
     </a>
     <nav class="breadcrumb" id="breadcrumb" aria-label="面包屑导航"></nav>
     <div class="header-actions">
+      <button id="btn-search" class="ghost-btn" title="站内检索（Ctrl+K 或 /）" aria-haspopup="dialog">检索</button>
       <a href="about.html" class="ghost-btn" title="项目说明与数据来源">关于</a>
       <button id="btn-terrain" class="ghost-btn" title="切换省/市地图下的地势底图（山影+高程着色）" aria-pressed="true">地势</button>
       <button id="btn-3d" class="ghost-btn" title="切换城市立体视图（建筑体块、地形与街道）" aria-pressed="false" hidden>立体</button>
@@ -149,13 +152,58 @@ if (location.protocol === "file:") {
 </main>
 
 <footer class="site-footer">
-  <span>寰宇图志 · <a href="about.html">关于本志与数据来源</a></span>
+  <span>寰宇图志 · <a href="about.html">关于本志与数据来源</a>
+    · 内容 <a href="LICENSE-CONTENT">CC BY-SA 4.0</a>
+    · 代码 <a href="LICENSE">MIT</a></span>
   <span id="footer-stat"></span>
 </footer>
 
-<!-- 依赖：无构建，CDN 单文件引入 -->
-<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<!-- 检索浮层（命令面板）。挂在 body 上而不是 .map-stage 里面：条目浮窗打开时
+     app.js 会把 #map 置为 inert（见 openPanel），而检索结果点下去必须能落到
+     地图上——浮层若在地图之内，就会被一起冻住。
+     刻意不是 aria-modal：地图和顶栏都还在，这是非模态浮层，不是对话框。 -->
+<div id="search-palette" class="search-palette" role="dialog" aria-label="站内检索" hidden>
+  <div class="search-box">
+    <div class="search-input-row">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+           stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>
+      </svg>
+      <input id="search-input" class="search-input" type="text" role="combobox"
+             aria-expanded="true" aria-controls="search-list" aria-autocomplete="list"
+             aria-label="检索地点、名胜、名人、饮食"
+             placeholder="搜地名、名胜、名人、饮食…（拼音亦可）"
+             autocomplete="off" autocorrect="off" spellcheck="false">
+      <kbd class="search-kbd">Esc</kbd>
+    </div>
+    <div id="search-list" class="search-list" role="listbox" aria-label="检索结果"></div>
+    <div id="search-foot" class="search-foot"></div>
+  </div>
+</div>
+
+<!-- 依赖：无构建，随仓库分发的单文件（assets/vendor/，均为 ISC / MIT 自由许可）。
+ * 曾经从 jsDelivr 引入 d3 与 topojson-client。2026-10 实测该 CDN 在本机直接
+ * 连接重置，整站于是瘫在一句「d3 is not defined」上——地图、条目、下钻全没了。
+ * 静态站点不该把命门交给第三方，这两个文件合计 294 KB，入库代价远小于可用性风险。 -->
+<script src="assets/vendor/d3.min.js"></script>
+<script src="assets/vendor/topojson-client.min.js"></script>
+<script>
+/* 本地文件也可能缺（克隆不全、被误删）。这里给一句人话，而不是让后面的
+ * map.js 抛 ReferenceError，把页面留成一片空白让人猜。 */
+if (location.protocol !== "file:" && (!window.d3 || !window.topojson)) {
+  var _missing = [!window.d3 && "d3", !window.topojson && "topojson-client"]
+    .filter(Boolean).join("、");
+  window.__bootBlocked = "deps";
+  document.addEventListener("DOMContentLoaded", function () {
+    document.body.innerHTML =
+      '<div style="max-width:640px;margin:14vh auto;padding:0 24px;font-family:\'Microsoft YaHei\',system-ui,sans-serif;line-height:1.9;color:#1b2430">' +
+      '<h1 style="font-size:22px;margin:0 0 12px">寰宇图志 · 依赖缺失</h1>' +
+      '<p>未加载到 <code>' + _missing + '</code>。这两个库随仓库分发，不需要联网——出现这种情况通常是文件没下全或被误删。</p>' +
+      '<p>请确认 <code>assets/vendor/d3.min.js</code> 与 <code>assets/vendor/topojson-client.min.js</code> 存在，然后刷新页面。</p>' +
+      '</div>';
+  });
+}
+</script>
 
 <script src="assets/js/sun.js"></script>
 <script src="assets/js/daylight.js"></script>
@@ -163,6 +211,7 @@ if (location.protocol === "file:") {
 <script src="assets/js/map.js"></script>
 <script src="assets/js/city3d.js"></script>
 <script src="assets/js/place.js"></script>
+<script src="assets/js/search.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

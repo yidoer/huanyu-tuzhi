@@ -7,6 +7,103 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (site-wide search)
+
+A command palette reachable from the header, `Ctrl/Cmd+K`, or `/`.
+
+- **Two-tier index.** `data/index.json` already sits in memory after boot, so
+  place-name results appear the instant the palette opens. `data/search.json`
+  (≈5 MB, ≈1.7 MB gzipped, built by `tools/build_search.py`) is fetched lazily
+  on first open and adds aliases, pinyin, 29,744 entities (sights, people,
+  heritage, foods) and the opening of each entry's prose. It is loaded with
+  `cache: "default"` and negative results are never cached, matching the
+  discipline in `store.js`.
+- **Pinyin is a supplement, not a replacement.** Full pinyin and initials are
+  indexed with `pypinyin` at build time; polyphonic characters take the default
+  reading, so Chinese-name hits always outrank pinyin hits. Whitespace and
+  common punctuation are stripped from both sides, so `zheng zhou` and
+  `郑州 商城` match.
+- **Results navigate, they do not replace the map.** Choosing a result sets
+  `#/{adcode}` and reuses the existing leaf path (`renderParentMap` +
+  `MapView.markActive`), so the chosen place is pinned on its parent map.
+  `#/search?q=…` is a real deep link; Esc from one returns to the world map
+  via `replaceState`, leaving no stale search URL behind.
+- **Graceful degradation is asserted, not assumed.** If `search.json` 404s the
+  palette keeps matching place names from memory and says so in the footer.
+  `tools/check_search.cjs` covers open/close, Chinese and pinyin hits, the
+  click and Enter paths, map highlighting, the deep link, the Esc return, and
+  the degraded mode — and, now that d3 is local, **zero external requests**.
+
+### Changed (no runtime dependency on a CDN)
+
+- **d3 v7.9.0 and topojson-client v3.0.2 are vendored** in `assets/vendor/`
+  with their ISC licences (`d3.LICENSE`, `topojson.LICENSE`), next to the
+  existing three.js files. `index.html` no longer references jsDelivr.
+  This machine resets connections to that CDN, and a live probe reproduced a
+  blank map with `d3 is not defined`; a static site should not put its core
+  rendering behind a third party. `NOTICE` lists all vendored libraries.
+- **The offline excuses are gone from the checks.** `check_ui_focus.cjs` and
+  `check_ui_interaction.cjs` used to swallow resource-load errors, and
+  `tools/route_cdn.cjs` used to serve the CDN requests from a local cache.
+  That shim is now `tools/check_external.cjs`: it **aborts** any off-site
+  request, so the existing "no failed requests" assertions turn into a real
+  guard against re-introducing a CDN.
+- **`boot()` refuses to run when the platform is broken.** Both the `file://`
+  guard and the new missing-dependency guard set `window.__bootBlocked`
+  synchronously; without it `boot()` threw an uncaught `TypeError` while
+  writing `#footer-stat` into a body that had already been replaced.
+
+### Added (CI, deployment, and build-time checks)
+
+- `.github/workflows/ci.yml` — three parallel lanes: data pipeline
+  (`validate.py`, `build_index.py` + `git diff --exit-code`,
+  `build_search.py --check`, `check_deployable.py`, plus a non-blocking
+  `qa_sources.py` report), pure Node (`check_sun.cjs`), and browser
+  regression (five Playwright checks plus the sub-path rehearsal).
+- `.github/workflows/pages.yml` — deploys to GitHub Pages. It stages `_site/`
+  with `rsync` instead of uploading the repository root: `.git` alone is
+  930 MB, and the published-site limit is 1 GB. Site size is checked against
+  that limit and the required runtime files are asserted present before upload.
+- `tools/check_deployable.py` — every resource the site names must exist on
+  disk **and be tracked by git**. This is the check that catches "it works
+  locally, 404 in production": at the time of writing it found 428 referenced
+  files (terrain WebP, entry JSON, `data/search.json`) sitting untracked.
+- `tools/check_subpath.cjs` — serves the parent directory so the site is
+  reachable at `/<repo>/`, exactly like a Pages project site, then exercises
+  the world map, an entry, the terrain backdrop, search, and the resulting map
+  highlight. This is a rehearsal, not an assumption.
+- `package.json` / `package-lock.json` pin the Playwright version the
+  `tools/check_*.cjs` scripts require; previously they only ran because a copy
+  happened to exist in the parent directory.
+- `.nojekyll` — without it, Jekyll ignores paths beginning with an underscore.
+
+### Changed (tooling dependencies are now declared)
+
+- `tools/pyproject.toml` declares `pypinyin` and `zhconv` as core
+  dependencies. `zhconv` was already imported by `build_taiwan.py` and 38
+  corpus scripts but had never been declared; `uv sync` had been silently
+  removing it. `crawl4ai` and `pillow` moved into the `fetch` and `images`
+  extras so CI does not install a bundled Chromium.
+- `tools/check_external.cjs` and the updated comments in `check_25p_render`,
+  `check_city3d`, `check_terrain` and `check_lane_images` document the new
+  arrangement.
+
+### Added (licensing and attribution)
+
+- **The repository now states its real licences.** `LICENSE` (MIT, code),
+  `LICENSE-CONTENT` (CC BY-SA 4.0, prose and structured data under
+  `data/places/`, `data/*.json` and `docs/`) and `NOTICE` (third-party assets)
+  replace the "仅供学习研究" placeholder. `README.md`, `about.html` and
+  `AGENTS.md` now describe what each licence covers and link to the three files
+  by relative path, so the links also work under a `/repo-name/` deployment.
+  The prose layer is documented as an adaptation of Chinese Wikipedia with
+  per-entry attribution in `sources` and the 资料来源 section; images keep their
+  own Commons licences (`images[].license` / `credit`), and administrative
+  boundaries, terrain tiles, OSM city geometry and vendored libraries are
+  itemised in `NOTICE`. `about.html` now fills the entry count and content
+  coverage from `data/index.json` at runtime — the old hard-coded 3,260 was
+  stale (the index holds 3,299).
+
 ### Added (city 3D, three.js vendored)
 
 A `#/{adcode}/3d` sub-view renders a mini-tokyo-3d-style city: tilted orbit

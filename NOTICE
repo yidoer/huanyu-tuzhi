@@ -1,0 +1,131 @@
+# NOTICE — 第三方素材与代码的署名
+
+本文件列出「寰宇图志」仓库中使用的第三方素材与代码，以及各自的许可与署名要求。
+本文件不改变任何第三方许可；第三方素材不适用本站的 `LICENSE` / `LICENSE-CONTENT`。
+条目页的 `sources` 与 `images[]` 是逐条来源的最终记录；如本文件与条目记录不一致，
+以条目记录和原始来源页为准。
+
+## 代码依赖（随仓库分发）
+
+### d3 v7.9.0
+
+- 文件：`assets/vendor/d3.min.js`
+- 许可：ISC
+- 版权：Copyright 2010-2023 Mike Bostock
+- 许可全文：`assets/vendor/d3.LICENSE`
+- 上游：https://d3js.org
+
+### topojson-client v3.0.2
+
+- 文件：`assets/vendor/topojson-client.min.js`
+- 许可：ISC
+- 版权：Copyright 2012-2019 Mike Bostock
+- 许可全文：`assets/vendor/topojson.LICENSE`
+- 上游：https://github.com/topojson/topojson-client
+
+### three.js（含 OrbitControls）
+
+- 文件：`assets/vendor/three.module.min.js`、`assets/vendor/three.core.min.js`、
+  `assets/vendor/OrbitControls.js`
+- 许可：MIT
+- 版权：Copyright © 2010-2025 three.js authors
+- 许可全文：`assets/vendor/three.LICENSE`
+- 上游：https://threejs.org
+- 说明：OrbitControls 是 three.js 仓库的附加组件，随 three.js 以同一 MIT 许可分发。
+  three.js 只在读者打开城市 3D 视图时动态载入，不占首屏。
+
+## 行政边界
+
+### 中国各级行政边界：DataV.GeoAtlas
+
+- 使用位置：`geo/*.json`（由 `tools/fetch_geo.py` 抓取）
+- 源地址：https://geo.datav.aliyun.com/areas_v3/bound/{adcode}_full.json
+  （`tools/fetch_geo.py` 第 21 行）
+- 发布方与条款：DataV.GeoAtlas 页面（https://datav.aliyun.com/portal/school/atlas/area_selector）
+  说明数据来自高德开放平台，版本 areas_v3（2021.5），并注明「仅供学习交流使用」。
+  仓库没有找到独立的开放许可文本，因此这部分数据 **不属于**本站 MIT / CC BY-SA
+  的许可范围，也不应被当作可无条件商用的开放数据。
+- 再分发：请自行核对 DataV / 高德开放平台的最新条款。本站只作学习交流用途。
+- 地图合规：本站边界是简化几何，未取得审图号，不是标准地图。公开出版、展示或上线前，
+  使用方应按《地图管理条例》自行履行地图审核程序。
+
+### 世界国家边界：world-atlas 2
+
+- 使用位置：`geo/world-110m.json`（由 `tools/fetch_world.py` 抓取）
+- 源地址：https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json
+  （`tools/fetch_world.py` 第 17-20 行）
+- 许可：ISC（world-atlas 包）
+- 原始数据：Natural Earth 1:110m（公有领域）
+- 上游：https://www.npmjs.com/package/world-atlas
+  与 https://www.naturalearthdata.com/
+
+### 台湾县市边界：内政部界线 + taiwan-atlas
+
+- 使用位置：`geo/710000.json`（由 `tools/build_taiwan.py` 生成）
+- 原始数据：内政部「直轄市、縣（市）界線」，政府資料開放平臺資料集 7442，
+  1:10000（`tools/build_taiwan.py` 第 38-44 行）
+- 许可：政府資料開放授權條款-第 1 版（https://data.gov.tw/license）
+- 转换工具：taiwan-atlas（MIT），https://github.com/dkaoster/taiwan-atlas
+  （`tools/build_taiwan.py` 第 45-51 行）
+- 署名：內政部（政府資料開放平臺；资料集发布单位为內政部國土測繪中心）
+
+## 地势底图
+
+### Mapzen Terrain Tiles（Tilezen joerd）
+
+- 使用位置：`assets/terrain/*.webp` 与 `*.meta.json`（由 `tools/fetch_terrain.py` 生成）；
+  `assets/city3d/*.ground.webp` 与地面高程网格也由同源瓦片生成。
+- 瓦片地址：https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png
+  （`tools/fetch_terrain.py` 第 50 行；terrarium 编码）
+- 数据集：AWS Open Data「Terrain Tiles」，由 Mapzen（Linux Foundation 项目）维护。
+- 许可与署名：AWS 数据集条目的 License 字段指向
+  https://github.com/tilezen/joerd/blob/master/docs/attribution.md。
+  各 `meta.json` 的 `attribution` 字段与 `tools/fetch_terrain.py` 第 58-60 行记录：
+  Terrain data: Mapzen terrain tiles (AWS Open Data), containing
+  SRTM/GMTED2010 courtesy of the U.S. Geological Survey and ETOPO1 courtesy of NOAA.
+- 底层数据：SRTM / GMTED2010（USGS，公有领域）、ETOPO1（NOAA，公有领域）。
+- 引用建议：Terrain Tiles was accessed on DATE from
+  https://registry.opendata.aws/terrain-tiles.
+- 说明：站点只对瓦片做解码、山影与高程着色，成品图写在 `assets/terrain/` 与
+  `assets/city3d/`；原始数据仍是上述来源。
+
+## 城市 3D：OpenStreetMap
+
+- 使用位置：`assets/city3d/*.buildings.bin`、`*.roads.bin`、`*.transit.bin`、
+  `*.meta.json`（由 `tools/build_city3d.py` 生成），前端由 `assets/js/city3d.js` 渲染。
+- 数据：建筑轮廓、道路与轨道线路来自 OpenStreetMap，经 Overpass API
+  （https://overpass-api.de/api/interpreter，`tools/build_city3d.py` 第 81 行）按建成区
+  窗口获取；原始响应缓存于 `tools/_osm_cache/`（不入库）。
+- 许可：Open Database License (ODbL) 1.0，
+  https://www.openstreetmap.org/copyright
+- 署名：© OpenStreetMap contributors（ODbL）。每个产物的 `meta.attribution` 与页面上的
+  署名条都写明这一点；地面高程与贴图另按 Mapzen Terrain Tiles 署名。
+- 再分发：OSM 派生数据（包括本仓库的 3D 几何文件）适用 ODbL 的署名与相同方式共享
+  要求。若提取或再分发这些文件，请保留署名并遵守 ODbL。
+- 说明：建筑高度含估算（有标签的取标签值，其余取统一默认值），页面上按实际栋数标注；
+  轨道运动为示意，不代表真实班次或速度。
+
+## 图片：Wikimedia Commons
+
+- 使用位置：`assets/img/` 下的本地化图片；条目 `images[]` 数组逐张记录。
+- 来源：Wikimedia Commons，https://commons.wikimedia.org/
+- 许可：每张图保留其原始许可，**不适用**本站 `LICENSE-CONTENT`。当前数据中的许可包括
+  CC BY-SA 4.0 / 3.0 / 2.5 / 2.0、CC BY 4.0 / 3.0 / 2.5 / 2.0、CC0 与公有领域。
+- 记录字段：`images[].credit`（摄影者/提供方）、`images[].license`（许可）、
+  `images[].source`（Commons 文件页）、`images[].origin`（原始文件地址，若有）。
+- 再分发：必须按每张图的许可署名；CC BY-SA 图片的改编须以相同方式共享；
+  未标注授权的图片不得复用。
+- 说明：图片的许可以文件页为准；若条目记录与文件页不一致，以文件页为准。
+
+## 正文与名录来源
+
+- 正文层（S2）是对中文维基百科对应条目的改编，按 CC BY-SA 4.0 相同方式共享；
+  逐条来源见条目 `sources` 与「资料来源」段。
+- 名录层（S1）来自文化和旅游部/中国非物质文化遗产网（ihchina.cn）以及各省文化和旅游厅
+  公布的全国重点文物保护单位、省级文物保护单位与国家级非遗名录；逐条来源同样记录在
+  `sources` 中。
+- 这些来源的原始条款不因本站许可而改变；引用时请回到原始发布页核对。
+
+## 修改本文件
+
+新增第三方素材或代码时，必须在本文件补上来源、许可与署名要求，不要只在提交说明里写。

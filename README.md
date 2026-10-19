@@ -144,14 +144,20 @@ python -m http.server 8777
 │   │   ├── app.js        # hash 路由 + 页面装配
 │   │   ├── map.js        # D3 地图渲染（GeoJSON/TopoJSON 通用）
 │   │   ├── place.js      # 地点条目渲染
+│   │   ├── search.js     # 站内检索浮层（Ctrl/Cmd+K）
 │   │   └── store.js      # 数据加载与缓存
+│   ├── vendor/           # d3 / topojson-client / three.js（随仓库分发，ISC / MIT）
 │   └── img/              # 本地化的实物图
 ├── data/
 │   ├── index.json        # 条目索引（build_index.py 生成）
+│   ├── search.json       # 检索索引（build_search.py 生成，首次检索时懒加载）
 │   └── places/{adcode}.json   # 每个地点一个 JSON
 ├── geo/                  # 缓存的行政边界（运行时不再依赖外网）
 ├── tools/                # 数据管线（Python，uv 管理）
-└── docs/数据规范.md       # 字段定义的唯一权威
+│   └── provenance.json   # 逐条目的「生成器 + 语料」溯源清单（provenance.py 生成）
+└── docs/
+    ├── 数据规范.md        # 字段定义的唯一权威
+    └── 溯源.md            # 哪些能重建、哪些只留清单
 ```
 
 ## 数据管线
@@ -166,9 +172,16 @@ $UV run python new_place.py --all-provinces   # 34 个省级行政区骨架
 $UV run python new_place.py --henan-counties  # 河南 156 个区县骨架
 $UV run python new_place.py --adcode 410300   # 单个新条目骨架
 $UV run python build_index.py            # 扫描 data/places/ → data/index.json
+$UV run python build_search.py           # 生成检索索引 data/search.json
+$UV run python provenance.py             # 生成溯源清单 tools/provenance.json
 $UV run python validate.py               # 校验所有条目
+$UV run python check_deployable.py       # 站点引用的文件是否都在、且都已入库
 $UV run python fetch_images.py --all     # 下载实物图到 assets/img/
 ```
+
+改了 `data/places/` 之后，`build_index.py`、`build_search.py`、`provenance.py`
+三者都要重跑——CI 用它们的 `--check` 模式判定产物是否过期，漏跑会直接红。
+能重建什么、哪些只留有清单，见 [`docs/溯源.md`](docs/溯源.md)。
 
 ## 数据来源与原则
 
@@ -177,14 +190,27 @@ $UV run python fetch_images.py --all     # 下载实物图到 assets/img/
 - **诚实标注**：`status` 如实标记成熟度——`待补充` / `草稿` / `已核实`。
 - 边界数据：中国各级来自 [DataV.GeoAtlas](https://geo.datav.aliyun.com/)（S0），世界来自 [world-atlas](https://www.npmjs.com/package/world-atlas)。
 - 图片优先使用自由授权来源（Wikimedia Commons 等），每张登记 `credit` / `license` / `source`。
+- 正文层是对中文维基百科等来源的**改编**（改写、压缩、结构化），逐条署名见条目的 `sources` 与「资料来源」段。
 
 详见 [`docs/数据规范.md`](docs/数据规范.md)。
 
 ## 技术栈
 
 纯静态 HTML/CSS/JS，**无框架、无构建**。
-地图用 [D3.js v7](https://d3js.org/) + [topojson-client](https://github.com/topojson/topojson-client)，CDN 引入。
+地图用 [D3.js v7](https://d3js.org/) + [topojson-client](https://github.com/topojson/topojson-client)，
+城市立体视图用 [three.js](https://threejs.org/)。三者都随仓库分发在 `assets/vendor/`
+（ISC / MIT），运行时**不向任何 CDN 取东西**——静态站点不该把可用性押在第三方网络上。
 
 ## 许可
 
-内容仅供学习研究；引用第三方文字、图片均已标注出处与授权。
+本站的代码、文字与图片适用不同的许可：
+
+- **代码**（HTML / CSS / JavaScript 与 `tools/` 脚本）：MIT，见 [LICENSE](LICENSE)。
+- **正文与结构化内容**（`data/places/`、`data/*.json`、`docs/`）：CC BY-SA 4.0，见 [LICENSE-CONTENT](LICENSE-CONTENT)。
+- **图片**：不适用上述内容许可，每张图沿用 Wikimedia Commons 上的原始许可；逐图记录在条目的 `images[]`（`credit` / `license` / `source`），未标注授权的图片不得复用。
+
+本站正文是对中文维基百科等来源的**改编**（改写、压缩、结构化），不是原文照搬，因此按
+CC BY-SA 4.0 相同方式共享；每条来源记录在条目页「资料来源」段与 `sources` 字段里。
+行政边界、地势底图、OpenStreetMap 城市 3D 数据与 three.js 等第三方素材的署名与条款
+见 [NOTICE](NOTICE)。其中 DataV 边界数据在来源页标注为「仅供学习交流使用」，图片与第三方素材
+不因本站的许可而改变其原有条款。

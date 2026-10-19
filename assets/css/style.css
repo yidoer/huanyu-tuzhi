@@ -639,6 +639,16 @@ body::before {
 .src-list a { color: var(--accent-2-text); text-decoration: none; word-break: break-all; }
 .src-list a:hover { text-decoration: underline; }
 
+/* 许可署名：比来源列表再淡一档。它是义务说明，不是资料本身——
+ * 读者要找的是出处，这行只是告诉他这些字能怎么用。 */
+.src-license {
+  margin: 10px 0 0; padding-top: 9px;
+  border-top: 1px dashed var(--rule-soft);
+  font-size: 11.5px; line-height: 1.75; color: var(--ink-dim);
+}
+.src-license a { color: var(--accent-2-text); text-decoration: none; }
+.src-license a:hover { text-decoration: underline; }
+
 /* 下级区域：纸标签 */
 .child-grid { display: flex; flex-wrap: wrap; gap: 7px; }
 .child-chip {
@@ -861,6 +871,111 @@ body::before {
   .dl-time::-webkit-slider-thumb, .dl-strength::-webkit-slider-thumb { width: 22px; height: 22px; }
   .dl-time::-moz-range-thumb, .dl-strength::-moz-range-thumb { width: 22px; height: 22px; }
   .dl-date, .dl-term { font-size: 16px; }
+}
+
+/* ---------- 检索浮层（命令面板） ---------- */
+/* 层级取 40：压在条目浮窗（25）与遮罩（24）之上——检索是「先找到地方」，
+ * 找到之前不该被下面那层挡住。它挂在 body 上（见 index.html），
+ * 所以不受 #map 的 inert 影响。 */
+.search-palette {
+  position: fixed; inset: 0; z-index: 40;
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 11vh 16px 16px;
+  background: rgba(244, 239, 228, .5);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  /* 关闭时淡出要 140ms 才置 hidden，这一段时间里若仍能接住点击，
+   * 一次「关掉浮层后立刻点地图」就会落在一个已经看不见的遮罩上。 */
+  pointer-events: none;
+  transition: opacity .18s ease;
+}
+.search-palette[hidden] { display: none; }
+.search-palette.is-open { opacity: 1; pointer-events: auto; }
+
+/* 玻璃层里最实的一处：检索结果要一眼读清名字，底下的地图只是背景。
+ * 位移与缩放都从 6px 起，克制到几乎察觉不到，只是不让它「啪」地出现。 */
+.search-box {
+  width: min(680px, 100%);
+  max-height: 74vh;
+  display: flex; flex-direction: column;
+  background: var(--glass-2);
+  -webkit-backdrop-filter: var(--glass-blur-lg);
+  backdrop-filter: var(--glass-blur-lg);
+  border: 1px solid var(--glass-line);
+  border-radius: var(--radius);
+  box-shadow: var(--glass-shadow);
+  overflow: hidden;
+  transform: translateY(-6px) scale(.995);
+  transition: transform .2s cubic-bezier(.22, .61, .36, 1);
+}
+.search-palette.is-open .search-box { transform: none; }
+
+.search-input-row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 13px 15px;
+  border-bottom: 1px solid var(--rule-soft);
+  color: var(--ink-faint);
+}
+.search-input {
+  flex: 1; min-width: 0;
+  border: 0; outline: 0; background: transparent;
+  font-family: inherit;
+  /* 16px 是底线：iOS 在更小的字号上会自作主张放大整个页面 */
+  font-size: 16px; line-height: 1.5;
+  color: var(--ink);
+}
+.search-input::placeholder { color: var(--ink-faint); }
+.search-kbd {
+  flex: none;
+  padding: 2px 6px; border-radius: 4px;
+  border: 1px solid var(--rule-soft); background: var(--paper-2);
+  font-family: inherit; font-size: 11px; color: var(--ink-dim);
+}
+
+.search-list { overflow: auto; overscroll-behavior: contain; padding: 6px 0; }
+
+.search-group {
+  padding: 8px 15px 4px;
+  font-size: 11px; letter-spacing: .08em;
+  color: var(--ink-faint);
+}
+.search-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+  padding: 7px 15px;
+  cursor: pointer;
+  border-left: 2px solid transparent;
+}
+.search-row.is-active {
+  background: var(--accent-soft);
+  border-left-color: var(--accent);
+}
+.search-main { min-width: 0; font-size: 14.5px; }
+.search-main mark { background: transparent; color: var(--accent-text); font-weight: 600; }
+.search-alias {
+  margin-left: 8px; font-size: 12px; color: var(--ink-faint);
+}
+.search-kind {
+  margin-left: 8px; font-size: 11px; color: var(--ink-faint);
+}
+.search-ctx {
+  flex: none; max-width: 46%;
+  font-size: 12px; color: var(--ink-dim);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.search-empty { padding: 14px 15px; font-size: 13px; color: var(--ink-dim); }
+.search-foot {
+  padding: 9px 15px;
+  border-top: 1px solid var(--rule-soft);
+  font-size: 11.5px; color: var(--ink-faint);
+}
+
+@media (max-width: 640px) {
+  .search-palette { padding: 7vh 10px 10px; }
+  .search-box { max-height: 80vh; }
+  /* 窄屏上「名字 + 归属」并排会把名字挤成两行，改成上下排 */
+  .search-row { flex-direction: column; align-items: stretch; gap: 1px; }
+  .search-ctx { max-width: 100%; }
 }
 
 /* ---------- 动效偏好 ---------- */

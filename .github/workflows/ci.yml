@@ -1,0 +1,122 @@
+# 静态站点「寰宇图志」的持续集成。
+# 三条 lane 互不依赖，并行跑：数据管线、纯 Node 检查、真实浏览器回归。
+# 站点本身没有构建步骤，CI 只验证「产物最新」与「用户可见行为没坏」。
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  data:
+    name: 数据管线
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 安装 uv 与 Python 3.12
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+          cache-dependency-glob: |
+            tools/pyproject.toml
+            tools/uv.lock
+
+      - name: 同步依赖
+        # --frozen：严格按入库的 uv.lock 装，不在 CI 里重新解析依赖。
+        # 这样「本地能跑、CI 装到了别的版本」这类漂移不会发生；改了
+        # pyproject.toml 却没重新 uv lock 时，这里会直接失败。
+        run: uv sync --frozen
+
+      - name: 校验条目
+        run: uv run python validate.py
+
+      - name: 重建索引并确认产物已是最新
+        # build_index.py 写的是仓库根目录的 data/index.json；本 job 的工作目录是 tools/，
+        # 所以 git 看到的路径要带 ../。产物过期就让 job 失败，提醒提交同步重建。
+        run: |
+          uv run python build_index.py
+          git diff --exit-code -- ../data/index.json
+
+      - name: 校验检索索引
+        run: uv run python build_search.py --check
+
+      - name: 校验溯源清单
+        run: uv run python provenance.py --check
+
+      - name: 站点点名的资源必须都在（否则线上是静默 404）
+        run: uv run python check_deployable.py
+
+      - name: 抽检来源覆盖（报告性质）
+        # qa_sources.py 用非零退出码报告发现的问题，但它是质量报告而非门禁，不阻断 CI。
+        # tee 同时写进日志与文件，文件随后作为 artifact 上传。
+        continue-on-error: true
+        run: uv run python qa_sources.py 2>&1 | tee qa_sources.log
+
+      - name: 上传抽检报告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-sources
+          # uses 步骤不受 defaults.run.working-directory 影响，path 相对仓库根目录。
+          path: tools/qa_sources.log
+          if-no-files-found: warn
+
+  node:
+    name: 纯 Node 检查
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      # check_sun.cjs 只读 assets/js/sun.js，不依赖任何 npm 包。
+      - run: node tools/check_sun.cjs
+
+  browser:
+    name: 浏览器回归
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 安装依赖
+        # package-lock.json 已入库，npm ci 才能保证与提交时的版本一致。
+        run: npm ci
+
+      - name: 安装 Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: 起静态服务器并跑浏览器检查
+        # 这些脚本都固定访问 http://127.0.0.1:8777，且 check_lane_images.cjs 以相对
+        # 路径读 data/index.json，因此全部在仓库根目录执行。任一脚本非零退出即让
+        # job 失败（GitHub Actions 的 bash 默认带 -e 与 pipefail）。
+        run: |
+          python -m http.server 8777 --bind 127.0.0.1 > /tmp/http.log 2>&1 &
+          for _ in $(seq 1 50); do
+            curl -fsS http://127.0.0.1:8777/index.html > /dev/null && break
+            sleep 0.2
+          done
+          # 端口就绪的最后确认：这里失败就立即报错，免得后面的脚本给出误导性的
+          # 浏览器错误（看起来像页面坏了，实际只是服务器没起来）。
+          curl -fsS http://127.0.0.1:8777/index.html > /dev/null
+
+          node tools/check_search.cjs
+          node tools/check_ui_focus.cjs
+          node tools/check_ui_interaction.cjs
+          node tools/check_25p_render.cjs
+          node tools/check_lane_images.cjs
+          # 子路径演练：自己起一个「上一级目录为根」的服务，模拟 Pages 的
+          # https://<user>.github.io/<repo>/ 形态。它不依赖上面那个 8777 服务。
+          node tools/check_subpath.cjs

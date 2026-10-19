@@ -9,7 +9,7 @@
  *   - 直辖市下辖的区：110101 东城区（parent 是省 110000，没有中间的市）
  *   - 省直辖县级行政区：469001 五指山市、659001 石河子市
  *   - 港澳：810000/820000（不在全国重点文保/非遗名录体系内，名录层本就为空）
- *   - 台湾 710000（DataV 无下级边界，仅验证可打开不白屏）
+ *   - 台湾 710000（边界由 build_taiwan.py 从内政部界线生成，可下钻到 22 县市）
  *   - 全程无 pageerror / console.error / requestfailed
  *
  * 用法：node tools/check_25p_render.cjs [baseUrl]
@@ -20,6 +20,9 @@
  */
 "use strict";
 const { chromium } = require("playwright-core");
+// 站外请求闸门：任何第三方请求一律 abort，由本脚本结尾的「无失败请求」断言兜住。
+// d3/topojson 已随仓库分发（assets/vendor/），正常路径下一个站外请求都不该出现。
+const guard = require("./check_external.cjs");
 
 const BASE = (process.argv[2] || "http://127.0.0.1:8777").replace(/\/?$/, "/");
 const errors = [];
@@ -98,6 +101,7 @@ const CHECKS = [
   const browser = await chromium.launch({ headless: true });
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   const page = await ctx.newPage();
+  await guard.route(page);
   page.on("pageerror", (e) => errors.push("PAGEERROR: " + e.message));
   page.on("requestfailed", (r) => {
     if (!/favicon/.test(r.url())) errors.push("REQFAIL: " + r.url());

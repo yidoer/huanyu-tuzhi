@@ -11,11 +11,12 @@
  *
  * 前置：仓库根目录起 `python -m http.server 8777`。
  *
- * 注意 d3：index.html 从 CDN 引 d3，若本机无外网则 `d3 is not defined`，地图不画，
- * app.js 的渲染链中断。place.js 与 store.js 都不依赖 d3（只有 store.js 用到一次，
- * 不在取图路径上），所以本脚本只加载 store.js + place.js 并自建 #panel-body 等节点，
- * 从而在离线的沙箱里也能验证图片。这不是「绕过真实页面」——取图路径与真实页面
- * 完全一致（同一个 Store.place()、同一个 PlaceView.render()）。
+ * 注意 d3：index.html 里的 d3 与 topojson-client 已随仓库分发（assets/vendor/），
+ * 本机不再需要外网。本脚本仍然只加载 store.js + place.js 并自建 #panel-body 等
+ * 节点——这不是「绕过真实页面」，而是把取图这一条路径单独拎出来量：取图路径与
+ * 真实页面完全一致（同一个 Store.place()、同一个 PlaceView.render()），
+ * 且不必为了看一眼图片就去渲染一整张地图。全页面的图片渲染由真实页面上的
+ * 检查覆盖（见 tools/check_25p_render.cjs、tools/check_search.cjs）。
  */
 "use strict";
 
@@ -58,14 +59,14 @@ const MINE = ["11", "12", "13", "15", "21", "22", "23", "31", "36", "43", "45",
   const problems = [];
   const netFail = [];
   page.on("pageerror", e => problems.push("pageerror: " + e.message));
-  page.on("console", m => { if (m.type() === "error" && !/d3|topojson/.test(m.text())) problems.push("console.error: " + m.text()); });
+  page.on("console", m => { if (m.type() === "error") problems.push("console.error: " + m.text()); });
   page.on("response", r => {
     if (r.status() >= 400 && r.url().includes("127.0.0.1")) netFail.push(r.status() + " " + r.url().split("/").slice(-2).join("/"));
   });
 
   await page.goto(BASE + "/", { waitUntil: "domcontentloaded" });
-  // index.html 自身会载入 store.js / place.js（并因 CDN 的 d3 未到达而在 app.js 处中断）。
-  // 这两个全局已存在，不要再注入一次——重复声明会抛 pageerror，把真实问题淹掉。
+  // index.html 自身会载入 store.js / place.js。这两个全局已存在，不要再注入
+  // 一次——重复声明会抛 pageerror，把真实问题淹掉。
   const haveGlobals = await page.evaluate(() =>
     typeof Store !== "undefined" && typeof PlaceView !== "undefined");
   if (!haveGlobals) {

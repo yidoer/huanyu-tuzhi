@@ -188,6 +188,19 @@ const PlaceView = (() => {
         place.sources.map(s =>
           `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a>${s.tier ? ` <span class="tier">${esc(s.tier)}</span>` : ""}${s.accessed ? ` <span class="acc">${esc(s.accessed)}</span>` : ""}</li>`
         ).join("") + `</ul></div>`;
+
+      // 许可署名。本站不少正文是对中文维基百科的改写，CC BY-SA 4.0 要求署名
+      // 并「以相同方式共享」，这一句就是那项义务的可见形式——上面的来源列表
+      // 给出具体条目，这里给出协议。
+      //
+      // 判据是 sources 里**确实出现**了维基百科，而不是「有条目就写」：给一个
+      // 并不来自维基的条目挂上维基署名，等于伪造出处，比不署名更糟。
+      const fromWiki = place.sources.some(s => /\/\/zh\.wikipedia\.org\//.test(String(s.url || "")));
+      if (fromWiki) {
+        html += `<p class="src-license">本条目正文整理自中文维基百科，依 ` +
+          `<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh" target="_blank" rel="noopener">CC BY-SA 4.0</a> ` +
+          `使用，本站以相同方式共享。图片各自保留其在「实物图」中标注的授权。</p>`;
+      }
     }
 
     // 占位说明

@@ -82,9 +82,9 @@
  */
 "use strict";
 const { chromium } = require("playwright-core");
-// 本机 jsDelivr 偶发不可达时用 tools/_cdn 的副本顶上；缺文件时退回真实 CDN。
-// 没有这层，页面拿不到 d3，地图压根不画，整轮测试量到的是一个没渲染的页面。
-const cdn = require("./route_cdn.cjs");
+// 站外请求闸门：任何第三方请求一律 abort（abort 会触发 requestfailed，
+// 由本脚本的失败请求断言兜住）。three.js 与 d3 都随仓库分发，不该有站外请求。
+const guard = require("./check_external.cjs");
 
 const BASE = (process.argv[2] || "http://127.0.0.1:8777").replace(/\/?$/, "/");
 const AD = "410100";        // 郑州：测试城市（索引里应当有它）
@@ -305,7 +305,7 @@ async function fetchJson(page, url) {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 1400, height: 900 } });
   const page = await ctx.newPage();
-  await cdn.route(page);
+  await guard.route(page);
   const pageIgnore = [];            // 主页上故意制造的 404（3c）
   watch(page, "主页", pageIgnore);
 
@@ -550,7 +550,7 @@ async function fetchJson(page, url) {
   // ---------- 8) 深链 + 浏览器后退/前进 ----------
   const hctx = await browser.newContext({ viewport: { width: 1400, height: 900 } });
   const hp = await hctx.newPage();
-  await cdn.route(hp);
+  await guard.route(hp);
   watch(hp, "历史页");
   await hp.goto(BASE + "#/" + AD, { waitUntil: "networkidle" });
   await hp.waitForTimeout(900);
@@ -581,7 +581,7 @@ async function fetchJson(page, url) {
   // 8b) 冷启动深链：直接把 #/{AD}/3d 敲进地址栏
   const dctx = await browser.newContext({ viewport: { width: 1400, height: 900 } });
   const dp = await dctx.newPage();
-  await cdn.route(dp);
+  await guard.route(dp);
   watch(dp, "深链页");
   await dp.goto(BASE + "#/" + AD + "/3d", { waitUntil: "networkidle" });
   await dp.waitForSelector("#map canvas", { timeout: 25000 }).catch(() => {});
@@ -638,7 +638,7 @@ async function fetchJson(page, url) {
   // 用独立 context，免得浏览器缓存里的真索引把这次改写顶掉。
   const actx = await browser.newContext({ viewport: { width: 1400, height: 900 } });
   const ap = await actx.newPage();
-  await cdn.route(ap);
+  await guard.route(ap);
   watch(ap, "空索引页");
   await ap.route("**/assets/city3d/index.json", (r) => r.fulfill({
     status: 200, contentType: "application/json", body: JSON.stringify({ adcodes: [] }),
@@ -663,7 +663,7 @@ async function fetchJson(page, url) {
   // 与 5a 是两回事：5a 是「没有 3D」，这里是「3D 没能载入」，必须给一句说明。
   const bctx = await browser.newContext({ viewport: { width: 1400, height: 900 } });
   const bp = await bctx.newPage();
-  await cdn.route(bp);
+  await guard.route(bp);
   watch(bp, "坏产物页", [`assets/city3d/${AD}.meta.json`]);
   await bp.route(`**/assets/city3d/${AD}.meta.json`,
     (r) => r.fulfill({ status: 404, body: "" }));
@@ -710,7 +710,7 @@ async function fetchJson(page, url) {
   // 这一条断言的就是那句「说明」真的停在屏幕上。
   const ectx = await browser.newContext({ viewport: { width: 1400, height: 900 } });
   const ep = await ectx.newPage();
-  await cdn.route(ep);
+  await guard.route(ep);
   watch(ep, "引擎失败页", ["assets/vendor/"]);
   await ep.route("**/assets/vendor/three.module.min.js",
     (r) => r.fulfill({ status: 404, body: "" }));
@@ -734,7 +734,7 @@ async function fetchJson(page, url) {
   // ---------- 6) 边界：420×900 ----------
   const tctx = await browser.newContext({ viewport: { width: 420, height: 900 } });
   const tall = await tctx.newPage();
-  await cdn.route(tall);
+  await guard.route(tall);
   watch(tall, "窄屏页");
   await tall.goto(BASE + "#/" + AD + "/3d", { waitUntil: "networkidle" });
   await tall.waitForSelector("#map canvas", { timeout: 25000 }).catch(() => {});
@@ -773,7 +773,7 @@ async function fetchJson(page, url) {
     viewport: { width: 1000, height: 720 }, deviceScaleFactor: 2,
   });
   const dp2 = await d2ctx.newPage();
-  await cdn.route(dp2);
+  await guard.route(dp2);
   watch(dp2, "dpr2 页");
   await dp2.goto(BASE + "#/" + AD + "/3d", { waitUntil: "networkidle" });
   await dp2.waitForSelector("#map canvas", { timeout: 25000 }).catch(() => {});

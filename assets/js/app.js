@@ -450,6 +450,22 @@
     return it ? it.name : id;
   }
 
+  /**
+   * 板块的显示名：标注、悬停提示、状态文案共用一份口径。
+   * 依次取「本站条目的中文名」→「世界图国名对照表」→「GeoJSON 自带的英文名」。
+   * world-atlas 的 properties.name 是英文（Fiji、Niger），中文站上直接用它
+   * 会满屏英文国名，这是外层兜底而不是首选。
+   */
+  function featureLabel(f, isWorld) {
+    if (!f) return "";
+    const p = f.properties || {};
+    const rawId = p.adcode != null ? String(p.adcode) : String(f.id);
+    if (!isWorld) return p.name || "";
+    const ad = Store.worldIdToAdcode(rawId) || rawId;
+    const it = indexMap.get(ad);
+    return (it && it.name) || Store.worldNameZh(ad) || p.name || "";
+  }
+
   /** 任一 adcode 所属的省级 adcode（410102 → 410000）。用于找地形 PNG。 */
   function provinceOf(id) {
     if (!/^\d{6}$/.test(String(id))) return null;
@@ -484,7 +500,7 @@
   /**
    * 让「本站有条目」的板块能被键盘选中：Tab 到它，Enter/Space 等同于点一下。
    * 板块本身由 map.js 画，但无障碍属性属于视图装配这一层，故在这里补。
-   * 无条目的板块不进 Tab 顺序——世界图上 177 块里只有中国与台湾两处有内容，
+   * 无条目的板块不进 Tab 顺序——世界图上 177 块里只有少数几处有内容，
    * 全塞进去读者要按一百多次 Tab 才过得了地图。map.js 已按同一个判据给它们
    * 加了 .no-entry，直接沿用，避免两处判断分叉。
    */
@@ -639,7 +655,7 @@
         const p = f.properties || {};
         const rawId = p.adcode != null ? String(p.adcode) : String(f.id);
         const adcode = isWorld ? (Store.worldIdToAdcode(rawId) || rawId) : rawId;
-        return { adcode, name: p.name || adcode };
+        return { adcode, name: featureLabel(f, isWorld) || adcode };
       });
 
       MapView.render(mapEl, {
@@ -652,7 +668,7 @@
           const rawId = p.adcode != null ? String(p.adcode) : String(f.id);
           return isWorld ? (Store.worldIdToAdcode(rawId) || rawId) : rawId;
         },
-        labelOf: f => (f.properties || {}).name || "",
+        labelOf: f => featureLabel(f, isWorld),
         activeId: null,
         hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
         onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
@@ -769,7 +785,7 @@
     // 无条目也不可下钻（世界图上点了一块没收录的国家）：别放大别弹窗，
     // 给个轻提示即可——放大了读者会以为「这里有内容」。
     if (!drill && !it && !indexMap.has(targetId)) {
-      const label = (feature && feature.properties && feature.properties.name) || nameOf(targetId);
+      const label = featureLabel(feature, isWorld) || nameOf(targetId);
       showStatus(`「${label}」尚未收录。`, false);
       clearTimeout(showStatus._t);
       showStatus._t = setTimeout(hideStatus, 2200);
@@ -944,6 +960,17 @@
 
   // ---------- 路由 ----------
   async function route() {
+    // 检索是一条独立路由：它不改变地图（地图留在原处当背景），所以不走 render()。
+    // render() 会按 id 重画或清空画布，而 "search?q=…" 在索引里根本不存在，
+    // 会被当成一个不存在的深链把画布清掉——正是「搜一下就白屏」。
+    const raw = hashPath();
+    if (raw === "search" || raw.startsWith("search?")) {
+      const qs = raw.includes("?") ? raw.slice(raw.indexOf("?") + 1) : "";
+      SearchView.openFromRoute(new URLSearchParams(qs).get("q") || "");
+      return;
+    }
+    SearchView.close();
+
     const id = parseHash();
     // 从非世界图返回世界图（浏览器后退、面包屑「世界」、顶栏「世界」按钮）
     // 时回到默认球体：昼夜/自转都只在球上，平面世界图只是它的一种替代
@@ -955,11 +982,27 @@
 
   // ---------- 启动 ----------
   async function boot() {
+    // 平台不可用时（file:// 直接打开、或 d3/topojson 没加载到），index.html 里
+    // 的守卫已经把 body 换成一段说明文字。这里必须早退：否则那几个
+    // getElementById(...) 会对着不复存在的节点赋属性，抛出未捕获的 TypeError，
+    // 而页面上明明写着「依赖缺失」——自相矛盾的报错最难查。
+    if (window.__bootBlocked) return;
+
     const idx = await Store.getIndex();
     (idx.places || []).forEach(p => indexMap.set(String(p.adcode), p));
     document.getElementById("footer-stat").textContent =
       `已收录 ${indexMap.size} 个条目`;
     document.getElementById("btn-reset").addEventListener("click", () => { location.hash = "#/"; });
+
+    // 检索浮层。地点名那一层直接用已在内存里的 indexMap，所以打开即可用；
+    // 实体（名胜/名人/非遗/饮食）与正文那一层由它自己懒加载 data/search.json。
+    // goHome 用 replaceState + route()，而不是改 hash：深链进检索再按 Esc 时，
+    // 改 hash 会往历史里塞一条记录，于是「关掉浮层」也能被后退键撤销。
+    SearchView.init({
+      places: indexMap,
+      navigate: (ad) => { location.hash = "#/" + ad; },
+      goHome: () => { history.replaceState(null, "", "#/"); route(); },
+    });
 
     // 球体 / 平面切换：只影响世界图，留在当前视图重绘
     const globeBtn = document.getElementById("btn-globe");
@@ -997,6 +1040,8 @@
     scrimEl.addEventListener("click", closePanel);
     document.addEventListener("keydown", (e) => {
       if (e.key !== "Escape") return;
+      // 检索浮层是更浅的一层，Esc 先归它；它自己关掉后由它自己处理后续。
+      if (SearchView.isOpen()) return;
       // 昼夜面板展开时由它先吃 Esc（它的 listener 后注册，靠 stopPropagation
       // 拦不住先跑的本监听，所以在这里判断）。面板是更浅的一层，先关它。
       if (dl.expanded) return;

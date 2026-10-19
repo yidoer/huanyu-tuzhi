@@ -3,7 +3,22 @@ name = "huanyu-tuzhi-tools"
 version = "1.0.0"
 description = "寰宇图志 — 边界抓取与条目校验工具"
 requires-python = ">=3.12"
-dependencies = []
+# 核心依赖只装「核对与生成派生产物」这条链上真正需要的东西，CI 按这份清单
+# 同步即可跑通 validate / build_index / build_search / qa_sources。
+#
+#   pypinyin — 生成 data/search.json 的拼音字段（全拼与首字母）。浏览器端不依赖
+#              任何库。多音字取默认读音，属启发式：拼音命中是中文原名命中的补充，
+#              排序里中文精确命中永远在前。
+#   zhconv   — 繁体语料与简体条目比对前的字形归一（build_taiwan.py 及 39 个语料
+#              脚本在用）。不做这一步，逐字比对会把有据可查的内容误判为「无来源」。
+dependencies = ["pypinyin>=0.53", "zhconv>=1.4"]
+
+[project.optional-dependencies]
+# 重新抓语料 / 重建 3D 产物时才需要，CI 刻意不装：
+#   crawl4ai 自带一个 Chromium，装完几个 G；pillow 只在图像处理路径上。
+# 本机抓取时用 `uv run --extra fetch --extra images python <脚本>`。
+fetch = ["crawl4ai"]
+images = ["pillow"]
 
 [tool.uv]
 package = false

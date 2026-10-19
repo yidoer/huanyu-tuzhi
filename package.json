@@ -1,0 +1,15 @@
+{
+  "name": "huanyu-tuzhi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "寰宇图志 — 纯静态站点与浏览器回归检查",
+  "scripts": {
+    "check": "node tools/check_sun.cjs",
+    "check:browser": "node tools/check_search.cjs && node tools/check_ui_focus.cjs && node tools/check_ui_interaction.cjs && node tools/check_25p_render.cjs && node tools/check_lane_images.cjs",
+    "serve": "python -m http.server 8777"
+  },
+  "devDependencies": {
+    "playwright": "^1.64.0",
+    "playwright-core": "^1.64.0"
+  }
+}

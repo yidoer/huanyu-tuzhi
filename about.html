@@ -37,7 +37,7 @@
         「世界 → 国家 → 省 → 市 → 区县」设计，中国是第一个铺开的内容层。
       </p>
       <div class="about-stats">
-        <div class="about-stat"><b>3260</b><span>条目总数</span></div>
+        <div class="about-stat"><b data-stat="total">—</b><span>条目总数</span></div>
         <div class="about-stat"><b>34</b><span>省级行政区</span></div>
         <div class="about-stat"><b>497</b><span>市级单位</span></div>
         <div class="about-stat"><b>2728</b><span>区县</span></div>
@@ -45,7 +45,9 @@
         <div class="about-stat"><b>974</b><span>条目附实物图</span></div>
       </div>
       <p class="muted" style="font-size:12px;margin:10px 0 0">
-        数字为本次构建时的实测值，统计口径见下。站点不设后台，所有数据都是仓库里的静态 JSON。
+        数字为本次构建时的实测值，统计口径见下。条目总数在页面加载时从
+        <code>data/index.json</code> 读取（未能读取时显示「—」），不在页面里写死。
+        站点不设后台，所有数据都是仓库里的静态 JSON。
       </p>
     </div>
 
@@ -163,7 +165,8 @@
         <p>
           <a href="https://d3js.org/" target="_blank" rel="noopener">D3.js</a> v7.9.0 与
           <a href="https://github.com/topojson/topojson-client" target="_blank" rel="noopener">topojson-client</a>
-          v3.0.2（均为 ISC 许可），经 jsDelivr CDN 引入，无构建步骤。
+          v3.0.2（均为 ISC 许可），构建产物放在 <code>assets/vendor/</code> 随仓库分发，
+          以本地脚本引入，无构建步骤，也不依赖 CDN。
         </p>
         <p>
           城市立体视图另用 <a href="https://threejs.org/" target="_blank" rel="noopener">three.js</a>
@@ -200,13 +203,17 @@
     <section class="about-section">
       <h2>现在做到哪</h2>
       <p>
-        行政区划骨架已完备：34 个省级行政区、497 个市级单位、2728 个区县，共 3260 条，
-        adcode 与边界文件齐全。3260 条中 3238 条已写入正文层；其余 22 条是台湾的县市，
+        行政区划骨架已完备：34 个省级行政区、497 个市级单位、2728 个区县，
+        另有 <span data-stat="countries">—</span> 个国家/地区条目；全站共
+        <span data-stat="total">—</span> 条，adcode 与边界文件齐全。
+        <span data-stat="total">—</span> 条中 <span data-stat="content">—</span>
+        条已写入正文层；其余 <span data-stat="empty">—</span> 条是台湾的县市，
         目前为骨架（<code>status: 待补充</code>），下钻与地图正常，正文待补。
       </p>
       <p>
-        实物图覆盖 974 条（约 30%）。世界层目前只有中国与台湾可点入，其余国家是框架，
-        尚未建立条目——这是范围，不是缺陷。
+        实物图覆盖 974 条（约 30%）。世界层现有
+        <span data-stat="countries">—</span> 个国家/地区条目；其中只有中国有下级省份，
+        台湾作为省条目可点入，其余国家目前是单条框架。
       </p>
       <p class="muted">
         空缺是刻意的：语料没有写到的内容就留空，不以常识或推测补齐。补全进度由仓库内的
@@ -219,7 +226,7 @@
       <p>
         纯静态 HTML / CSS / JavaScript，无框架、无构建。地图用 D3 v7 绘制，
         世界图可在球体（正射投影）与平面（等距圆柱）之间切换，省市图为 Mercator；
-        数据是仓库里的 JSON，边界与地势图均已本地化，断网也能打开（前端库走 CDN）。
+        数据是仓库里的 JSON，边界、地势图与前端库均已本地化，断网也能打开。
       </p>
       <p class="muted">
         页面用 hash 路由（<code>#/410000</code> 这样的地址可直接分享）。因为浏览器禁止
@@ -229,36 +236,115 @@
     </section>
 
     <section class="about-section">
-      <h2>授权与致谢</h2>
-      <p>
-        本站的文字整理与页面代码供学习研究使用。第三方数据、图片与库按各自授权使用，
-        并逐项标注：条目内的 <code>sources</code> 记录文字出处，<code>images</code> 记录每张图的
-        摄影者、授权与文件页。若发现引用不当或事实有误，以原始来源为准。
+      <h2>许可与署名</h2>
+      <p class="muted">
+        本站的代码、文字与图片适用不同的许可。再分发或改编前，请按下面的分工阅读对应的
+        许可全文；本站不会把第三方素材「重新许可」成站点的许可。
       </p>
-      <ul class="about-list">
-        <li><a href="https://geo.datav.aliyun.com/" target="_blank" rel="noopener">DataV.GeoAtlas</a> — 中国各级行政边界</li>
-        <li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> — 世界边界原始数据</li>
-        <li><a href="https://www.npmjs.com/package/world-atlas" target="_blank" rel="noopener">world-atlas</a> — Natural Earth 的 TopoJSON 重制</li>
-        <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen Terrain Tiles</a>（AWS Open Data）— 高程瓦片</li>
-        <li><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a> 贡献者（ODbL）— 城市 3D 的建筑轮廓、街道与轨道线路</li>
-        <li>USGS — SRTM / GMTED2010（公有领域）</li>
-        <li>NOAA — ETOPO1（公有领域）</li>
-        <li><a href="https://data.gov.tw/dataset/7442" target="_blank" rel="noopener">内政部</a> / <a href="https://github.com/dkaoster/taiwan-atlas" target="_blank" rel="noopener">taiwan-atlas</a> — 台湾县市边界</li>
-        <li><a href="https://www.ihchina.cn/" target="_blank" rel="noopener">中国非物质文化遗产网</a> — 国家级非遗名录</li>
-        <li><a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文维基百科</a> — 正文层语料（S2）</li>
-        <li><a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> — 实物图</li>
-        <li><a href="https://d3js.org/" target="_blank" rel="noopener">D3.js</a> / <a href="https://github.com/topojson/topojson-client" target="_blank" rel="noopener">topojson-client</a> — 地图渲染</li>
-        <li><a href="https://threejs.org/" target="_blank" rel="noopener">three.js</a>（MIT，构建产物随本站分发）— 城市 3D 渲染</li>
-      </ul>
+
+      <div class="src-card">
+        <h3>代码：MIT</h3>
+        <p>
+          HTML、CSS、JavaScript 与 <code>tools/</code> 下的脚本以
+          <a href="LICENSE">MIT 许可</a>发布。可自由使用、修改、分发，
+          保留版权声明与许可文本即可。
+        </p>
+      </div>
+
+      <div class="src-card">
+        <h3>正文与结构化内容：CC BY-SA 4.0</h3>
+        <p>
+          <code>data/places/</code>、<code>data/*.json</code> 与 <code>docs/</code>
+          下的正文和结构化内容以 <a href="LICENSE-CONTENT">CC BY-SA 4.0</a>发布。
+          转载、改编须署名、注明修改，并以相同方式共享。
+        </p>
+        <p>
+          这些文字是对
+          <a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文维基百科</a>
+          等来源的<b>改编</b>（改写、压缩、结构化），不是原文照搬，因此按 CC BY-SA 4.0
+          相同方式共享。每条来源都记录在条目页的「资料来源」段与 <code>sources</code>
+          字段里，转载时请一并保留。
+        </p>
+      </div>
+
+      <div class="src-card">
+        <h3>图片：各自授权</h3>
+        <p>
+          图片<b>不适用</b>上述内容许可。每张图保留其原始许可（多为 CC BY-SA、CC0 或
+          公有领域），以条目 <code>images[]</code> 中的 <code>license</code> 与
+          <code>credit</code> 为准，<code>source</code> 指向 Wikimedia Commons 文件页。
+          未标注授权的图片不得复用。
+        </p>
+      </div>
+
+      <div class="src-card">
+        <h3>第三方素材与代码</h3>
+        <p>
+          行政边界、地势底图、城市 3D 的 OpenStreetMap 数据，以及 D3、topojson-client、
+          three.js 等依赖的署名与条款，逐项列在 <a href="NOTICE">NOTICE</a>。
+          其中 DataV 页面将边界数据标注为「仅供学习交流使用」，不属于本站的 MIT / CC BY-SA
+          许可范围，引用前请自行核对原始条款。
+        </p>
+      </div>
+
+      <div class="src-card">
+        <h3>数据与素材来源</h3>
+        <ul class="about-list">
+          <li><a href="https://geo.datav.aliyun.com/" target="_blank" rel="noopener">DataV.GeoAtlas</a> — 中国各级行政边界</li>
+          <li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> — 世界边界原始数据</li>
+          <li><a href="https://www.npmjs.com/package/world-atlas" target="_blank" rel="noopener">world-atlas</a> — Natural Earth 的 TopoJSON 重制</li>
+          <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Mapzen Terrain Tiles</a>（AWS Open Data）— 高程瓦片</li>
+          <li><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a> 贡献者（ODbL）— 城市 3D 的建筑轮廓、街道与轨道线路</li>
+          <li>USGS — SRTM / GMTED2010（公有领域）</li>
+          <li>NOAA — ETOPO1（公有领域）</li>
+          <li><a href="https://data.gov.tw/dataset/7442" target="_blank" rel="noopener">内政部</a> / <a href="https://github.com/dkaoster/taiwan-atlas" target="_blank" rel="noopener">taiwan-atlas</a> — 台湾县市边界</li>
+          <li><a href="https://www.ihchina.cn/" target="_blank" rel="noopener">中国非物质文化遗产网</a> — 国家级非遗名录</li>
+          <li><a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文维基百科</a> — 正文层语料（S2）</li>
+          <li><a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> — 实物图</li>
+          <li><a href="https://d3js.org/" target="_blank" rel="noopener">D3.js</a> / <a href="https://github.com/topojson/topojson-client" target="_blank" rel="noopener">topojson-client</a> — 地图渲染</li>
+          <li><a href="https://threejs.org/" target="_blank" rel="noopener">three.js</a>（MIT，构建产物随本站分发）— 城市 3D 渲染</li>
+        </ul>
+      </div>
     </section>
 
   </div>
 </main>
 
 <footer class="site-footer">
-  <span>寰宇图志 · 内容仅供学习研究</span>
+  <span>寰宇图志 · 代码 MIT · 内容 CC BY-SA 4.0</span>
   <span><a href="index.html">返回地图</a></span>
 </footer>
+
+<script>
+/* 条目总数与正文覆盖数从 data/index.json 读取，避免把构建时的数字写死在页面里。
+   about.html 也可以用 file:// 直接打开，但浏览器会拦截本地 JSON 的 fetch；
+   读取失败时保留占位「—」，不显示可能过期的硬编码数字。 */
+(function () {
+  function fill(name, value) {
+    document.querySelectorAll('[data-stat="' + name + '"]').forEach(function (el) {
+      el.textContent = String(value);
+    });
+  }
+  fetch('data/index.json', { cache: 'no-cache' })
+    .then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    })
+    .then(function (data) {
+      var places = Array.isArray(data.places) ? data.places : [];
+      var total = typeof data.count === 'number' ? data.count : places.length;
+      var content = places.filter(function (p) { return p.has_content; }).length;
+      var countries = places.filter(function (p) { return p.level === 'country'; }).length;
+      fill('total', total);
+      fill('content', content);
+      fill('empty', Math.max(0, total - content));
+      fill('countries', countries);
+    })
+    .catch(function () {
+      /* 保留占位；页面上方已说明「—」表示未能读取。 */
+    });
+})();
+</script>
 
 </body>
 </html>
