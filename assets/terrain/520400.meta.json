@@ -1,0 +1,33 @@
+{
+  "name": "520400",
+  "file": "520400.webp",
+  "bbox": [
+    105.2486,
+    25.3542,
+    106.5651,
+    26.6244
+  ],
+  "tileBbox": [
+    105.117188,
+    25.324167,
+    106.699219,
+    26.74561
+  ],
+  "zoom": 11,
+  "tiles": {
+    "x": [
+      1622,
+      1630
+    ],
+    "y": [
+      866,
+      874
+    ]
+  },
+  "size": [
+    1152,
+    1152
+  ],
+  "attribution": "Terrain data: Mapzen terrain tiles (AWS Open Data), containing SRTM/GMTED2010 courtesy of the U.S. Geological Survey and ETOPO1 courtesy of NOAA.",
+  "generated": "2026-10-18"
+}

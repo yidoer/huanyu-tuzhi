@@ -1,0 +1,50 @@
+{
+  "adcode": "710021",
+  "name": "台南市",
+  "alias": "",
+  "level": "city",
+  "parent": "710000",
+  "center": [
+    120.324761,
+    23.150782
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "下辖 37 个区：新营区、盐水区、白河区、柳营区、后壁区、东山区、麻豆区、下营区、六甲区、官田区、大内区、佳里区、学甲区、西港区、七股区、将军区、北门区、新化区、善化区、新市区、安定区、山上区、玉井区、楠西区、南化区、左镇区、仁德区、归仁区、关庙区、龙崎区、永康区、东区、南区、北区、安南区、安平区、中西区。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "直轄市、縣（市）界線（TWD97 經緯度）— 政府資料開放平臺資料集 7442",
+      "url": "https://data.gov.tw/dataset/7442",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "taiwan-atlas — 內政部 shapefile 的 TopoJSON 重製（MIT）",
+      "url": "https://github.com/dkaoster/taiwan-atlas",
+      "publisher": "Daniel Kao",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "鄉鎮市區界線（TWD97 經緯度）— 政府資料開放平臺資料集 7441",
+      "url": "https://data.gov.tw/dataset/7441",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-18"
+}

@@ -1,0 +1,50 @@
+{
+  "adcode": "710017",
+  "name": "台北市",
+  "alias": "",
+  "level": "city",
+  "parent": "710000",
+  "center": [
+    121.55329,
+    25.082947
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "下辖 12 个区：松山区、信义区、大安区、中山区、中正区、大同区、万华区、文山区、南港区、内湖区、士林区、北投区。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "直轄市、縣（市）界線（TWD97 經緯度）— 政府資料開放平臺資料集 7442",
+      "url": "https://data.gov.tw/dataset/7442",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "taiwan-atlas — 內政部 shapefile 的 TopoJSON 重製（MIT）",
+      "url": "https://github.com/dkaoster/taiwan-atlas",
+      "publisher": "Daniel Kao",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "鄉鎮市區界線（TWD97 經緯度）— 政府資料開放平臺資料集 7441",
+      "url": "https://data.gov.tw/dataset/7441",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-18"
+}

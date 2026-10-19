@@ -1,12 +1,14 @@
 # assets/terrain — 地势底图
 
-由 `tools/fetch_terrain.py` 预生成的山影 + 高程着色 PNG，一张对应一个省级
-政区（{adcode}.png），配套 {adcode}.meta.json 记录 bbox/zoom/瓦片范围。
+由 `tools/fetch_terrain.py` 预生成的山影 + 高程着色图，一张对应一个政区
+（`{adcode}.webp`），配套 `{adcode}.meta.json` 记录 `file`/bbox/zoom/瓦片范围。
+覆盖全国（z6 宽幅底图）、34 个省级行政区、全部市级政区。
 
 前端：`assets/js/map.js` 的 `map-terrain` 层在省/市级 mercator 视图下把它
 垫在政区板块之下（`#btn-terrain` 可开关）。两层结构：全国 z6 底图铺满视口，
-省级视图再叠本省精图；市/县级视图只留全国底图（省图在市级被放大 4~5 倍，
-山影会成马赛克）。
+其上叠当前视图自己的精图（省图，或市/区县视图的市图）；某市缺图时才退回
+省图，并把整组浓度压到 `--terrain-strength` 的 0.42 倍（`has-sharp-terrain`
+类），放大的省图只当淡底纹。
 
 全国底图的覆盖范围不是中国边界，而是 `NATIONAL_EXTENT`（东经 11.25°–180°、
 北纬 20°S–70°N 的东亚与西太平洋；西缘取 z6 的瓦片边界）。`fitExtent` 把
@@ -22,16 +24,33 @@
 AWS 偶尔会间歇性 5xx/reset（一次 660 张里失败 31 张，重跑即全部成功）。
 缺瓦片用上一级父瓦片放大补齐（见下），不会在画面里留下方块。
 
+## WebP 与体积
+
+PNG 的 RGBA 压缩率约 1 B/px：省图 139 MB，331 张市图再要 380 MB，仓库放不下。
+现统一为 WebP q88（Pillow `method=5`）：省图/全国 139 MB → 16 MB，市图整套
+约 40 MB，`assets/terrain/` 合计仍在一百 MB 以内。alpha 通道无损（羽化边缘
+逐像素不变），RGB 平均误差 1–2，肉眼不可辨。
+
+- 编码 WebP **需要 Pillow**：`uv run --with pillow python tools/fetch_terrain.py ...`
+- 纯 stdlib 仍可解码 terrarium 瓦片、算山影，只是出图必须带 Pillow。
+- 文件名以 meta 的 `file` 字段为准，前端不拼扩展名（`map.js` 的
+  `placeTerrainImage` 读 `meta.file`，缺失时退回 `{ad}.png`）。
+
 ## meta 字段
 
+- `file` — 图片文件名（当前一律 `{adcode}.webp`）
 - `bbox` — 政区边界的经纬度范围（[west, south, east, north]）
 - `tileBbox` — **图片实际覆盖的完整瓦片范围**。前端必须按它定位：
   图片是整瓦拼接的，小政区（如澳门不足一瓦）与 `bbox` 差得很远，
   按 `bbox` 贴会拉伸变形、与政区边界错位。
 - `zoom` / `tiles` / `size` — 瓦片级别、瓦片索引范围、成品像素尺寸
 
-PNG 为 RGBA（colortype 6），省图边缘有 24px alpha 羽化。前端把两层
-（全国 z6 底图 + 省级 z9 精图）放进同一个 `<g class="terrain-layer">`，
+成品图**不裁切**到政区 bbox：实测 331 个市里 bbox+8% 已覆盖整幅瓦片范围的
+过半，裁切只省几个百分点；而宽屏视口常比市域更宽，裁过的图会让两侧露底。
+保留整瓦范围，宽屏上精图还能多盖住一些邻域。羽化 24px alpha 让图的四边
+渐隐到全国底图，不出现硬边。
+
+前端把两层（全国 z6 底图 + 本级精图）放进同一个 `<g class="terrain-layer">`，
 先在全不透明下合成，再整组按 `--terrain-strength` 半透；精图靠自身的
 alpha 羽化渐隐到底图上。
 
@@ -81,10 +100,14 @@ z13 起 terrarium 的数据是 DSM，含建筑屋顶与街道。澳门 z15（8.9
 
 ## zoom 选择
 
-全国底图 z6（东亚宽幅，成品 3840×2816）；大省固定 z9（新疆成品 5260px）；
-小政区按跨度自动提级，使成品宽度不低于 700px：京津 z10/z11、上海 z11、
-宁夏 z10、香港 z12、澳门 z15。不提级的话澳门 z9 只有 128px，铺满
-1400px 视口要放大 11 倍。
+- 全国底图 z6（东亚宽幅，成品 3840×2816）
+- 省级：z9 起，成品宽度不足 700px 时逐级提级：京津 z10/z11、上海 z11、
+  宁夏 z10、香港 z12、澳门 z15。不提级的话澳门 z9 只有 128px，铺满
+  1400px 视口要放大 11 倍。
+- 市级：目标宽 900（省是 700）。市域会被 `fitExtent` 铺满视口宽，900px
+  的成品在 1400px 视口只放大 1.5 倍，山影仍是平滑过渡；再低就开始看出
+  插值糊。实测 331 市分布 z9×6、z10×29、z11×106、z12×32、z13×2，
+  单张中位 140 KB。
 
 AWS 偶尔会间歇性 5xx / 连接 reset（一次 660 张里失败 31 张，重跑即全部
 成功）。缺瓦片不能留空：网格初值是 0.0，会被当成海面平涂成一块灰蓝矩形。
@@ -105,10 +128,19 @@ AWS 偶尔会间歇性 5xx / 连接 reset（一次 660 张里失败 31 张，重
 ## 再生成
 
 ```bash
-uv run python tools/fetch_terrain.py --all          # 全国 + 34 省（有瓦片缓存，断点续跑）
-uv run python tools/fetch_terrain.py --adcode 410000  # 单省
+# 全部省级（全国 + 34 省），有缓存，断点续跑
+uv run --with pillow python tools/fetch_terrain.py --all
+# 全部市级（331 个），已生成者跳过
+uv run --with pillow python tools/fetch_terrain.py --cities
+# 单个政区（省或市都行）
+uv run --with pillow python tools/fetch_terrain.py --adcode 410100
+# 旧的 PNG 一次性转 WebP（就地替换，删 PNG）
+uv run --with pillow python tools/fetch_terrain.py --reencode
 ```
 
-瓦片缓存在 `tools/_terrain_cache/`（gitignore）。参数：全国 z6（`NATIONAL_EXTENT`）、
-每省 z9 起按跨度自动提级、2×2 块均值降采样；改色带/浓度见 fetch_terrain.py
-的 RAMP 与 style.css 的 `--terrain-strength`。
+`--cities` 很吃时间（44,733 张瓦片，单进程约 1 小时）。多进程并跑用
+`--shard I/N` 切分目标，如 6 个进程各跑 `--cities --shard 1/6` … `6/6`；
+输出互不重叠，瓦片缓存允许并发写（极小概率写坏一张，重跑该政区即可）。
+
+瓦片缓存在 `tools/_terrain_cache/`（gitignore）。改色带/浓度见 fetch_terrain.py
+的 `RAMP` 与 style.css 的 `--terrain-strength`。

@@ -1,0 +1,50 @@
+{
+  "adcode": "710007",
+  "name": "南投县",
+  "alias": "",
+  "level": "city",
+  "parent": "710000",
+  "center": [
+    120.982079,
+    23.842734
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "下辖 13 个乡镇市区（1 个市、4 个镇、8 个乡）：南投市、埔里镇、草屯镇、竹山镇、集集镇、名间乡、鹿谷乡、中寮乡、鱼池乡、国姓乡、水里乡、信义乡、仁爱乡。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "直轄市、縣（市）界線（TWD97 經緯度）— 政府資料開放平臺資料集 7442",
+      "url": "https://data.gov.tw/dataset/7442",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "taiwan-atlas — 內政部 shapefile 的 TopoJSON 重製（MIT）",
+      "url": "https://github.com/dkaoster/taiwan-atlas",
+      "publisher": "Daniel Kao",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "鄉鎮市區界線（TWD97 經緯度）— 政府資料開放平臺資料集 7441",
+      "url": "https://data.gov.tw/dataset/7441",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-18"
+}

@@ -1,0 +1,50 @@
+{
+  "adcode": "710010",
+  "name": "屏东县",
+  "alias": "",
+  "level": "city",
+  "parent": "710000",
+  "center": [
+    120.677458,
+    22.483079
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "下辖 33 个乡镇市区（1 个市、3 个镇、29 个乡）：屏东市、潮州镇、东港镇、恒春镇、万丹乡、长治乡、麟洛乡、九如乡、里港乡、盐埔乡、高树乡、万峦乡、内埔乡、竹田乡、新埤乡、枋寮乡、新园乡、崁顶乡、林边乡、南州乡、佳冬乡、琉球乡、车城乡、满州乡、枋山乡、三地门乡、雾台乡、玛家乡、泰武乡、来义乡、春日乡、狮子乡、牡丹乡。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "直轄市、縣（市）界線（TWD97 經緯度）— 政府資料開放平臺資料集 7442",
+      "url": "https://data.gov.tw/dataset/7442",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "taiwan-atlas — 內政部 shapefile 的 TopoJSON 重製（MIT）",
+      "url": "https://github.com/dkaoster/taiwan-atlas",
+      "publisher": "Daniel Kao",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "鄉鎮市區界線（TWD97 經緯度）— 政府資料開放平臺資料集 7441",
+      "url": "https://data.gov.tw/dataset/7441",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-18"
+}

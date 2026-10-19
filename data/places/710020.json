@@ -1,0 +1,50 @@
+{
+  "adcode": "710020",
+  "name": "台中市",
+  "alias": "",
+  "level": "city",
+  "parent": "710000",
+  "center": [
+    120.892401,
+    24.238212
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "下辖 29 个区：中区、东区、南区、西区、北区、西屯区、南屯区、北屯区、丰原区、东势区、大甲区、清水区、沙鹿区、梧栖区、后里区、神冈区、潭子区、大雅区、新社区、石冈区、外埔区、大安区、乌日区、大肚区、龙井区、雾峰区、太平区、大里区、和平区。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "直轄市、縣（市）界線（TWD97 經緯度）— 政府資料開放平臺資料集 7442",
+      "url": "https://data.gov.tw/dataset/7442",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "taiwan-atlas — 內政部 shapefile 的 TopoJSON 重製（MIT）",
+      "url": "https://github.com/dkaoster/taiwan-atlas",
+      "publisher": "Daniel Kao",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "鄉鎮市區界線（TWD97 經緯度）— 政府資料開放平臺資料集 7441",
+      "url": "https://data.gov.tw/dataset/7441",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-18"
+}

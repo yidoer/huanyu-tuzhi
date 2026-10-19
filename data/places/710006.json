@@ -1,0 +1,50 @@
+{
+  "adcode": "710006",
+  "name": "彰化县",
+  "alias": "",
+  "level": "city",
+  "parent": "710000",
+  "center": [
+    120.46879,
+    23.964586
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "下辖 26 个乡镇市区（2 个市、6 个镇、18 个乡）：彰化市、鹿港镇、和美镇、线西乡、伸港乡、福兴乡、秀水乡、花坛乡、芬园乡、员林市、溪湖镇、田中镇、大村乡、埔盐乡、埔心乡、永靖乡、社头乡、二水乡、北斗镇、二林镇、田尾乡、埤头乡、芳苑乡、大城乡、竹塘乡、溪州乡。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "直轄市、縣（市）界線（TWD97 經緯度）— 政府資料開放平臺資料集 7442",
+      "url": "https://data.gov.tw/dataset/7442",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "taiwan-atlas — 內政部 shapefile 的 TopoJSON 重製（MIT）",
+      "url": "https://github.com/dkaoster/taiwan-atlas",
+      "publisher": "Daniel Kao",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "鄉鎮市區界線（TWD97 經緯度）— 政府資料開放平臺資料集 7441",
+      "url": "https://data.gov.tw/dataset/7441",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-18"
+}

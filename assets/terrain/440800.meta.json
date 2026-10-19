@@ -1,0 +1,33 @@
+{
+  "name": "440800",
+  "file": "440800.webp",
+  "bbox": [
+    109.6549,
+    20.2117,
+    110.977,
+    21.9554
+  ],
+  "tileBbox": [
+    109.511719,
+    20.13847,
+    111.09375,
+    22.105999
+  ],
+  "zoom": 11,
+  "tiles": {
+    "x": [
+      1647,
+      1655
+    ],
+    "y": [
+      895,
+      906
+    ]
+  },
+  "size": [
+    1152,
+    1536
+  ],
+  "attribution": "Terrain data: Mapzen terrain tiles (AWS Open Data), containing SRTM/GMTED2010 courtesy of the U.S. Geological Survey and ETOPO1 courtesy of NOAA.",
+  "generated": "2026-10-18"
+}

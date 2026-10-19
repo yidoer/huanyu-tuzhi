@@ -1,0 +1,50 @@
+{
+  "adcode": "710018",
+  "name": "高雄市",
+  "alias": "",
+  "level": "city",
+  "parent": "710000",
+  "center": [
+    120.617661,
+    22.996103
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "下辖 38 个区：盐埕区、鼓山区、左营区、楠梓区、三民区、新兴区、前金区、苓雅区、前镇区、旗津区、小港区、凤山区、林园区、大寮区、大树区、大社区、仁武区、鸟松区、冈山区、桥头区、燕巢区、田寮区、阿莲区、路竹区、湖内区、茄萣区、永安区、弥陀区、梓官区、旗山区、美浓区、六龟区、甲仙区、杉林区、内门区、茂林区、桃源区、那玛夏区。",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "直轄市、縣（市）界線（TWD97 經緯度）— 政府資料開放平臺資料集 7442",
+      "url": "https://data.gov.tw/dataset/7442",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "taiwan-atlas — 內政部 shapefile 的 TopoJSON 重製（MIT）",
+      "url": "https://github.com/dkaoster/taiwan-atlas",
+      "publisher": "Daniel Kao",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    },
+    {
+      "title": "鄉鎮市區界線（TWD97 經緯度）— 政府資料開放平臺資料集 7441",
+      "url": "https://data.gov.tw/dataset/7441",
+      "publisher": "內政部（政府資料開放平臺）",
+      "accessed": "2026-10-18",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-10-18"
+}

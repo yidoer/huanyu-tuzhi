@@ -99,7 +99,9 @@ def is_province_direct(adcode: str) -> bool:
 # 北京 110101 东城区、上海 310101 黄浦区、澳门 820001 花地玛堂区……
 # 它们在体系里占的是 `city` 层的位置（world→country→province→city→county），
 # 否则下钻会在省这一层断掉——省界文件的每个 feature 都是 district。
-DIRECT_ADMIN = {"110000", "120000", "310000", "500000", "810000", "820000"}
+# 台湾同理：省之下直接是 22 个县市（无地级市），由 build_taiwan.py 生成。
+DIRECT_ADMIN = {"110000", "120000", "310000", "500000",
+                "710000", "810000", "820000"}
 
 
 def level_of(adcode: str) -> str:
