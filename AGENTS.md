@@ -69,7 +69,18 @@ $UV run python build_index.py            # data/places/ → data/index.json
 $UV run python validate.py               # validate all entries (exit 1 on error)
 $UV run python fetch_images.py --all     # download images to assets/img/
 $UV run python commons_candidates.py --adcode X   # propose free-licensed Commons images for an entry
+$UV run python deploy_pages.py           # stage + self-check + upload to Cloudflare Pages
 ```
+
+`deploy_pages.py` 是唯一该用的部署入口，原因见 `docs/部署-Cloudflare.md`：
+`wrangler pages deploy .` 会撞上免费档 20,000 文件上限，而更麻烦的失败是
+**静默的**——2026-10-22 那次上传成功、6332 个文件全对，但 11 个合规文件
+（`LICENSE`、`NOTICE`、`_headers`、`docs/` 三页）不在里面，页面底部的许可与
+隐私链接全是 404。脚本从 `git ls-files` 列白名单，打包后断言必需文件齐备、
+`index.html`/`about.html` 的每个站内相对链接都落盘，再上传。
+
+线上域名是 **`https://huanyu-tuzhi-4z4.pages.dev/`**（Pages 免费档会给项目名
+加随机后缀）。`huanyu-tuzhi.pages.dev` 不是本项目，不要拿它验收。
 
 Note: DataV returns HTTP 404 for adcodes with no sub-divisions (e.g. 710000 台湾省);
 `fetch_geo.py` treats that as normal and moves on. A leaf entry (a county or district)

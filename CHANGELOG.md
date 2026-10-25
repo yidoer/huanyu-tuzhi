@@ -7,6 +7,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed (the Pages deployment was incomplete)
+
+The project deployed on 2026-10-22 was missing every file the site links to for
+licensing: `LICENSE`, `LICENSE-CONTENT`, `NOTICE`, `_headers` and the three
+`docs/` compliance pages. The deployment itself reported success and all 6,332
+files it did contain were byte-identical to the working tree — only the 11
+files that no data path reads were absent, so nothing in the browser broke and
+nothing in the repository noticed. The footer's "CC BY-SA 4.0" / "MIT" links
+and the privacy/terms/contact links were 404 to any logged-in reader.
+
+- **`tools/deploy_pages.py`** stages the site from `git ls-files` into a temp
+  directory (6343 files, 525 MB), asserts the 15 required runtime and legal
+  files are present, asserts every relative `href`/`src` in `index.html` and
+  `about.html` resolves inside the staged tree, and only then uploads. Its
+  self-check was falsified against an empty directory: it reports 36 problems
+  and exits 1. It also strips `CLOUDFLARE_API_TOKEN` from the child environment
+  — a stale token there overrides the OAuth session and makes wrangler report
+  a permission error that `wrangler login` cannot fix.
+- **`docs/部署-Cloudflare.md`** had two statements that misdirect anyone
+  following it: the live host is `huanyu-tuzhi-4z4.pages.dev`, not
+  `huanyu-tuzhi.pages.dev` (a different, unrelated site), and
+  `wrangler pages deploy .` fails on the free plan because `.git` plus
+  `node_modules/` exceeds the 20,000-file limit. Both are corrected, with the
+  silent-failure mode recorded next to them.
+
 ### Added (site-wide search)
 
 A command palette reachable from the header, `Ctrl/Cmd+K`, or `/`.
