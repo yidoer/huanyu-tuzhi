@@ -922,7 +922,7 @@ function writeReport(browserVersion, startedAt, endedAt) {
   lines.push(`| **合计** | **${results.pass}** | **${results.fail}** | **${results.skip}** |`);
   lines.push("");
 
-  lines.push("## 二、33 个省级单位下钻");
+  lines.push("## 二、34 个省级单位下钻");
   lines.push("");
   lines.push("| adcode | 名称 | 正文长度 | 面包屑 | SVG path / region | SVG 尺寸 | 地图像素 | 市抽查 | 县抽查 | 说明 | 结果 |");
   lines.push("|---|---|---:|---|---:|---:|---|---:|---:|---|---|");
@@ -997,7 +997,7 @@ function writeReport(browserVersion, startedAt, endedAt) {
   lines.push("## 八、跳过与未覆盖边界（老实说明）");
   lines.push("");
   for (const s of skips) lines.push(`- SKIP [${s.cat}] ${s.label}：${s.reason}（${s.url}）`);
-  lines.push("- 33 个省级单位全部打开并断言（台湾省及其中县市在浏览层隐藏，见 check_world_label.cjs）；其中北京/天津/上海/重庆、香港、澳门在索引中没有「地级市 → 县」两级（只有直接下级），脚本改为抽查 3 个直接下级，因此这 6 个省级单位的「3 个区县」按字面无法执行，已记为 SKIP，而不是伪造通过。");
+  lines.push("- 34 个省级单位全部打开并断言；其中北京/天津/上海/重庆、台湾、香港、澳门在索引中没有「地级市 → 县」两级（只有直接下级），脚本改为抽查 3 个直接下级，因此这 7 个省级单位的「3 个区县」按字面无法执行，已记为 SKIP，而不是伪造通过。");
   lines.push("- 其余 27 个省级单位各抽查 3 个有县级下辖的地级市，并从每个市点进 1 个区县，共 3 市 + 3 县。");
   lines.push(`- 世界根页没有条目正文（\`#/\` 的 body.innerText 为 ${worldBodyLen} 字符，面板也没有长正文）。任务要求正文 > 500，本脚本按字面记为 FAIL；这不是地图或下钻失败，而是根页没有条目正文这一结构事实。`);
   lines.push("- 「地图已画出」同时断言了 SVG path/region 数与 getBoundingClientRect，并额外解码地图截图像素看色块/方差；但像素统计只能证明画面非空，不能证明每个行政区边界在语义上画对了。");
@@ -1033,11 +1033,7 @@ function writeReport(browserVersion, startedAt, endedAt) {
   }
 
   const idx = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "index.json"), "utf8"));
-  // 与 assets/js/store.js 的 isHiddenAdcode() 保持一致：台湾省及其中县市只在
-  // 浏览层隐藏（数据文件保留），全站验收不把它们当作可打开的省级单位。
-  const hidden = (ad) => String(ad).startsWith("7100");
   for (const p of idx.places || []) {
-    if (hidden(p.adcode)) continue;
     const ad = String(p.adcode);
     indexMap.set(ad, p);
     if (!childrenMap.has(String(p.parent))) childrenMap.set(String(p.parent), []);
@@ -1048,13 +1044,12 @@ function writeReport(browserVersion, startedAt, endedAt) {
   // childrenMap.get(city)，不要再造一份容易错位的孙级缓存。
   // 末端 = county，或 city/province 没有任何子条目（DataV 无下级）
   for (const p of idx.places || []) {
-    if (hidden(p.adcode)) continue;
     const ad = String(p.adcode);
     if (p.level === "county") leafAdcodes.add(ad);
     else if ((p.level === "city" || p.level === "province") && !(childrenMap.get(ad) || []).length) leafAdcodes.add(ad);
   }
 
-  const provinces = (idx.places || []).filter((p) => String(p.parent) === "100000" && !hidden(p.adcode));
+  const provinces = (idx.places || []).filter((p) => String(p.parent) === "100000");
   console.log(`索引：${idx.count || idx.places.length} 条；省级 ${provinces.length} 个；输出 ${OUT}`);
 
   let browser;

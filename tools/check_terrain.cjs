@@ -21,7 +21,9 @@
  *      噪声被当成海，整条海岸碎成白色断续线；用块均值降采样 + 泛洪判海
  *      后降到 ~0%。澳门另有一层：z15 的 DSM 街道高程是 0 且通海，
  *      泛洪曾把整片填海街区判成海（白色网状碎块），掩膜改在粗尺度判。
- *   9. 全程无 pageerror / console.error
+ *   9. 台湾可下钻：#/710000 画出 22 个县市板块（geo/710000.json 由
+ *      build_taiwan.py 从内政部边界生成），深链 #/710017 能高亮台北市
+ *  10. 全程无 pageerror / console.error
  *
  * 用法：node tools/check_terrain.cjs [baseUrl]
  *   默认 http://127.0.0.1:8777，需先起 `python -m http.server 8777`。
@@ -219,7 +221,28 @@ function report(ok, label) {
       `${c.ad} 海岸线连续（孤立海像素 ${c.isolated}/${c.sea} = ${(c.ratio * 100).toFixed(4)}%）`);
   }
 
-  // 9) 无脚本错误
+  // 9) 台湾可下钻：22 个县市板块 + 深链高亮
+  await page.goto(BASE + "#/710000", { waitUntil: "networkidle" });
+  await page.waitForTimeout(900);
+  const tw = await page.evaluate(() => ({
+    regions: document.querySelectorAll("path.region").length,
+    labels: [...document.querySelectorAll("text.map-label")].map((t) => t.textContent),
+    crumb: document.getElementById("breadcrumb")?.textContent?.trim() || "",
+  }));
+  report(tw.regions === 22, `台湾视图画出 22 个县市板块（${tw.regions}）`);
+  report(tw.labels.includes("台北市") && tw.labels.includes("高雄市") && tw.labels.includes("澎湖县"),
+    `台湾县市标注齐全（${tw.labels.slice(0, 6).join("、")}…）`);
+  await page.goto(BASE + "#/710017", { waitUntil: "networkidle" });
+  await page.waitForTimeout(900);
+  const twDeep = await page.evaluate(() => ({
+    regions: document.querySelectorAll("path.region").length,
+    active: document.querySelectorAll("path.region.active").length,
+    crumb: document.getElementById("breadcrumb")?.textContent?.trim() || "",
+  }));
+  report(twDeep.regions === 22 && twDeep.active === 1 && twDeep.crumb.includes("台北市"),
+    `深链台北市：父级 22 板块、1 块高亮、面包屑（${twDeep.crumb}）`);
+
+  // 10) 无脚本错误
   report(errors.length === 0, errors.length ? `有错误: ${errors.slice(0, 3).join("; ")}` : "无 pageerror / console.error");
 
   await browser.close();

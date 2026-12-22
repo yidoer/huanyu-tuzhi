@@ -1,15 +1,20 @@
-/* check_world_label.cjs — 台湾省及其中县市不在地图/索引/检索中显示
+/* check_world_label.cjs — 世界图不单独标注台湾（防止「与中国平级的国家」读法）
  *
  * 断言的是**用户看得见的结果**，不是内部标志位：
- *   · 世界球体上没有「台」字标注，也没有 __id=710000 的板块；「中国」标注仍在且可见
- *   · 世界板块数由 177 变成 176；平面世界图由 175 变成 174（南极洲仍按原规则去掉）
- *   · 中国省图（#/100000）从 35 块变成 34 块（33 省 + 九段线），没有「台湾省」标注
- *   · 检索「台湾」「台北」不会出现台湾省或台北市的结果
- *   · 直接访问 #/710000 / #/710001 会被送回世界图，不会展示台湾条目
+ *   · 世界球体上没有任何一行标注写着「台湾」（连「台」字都不许有），
+ *     而「中国」的标注仍在且真的显示着（computed display，不是 hidden 属性）
+ *   · 台湾板块的几何还在（177 块不变少），悬停提示仍念「台湾省」，
+ *     <title> 仍念「台湾省」——不标注不等于把这块地变成无名装饰
+ *   · 点台湾板块仍能下钻：#/710000，面包屑是「世界 › 中国 › 台湾省」
+ *     （即站内口径仍把台湾放在中国之下，与「不标注」并不矛盾）
+ *   · 反方向：中国地图（#/100000）上「台湾省」必须照常标注并显示——
+ *     那一层它是省，与其余 33 个省级板块同级；在这里藏掉才是错的
+ *   · 平面世界图（点「平面」）同样不许出现「台湾」标注
  *   · 全程零 pageerror / console.error
  *
- * 数据文件（data/places/710*.json、geo/710000.json）仍保留在仓库中，
- * 这里检查的是浏览层的显示过滤，不删除任何来源记录。
+ * 为什么要有这条脚本：默认实现很容易「顺手」把 labelOf 置空来消掉这行字，
+ * 那样 tooltip、<title> 与点击下钻会一起哑掉（map.js 的 named(d) 就用 labelOf）。
+ * 本脚本同时钉住「不标注」和「照样可点、照样有名」，两个方向都要对。
  *
  * 用法：node tools/check_world_label.cjs
  * 前置：仓库根目录起 `python -m http.server 8777`
@@ -34,13 +39,14 @@ function labels(page) {
         display: cs.display,
         visibility: cs.visibility,
         opacity: parseFloat(cs.opacity),
+        // getBoundingClientRect 为空 = 没有字形落位；非空 = 屏幕上真占了一块
         box: (() => { const b = e.getBoundingClientRect(); return { w: b.width, h: b.height }; })(),
       };
     })
   );
 }
 
-/** 等地图渲染完成：区域板块数与标注都到位。超时时报出实际数量。 */
+/** 等世界图/省图渲染完成：区域板块数与标注都到位。超时时报出实际数量。 */
 async function waitMap(page, expectRegions, what) {
   try {
     await page.waitForFunction(
@@ -52,29 +58,16 @@ async function waitMap(page, expectRegions, what) {
     const got = await page.evaluate(() => document.querySelectorAll("path.region").length);
     throw new Error(`${what}：期望 ${expectRegions} 块板块，实际 ${got} 块`);
   }
-  await page.waitForTimeout(700);
+  await page.waitForTimeout(700);   // 等标注淡入的 320ms 过渡结束再量 opacity
 
+  // 标注淡入是 320ms 的过渡，量 opacity 会撞上中间值。等它们都稳定在 1 再断言，
+  // 并用「真的占了一块屏幕」而不是「opacity 恰好等于 1」作为可见的判据。
   await page.waitForFunction(
     () => [...document.querySelectorAll("text.map-label")]
       .every((e) => parseFloat(getComputedStyle(e).opacity) > 0.99),
     null,
     { timeout: 5000 }
   ).catch(() => {});
-}
-
-/** 图面上不能出现台湾省或任何 710xxx 的板块。 */
-async function assertNoTaiwanRegion(page, what) {
-  const bad = await page.evaluate(() => {
-    const hits = [];
-    for (const p of document.querySelectorAll("path.region")) {
-      const t = p.querySelector("title")?.textContent || "";
-      if (p.__id === "710000" || /^7100/.test(p.__id || "") || t.includes("台湾")) {
-        hits.push(`${p.__id || "?"}:${t}`);
-      }
-    }
-    return hits;
-  });
-  assert(bad.length === 0, `${what}上仍出现台湾板块：${bad.join(", ")}`);
 }
 
 (async () => {
@@ -86,9 +79,9 @@ async function assertNoTaiwanRegion(page, what) {
     if (m.type() === "error") errors.push("console.error: " + m.text());
   });
 
-  // ---------- 1) 世界球体：176 块，无台湾板块与标注，中国标注仍在 ----------
+  // ---------- 1) 世界球体：没有「台湾」标注，但「中国」标注在且可见 ----------
   await page.goto(BASE + "/#/", { waitUntil: "domcontentloaded" });
-  await waitMap(page, 176, "世界球体（隐藏台湾后）");
+  await waitMap(page, 177, "世界球体");
 
   const isGlobe = await page.evaluate(() =>
     document.getElementById("map").classList.contains("is-globe")
@@ -107,79 +100,112 @@ async function assertNoTaiwanRegion(page, what) {
     china.display !== "none" && china.box.w > 0 && china.opacity > 0.9,
     "「中国」标注存在但不可见（display=" + china.display + " opacity=" + china.opacity + "）"
   );
-  await assertNoTaiwanRegion(page, "世界球体");
 
-  // 悬停命中测试：台湾原所在位置不应再有可悬停的板块（板块已整个从 SVG 移除）
-  const leftover = await page.evaluate(() => {
-    return [...document.querySelectorAll("path.region")]
-      .filter((p) => /台湾|7100/.test((p.__id || "") + (p.querySelector("title")?.textContent || "")))
-      .length;
+  // 台湾板块本身必须还在：177 块一块不少，而且要能被悬停/点开
+  const plate = await page.evaluate(() => {
+    const tw = [...document.querySelectorAll("path.region")].find((p) => p.__id === "710000");
+    if (!tw) return { exists: false };
+    const b = tw.getBoundingClientRect();
+    const title = tw.querySelector("title");
+    return {
+      exists: true,
+      title: title ? title.textContent : null,
+      x: b.x + b.width / 2,
+      y: b.y + b.height / 2,
+    };
   });
-  assert(leftover === 0, "SVG 里仍有台湾相关板块：" + leftover);
+  assert(plate.exists, "世界图上的台湾板块（__id=710000）不见了——不标注不等于删掉这块地");
+  assert(
+    plate.title === "台湾省",
+    "台湾板块的 <title> 应仍是「台湾省」（悬停/读屏要念得出来），实际：" + plate.title
+  );
 
-  // ---------- 2) 平面世界图：174 块，同样无台湾 ----------
+  // ---------- 2) 悬停：提示框真的弹出来念「台湾省」 ----------
+  const hover = await page.evaluate((pt) => {
+    const tw = [...document.querySelectorAll("path.region")].find((p) => p.__id === "710000");
+    tw.dispatchEvent(
+      new MouseEvent("mousemove", { clientX: pt.x, clientY: pt.y, bubbles: true })
+    );
+    const el = document.getElementById("map-tooltip");
+    return {
+      hidden: el.hidden,
+      display: getComputedStyle(el).display,
+      text: el.textContent.trim(),
+    };
+  }, plate);
+  assert(hover.text === "台湾省", "悬停提示应念「台湾省」，实际：" + hover.text);
+  assert(
+    hover.display !== "none",
+    "悬停提示设了 text 却没显示出来（display=" + hover.display + " hidden=" + hover.hidden + "）"
+  );
+
+  // 移开就收起（反方向）
+  await page.evaluate(() => {
+    const tw = [...document.querySelectorAll("path.region")].find((p) => p.__id === "710000");
+    tw.dispatchEvent(new MouseEvent("mouseleave", { bubbles: true }));
+  });
+  const after = await page.evaluate(() => {
+    const el = document.getElementById("map-tooltip");
+    return { hidden: el.hidden, display: getComputedStyle(el).display };
+  });
+  assert(
+    after.display === "none",
+    "移开台湾板块后提示框应 hidden，实际 display=" + after.display
+  );
+
+  // ---------- 3) 点台湾板块仍能下钻到 #/710000 ----------
+  await page.evaluate(() => {
+    const tw = [...document.querySelectorAll("path.region")].find((p) => p.__id === "710000");
+    tw.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+  });
+  await page.waitForFunction(() => location.hash === "#/710000", null, { timeout: 15000 });
+  await waitMap(page, 22, "台湾 22 县市");       // 台湾 22 个县市
+  const breadcrumb = await page.evaluate(() =>
+    (document.getElementById("breadcrumb").textContent || "").replace(/\s+/g, " ").trim()
+  );
+  assert(
+    breadcrumb.includes("中国") && breadcrumb.includes("台湾省"),
+    "下钻到台湾后，面包屑应把台湾挂在中国之下（世界 › 中国 › 台湾省），实际：" + breadcrumb
+  );
+
+  // ---------- 4) 反方向：中国省图上「台湾省」必须照常标注且可见 ----------
+  await page.goto(BASE + "/#/100000", { waitUntil: "domcontentloaded" });
+  await waitMap(page, 35, "中国省图（34 省 + 九段线）");   // 34 个省级板块（含港澳台）+ 九段线
+  const chinaTw = (await labels(page)).find((l) => l.text === "台湾省");
+  assert(chinaTw, "中国地图上「台湾省」的标注被误伤了——它在这一层是省，应当照常标注");
+  assert(
+    chinaTw.display !== "none" && chinaTw.box.w > 0 && chinaTw.opacity > 0.9,
+    "中国地图上「台湾省」标注存在但不可见（display=" +
+      chinaTw.display + " opacity=" + chinaTw.opacity + "）"
+  );
+
+  // ---------- 5) 平面世界图：同样不许出现「台湾」标注 ----------
+  await page.goto(BASE + "/#/", { waitUntil: "domcontentloaded" });
+  await waitMap(page, 177, "世界球体");
   await page.click("#btn-globe");
   await page.waitForFunction(
     () => !document.getElementById("map").classList.contains("is-globe"),
     null,
     { timeout: 15000 }
   );
-  await waitMap(page, 174, "平面世界图（隐藏台湾并去掉南极洲后）");
+  await page.waitForFunction(
+    () => document.querySelectorAll("path.region").length === 175,
+    null,
+    { timeout: 15000 }
+  );   // 平面世界图去掉南极洲（177-2）
   const flat = await labels(page);
   const flatTw = flat.filter((l) => l.text.includes("台"));
   assert(
     flatTw.length === 0,
     "平面世界图上不该有「台」字标注，实际：" + JSON.stringify(flatTw)
   );
-  await assertNoTaiwanRegion(page, "平面世界图");
-
-  // ---------- 3) 中国省图：34 块（33 省 + 九段线），无台湾省 ----------
-  await page.goto(BASE + "/#/100000", { waitUntil: "domcontentloaded" });
-  await waitMap(page, 34, "中国省图（隐藏台湾后）");
-  const chinaTw = (await labels(page)).find((l) => l.text.includes("台"));
-  assert(!chinaTw, "中国地图上仍出现「台」字标注：" + JSON.stringify(chinaTw));
-  await assertNoTaiwanRegion(page, "中国省图");
-
-  // ---------- 4) 检索：不返回台湾省、台北市 ----------
-  await page.goto(BASE + "/#/", { waitUntil: "domcontentloaded" });
-  await waitMap(page, 176, "世界球体");
-  await page.click("#btn-search");
-  await page.waitForSelector(".search-palette.is-open", { timeout: 5000 });
-  await page.waitForFunction(
-    () => !/正在载入/.test(document.getElementById("search-foot")?.textContent || ""),
-    null,
-    { timeout: 30000 }
-  );
-  for (const q of ["台湾", "台北"]) {
-    await page.fill("#search-input", q);
-    await page.waitForTimeout(350);
-    // 只查「地点」结果名：其它条目的正文里提到「台湾省台北县」是合法内容
-    // （例如盐城大丰区的得名由来），不能因为含「台湾」二字就判失败。
-    const names = await page.$$eval(".search-row .search-main", (els) =>
-      els.map((e) => e.textContent.replace(/\s+/g, " ").trim())
-    );
-    const bad = names.filter((t) => /^(台湾省|台北市|高雄市|台中市|台南市|新北市|桃园市)/.test(t));
-    assert(bad.length === 0, `检索「${q}」仍返回台湾地点：` + bad.slice(0, 3).join(" | "));
-  }
-  await page.keyboard.press("Escape");
-  await page.waitForTimeout(250);
-
-  // ---------- 5) 深链 #/710000、#/710001 被送回世界图 ----------
-  for (const code of ["710000", "710001"]) {
-    await page.goto(BASE + "/#/" + code, { waitUntil: "domcontentloaded" });
-    await page.waitForTimeout(1200);
-    const hash = await page.evaluate(() => location.hash);
-    assert(hash === "#/" || hash === "", `#/${code} 应被送回世界图，实际 hash=${hash}`);
-    await waitMap(page, 176, `隐藏深链 #/${code} 回落世界图`);
-    const title = await page.evaluate(() => document.getElementById("panel-title")?.textContent || "");
-    assert(!title.includes("台湾"), `#/${code} 仍展示台湾条目：panel-title=${title}`);
-  }
 
   assert(errors.length === 0, "浏览器报错：\n" + errors.join("\n"));
 
-  console.log("OK: 世界/中国地图均无台湾省及其中县市板块与标注；检索无结果；#/710000 与 #/710001 回落世界图");
+  console.log("OK: 世界图无「台湾」标注（球体/平面）且「中国」仍在；悬停仍念「台湾省」；点选仍下钻 #/710000；中国地图仍标注「台湾省」");
   await browser.close();
 })().catch((e) => {
   console.error("FAIL:", e.message);
   process.exit(1);
 });
+
