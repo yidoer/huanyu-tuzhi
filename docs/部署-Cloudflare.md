@@ -2,10 +2,11 @@
 
 > 最后更新：2026-12-22
 
-本站是纯静态站点，当前**公开托管**在 Cloudflare Pages 上，任何拿到 URL 的人都能
-访问。历史上曾用 Cloudflare Access（Zero Trust）给整站加过登录验证；2026-12-22
-已删除全部 Access 应用，根域名与预览域名都不再要求登录。下文保留 Access 的配置
-步骤，供需要时重新启用。
+本站是纯静态站点，公开托管在 Cloudflare Pages 上。**唯一对外域名是
+<https://tuzhi.yidoer.dpdns.org/>**；任何拿到该 URL 的人都能访问，不需要登录。
+2026-12-22 已把 Pages 默认的 `huanyu-tuzhi-4z4.pages.dev` 及预览域名交给
+Cloudflare Access 的 deny 策略关闭，GitHub Pages 镜像也已停用并删除工作流。
+下文保留 Access 的配置步骤，供需要时调整。
 
 ## 前置
 
@@ -40,16 +41,17 @@ wrangler。打包后它断言两件事：15 个必需文件（站点运行时会
   部署状态是 success，页面底部的许可链接与隐私/条款链接却全指向 404，
   读者点开才发现。`deploy_pages.py` 的自检就是为这一类问题写的。
 
-项目名是 `huanyu-tuzhi`，但线上域名带随机后缀：**`https://huanyu-tuzhi-4z4.pages.dev/`**。
-`huanyu-tuzhi.pages.dev` 是另一个无关站点，不要拿它做验收。
-每次部署还会得到一个 `https://<hash>.huanyu-tuzhi-4z4.pages.dev` 的预览地址。
+项目名是 `huanyu-tuzhi`。自定义域 **`tuzhi.yidoer.dpdns.org`** 已绑定到 Pages
+项目（Custom domains），DNS 是 `yidoer.dpdns.org` 区域里的代理 CNAME →
+`huanyu-tuzhi-4z4.pages.dev`。旧默认域名 `huanyu-tuzhi-4z4.pages.dev` 与每次部署
+得到的 `<hash>.huanyu-tuzhi-4z4.pages.dev` 预览域名已用 Access deny 应用关闭，
+不再是可公开访问的入口。`huanyu-tuzhi.pages.dev` 是另一个无关站点，不要拿它做验收。
 
 站点用 hash 路由 + 相对路径，在根路径与子路径下都能工作
 （`tools/check_subpath.cjs` 已覆盖子路径形态）。
 
-GitHub 仓库 <https://github.com/yidoer/huanyu-tuzhi> 每次 push 到 `master`
-也会通过 `.github/workflows/pages.yml` 发布一份 GitHub Pages 镜像：
-**<https://yidoer.github.io/huanyu-tuzhi/>**（子路径形态）。
+GitHub 仓库 <https://github.com/yidoer/huanyu-tuzhi> 的 GitHub Pages 镜像已关闭，
+`.github/workflows/pages.yml` 已删除。
 
 上传前建议先在暂存目录上跑一遍浏览器回归，本地通过再传：
 
@@ -65,13 +67,15 @@ Access 是「谁有资格打开」，不是「内容加密」——授权用户�
 `fetch` 到 `data/places/*.json`。它适合限制「谁能看」，不适合阻止「被授权用户
 拿走底层数据」。
 
-**当前状态（2026-12-22 实测）**：不再启用。原先有两个 Self-hosted 应用：
-`huanyu-tuzhi`（`huanyu-tuzhi-4z4.pages.dev`）与 `huanyu-tuzhi-wildcard`
-（`*.huanyu-tuzhi-4z4.pages.dev`，覆盖每次部署的预览域名），两者均已删除。
-账号的 Access 应用列表（`/accounts/{id}/access/apps`）为空；根路径与
-`/data/index.json` 直接返回 200，不再 302 到 `cloudflareaccess.com`。
-此前（2026-10-22 起）整站曾一律 302 到 `summer-frog-bcd4.cloudflareaccess.com`
-的登录页。
+**当前状态（2026-12-22 实测）**：`tuzhi.yidoer.dpdns.org` 公开访问，不经过 Access
+（直接 200）。Access 里只保留两个 deny 应用，用于封掉已退休的 pages.dev 入口：
+
+- `huanyu-tuzhi-pages-dev-off` → `huanyu-tuzhi-4z4.pages.dev`（deny everyone）
+- `huanyu-tuzhi-pages-dev-preview-off` → `*.huanyu-tuzhi-4z4.pages.dev`（deny everyone）
+
+访问这两个 pages.dev 入口会 302 到 `summer-frog-bcd4.cloudflareaccess.com` 的
+登录页，无法打开站点。此前（2026-10-22 起）用于整站登录的
+`huanyu-tuzhi` / `huanyu-tuzhi-wildcard` 两个应用已删除。
 
 如以后要重新加验证，步骤（Dashboard → Zero Trust → Access → Applications → Add）：
 

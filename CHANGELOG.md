@@ -7,6 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (custom domain, other public entry points closed)
+
+- **The site now lives at <https://tuzhi.yidoer.dpdns.org/>.** The Cloudflare
+  Pages project `huanyu-tuzhi` has the custom domain attached, with a proxied
+  CNAME in the `yidoer.dpdns.org` zone. The updated deployment is public there
+  without Cloudflare Access login.
+- **All other public entry points were closed.** The GitHub Pages mirror was
+  disabled and `.github/workflows/pages.yml` was removed. The default
+  `huanyu-tuzhi-4z4.pages.dev` host and `*.huanyu-tuzhi-4z4.pages.dev` preview
+  hosts are covered by two Access applications with a deny-everyone policy
+  (`huanyu-tuzhi-pages-dev-off`, `huanyu-tuzhi-pages-dev-preview-off`), so they
+  redirect to the Access login instead of serving the site.
+
+### Changed (World map hides the Taiwan Province label, keeps the region)
+
+- **The world map no longer draws the 「台湾省」 label.** Taiwan's land remains
+  on the globe and flat world maps, keeps its hover title and drill-down
+  (`#/710000`), and the China map still labels it; only the text label on the
+  world map is suppressed. This restores the original `WORLD_HIDE_LABEL`
+  behaviour after an over-broad filtering change was reverted.
+  `tools/check_world_label.cjs` covers both the hidden label and the still
+  clickable region, and is now part of CI.
+
 ### Added (Europe content brought up to the China-region standard)
 
 Europe's entries now carry the same prose structure as the China region — the
@@ -1617,19 +1640,18 @@ exists.
 
 ### Changed (public access and first GitHub release)
 
-- **Cloudflare Access removed; the site is public again.** The two self-hosted
-  Access applications that gated the whole site since 2026-10-22 —
-  `huanyu-tuzhi` for `huanyu-tuzhi-4z4.pages.dev` and `huanyu-tuzhi-wildcard`
-  for `*.huanyu-tuzhi-4z4.pages.dev` previews — were deleted on 2026-12-22.
-  Verified externally: `/` and `/data/index.json` return 200 with no redirect
-  to `cloudflareaccess.com`, and the account's Access app list is empty.
+- **Cloudflare Access login removed from the site.** The two self-hosted Access
+  applications that gated the whole site since 2026-10-22 — `huanyu-tuzhi` for
+  `huanyu-tuzhi-4z4.pages.dev` and `huanyu-tuzhi-wildcard` for
+  `*.huanyu-tuzhi-4z4.pages.dev` previews — were deleted on 2026-12-22.
+  (Later the same day two deny-only Access applications were added for the
+  retired pages.dev hostnames; see the custom-domain entry above.)
   `docs/部署-Cloudflare.md` now records the public state and keeps the steps
   for optionally re-enabling Access.
 - **Published as a public GitHub repository** at
   <https://github.com/yidoer/huanyu-tuzhi> (code MIT, prose and structured
   content CC BY-SA 4.0, images under their own licences; see `LICENSE`,
-  `LICENSE-CONTENT`, `NOTICE`), with a GitHub Pages mirror at
-  <https://yidoer.github.io/huanyu-tuzhi/> built by `.github/workflows/pages.yml`.
+  `LICENSE-CONTENT`, `NOTICE`).
 
 ## [1.6.2] - 2026-10-11
 

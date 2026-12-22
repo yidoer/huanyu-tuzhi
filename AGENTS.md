@@ -79,8 +79,10 @@ $UV run python deploy_pages.py           # stage + self-check + upload to Cloudf
 隐私链接全是 404。脚本从 `git ls-files` 列白名单，打包后断言必需文件齐备、
 `index.html`/`about.html` 的每个站内相对链接都落盘，再上传。
 
-线上域名是 **`https://huanyu-tuzhi-4z4.pages.dev/`**（Pages 免费档会给项目名
-加随机后缀）。`huanyu-tuzhi.pages.dev` 不是本项目，不要拿它验收。
+线上域名是 **`https://tuzhi.yidoer.dpdns.org/`**。Pages 默认的
+`huanyu-tuzhi-4z4.pages.dev` 与 `*.huanyu-tuzhi-4z4.pages.dev` 预览域名已由
+Cloudflare Access 的 deny 策略关闭，不再公开可访问；`huanyu-tuzhi.pages.dev`
+不是本项目，不要拿它验收。GitHub Pages 镜像已停用。
 
 Note: DataV returns HTTP 404 for adcodes with no sub-divisions (e.g. 710000 台湾省);
 `fetch_geo.py` treats that as normal and moves on. A leaf entry (a county or district)
