@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-109",
+  "name": "梅特利卡",
+  "alias": "Metlika",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.2968,
+    45.6561
+  ],
+  "status": "草稿",
+  "summary": "梅特利卡是斯洛文尼亚梅特利卡市镇内的城镇及该市镇的行政中心，位于该国东南部库帕河左岸，毗邻与克罗地亚接壤的边境。面积108.9平方公里，海拔175.5米，2002年人口8,123人；该地区自史前时代已有人类居住。",
+  "stats": {
+    "面积": "108.9 平方公里",
+    "人口": "8123（2002年）",
+    "海拔": "175.5 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "梅特利卡",
+      "url": "https://zh.wikipedia.org/wiki/梅特利卡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-004",
+  "name": "博尔肯县",
+  "alias": "Borken",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    6.8996,
+    51.9613
+  ],
+  "status": "草稿",
+  "summary": "博尔肯县（）是德国北莱茵-威斯特法伦州西北部的一个县，隶属于明斯特行政区，首府博尔肯。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博尔肯县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E5%B0%94%E8%82%AF%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

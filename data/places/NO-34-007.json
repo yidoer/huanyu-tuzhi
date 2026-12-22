@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-007",
+  "name": "福尔达尔",
+  "alias": "Folldal",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    10.0192,
+    62.1743
+  ],
+  "status": "草稿",
+  "summary": "福尔达尔（）是挪威的一个市镇，位于内陆郡，行政中心为福尔达尔村。市镇面积为1,275平方公里，人口数量为1,587人（2018年），人口密度为每平方公里1.2人。",
+  "stats": {
+    "面积": "1,275 平方千米",
+    "人口": "1,587 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "福尔达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B0%94%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

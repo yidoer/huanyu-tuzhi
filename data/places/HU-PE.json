@@ -1,0 +1,243 @@
+{
+  "adcode": "HU-PE",
+  "name": "Pest",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    19.3269,
+    47.4037
+  ],
+  "status": "草稿",
+  "summary": "匈牙利中部的州，环绕首都布达佩斯，北界斯洛伐克，属中匈牙利统计区。面积 6,393.14 平方公里，在各州中列第三；人口 1,339,090（2023 年）。州府为布达佩斯，行政上布达佩斯不属于本州，全州分 18 个区。",
+  "stats": {
+    "州府": "布达佩斯（行政上不属于本州）",
+    "面积": "6,393.14 平方公里（全国第三）",
+    "人口": "1,339,090（2023 年）",
+    "区": "18 个",
+    "统计区": "中匈牙利（Central Hungary）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "佩斯州位于匈牙利中部，环绕首都布达佩斯，北界斯洛伐克。下辖一个州级市、47 个城镇、17 个大村和 122 个村庄，分属 18 个区。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "伯尔热尼山",
+      "level": "山地",
+      "where": "瑙吉伯尔热尼一带",
+      "desc": "条目图集题注以瑙吉伯尔热尼村里的伯尔热尼山作为州内景观之一。",
+      "source": "https://zh.wikipedia.org/wiki/佩斯州"
+    },
+    {
+      "name": "瓦茨",
+      "level": "城镇",
+      "where": "佩斯州",
+      "desc": "条目图集题注以「瓦茨市的风景」作为州内景观之一。",
+      "source": "https://zh.wikipedia.org/wiki/佩斯州"
+    },
+    {
+      "name": "凯门采",
+      "level": "村庄",
+      "where": "佩斯州",
+      "desc": "条目图集题注以「凯门采村里的风景」作为州内景观之一。",
+      "source": "https://zh.wikipedia.org/wiki/佩斯州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-PE-001",
+      "name": "奥索德区"
+    },
+    {
+      "adcode": "HU-PE-002",
+      "name": "布达凯西区"
+    },
+    {
+      "adcode": "HU-PE-003",
+      "name": "采格莱德区"
+    },
+    {
+      "adcode": "HU-PE-004",
+      "name": "道包什区"
+    },
+    {
+      "adcode": "HU-PE-005",
+      "name": "多瑙凯西区"
+    },
+    {
+      "adcode": "HU-PE-006",
+      "name": "贾尔区"
+    },
+    {
+      "adcode": "HU-PE-007",
+      "name": "格德勒区"
+    },
+    {
+      "adcode": "HU-PE-008",
+      "name": "I. kerület"
+    },
+    {
+      "adcode": "HU-PE-009",
+      "name": "II. kerület"
+    },
+    {
+      "adcode": "HU-PE-010",
+      "name": "III. kerület"
+    },
+    {
+      "adcode": "HU-PE-011",
+      "name": "IV. kerület"
+    },
+    {
+      "adcode": "HU-PE-012",
+      "name": "IX. kerület"
+    },
+    {
+      "adcode": "HU-PE-013",
+      "name": "莫诺尔区"
+    },
+    {
+      "adcode": "HU-PE-014",
+      "name": "大卡陶区"
+    },
+    {
+      "adcode": "HU-PE-015",
+      "name": "大克勒什区"
+    },
+    {
+      "adcode": "HU-PE-016",
+      "name": "皮利什红堡区"
+    },
+    {
+      "adcode": "HU-PE-017",
+      "name": "拉茨凯韦区"
+    },
+    {
+      "adcode": "HU-PE-018",
+      "name": "圣安德烈区"
+    },
+    {
+      "adcode": "HU-PE-019",
+      "name": "锡盖特圣米克洛什区"
+    },
+    {
+      "adcode": "HU-PE-020",
+      "name": "索布区"
+    },
+    {
+      "adcode": "HU-PE-021",
+      "name": "V. kerület"
+    },
+    {
+      "adcode": "HU-PE-022",
+      "name": "VI. kerület"
+    },
+    {
+      "adcode": "HU-PE-023",
+      "name": "VII. kerület"
+    },
+    {
+      "adcode": "HU-PE-024",
+      "name": "VIII. kerület"
+    },
+    {
+      "adcode": "HU-PE-025",
+      "name": "韦切什区"
+    },
+    {
+      "adcode": "HU-PE-026",
+      "name": "瓦茨区"
+    },
+    {
+      "adcode": "HU-PE-027",
+      "name": "X. kerület"
+    },
+    {
+      "adcode": "HU-PE-028",
+      "name": "XI. kerület"
+    },
+    {
+      "adcode": "HU-PE-029",
+      "name": "XII. kerület"
+    },
+    {
+      "adcode": "HU-PE-030",
+      "name": "XIII. kerület"
+    },
+    {
+      "adcode": "HU-PE-031",
+      "name": "XIV. kerület"
+    },
+    {
+      "adcode": "HU-PE-032",
+      "name": "XIX. kerület"
+    },
+    {
+      "adcode": "HU-PE-033",
+      "name": "XV. kerület"
+    },
+    {
+      "adcode": "HU-PE-034",
+      "name": "XVI. kerület"
+    },
+    {
+      "adcode": "HU-PE-035",
+      "name": "XVII. kerület"
+    },
+    {
+      "adcode": "HU-PE-036",
+      "name": "XVIII. kerület"
+    },
+    {
+      "adcode": "HU-PE-037",
+      "name": "XX. kerület"
+    },
+    {
+      "adcode": "HU-PE-038",
+      "name": "XXI. kerület"
+    },
+    {
+      "adcode": "HU-PE-039",
+      "name": "XXII. kerület"
+    },
+    {
+      "adcode": "HU-PE-040",
+      "name": "XXIII. kerület"
+    },
+    {
+      "adcode": "HU-PE-041",
+      "name": "埃尔德区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "佩斯州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/佩斯州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

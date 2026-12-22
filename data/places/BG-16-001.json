@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-16-001",
+  "name": "阿塞诺夫格勒",
+  "alias": "Asenovgrad",
+  "level": "city",
+  "parent": "BG-16",
+  "center": [
+    24.9518,
+    41.9465
+  ],
+  "status": "草稿",
+  "summary": "阿塞诺夫格勒（）是位于保加利亚中南部的一个城市。位于普罗夫迪夫省内，邻近普罗夫迪夫。阿塞诺夫格勒是一个知名的葡萄酒产地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿塞诺夫格勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%A1%9E%E8%AF%BA%E5%A4%AB%E6%A0%BC%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

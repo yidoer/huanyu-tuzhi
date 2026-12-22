@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-ZE-013",
+  "name": "弗利辛恩",
+  "alias": "Vlissingen",
+  "level": "city",
+  "parent": "NL-ZE",
+  "center": [
+    3.481,
+    51.4653
+  ],
+  "status": "草稿",
+  "summary": "弗利辛恩（；泽兰语：Vlissienge；）是荷兰的城市和市镇，位于该国西南部瓦尔赫伦岛，是重要的港口，由泽兰省负责管辖，面积344.98平方公里，2007年人口45,015，人口密度每平方公里1,319人。",
+  "stats": {
+    "面积": "344.98 平方千米",
+    "人口": "45,015 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗利辛恩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E5%88%A9%E8%BE%9B%E6%81%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-BY-055",
+  "name": "梅明根",
+  "alias": "Memmingen, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    10.1631,
+    47.9788
+  ],
+  "status": "草稿",
+  "summary": "梅明根（，）是德国巴伐利亚州施瓦本行政区的非县辖城市，曾是的县治，面积70.11平方千米，人口为人。",
+  "stats": {
+    "面积": "70.11 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅明根 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E6%98%8E%E6%A0%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

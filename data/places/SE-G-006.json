@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-G-006",
+  "name": "乌普韦丁厄市镇",
+  "alias": "Uppvidinge",
+  "level": "city",
+  "parent": "SE-G",
+  "center": [
+    15.4462,
+    57.0667
+  ],
+  "status": "草稿",
+  "summary": "乌普韦丁厄市镇（）是瑞典南部克鲁努贝里省的一个市镇。其治所位于。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌普韦丁厄市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E6%99%AE%E9%9F%A6%E4%B8%81%E5%8E%84%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

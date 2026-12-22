@@ -1,0 +1,55 @@
+{
+  "adcode": "SM-05",
+  "name": "Fiorentino",
+  "alias": "",
+  "level": "province",
+  "parent": "674",
+  "center": [
+    12.4586,
+    43.908
+  ],
+  "status": "草稿",
+  "summary": "圣马力诺九个市镇（堡）之一，与基耶萨诺瓦、圣马力诺市、博尔戈马焦雷、法埃塔诺、蒙特贾尔迪诺为邻。面积 6.57 平方公里，2018 年 5 月人口 2,548，海拔 490 米，分为 3 个村。",
+  "stats": {
+    "面积": "6.57 平方公里",
+    "人口": "2,548（2018 年 5 月）",
+    "海拔": "490 米",
+    "下辖村": "3 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "与基耶萨诺瓦、圣马力诺市、博尔戈马焦雷、法埃塔诺、蒙特贾尔迪诺为邻，市镇分为 3 个村。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SMR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SMR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "菲奥伦蒂诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%A5%A5%E4%BC%A6%E8%92%82%E8%AF%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "菲奥伦蒂诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/菲奥伦蒂诺",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

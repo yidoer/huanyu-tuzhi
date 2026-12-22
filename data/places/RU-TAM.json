@@ -1,0 +1,55 @@
+{
+  "adcode": "RU-TAM",
+  "name": "坦波夫州",
+  "alias": "Tambov Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    41.5871,
+    52.6811
+  ],
+  "status": "草稿",
+  "summary": "坦波夫州是俄罗斯联邦主体，属中央联邦管区与中央黑土经济地区。面积 34,539 平方公里，2010 年人口 1,091,994，首府坦波夫距莫斯科 480 公里，1937 年 9 月 27 日设州。",
+  "stats": {
+    "行政中心": "坦波夫",
+    "面积": "34,539 平方公里（正文；信息框作 34,300 平方公里）",
+    "人口": "1,091,994（2010 年人口普查）；1,068,934（2014 年 1 月）",
+    "成立": "1937 年 9 月 27 日",
+    "联邦管区": "中央联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1937年9月27日",
+      "event": "坦波夫州成立，成为俄罗斯苏维埃联邦社会主义共和国的联邦主体。",
+      "source": "https://zh.wikipedia.org/wiki/坦波夫州"
+    }
+  ],
+  "layout": "州境属中央联邦管区，经济上归中央黑土经济地区；首府坦波夫位于州内，距俄罗斯首都莫斯科 480 公里。州歌为《斯拉夫女人的告别》。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坦波夫州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/坦波夫州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-020",
+  "name": "黑尔讷",
+  "alias": "Herne, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    7.2086,
+    51.5375
+  ],
+  "status": "草稿",
+  "summary": "黑尔讷（）位于德国鲁尔区北部，是北莱茵-威斯特法伦州境内的非县辖城市，属于阿恩斯贝格行政区范围。与盖尔森基兴，波鸿和多特蒙德接壤。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "黑尔讷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E5%B0%94%E8%AE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "PT-11-006",
+  "name": "卡尔塔舒",
+  "alias": "Cartaxo",
+  "level": "city",
+  "parent": "PT-11",
+  "center": [
+    -8.8246,
+    39.1929
+  ],
+  "status": "草稿",
+  "summary": "卡尔塔舒（Cartaxo）是葡萄牙的一个城市，面积158.2 km²，人口有24,465人，市区人口有9,507人。",
+  "stats": {
+    "面积": "158.2 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡尔塔舒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%94%E5%A1%94%E8%88%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

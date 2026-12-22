@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-10-005",
+  "name": "丘斯滕迪尔",
+  "alias": "Kyustendil",
+  "level": "city",
+  "parent": "BG-10",
+  "center": [
+    22.6275,
+    42.2929
+  ],
+  "status": "草稿",
+  "summary": "丘斯滕迪尔（保加利亚语：Кюстендил）是位于保加利亚西部的一个城市。位于保加利亚首都索菲亚以西90公里处。丘斯滕迪尔是丘斯滕迪尔州的首府所在地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "丘斯滕迪尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%98%E6%96%AF%E6%BB%95%E8%BF%AA%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

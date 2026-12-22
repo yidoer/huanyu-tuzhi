@@ -1,0 +1,77 @@
+{
+  "adcode": "IE-KE",
+  "name": "基尔代尔郡",
+  "alias": "Kildare",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -6.8185,
+    53.1906
+  ],
+  "status": "草稿",
+  "summary": "基尔代尔郡位于爱尔兰岛东部，历史上属伦斯特省，面积 1,693 平方千米，2011 年人口 210,312 人（正文另作 2006 年 186,075 人），郡治内斯。郡名的爱尔兰语意为「橡树林教堂」。",
+  "stats": {
+    "郡治": "内斯",
+    "面积": "1,693 平方千米（传统 32 郡中第 24 位）",
+    "人口": "210,312（2011 年）；正文另作 2006 年 186,075 人",
+    "历史省份": "伦斯特省",
+    "郡名含义": "Contae Chill Dara，即「橡树林教堂」"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-KE-001",
+      "name": "阿赛"
+    },
+    {
+      "adcode": "IE-KE-002",
+      "name": "Celbridge-Leixlip"
+    },
+    {
+      "adcode": "IE-KE-003",
+      "name": "Clane-Maynooth"
+    },
+    {
+      "adcode": "IE-KE-004",
+      "name": "Kildare—Newbridge"
+    },
+    {
+      "adcode": "IE-KE-005",
+      "name": "内斯"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基尔代尔郡",
+      "url": "https://zh.wikipedia.org/wiki/基尔代尔郡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

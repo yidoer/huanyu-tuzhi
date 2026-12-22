@@ -1,0 +1,124 @@
+{
+  "adcode": "BY-HR",
+  "name": "格罗德诺",
+  "alias": "Grodno",
+  "level": "province",
+  "parent": "112",
+  "center": [
+    25.1739,
+    53.7206
+  ],
+  "status": "草稿",
+  "summary": "格罗德诺州位于白俄罗斯西北部，面积约 25,000 平方公里，2019 年人口 1,039,278 人，首府格罗德诺。该州与波兰、立陶宛接壤。",
+  "stats": {
+    "首府": "格罗德诺",
+    "面积": "约 25,000 平方千米",
+    "人口": "1,039,278（2019 年）",
+    "邻接": "波兰、立陶宛"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BY-HR-001",
+      "name": "奥什米亚内"
+    },
+    {
+      "adcode": "BY-HR-002",
+      "name": "奥斯特罗韦茨"
+    },
+    {
+      "adcode": "BY-HR-003",
+      "name": "Byerastavitsa"
+    },
+    {
+      "adcode": "BY-HR-004",
+      "name": "佳特洛沃"
+    },
+    {
+      "adcode": "BY-HR-005",
+      "name": "格罗德诺"
+    },
+    {
+      "adcode": "BY-HR-006",
+      "name": "伊维耶"
+    },
+    {
+      "adcode": "BY-HR-007",
+      "name": "Karelichy"
+    },
+    {
+      "adcode": "BY-HR-008",
+      "name": "利达"
+    },
+    {
+      "adcode": "BY-HR-009",
+      "name": "Masty"
+    },
+    {
+      "adcode": "BY-HR-010",
+      "name": "新格鲁多克"
+    },
+    {
+      "adcode": "BY-HR-011",
+      "name": "休钦"
+    },
+    {
+      "adcode": "BY-HR-012",
+      "name": "斯洛尼姆"
+    },
+    {
+      "adcode": "BY-HR-013",
+      "name": "斯莫尔贡"
+    },
+    {
+      "adcode": "BY-HR-014",
+      "name": "斯维斯洛奇"
+    },
+    {
+      "adcode": "BY-HR-015",
+      "name": "瓦夫卡维斯克"
+    },
+    {
+      "adcode": "BY-HR-016",
+      "name": "沃罗诺沃"
+    },
+    {
+      "adcode": "BY-HR-017",
+      "name": "Zel'va"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM1（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "格罗德诺州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/格罗德诺州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

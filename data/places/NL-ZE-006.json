@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-ZE-006",
+  "name": "北贝弗兰",
+  "alias": "Noord-Beveland",
+  "level": "city",
+  "parent": "NL-ZE",
+  "center": [
+    3.7964,
+    51.5732
+  ],
+  "status": "草稿",
+  "summary": "北贝弗兰（）是荷兰的一个市镇，位于荷兰西南部，曾是岛屿，但现在已成为半岛。在行政区划上，北贝弗兰属于泽兰省。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北贝弗兰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E8%B4%9D%E5%BC%97%E5%85%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

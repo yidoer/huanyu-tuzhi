@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-10-012",
+  "name": "拉努阿",
+  "alias": "Ranua",
+  "level": "city",
+  "parent": "FI-10",
+  "center": [
+    26.6169,
+    65.9804
+  ],
+  "status": "草稿",
+  "summary": "拉努阿（）是芬兰的市镇，位于该国北部，在拉普兰区内辖，距离罗瓦涅米82公里，始建于1917年，面积3,695平方公里，2016年10月底人口数量为4,717，人口密度为每平方公里1.16人。",
+  "stats": {
+    "面积": "3,695 平方千米",
+    "人口": "4,717 人（2016年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉努阿 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%8A%AA%E9%98%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

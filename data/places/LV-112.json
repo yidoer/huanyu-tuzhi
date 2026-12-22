@@ -1,0 +1,72 @@
+{
+  "adcode": "LV-112",
+  "name": "南库尔泽梅市镇",
+  "alias": "Dienvidkurzemes novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    21.3915,
+    56.5287
+  ],
+  "status": "草稿",
+  "summary": "拉脱维亚西南部的市镇，行政中心为格罗比尼亚，面积 3,591 平方公里，2021 年人口 33,364 人。该市镇于 2021 年 7 月 1 日设立，由原利耶帕亚区析出的 8 个市镇合并而成，范围与 1991 至 2009 年间的利耶帕亚区相同。",
+  "stats": {
+    "行政中心": "格罗比尼亚",
+    "面积": "3,591 平方公里",
+    "人口": "33,364（2021 年）",
+    "设立": "2021 年 7 月 1 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "南库尔泽梅市镇与存在于 1991 至 2009 年间的利耶帕亚区范围相同。在 2009 年的行政区划改革中，利耶帕亚区被分成 8 个市镇：艾兹普泰市镇、杜尔贝市镇、格罗比尼亚市镇、尼察市镇、帕维洛斯塔市镇、普列库莱市镇、鲁察瓦市镇和瓦伊尼奥代市镇。\n\n2020 年，拉脱维亚议会批准了有关将 119 个市镇级别的行政单位减少至 42 个的决议，包括将上述 8 个市镇合并为南库尔泽梅市镇。2021 年 6 月 5 日举行了市镇议会的选举，包括南库尔泽梅市镇在内的所有新的市镇从 2021 年 7 月 1 日正式运作。",
+  "timeline": [
+    {
+      "period": "2009年",
+      "event": "行政区划改革中，利耶帕亚区被分成艾兹普泰、杜尔贝、格罗比尼亚、尼察、帕维洛斯塔、普列库莱、鲁察瓦和瓦伊尼奥代 8 个市镇。",
+      "source": "https://zh.wikipedia.org/wiki/南库尔泽梅市镇"
+    },
+    {
+      "period": "2020年",
+      "event": "拉脱维亚议会批准将 119 个市镇级别的行政单位减少至 42 个的决议，其中包括将上述 8 个市镇合并为南库尔泽梅市镇。",
+      "source": "https://zh.wikipedia.org/wiki/南库尔泽梅市镇"
+    },
+    {
+      "period": "2021年7月1日",
+      "event": "包括南库尔泽梅市镇在内的所有新的市镇正式运作；此前于 6 月 5 日举行了市镇议会选举。",
+      "source": "https://zh.wikipedia.org/wiki/南库尔泽梅市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "格罗比尼亚城堡遗址",
+      "level": "城堡遗址",
+      "where": "行政中心格罗比尼亚",
+      "desc": "位于行政中心格罗比尼亚的城堡遗址，条目以其作为该市镇的代表图像。",
+      "source": "https://zh.wikipedia.org/wiki/南库尔泽梅市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南库尔泽梅市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南库尔泽梅市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

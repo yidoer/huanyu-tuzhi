@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-PE-015",
+  "name": "大克勒什区",
+  "alias": "Nagykőrös",
+  "level": "city",
+  "parent": "HU-PE",
+  "center": [
+    19.814,
+    47.0355
+  ],
+  "status": "草稿",
+  "summary": "大克勒什区（），是匈牙利的一个区，位于该国北部，由佩斯州负责管辖，首府设于大克勒什，面积349平方公里，2011年人口27,977，人口密度每平方公里80人。",
+  "stats": {
+    "面积": "349 平方千米",
+    "人口": "27,977 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "大克勒什区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%85%8B%E5%8B%92%E4%BB%80%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

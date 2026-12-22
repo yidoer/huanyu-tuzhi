@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-MV-011",
+  "name": "波美拉尼亚-格赖夫斯瓦尔德县",
+  "alias": "Vorpommern-Greifswald",
+  "level": "city",
+  "parent": "DE-MV",
+  "center": [
+    13.7926,
+    53.7893
+  ],
+  "status": "草稿",
+  "summary": "前波美拉尼亚-格赖夫斯瓦尔德县（）是德国梅克伦堡-前波美拉尼亚州东部的县，在2011年梅克伦堡-前波美拉尼亚州的县改革中由东前波美拉尼亚县、于克-兰多县和代明县的和以及非县辖城市格赖夫斯瓦尔德合并而成，县治格赖夫斯瓦尔德。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波美拉尼亚-格赖夫斯瓦尔德县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E7%BE%8E%E6%8B%89%E5%B0%BC%E4%BA%9A-%E6%A0%BC%E8%B5%96%E5%A4%AB%E6%96%AF%E7%93%A6%E5%B0%94%E5%BE%B7%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

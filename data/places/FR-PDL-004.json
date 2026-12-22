@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-PDL-004",
+  "name": "萨尔特省",
+  "alias": "Sarthe",
+  "level": "city",
+  "parent": "FR-PDL",
+  "center": [
+    0.2226,
+    47.9949
+  ],
+  "status": "草稿",
+  "summary": "萨尔特省（，）是法国卢瓦尔河地区大区所辖的省份，得名于萨尔特河。该省编号为72。萨尔特省是法国大西部的入口，连接卢瓦尔河谷、布列塔尼和巴黎盆地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨尔特省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E7%89%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

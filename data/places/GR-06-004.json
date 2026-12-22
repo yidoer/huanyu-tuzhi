@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-06-004",
+  "name": "莱夫卡斯岛",
+  "alias": "Lefkada",
+  "level": "city",
+  "parent": "GR-06",
+  "center": [
+    20.6797,
+    38.6919
+  ],
+  "status": "草稿",
+  "summary": "莱夫卡斯岛。该镇位于岛屿北部，距离岛上的机场约有25分钟的车程。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "莱夫卡斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E5%A4%AB%E5%8D%A1%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

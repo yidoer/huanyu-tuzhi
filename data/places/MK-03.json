@@ -1,0 +1,47 @@
+{
+  "adcode": "MK-03",
+  "name": "贝罗沃",
+  "alias": "Berovo",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.8143,
+    41.6605
+  ],
+  "status": "草稿",
+  "summary": "贝罗沃市镇是北马其顿共和国东部的一个市镇，属东部统计区，行政中心为贝罗沃市。市镇总人口 19,947 人（2020 年统计）。西临拉多维奇市镇、瓦西莱沃市镇，北临佩赫切沃市镇、代尔切沃市镇、维尼察市镇，东临保加利亚，南临博西洛沃市镇、诺沃塞洛市镇。",
+  "stats": {
+    "统计区": "东部统计区",
+    "行政中心": "贝罗沃",
+    "人口": "19,947（2020 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东部，东界保加利亚。条目所列相邻单位自西向东为：西临拉多维奇市镇、瓦西莱沃市镇，北临佩赫切沃市镇、代尔切沃市镇、维尼察市镇，东临保加利亚，南临博西洛沃市镇、诺沃塞洛市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝罗沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贝罗沃市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

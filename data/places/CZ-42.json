@@ -1,0 +1,113 @@
+{
+  "adcode": "CZ-42",
+  "name": "乌斯季州",
+  "alias": "Ústecký kraj",
+  "level": "province",
+  "parent": "203",
+  "center": [
+    13.8457,
+    50.5304
+  ],
+  "status": "草稿",
+  "summary": "乌斯季州位于波希米亚西北部，与德国接壤，面积 5,339 平方千米，2024 年人口 811,169。首府为拉贝河畔乌斯季，下分 7 个县。与德国交界地区主要是厄尔士山脉，易北河是境内最大河道，矿泉温泉众多。",
+  "stats": {
+    "首府": "拉贝河畔乌斯季",
+    "面积": "5,339 平方千米",
+    "人口": "811,169（2024 年）",
+    "下辖": "7 个县",
+    "最高点": "1,113 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该地区属于历史上的苏台德地区。由于历史因素，乌斯季地区在近千年历史上一直是一个以德意志人为主体民族的地区。\n\n在奥匈帝国时期，这里发现了大量的煤矿和铁矿，很快就成为了中欧的工业中心之一，一战时即成为主要军工厂所在地。一战结束后捷克斯洛伐克独立，该地区成为这个新国家的一部分，苏台德地区的工业产业占据当时捷克斯洛伐克全国的三成以上。\n\n1938 年，纳粹德国借口保护当地德国人，通过《慕尼黑协定》在未经捷克斯洛伐克同意下侵吞了该地区。1945 年纳粹德国战败，在苏联和捷克斯洛伐克的共同管制下，该地区的德国人被驱逐回德国本土；现在这里的德国人不足 1.3%，当地人口中 90% 以上的居民是捷克人。",
+  "timeline": [
+    {
+      "period": "1938年",
+      "event": "纳粹德国通过《慕尼黑协定》在未经捷克斯洛伐克同意下侵吞苏台德地区。",
+      "source": "https://zh.wikipedia.org/wiki/乌斯季州"
+    },
+    {
+      "period": "1945年",
+      "event": "纳粹德国战败，该地区德国人被驱逐回德国本土。",
+      "source": "https://zh.wikipedia.org/wiki/乌斯季州"
+    },
+    {
+      "period": "1993年1月1日",
+      "event": "捷克共和国独立，初期实行七州一市。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2000年1月1日",
+      "event": "新的行政区划正式施行，乌斯季州设立，首府为拉贝河畔乌斯季。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    }
+  ],
+  "layout": "首府为拉贝河畔乌斯季，全州下分 7 个县。州境与德国交界处主要是厄尔士山脉，该山脉非常古老，由古生代片岩形成；州内矿泉温泉众多，易北河是最大河道。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CZ-42-001",
+      "name": "霍穆托夫县"
+    },
+    {
+      "adcode": "CZ-42-002",
+      "name": "杰钦县"
+    },
+    {
+      "adcode": "CZ-42-003",
+      "name": "利托梅日采县"
+    },
+    {
+      "adcode": "CZ-42-004",
+      "name": "洛乌尼县"
+    },
+    {
+      "adcode": "CZ-42-005",
+      "name": "莫斯特县"
+    },
+    {
+      "adcode": "CZ-42-006",
+      "name": "特普利采县"
+    },
+    {
+      "adcode": "CZ-42-007",
+      "name": "拉贝河畔乌斯季县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM1（Czech Office for Surveying，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "乌斯季州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/乌斯季州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "捷克行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷克行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

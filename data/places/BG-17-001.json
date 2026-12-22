@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-17-001",
+  "name": "伊斯佩里赫",
+  "alias": "Isperih",
+  "level": "city",
+  "parent": "BG-17",
+  "center": [
+    26.8245,
+    43.709
+  ],
+  "status": "草稿",
+  "summary": "伊斯佩里赫是保加利亚的城镇，位于该国东北部，由拉兹格勒州负责管辖，海拔高度241米，镇上有两座清真寺，该地区自青铜时代有人类居住，2009年人口9,017。",
+  "stats": {
+    "人口": "9,017 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伊斯佩里赫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E4%BD%A9%E9%87%8C%E8%B5%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

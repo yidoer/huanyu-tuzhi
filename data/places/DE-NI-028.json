@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-028",
+  "name": "吕肖-丹嫩贝格县",
+  "alias": "Lüchow-Dannenberg",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    11.123,
+    53.0198
+  ],
+  "status": "草稿",
+  "summary": "吕肖-丹嫩贝格县（）是德国下萨克森州最东部的一个县，德国人口最少的县，首府吕肖。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "吕肖-丹嫩贝格县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%90%95%E8%82%96-%E4%B8%B9%E5%AB%A9%E8%B4%9D%E6%A0%BC%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

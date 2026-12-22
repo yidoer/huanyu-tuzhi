@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-03-007",
+  "name": "安吉斯特里岛",
+  "alias": "Agistri",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.3412,
+    37.6936
+  ],
+  "status": "草稿",
+  "summary": "安吉斯特里岛（）是希腊的岛屿，位于萨罗尼科斯湾，属于萨罗尼科斯群岛的一部分，长6公里、宽3公里，面积13.367平方公里，最高点海拔高度294米，2021年人口1,131。",
+  "stats": {
+    "面积": "13.367 平方千米",
+    "人口": "1,131 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "安吉斯特里岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%90%89%E6%96%AF%E7%89%B9%E9%87%8C%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

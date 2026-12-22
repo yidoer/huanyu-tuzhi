@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-83-017",
+  "name": "森讷堡市镇",
+  "alias": "Sønderborg",
+  "level": "city",
+  "parent": "DK-83",
+  "center": [
+    9.7794,
+    54.9539
+  ],
+  "status": "草稿",
+  "summary": "森讷堡市镇（、）是丹麦的一个市镇，包括日德兰半岛东南部和阿尔斯岛，属南丹麦大区。面积496.57平方公里，2009年人口76,793人。",
+  "stats": {
+    "面积": "496.57 平方千米",
+    "人口": "76,793 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "森讷堡市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A3%AE%E8%AE%B7%E5%A0%A1%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

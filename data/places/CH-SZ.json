@@ -1,0 +1,124 @@
+{
+  "adcode": "CH-SZ",
+  "name": "Schwyz",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    8.7567,
+    47.0618
+  ],
+  "status": "草稿",
+  "summary": "瑞士中部的一个州，首府施维茨，为瑞士邦联创始三州之一。面积 908 平方千米，2006 年人口 138,832，官方语言德语。州境大部分位于四州湖右岸、苏黎世湖南岸与楚格湖南岸，境内多丘陵、森林与农地，经济以农林畜牧业和旅游业为主。",
+  "stats": {
+    "首府": "施维茨",
+    "面积": "908 平方千米",
+    "人口": "138,832（2006 年）",
+    "加入联邦": "1291 年",
+    "官方语言": "德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "施维茨州为瑞士邦联创始三个州份之一，另外两个为乌里州及翁特瓦尔登州。三州领袖于 1291 年 8 月 1 日在琉森湖畔的吕特利缔结盟约，以抵抗神圣罗马帝国哈布斯堡王朝的控制，是瑞士建国之始。\n\n瑞士国旗的设计采用施维茨州红底白十字的徽章作蓝本，瑞士的德语国名 Schweiz 亦从施维茨（Schwyz）演变而来。第二次世界大战期间，施维茨十字瑞士军刀被美国大批量采购，供应美国陆军消费合作社与海军、空军；因战时美军遍布世界各地，这种军刀随之在世界范围内广泛传播。",
+  "timeline": [
+    {
+      "period": "1291年8月1日",
+      "event": "乌里、施维茨、翁特瓦尔登三州领袖在琉森湖畔的吕特利缔结盟约，以抵抗哈布斯堡王朝的控制，被视为瑞士建国之始。",
+      "source": "https://zh.wikipedia.org/wiki/施维茨州"
+    },
+    {
+      "period": "1848年",
+      "event": "施维茨州在国民院选举中划分为南、北两个选区。",
+      "source": "https://zh.wikipedia.org/wiki/施维茨州"
+    },
+    {
+      "period": "1881年",
+      "event": "该州在国民院选举中的席次增加为三席。",
+      "source": "https://zh.wikipedia.org/wiki/施维茨州"
+    },
+    {
+      "period": "2003年",
+      "event": "该州在国民院选举中的席次增加为四席。",
+      "source": "https://zh.wikipedia.org/wiki/施维茨州"
+    }
+  ],
+  "layout": "州境大部分位于四州湖右岸（东侧）、苏黎世湖左岸（南岸）与楚格湖南岸，与以上三湖及其他州交界；境内还完全包含劳厄茨湖、锡尔湖与韦吉塔尔湖。主要溪流有穆奥塔河、锡尔河及其支流阿尔普溪、大沟溪、明斯特溪，以及韦吉塔尔河；地势丘陵起伏，遍布森林与农地。全州划分为 6 个区、30 个市镇，经济以农林畜牧业及旅游业为主，世界知名的瑞士军刀品牌维氏总部设于州内的伊巴赫。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "四州湖",
+      "level": "湖泊",
+      "where": "与州境相接",
+      "desc": "施维茨州大部分领土位于四州湖右岸（东侧），州界沿湖与其他州相接。",
+      "source": "https://zh.wikipedia.org/wiki/施维茨州"
+    },
+    {
+      "name": "锡尔湖",
+      "level": "湖泊",
+      "where": "州境内",
+      "desc": "州境完全包含的三个湖泊之一，另两个为劳厄茨湖与韦吉塔尔湖。",
+      "source": "https://zh.wikipedia.org/wiki/施维茨州"
+    },
+    {
+      "name": "劳厄茨湖",
+      "level": "湖泊",
+      "where": "州境内",
+      "desc": "州境完全包含的三个湖泊之一，条目亦以其俯瞰景致配图。",
+      "source": "https://zh.wikipedia.org/wiki/施维茨州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-SZ-001",
+      "name": "艾因西德伦"
+    },
+    {
+      "adcode": "CH-SZ-002",
+      "name": "盖尔绍"
+    },
+    {
+      "adcode": "CH-SZ-003",
+      "name": "Höfe"
+    },
+    {
+      "adcode": "CH-SZ-004",
+      "name": "Küssnacht"
+    },
+    {
+      "adcode": "CH-SZ-005",
+      "name": "March"
+    },
+    {
+      "adcode": "CH-SZ-006",
+      "name": "Schwyz"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "施维茨州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/施维茨州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

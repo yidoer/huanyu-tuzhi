@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-37",
+  "name": "多莱尼斯凯托普利采",
+  "alias": "Dolenjske Toplice",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.0331,
+    45.7243
+  ],
+  "status": "草稿",
+  "summary": "多莱尼斯凯托普利采是斯洛文尼亚南部多莱尼斯凯托普利采市镇的聚居地及其行政中心，居民约900人。所属市镇面积为110.2平方公里，2002年整个市镇人口3298人，人口密度约每平方公里30人。",
+  "stats": {
+    "人口": "约 900",
+    "市镇面积": "110.2 平方公里",
+    "市镇人口": "3298（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多莱尼斯凯托普利采",
+      "url": "https://zh.wikipedia.org/wiki/多莱尼斯凯托普利采",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-GE-030",
+  "name": "奈梅亨",
+  "alias": "Nijmegen",
+  "level": "city",
+  "parent": "NL-GE",
+  "center": [
+    5.8368,
+    51.8385
+  ],
+  "status": "草稿",
+  "summary": "奈梅亨（，；位于荷兰东部，靠近德国边陲，人口约18万。奈梅亨是海尔德兰省第一大城市，也是荷兰历史最悠久的城市。欧洲著名研究型院校拉德堡德大学即坐落于此。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奈梅亨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%88%E6%A2%85%E4%BA%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

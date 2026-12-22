@@ -1,0 +1,36 @@
+{
+  "adcode": "DE-SN-004",
+  "name": "矿山县 (德国)",
+  "alias": "Erzgebirgskreis",
+  "level": "city",
+  "parent": "DE-SN",
+  "center": [
+    12.9451,
+    50.6089
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-26"
+}

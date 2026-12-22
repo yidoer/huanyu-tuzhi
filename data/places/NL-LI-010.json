@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-LI-010",
+  "name": "海尔伦",
+  "alias": "Heerlen",
+  "level": "city",
+  "parent": "NL-LI",
+  "center": [
+    5.9694,
+    50.8933
+  ],
+  "status": "草稿",
+  "summary": "海尔伦（）是荷兰的城市和市镇，位于该国东南部，由林堡省负责管辖，面积45.5平方公里，该地区自6,000年前有人类居住，2007年人口90,125，人口密度为每平方公里1,965人。",
+  "stats": {
+    "面积": "45.5 平方千米",
+    "人口": "90,125 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海尔伦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%B0%94%E4%BC%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

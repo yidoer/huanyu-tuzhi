@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-12-007",
+  "name": "莱希亚",
+  "alias": "Laihia",
+  "level": "city",
+  "parent": "FI-12",
+  "center": [
+    22.0272,
+    62.8821
+  ],
+  "status": "草稿",
+  "summary": "莱希亚是芬兰的城镇，位于该国西部，由博滕区负责管辖，距离瓦萨25公里，始建于1576年，面积508.38平方公里，2013年人口8,028，人口密度为每平方公里15.92人。",
+  "stats": {
+    "面积": "508.38 平方千米",
+    "人口": "8,028 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱希亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E5%B8%8C%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

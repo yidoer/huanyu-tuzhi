@@ -1,0 +1,155 @@
+{
+  "adcode": "ES-19",
+  "name": "穆尔西亚自治区",
+  "alias": "Región de Murcia",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -1.4852,
+    38.0021
+  ],
+  "status": "草稿",
+  "summary": "穆尔西亚地区通称穆尔西亚自治区，位于西班牙东南部地中海沿岸，是西班牙 17 个自治区之一，首府穆尔西亚。面积 11314 平方千米，占西班牙领土的 2.2%，2016 年人口 146.5 万。流经区内的主要河流有蒙多河、穆拉河与瓜达伦廷河。",
+  "stats": {
+    "首府": "穆尔西亚",
+    "面积": "11,314 平方千米（占西班牙领土的 2.2%）",
+    "人口": "1,464,847（2016 年，第 10 位）",
+    "官方语言": "西班牙语",
+    "成立": "1982 年 6 月 9 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "穆尔西亚地区于 1982 年 6 月 9 日成立自治区。区内的文化景观兼有天主教卡斯蒂利亚与安达卢斯穆斯林两重传统：莫拉塔利亚城堡建于格拉纳达王国时期，穆拉城堡为穆斯林建筑，曾历经多次毁坏和翻修。\n\n据 1900 年以来的统计序列，区内人口在 1900 年为 577,987 人，1950 年为 756,721 人，1981 年为 955,498 人，1991 年为 1,045,601 人，2001 年为 1,197,646 人，2011 年为 1,462,128 人，2017 年为 1,472,949 人。",
+  "timeline": [
+    {
+      "period": "1900 年",
+      "event": "区内人口为 577,987 人。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "period": "1982 年 6 月 9 日",
+      "event": "穆尔西亚地区成立自治区。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "period": "2013 年",
+      "event": "人口普查显示区内 15.69% 的人口是外国移民，比例位列西班牙第三。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "period": "2016 年 1 月",
+      "event": "穆尔西亚市人口 441,003 人，为区内人口最多的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "period": "2017 年",
+      "event": "区内人口为 1,472,949 人。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    }
+  ],
+  "layout": "自治区位于西班牙东南部地中海沿岸，总面积 11314 平方公里，占西班牙领土的 2.2%，流经该地区的主要河流有蒙多河、穆拉河以及瓜达伦廷河。首府穆尔西亚，其余主要市镇有卡塔赫纳、洛尔卡、莫利纳德塞古拉、阿尔坎塔里利亚等。交通方面，莫夕亚-圣哈维尔机场是穆尔西亚地区的主要机场；阿利坎特-埃尔切机场虽然不在穆尔西亚地区，但仍是旅游观光者来访的主要机场，卡塔赫纳另设有港口。",
+  "customs": "区内人口中外籍移民比例较高：2013 年的人口普查显示，穆尔西亚地区 15.69% 的人口是外国移民，移民比例位列西班牙第三，位于巴利阿里群岛和巴伦西亚自治区之后；2007 年的数据显示，移民主要来自摩洛哥、厄瓜多尔、英国、玻利维亚和哥伦比亚。宗教方面，卡拉瓦卡德拉克鲁斯是一座宗教城市，传说保有真十字架碎片。",
+  "sights": [
+    {
+      "name": "莫夕亚主教座堂",
+      "level": "教堂",
+      "where": "穆尔西亚",
+      "desc": "自治区首府穆尔西亚的主要景点；穆尔西亚也是一座大学城。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "name": "卡塔赫纳的剧院与罗马遗迹",
+      "level": "罗马遗迹",
+      "where": "卡塔赫纳",
+      "desc": "自治区第二大城市卡塔赫纳的主要景点有剧院和罗马时代的遗迹。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "name": "洛尔卡城堡",
+      "level": "城堡",
+      "where": "洛尔卡",
+      "desc": "洛尔卡为中世纪城镇，以城堡遗迹而闻名。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "name": "莫拉塔利亚城堡",
+      "level": "城堡",
+      "where": "莫拉塔利亚",
+      "desc": "建于格拉纳达王国时期。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "name": "穆拉城堡",
+      "level": "城堡",
+      "where": "穆拉",
+      "desc": "穆斯林建筑，曾历经多次毁坏和翻修。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "name": "卡拉瓦卡德拉克鲁斯",
+      "level": "宗教城市",
+      "where": "穆尔西亚自治区",
+      "desc": "宗教城市，传说保有真十字架碎片。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "圣依西多禄",
+      "era": "560—636 年",
+      "note": "教会圣人和神学家，出生于卡塔赫纳。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "name": "伊本·阿拉比",
+      "era": "1165—1240 年",
+      "note": "安达卢西亚的苏菲派神秘主义者。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "name": "胡安·德拉谢尔瓦",
+      "era": "1895—1936 年",
+      "note": "土木工程师、飞行员和航空工程师，最著名的成就是在 1920 年发明自转旋翼机。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    },
+    {
+      "name": "米格尔·安赫尔·洛佩斯",
+      "era": "1988 年出生",
+      "note": "田径运动员，主攻 20 公里竞走，曾获 2015 年世界田径锦标赛男子 20 公里竞走冠军。",
+      "source": "https://zh.wikipedia.org/wiki/穆尔西亚自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-19-001",
+      "name": "穆尔西亚省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "穆尔西亚自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/穆尔西亚自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

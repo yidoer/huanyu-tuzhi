@@ -1,0 +1,96 @@
+{
+  "adcode": "RS-11",
+  "name": "Branicevo District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    21.5295,
+    44.465
+  ],
+  "status": "草稿",
+  "summary": "布拉尼切沃区是塞尔维亚东部的行政区，行政中心为波扎雷瓦茨。该区北临多瑙河，东北与罗马尼亚相望，面积为3,865平方公里，2022年人口数量为156,367人。全区包括一个城市和七个市镇，共189个聚居地。",
+  "stats": {
+    "行政中心": "波扎雷瓦茨",
+    "面积": "3,865 平方公里",
+    "人口": "156,367（2022 年）",
+    "人口密度": "40.5 人/平方公里",
+    "下辖": "1 个城市、7 个市镇，189 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "布拉尼切沃区的范围包括一个城市和七个市镇：波扎雷瓦茨（城市）、戈卢巴茨、库切沃、小茨尔尼切、彼得罗瓦茨、大格拉迪什泰、扎巴里、扎古比察。全区共有189个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-11-001",
+      "name": "戈卢巴茨"
+    },
+    {
+      "adcode": "RS-11-002",
+      "name": "Kucevo Municipality"
+    },
+    {
+      "adcode": "RS-11-003",
+      "name": "Malo Crnice Municipality"
+    },
+    {
+      "adcode": "RS-11-004",
+      "name": "Petrovac-na-Mlavi Municipality"
+    },
+    {
+      "adcode": "RS-11-005",
+      "name": "Pozarevac City"
+    },
+    {
+      "adcode": "RS-11-006",
+      "name": "Veliko Gradiste Municipality"
+    },
+    {
+      "adcode": "RS-11-007",
+      "name": "Zabari Municipality"
+    },
+    {
+      "adcode": "RS-11-008",
+      "name": "Zagubica Municipality"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布拉尼切沃区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布拉尼切沃区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

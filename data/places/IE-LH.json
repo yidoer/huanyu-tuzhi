@@ -1,0 +1,69 @@
+{
+  "adcode": "IE-LH",
+  "name": "劳斯郡",
+  "alias": "Louth",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -6.4141,
+    53.9097
+  ],
+  "status": "草稿",
+  "summary": "劳斯郡位于爱尔兰岛东岸，北邻北爱尔兰，历史上属伦斯特省，俗称「小郡」（The Wee County）。面积 820 平方千米，2016 年人口 128,884 人，首府为邓多克。",
+  "stats": {
+    "郡治": "邓多克",
+    "面积": "820 平方千米（infobox 作 826，32 郡中第 32）",
+    "人口": "128,884（2016 年；infobox 作 2016 年 122,897）",
+    "历史省份": "伦斯特省",
+    "车辆牌照": "LH"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "劳斯郡位于爱尔兰岛东岸，北邻北爱尔兰，历史上属伦斯特省，郡治为邓多克。下议院选区为劳斯，属欧盟议会东选区。",
+  "customs": "劳斯郡俗称「小郡」（The Wee County），郡训为爱尔兰语 Lugh sáimh-ioldánach，意为「技艺同样精湛的 Lugh」。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-LH-001",
+      "name": "Ardee"
+    },
+    {
+      "adcode": "IE-LH-002",
+      "name": "德罗赫达"
+    },
+    {
+      "adcode": "IE-LH-003",
+      "name": "邓多克"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "劳斯郡",
+      "url": "https://zh.wikipedia.org/wiki/劳斯郡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

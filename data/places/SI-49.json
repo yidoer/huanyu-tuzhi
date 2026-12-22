@@ -1,0 +1,43 @@
+{
+  "adcode": "SI-49",
+  "name": "城堡",
+  "alias": "Grad",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.0949,
+    46.7941
+  ],
+  "status": "草稿",
+  "summary": "城堡是中世纪欧洲、中东地区、北非、印度北部和日本的一种军事和生活建筑，集合了要塞和宫殿两种功能，专指“自给自足的领主私人武装住所”。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "城堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%8E%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

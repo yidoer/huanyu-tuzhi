@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-26-008",
+  "name": "西美昂诺夫格勒",
+  "alias": "Simeonovgrad",
+  "level": "city",
+  "parent": "BG-26",
+  "center": [
+    25.8676,
+    42.0474
+  ],
+  "status": "草稿",
+  "summary": "西美昂诺夫格勒是保加利亚的城镇，位于该国南部马里查河畔，由哈斯科沃州负责管辖，海拔高度80米，2009年人口7,049，居民主要信奉东正教。",
+  "stats": {
+    "人口": "7,049 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "西美昂诺夫格勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%BE%8E%E6%98%82%E8%AF%BA%E5%A4%AB%E6%A0%BC%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

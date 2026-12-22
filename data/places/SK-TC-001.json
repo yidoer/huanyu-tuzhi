@@ -1,0 +1,36 @@
+{
+  "adcode": "SK-TC-001",
+  "name": "District of Bonovce nad Bebra*",
+  "alias": "",
+  "level": "city",
+  "parent": "SK-TC",
+  "center": [
+    18.2558,
+    48.7572
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-26"
+}

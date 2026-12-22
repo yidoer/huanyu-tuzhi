@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-18-001",
+  "name": "阿斯科拉",
+  "alias": "Askola",
+  "level": "city",
+  "parent": "FI-18",
+  "center": [
+    25.6142,
+    60.5425
+  ],
+  "status": "草稿",
+  "summary": "阿斯科拉（）是芬兰新地区的市镇，位于该国南部波尔沃河下游，始建于1896年，面积218平方公里，2013年人口4,988，人口密度为每平方公里23.48人。",
+  "stats": {
+    "面积": "218 平方千米",
+    "人口": "4,988 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿斯科拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%AF%E7%A7%91%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

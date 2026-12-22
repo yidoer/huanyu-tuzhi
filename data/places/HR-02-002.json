@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-02-002",
+  "name": "克拉涅茨",
+  "alias": "Grad Klanjec",
+  "level": "city",
+  "parent": "HR-02",
+  "center": [
+    15.7493,
+    46.0338
+  ],
+  "status": "草稿",
+  "summary": "克拉涅茨是克罗地亚的城镇，位于该国西北部，毗邻与斯洛文尼亚接壤的边境，由克拉皮纳-扎戈列县负责管辖，面积26平方公里，该镇在1929至1991年期间由南斯拉夫负责管治，2011年人口2,915。",
+  "stats": {
+    "面积": "26 平方千米",
+    "人口": "2,915 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克拉涅茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E6%B6%85%E8%8C%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-29",
+  "name": "代斯特尔尼克",
+  "alias": "Destrnik",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.8804,
+    46.4834
+  ],
+  "status": "草稿",
+  "summary": "代斯特尔尼克是斯洛文尼亚东北部代斯特尔尼克市镇的一个聚居地及其行政中心，位于普图伊北部的斯洛文尼亚山丘地带。当地传统上属于下施蒂里亚地区，现包含在波德拉夫统计区。面积0.6平方公里，2002年人口192人，海拔339.7米。",
+  "stats": {
+    "面积": "0.6 平方公里",
+    "人口": "192（2002年）",
+    "海拔": "339.7 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "代斯特尔尼克",
+      "url": "https://zh.wikipedia.org/wiki/代斯特尔尼克",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

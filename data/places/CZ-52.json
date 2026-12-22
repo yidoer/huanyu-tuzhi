@@ -1,0 +1,100 @@
+{
+  "adcode": "CZ-52",
+  "name": "赫拉德茨-克拉洛韦州",
+  "alias": "Královéhradecký kraj",
+  "level": "province",
+  "parent": "203",
+  "center": [
+    15.8665,
+    50.3836
+  ],
+  "status": "草稿",
+  "summary": "赫拉德茨-克拉洛韦州位于捷克东北部的波希米亚地区，面积 4,759 平方千米，2019 年人口 551,021。州府为赫拉德茨-克拉洛韦，全州下分 5 个县，州域最高点海拔 1,603 米。",
+  "stats": {
+    "州府": "赫拉德茨-克拉洛韦",
+    "面积": "4,759 平方千米",
+    "人口": "551,021（2019 年）",
+    "下辖": "5 个县",
+    "最高点": "1,603 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "赫拉德茨-克拉洛韦州位于波希米亚的东北部，历史上属于波希米亚。捷克共和国 1993 年 1 月 1 日独立后初期实行七州一市，波希米亚地区分为东西南北中五州，摩拉维亚地区分为南北两州，首都布拉格为直辖市。\n\n2000 年 1 月 1 日起正式施行新的行政区划，全国依照波希米亚、摩拉维亚和西里西亚三个传统地区分为 13 州和布拉格直辖市，共 14 个一级行政区，赫拉德茨-克拉洛韦州为其中之一，州府设在赫拉德茨-克拉洛韦，全州下分 5 个县。",
+  "timeline": [
+    {
+      "period": "1993年1月1日",
+      "event": "捷克共和国独立，初期实行七州一市。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "1999年",
+      "event": "行政改革后县的重要性降低，其主要行政功能转移至某些指定的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2000年1月1日",
+      "event": "新的行政区划正式施行，赫拉德茨-克拉洛韦州设立。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    }
+  ],
+  "layout": "州府为赫拉德茨-克拉洛韦，全州下分 5 个县。州域位于波希米亚的东北部，最高点海拔 1,603 米。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CZ-52-001",
+      "name": "赫拉德茨克拉洛韦县"
+    },
+    {
+      "adcode": "CZ-52-002",
+      "name": "伊钦县"
+    },
+    {
+      "adcode": "CZ-52-003",
+      "name": "纳霍德县"
+    },
+    {
+      "adcode": "CZ-52-004",
+      "name": "科内日诺河畔里赫诺夫县"
+    },
+    {
+      "adcode": "CZ-52-005",
+      "name": "特鲁特诺夫县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM1（Czech Office for Surveying，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "赫拉德茨-克拉洛韦州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/赫拉德茨-克拉洛韋州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "捷克行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷克行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

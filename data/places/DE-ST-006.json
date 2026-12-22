@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-ST-006",
+  "name": "萨勒河畔哈雷",
+  "alias": "Halle (Saale), Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-ST",
+  "center": [
+    11.9685,
+    51.4798
+  ],
+  "status": "草稿",
+  "summary": "萨勒河畔哈雷（，），简称哈雷，又称-{zh-cn:哈勒; zh-tw:哈雷}-，是一个位于萨勒河畔的非县辖城市。城市居民约23万9千人（2018年），是萨克森-安哈尔特州人口较多的大城市之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨勒河畔哈雷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%8B%92%E6%B2%B3%E7%95%94%E5%93%88%E9%9B%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,189 @@
+{
+  "adcode": "HR-16",
+  "name": "Vukovar-Syrmia",
+  "alias": "",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    18.8843,
+    45.1737
+  ],
+  "status": "草稿",
+  "summary": "武科瓦尔-斯里耶姆县位于克罗地亚最东部，东邻塞尔维亚，南邻波黑，首府武科瓦尔。正文记面积 2,448 平方公里、2001 年人口 204,768 人；下分五市、二十六镇，县议会有 41 席。信息框另记海拔 78–224 米。",
+  "stats": {
+    "首府": "武科瓦尔",
+    "面积": "2,448 平方千米（信息框作 2,454）",
+    "人口": "204,768（2001 年）；信息框作 180,117（2011 年）",
+    "下辖": "五市、二十六镇",
+    "海拔": "78–224 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于克罗地亚最东部，东邻塞尔维亚、南邻波黑。全县下分五市、二十六镇，县议会有 41 席。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "武科瓦尔县政厅",
+      "level": "历史建筑",
+      "where": "武科瓦尔",
+      "desc": "条目信息框的县景照片即位于武科瓦尔的县政厅（Županijska palača）。",
+      "source": "https://zh.wikipedia.org/wiki/武科瓦爾-斯里耶姆縣"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-16-001",
+      "name": "伊洛克"
+    },
+    {
+      "adcode": "HR-16-002",
+      "name": "Grad Otok"
+    },
+    {
+      "adcode": "HR-16-003",
+      "name": "温科夫齐"
+    },
+    {
+      "adcode": "HR-16-004",
+      "name": "武科瓦尔"
+    },
+    {
+      "adcode": "HR-16-005",
+      "name": "茹帕尼亚"
+    },
+    {
+      "adcode": "HR-16-006",
+      "name": "Općina Andrijaševci"
+    },
+    {
+      "adcode": "HR-16-007",
+      "name": "Općina Babina Greda"
+    },
+    {
+      "adcode": "HR-16-008",
+      "name": "Općina Bogdanovci"
+    },
+    {
+      "adcode": "HR-16-009",
+      "name": "Općina Borovo"
+    },
+    {
+      "adcode": "HR-16-010",
+      "name": "Općina Bošnjaci"
+    },
+    {
+      "adcode": "HR-16-011",
+      "name": "Općina Cerna"
+    },
+    {
+      "adcode": "HR-16-012",
+      "name": "Općina Drenovci"
+    },
+    {
+      "adcode": "HR-16-013",
+      "name": "Općina Gradište"
+    },
+    {
+      "adcode": "HR-16-014",
+      "name": "Općina Gunja"
+    },
+    {
+      "adcode": "HR-16-015",
+      "name": "Općina Ivankovo"
+    },
+    {
+      "adcode": "HR-16-016",
+      "name": "Općina Jarmina"
+    },
+    {
+      "adcode": "HR-16-017",
+      "name": "Općina Lovas"
+    },
+    {
+      "adcode": "HR-16-018",
+      "name": "Općina Markušica"
+    },
+    {
+      "adcode": "HR-16-019",
+      "name": "Općina Negoslavci"
+    },
+    {
+      "adcode": "HR-16-020",
+      "name": "Općina Nijemci"
+    },
+    {
+      "adcode": "HR-16-021",
+      "name": "Općina Nuštar"
+    },
+    {
+      "adcode": "HR-16-022",
+      "name": "Općina Privlaka"
+    },
+    {
+      "adcode": "HR-16-023",
+      "name": "Općina Stari Jankovci"
+    },
+    {
+      "adcode": "HR-16-024",
+      "name": "Općina Stari Mikanovci"
+    },
+    {
+      "adcode": "HR-16-025",
+      "name": "Općina Tompojevci"
+    },
+    {
+      "adcode": "HR-16-026",
+      "name": "Općina Tordinci"
+    },
+    {
+      "adcode": "HR-16-027",
+      "name": "Općina Tovarnik"
+    },
+    {
+      "adcode": "HR-16-028",
+      "name": "Općina Trpinja"
+    },
+    {
+      "adcode": "HR-16-029",
+      "name": "Općina Vođinci"
+    },
+    {
+      "adcode": "HR-16-030",
+      "name": "Općina Vrbanja"
+    },
+    {
+      "adcode": "HR-16-031",
+      "name": "Općina Štitar"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "武科瓦尔-斯里耶姆县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/武科瓦爾-斯里耶姆縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,55 @@
+{
+  "adcode": "LT-UT",
+  "name": "乌泰纳县",
+  "alias": "Utena County",
+  "level": "province",
+  "parent": "440",
+  "center": [
+    25.6992,
+    55.4793
+  ],
+  "status": "草稿",
+  "summary": "乌泰纳县是立陶宛十个县份之一，位于该国东北部，与白俄罗斯、拉脱维亚接壤。面积 7,191 平方千米，2020 年人口 130,613 人，首府乌泰纳，下辖 6 个市镇。",
+  "stats": {
+    "首府": "乌泰纳",
+    "面积": "7,191 平方千米（占全国总面积 11%）",
+    "人口": "130,613（2020 年，十县中第九，占全国 5.0%）",
+    "市镇数": "6",
+    "邻国": "白俄罗斯、拉脱维亚"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2010 年 7 月 1 日",
+      "event": "立陶宛撤销县级行政机构，乌泰纳县此后仅保留为领土及统计单位。",
+      "source": "https://zh.wikipedia.org/wiki/烏泰納縣"
+    }
+  ],
+  "layout": "乌泰纳县位于立陶宛东北部，与白俄罗斯、拉脱维亚接壤。全县下设 6 个市镇：阿尼克什奇艾区、伊格纳利纳区、莫莱泰区、乌泰纳区、维萨吉纳斯、扎拉赛区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LTU ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LTU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌泰纳县",
+      "url": "https://zh.wikipedia.org/wiki/烏泰納縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

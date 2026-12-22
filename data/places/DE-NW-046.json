@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-NW-046",
+  "name": "索林根",
+  "alias": "Solingen, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    7.0661,
+    51.1625
+  ],
+  "status": "草稿",
+  "summary": "索林根（，）是德国北莱茵-威斯特法伦州杜塞尔多夫行政区的非县辖城市，面积89.54平方千米，人口为人。索林根自中世纪以来因锻造高品质刀剑、剪刀等刀具而闻名，因此又称“刀具之城”（Klingenstadt）；",
+  "stats": {
+    "面积": "89.54 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "索林根 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E6%9E%97%E6%A0%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

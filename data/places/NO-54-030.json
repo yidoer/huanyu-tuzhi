@@ -1,0 +1,36 @@
+{
+  "adcode": "NO-54-030",
+  "name": "斯尔沃于",
+  "alias": "Skjervøy",
+  "level": "city",
+  "parent": "NO-54",
+  "center": [
+    20.686,
+    70.0698
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-26"
+}

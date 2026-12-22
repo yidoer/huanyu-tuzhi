@@ -1,0 +1,36 @@
+{
+  "adcode": "DE-BY-042",
+  "name": "英戈尔施塔",
+  "alias": "Ingolstadt, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    11.3948,
+    48.7552
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-26"
+}

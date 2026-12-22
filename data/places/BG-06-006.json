@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-06-006",
+  "name": "梅兹德拉",
+  "alias": "Mezdra",
+  "level": "city",
+  "parent": "BG-06",
+  "center": [
+    23.6861,
+    43.1409
+  ],
+  "status": "草稿",
+  "summary": "梅兹德拉是保加利亚的城镇，位于该国西北部伊斯克尔河左岸，距离首府弗拉察14公里，由弗拉察州负责管辖，海拔高度214米，2009年人口10,896。",
+  "stats": {
+    "人口": "10,896 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "梅兹德拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E5%85%B9%E5%BE%B7%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-BY-070",
+  "name": "帕绍",
+  "alias": "Passau, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    13.4152,
+    48.5821
+  ],
+  "status": "草稿",
+  "summary": "帕绍（，）是德国巴伐利亚州下巴伐利亚行政区的非县辖城市，也是帕绍县的县治，面积69.56平方千米，人口为人，是下巴伐利亚行政区仅次于兰茨胡特的第二大城市。",
+  "stats": {
+    "面积": "69.56 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "帕绍 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E7%BB%8D",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

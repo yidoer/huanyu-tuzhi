@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-SH-021",
+  "name": "石勒苏益格-弗伦斯堡县",
+  "alias": "Schleswig-Flensburg",
+  "level": "city",
+  "parent": "DE-SH",
+  "center": [
+    9.5116,
+    54.6276
+  ],
+  "status": "草稿",
+  "summary": "石勒苏益格-弗伦斯堡县（Kreis Schleswig-Flensburg）是德国石勒苏益格-荷尔斯泰因州面积第二大的县，仅次于伦茨堡-埃肯弗德县，首府石勒苏益格。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "石勒苏益格-弗伦斯堡县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%8B%92%E8%8B%8F%E7%9B%8A%E6%A0%BC-%E5%BC%97%E4%BC%A6%E6%96%AF%E5%A0%A1%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

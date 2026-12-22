@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-22",
+  "name": "哈尔吉塔县",
+  "alias": "Harghita",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    25.5565,
+    46.5493
+  ],
+  "status": "草稿",
+  "summary": "哈尔吉塔县位于罗马尼亚中部，属特兰西瓦尼亚历史地区与中部发展地区，首府为米耶尔库雷亚丘克。面积 6,639 平方公里，2011 年人口 302,432 人，是全国匈牙利人比重最高的县，占 85.21%。",
+  "stats": {
+    "首府": "米耶尔库雷亚丘克",
+    "面积": "6,639 平方公里",
+    "人口": "302,432（2011 年）",
+    "历史地区": "特兰西瓦尼亚",
+    "发展地区": "中部"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 4 市、5 镇、49 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哈爾吉塔縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/哈爾吉塔縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

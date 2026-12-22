@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-ST-002",
+  "name": "安哈尔特-比特费尔德县",
+  "alias": "Anhalt-Bitterfeld",
+  "level": "city",
+  "parent": "DE-ST",
+  "center": [
+    12.1391,
+    51.7822
+  ],
+  "status": "草稿",
+  "summary": "安哈尔特-比特费尔德县（Landkreis Anhalt-Bitterfeld）是德国萨克森-安哈尔特州的一个县，组建于2007年7月1日，首府克滕。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "安哈尔特-比特费尔德县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%93%88%E5%B0%94%E7%89%B9-%E6%AF%94%E7%89%B9%E8%B4%B9%E5%B0%94%E5%BE%B7%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

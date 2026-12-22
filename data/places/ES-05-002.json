@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-05-002",
+  "name": "布尔戈斯省",
+  "alias": "Burgos",
+  "level": "city",
+  "parent": "ES-05",
+  "center": [
+    -3.5861,
+    42.3686
+  ],
+  "status": "草稿",
+  "summary": "布尔戈斯省（）是西班牙北部卡斯蒂利亚-莱昂自治区的一个省份，与帕伦西亚省、阿维拉省、比斯开省、索里亚省、塞哥维亚省、拉里奥哈省、巴利亚多利德省为邻。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布尔戈斯省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%B0%94%E6%88%88%E6%96%AF%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

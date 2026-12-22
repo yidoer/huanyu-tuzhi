@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-1-003",
+  "name": "居辛县",
+  "alias": "Güssing",
+  "level": "city",
+  "parent": "AT-1",
+  "center": [
+    16.2984,
+    47.1027
+  ],
+  "status": "草稿",
+  "summary": "居辛县 （）是奥地利布尔根兰州的一个县。面积485.4平方公里，2001年人口27,199人。首府居辛，下分28市镇。",
+  "stats": {
+    "面积": "485.4 平方千米",
+    "人口": "27,199 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "居辛县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B1%85%E8%BE%9B%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

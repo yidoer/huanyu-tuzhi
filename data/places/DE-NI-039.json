@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-039",
+  "name": "维默河畔罗滕堡县",
+  "alias": "Rotenburg (Wümme)",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    9.3066,
+    53.2507
+  ],
+  "status": "草稿",
+  "summary": "维默河畔罗滕堡县（Landkreis Rotenburg (Wümme)）是德国下萨克森州东北部的一个县，位于不来梅、不来梅哈芬和汉堡之间，首府维默河畔罗滕堡。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "维默河畔罗滕堡县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E9%BB%98%E6%B2%B3%E7%95%94%E7%BD%97%E6%BB%95%E5%A0%A1%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

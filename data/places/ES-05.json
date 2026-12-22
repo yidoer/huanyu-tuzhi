@@ -1,0 +1,165 @@
+{
+  "adcode": "ES-05",
+  "name": "卡斯蒂利亚-莱昂自治区",
+  "alias": "Castilla y León",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -4.7818,
+    41.7542
+  ],
+  "status": "草稿",
+  "summary": "卡斯蒂利亚-莱昂自治区位于西班牙国土西北方，是西班牙面积最大的自治区，下辖阿维拉、布尔戈斯、帕伦西亚、塞戈维亚、索里亚、巴利亚多利德、莱昂、萨拉曼卡、萨莫拉九省，政府驻地为巴利亚多利德。面积94,223平方千米，1983年3月2日建立。",
+  "stats": {
+    "政府驻地": "巴利亚多利德（法律上无法定首府）",
+    "面积": "94,223 平方千米（西班牙第1位）",
+    "人口": "2,510,849（2005年）",
+    "下辖省份": "阿维拉、布尔戈斯、帕伦西亚、塞戈维亚、索里亚、巴利亚多利德、莱昂、萨拉曼卡、萨莫拉 9 省",
+    "建立": "1983年3月2日"
+  },
+  "climate": {
+    "气候类型": "大陆性气候",
+    "特征": "冬夏温差剧烈，干燥少雨"
+  },
+  "admin": "",
+  "history": "卡斯蒂利亚地名来源于西班牙语“城堡”（Castillo）一词。中世纪时，基督教贵族为抵御摩尔人，在这一带兴建了许多城堡，因而得名。10世纪初，此地建立了卡斯蒂利亚王国；1230年，这个王国把其西的莱昂王国合并进来，成为反抗摩尔人统治和实现西班牙统一的主要力量。其北部称为旧卡斯蒂利亚，即今天的卡斯蒂利亚-莱昂自治区。\n\n1921年，在比利亚拉尔战役四周年之际，桑坦德市议会主张建立一个由11个省组成的卡斯蒂利亚和莱昂联邦，这个想法在以后的日子里一直保持着。1931年底和1932年初，欧亨尼奥·梅里诺在莱昂拟定了一份文本，其中提出了卡斯蒂利亚-莱昂的区域主义基础，该文本发表在《莱昂日报》上。1983年3月2日自治区建立。",
+  "timeline": [
+    {
+      "period": "10世纪初",
+      "event": "此地建立了卡斯蒂利亚王国。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    },
+    {
+      "period": "1230年",
+      "event": "卡斯蒂利亚王国把其西的莱昂王国合并进来。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    },
+    {
+      "period": "1921年",
+      "event": "在比利亚拉尔战役四周年之际，桑坦德市议会主张建立一个由11个省组成的卡斯蒂利亚和莱昂联邦。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    },
+    {
+      "period": "1931年底—1932年初",
+      "event": "欧亨尼奥·梅里诺在莱昂拟定文本，提出卡斯蒂利亚-莱昂的区域主义基础，发表在《莱昂日报》上。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    },
+    {
+      "period": "1983年3月2日",
+      "event": "卡斯蒂利亚-莱昂自治区建立。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    }
+  ],
+  "layout": "自治区位于西班牙国土西北方，边缘多山，中部为海拔700米至900米的高平原，地形比较封闭。全境分九省，其中阿维拉、布尔戈斯、帕伦西亚、塞戈维亚、索里亚和巴利亚多利德六省属于卡斯蒂利亚王国历史地区，莱昂、萨拉曼卡和萨莫拉三省属于莱昂王国历史地区；自治区政府驻地为巴利亚多利德。高原上兴修水利、建造大型水库后出现大片灌区，使这里成为西班牙最大的粮仓。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "塞哥维亚输水道",
+      "level": "罗马大渡槽",
+      "where": "塞戈维亚",
+      "desc": "塞哥维亚的罗马大渡槽，是自治区重要的名胜古迹。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    },
+    {
+      "name": "塞哥维亚城堡",
+      "level": "城堡",
+      "where": "塞戈维亚",
+      "desc": "塞哥维亚的古堡，与罗马大渡槽同为当地名胜。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    },
+    {
+      "name": "阿维拉古城墙",
+      "level": "城墙",
+      "where": "阿维拉",
+      "desc": "阿维拉的古城墙，是自治区重要的名胜古迹。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    },
+    {
+      "name": "布尔戈斯大教堂",
+      "level": "主教座堂",
+      "where": "布尔戈斯",
+      "desc": "布尔戈斯的大教堂，是自治区重要的名胜古迹。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    },
+    {
+      "name": "萨拉曼卡大学城",
+      "level": "大学城",
+      "where": "萨拉曼卡",
+      "desc": "历史悠久的大学城，是自治区旅游业的重要依托。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "欧亨尼奥·梅里诺",
+      "era": "20世纪30年代",
+      "note": "1931年底至1932年初在莱昂拟定文本，提出卡斯蒂利亚-莱昂的区域主义基础，发表在《莱昂日报》上。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-05-001",
+      "name": "Avila"
+    },
+    {
+      "adcode": "ES-05-002",
+      "name": "布尔戈斯省"
+    },
+    {
+      "adcode": "ES-05-003",
+      "name": "Leon"
+    },
+    {
+      "adcode": "ES-05-004",
+      "name": "帕伦西亚省"
+    },
+    {
+      "adcode": "ES-05-005",
+      "name": "萨拉曼卡省"
+    },
+    {
+      "adcode": "ES-05-006",
+      "name": "塞哥维亚省"
+    },
+    {
+      "adcode": "ES-05-007",
+      "name": "索里亚省"
+    },
+    {
+      "adcode": "ES-05-008",
+      "name": "巴利亚多利德省"
+    },
+    {
+      "adcode": "ES-05-009",
+      "name": "萨莫拉省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡斯蒂利亚-莱昂自治区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-莱昂自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

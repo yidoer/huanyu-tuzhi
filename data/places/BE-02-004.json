@@ -1,0 +1,45 @@
+{
+  "adcode": "BE-02-004",
+  "name": "弗拉芒布拉班特省",
+  "alias": "Vlaams-Brabant",
+  "level": "city",
+  "parent": "BE-02",
+  "center": [
+    4.5749,
+    50.8701
+  ],
+  "status": "草稿",
+  "summary": "弗拉芒布拉班特省（，；，；，），比利时弗拉芒大区中部省份，省会鲁汶，面积2106km²，人口1162084（2021年）。",
+  "stats": {
+    "面积": "2,106 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BEL ADM2（Statistics Belgium，2015；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗拉芒布拉班特省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E8%8A%92%E5%B8%83%E6%8B%89%E7%8F%AD%E7%89%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

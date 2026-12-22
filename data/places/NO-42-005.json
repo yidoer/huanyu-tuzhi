@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-005",
+  "name": "埃维耶-霍尔恩内斯",
+  "alias": "Evje og Hornnes",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    7.7648,
+    58.5811
+  ],
+  "status": "草稿",
+  "summary": "埃维耶-霍尔恩内斯（）是挪威阿格德尔郡的一个市镇，行政中心为埃维耶村。市镇面积为587平方公里，人口数量为3,634人（2020年），人口密度为每平方公里6.6人。",
+  "stats": {
+    "面积": "587 平方千米",
+    "人口": "3,634 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃维耶-霍尔恩内斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E7%BB%B4%E8%80%B6-%E9%9C%8D%E5%B0%94%E6%81%A9%E5%86%85%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

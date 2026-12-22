@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-02-002",
+  "name": "拉彭兰塔",
+  "alias": "Lappeenranta",
+  "level": "city",
+  "parent": "FI-02",
+  "center": [
+    28.2616,
+    60.9739
+  ],
+  "status": "草稿",
+  "summary": "拉彭兰塔（，），是芬兰南卡累利阿区的城市及该区首府，位于芬兰最大的湖泊塞马湖南岸和俄罗斯边界之间。该市人口数量为72921（2018年9月），在芬兰市镇排名第13。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉彭兰塔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%BD%AD%E5%85%B0%E5%A1%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

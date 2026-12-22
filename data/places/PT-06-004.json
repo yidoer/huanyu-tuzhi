@@ -1,0 +1,43 @@
+{
+  "adcode": "PT-06-004",
+  "name": "科英布拉",
+  "alias": "Coimbra",
+  "level": "city",
+  "parent": "PT-06",
+  "center": [
+    -8.4744,
+    40.2462
+  ],
+  "status": "草稿",
+  "summary": "科英布拉（ 或 ），澳门又译告奄巴或哥英布拉，是葡萄牙的一个市镇。2011年人口普查的数据为143,397人，面积为。它是葡萄牙第四大城市中心，仅次于里斯本、波尔图和布拉加，也是科英布拉区和中央大区最大的城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科英布拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E8%8B%B1%E5%B8%83%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

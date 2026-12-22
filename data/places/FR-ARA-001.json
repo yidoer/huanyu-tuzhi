@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-ARA-001",
+  "name": "安省",
+  "alias": "Ain",
+  "level": "city",
+  "parent": "FR-ARA",
+  "center": [
+    5.3487,
+    46.0998
+  ],
+  "status": "草稿",
+  "summary": "安省（，；）是法国的一个省（编号01），省会布雷斯地区布尔格，与萨瓦省、上萨瓦省、罗讷省相邻，同瑞士毗连。安省拥有良好的交通网络（法国高速列车、高速公路），邻近里昂及日内瓦两大国际机场。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "安省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

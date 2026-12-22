@@ -1,0 +1,45 @@
+{
+  "adcode": "SE-M-004",
+  "name": "博斯塔德",
+  "alias": "Båstad",
+  "level": "city",
+  "parent": "SE-M",
+  "center": [
+    12.8193,
+    56.4134
+  ],
+  "status": "草稿",
+  "summary": "博斯塔德（）是瑞典斯科讷省博斯塔德市镇的城区。2010年有人口4,961人。",
+  "stats": {
+    "人口": "4,961 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博斯塔德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E6%96%AF%E5%A1%94%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-12-001",
+  "name": "伊索屈勒",
+  "alias": "Isokyrö",
+  "level": "city",
+  "parent": "FI-12",
+  "center": [
+    22.3423,
+    62.9739
+  ],
+  "status": "草稿",
+  "summary": "伊索屈勒（）是芬兰南博滕区的市镇，位于该国西部，始建于1785年，面积357平方公里，最高点海拔高度70米，2013年人口4,871，人口密度为每平方公里13.75人。",
+  "stats": {
+    "面积": "357 平方千米",
+    "人口": "4,871 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊索屈勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E7%B4%A2%E5%B1%88%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

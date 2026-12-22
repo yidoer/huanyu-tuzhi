@@ -1,0 +1,59 @@
+{
+  "adcode": "MK-79",
+  "name": "Vraneshtitsa",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.0475,
+    41.4989
+  ],
+  "status": "草稿",
+  "summary": "弗拉内什蒂察市镇是北马其顿的一个旧市镇，设立于 1996 年领土区划，废置于 2013 年行政区划改革，之后并入基切沃市镇。合并前行政中心为弗拉内什蒂察村，属西南统计区，面积 109.13 平方公里，2002 年人口 1,322 人。",
+  "stats": {
+    "统计区": "西南统计区",
+    "行政中心": "弗拉内什蒂察村",
+    "面积": "109.13 平方公里",
+    "人口": "1,322（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "弗拉内什蒂察市镇设立于 1996 年的领土区划，废置于 2013 年的行政区划改革，之后并入基切沃市镇。合并前该市镇的行政中心为弗拉内什蒂察村，属于西南统计区，面积为 109.13 平方公里，2002 年人口 1,322 人。",
+  "timeline": [
+    {
+      "period": "1996 年",
+      "event": "弗拉内什蒂察市镇在领土区划中设立",
+      "source": "https://zh.wikipedia.org/wiki/弗拉內什蒂察市鎮"
+    },
+    {
+      "period": "2013 年",
+      "event": "行政区划改革中废置，并入基切沃市镇",
+      "source": "https://zh.wikipedia.org/wiki/弗拉內什蒂察市鎮"
+    }
+  ],
+  "layout": "撤销前该市镇行政中心设在弗拉内什蒂察村。条目所列相邻单位为：北临奥斯洛梅伊市镇，东北面和东面是马其顿布罗德市镇，东南面是普拉斯尼察市镇，南面和西南面是德鲁戈沃市镇，西邻基切沃市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗拉内什蒂察市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗拉內什蒂察市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

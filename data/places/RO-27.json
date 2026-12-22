@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-27",
+  "name": "Maramures",
+  "alias": "",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    23.9798,
+    47.671
+  ],
+  "status": "草稿",
+  "summary": "马拉穆列什县位于罗马尼亚西北部，北邻乌克兰，属特兰西瓦尼亚历史地区与西北发展地区，首府为巴亚马雷。面积 6,304 平方公里，2006 年人口 516,562 人，在全国各县中排名第 17 位。",
+  "stats": {
+    "首府": "巴亚马雷",
+    "面积": "6,304 平方公里",
+    "人口": "516,562（2006 年）",
+    "历史地区": "特兰西瓦尼亚",
+    "发展地区": "西北"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 2 市、6 镇、62 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "馬拉穆列什縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/馬拉穆列什縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

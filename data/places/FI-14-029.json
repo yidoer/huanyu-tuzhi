@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-14-029",
+  "name": "上维耶斯卡",
+  "alias": "Ylivieska",
+  "level": "city",
+  "parent": "FI-14",
+  "center": [
+    24.6469,
+    64.0617
+  ],
+  "status": "草稿",
+  "summary": "上维耶斯卡（）是芬兰北博滕区的城市，位于该国西部，距离奥卢130公里，面积573.12平方公里，2012年人口14,307，其中约99%居民的母语是芬兰语。",
+  "stats": {
+    "面积": "573.12 平方千米",
+    "人口": "14,307 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "上维耶斯卡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%BB%B4%E8%80%B6%E6%96%AF%E5%8D%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-02",
+  "name": "阿拉德县",
+  "alias": "Arad",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    21.7568,
+    46.2729
+  ],
+  "status": "草稿",
+  "summary": "阿拉德县位于罗马尼亚西部，西邻匈牙利，属特兰西瓦尼亚历史地区与西部发展地区，首府为阿拉德。面积 7,754 平方公里，2011 年人口 409,072 人，人口密度约每平方公里 52 人。",
+  "stats": {
+    "首府": "阿拉德",
+    "面积": "7,754 平方公里",
+    "人口": "409,072（2011 年）",
+    "人口密度": "52 人/平方公里",
+    "发展地区": "西部"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 1 市、9 镇、68 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿拉德縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿拉德縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

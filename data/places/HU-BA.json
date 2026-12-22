@@ -1,0 +1,160 @@
+{
+  "adcode": "HU-BA",
+  "name": "Baranya",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    18.224,
+    46.0311
+  ],
+  "status": "草稿",
+  "summary": "巴兰尼亚州位于匈牙利南部，南邻克罗地亚，部分以德拉瓦河为界，首府佩奇。全州面积 4,429.59 平方公里，人口 386,441（2011 年）。北部为覆盖大片森林的梅切克山脉，中部是维拉尼山脉与巴兰尼亚山脉，东南部为平原。",
+  "stats": {
+    "首府": "佩奇",
+    "面积": "4,429.59 平方公里",
+    "人口": "386,441（2011 年）",
+    "规划统计区": "南外多瑙",
+    "最高点": "岑戈山（682 米）"
+  },
+  "climate": {
+    "气候类型": "大陆性气候与温带气候并存，并受地中海影响",
+    "总体特征": "该州气候比较特殊，融合了大陆性气候和温带气候，而匈牙利其他地方基本上都是大陆性气候，因此这里相比国内其他地方更加温和，冬季尤其明显；由于相对靠近地中海，该州也拥有匈牙利各州中最高的年均降雨量和较多的日照天数。"
+  },
+  "admin": "",
+  "history": "巴兰尼亚地区自古就有人居住，在马扎尔部落征服此地之前，这里主要居住的是斯拉夫人和阿瓦尔人。匈牙利国王伊什特万一世在这里建立了一个主教席位。\n\n1526 年，奥斯曼帝国占领该州，1689 年回归匈牙利，中世纪的边界一直保留到一战结束。根据新签订的《特里亚农条约》，该地区南部（约 1,163 平方公里）由南斯拉夫王国统治（如今归属于克罗地亚），其余的部分留在匈牙利境内。1950 年锡盖特堡和附近地区并入该州。",
+  "timeline": [
+    {
+      "period": "1526 年",
+      "event": "奥斯曼帝国占领该州。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    },
+    {
+      "period": "1689 年",
+      "event": "该地回归匈牙利，中世纪的边界一直保留到一战结束。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    },
+    {
+      "period": "第一次世界大战后",
+      "event": "依《特里亚农条约》，该地区南部约 1,163 平方公里由南斯拉夫王国统治（今属克罗地亚），其余部分留在匈牙利境内。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    },
+    {
+      "period": "1950 年",
+      "event": "锡盖特堡和附近地区并入该州。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    }
+  ],
+  "layout": "州境面积约 4,430 平方公里，占匈牙利国土总面积的 4.76%。北部是梅切克山脉，覆盖大片森林；中部主要是维拉尼山脉和巴兰尼亚山脉；东南部是平原地区。全州最高点为梅切克山脉的岑戈山，海拔 682 米。该州拥有丰富的矿泉水与地热温泉，匈牙利 98% 的煤炭资源也集中在这里。全州划分为 10 个区，下设 1 个州级市、13 个城镇、3 个大型村庄和 284 个村庄；首府佩奇是匈牙利第五大城市，人口超过 15 万，第二大城科姆洛不足 2.5 万人，该州三分之二的城镇（村庄）人口都在 500 人以下。",
+  "customs": "巴兰尼亚州的少数民族比例是匈牙利全国最高的，全国 34% 的德意志民族和 32% 的南斯拉夫民族住在该州境内。2011 年人口普查结果为：匈牙利人 84.97%、德意志人 6.67%、罗姆人 4.55%、克罗地亚人 1.86%、其他 1.95%。该州在德语中称 Komitat Branau（布拉瑙），在克罗地亚语中称 Baranjska županija。",
+  "sights": [
+    {
+      "name": "佩奇",
+      "level": "州府、欧洲文化之都",
+      "where": "州内",
+      "desc": "巴兰尼亚州州府，同时也是欧洲文化之都，拥有众多文化节目，市内有列为世界遗产的早期基督教陵，以及广场、街区、剧院、博物馆等。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    },
+    {
+      "name": "莫哈奇",
+      "level": "城镇",
+      "where": "州内",
+      "desc": "以 1526 年的摩哈赤战役闻名。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    },
+    {
+      "name": "希克洛什城堡",
+      "level": "城堡",
+      "where": "希克洛什",
+      "desc": "匈牙利保存最完好的城堡之一。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    },
+    {
+      "name": "锡盖特堡",
+      "level": "城镇、军事堡垒",
+      "where": "州内（1950 年并入本州）",
+      "desc": "摩哈赤战役后作为匈牙利人抵御奥斯曼帝国入侵的军事堡垒。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    },
+    {
+      "name": "泽利奇",
+      "level": "自然保护区",
+      "where": "州内",
+      "desc": "拥有亚地中海植物群和动物群的自然保护区。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    }
+  ],
+  "people": [
+    {
+      "name": "伊什特万一世",
+      "era": "11 世纪",
+      "note": "匈牙利国王，在该州建立了一个主教席位。",
+      "source": "https://zh.wikipedia.org/wiki/巴兰尼亚州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-BA-001",
+      "name": "博伊区"
+    },
+    {
+      "adcode": "HU-BA-002",
+      "name": "科姆洛区"
+    },
+    {
+      "adcode": "HU-BA-003",
+      "name": "莫哈奇区"
+    },
+    {
+      "adcode": "HU-BA-004",
+      "name": "佩奇区"
+    },
+    {
+      "adcode": "HU-BA-005",
+      "name": "佩奇瓦劳德区"
+    },
+    {
+      "adcode": "HU-BA-006",
+      "name": "谢耶区"
+    },
+    {
+      "adcode": "HU-BA-007",
+      "name": "希克洛什区"
+    },
+    {
+      "adcode": "HU-BA-008",
+      "name": "圣勒林茨区"
+    },
+    {
+      "adcode": "HU-BA-009",
+      "name": "锡盖特堡区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "巴兰尼亚州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴兰尼亚州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

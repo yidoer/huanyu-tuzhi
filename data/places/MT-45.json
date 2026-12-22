@@ -1,0 +1,37 @@
+{
+  "adcode": "MT-45",
+  "name": "拉巴特（戈佐）",
+  "alias": "Rabat, Gozo",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.2404,
+    36.045
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "拉巴特"
+}

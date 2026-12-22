@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-GES-007",
+  "name": "默尔特-摩泽尔省",
+  "alias": "Meurthe-et-Moselle",
+  "level": "city",
+  "parent": "FR-GES",
+  "center": [
+    6.1619,
+    48.7888
+  ],
+  "status": "草稿",
+  "summary": "默尔特-摩泽尔省（，）是法国大东部大区所辖的省份，北邻比利时、卢森堡。该省编号为54，省府为南锡。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "默尔特-摩泽尔省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%98%E5%B0%94%E7%89%B9-%E6%91%A9%E6%B3%BD%E5%B0%94%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

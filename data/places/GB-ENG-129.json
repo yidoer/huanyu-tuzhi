@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-129",
+  "name": "威尔特郡",
+  "alias": "Swindon",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.7444,
+    51.5711
+  ],
+  "status": "草稿",
+  "summary": "威尔特郡（，英文简称：），英国英格兰西南区域的名誉郡和单一管理区。以人口计算，索尔兹伯里是第1大（亦是唯一一个）城市；斯温登是第1大镇、特罗布里奇是第2大镇（亦是郡治），奇彭纳姆是第3大镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "威爾特郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A8%81%E7%88%BE%E7%89%B9%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

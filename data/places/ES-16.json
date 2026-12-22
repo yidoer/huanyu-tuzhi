@@ -1,0 +1,138 @@
+{
+  "adcode": "ES-16",
+  "name": "拉里奥哈",
+  "alias": "La Rioja",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -2.5173,
+    42.2751
+  ],
+  "status": "草稿",
+  "summary": "拉里奥哈是西班牙的单省自治区，厄波罗河流经该区，与阿拉瓦、萨拉戈萨、索里亚和布尔戈斯四省相连，首府洛格罗尼奥。面积 5045 平方千米，2017 年人口 31.5 万。这里是西班牙著名的葡萄酒乡，葡萄园面积达 500 平方千米。",
+  "stats": {
+    "首府": "洛格罗尼奥",
+    "面积": "5,045 平方千米（第 16 位）",
+    "人口": "315,381（2017 年）",
+    "人口密度": "每平方千米 62.84 人",
+    "建立": "1982 年 6 月 9 日"
+  },
+  "climate": {
+    "夏季": "干燥炎热，为葡萄种植提供了有利条件"
+  },
+  "admin": "",
+  "history": "地名「拉里奥哈」的词源至今仍然没有定论。目前学术界普遍认为它可能得名于厄波罗河支流奥哈河；这种说法的主要反对者认为，现存的古代文献中并未提及过名称为奥哈的河流，该河流在古代可能为干涸状态。另外的假说主要认为拉里奥哈是巴斯克语词源。\n\n1982 年 6 月 9 日，拉里奥哈正式获得自治权，成为西班牙的一个单省自治区，当地以每年的 6 月 9 日为拉里奥哈纪念日。1985 年 5 月 31 日第 4/1985 号法律第 6、7 条规定了自治区徽章的含义：盾徽由上方的西班牙皇冠和下方的盾徽组成，左半部为金色背景上的圣地亚哥红色十字架与两个银色扇贝状朝圣者标志，右半部为红色背景上的金色城堡与银色河流。",
+  "timeline": [
+    {
+      "period": "1982 年 6 月 9 日",
+      "event": "拉里奥哈正式获得自治权，成为西班牙的单省自治区。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    },
+    {
+      "period": "1985 年 5 月 31 日",
+      "event": "第 4/1985 号法律第 6、7 条规定自治区徽章的含义。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    },
+    {
+      "period": "2017 年",
+      "event": "自治区总人口为 315,381 人。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    }
+  ],
+  "layout": "自治区主要由厄波罗河谷地和伊比利亚山区构成，流经的其他主要河流有锡达科斯河、纳赫里利亚河和蒂龙河；主要山脉有伊比利亚山脉和德曼达山脉，其中德曼达山脉的圣洛伦佐山海拔 2271 米，是自治区最高峰。首府洛格罗尼奥，连接的省份有阿拉瓦省、萨拉戈萨省、索里亚省和布尔戈斯省。区内以旱地种植业和畜牧业为主，轻工业比较发达，连绵的葡萄园延伸到郊区，面积 500 平方千米。",
+  "customs": "自治区旗由四种颜色、大小相等的横条纹组成：红色代表葡萄酒，白色代表河流和天空，绿色指田野、果园、山脉和森林，黄色指土地和纪念碑。每年 6 月 9 日为拉里奥哈纪念日，等同当地的国庆节，因为该地区于 1982 年 6 月 9 日正式获得自治权；每年的这一天，自治区主席会给优秀居民颁发拉里奥哈勋章。当地葡萄酒按年代分档次：存放一到两年的为新酿酒，最名贵的佳酿要在酒窖里存放两年，装瓶后再存放三年才可出厂。",
+  "sights": [
+    {
+      "name": "圣洛伦佐山",
+      "level": "山峰",
+      "where": "德曼达山脉",
+      "desc": "海拔 2271 米，为拉里奥哈自治区的最高峰。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    },
+    {
+      "name": "洛格罗尼奥",
+      "level": "首府城市",
+      "where": "拉里奥哈自治区",
+      "desc": "自治区首府，2017 年人口 150,979，为区内人口最多的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    },
+    {
+      "name": "卡拉奥拉",
+      "level": "城市",
+      "where": "拉里奥哈自治区",
+      "desc": "2017 年人口 23,737，为区内人口第二多的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    },
+    {
+      "name": "纳赫拉",
+      "level": "市镇",
+      "where": "拉里奥哈自治区",
+      "desc": "2017 年人口 8,088；条目人口排名表配图为纳赫拉修道院。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "昆提利安",
+      "era": "约公元 35—100 年",
+      "note": "罗马帝国雄辩家、修辞家。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    },
+    {
+      "name": "加西亚·桑切斯三世",
+      "era": "1016—1054 年",
+      "note": "1035 年至 1054 年在位的纳瓦拉国王。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    },
+    {
+      "name": "福斯托·德卢亚尔",
+      "era": "1755—1833 年",
+      "note": "化学家，元素钨的共同发现者之一。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    },
+    {
+      "name": "费尔南多·略伦特",
+      "era": "",
+      "note": "足球运动员，司职前锋，出生于林孔德索托。",
+      "source": "https://zh.wikipedia.org/wiki/拉里奥哈自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "拉里奥哈葡萄酒",
+      "note": "西班牙著名的葡萄酒乡，葡萄园面积 500 平方千米；本区西部的下奥利哈生产西班牙最佳的红葡萄酒，产品销往世界各地。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "ES-16-001",
+      "name": "里奥哈省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉里奥哈自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/拉里奥哈自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-023",
+  "name": "克温赫拉",
+  "alias": "Kvinnherad",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    6.0712,
+    59.9747
+  ],
+  "status": "草稿",
+  "summary": "克温赫拉（）是挪威的一个市镇，位于韦斯特兰郡，行政中心为罗森达尔村。市镇面积为1,091平方公里，人口数量为13,071人（2020年），人口密度为每平方公里12.5人。",
+  "stats": {
+    "面积": "1,091 平方千米",
+    "人口": "13,071 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克温赫拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%B8%A9%E8%B5%AB%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

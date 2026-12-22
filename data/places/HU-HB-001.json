@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-HB-001",
+  "name": "包尔毛兹新城区",
+  "alias": "Balmazújváros",
+  "level": "city",
+  "parent": "HU-HB",
+  "center": [
+    21.1295,
+    47.6349
+  ],
+  "status": "草稿",
+  "summary": "包尔毛兹新城区（），是匈牙利豪伊杜-比豪尔州的一个区，位于该国东部，区府设于包尔毛兹新城，面积827平方公里，2011年人口30,191，人口密度每平方公里36人。",
+  "stats": {
+    "面积": "827 平方千米",
+    "人口": "30,191 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "包尔毛兹新城区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%85%E5%B0%94%E6%AF%9B%E5%85%B9%E6%96%B0%E5%9F%8E%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,48 @@
+{
+  "adcode": "SI-148",
+  "name": "拉代切市镇",
+  "alias": "Radece",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.1442,
+    46.0598
+  ],
+  "status": "草稿",
+  "summary": "拉代切是斯洛文尼亚东部拉代切市镇的城镇及行政中心，位于该国萨瓦河右岸。城镇面积为2.90平方公里，海拔高度203米，2022年人口数量为1939人。",
+  "stats": {
+    "面积": "2.90 平方公里",
+    "人口": "1939（2022年）",
+    "海拔": "203 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "拉代切",
+      "url": "https://zh.wikipedia.org/wiki/拉代切",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Radece"
+}

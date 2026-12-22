@@ -1,0 +1,70 @@
+{
+  "adcode": "EE-59",
+  "name": "西维鲁县",
+  "alias": "Lääne-Viru maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    26.33,
+    59.2594
+  ],
+  "status": "草稿",
+  "summary": "西维鲁县是爱沙尼亚 15 个县之一，位于爱沙尼亚北部，北临芬兰湾。往东为东维鲁县，往南为约格瓦县，往西为耶尔瓦县和哈尔尤县。面积 3,695.72 平方千米，2021 年人口 58,700 人。首府拉克韦雷。",
+  "stats": {
+    "首府": "拉克韦雷",
+    "面积": "3,695.72 平方千米",
+    "人口": "58,700（2021 年）",
+    "市镇数": "8（1 个城市型、7 个乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "西维鲁县位于爱沙尼亚北部，北临芬兰湾；东为东维鲁县，南为约格瓦县，西为耶尔瓦县和哈尔尤县，首府为拉克韦雷。爱沙尼亚的县份划分成市镇，西维鲁县划分为一个城市型市镇和七个乡村型市镇：乡村型的有哈利亚拉、卡德里纳、拉克韦雷市镇、塔帕、温尼、维鲁-尼古拉、小马尔亚，城市型的是拉克韦雷（2018 年人口 15,613 人，面积 11 平方千米，密度每平方千米 1,419.4 人）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "托尔塞城堡废墟",
+      "level": "城堡遗址",
+      "where": "托尔塞",
+      "desc": "条目信息框图所载的托尔塞城堡废墟，自海上望去。",
+      "source": "https://zh.wikipedia.org/wiki/西維魯縣"
+    },
+    {
+      "name": "拉克韦雷",
+      "level": "首府",
+      "where": "西维鲁县",
+      "desc": "西维鲁县首府，县内唯一的城市型市镇。",
+      "source": "https://zh.wikipedia.org/wiki/西維魯縣"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西维鲁县",
+      "url": "https://zh.wikipedia.org/wiki/西维鲁县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "西維魯縣",
+      "url": "https://zh.wikipedia.org/wiki/西維魯縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

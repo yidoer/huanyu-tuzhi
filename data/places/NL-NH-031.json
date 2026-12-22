@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NH-031",
+  "name": "奥普梅尔",
+  "alias": "Opmeer",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    4.9535,
+    52.7153
+  ],
+  "status": "草稿",
+  "summary": "奥普梅尔（，）是荷兰北荷兰省的一个市镇和城市，位于西弗里斯兰。当地政府提供有在线讯息和新闻服务。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥普梅尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%99%AE%E6%A2%85%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

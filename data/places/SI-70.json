@@ -1,0 +1,59 @@
+{
+  "adcode": "SI-70",
+  "name": "科巴里德",
+  "alias": "Kobarid",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.5553,
+    46.2516
+  ],
+  "status": "草稿",
+  "summary": "科巴里德是斯洛文尼亚西部科巴里德市镇的城镇及行政中心，毗邻与意大利接壤的边境。城镇面积为4.6平方公里，2016年人口数为1090人，主要的经济产业是旅游业。卡波雷托战役期间，德意志帝国与意大利王国曾在此爆发遭遇战。",
+  "stats": {
+    "面积": "4.6 平方公里",
+    "人口": "1090（2016年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "卡波雷托战役期间",
+      "event": "德意志帝国与意大利王国军队在此爆发遭遇战",
+      "source": "https://zh.wikipedia.org/wiki/科巴里德"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科巴里德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%B7%B4%E9%87%8C%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "科巴里德",
+      "url": "https://zh.wikipedia.org/wiki/科巴里德",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

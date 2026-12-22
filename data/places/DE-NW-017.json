@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-NW-017",
+  "name": "哈姆",
+  "alias": "Hamm, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    7.8236,
+    51.6652
+  ],
+  "status": "草稿",
+  "summary": "哈姆（，）是德国北莱茵-威斯特法伦州阿恩斯贝格行政区的非县辖城市，位于鲁尔区东北部，利珀河畔，面积226.43平方千米，人口为人。",
+  "stats": {
+    "面积": "226.43 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哈姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

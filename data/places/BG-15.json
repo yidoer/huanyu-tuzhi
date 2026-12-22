@@ -1,0 +1,101 @@
+{
+  "adcode": "BG-15",
+  "name": "普列文州",
+  "alias": "Pleven",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    24.5835,
+    43.4786
+  ],
+  "status": "草稿",
+  "summary": "普列文州位于保加利亚北部，北隔多瑙河与罗马尼亚相望。全州面积 4,333.54 平方公里，2006 年人口 320,449 人，州府为普列文，正文载下分 11 个市镇，车牌省码为 EH。",
+  "stats": {
+    "首府": "普列文",
+    "面积": "4,333.54 平方公里",
+    "人口": "320,449（2006 年）",
+    "市镇": "11 个（正文；信息框作 6 个）",
+    "车牌省码": "EH"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚北部，北以多瑙河与罗马尼亚相望。全州面积 4,333.54 平方公里，下设 11 个市镇，州府为普列文。条目所载时区为欧洲东部时间（UTC+2，夏令时 UTC+3），车牌省码为 EH。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-15-001",
+      "name": "贝莱内"
+    },
+    {
+      "adcode": "BG-15-002",
+      "name": "切尔文布里亚格"
+    },
+    {
+      "adcode": "BG-15-003",
+      "name": "下米特罗波利亚"
+    },
+    {
+      "adcode": "BG-15-004",
+      "name": "下德布尼克"
+    },
+    {
+      "adcode": "BG-15-005",
+      "name": "古良齐"
+    },
+    {
+      "adcode": "BG-15-006",
+      "name": "Iskar"
+    },
+    {
+      "adcode": "BG-15-007",
+      "name": "克内扎"
+    },
+    {
+      "adcode": "BG-15-008",
+      "name": "Levski"
+    },
+    {
+      "adcode": "BG-15-009",
+      "name": "尼科波尔"
+    },
+    {
+      "adcode": "BG-15-010",
+      "name": "普列文"
+    },
+    {
+      "adcode": "BG-15-011",
+      "name": "波尔迪姆"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普列文州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/普列文州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

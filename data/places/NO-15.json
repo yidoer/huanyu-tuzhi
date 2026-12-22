@@ -1,0 +1,185 @@
+{
+  "adcode": "NO-15",
+  "name": "默勒-鲁姆斯达尔郡",
+  "alias": "Møre og Romsdal",
+  "level": "province",
+  "parent": "578",
+  "center": [
+    7.5701,
+    62.5621
+  ],
+  "status": "草稿",
+  "summary": "默勒-鲁姆斯达尔郡位于挪威西部，属西挪威分区，行政中心为莫尔德镇。面积 14,355.62 平方千米，2021 年人口 265,544 人，十年间增长 6.6%。官方书面形式为新挪威语，下辖 26 个市镇。",
+  "stats": {
+    "行政中心": "莫尔德镇",
+    "面积": "14,355.62 平方千米（陆地 13,839.80、水域 515.82，2020 年）",
+    "人口": "265,544 人（2021 年），十年间变化 6.6%",
+    "分区": "西挪威",
+    "下辖市镇": "26 个",
+    "官方书面语言": "新挪威语",
+    "人均收入": "139,200 挪威克朗；人均 GDP 243,412 挪威克朗（2001 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "默勒-鲁姆斯达尔郡位于挪威西部，属西挪威分区，郡编 NO-15，行政中心为莫尔德镇。郡内市镇多次经历合并重组：克里斯蒂安松于 2008 年 1 月 1 日由原 1503 Kristiansund 与 1556 Frei 合并；莫尔德于 2020 年 1 月 1 日并入 Nesset 与 Midsund；奥勒松同年并入 Ørskog、Skodje、Haram、Sandøy；沃尔达在同日并入霍宁达尔（Hornindal，前市镇编号 1444），菲尤尔由 Norddal 与 Stordal 合并，许斯塔维卡由 Fræna 与 Eide 合并。\n\n按 2020 年挪威行政区划改革，霍宁达尔市镇未随松恩-菲尤拉讷并入韦斯特兰郡，而是并入了本郡的沃尔达市镇。",
+  "timeline": [],
+  "layout": "默勒-鲁姆斯达尔郡下辖 26 个市镇，行政中心为莫尔德镇。主要市镇包括克里斯蒂安松（2008 年 1 月 1 日由 Kristiansund 与 Frei 合并）、莫尔德（2020 年 1 月 1 日并入 Nesset、Midsund）、奥勒松（同年并入 Ørskog、Skodje、Haram、Sandøy）、沃尔达（同年并入原霍宁达尔的 Hornindal）、菲尤尔（由 Norddal 与 Stordal 合并）与许斯塔维卡（由 Fræna 与 Eide 合并）。其余市镇中，瓦尼尔文、海略、于尔斯泰因、斯特兰达、韦斯特内斯、廷沃尔、孙达尔、叙纳达尔自 1838 年 1 月 1 日起即为市镇，桑讷于 1867 年、哈雷德于 1917 年、厄什塔与叙许尔文于 1883 年、叙拉于 1977 年、伊斯克于 1908 年、赖于马于 1964 年、艾于克拉于 1924 年、阿沃略于 1964 年、耶姆内斯于 1893 年、斯默拉于 1960 年、艾于勒于 2006 年设立。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "莫尔德",
+      "level": "城镇（行政中心）",
+      "where": "默勒-鲁姆斯达尔郡",
+      "desc": "郡行政中心，2020 年 1 月 1 日由原 1502 Molde 与 Nesset、Midsund 合并而成。",
+      "source": "https://zh.wikipedia.org/wiki/默勒-鲁姆斯达尔郡"
+    },
+    {
+      "name": "奥勒松",
+      "level": "城市",
+      "where": "默勒-鲁姆斯达尔郡",
+      "desc": "2020 年 1 月 1 日由原 1504 Ålesund 与 Ørskog、Skodje、Haram、Sandøy 合并而成，市镇编号 1507。",
+      "source": "https://zh.wikipedia.org/wiki/默勒-鲁姆斯达尔郡"
+    },
+    {
+      "name": "克里斯蒂安松",
+      "level": "城市",
+      "where": "默勒-鲁姆斯达尔郡",
+      "desc": "2008 年 1 月 1 日由原 1503 Kristiansund 与 1556 Frei 合并设立，市镇编号 1505。",
+      "source": "https://zh.wikipedia.org/wiki/默勒-鲁姆斯达尔郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NO-15-001",
+      "name": "艾于克拉"
+    },
+    {
+      "adcode": "NO-15-002",
+      "name": "艾于勒"
+    },
+    {
+      "adcode": "NO-15-003",
+      "name": "阿沃略"
+    },
+    {
+      "adcode": "NO-15-004",
+      "name": "峡湾"
+    },
+    {
+      "adcode": "NO-15-005",
+      "name": "伊斯克"
+    },
+    {
+      "adcode": "NO-15-006",
+      "name": "耶姆内斯"
+    },
+    {
+      "adcode": "NO-15-007",
+      "name": "哈雷德"
+    },
+    {
+      "adcode": "NO-15-008",
+      "name": "Herøy i Møre og Romsdal"
+    },
+    {
+      "adcode": "NO-15-009",
+      "name": "许斯塔维卡"
+    },
+    {
+      "adcode": "NO-15-010",
+      "name": "克里斯蒂安松"
+    },
+    {
+      "adcode": "NO-15-011",
+      "name": "莫尔德"
+    },
+    {
+      "adcode": "NO-15-012",
+      "name": "赖于马"
+    },
+    {
+      "adcode": "NO-15-013",
+      "name": "Sande"
+    },
+    {
+      "adcode": "NO-15-014",
+      "name": "斯默拉"
+    },
+    {
+      "adcode": "NO-15-015",
+      "name": "斯特兰达"
+    },
+    {
+      "adcode": "NO-15-016",
+      "name": "叙拉"
+    },
+    {
+      "adcode": "NO-15-017",
+      "name": "孙达尔"
+    },
+    {
+      "adcode": "NO-15-018",
+      "name": "叙纳达尔"
+    },
+    {
+      "adcode": "NO-15-019",
+      "name": "叙许尔文"
+    },
+    {
+      "adcode": "NO-15-020",
+      "name": "廷沃尔"
+    },
+    {
+      "adcode": "NO-15-021",
+      "name": "于尔斯泰因"
+    },
+    {
+      "adcode": "NO-15-022",
+      "name": "瓦尼尔文"
+    },
+    {
+      "adcode": "NO-15-023",
+      "name": "韦斯特内斯"
+    },
+    {
+      "adcode": "NO-15-024",
+      "name": "沃尔达"
+    },
+    {
+      "adcode": "NO-15-025",
+      "name": "奥勒松"
+    },
+    {
+      "adcode": "NO-15-026",
+      "name": "厄什塔"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM1（Kartverket，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "默勒-鲁姆斯达尔郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/默勒-鲁姆斯达尔郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

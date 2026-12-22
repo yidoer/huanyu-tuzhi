@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-02-005",
+  "name": "帕里卡拉",
+  "alias": "Parikkala",
+  "level": "city",
+  "parent": "FI-02",
+  "center": [
+    29.6336,
+    61.6385
+  ],
+  "status": "草稿",
+  "summary": "帕里卡拉（）是芬兰的市镇，位于该国东南部，在南卡累利阿区内，始建于1635年，面积761平方公里，2013年人口5,662，人口密度为每平方公里9.55人。",
+  "stats": {
+    "面积": "761 平方千米",
+    "人口": "5,662 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "帕里卡拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E9%87%8C%E5%8D%A1%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

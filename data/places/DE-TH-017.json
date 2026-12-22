@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-TH-017",
+  "name": "松讷贝格县",
+  "alias": "Sonneberg",
+  "level": "city",
+  "parent": "DE-TH",
+  "center": [
+    11.1363,
+    50.4213
+  ],
+  "status": "草稿",
+  "summary": "松讷贝格县（Landkreis Sonneberg）是德国图林根州南部的一个县，县治松讷贝格。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "松讷贝格县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E8%AE%B7%E8%B4%9D%E6%A0%BC%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

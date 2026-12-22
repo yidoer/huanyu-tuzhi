@@ -1,0 +1,45 @@
+{
+  "adcode": "BE-02-005",
+  "name": "西佛兰德省",
+  "alias": "West-Vlaanderen",
+  "level": "city",
+  "parent": "BE-02",
+  "center": [
+    3.0575,
+    51.0115
+  ],
+  "status": "草稿",
+  "summary": "西佛兰德省（，；，；，；），比利时弗拉芒大区西部省份，省会布鲁日，面积3144平方公里，人口1195796（2019年）。",
+  "stats": {
+    "面积": "3,144 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BEL ADM2（Statistics Belgium，2015；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西佛兰德省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E4%BD%9B%E5%85%B0%E5%BE%B7%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

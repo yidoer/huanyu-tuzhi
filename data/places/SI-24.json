@@ -1,0 +1,48 @@
+{
+  "adcode": "SI-24",
+  "name": "齐尔库拉内",
+  "alias": "Cirkulane",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.9954,
+    46.3416
+  ],
+  "status": "草稿",
+  "summary": "齐尔库拉内是斯洛文尼亚齐尔库拉内市镇的聚居地及其行政中心，位于该国东北部下施蒂利亚地区，处于德拉瓦河右岸。面积2.6平方公里，海拔高度229米，2020年人口数量为451人，人口密度每平方公里139人。",
+  "stats": {
+    "面积": "2.6 平方公里",
+    "人口": "451（2020年）",
+    "海拔": "229 米",
+    "人口密度": "139 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "齐尔库拉内",
+      "url": "https://zh.wikipedia.org/wiki/齐尔库拉内",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

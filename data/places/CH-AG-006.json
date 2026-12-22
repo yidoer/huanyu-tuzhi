@@ -1,0 +1,36 @@
+{
+  "adcode": "CH-AG-006",
+  "name": "劳芬布尔格",
+  "alias": "Laufenburg",
+  "level": "city",
+  "parent": "CH-AG",
+  "center": [
+    8.0476,
+    47.5159
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-26"
+}

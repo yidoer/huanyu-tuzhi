@@ -1,0 +1,46 @@
+{
+  "adcode": "SI-208",
+  "name": "弗兰斯科",
+  "alias": "Vransko",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.9442,
+    46.2364
+  ],
+  "status": "草稿",
+  "summary": "弗兰斯科是斯洛文尼亚中部弗兰斯科市镇的城镇及行政中心。城镇面积为3.09平方公里，2019年人口数量为808人。",
+  "stats": {
+    "面积": "3.09 平方公里",
+    "人口": "808（2019年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "弗兰斯科",
+      "url": "https://zh.wikipedia.org/wiki/弗兰斯科",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

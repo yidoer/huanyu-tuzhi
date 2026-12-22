@@ -1,0 +1,43 @@
+{
+  "adcode": "BY-HM-001",
+  "name": "明斯克",
+  "alias": "Minsk City",
+  "level": "city",
+  "parent": "BY-HM",
+  "center": [
+    27.6026,
+    53.8835
+  ],
+  "status": "草稿",
+  "summary": "明斯克（，；传统正写法：，Miensk；）是白俄罗斯的首都和最大城市，也是明斯克州的首府和独联体的行政中心，位于斯维斯洛奇河畔，明斯克是白俄罗斯的政治、经济和文化中心，拥有多所高等院校，包括白俄罗斯国立大学。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "明斯克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%96%AF%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

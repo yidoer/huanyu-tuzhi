@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-140",
+  "name": "沃灵顿",
+  "alias": "Warrington",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.5642,
+    53.3985
+  ],
+  "status": "草稿",
+  "summary": "沃灵顿（）是英格兰柴郡的一个工业城镇。该镇是沃灵顿自治市的主要城镇，坐落在默西河畔，其位于默西河北岸的城镇中心和郊区历史上曾属于兰开夏郡。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃灵顿 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E7%81%B5%E9%A1%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

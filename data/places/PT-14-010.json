@@ -1,0 +1,43 @@
+{
+  "adcode": "PT-14-010",
+  "name": "恩特龙卡门图",
+  "alias": "Entroncamento",
+  "level": "city",
+  "parent": "PT-14",
+  "center": [
+    -8.501,
+    39.5149
+  ],
+  "status": "草稿",
+  "summary": "恩特龙卡门图（葡萄牙语：Entroncamento，发音[ẽtɾõkɐˈmẽtu]），葡萄牙圣塔伦区市镇，位于葡萄牙中部。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "恩特龙卡门图 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%81%A9%E7%89%B9%E9%BE%99%E5%8D%A1%E9%97%A8%E5%9B%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

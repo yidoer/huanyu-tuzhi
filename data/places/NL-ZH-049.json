@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-ZH-049",
+  "name": "祖特梅尔",
+  "alias": "Zoetermeer",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.4898,
+    52.0609
+  ],
+  "status": "草稿",
+  "summary": "祖特梅尔（，）是荷兰南荷兰省的一个市镇，人口约12万（2007年）。祖特梅尔是南荷兰省仅次于鹿特丹和海牙的第三大城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "祖特梅尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A5%96%E7%89%B9%E6%A2%85%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

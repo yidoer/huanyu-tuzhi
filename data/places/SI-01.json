@@ -1,0 +1,50 @@
+{
+  "adcode": "SI-01",
+  "name": "Ajdovtcina",
+  "alias": "",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.9076,
+    45.8994
+  ],
+  "status": "草稿",
+  "summary": "阿伊多夫什契纳是斯洛文尼亚西部同名市镇内的城镇及行政中心。该镇距亚得里亚海约25公里，属地中海型气候，冬季气温-1至17°C，夏季20至39°C。城镇面积7.0平方公里，2012年人口6676人，海拔106米。",
+  "stats": {
+    "面积": "7.0 平方公里",
+    "人口": "6676（2012年）",
+    "海拔": "106 米"
+  },
+  "climate": {
+    "类型": "地中海型气候",
+    "气温": "冬季最低-1°C、最高17°C；夏季最高39°C、最低20°C"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿伊多夫什契纳",
+      "url": "https://zh.wikipedia.org/wiki/阿伊多夫什契纳",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

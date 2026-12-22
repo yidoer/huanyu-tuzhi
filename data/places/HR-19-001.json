@@ -1,0 +1,43 @@
+{
+  "adcode": "HR-19-001",
+  "name": "杜布罗夫尼克",
+  "alias": "Grad Dubrovnik",
+  "level": "city",
+  "parent": "HR-19",
+  "center": [
+    18.0116,
+    42.7104
+  ],
+  "status": "草稿",
+  "summary": "杜布罗夫尼克（，），古称拉古萨（，），是克罗地亚南部杜布罗夫尼克-内雷特瓦县的城市。该市面临着意大利半岛的东岸，位于杜布罗夫尼克地峡之末端，以风景优美闻名，是热门的度假胜地，有“亚得里亚海之珠”的美称。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "杜布羅夫尼克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E5%B8%83%E7%BE%85%E5%A4%AB%E5%B0%BC%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

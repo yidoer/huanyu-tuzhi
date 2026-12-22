@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-003",
+  "name": "埃兹库格",
+  "alias": "Eidskog",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    12.0625,
+    59.9964
+  ],
+  "status": "草稿",
+  "summary": "埃兹库格（）是挪威内陆郡的一个市镇，行政中心为斯科特吕德村。市镇面积为641平方公里，人口数量为6,028人（2023年），人口密度为每平方公里10人。",
+  "stats": {
+    "面积": "641 平方千米",
+    "人口": "6,028 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃兹库格 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%85%B9%E5%BA%93%E6%A0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

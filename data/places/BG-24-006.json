@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-24-006",
+  "name": "默格利日",
+  "alias": "Maglizh",
+  "level": "city",
+  "parent": "BG-24",
+  "center": [
+    25.5806,
+    42.6343
+  ],
+  "status": "草稿",
+  "summary": "默格利日是保加利亚的城镇，位于该国中部，距离首府旧扎戈拉25公里，由旧扎戈拉州负责管辖，面积73.92平方公里，海拔高度380米，受大陆性气候影响，2009年人口3,426，居民主要信奉东正教。",
+  "stats": {
+    "面积": "73.92 平方千米",
+    "人口": "3,426 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "默格利日 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%98%E6%A0%BC%E5%88%A9%E6%97%A5",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

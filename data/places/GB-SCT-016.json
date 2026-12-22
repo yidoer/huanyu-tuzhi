@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-SCT-016",
+  "name": "高地",
+  "alias": "Highland",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -4.7589,
+    57.579
+  ],
+  "status": "草稿",
+  "summary": "高地（或）是指平均海拔较高的山区、丘陵和高原地区。在英文中，“upland”通常指海拔在以下的丘陵地区；而“highland”则专指的相对较矮的山脉。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "高地 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E5%9C%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

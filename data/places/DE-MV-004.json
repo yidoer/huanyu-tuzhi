@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-MV-004",
+  "name": "梅克伦堡湖区县",
+  "alias": "Mecklenburgische Seenplatte",
+  "level": "city",
+  "parent": "DE-MV",
+  "center": [
+    13.0025,
+    53.5437
+  ],
+  "status": "草稿",
+  "summary": "梅克伦堡湖区县（）是德国梅克伦堡-前波美拉尼亚州中南部的县，在2011年梅克伦堡-前波美拉尼亚州的县改革中由米里茨县、梅克伦堡-施特雷利茨县、代明县的大部分与新勃兰登堡市合并而成，县治是新勃兰登堡。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅克伦堡湖区县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E5%85%8B%E4%BC%A6%E5%A0%A1%E6%B9%96%E5%8C%BA%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

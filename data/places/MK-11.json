@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-11",
+  "name": "Centar Zhupa",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    20.5977,
+    41.4649
+  ],
+  "status": "草稿",
+  "summary": "中茹帕市镇是北马其顿西部的一个市镇，属西南统计区，行政中心为中茹帕村。市镇总面积 107.21 平方公里，总人口 6,519 人，西侧与阿尔巴尼亚接壤。",
+  "stats": {
+    "统计区": "西南统计区",
+    "行政中心": "中茹帕村",
+    "面积": "107.21 平方公里",
+    "人口": "6,519（2013 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿西南部，西界阿尔巴尼亚，行政中心设在中茹帕村。条目所列相邻单位为：西临阿尔巴尼亚，南邻斯特鲁加市镇，东临德巴尔市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "中茹帕市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中茹帕市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

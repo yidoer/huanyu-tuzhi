@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-BY-083",
+  "name": "施韦因富特",
+  "alias": "Schweinfurt, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    10.2209,
+    50.0471
+  ],
+  "status": "草稿",
+  "summary": "施韦因富特（，）是德国巴伐利亚州下弗兰肯行政区的非县辖城市，也是施韦因富特县的县治，面积35.7平方千米，人口为人。施韦因富特最早记载于公元791年，是巴伐利亚州最古老的城市之一。",
+  "stats": {
+    "面积": "35.7 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "施韦因富特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%BD%E9%9F%A6%E5%9B%A0%E5%AF%8C%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

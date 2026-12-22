@@ -1,0 +1,244 @@
+{
+  "adcode": "NL-OV",
+  "name": "上艾瑟尔省",
+  "alias": "Overijssel",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    6.4417,
+    52.4446
+  ],
+  "status": "草稿",
+  "summary": "上艾瑟尔省位于荷兰东部，与德国接壤，首府兹沃勒，最大城市恩斯赫德。陆地面积 3,327 平方千米，2023 年人口 1,184,333 人。全省包含西北的卡冯上艾瑟、中央的撒兰与东部的特文特三个区域，1528 年成为查理五世封地时获今名。",
+  "stats": {
+    "首府": "兹沃勒",
+    "面积": "陆地 3,327 平方千米、水域 94 平方千米（全国第 4 位）",
+    "人口": "1,184,333（2023 年）；1,113,529（2006 年），密度 335 人/平方千米",
+    "最大城市": "恩斯赫德",
+    "宗教": "新教 32%、天主教 27%（1999 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "上艾瑟尔省早期名为上艾瑟尔领地，当时整个疆域包含现在的德伦特省。1336 年它是吉德兰省的一部分，1347 年改隶乌得勒支亲王主教辖区，成为主教辖区下的一个教区。1528 年成为神圣罗马帝国查理五世的封地，查理五世也成为上艾瑟尔领地的领主，并在那时授予今日这个名称；腓力二世在位期间，越来越多低地国家的人民加入以荷兰为首的反抗军，上艾瑟尔省成为被握有实权的市长和领主把持的省份。\n\n在 1672 年到 1674 年，上艾瑟尔曾被明斯特辖区短暂占领，之后重回荷兰所统治。1795 年因为执政威廉五世（奥兰治亲王）的滥权致使法国扶植的巴达维亚共和国成立，新的共和国改制地方制度，上艾瑟尔省和德伦特省被划归 Ouden IJssel 大区所辖直到 1801 年。\n\n1801 年法国依旧掌握巴达维亚共和国，上艾瑟尔省改隶 Bouches-de-l'Yssel 大区，此后一直维持到 1814 年拿破仑被击败，荷兰王国由奥兰治家族复辟，上艾瑟尔省再次回到荷兰统治。之后上艾瑟尔省被外国统治是在第二次世界大战期间纳粹德国统治，期间从 1940 年五月到 1945 年四月；1942 年仍属纳粹统治期间东北圩田开始干涸，1962 年到 1986 年部分区域划分出去成立新的省份弗莱福兰省。",
+  "timeline": [
+    {
+      "period": "1347 年",
+      "event": "上艾瑟尔由吉德兰省改隶乌得勒支亲王主教辖区，成为主教辖区下的一个教区。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "period": "1528 年",
+      "event": "成为神圣罗马帝国查理五世的封地，并在那时被授予「上艾瑟尔」这一名称。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "period": "1672 年—1674 年",
+      "event": "上艾瑟尔曾被明斯特辖区短暂占领，之后重回荷兰统治。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "period": "1795 年",
+      "event": "巴达维亚共和国改制地方制度，上艾瑟尔省与德伦特省被划归 Ouden IJssel 大区，直到 1801 年。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "period": "1814 年",
+      "event": "拿破仑被击败，荷兰王国由奥兰治家族复辟，上艾瑟尔省回到荷兰统治。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "period": "1940 年五月—1945 年四月",
+      "event": "上艾瑟尔省处于纳粹德国统治之下；1942 年东北圩田在纳粹统治期间开始干涸。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    }
+  ],
+  "layout": "上艾瑟尔省位于荷兰边境，东与德国接壤，海尔德兰省在其南方，弗莱福兰省的费吕沃在其西方，德伦特省位其之北。全省包含三个区域：西北的卡冯上艾瑟地区、中央的撒兰地区以及东部的特文特；省府兹沃勒，主要城市有阿尔默洛、代芬特尔、恩斯赫德以及亨厄洛。东南部地表为沙地，其间穿梭着雷吉河与丁克尔河；西北部的主要沉积由湖泊系统构成泥土层，泥土层通常被用作泥炭。最高点位于鲁瑟市镇 Tankenberg 的山丘，海拔约 89 米；最低点位于邻近坎彭围垦之后的 Mastenbroek，低于海平面约 2 米。国王专员兼任省行政部门的主席与省议会的议长，2015 年选举后省议会共 47 席，基督教民主呼籲以 11 席居首。",
+  "customs": "上艾瑟尔省北部曾经布满泥沼，由德伦特省一路延伸而来，作为耕地之用，并有相当部分作为肥料，如今仅剩邻近堤堡的 Engbertsdijksvenen、邻近汉斯伯格的 Witteveen 以及靠近恩斯赫德的 Aamsveen 等几处分布，位于其中的 Weerribben 便以盛产湿土出名。省歌为《Aan de rand van Hollands gouwen》。宗教方面，新教占 32%、天主教占 27%（1999 年）。",
+  "sights": [
+    {
+      "name": "兹沃勒",
+      "level": "省府",
+      "where": "省境西部",
+      "desc": "上艾瑟尔省省府。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "name": "恩斯赫德",
+      "level": "最大城市",
+      "where": "省境东部特文特",
+      "desc": "上艾瑟尔省最大城市，也是省内主要城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "name": "特文特",
+      "level": "区域",
+      "where": "省境东部",
+      "desc": "上艾瑟尔省三个区域之一，位于省境东部。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "name": "撒兰",
+      "level": "区域",
+      "where": "省境中央",
+      "desc": "上艾瑟尔省三个区域之一，位于省境中央。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "name": "卡冯上艾瑟",
+      "level": "区域",
+      "where": "省境西北部",
+      "desc": "上艾瑟尔省三个区域之一，位于省境西北部。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "name": "Tankenberg",
+      "level": "最高点",
+      "where": "鲁瑟市镇",
+      "desc": "上艾瑟尔省的最高点，海拔约 89 米。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    }
+  ],
+  "people": [
+    {
+      "name": "Andries Heidema",
+      "era": "现任",
+      "note": "条目信息框所载的上艾瑟尔省国王专员。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    },
+    {
+      "name": "安克·拜勒费尔德",
+      "era": "年代不详",
+      "note": "条目「政府」一节称其为上艾瑟尔国王专员，兼任省行政部门主席与省议会议长；信息框所列的专员则为 Andries Heidema。",
+      "source": "https://zh.wikipedia.org/wiki/上艾瑟尔省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-OV-001",
+      "name": "阿尔默洛"
+    },
+    {
+      "adcode": "NL-OV-002",
+      "name": "博尔内"
+    },
+    {
+      "adcode": "NL-OV-003",
+      "name": "Dalfsen"
+    },
+    {
+      "adcode": "NL-OV-004",
+      "name": "芬特尔"
+    },
+    {
+      "adcode": "NL-OV-005",
+      "name": "丁克兰"
+    },
+    {
+      "adcode": "NL-OV-006",
+      "name": "恩斯赫德"
+    },
+    {
+      "adcode": "NL-OV-007",
+      "name": "哈克斯贝亨"
+    },
+    {
+      "adcode": "NL-OV-008",
+      "name": "Hardenberg"
+    },
+    {
+      "adcode": "NL-OV-009",
+      "name": "Hellendoorn"
+    },
+    {
+      "adcode": "NL-OV-010",
+      "name": "Hengelo (O)"
+    },
+    {
+      "adcode": "NL-OV-011",
+      "name": "霍夫范特文特"
+    },
+    {
+      "adcode": "NL-OV-012",
+      "name": "Kampen"
+    },
+    {
+      "adcode": "NL-OV-013",
+      "name": "Losser"
+    },
+    {
+      "adcode": "NL-OV-014",
+      "name": "奥尔登扎尔"
+    },
+    {
+      "adcode": "NL-OV-015",
+      "name": "奥尔斯特 - 韦耶"
+    },
+    {
+      "adcode": "NL-OV-016",
+      "name": "Ommen"
+    },
+    {
+      "adcode": "NL-OV-017",
+      "name": "Raalte"
+    },
+    {
+      "adcode": "NL-OV-018",
+      "name": "赖森-霍尔滕"
+    },
+    {
+      "adcode": "NL-OV-019",
+      "name": "Staphorst"
+    },
+    {
+      "adcode": "NL-OV-020",
+      "name": "斯滕韦克尔兰德"
+    },
+    {
+      "adcode": "NL-OV-021",
+      "name": "Tubbergen"
+    },
+    {
+      "adcode": "NL-OV-022",
+      "name": "特温特兰"
+    },
+    {
+      "adcode": "NL-OV-023",
+      "name": "维尔登"
+    },
+    {
+      "adcode": "NL-OV-024",
+      "name": "兹瓦尔特瓦特兰"
+    },
+    {
+      "adcode": "NL-OV-025",
+      "name": "兹沃勒"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "上艾瑟尔省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/上艾瑟尔省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

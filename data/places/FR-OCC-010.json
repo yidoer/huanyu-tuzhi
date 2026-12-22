@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-OCC-010",
+  "name": "洛泽尔省",
+  "alias": "Lozère",
+  "level": "city",
+  "parent": "FR-OCC",
+  "center": [
+    3.4997,
+    44.5175
+  ],
+  "status": "草稿",
+  "summary": "洛泽尔省（，；）是法国奥克西塔尼大区所辖的省份，得名于洛泽尔峰。该省编号为48。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "洛泽尔省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%B3%BD%E5%B0%94%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

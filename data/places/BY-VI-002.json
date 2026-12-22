@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-VI-002",
+  "name": "布拉斯拉夫",
+  "alias": "Braslaw",
+  "level": "city",
+  "parent": "BY-VI",
+  "center": [
+    26.9714,
+    55.5617
+  ],
+  "status": "草稿",
+  "summary": "布拉斯拉夫（；）是白俄罗斯维捷布斯克州城镇，为布拉斯拉夫区首府；位于首都明斯克西北240公里，距离州府维捷布斯克220公里，2010年人口9,500人。",
+  "stats": {
+    "人口": "9,500 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布拉斯拉夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%8B%89%E6%96%AF%E6%8B%89%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

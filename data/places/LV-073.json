@@ -1,0 +1,64 @@
+{
+  "adcode": "LV-073",
+  "name": "普雷利市镇",
+  "alias": "Preiļu novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    26.7428,
+    56.287
+  ],
+  "status": "草稿",
+  "summary": "普雷利市镇是拉脱维亚的市镇，位于该国东南部，行政中心为普雷利。市镇面积 1,419.4 平方公里，2021 年人口 16,759 人。市镇设立于 2000 年，2009 年有两个行政堂区并入，2021 年 7 月 1 日再次合并。",
+  "stats": {
+    "行政中心": "普雷利",
+    "面积": "1,419.4 平方千米",
+    "人口": "16,759（2021 年）",
+    "设立": "2000 年（2009 年、2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "普雷利市镇设立于 2000 年。2009 年时有两个行政堂区并入。2021 年 7 月 1 日，普雷利市镇、里耶比尼市镇、瓦尔卡瓦市镇和阿格洛纳市镇的一部分合并成新的普雷利市镇。",
+  "timeline": [
+    {
+      "period": "2000 年",
+      "event": "普雷利市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/普雷利市镇"
+    },
+    {
+      "period": "2009 年",
+      "event": "两个行政堂区并入普雷利市镇。",
+      "source": "https://zh.wikipedia.org/wiki/普雷利市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "普雷利市镇、里耶比尼市镇、瓦尔卡瓦市镇和阿格洛纳市镇的一部分合并成新的普雷利市镇。",
+      "source": "https://zh.wikipedia.org/wiki/普雷利市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普雷利市镇",
+      "url": "https://zh.wikipedia.org/wiki/普雷利市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

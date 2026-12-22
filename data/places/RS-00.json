@@ -1,0 +1,81 @@
+{
+  "adcode": "RS-00",
+  "name": "贝尔格莱德",
+  "alias": "Belgrade",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    20.4173,
+    44.6467
+  ],
+  "status": "草稿",
+  "summary": "贝尔格莱德是塞尔维亚的首都与最大城市，位于塞尔维亚北部萨瓦河与多瑙河汇合处，此处也是潘诺尼亚平原与巴尔干半岛的相遇处。市区人口123万，整个行政区范围内近170万，是原南斯拉夫地区最大的城市。它是塞尔维亚唯一的直辖市，分为17个市镇。",
+  "stats": {
+    "地位": "塞尔维亚首都、全国唯一直辖市",
+    "人口": "市区123万，行政区范围内近170万",
+    "下辖": "17个市镇",
+    "占全国面积": "3.6%"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "贝尔格莱德地区最早的人类居住出现在公元前4800年温查文明时期。凯尔特人于公元前3世纪征服了这一地区，并将其命名为辛吉杜努姆，后被罗马帝国占领。\n公元520年，斯拉夫人占领了这一地区。此后它在拜占庭帝国、法兰克王国、保加利亚帝国和匈牙利王国等国家之间几次易手。城市的斯拉夫语名字Beligrad（字面意思为「白城」）第一次被提及是在878年。1284年，贝尔格莱德第一次成为塞尔维亚斯雷姆王国的首都。\n1521年，贝尔格莱德被奥斯曼帝国占领，并在奥斯曼帝国和哈布斯堡王朝的统治之间几度易手，并于1841年重新成为塞尔维亚的首都。此后自1918年至1991年，贝尔格莱德是南斯拉夫首都；南斯拉夫解体后，它又成为塞尔维亚和黑山的行政、立法首都，直至2006年黑山独立后成为塞尔维亚首都。",
+  "timeline": [
+    {
+      "period": "878年",
+      "event": "城市的斯拉夫语名字Beligrad（「白城」）第一次被提及",
+      "source": "https://zh.wikipedia.org/wiki/贝尔格莱德"
+    },
+    {
+      "period": "1284年",
+      "event": "贝尔格莱德第一次成为塞尔维亚斯雷姆王国的首都",
+      "source": "https://zh.wikipedia.org/wiki/贝尔格莱德"
+    },
+    {
+      "period": "1521年",
+      "event": "贝尔格莱德被奥斯曼帝国占领，此后在奥斯曼帝国与哈布斯堡王朝之间几度易手",
+      "source": "https://zh.wikipedia.org/wiki/贝尔格莱德"
+    },
+    {
+      "period": "2006年",
+      "event": "黑山独立后，贝尔格莱德成为塞尔维亚首都",
+      "source": "https://zh.wikipedia.org/wiki/贝尔格莱德"
+    }
+  ],
+  "layout": "贝尔格莱德是塞尔维亚唯一的直辖市，被分为17个市镇，每一个市镇都拥有自己的市镇议会和市镇委员会。贝尔格莱德占塞尔维亚总面积的3.6%，24%（不包括科索沃自治省）的塞尔维亚人居住在该市。贝尔格莱德是塞尔维亚的经济、文化、教育和科技中心。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-00-001",
+      "name": "贝尔格莱德"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝尔格莱德 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贝尔格莱德",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

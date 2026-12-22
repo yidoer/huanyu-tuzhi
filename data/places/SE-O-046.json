@@ -1,0 +1,45 @@
+{
+  "adcode": "SE-O-046",
+  "name": "维纳什堡",
+  "alias": "Vänersborg",
+  "level": "city",
+  "parent": "SE-O",
+  "center": [
+    12.3885,
+    58.4693
+  ],
+  "status": "草稿",
+  "summary": "维纳什堡（）是瑞典西约塔兰省维纳什堡市镇的城区，2022年有人口39,904人。维纳什堡举办了2013年班迪球锦标赛。",
+  "stats": {
+    "人口": "39,904 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "维纳什堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E7%BA%B3%E4%BB%80%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

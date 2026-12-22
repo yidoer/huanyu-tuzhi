@@ -1,0 +1,132 @@
+{
+  "adcode": "SE-S",
+  "name": "韦姆兰省",
+  "alias": "Värmlands län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    13.1526,
+    59.7682
+  ],
+  "status": "草稿",
+  "summary": "韦姆兰省位于瑞典中西部，西面与挪威的海德马克、阿克什胡斯和东福尔三郡接壤，与达拉纳省、厄勒布鲁省和西约塔兰省相邻。面积 17583 平方千米，2006 年人口 27.35 万。首府卡尔斯塔德。",
+  "stats": {
+    "首府": "卡尔斯塔德",
+    "面积": "17583 平方千米（全国第 8 位）",
+    "人口": "273,489（2006 年 12 月 31 日，全国第 11 位）",
+    "人口密度": "每平方千米 16 人",
+    "建立时间": "1779 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1779 年",
+      "event": "韦姆兰省设立。",
+      "source": "https://zh.wikipedia.org/wiki/韦姆兰省"
+    },
+    {
+      "period": "1995 年",
+      "event": "与中国河南省南阳市结为友好城市。",
+      "source": "https://zh.wikipedia.org/wiki/韦姆兰省"
+    }
+  ],
+  "layout": "全省划分为 16 个市镇，包括卡尔斯塔德、克里斯蒂娜港、阿尔维卡、哈格福什、菲利普斯塔德、图什比、孙讷、奥尔延与蒙克福什等。西面与挪威的海德马克郡、阿克什胡斯郡和东福尔郡接壤，并与达拉纳省、厄勒布鲁省和西约塔兰省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-S-001",
+      "name": "阿尔维卡市镇"
+    },
+    {
+      "adcode": "SE-S-002",
+      "name": "埃达市镇"
+    },
+    {
+      "adcode": "SE-S-003",
+      "name": "菲利普斯塔德"
+    },
+    {
+      "adcode": "SE-S-004",
+      "name": "福什哈加市镇"
+    },
+    {
+      "adcode": "SE-S-005",
+      "name": "格鲁姆斯市镇"
+    },
+    {
+      "adcode": "SE-S-006",
+      "name": "哈格福什市镇"
+    },
+    {
+      "adcode": "SE-S-007",
+      "name": "哈马勒市镇"
+    },
+    {
+      "adcode": "SE-S-008",
+      "name": "卡尔斯塔德"
+    },
+    {
+      "adcode": "SE-S-009",
+      "name": "Kil"
+    },
+    {
+      "adcode": "SE-S-010",
+      "name": "克里斯蒂娜港"
+    },
+    {
+      "adcode": "SE-S-011",
+      "name": "蒙克福什市镇"
+    },
+    {
+      "adcode": "SE-S-012",
+      "name": "斯图尔福什市镇"
+    },
+    {
+      "adcode": "SE-S-013",
+      "name": "孙讷市镇"
+    },
+    {
+      "adcode": "SE-S-014",
+      "name": "塞夫勒市镇"
+    },
+    {
+      "adcode": "SE-S-015",
+      "name": "图什比市镇"
+    },
+    {
+      "adcode": "SE-S-016",
+      "name": "奥尔延"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "韦姆兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/韦姆兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

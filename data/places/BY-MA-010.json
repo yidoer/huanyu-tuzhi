@@ -1,0 +1,46 @@
+{
+  "adcode": "BY-MA-010",
+  "name": "霍季姆斯克",
+  "alias": "Khotsimsk",
+  "level": "city",
+  "parent": "BY-MA",
+  "center": [
+    32.4573,
+    53.3812
+  ],
+  "status": "草稿",
+  "summary": "霍季姆斯克区（；）是白俄罗斯东部莫吉廖夫州的一个区，行政中心为，面积858.87平方公里，2009年人口13,057，人口密度每平方公里15.14人。",
+  "stats": {
+    "面积": "858.87 平方千米",
+    "人口": "13,057 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "霍季姆斯克區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E5%AD%A3%E5%A7%86%E6%96%AF%E5%85%8B%E5%8D%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

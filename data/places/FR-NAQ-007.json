@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-NAQ-007",
+  "name": "吉伦特省",
+  "alias": "Gironde",
+  "level": "city",
+  "parent": "FR-NAQ",
+  "center": [
+    -0.5828,
+    44.8389
+  ],
+  "status": "草稿",
+  "summary": "吉伦特省（，；），又称吉隆德省或纪龙德省，是法国新阿基坦大区所辖的省份，滨大西洋，以吉伦特河口命名。该省编号为33。首府在波尔多。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "吉伦特省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%90%89%E4%BC%A6%E7%89%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

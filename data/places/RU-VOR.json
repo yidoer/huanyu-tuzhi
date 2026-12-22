@@ -1,0 +1,62 @@
+{
+  "adcode": "RU-VOR",
+  "name": "沃罗涅日州",
+  "alias": "Voronezh Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    40.2332,
+    50.9711
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦主体之一，属中央联邦管区，与乌克兰接壤。面积 52,400 平方公里，人口 2,378,803（2002 年），首府沃罗涅日，距首都莫斯科 582 公里。",
+  "stats": {
+    "首府": "沃罗涅日",
+    "面积": "52,400 平方公里",
+    "人口": "2,378,803（2002 年）",
+    "设州": "1934 年 6 月 13 日",
+    "距莫斯科": "582 公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境属中央联邦管区，与乌克兰接壤，首府沃罗涅日距首都莫斯科 582 公里。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "帕维尔·阿列克谢耶维奇·切连科夫",
+      "era": "20世纪",
+      "note": "1958 年诺贝尔物理学奖获得者，出生于沃罗涅日州。",
+      "source": "https://zh.wikipedia.org/wiki/沃罗涅日州"
+    },
+    {
+      "name": "伊凡·克拉姆斯柯依",
+      "era": "19世纪",
+      "note": "现实主义画家，出生于沃罗涅日州。",
+      "source": "https://zh.wikipedia.org/wiki/沃罗涅日州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃罗涅日州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沃罗涅日州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

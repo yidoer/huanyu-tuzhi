@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-10-001",
+  "name": "奥拉霍维察",
+  "alias": "Grad Orahovica",
+  "level": "city",
+  "parent": "HR-10",
+  "center": [
+    17.8575,
+    45.5233
+  ],
+  "status": "草稿",
+  "summary": "奥拉霍维察是克罗地亚的城镇，位于该国东部，由维罗维蒂察-波德拉维纳县负责管辖，面积123.9平方公里，海拔高度185米，主要经济活动是工业和农业，2001年人口5,792。",
+  "stats": {
+    "面积": "123.9 平方千米",
+    "人口": "5,792 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥拉霍维察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%8B%89%E9%9C%8D%E7%BB%B4%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

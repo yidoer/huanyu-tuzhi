@@ -1,0 +1,54 @@
+{
+  "adcode": "MK-10",
+  "name": "岑塔尔市镇",
+  "alias": "Centar",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.4269,
+    41.995
+  ],
+  "status": "草稿",
+  "summary": "岑塔尔市镇是北马其顿共和国首都斯科普里的十个市镇之一，为斯科普里的中心市镇，北马其顿议会即设于该市镇境内。市镇面积 7.52 平方公里，人口 45,412 人，是斯科普里面积最小的市镇之一。",
+  "stats": {
+    "面积": "7.52 平方公里",
+    "人口": "45,412"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇是构成首都斯科普里的 10 个市镇中的中心市镇，北马其顿议会位于该市镇。条目所列四邻为：西邻卡尔波什市镇，北邻查伊尔市镇，东邻艾罗德龙市镇，南邻基塞拉沃达市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "岑塔尔市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B2%91%E5%A1%94%E5%B0%94%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "岑塔尔市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/岑塔尔市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Centar"
+}

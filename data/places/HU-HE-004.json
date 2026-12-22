@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-HE-004",
+  "name": "真哲希区",
+  "alias": "Gyöngyös",
+  "level": "city",
+  "parent": "HU-HE",
+  "center": [
+    19.9661,
+    47.7854
+  ],
+  "status": "草稿",
+  "summary": "珍珠市区（），是匈牙利赫维什州的一个区，总面积750.78平方公里，总人口73,834人（2011年），人口密度98人/平方公里。",
+  "stats": {
+    "面积": "750.78 平方千米",
+    "人口": "73,834 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "真哲希区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9C%9F%E5%93%B2%E5%B8%8C%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

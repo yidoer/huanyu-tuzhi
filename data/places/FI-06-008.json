@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-06-008",
+  "name": "洛皮",
+  "alias": "Loppi",
+  "level": "city",
+  "parent": "FI-06",
+  "center": [
+    24.3388,
+    60.691
+  ],
+  "status": "草稿",
+  "summary": "洛皮（）是芬兰南部坎塔海梅区的市镇，距离里希迈基40公里，始建于1632年，面积656平方公里，2013年人口8,393，人口密度为每平方公里14.04人。",
+  "stats": {
+    "面积": "656 平方千米",
+    "人口": "8,393 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "洛皮 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E7%9A%AE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-045",
+  "name": "萨尔普斯堡",
+  "alias": "Sarpsborg",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    11.16,
+    59.2874
+  ],
+  "status": "草稿",
+  "summary": "萨尔普斯堡（，）是挪威东福尔郡的市镇，行政中心为萨尔普斯堡市。市镇面积为406平方公里，人口数量为56,559人（2019年），人口密度为每平方公里134人。",
+  "stats": {
+    "面积": "406 平方千米",
+    "人口": "56,559 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨尔普斯堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E6%99%AE%E6%96%AF%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

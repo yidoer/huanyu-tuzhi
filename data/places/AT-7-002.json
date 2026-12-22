@@ -1,0 +1,45 @@
+{
+  "adcode": "AT-7-002",
+  "name": "因斯布鲁克县",
+  "alias": "Innsbruck-Land",
+  "level": "city",
+  "parent": "AT-7",
+  "center": [
+    11.3441,
+    47.2015
+  ],
+  "status": "草稿",
+  "summary": "因斯布鲁克乡村县（）是奥地利蒂罗尔州的一个县，位于该州的中部，北邻德国巴伐利亚州，南邻意大利博尔扎诺-上阿迪杰自治省。面积1990.17平方公里。",
+  "stats": {
+    "面积": "1,990 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "因斯布鲁克县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9B%A0%E6%96%AF%E5%B8%83%E9%B2%81%E5%85%8B%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

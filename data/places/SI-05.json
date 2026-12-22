@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-05",
+  "name": "贝内迪克特",
+  "alias": "Benedikt",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.8909,
+    46.6173
+  ],
+  "status": "草稿",
+  "summary": "贝内迪克特是斯洛文尼亚东北部贝内迪克特市镇的行政中心。市镇面积24.1平方公里，2002年人口2,432人，人口密度约100人/平方公里。",
+  "stats": {
+    "面积": "24.1 平方公里",
+    "人口": "2432（2002年）",
+    "人口密度": "约 100 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贝内迪克特市镇",
+      "url": "https://zh.wikipedia.org/wiki/贝内迪克特市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-10-007",
+  "name": "科拉里",
+  "alias": "Kolari",
+  "level": "city",
+  "parent": "FI-10",
+  "center": [
+    24.1499,
+    67.2509
+  ],
+  "status": "草稿",
+  "summary": "科拉里（）是芬兰的市镇，位于该国西北部，在拉普兰区内，距离北极圈86公里，始建于1867年，面积2,618平方公里，2013年人口3,836，人口密度为每平方公里1.5人。",
+  "stats": {
+    "面积": "2,618 平方千米",
+    "人口": "3,836 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科拉里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%8B%89%E9%87%8C",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

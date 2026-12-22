@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-01-007",
+  "name": "大戈里察",
+  "alias": "Grad Velika Gorica",
+  "level": "city",
+  "parent": "HR-01",
+  "center": [
+    16.0798,
+    45.6754
+  ],
+  "status": "草稿",
+  "summary": "大戈里察（ ）是克罗地亚萨格勒布县的城市，面积552平方公里，2011年人口63,517。",
+  "stats": {
+    "面积": "552 平方千米",
+    "人口": "63,517 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "大戈里察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%88%88%E9%87%8C%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

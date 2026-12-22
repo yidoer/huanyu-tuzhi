@@ -1,0 +1,77 @@
+{
+  "adcode": "RU-KRS",
+  "name": "库尔斯克州",
+  "alias": "Kursk Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    36.1047,
+    51.6804
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦主体之一，属中央联邦管区，西南部及西部与乌克兰接壤。面积 29,800 平方公里，2002 年人口 1,235,091 人，首府库尔斯克，距俄罗斯首都莫斯科 536 公里。",
+  "stats": {
+    "首府": "库尔斯克",
+    "面积": "29,800 平方公里",
+    "人口": "1,235,091（2002 年）",
+    "设州": "1934 年 6 月 13 日",
+    "距莫斯科": "536 公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "斯拉夫部落塞维里安人曾居住在该地区。公元 830 年起，库尔斯克先后隶属于可萨汗国和基辅罗斯。尽管库尔斯克州的土地自末次冰期结束以来就有人居住，但有关城市的记载却十分稀少，直到 1596 年库尔斯克要塞建成。\n\n15 世纪时，库尔斯克州是立陶宛大公国的一部分，由雅盖隆王朝统治；在莫斯科-立陶宛战争中，它被莫斯科大公国征服。此后不久，库尔斯克周边地区开始蓬勃发展，1601—03 年俄罗斯大饥荒后，大量人口从中俄罗斯迁移至此。\n\n1779 年 5 月 23 日库尔斯克省成立，该省一直存在到 1928 年，其领土并入中央黑土州。由于中央黑土州幅员辽阔、管理难度较大，1934 年 6 月 13 日它被划分为两个州：库尔斯克州和沃罗涅日州。1934 年至 1954 年期间州界屡经调整，自 1954 年以来该州的面积和边界一直保持稳定。第二次世界大战期间，库尔斯克州的领土从 1941 年秋季到 1943 年夏季被德国军队占领，库尔斯克会战发生于 1943 年 7 月 5 日至 8 月 23 日之间。",
+  "timeline": [
+    {
+      "period": "1596年",
+      "event": "库尔斯克要塞建成，此前有关该地区城市的记载十分稀少。",
+      "source": "https://zh.wikipedia.org/wiki/库尔斯克州"
+    },
+    {
+      "period": "1779年5月23日",
+      "event": "库尔斯克省成立，一直存在到 1928 年。",
+      "source": "https://zh.wikipedia.org/wiki/库尔斯克州"
+    },
+    {
+      "period": "1934年6月13日",
+      "event": "中央黑土州被划分为库尔斯克州和沃罗涅日州。",
+      "source": "https://zh.wikipedia.org/wiki/库尔斯克州"
+    },
+    {
+      "period": "1943年7月5日—8月23日",
+      "event": "库尔斯克会战，是第二次世界大战的主要战役之一。",
+      "source": "https://zh.wikipedia.org/wiki/库尔斯克州"
+    }
+  ],
+  "layout": "州境属中央联邦管区，西南部及西部与乌克兰接壤，首府库尔斯克距俄罗斯首都莫斯科 536 公里。该州的面积和边界自 1954 年以来保持稳定。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "尼基塔·赫鲁晓夫",
+      "era": "20世纪",
+      "note": "苏联第四位领导人，出生于库尔斯克州的卡利诺夫卡村。",
+      "source": "https://zh.wikipedia.org/wiki/库尔斯克州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库尔斯克州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/库尔斯克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

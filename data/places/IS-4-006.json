@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-4-006",
+  "name": "陶尔克纳峡湾区",
+  "alias": "Tálknafjarðarhreppur",
+  "level": "city",
+  "parent": "IS-4",
+  "center": [
+    -23.8501,
+    65.642
+  ],
+  "status": "草稿",
+  "summary": "陶尔克纳峡湾区（）是冰岛西峡湾区的旧市镇。市镇面积为175平方公里，人口数量为268人（2023年）。合并在2024年生效。",
+  "stats": {
+    "面积": "175 平方千米",
+    "人口": "268 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "陶尔克纳峡湾区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%99%B6%E5%B0%94%E5%85%8B%E7%BA%B3%E5%B3%A1%E6%B9%BE%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

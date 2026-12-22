@@ -1,0 +1,46 @@
+{
+  "adcode": "SK-BC-013",
+  "name": "兹沃伦",
+  "alias": "District of Zvolen",
+  "level": "city",
+  "parent": "SK-BC",
+  "center": [
+    19.186,
+    48.5138
+  ],
+  "status": "草稿",
+  "summary": "兹沃伦县（），是波兰的县份，位于该国中东部，由马佐夫舍省负责管辖，首府设于兹沃伦，面积571平方公里，2006年人口37,183，人口密度每平方公里65人。",
+  "stats": {
+    "面积": "571 平方千米",
+    "人口": "37,183 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "茲沃倫縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8C%B2%E6%B2%83%E5%80%AB%E7%B8%A3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

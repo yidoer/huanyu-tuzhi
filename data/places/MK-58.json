@@ -1,0 +1,47 @@
+{
+  "adcode": "MK-58",
+  "name": "Probishtip",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.1871,
+    41.9782
+  ],
+  "status": "草稿",
+  "summary": "普罗比什蒂普市镇是北马其顿的一个市镇，行政中心为普罗比什蒂普。市镇总面积 325.57 平方公里，2002 年人口 16,193 人，北接克拉托沃市镇，南临什蒂普市镇与卡尔宾齐市镇。",
+  "stats": {
+    "行政中心": "普罗比什蒂普",
+    "面积": "325.57 平方公里",
+    "人口": "16,193（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇行政中心设在普罗比什蒂普。条目所列相邻单位为：北接克拉托沃市镇，东邻科查尼市镇和切希诺沃-奥布莱舍沃市镇，南临什蒂普市镇和卡尔宾齐市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普罗比什蒂普市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/普羅比什蒂普市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

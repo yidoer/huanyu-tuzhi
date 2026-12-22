@@ -1,0 +1,43 @@
+{
+  "adcode": "HR-21-001",
+  "name": "萨格勒布",
+  "alias": "Grad Zagreb",
+  "level": "city",
+  "parent": "HR-21",
+  "center": [
+    15.9995,
+    45.8102
+  ],
+  "status": "草稿",
+  "summary": "萨格勒布（，）是克罗地亚的首都和札格瑞布县的首府同时也是全国最大城市、一个直辖市。萨格勒布位于海平面122m（400英尺），它位于克罗地亚的西北部的南坡，境内有萨瓦河流过。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨格勒布 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E6%A0%BC%E5%8B%92%E5%B8%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

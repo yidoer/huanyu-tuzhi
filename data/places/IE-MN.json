@@ -1,0 +1,69 @@
+{
+  "adcode": "IE-MN",
+  "name": "莫纳亨郡",
+  "alias": "Monaghan",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -6.9235,
+    54.1552
+  ],
+  "status": "草稿",
+  "summary": "莫纳亨郡位于爱尔兰岛东北部，历史上属阿尔斯特省，天主教上属卡拉可教区。面积 1,294 平方公里，2011 年人口 60,483 人，郡治为莫纳亨。郡名在爱尔兰语中意为「小丘之地」，郡内确有大量山丘。",
+  "stats": {
+    "郡治": "莫纳亨",
+    "面积": "1,294 平方千米",
+    "人口": "60,483（2011 年）",
+    "省份": "阿尔斯特",
+    "车辆牌照": "MN"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "郡名「莫纳亨」在爱尔兰语中写作 Contae Mhuineacháin，意思是「小丘之地」，因该郡亦有大量山丘而得名。宗教上属天主教卡拉可教区（Roman Catholic Diocese of Clogher）。",
+  "timeline": [],
+  "layout": "位于爱尔兰岛东北部。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-MN-001",
+      "name": "Ballybay—Clones"
+    },
+    {
+      "adcode": "IE-MN-002",
+      "name": "Carrickmacross—Castleblayney"
+    },
+    {
+      "adcode": "IE-MN-003",
+      "name": "莫纳亨"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莫纳亨郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莫纳亨郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

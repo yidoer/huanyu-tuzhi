@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-05-003",
+  "name": "库赫莫",
+  "alias": "Kuhmo",
+  "level": "city",
+  "parent": "FI-05",
+  "center": [
+    29.6725,
+    64.1809
+  ],
+  "status": "草稿",
+  "summary": "库赫莫（）是芬兰的市镇，位于该国东部，距离卡亚尼约100公里，毗邻与俄罗斯接壤的边境，在凯努区内，面积5,456.82平方公里，2012年人口9,308，其中约98%居民的母语是芬兰语。",
+  "stats": {
+    "面积": "5,457 平方千米",
+    "人口": "9,308 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库赫莫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%93%E8%B5%AB%E8%8E%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

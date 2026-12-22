@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-15-003",
+  "name": "阿沃略",
+  "alias": "Averøy",
+  "level": "city",
+  "parent": "NO-15",
+  "center": [
+    7.5502,
+    63.0153
+  ],
+  "status": "草稿",
+  "summary": "阿沃略（）是挪威的一个市镇，位于默勒-鲁姆斯达尔郡，行政中心为布吕哈根村。市镇面积为176平方公里，人口数量为5,788人（2020年），人口密度为每平方公里33.5人。",
+  "stats": {
+    "面积": "176 平方千米",
+    "人口": "5,788 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿沃略 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B2%83%E7%95%A5",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

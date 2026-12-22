@@ -1,0 +1,46 @@
+{
+  "adcode": "CZ-72-003",
+  "name": "弗塞廷县",
+  "alias": "Vsetín",
+  "level": "city",
+  "parent": "CZ-72",
+  "center": [
+    18.0779,
+    49.369
+  ],
+  "status": "草稿",
+  "summary": "弗塞廷县（）是捷克东部兹林州的县份，位于该国，县治设于弗塞廷，面积1,143平方公里，2012年人口145,047，人口密度每平方公里127人。",
+  "stats": {
+    "面积": "1,143 平方千米",
+    "人口": "145,047 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "弗塞廷县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E5%A1%9E%E5%BB%B7%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-07-009",
+  "name": "迈措沃",
+  "alias": "Metsovo",
+  "level": "city",
+  "parent": "GR-07",
+  "center": [
+    21.1224,
+    39.7614
+  ],
+  "status": "草稿",
+  "summary": "迈措沃（）是希腊伊庇鲁斯大区约阿尼纳专区的市镇，行政中心为迈措沃镇。市镇面积为363.7平方公里，2021年人口数量为5,432人。",
+  "stats": {
+    "面积": "363.7 平方千米",
+    "人口": "5,432 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "迈措沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%88%E6%8E%AA%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

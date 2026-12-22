@@ -1,0 +1,55 @@
+{
+  "adcode": "LT-VL",
+  "name": "维尔纽斯县",
+  "alias": "Vilnius County",
+  "level": "province",
+  "parent": "440",
+  "center": [
+    25.2342,
+    54.823
+  ],
+  "status": "草稿",
+  "summary": "维尔纽斯县是立陶宛十个县份中面积最大的一个，位于该国东部。面积 9,730 平方千米，2020 年人口 820,511 人，为十县之首，首府维尔纽斯同时也是该国首都，下辖 8 个市镇。",
+  "stats": {
+    "首府": "维尔纽斯",
+    "面积": "9,730 平方千米（占全国总面积 14.9%，十县中最大）",
+    "人口": "820,511（2020 年，十县中第一，占全国 30%）",
+    "市镇数": "8",
+    "备注": "首府维尔纽斯同时是立陶宛首都"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2010 年 7 月 1 日",
+      "event": "立陶宛撤销县级行政机构，维尔纽斯县此后仅保留为领土及统计单位。",
+      "source": "https://zh.wikipedia.org/wiki/維爾紐斯縣"
+    }
+  ],
+  "layout": "维尔纽斯县位于立陶宛东部。全县下设 8 个市镇：埃莱克特雷奈、沙尔奇宁凯区、希尔温托斯区、什文乔尼斯区、特拉凯区、乌克梅尔盖区、维尔纽斯市、维尔纽斯区。",
+  "customs": "基于立陶宛与波兰过往的历史，现时的维尔纽斯县是波兰以外最大的波兰语人口所在地。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LTU ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LTU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "维尔纽斯县",
+      "url": "https://zh.wikipedia.org/wiki/維爾紐斯縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

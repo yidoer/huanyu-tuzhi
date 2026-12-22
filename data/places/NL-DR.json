@@ -1,0 +1,173 @@
+{
+  "adcode": "NL-DR",
+  "name": "德伦特省",
+  "alias": "Drenthe",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    6.6184,
+    52.8625
+  ],
+  "status": "草稿",
+  "summary": "德伦特省位于荷兰东北部，东邻德国，南接上艾瑟尔省，西连弗里斯兰省，北靠格罗宁根省，首府阿森。陆地面积 2,642 平方千米，2006 年人口 484,481 人。这里长期是人口稀少的农业地带，1796 年 1 月 1 日才获得省的地位。",
+  "stats": {
+    "首府": "阿森",
+    "面积": "陆地 2,642 平方千米，水域 38 平方千米（全国第 7 位）",
+    "人口": "484,481（2006 年）",
+    "人口密度": "183 人/平方千米",
+    "最大城市": "埃门"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "德伦特与其他省份不同，长期是人口稀少的农业地带。荷兰其他地区并不把这里视为与其他地方一样的「领土」，而是「荒地」。这片「荒地」从史前时代就有人定居，人数不多，最明显的证据是约前 3500 年建造的支石墓：荷兰 54 座支石墓中有 53 座在德伦特省，大部分集中在东北部。第一次提到德伦特的文件在 820 年，称「Pago Treanth」，意为德伦特行政区；德伦特档案馆中 1024 年至 1025 年间的文件也曾提到「德伦特郡」。\n\n经历乌得勒支主教长期的管辖之后，德伦特在 16 世纪成为查理五世的控制范围。七省联合共和国成立之后，德伦特成为共和国一部分，但直到 1796 年 1 月 1 日才获得省的地位。\n\n二战爆发后不久，荷兰政府在韦斯特博克附近建立营区，以容纳来自德国的（犹太）难民；德军在二战期间反而把该营区用作集中营。许多荷兰犹太人、辛提人、罗姆人、抵抗战士与政治对手被监禁于此，之后转送德国和波兰境内的集中营，安妮·弗兰克就是坐上韦斯特博克的末班车离开荷兰。",
+  "timeline": [
+    {
+      "period": "约前 3500 年",
+      "event": "德伦特出现支石墓；荷兰 54 座支石墓中有 53 座在本省，大部分集中在东北部。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    },
+    {
+      "period": "820 年",
+      "event": "文献首次提到德伦特，称「Pago Treanth」，意为德伦特行政区；1024 年至 1025 年间的文件又提到「德伦特郡」。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    },
+    {
+      "period": "16 世纪",
+      "event": "经历乌得勒支主教长期的管辖后，德伦特成为查理五世的控制范围。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    },
+    {
+      "period": "1796 年 1 月 1 日",
+      "event": "德伦特获得省的地位。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    },
+    {
+      "period": "第二次世界大战期间",
+      "event": "德军将韦斯特博克附近的营区用作集中营，关押荷兰犹太人、辛提人、罗姆人与抵抗战士。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    }
+  ],
+  "layout": "德伦特位于荷兰东北部，东邻德国，南接上艾瑟尔省，西连弗里斯兰省，北靠格罗宁根省。1990 年代的重组使全省市镇数目减少至 12 个，多数市镇由数个城镇和村庄组成，最大城市为埃门。农业是省内重要产业，工业区大多设在城市周边。境内有数百公里单车道，穿越森林、荒原或沿着运河，沿路许多城镇与乡村提供茶点。",
+  "customs": "德伦特以荷兰的「单车省」闻名，数百公里单车道串起森林、荒原与运河，沿途城镇乡村提供茶点，恬静的环境也吸引了越来越多的游客。省内通行独有的荷兰语方言德伦特语，各村之间略有差异，全部属于下萨克森语系；省歌为《Mijn Drenthe》。宗教上新教占 35%、天主教占 8%（1999 年）。",
+  "sights": [
+    {
+      "name": "支石墓",
+      "level": "史前遗迹",
+      "where": "大部分集中在德伦特东北部",
+      "desc": "约前 3500 年建造，荷兰 54 座支石墓中有 53 座在德伦特省。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    },
+    {
+      "name": "阿森",
+      "level": "首府",
+      "where": "德伦特省",
+      "desc": "德伦特省首府；国王专员 Jetta Klijnsma 自 2017 年上任，省议会共 41 席，工党为第一大党、占 13 席。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    },
+    {
+      "name": "埃门",
+      "level": "最大城市",
+      "where": "德伦特省",
+      "desc": "德伦特省最大城市。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    },
+    {
+      "name": "韦斯特博克集中营",
+      "level": "二战纪念地",
+      "where": "韦斯特博克附近",
+      "desc": "二战期间德军将此处营区用作集中营，关押荷兰犹太人、辛提人、罗姆人、抵抗战士与政治对手，再转送德国和波兰境内的集中营；安妮·弗兰克由此乘末班车离开荷兰。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    }
+  ],
+  "people": [
+    {
+      "name": "安妮·弗兰克",
+      "era": "第二次世界大战",
+      "note": "条目记载她乘坐韦斯特博克的末班车离开荷兰，被转送德国和波兰境内的集中营。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    },
+    {
+      "name": "Jetta Klijnsma",
+      "era": "2017 年起",
+      "note": "自 2017 年起出任德伦特省国王专员。",
+      "source": "https://zh.wikipedia.org/wiki/德伦特省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-DR-001",
+      "name": "阿恩亨泽"
+    },
+    {
+      "adcode": "NL-DR-002",
+      "name": "阿森"
+    },
+    {
+      "adcode": "NL-DR-003",
+      "name": "博赫尔-奥多伦"
+    },
+    {
+      "adcode": "NL-DR-004",
+      "name": "Coevorden"
+    },
+    {
+      "adcode": "NL-DR-005",
+      "name": "德沃尔登"
+    },
+    {
+      "adcode": "NL-DR-006",
+      "name": "埃门"
+    },
+    {
+      "adcode": "NL-DR-007",
+      "name": "Hoogeveen"
+    },
+    {
+      "adcode": "NL-DR-008",
+      "name": "梅珀尔"
+    },
+    {
+      "adcode": "NL-DR-009",
+      "name": "中德伦特"
+    },
+    {
+      "adcode": "NL-DR-010",
+      "name": "Noordenveld"
+    },
+    {
+      "adcode": "NL-DR-011",
+      "name": "Tynaarlo"
+    },
+    {
+      "adcode": "NL-DR-012",
+      "name": "Westerveld"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德伦特省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德伦特省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

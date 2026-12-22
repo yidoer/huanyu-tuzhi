@@ -1,0 +1,102 @@
+{
+  "adcode": "HU-BK",
+  "name": "Bács-Kiskun",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    19.3817,
+    46.554
+  ],
+  "status": "草稿",
+  "summary": "巴奇-基什孔州位于匈牙利南部，与塞尔维亚接壤，首府凯奇凯梅特。全州面积 8,444.81 平方公里，是匈牙利面积最大的州（全国第 1 位），人口 513,687（2015 年），人口数列全国第 5 位。",
+  "stats": {
+    "首府": "凯奇凯梅特",
+    "面积": "8,444.81 平方公里（全国第 1 位）",
+    "人口": "513,687（2015 年，全国第 5 位）",
+    "规划统计区": "南大平原",
+    "区份": "11 个区",
+    "ISO 代码": "HU-BK"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全州划分为 11 个区：巴乔尔马什区、包姚区、亚诺什豪尔毛区、考洛乔区、凯奇凯梅特区、小克勒什区、基什孔费莱吉哈佐区、基什孔豪洛什区、基什孔毛伊绍区、孔圣米克洛什区、蒂萨凯奇凯区。市镇上下设 1 个州级市、21 个镇、7 个大村和 90 个村。首府凯奇凯梅特，其他地区如包姚附近有河流流经。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-BK-001",
+      "name": "包姚区"
+    },
+    {
+      "adcode": "HU-BK-002",
+      "name": "巴乔尔马什区"
+    },
+    {
+      "adcode": "HU-BK-003",
+      "name": "亚诺什豪尔毛区"
+    },
+    {
+      "adcode": "HU-BK-004",
+      "name": "考洛乔区"
+    },
+    {
+      "adcode": "HU-BK-005",
+      "name": "凯奇凯梅特区"
+    },
+    {
+      "adcode": "HU-BK-006",
+      "name": "基什孔费莱吉哈佐"
+    },
+    {
+      "adcode": "HU-BK-007",
+      "name": "基什孔豪洛什区"
+    },
+    {
+      "adcode": "HU-BK-008",
+      "name": "基什孔毛伊绍区"
+    },
+    {
+      "adcode": "HU-BK-009",
+      "name": "小克勒什区"
+    },
+    {
+      "adcode": "HU-BK-010",
+      "name": "孔圣米克洛什区"
+    },
+    {
+      "adcode": "HU-BK-011",
+      "name": "蒂萨凯奇凯区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "巴奇-基什孔州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴奇-基什孔州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

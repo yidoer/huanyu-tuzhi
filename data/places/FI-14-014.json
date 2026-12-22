@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-14-014",
+  "name": "尼瓦拉",
+  "alias": "Nivala",
+  "level": "city",
+  "parent": "FI-14",
+  "center": [
+    25.026,
+    63.9257
+  ],
+  "status": "草稿",
+  "summary": "尼瓦拉（）是芬兰北博滕区的城市，位于该国西部，距离奥卢150公里，面积536.87平方公里，2012年人口11,053，其中约99%居民的母语是芬兰语。",
+  "stats": {
+    "面积": "536.87 平方千米",
+    "人口": "11,053 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尼瓦拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E7%93%A6%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "FI-16-001",
+  "name": "阿西卡拉",
+  "alias": "Asikkala",
+  "level": "city",
+  "parent": "FI-16",
+  "center": [
+    25.5881,
+    61.2116
+  ],
+  "status": "草稿",
+  "summary": "阿西卡拉（）是芬兰南部派耶特海梅区的一市镇，行政中心位于外克叙（）。总面积755.54平方公里(291.72 sq mi)，其中水域面积192.13平方公里(74.18 sq mi)。",
+  "stats": {
+    "面积": "755.54 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿西卡拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%A5%BF%E5%8D%A1%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

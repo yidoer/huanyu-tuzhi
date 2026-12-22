@@ -1,0 +1,54 @@
+{
+  "adcode": "SI-142",
+  "name": "普雷博尔德",
+  "alias": "Prebold",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.0896,
+    46.2177
+  ],
+  "status": "草稿",
+  "summary": "普雷博尔德是斯洛文尼亚中部普雷博尔德市镇的聚居地及行政中心，位于采列以西萨瓦山北部边缘的萨维尼亚河下游。当地是下施蒂利亚传统地区的一部分，现在包括在萨维尼亚统计区。1952年以前称 Sveti Pavel pri Preboldu，当地旧称 Šempavel。",
+  "stats": {
+    "人口": "1605（2002年）",
+    "海拔": "278.7 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "普雷博尔德堂区教堂",
+      "level": "宗教建筑",
+      "where": "普雷博尔德",
+      "desc": "当地堂区教堂献给圣保罗，属天主教采列教区。它建于1898年，位于一座14世纪教堂的遗址上。",
+      "source": "https://zh.wikipedia.org/wiki/普雷博爾德"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普雷博尔德",
+      "url": "https://zh.wikipedia.org/wiki/普雷博爾德",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

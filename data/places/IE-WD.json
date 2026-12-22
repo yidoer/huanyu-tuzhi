@@ -1,0 +1,69 @@
+{
+  "adcode": "IE-WD",
+  "name": "沃特福德郡",
+  "alias": "Waterford",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -7.5969,
+    52.1734
+  ],
+  "status": "草稿",
+  "summary": "沃特福德郡位于爱尔兰岛南岸，历史上属芒斯特省，面积 1,857 平方公里，2011 年人口 113,795 人，郡治为沃特福德。郡格言以爱尔兰语写成，意为「愿德西人永远与德克兰同在」。",
+  "stats": {
+    "郡治": "沃特福德",
+    "面积": "1,857 平方千米（正文作 1,837）",
+    "人口": "113,795（2011 年）",
+    "省份": "芒斯特",
+    "车辆牌照": "W"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上属芒斯特省。郡格言以爱尔兰语写成，提到德西人（Déise）与圣德克兰（Declán of Ardmore）。",
+  "timeline": [],
+  "layout": "位于爱尔兰岛南岸：北接蒂珀雷里郡，西邻科克郡，东连韦克斯福德郡，东北为基尔肯尼郡，南面是凯尔特海。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-WD-001",
+      "name": "Comeragh"
+    },
+    {
+      "adcode": "IE-WD-002",
+      "name": "Dungarvan—Lismore"
+    },
+    {
+      "adcode": "IE-WD-003",
+      "name": "沃特福德"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃特福德郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沃特福德郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

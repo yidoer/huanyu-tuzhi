@@ -1,0 +1,101 @@
+{
+  "adcode": "PT-05",
+  "name": "布朗库堡区",
+  "alias": "CASTELO BRANCO",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -7.5016,
+    39.9465
+  ],
+  "status": "草稿",
+  "summary": "布朗库堡区位于葡萄牙中部内陆，属中部大区，历史省份为下贝拉省。首府布朗库堡，面积6,675平方千米，正文记2001年人口208,069人，下分11个市镇、160个堂区。",
+  "stats": {
+    "首府": "布朗库堡",
+    "面积": "6,675 平方千米",
+    "人口": "208,069（2001年；信息框另记 2011 年 225,916）",
+    "市镇数": "11",
+    "堂区数": "160"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙中部内陆，属中部大区，历史省份为下贝拉省；首府设于布朗库堡，下辖11个市镇、160个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-05-001",
+      "name": "贝尔蒙"
+    },
+    {
+      "adcode": "PT-05-002",
+      "name": "Castelo Branco"
+    },
+    {
+      "adcode": "PT-05-003",
+      "name": "Covilha"
+    },
+    {
+      "adcode": "PT-05-004",
+      "name": "Fundao"
+    },
+    {
+      "adcode": "PT-05-005",
+      "name": "新伊达尼亚"
+    },
+    {
+      "adcode": "PT-05-006",
+      "name": "Oleiros"
+    },
+    {
+      "adcode": "PT-05-007",
+      "name": "佩纳马科尔"
+    },
+    {
+      "adcode": "PT-05-008",
+      "name": "Proenca-a-Nova"
+    },
+    {
+      "adcode": "PT-05-009",
+      "name": "Serta"
+    },
+    {
+      "adcode": "PT-05-010",
+      "name": "Vila Velha de Rodao"
+    },
+    {
+      "adcode": "PT-05-011",
+      "name": "雷伊镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布朗库堡区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/布朗库堡区",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

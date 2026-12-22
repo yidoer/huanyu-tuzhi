@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-83-020",
+  "name": "瓦伊恩市镇",
+  "alias": "Vejen",
+  "level": "city",
+  "parent": "DK-83",
+  "center": [
+    9.0587,
+    55.4824
+  ],
+  "status": "草稿",
+  "summary": "瓦伊恩市镇（）是丹麦的一个市镇，位于日德兰半岛中部，属南丹麦大区。面积814.36平方公里，2009年人口42,807人。",
+  "stats": {
+    "面积": "814.36 平方千米",
+    "人口": "42,807 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦伊恩市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E4%BC%8A%E6%81%A9%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

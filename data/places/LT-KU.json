@@ -1,0 +1,54 @@
+{
+  "adcode": "LT-KU",
+  "name": "考纳斯县",
+  "alias": "Kaunas County",
+  "level": "province",
+  "parent": "440",
+  "center": [
+    23.8843,
+    55.0762
+  ],
+  "status": "草稿",
+  "summary": "考纳斯县是立陶宛十个县份之一，位于该国中部。面积 8,086 平方千米，2020 年人口 562,841 人，为十县中人口第二多者，首府考纳斯，下辖 8 个市镇。",
+  "stats": {
+    "首府": "考纳斯",
+    "面积": "8,086 平方千米（占全国总面积 12.4%）",
+    "人口": "562,841（2020 年，十县中第二，占全国 20.4%）",
+    "市镇数": "8"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2010 年 7 月 1 日",
+      "event": "立陶宛撤销县级行政机构，考纳斯县此后仅保留为领土及统计单位。",
+      "source": "https://zh.wikipedia.org/wiki/考那斯縣"
+    }
+  ],
+  "layout": "考纳斯县位于立陶宛中部。全县下设 8 个市镇：比尔什托纳斯、约纳瓦区、凯希亚多里斯区、考纳斯市、考纳斯区、凯代尼艾区、普列奈区、拉塞尼艾区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LTU ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LTU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "考纳斯县",
+      "url": "https://zh.wikipedia.org/wiki/考那斯縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

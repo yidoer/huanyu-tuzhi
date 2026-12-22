@@ -1,0 +1,141 @@
+{
+  "adcode": "ES-02",
+  "name": "阿拉贡",
+  "alias": "Aragón",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -0.6602,
+    41.5201
+  ],
+  "status": "草稿",
+  "summary": "阿拉贡自治区位于伊比利亚半岛东北部内陆，北邻法国，东接加泰罗尼亚，南连巴伦西亚，西与卡斯蒂利亚-拉曼查、卡斯蒂利亚-莱昂、拉里奥哈和纳瓦拉相邻。下辖萨拉戈萨、韦斯卡、特鲁埃尔三省，首府萨拉戈萨，面积47,719平方千米。",
+  "stats": {
+    "首府": "萨拉戈萨",
+    "面积": "47,719 平方千米（西班牙第4位）",
+    "下辖省份": "萨拉戈萨、韦斯卡、特鲁埃尔 3 省",
+    "建立": "1982年8月16日",
+    "官方语言": "西班牙语、阿拉贡语、加泰罗尼亚语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "阿拉贡最初是法国的一个郡，后来独立为阿拉贡王国。925年阿拉贡与后来的纳瓦拉合并，1035年阿拉贡又从纳瓦拉王国分离出来，直到1707年它是一个独立王国。1137年巴塞罗那伯爵拉蒙·贝伦格四世与阿拉贡唯一的继承人阿拉贡公主佩德罗尼拉结婚，将阿拉贡和加泰罗尼亚合成阿拉贡-加泰罗尼亚王国；后来巴利阿里群岛、巴伦西亚、西西里岛、那不勒斯和撒丁岛也属于它的统治。\n\n1469年阿拉贡国王斐迪南二世与卡斯蒂利亚女王伊莎贝拉一世结婚，建立了统一的西班牙。王国的实际中心是海港巴塞罗那，巴塞罗那几乎位于王国所有领土的地理中心，到18世纪为止巴伦西亚是王国最重要的海港。1982年8月16日阿拉贡自治区建立。",
+  "timeline": [
+    {
+      "period": "925年",
+      "event": "阿拉贡与后来的纳瓦拉合并。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    },
+    {
+      "period": "1035年",
+      "event": "阿拉贡从纳瓦拉王国分离出来，此后直到1707年是一个独立王国。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    },
+    {
+      "period": "1137年",
+      "event": "巴塞罗那伯爵拉蒙·贝伦格四世与阿拉贡公主佩德罗尼拉结婚，阿拉贡与加泰罗尼亚合成阿拉贡-加泰罗尼亚王国。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    },
+    {
+      "period": "1469年",
+      "event": "阿拉贡国王斐迪南二世与卡斯蒂利亚女王伊莎贝拉一世结婚，建立统一的西班牙。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    },
+    {
+      "period": "1707年",
+      "event": "阿拉贡作为独立王国的历史结束。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    },
+    {
+      "period": "1982年8月16日",
+      "event": "阿拉贡自治区建立。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    }
+  ],
+  "layout": "自治区位于伊比利亚半岛东北部内陆，向北与法国相邻，向东是加泰罗尼亚，向南是巴伦西亚，向西是卡斯蒂利亚-拉曼查、卡斯蒂利亚-莱昂、拉里奥哈和纳瓦拉。大部分耕地为旱地，埃布罗河谷地为肥沃的灌溉区，种植麦类、玉米、甜菜、橄榄和葡萄；山区养羊、出产木材。工业主要集中在首府萨拉戈萨，生产电气设备、机械、纺织品、甜菜糖和化工产品，当地褐煤产量约占西班牙总产量的二分之一。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "阿尔瓦拉辛",
+      "level": "中世纪城镇遗存",
+      "where": "特鲁埃尔省",
+      "desc": "阿拉贡保存下来的中世纪城镇遗存。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    },
+    {
+      "name": "萨拉戈萨",
+      "level": "自治区首府",
+      "where": "萨拉戈萨省",
+      "desc": "自治区首府，也是自治区工业最集中的城市，生产电气设备、机械、纺织品、甜菜糖和化工产品。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    },
+    {
+      "name": "埃布罗河",
+      "level": "河流",
+      "where": "自治区中部",
+      "desc": "埃布罗河谷地为肥沃的灌溉区，种植麦类、玉米、甜菜、橄榄和葡萄。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "拉蒙·贝伦格四世",
+      "era": "12世纪",
+      "note": "巴塞罗那伯爵，1137年与阿拉贡公主佩德罗尼拉结婚，将阿拉贡与加泰罗尼亚合成阿拉贡-加泰罗尼亚王国。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    },
+    {
+      "name": "佩德罗尼拉",
+      "era": "12世纪",
+      "note": "阿拉贡唯一的继承人、阿拉贡公主，1137年与巴塞罗那伯爵拉蒙·贝伦格四世结婚。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    },
+    {
+      "name": "斐迪南二世",
+      "era": "15世纪",
+      "note": "阿拉贡国王，1469年与卡斯蒂利亚女王伊莎贝拉一世结婚，建立统一的西班牙。",
+      "source": "https://zh.wikipedia.org/wiki/阿拉贡自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-02-001",
+      "name": "韦斯卡省"
+    },
+    {
+      "adcode": "ES-02-002",
+      "name": "特鲁埃尔省"
+    },
+    {
+      "adcode": "ES-02-003",
+      "name": "萨拉戈萨省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿拉贡自治区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿拉贡自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

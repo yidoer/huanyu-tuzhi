@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NH-018",
+  "name": "哈勒默梅尔",
+  "alias": "Haarlemmermeer",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    4.6865,
+    52.3081
+  ],
+  "status": "草稿",
+  "summary": "哈莱默梅尔（，，意为“哈勒姆之湖”）是荷兰北荷兰省的一个市镇，也是围海造田修建出来的圩田。名字来源于哈勒姆的湖，这片水域现在仍保持着19世纪以来的称呼。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哈勒默梅尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%8B%92%E9%BB%98%E6%A2%85%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

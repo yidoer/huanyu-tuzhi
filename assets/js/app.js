@@ -119,11 +119,30 @@
     dlReadout(t);
   }
 
+  /** 显示、滑杆用的整分钟（0–1439）。
+   *
+   * 播放时 dl.minutes 是小数（每帧推进 0.2 分钟），既不能直接拼进时钟文本，
+   * 也不能直接塞给 step=1 的滑杆：
+   *  · `10:3.7991999999998143` 这种读数会漏出浮点尾巴，看着就是坏的；
+   *  · #dl-clock 与 #dl-time 同在一个 flex 行里，时钟文字每帧变宽变窄，
+   *    会把 flex:1 的滑杆挤得左右伸缩（实测宽度在 180–197px 之间来回），
+   *    滑块于是「一直乱跳」——明明时间在单调前进，拇指却在左右晃。
+   * 所以**只给显示取整**；太阳位置仍用带小数的 dl.minutes，图层才平滑。
+   */
+  function dlShownMinute() {
+    return Math.min(1439, Math.max(0, Math.floor(dl.minutes)));
+  }
+
+  function dlClockText(m) {
+    const t = Math.min(1439, Math.max(0, Math.floor(m)));
+    return `${pad2(Math.floor(t / 60))}:${pad2(t % 60)}`;
+  }
+
   function dlReadout(t) {
     const out = document.getElementById("dl-readout");
     if (!out) return;
     const s = Sun.subsolar(t);
-    const clock = `${pad2(Math.floor(dl.minutes / 60))}:${pad2(dl.minutes % 60)}`;
+    const clock = dlClockText(dlShownMinute());
     const ns = s.dec >= 0 ? "N" : "S";
     const ew = s.lon >= 0 ? "E" : "W";
     const cities = DL_CITIES.map(c =>
@@ -196,9 +215,10 @@
     const dateEl = document.getElementById("dl-date");
     const timeEl = document.getElementById("dl-time");
     const clockEl = document.getElementById("dl-clock");
+    const m = dlShownMinute();
     if (dateEl) dateEl.value = `${dl.y}-${pad2(dl.mo + 1)}-${pad2(dl.d)}`;
-    if (timeEl) timeEl.value = String(dl.minutes);
-    if (clockEl) clockEl.textContent = `${pad2(Math.floor(dl.minutes / 60))}:${pad2(dl.minutes % 60)}`;
+    if (timeEl) timeEl.value = String(m);
+    if (clockEl) clockEl.textContent = dlClockText(m);
   }
 
   /** 播放：按真实时间推进。1 秒 ≈ 12 分钟，一天约 2 分钟走完。 */
@@ -451,6 +471,24 @@
   }
 
   /**
+   * 世界图上**不画文字标注**的板块（几何、悬停提示与下钻都不受影响）。
+   *
+   * world-atlas 把台湾画成一个独立的 ISO 板块（158），与国家板块同级；本站的
+   * 数据里它是中国的省级条目（710000，parent=100000）。两者并排各写一行名字，
+   * 「台湾省」就会被读成一个与中国平级的国家——这是要避免的歧义。所以世界图
+   * 只画它的陆地、保留悬停与下钻，不落那行字；进入中国地图后台湾省照常标注，
+   * 那一层它是省，和其余 33 个省级板块同级。
+   */
+  const WORLD_HIDE_LABEL = new Set(["710000"]);
+
+  /** 要素 → 本站 adcode。世界图把 ISO 数字码映射到中国条目（156→100000、158→710000）。 */
+  function featureAdcode(f, isWorld) {
+    const p = (f && f.properties) || {};
+    const rawId = p.adcode != null ? String(p.adcode) : String(f.id);
+    return isWorld ? (Store.worldIdToAdcode(rawId) || rawId) : rawId;
+  }
+
+  /**
    * 板块的显示名：标注、悬停提示、状态文案共用一份口径。
    * 依次取「本站条目的中文名」→「世界图国名对照表」→「GeoJSON 自带的英文名」。
    * world-atlas 的 properties.name 是英文（Fiji、Niger），中文站上直接用它
@@ -459,9 +497,8 @@
   function featureLabel(f, isWorld) {
     if (!f) return "";
     const p = f.properties || {};
-    const rawId = p.adcode != null ? String(p.adcode) : String(f.id);
     if (!isWorld) return p.name || "";
-    const ad = Store.worldIdToAdcode(rawId) || rawId;
+    const ad = featureAdcode(f, true);
     const it = indexMap.get(ad);
     return (it && it.name) || Store.worldNameZh(ad) || p.name || "";
   }
@@ -652,9 +689,7 @@
 
       // 下级列表（用于侧栏「下辖区域」与检索）
       const children = fc.features.map(f => {
-        const p = f.properties || {};
-        const rawId = p.adcode != null ? String(p.adcode) : String(f.id);
-        const adcode = isWorld ? (Store.worldIdToAdcode(rawId) || rawId) : rawId;
+        const adcode = featureAdcode(f, isWorld);
         return { adcode, name: featureLabel(f, isWorld) || adcode };
       });
 
@@ -663,12 +698,9 @@
         fc,
         level: isWorld ? "world" : "province",
         globe: isWorld && dl.globe,     // 球体仅用于世界图
-        idOf: f => {
-          const p = f.properties || {};
-          const rawId = p.adcode != null ? String(p.adcode) : String(f.id);
-          return isWorld ? (Store.worldIdToAdcode(rawId) || rawId) : rawId;
-        },
+        idOf: f => featureAdcode(f, isWorld),
         labelOf: f => featureLabel(f, isWorld),
+        hideLabelOf: isWorld ? (f => WORLD_HIDE_LABEL.has(featureAdcode(f, true))) : null,
         activeId: null,
         hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
         onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
@@ -738,12 +770,9 @@
       key: pid,
       fc,
       level: isWorld ? "world" : "province",
-      idOf: f => {
-        const p = f.properties || {};
-        const rawId = p.adcode != null ? String(p.adcode) : String(f.id);
-        return isWorld ? (Store.worldIdToAdcode(rawId) || rawId) : rawId;
-      },
+      idOf: f => featureAdcode(f, isWorld),
       labelOf: f => (f.properties || {}).name || "",
+      hideLabelOf: isWorld ? (f => WORLD_HIDE_LABEL.has(featureAdcode(f, true))) : null,
       activeId: id,
       hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
       onSelect: (rid, f) => onRegionClick(rid, isWorld, f),

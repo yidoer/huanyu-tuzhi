@@ -1,0 +1,43 @@
+{
+  "adcode": "HR-02-001",
+  "name": "下斯图比察",
+  "alias": "Grad Donja Stubica",
+  "level": "city",
+  "parent": "HR-02",
+  "center": [
+    15.9869,
+    45.9798
+  ],
+  "status": "草稿",
+  "summary": "下斯图比察（Donja Stubica）是克罗地亚克拉皮纳-扎戈列县城镇，位于首都萨格勒布东北45公里处。城镇由安德烈二世在1209年建立。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "下斯图比察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E6%96%AF%E5%9B%BE%E6%AF%94%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

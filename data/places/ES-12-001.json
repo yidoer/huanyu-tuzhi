@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-12-001",
+  "name": "阿利坎特省",
+  "alias": "Alicante",
+  "level": "city",
+  "parent": "ES-12",
+  "center": [
+    -0.5687,
+    38.4786
+  ],
+  "status": "草稿",
+  "summary": "阿利坎特省（，巴伦西亚语：Alacant）是西班牙省份之一，在西班牙东部、巴伦西亚自治区的南部。东有地中海、西有卡斯特利翁、北有巴伦西亚省、西南有莫夕亚自治区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿利坎特省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%88%A9%E5%9D%8E%E7%89%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

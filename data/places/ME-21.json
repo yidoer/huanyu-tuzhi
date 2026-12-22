@@ -1,0 +1,50 @@
+{
+  "adcode": "ME-21",
+  "name": "扎布利亚克市镇",
+  "alias": "Žabljak Municipality",
+  "level": "province",
+  "parent": "499",
+  "center": [
+    19.1655,
+    43.1234
+  ],
+  "status": "草稿",
+  "summary": "黑山北部的市镇，行政中心为扎布利亚克。面积 445 平方公里，2011 年人口 3,569，人口密度每平方公里 8 人，气候属温带大陆性湿润气候（Dfb）。",
+  "stats": {
+    "行政中心": "扎布利亚克",
+    "面积": "445 平方公里",
+    "人口": "3,569（2011 年）",
+    "人口密度": "8 人/平方公里"
+  },
+  "climate": {
+    "柯本气候分类": "Dfb（温带大陆性湿润气候，夏温和型）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MNE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MNE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "扎布利亚克市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/扎布利亚克市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

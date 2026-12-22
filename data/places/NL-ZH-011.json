@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-ZH-011",
+  "name": "胡雷-上弗拉凯",
+  "alias": "Goeree-Overflakkee",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.0997,
+    51.7522
+  ],
+  "status": "草稿",
+  "summary": "胡雷-上弗拉凯（，）是荷兰的一个岛屿，也是一个市镇，属于南荷兰省。胡雷-上弗拉凯于2013年1月1日由原市镇迪尔克斯兰、胡德雷德、米德尔哈尼斯和东弗拉凯合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "胡雷-上弗拉凯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E9%9B%B7-%E4%B8%8A%E5%BC%97%E6%8B%89%E5%87%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

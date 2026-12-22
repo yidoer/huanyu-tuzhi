@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-92",
+  "name": "柳托梅尔",
+  "alias": "Ljutomer",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.157,
+    46.5211
+  ],
+  "status": "草稿",
+  "summary": "柳托梅尔是斯洛文尼亚东北部柳托梅尔市镇的小镇及行政中心，位于马里博尔以东约40公里，传统上属下施蒂里亚地区，现包含在波穆尔统计区。面积8.00平方公里，2020年人口3344人。",
+  "stats": {
+    "面积": "8.00 平方公里",
+    "人口": "3344（2020年）",
+    "海拔": "171.5 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "施洗者约翰堂区教堂",
+      "level": "宗教建筑",
+      "where": "柳托梅尔镇上",
+      "desc": "原本是哥特式建筑，17世纪后期改建为带围墙的巴洛克建筑。",
+      "source": "https://zh.wikipedia.org/wiki/柳托梅尔"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "柳托梅尔",
+      "url": "https://zh.wikipedia.org/wiki/柳托梅尔",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

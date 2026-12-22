@@ -1,0 +1,81 @@
+{
+  "adcode": "RU-CE",
+  "name": "车臣共和国",
+  "alias": "Chechnya",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    45.7457,
+    43.3064
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦北高加索联邦管区下辖的自治共和国，西接印古什与北奥塞梯，东连达吉斯坦，南与格鲁吉亚接壤。面积 17,300 平方公里，人口 1,395,678（2016 年），首府格罗兹尼，现任首脑拉姆赞·卡德罗夫。",
+  "stats": {
+    "首府": "格罗兹尼",
+    "面积": "17,300 平方公里",
+    "人口": "1,395,678（2016 年）",
+    "首脑": "拉姆赞·卡德罗夫",
+    "成立": "1993 年 1 月 10 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "车臣共和国是俄罗斯联邦北高加索联邦管区下辖的一个自治共和国，按车臣语名又译纳赫乔共和国，通称车臣尼亚。因复杂的历史原因，车臣共和国接连不断引起北高加索的军事冲突：印古什共和国因此从车臣地区分出，最终引发第一次车臣战争，车臣地区事实上独立。\n\n在第二次车臣战争中，俄罗斯占领车臣，并开始平定北高加索叛乱。两次战争中车臣地区惨遭蹂躏，首府格罗兹尼前后发生四次战役，造成大量平民伤亡，基础设施毁坏严重。战后俄国开始重建车臣，如今的车臣共和国由战争状态恢复正常，包括首都格罗兹尼在内的城市也得到重建。\n\n普京政府任命在战争中变节投靠俄军的伊奇克里亚车臣共和国穆夫提艾哈迈德·卡德罗夫为车臣领导人，但他于 2004 年 5 月 9 日被炸死；目前由艾哈迈德·卡德罗夫之子拉姆赞·卡德罗夫任车臣共和国首脑。处于流亡状态的有限承认国家伊奇克里亚车臣共和国申索此地的主权。",
+  "timeline": [
+    {
+      "period": "1993年1月10日",
+      "event": "车臣共和国成立。",
+      "source": "https://zh.wikipedia.org/wiki/车臣共和国"
+    },
+    {
+      "period": "2004年5月9日",
+      "event": "车臣领导人艾哈迈德·卡德罗夫被炸死。",
+      "source": "https://zh.wikipedia.org/wiki/车臣共和国"
+    }
+  ],
+  "layout": "车臣西接印古什共和国和北奥塞梯共和国，西北与斯塔夫罗波尔边疆区接壤，东连达吉斯坦共和国，南部与格鲁吉亚接壤，首府为格罗兹尼。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "格罗兹尼",
+      "level": "首府城市",
+      "where": "共和国中部",
+      "desc": "车臣共和国首府，两次车臣战争中该市前后发生四次战役，战后得到重建。",
+      "source": "https://zh.wikipedia.org/wiki/车臣共和国"
+    }
+  ],
+  "people": [
+    {
+      "name": "艾哈迈德·卡德罗夫",
+      "era": "20世纪末至21世纪初",
+      "note": "原伊奇克里亚车臣共和国穆夫提，战争中变节投靠俄军，被普京政府任命为车臣领导人，2004 年 5 月 9 日被炸死。",
+      "source": "https://zh.wikipedia.org/wiki/车臣共和国"
+    },
+    {
+      "name": "拉姆赞·卡德罗夫",
+      "era": "21世纪",
+      "note": "艾哈迈德·卡德罗夫之子，现任车臣共和国首脑。",
+      "source": "https://zh.wikipedia.org/wiki/车臣共和国"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "车臣共和国 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/车臣共和国",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-TO-002",
+  "name": "栋博堡区",
+  "alias": "Dombóvár",
+  "level": "city",
+  "parent": "HU-TO",
+  "center": [
+    18.1762,
+    46.4614
+  ],
+  "status": "草稿",
+  "summary": "栋博堡区（），是匈牙利托尔瑙州的一个区，总面积509.02平方公里，总人口32,331人（2011年），人口密度64人/平方公里。",
+  "stats": {
+    "面积": "509.02 平方千米",
+    "人口": "32,331 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "栋博堡区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%8B%E5%8D%9A%E5%A0%A1%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-03-013",
+  "name": "塞伊奈约基",
+  "alias": "Seinäjoki",
+  "level": "city",
+  "parent": "FI-03",
+  "center": [
+    22.9052,
+    62.7417
+  ],
+  "status": "草稿",
+  "summary": "塞伊奈约基（，），是芬兰西部南波赫扬马区以“城市”为称号的市镇。面积603平方公里，人口36,419人（2005年）。",
+  "stats": {
+    "面积": "603 平方千米",
+    "人口": "36,419 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "塞伊奈约基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E4%BC%8A%E5%A5%88%E7%BA%A6%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

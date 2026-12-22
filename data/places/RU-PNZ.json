@@ -1,0 +1,48 @@
+{
+  "adcode": "RU-PNZ",
+  "name": "奔萨州",
+  "alias": "Penza Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    44.6338,
+    53.1824
+  ],
+  "status": "草稿",
+  "summary": "奔萨州是俄罗斯联邦主体之一，属伏尔加联邦管区，面积43,200平方公里，2002年人口1,452,941，首府奔萨。",
+  "stats": {
+    "首府": "奔萨",
+    "面积": "43,200平方公里",
+    "人口": "1,452,941（2002年）",
+    "联邦管区": "伏尔加联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奔萨州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奔萨州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

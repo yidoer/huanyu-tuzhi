@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-10-013",
+  "name": "卡斯泰洛里佐岛",
+  "alias": "Kastellorizo",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    29.5738,
+    36.1441
+  ],
+  "status": "草稿",
+  "summary": "卡斯泰洛里佐岛（），官方正式名字为迈伊斯蒂岛（），是希腊的岛屿，位于罗得岛以东125公里的爱琴海东南部。行政上隶属于南爱琴大区罗得专区的迈伊斯蒂市镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡斯泰洛里佐岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E6%B3%B0%E6%B4%9B%E9%87%8C%E4%BD%90%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

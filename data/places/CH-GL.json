@@ -1,0 +1,128 @@
+{
+  "adcode": "CH-GL",
+  "name": "格拉鲁斯",
+  "alias": "Glarus",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    9.0659,
+    46.9812
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士东部德语区，面积 685 平方千米、2004 年人口 38,500，首府格拉鲁斯。连特河发源于此，切开的深谷横贯州境，地形山峦交叠，最高点 Tödi 峰海拔 3,614 米；1352 年加入瑞士邦联，宗教改革后天主教与新教长期分治。",
+  "stats": {
+    "首府": "格拉鲁斯",
+    "面积": "685 平方千米",
+    "人口": "38,500（2004 年）",
+    "加入联邦": "1352 年",
+    "官方语言": "德语",
+    "最高点": "Tödi 峰 3,614 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "宗教对格拉鲁斯州的历史影响深远。连特河谷的居民大约于公元六世纪在爱尔兰僧侣圣弗里多林的传教下皈依基督教；他于巴塞尔附近创立了塞京根修道院，从九世纪开始，这间修道院拥有格拉鲁斯附近的土地。1288 年，神圣罗马帝国的哈布斯堡王朝为了扩张势力，慢慢蚕食了修道院的地权。之后，格拉鲁斯人民于 1352 年选择加入瑞士邦联。\n\n在 1506 年至之后十年间，著名的宗教改革家慈运理当上了格拉鲁斯的牧师。到了 1564 年，慈运理的追随者被全灭，但这并没有停止新教徒与天主教徒之间的争端。为了维持和平，1623 年决定天主教徒和新教徒有各自的议会（Landsgemeinde）；后来的 1683 年，新教徒与天主教徒开始各自有自己的法庭。\n\n1798 至 1803 年间，格拉鲁斯地区成为拿破仑建立的海尔维第共和国的连特州的一部分。1836 年通过的宪法把分裂的议会统一。",
+  "timeline": [
+    {
+      "period": "6世纪",
+      "event": "连特河谷的居民在爱尔兰僧侣圣弗里多林的传教下皈依基督教。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    },
+    {
+      "period": "9世纪",
+      "event": "塞京根修道院开始拥有格拉鲁斯附近的土地。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    },
+    {
+      "period": "1288年",
+      "event": "哈布斯堡王朝为扩张势力，逐步蚕食修道院的地权。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    },
+    {
+      "period": "1352年",
+      "event": "格拉鲁斯人民加入瑞士邦联。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    },
+    {
+      "period": "1623年",
+      "event": "为维持和平，决定天主教徒和新教徒各自拥有议会（Landsgemeinde）。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    },
+    {
+      "period": "1836年",
+      "event": "通过宪法，把分裂的议会统一。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    }
+  ],
+  "layout": "连特河发源于格拉鲁斯州，然后注入北部的瓦伦湖，河流切开的深谷横贯州境。州内地形山峦交叠，最高点是海拔 3,614 米的 Tödi 峰，其他高峰有 Hausstock 峰（3,158 米）及 Glärnisch 峰（2,910 米）。全州面积 685 平方千米，布满森林，伐木业是州内重要的经济支柱之一。多山的地形也有助于工业化，棉纱工业在十八世纪很重要，补助了传统的羊毛纺纱；工业化还带来了棉布印染、水力发电站和后来的冶金、机械工厂及造纸厂，而饲养牛只及产奶行业在山区的草地上仍然重要。",
+  "customs": "州内官方语言为德语。宗教对该州历史影响深远：宗教改革后新教徒与天主教徒长期对峙，1623 年双方各自拥有议会，1683 年起又各自设立法庭，直到 1836 年宪法才把分裂的议会统一。州徽底色为红色，上面绘有爱尔兰僧侣圣弗里多林，可见他对此州的重要性。",
+  "sights": [
+    {
+      "name": "Tödi 峰",
+      "level": "山峰",
+      "where": "州境南部",
+      "desc": "海拔 3,614 米，是格拉鲁斯州的最高点。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    },
+    {
+      "name": "瓦伦湖",
+      "level": "湖泊",
+      "where": "州境北部",
+      "desc": "连特河发源于州境，向北注入这座湖泊。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    },
+    {
+      "name": "格拉鲁斯州博物馆",
+      "level": "博物馆",
+      "where": "内弗尔斯（Näfels）",
+      "desc": "设于内弗尔斯 Freulerpalast 内的州立博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    }
+  ],
+  "people": [
+    {
+      "name": "圣弗里多林",
+      "era": "6世纪",
+      "note": "爱尔兰僧侣，在连特河谷传教，并创立塞京根修道院，州徽上绘有他的形象。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    },
+    {
+      "name": "慈运理",
+      "era": "16世纪",
+      "note": "宗教改革家，1506 年至之后十年间担任格拉鲁斯的牧师。",
+      "source": "https://zh.wikipedia.org/wiki/格拉鲁斯州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-GL-001",
+      "name": "格拉鲁斯"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格拉鲁斯州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/格拉鲁斯州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

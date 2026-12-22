@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-84-022",
+  "name": "霍耶-措斯楚普市镇",
+  "alias": "Høje-Taastrup",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    12.241,
+    55.6535
+  ],
+  "status": "草稿",
+  "summary": "霍耶-措斯楚普市镇（）是丹麦的一个市镇，位于西兰岛东北部，位于哥本哈根以西，属首都大区。面积178.41平方公里，2025年人口59,059人。",
+  "stats": {
+    "面积": "178.41 平方千米",
+    "人口": "59,059 人（2025年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "霍耶-措斯楚普市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E8%80%B6-%E6%8E%AA%E6%96%AF%E6%A5%9A%E6%99%AE%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

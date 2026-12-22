@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-037",
+  "name": "蒂斯内斯",
+  "alias": "Tysnes",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    5.5477,
+    59.9963
+  ],
+  "status": "草稿",
+  "summary": "蒂斯内斯（）是挪威韦斯特兰郡的一个市镇，行政中心为-{于}-格达尔村。市镇面积为255平方公里，人口数量为2,869人（2020年），人口密度为每平方公里11.7人。",
+  "stats": {
+    "面积": "255 平方千米",
+    "人口": "2,869 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂斯内斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E6%96%AF%E5%86%85%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

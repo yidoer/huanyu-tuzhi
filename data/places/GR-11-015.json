@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-11-015",
+  "name": "北基努里亚",
+  "alias": "North Kynouria",
+  "level": "city",
+  "parent": "GR-11",
+  "center": [
+    22.6521,
+    37.3492
+  ],
+  "status": "草稿",
+  "summary": "北基努里亚（）是希腊伯罗奔尼撒大区阿卡迪亚专区的市镇，行政中心为镇。市镇面积为576.981平方公里，2021年人口数量为9,483人。",
+  "stats": {
+    "面积": "576.981 平方千米",
+    "人口": "9,483 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "北基努里亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%9F%BA%E5%8A%AA%E9%87%8C%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

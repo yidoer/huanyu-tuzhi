@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-17-015",
+  "name": "劳马",
+  "alias": "Rauma",
+  "level": "city",
+  "parent": "FI-17",
+  "center": [
+    21.6849,
+    61.0884
+  ],
+  "status": "草稿",
+  "summary": "劳马（，），是芬兰萨塔昆塔区的一个城市，在1442年取得城镇地位。劳马位于芬兰西海岸，濒临波的尼亚湾，北距波里50千米，南离图尔库92千米。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "劳马 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8A%B3%E9%A9%AC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

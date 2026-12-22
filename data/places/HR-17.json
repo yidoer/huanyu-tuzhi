@@ -1,0 +1,299 @@
+{
+  "adcode": "HR-17",
+  "name": "斯普利特-达尔马提亚县",
+  "alias": "Split-Dalmatia",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    16.7087,
+    43.4932
+  ],
+  "status": "草稿",
+  "summary": "斯普利特-达尔马提亚县位于克罗地亚南部，东邻波黑，西傍亚德里亚海，县府斯普利特。面积 4,540 平方公里，2011 年人口 454,798 人；下分 16 个城市和 39 个市镇，两者为县份之下同一级行政区划单位。",
+  "stats": {
+    "县府": "斯普利特",
+    "面积": "4,540 平方千米",
+    "人口": "454,798（2011 年）",
+    "下辖": "16 个城市、39 个市镇",
+    "电话区号": "021"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于克罗地亚南部，东邻波黑，西傍亚德里亚海。全县下分为 16 个城市和 39 个市镇，城市与市镇均为县份之下的同一级行政区划单位。县内最大城市斯普利特 2011 年人口 178,102 人、面积 79.33 平方公里。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "特罗吉尔",
+      "level": "城市",
+      "where": "县境西部海滨",
+      "desc": "条目图集所列景观之一，2011 年人口 13,192 人，面积 39.10 平方公里。",
+      "source": "https://zh.wikipedia.org/wiki/斯普利特-达尔马提亚县"
+    },
+    {
+      "name": "赫瓦尔",
+      "level": "城市",
+      "where": "赫瓦尔岛",
+      "desc": "条目图集所列景观之一，2011 年人口 4,251 人，面积 75.50 平方公里。",
+      "source": "https://zh.wikipedia.org/wiki/斯普利特-达尔马提亚县"
+    },
+    {
+      "name": "锡尼",
+      "level": "城市",
+      "where": "县境内陆",
+      "desc": "条目图集所列景观之一，2011 年人口 24,826 人，面积 181.00 平方公里。",
+      "source": "https://zh.wikipedia.org/wiki/斯普利特-达尔马提亚县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-17-001",
+      "name": "赫瓦尔岛"
+    },
+    {
+      "adcode": "HR-17-002",
+      "name": "伊莫特斯基"
+    },
+    {
+      "adcode": "HR-17-003",
+      "name": "卡什泰拉"
+    },
+    {
+      "adcode": "HR-17-004",
+      "name": "科米扎"
+    },
+    {
+      "adcode": "HR-17-005",
+      "name": "马卡尔斯卡"
+    },
+    {
+      "adcode": "HR-17-006",
+      "name": "奥米什"
+    },
+    {
+      "adcode": "HR-17-007",
+      "name": "锡尼"
+    },
+    {
+      "adcode": "HR-17-008",
+      "name": "索林"
+    },
+    {
+      "adcode": "HR-17-009",
+      "name": "Split"
+    },
+    {
+      "adcode": "HR-17-010",
+      "name": "旧格拉德"
+    },
+    {
+      "adcode": "HR-17-011",
+      "name": "苏佩塔尔"
+    },
+    {
+      "adcode": "HR-17-012",
+      "name": "特里利"
+    },
+    {
+      "adcode": "HR-17-013",
+      "name": "特罗吉尔"
+    },
+    {
+      "adcode": "HR-17-014",
+      "name": "Grad Vis"
+    },
+    {
+      "adcode": "HR-17-015",
+      "name": "弗尔戈拉茨"
+    },
+    {
+      "adcode": "HR-17-016",
+      "name": "弗尔利卡"
+    },
+    {
+      "adcode": "HR-17-017",
+      "name": "巴什卡沃达"
+    },
+    {
+      "adcode": "HR-17-018",
+      "name": "Općina Bol"
+    },
+    {
+      "adcode": "HR-17-019",
+      "name": "布雷拉"
+    },
+    {
+      "adcode": "HR-17-020",
+      "name": "齐斯塔普罗沃"
+    },
+    {
+      "adcode": "HR-17-021",
+      "name": "迪茨莫"
+    },
+    {
+      "adcode": "HR-17-022",
+      "name": "杜吉拉特"
+    },
+    {
+      "adcode": "HR-17-023",
+      "name": "杜戈波列"
+    },
+    {
+      "adcode": "HR-17-024",
+      "name": "Općina Gradac"
+    },
+    {
+      "adcode": "HR-17-025",
+      "name": "赫尔瓦采"
+    },
+    {
+      "adcode": "HR-17-026",
+      "name": "Općina Jelsa"
+    },
+    {
+      "adcode": "HR-17-027",
+      "name": "克利斯"
+    },
+    {
+      "adcode": "HR-17-028",
+      "name": "莱切维察"
+    },
+    {
+      "adcode": "HR-17-029",
+      "name": "洛克维契契"
+    },
+    {
+      "adcode": "HR-17-030",
+      "name": "洛夫雷奇"
+    },
+    {
+      "adcode": "HR-17-031",
+      "name": "小船坞"
+    },
+    {
+      "adcode": "HR-17-032",
+      "name": "Općina Milna"
+    },
+    {
+      "adcode": "HR-17-033",
+      "name": "穆奇"
+    },
+    {
+      "adcode": "HR-17-034",
+      "name": "内雷日什恰"
+    },
+    {
+      "adcode": "HR-17-035",
+      "name": "区"
+    },
+    {
+      "adcode": "HR-17-036",
+      "name": "Općina Otok"
+    },
+    {
+      "adcode": "HR-17-037",
+      "name": "波德巴布列"
+    },
+    {
+      "adcode": "HR-17-038",
+      "name": "Općina Podgora"
+    },
+    {
+      "adcode": "HR-17-039",
+      "name": "波德斯特拉纳"
+    },
+    {
+      "adcode": "HR-17-040",
+      "name": "波斯蒂拉"
+    },
+    {
+      "adcode": "HR-17-041",
+      "name": "普尔戈梅特"
+    },
+    {
+      "adcode": "HR-17-042",
+      "name": "滨海多拉茨"
+    },
+    {
+      "adcode": "HR-17-043",
+      "name": "普罗洛扎茨"
+    },
+    {
+      "adcode": "HR-17-044",
+      "name": "普契什恰"
+    },
+    {
+      "adcode": "HR-17-045",
+      "name": "鲁诺维契"
+    },
+    {
+      "adcode": "HR-17-046",
+      "name": "Općina Seget"
+    },
+    {
+      "adcode": "HR-17-047",
+      "name": "Općina Selca"
+    },
+    {
+      "adcode": "HR-17-048",
+      "name": "苏蒂万"
+    },
+    {
+      "adcode": "HR-17-049",
+      "name": "苏丘拉伊"
+    },
+    {
+      "adcode": "HR-17-050",
+      "name": "图切皮"
+    },
+    {
+      "adcode": "HR-17-051",
+      "name": "扎德瓦列"
+    },
+    {
+      "adcode": "HR-17-052",
+      "name": "扎格沃兹德"
+    },
+    {
+      "adcode": "HR-17-053",
+      "name": "兹米亚夫奇"
+    },
+    {
+      "adcode": "HR-17-054",
+      "name": "Općina Šestanovac"
+    },
+    {
+      "adcode": "HR-17-055",
+      "name": "绍尔塔岛"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯普利特-达尔马提亚县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯普利特-达尔马提亚县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

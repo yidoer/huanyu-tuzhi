@@ -1,0 +1,54 @@
+{
+  "adcode": "UA-56",
+  "name": "罗夫诺州",
+  "alias": "Rivne Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    26.3918,
+    51.0403
+  ],
+  "status": "草稿",
+  "summary": "罗夫诺州位于乌克兰西北部，又译里夫内州，州府罗夫诺。面积 20,047 平方公里，2021 年人口 1,148,456 人，面积列第 22 位、人口第 20 位。1921 年至 1939 年间，该地曾属于波兰第二共和国。",
+  "stats": {
+    "州府": "罗夫诺",
+    "面积": "20,047 平方公里（第 22 位）",
+    "人口": "1,148,456（2021 年，第 20 位）",
+    "别名": "里夫内州"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1921 年至 1939 年间，该地曾属于波兰第二共和国。",
+  "timeline": [
+    {
+      "period": "1921—1939年",
+      "event": "该地属于波兰第二共和国。",
+      "source": "https://zh.wikipedia.org/wiki/罗夫诺州"
+    }
+  ],
+  "layout": "2020 年 7 月 18 日乌克兰行政区划改革后，罗夫诺州划分为 4 个区：杜布诺区、罗夫诺区、萨尔内区、瓦拉什区，每个区再划分为若干市镇。2020 年 7 月前，罗夫诺州划分为 16 个区和 4 个州辖市，4 个州辖市为里夫内（面积 63 平方公里，2015 年人口 256,774）、杜布诺（27 平方公里，38,073 人）、奥斯特罗赫（10.9 平方公里，14,801 人）、瓦拉什（11.31 平方公里，41,900 人）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗夫诺州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/罗夫诺州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

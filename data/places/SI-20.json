@@ -1,0 +1,54 @@
+{
+  "adcode": "SI-20",
+  "name": "采尔克尼察",
+  "alias": "Cerknica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.3781,
+    45.8049
+  ],
+  "status": "草稿",
+  "summary": "采尔克尼察是斯洛文尼亚西南部采尔克尼察市镇内的城镇及其行政中心。城镇面积为14.8平方公里，2020年人口数量为4018人。该镇距离波斯托伊纳5公里，全国最大的湖泊采尔克尼察湖处于该镇以南。",
+  "stats": {
+    "面积": "14.8 平方公里",
+    "人口": "4018（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "采尔克尼察湖",
+      "level": "自然景观",
+      "where": "采尔克尼察镇以南",
+      "desc": "斯洛文尼亚全国最大的湖泊，位于采尔克尼察镇以南。",
+      "source": "https://zh.wikipedia.org/wiki/采爾克尼察"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "采尔克尼察",
+      "url": "https://zh.wikipedia.org/wiki/采爾克尼察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

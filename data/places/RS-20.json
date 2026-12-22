@@ -1,0 +1,92 @@
+{
+  "adcode": "RS-20",
+  "name": "Nisava District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    21.8674,
+    43.4154
+  ],
+  "status": "草稿",
+  "summary": "尼沙瓦区是塞尔维亚东南部的行政区，行政中心为尼什。区名取自当地的尼沙瓦河，面积为2,729平方公里，2022年人口数量为343,950人，人口密度为每平方公里126.0人。全区包括一个城市和六个市镇，共285个聚居地。",
+  "stats": {
+    "行政中心": "尼什",
+    "面积": "2,729 平方公里",
+    "人口": "343,950（2022 年）",
+    "人口密度": "126.0 人/平方公里",
+    "下辖": "1 个城市、6 个市镇，285 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "尼沙瓦区的范围包括一个城市和六个市镇：尼什（城市）、阿莱克西纳茨、多列瓦茨、加金汉、梅罗希纳、拉扎尼、斯夫尔利格。全区共有285个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-20-001",
+      "name": "阿莱克西纳茨"
+    },
+    {
+      "adcode": "RS-20-002",
+      "name": "多列瓦茨"
+    },
+    {
+      "adcode": "RS-20-003",
+      "name": "Gadzin Han Municipality"
+    },
+    {
+      "adcode": "RS-20-004",
+      "name": "Merosina Municipality"
+    },
+    {
+      "adcode": "RS-20-005",
+      "name": "Nis City"
+    },
+    {
+      "adcode": "RS-20-006",
+      "name": "Razanj Municipality"
+    },
+    {
+      "adcode": "RS-20-007",
+      "name": "斯夫尔利格"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尼沙瓦区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/尼沙瓦区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

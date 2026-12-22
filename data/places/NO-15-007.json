@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-15-007",
+  "name": "哈雷德",
+  "alias": "Hareid",
+  "level": "city",
+  "parent": "NO-15",
+  "center": [
+    5.9847,
+    62.3548
+  ],
+  "status": "草稿",
+  "summary": "哈雷德（）是挪威默勒-鲁姆斯达尔郡的一个市镇，行政中心为哈雷德村。市镇面积为82.28平方公里，人口数量为5,159人（2023年），人口密度为每平方公里67.2人。",
+  "stats": {
+    "面积": "82.28 平方千米",
+    "人口": "5,159 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哈雷德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%9B%B7%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

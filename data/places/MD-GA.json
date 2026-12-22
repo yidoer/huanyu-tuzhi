@@ -1,0 +1,64 @@
+{
+  "adcode": "MD-GA",
+  "name": "加告兹自治区",
+  "alias": "Gagauzia",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.6512,
+    46.077
+  ],
+  "status": "草稿",
+  "summary": "加告兹自治领土单位通称加告兹，又译加告兹自治区、加告兹自治行政区，是摩尔多瓦南部的一个自治领土单位，首府科姆拉特，面积 1,832 平方公里。这里的主体民族是信奉东正教的加告兹人，其语言属突厥语系。",
+  "stats": {
+    "首府": "科姆拉特",
+    "面积": "1,832 平方千米",
+    "人口": "155,700（1996 年估计）",
+    "主体民族": "加告兹人，信奉东正教，语言属突厥语系"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "苏联解体后，加告兹人要求从摩尔多瓦独立。1990 年 8 月，加告兹人宣布成立「加告兹苏维埃社会主义共和国」；1994 年 12 月，摩尔多瓦共和国议会通过了给予加告兹地区「特别法律地位」的议案，加告兹因此撤销了独立。",
+  "timeline": [
+    {
+      "period": "1990年8月",
+      "event": "加告兹人宣布成立「加告兹苏维埃社会主义共和国」，要求从摩尔多瓦独立。",
+      "source": "https://zh.wikipedia.org/wiki/加告茲自治領土單位"
+    },
+    {
+      "period": "1994年12月",
+      "event": "摩尔多瓦共和国议会通过给予加告兹地区「特别法律地位」的议案，加告兹撤销独立。",
+      "source": "https://zh.wikipedia.org/wiki/加告茲自治領土單位"
+    },
+    {
+      "period": "2014年2月2日",
+      "event": "加告兹举行公民投票，多数选民认为与俄罗斯建立更紧密联系优于与欧盟一体化，并表示若摩尔多瓦加入欧盟，他们更倾向于加告兹独立。",
+      "source": "https://zh.wikipedia.org/wiki/加告茲自治領土單位"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "加告兹自治领土单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/加告茲自治領土單位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

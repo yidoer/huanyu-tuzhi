@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-14-007",
+  "name": "沙穆什卡",
+  "alias": "Chamusca",
+  "level": "city",
+  "parent": "PT-14",
+  "center": [
+    -8.3998,
+    39.3168
+  ],
+  "status": "草稿",
+  "summary": "沙穆什卡（），是葡萄牙的城镇，位于该国中部，由圣塔伦区负责管辖，始建于1561年2月18日，面积746.01平方公里，2011年人口10,120，人口密度每平方公里13.57人。",
+  "stats": {
+    "面积": "746.01 平方千米",
+    "人口": "10,120 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "沙穆什卡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E7%A9%86%E4%BB%80%E5%8D%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

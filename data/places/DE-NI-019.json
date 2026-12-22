@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-019",
+  "name": "格丁根县",
+  "alias": "Göttingen",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    10.0879,
+    51.564
+  ],
+  "status": "草稿",
+  "summary": "哥廷根县（Landkreis Göttingen），又译格丁根县，是德国下萨克森州最南部的一个县，首府哥廷根。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格丁根县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E4%B8%81%E6%A0%B9%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

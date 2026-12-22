@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-140",
+  "name": "波尔泽拉",
+  "alias": "Polzela",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.0849,
+    46.3036
+  ],
+  "status": "草稿",
+  "summary": "波尔泽拉是斯洛文尼亚波尔泽拉市镇的定居点及行政中心，位于萨维尼亚河左岸，向北延伸到洛日尼察山。当地是下施蒂利亚传统地区的一部分，目前属于萨维尼亚统计区。",
+  "stats": {
+    "面积": "3.70 平方公里",
+    "人口": "2351（2019年）",
+    "海拔": "292.5 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "塞内克宅邸",
+      "level": "历史建筑",
+      "where": "波尔泽拉东北部",
+      "desc": "建于18世纪晚期的巴洛克晚期风格宅邸，斯洛文尼亚语称 Dvorec Šenek，内含一座供奉圣弗洛里安的小圣堂。该建筑及其周边公园是整个市镇的主要地标之一。",
+      "source": "https://zh.wikipedia.org/wiki/波爾澤拉"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波尔泽拉",
+      "url": "https://zh.wikipedia.org/wiki/波爾澤拉",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-TH-003",
+  "name": "爱森纳赫",
+  "alias": "Eisenach, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-TH",
+  "center": [
+    10.3001,
+    50.9897
+  ],
+  "status": "草稿",
+  "summary": "爱森纳赫（，）是德国图林根州瓦特堡县的城市，位于图林根林山北缘的赫瑟尔河谷，面积104.17平方千米，人口为人。爱森纳赫为图林根州西部主要城市，毗邻昔日的东西德边界。",
+  "stats": {
+    "面积": "104.17 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "爱森纳赫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%88%B1%E6%A3%AE%E7%BA%B3%E8%B5%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

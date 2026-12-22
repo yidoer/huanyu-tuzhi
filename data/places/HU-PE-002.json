@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-PE-002",
+  "name": "布达凯西区",
+  "alias": "Budakeszi",
+  "level": "city",
+  "parent": "HU-PE",
+  "center": [
+    18.8285,
+    47.5243
+  ],
+  "status": "草稿",
+  "summary": "布达凯西区（），是匈牙利佩斯州的一个区，位于该国北部，区府设于布达凯西，面积289平方公里，2011年人口83,670，人口密度每平方公里290人。",
+  "stats": {
+    "面积": "289 平方千米",
+    "人口": "83,670 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布达凯西区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E8%BE%BE%E5%87%AF%E8%A5%BF%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

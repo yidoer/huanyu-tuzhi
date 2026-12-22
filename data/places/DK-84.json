@@ -1,0 +1,179 @@
+{
+  "adcode": "DK-84",
+  "name": "首都大区",
+  "alias": "Hovedstaden",
+  "level": "province",
+  "parent": "208",
+  "center": [
+    12.6108,
+    55.7193
+  ],
+  "status": "草稿",
+  "summary": "首都大区是丹麦本土五个大区之一，管辖首都哥本哈根所在的西兰岛东北部与博恩霍尔姆岛，2007 年 1 月 1 日由哥本哈根郡、腓特烈堡郡等合并改制。面积约 2,558.9 平方千米，2023 年人口 1,852,269 人，约占全国三分之一。",
+  "stats": {
+    "行政中心": "希勒勒",
+    "面积": "约 2,558.9 平方千米",
+    "人口": "1,852,269（2023 年 1 月 1 日）",
+    "人口占比": "约占丹麦全国三分之一",
+    "建立时间": "2007 年 1 月 1 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "首都大区成立于 2007 年 1 月 1 日，由原先的哥本哈根市镇、腓特烈斯贝市镇、哥本哈根郡、腓特烈堡郡与博恩霍尔姆市镇合并改制而成。\n\n大区管辖首都哥本哈根所在的西兰岛东北部，以及位于西兰岛东南方的博恩霍尔姆岛；行政中心设于希勒勒。",
+  "timeline": [
+    {
+      "period": "2007 年 1 月 1 日",
+      "event": "哥本哈根市镇、腓特烈斯贝市镇、哥本哈根郡、腓特烈堡郡与博恩霍尔姆市镇合并改制为首都大区。",
+      "source": "https://zh.wikipedia.org/wiki/首都大区"
+    }
+  ],
+  "layout": "首都大区管辖西兰岛东北部与博恩霍尔姆岛，首都哥本哈根位于区内，行政中心设于希勒勒。区内常住人口约占丹麦全国的三分之一。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DK-84-001",
+      "name": "阿尔贝特斯隆市镇"
+    },
+    {
+      "adcode": "DK-84-002",
+      "name": "阿勒勒市镇"
+    },
+    {
+      "adcode": "DK-84-003",
+      "name": "巴勒鲁普市镇"
+    },
+    {
+      "adcode": "DK-84-004",
+      "name": "博恩霍尔姆岛"
+    },
+    {
+      "adcode": "DK-84-005",
+      "name": "布伦比市镇"
+    },
+    {
+      "adcode": "DK-84-006",
+      "name": "Copenhagen"
+    },
+    {
+      "adcode": "DK-84-007",
+      "name": "德拉厄市镇"
+    },
+    {
+      "adcode": "DK-84-008",
+      "name": "艾厄代尔市镇"
+    },
+    {
+      "adcode": "DK-84-009",
+      "name": "弗雷登斯堡市镇"
+    },
+    {
+      "adcode": "DK-84-010",
+      "name": "腓特烈斯贝市镇"
+    },
+    {
+      "adcode": "DK-84-011",
+      "name": "腓特烈松市镇"
+    },
+    {
+      "adcode": "DK-84-012",
+      "name": "富勒斯市镇"
+    },
+    {
+      "adcode": "DK-84-013",
+      "name": "根措夫特市镇"
+    },
+    {
+      "adcode": "DK-84-014",
+      "name": "格莱萨克瑟市镇"
+    },
+    {
+      "adcode": "DK-84-015",
+      "name": "格洛斯楚普市镇"
+    },
+    {
+      "adcode": "DK-84-016",
+      "name": "格里布斯考市镇"
+    },
+    {
+      "adcode": "DK-84-017",
+      "name": "海尔斯市镇"
+    },
+    {
+      "adcode": "DK-84-018",
+      "name": "赫尔辛格市镇"
+    },
+    {
+      "adcode": "DK-84-019",
+      "name": "海莱乌市镇"
+    },
+    {
+      "adcode": "DK-84-020",
+      "name": "希勒勒市镇"
+    },
+    {
+      "adcode": "DK-84-021",
+      "name": "维兹奥勒市镇"
+    },
+    {
+      "adcode": "DK-84-022",
+      "name": "霍耶-措斯楚普市镇"
+    },
+    {
+      "adcode": "DK-84-023",
+      "name": "赫斯霍尔姆市镇"
+    },
+    {
+      "adcode": "DK-84-024",
+      "name": "伊斯霍伊市镇"
+    },
+    {
+      "adcode": "DK-84-025",
+      "name": "灵比-措拜克市镇"
+    },
+    {
+      "adcode": "DK-84-026",
+      "name": "鲁泽斯代市镇"
+    },
+    {
+      "adcode": "DK-84-027",
+      "name": "勒藻勒市镇"
+    },
+    {
+      "adcode": "DK-84-028",
+      "name": "措恩比市镇"
+    },
+    {
+      "adcode": "DK-84-029",
+      "name": "瓦伦斯拜克市镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM1（geoBoundaries, Web Vectors Map，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "首都大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/首都大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

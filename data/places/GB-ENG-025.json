@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-025",
+  "name": "柴郡东",
+  "alias": "Cheshire East",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.3489,
+    53.1811
+  ],
+  "status": "草稿",
+  "summary": "柴郡东（Cheshire East）是英国柴郡的一个单一管理区和自治市镇，当地政府是东柴郡议会。2009年4月1日随着英国兰当地政府结构改革而成立。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "柴郡东 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9F%B4%E9%83%A1%E4%B8%9C",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

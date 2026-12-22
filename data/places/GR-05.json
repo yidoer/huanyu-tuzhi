@@ -1,0 +1,136 @@
+{
+  "adcode": "GR-05",
+  "name": "西马其顿大区",
+  "alias": "Dytikis Makedonias",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    21.4842,
+    40.3616
+  ],
+  "status": "草稿",
+  "summary": "希腊13个大区之一，位于希腊西北部，覆盖希腊马其顿地区的西部。面积9,451平方公里，2021年人口254,595，首府科扎尼，全境为内陆山地高原地貌，曾是希腊最重要的煤炭能源基地。",
+  "stats": {
+    "首府": "科扎尼",
+    "面积": "9,451 平方千米",
+    "人口": "254,595（2021 年）",
+    "专区": "4 个",
+    "市镇": "13 个（2019 年后）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该区域属于古代马其顿王国的西部边陲，同时受到伊庇鲁斯文化影响。罗马时代归属马其顿行省；拜占庭时期这里是抵御北方部族入侵的边疆地带，留存大量拜占庭修道院与堡垒遗址。奥斯曼帝国统治时期，本地山区形成半自治的山区社群。\n\n巴尔干战争结束，1913年该地区并入希腊王国。20世纪经历人口交换、二战、希腊内战，边境地带社会变动剧烈。弗洛里纳周边长期存在斯拉夫语少数族群。\n\n西马其顿大区曾经是希腊最重要的煤炭能源基地，科扎尼周边拥有大型褐煤矿与火力发电厂。随着欧盟脱碳政策推进，当地正在进行去煤炭化转型，传统能源产业衰退，是希腊失业率较高的大区。",
+  "timeline": [
+    {
+      "period": "1913年",
+      "event": "巴尔干战争结束，该地区并入希腊王国。",
+      "source": "https://zh.wikipedia.org/wiki/西马其顿大区"
+    },
+    {
+      "period": "1987年",
+      "event": "西马其顿大区设立，下辖弗洛里纳、格雷韦纳、卡斯托里亚、科扎尼四州。",
+      "source": "https://zh.wikipedia.org/wiki/西马其顿大区"
+    },
+    {
+      "period": "2010年",
+      "event": "卡利克拉提斯改革方案撤销所有州份，大区权力与职责重新定义并扩大，划分为4个专区。",
+      "source": "https://zh.wikipedia.org/wiki/西马其顿大区"
+    }
+  ],
+  "layout": "西马其顿大区全境为内陆山地-高原地貌，境内多山地、山谷与高原盆地，品都斯山脉的北段横亘本区西部。境内湖泊众多，其中知名的有大普雷斯帕湖、小普雷斯帕湖与奥赫里德湖（部分水域），普雷斯帕湖区为跨国生物圈保护区，是巴尔干重要湿地。北部与阿尔巴尼亚、北马其顿接壤，东部毗邻中马其顿大区，南接伊庇鲁斯大区，东南连接色萨利大区。主要城市有科扎尼（首府）、卡斯托里亚、弗洛里纳、格雷韦纳；卡斯托里亚坐落在奥雷斯蒂阿达湖畔，以传统石板建筑与皮草手工业闻名。整体海拔偏高，冬季寒冷多雪。交通以公路为主，没有海港，科扎尼拥有「菲利普」机场，铁路主要连接科扎尼至塞萨洛尼基。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "卡斯托里亚老城",
+      "level": "古城",
+      "where": "奥雷斯蒂阿达湖畔",
+      "desc": "湖畔拜占庭古城，有数十座中世纪拜占庭教堂，保存大量壁画。",
+      "source": "https://zh.wikipedia.org/wiki/西马其顿大区"
+    },
+    {
+      "name": "普雷斯帕国家公园",
+      "level": "国家公园",
+      "where": "普雷斯帕湖区",
+      "desc": "跨国湖泊湿地，世界自然保护地；普雷斯帕湖区为跨国生物圈保护区，是巴尔干重要湿地。",
+      "source": "https://zh.wikipedia.org/wiki/西马其顿大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-05-001",
+      "name": "阿明代翁"
+    },
+    {
+      "adcode": "GR-05-002",
+      "name": "泽斯卡蒂"
+    },
+    {
+      "adcode": "GR-05-003",
+      "name": "埃奥尔泽亚"
+    },
+    {
+      "adcode": "GR-05-004",
+      "name": "弗洛里纳"
+    },
+    {
+      "adcode": "GR-05-005",
+      "name": "格雷韦纳"
+    },
+    {
+      "adcode": "GR-05-006",
+      "name": "卡斯托里亚"
+    },
+    {
+      "adcode": "GR-05-007",
+      "name": "科扎尼"
+    },
+    {
+      "adcode": "GR-05-008",
+      "name": "奈斯托里翁"
+    },
+    {
+      "adcode": "GR-05-009",
+      "name": "阿尔戈斯-奥雷斯蒂孔"
+    },
+    {
+      "adcode": "GR-05-010",
+      "name": "普雷斯派斯"
+    },
+    {
+      "adcode": "GR-05-011",
+      "name": "塞尔维亚-韦尔文多斯"
+    },
+    {
+      "adcode": "GR-05-012",
+      "name": "沃伊奥山脉"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "西马其顿大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西马其顿大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

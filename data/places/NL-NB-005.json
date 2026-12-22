@@ -1,0 +1,45 @@
+{
+  "adcode": "NL-NB-005",
+  "name": "巴勒纳绍",
+  "alias": "Baarle-Nassau",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    4.8943,
+    51.439
+  ],
+  "status": "草稿",
+  "summary": "巴勒拿骚（，）是荷兰北布拉班特省一个市镇，面积76.29平方千米，人口人（）。",
+  "stats": {
+    "面积": "76.29 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴勒纳绍 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%8B%92%E7%BA%B3%E7%BB%8D",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

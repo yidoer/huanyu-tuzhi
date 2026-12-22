@@ -1,0 +1,136 @@
+{
+  "adcode": "IT-08",
+  "name": "利古里亚大区",
+  "alias": "Liguria",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    8.6769,
+    44.3923
+  ],
+  "status": "草稿",
+  "summary": "利古里亚位于意大利西北部，是意大利各大大区中面积第三小者，西临法国，北接皮埃蒙特大区，东邻艾米利亚-罗马涅与托斯卡纳，濒临利古里亚海。面积 5,422 平方千米，人口约 151 万（2025 年），首府热那亚。沿岸狭长地带组成意属里维耶拉，大区一半地区被森林覆盖。",
+  "stats": {
+    "首府": "热那亚",
+    "面积": "5,422 平方千米",
+    "人口": "约 150.99 万（2025 年）",
+    "面积排名": "意大利各大大区中第三小",
+    "森林覆盖": "约一半地区被森林覆盖"
+  },
+  "climate": {
+    "气候类型": "海岸地带属和暖的地中海气候",
+    "总体特征": "利古里亚海岸属于和暖的地中海气候，与北面几公里外的波河河谷的半大陆性气候有很大对比。一月份热那亚的平均气温大约 8 至 10°C，通常没有降霜，降霜只偶尔出现在山脉内部；夏天平均气温大约 24 至 25°C。山脉非常接近海岸，造成地形雨效应，因此热那亚一年可有接近 2,000 毫米雨量，其它地区反而是正常的地中海雨量（500 至 800 毫米）。"
+  },
+  "admin": "",
+  "history": "古代的利古里斯人于隆河到阿尔诺河河口的一片地中海海岸定居，后来高卢人迁移到这里并与利古里斯人融合，出现了高卢-利古里斯人文化；公元前 2 世纪，罗马共和国正式征服了这一地区。\n\n在中世纪，热那亚逐步控制了利古里亚的大部分；除了 15 及 16 世纪早期利古里亚被米兰公国或法国短时间占领之外，其余长时期都由热那亚共和国控制，直至 1796 年法国大革命时期的拿破仑重新组织该地区为利古里亚共和国为止。利古里亚共和国只存在一段短时间，但在 1805 年被并入法国；1815 年拿破仑战争完结之后，该地区又被萨丁尼亚王国吞并。",
+  "timeline": [
+    {
+      "period": "公元前 2 世纪",
+      "event": "罗马共和国正式征服利古里亚地区。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    },
+    {
+      "period": "中世纪",
+      "event": "热那亚逐步控制了利古里亚的大部分地区。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    },
+    {
+      "period": "15 至 16 世纪早期",
+      "event": "利古里亚被米兰公国或法国短时间占领。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    },
+    {
+      "period": "1796 年",
+      "event": "拿破仑将该地区重新组织为利古里亚共和国。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    },
+    {
+      "period": "1805 年",
+      "event": "利古里亚共和国被并入法国。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    },
+    {
+      "period": "1815 年",
+      "event": "拿破仑战争完结后，该地区被萨丁尼亚王国吞并。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    }
+  ],
+  "layout": "大区面积 5,422 平方千米，位于利古里亚海沿岸，该海是第勒尼安海（北地中海）的一部分。沿岸的狭长地带组成了意属里维耶拉；西面最远的内陆是利古里亚部分的阿尔卑斯山，东面最远的内陆是利古里亚部分的亚平宁山脉，山脉非常接近海岸。大区首府是热那亚，该区人口密度高，同时有一半地区被森林覆盖。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "热那亚",
+      "level": "首府城市",
+      "where": "利古里亚海沿岸",
+      "desc": "大区首府，中世纪起由热那亚共和国长期控制利古里亚大部分地区。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    },
+    {
+      "name": "意属里维耶拉",
+      "level": "海岸地带",
+      "where": "大区沿海狭长地带",
+      "desc": "由利古里亚沿岸狭长地带组成的海岸地区。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    },
+    {
+      "name": "利古里亚阿尔卑斯山",
+      "level": "山脉",
+      "where": "大区西部内陆",
+      "desc": "大区西面最远的内陆山地，属阿尔卑斯山的利古里亚部分。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    },
+    {
+      "name": "利古里亚亚平宁山",
+      "level": "山脉",
+      "where": "大区东部内陆",
+      "desc": "大区东面最远的内陆山地，属亚平宁山脉的利古里亚部分。",
+      "source": "https://zh.wikipedia.org/wiki/利古里亚大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-08-001",
+      "name": "热那亚省"
+    },
+    {
+      "adcode": "IT-08-002",
+      "name": "因佩里亚省"
+    },
+    {
+      "adcode": "IT-08-003",
+      "name": "拉斯佩齐亚"
+    },
+    {
+      "adcode": "IT-08-004",
+      "name": "萨沃纳省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利古里亚大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/利古里亚大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

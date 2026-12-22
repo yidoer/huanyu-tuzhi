@@ -1,0 +1,54 @@
+{
+  "adcode": "MK-15",
+  "name": "Chucher - Sandevo",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.4052,
+    42.1552
+  ],
+  "status": "草稿",
+  "summary": "丘切尔桑代沃市镇是北马其顿北部的一个市镇，属斯科普里统计区，行政中心为丘切尔桑代沃。市镇总面积 240.78 平方公里，总人口 8,493 人，西侧与科索沃接壤，南邻首都斯科普里市。",
+  "stats": {
+    "统计区": "斯科普里统计区",
+    "行政中心": "丘切尔桑代沃",
+    "面积": "240.78 平方公里",
+    "人口": "8,493"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1996 年，该市镇析置自查伊尔市镇。",
+  "timeline": [
+    {
+      "period": "1996 年",
+      "event": "丘切尔桑代沃市镇自查伊尔市镇析置设立",
+      "source": "https://zh.wikipedia.org/wiki/丘切尔桑代沃市镇"
+    }
+  ],
+  "layout": "市镇位于北马其顿北部，西界科索沃，南邻首都斯科普里市，行政中心设在丘切尔桑代沃。条目所列相邻单位为：西临科索沃，东邻利普科沃市镇，南邻首都斯科普里市。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "丘切尔桑代沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/丘切尔桑代沃市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

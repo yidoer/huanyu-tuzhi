@@ -1,0 +1,59 @@
+{
+  "adcode": "LV-113",
+  "name": "瓦尔米耶拉市镇",
+  "alias": "Valmieras novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    25.364,
+    57.723
+  ],
+  "status": "草稿",
+  "summary": "拉脱维亚北部的市镇，行政中心为瓦尔米耶拉，面积 2,948 平方公里，2021 年人口 51,370 人。该市镇于 2021 年 7 月 1 日设立，由瓦尔米耶拉市与贝韦里纳、布尔特涅基、科采尼、马兹萨拉察、瑙克谢尼、鲁伊耶纳、斯特伦奇 7 个市镇合并而成。",
+  "stats": {
+    "行政中心": "瓦尔米耶拉",
+    "面积": "2,948 平方公里",
+    "人口": "51,370（2021 年）",
+    "设立": "2021 年 7 月 1 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2020 年，拉脱维亚议会批准了把市镇层次行政单位的数量从 119 个降到 42 个的决议。由此，瓦尔米耶拉市、贝韦里纳市镇、布尔特涅基市镇、科采尼市镇、马兹萨拉察市镇、瑙克谢尼市镇、鲁伊耶纳市镇和斯特伦奇市镇合并为新的瓦尔米耶拉市镇。除了斯特伦奇市镇之外，其它城市或市镇为 2009 年之前的瓦尔米耶拉区的辖区范围。2021 年 6 月 5 日举行了市镇议会的选举，包括瓦尔米耶拉市镇在内的所有新的市镇从 2021 年 7 月 1 日正式运作。",
+  "timeline": [
+    {
+      "period": "2020年",
+      "event": "拉脱维亚议会批准把市镇层次行政单位的数量从 119 个降到 42 个的决议。",
+      "source": "https://zh.wikipedia.org/wiki/瓦尔米耶拉市镇"
+    },
+    {
+      "period": "2021年7月1日",
+      "event": "瓦尔米耶拉市与贝韦里纳、布尔特涅基、科采尼、马兹萨拉察、瑙克谢尼、鲁伊耶纳、斯特伦奇等市镇合并而成的新瓦尔米耶拉市镇正式运作。",
+      "source": "https://zh.wikipedia.org/wiki/瓦尔米耶拉市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦尔米耶拉市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦尔米耶拉市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

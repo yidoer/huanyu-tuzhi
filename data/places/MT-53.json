@@ -1,0 +1,52 @@
+{
+  "adcode": "MT-53",
+  "name": "Saint Lucia's",
+  "alias": "",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.5023,
+    35.8558
+  ],
+  "status": "草稿",
+  "summary": "圣卢西亚（Santa Luċija）是马耳他岛东部的市镇及村庄，面积0.7平方公里，2019年人口2,954人。它是马耳他在20世纪开发出的现代城镇之一，据1961年7月7日政府公告的公文设立，镇内有中国园林，1973年还发现了一座地宫。",
+  "stats": {
+    "面积": "0.7 平方公里",
+    "人口": "2,954（2019 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "圣卢西亚是马耳他在20世纪开发出的现代城镇之一，据1961年7月7日政府公告的公文而设立。堂区教堂奉献给庇护十世。",
+  "timeline": [
+    {
+      "period": "1961年7月7日",
+      "event": "据政府公告的公文设立该市镇",
+      "source": "https://zh.wikipedia.org/wiki/圣卢西亚 (马耳他)"
+    }
+  ],
+  "layout": "市镇内有一座中国园林，1973年亦曾在镇内发现一座地宫。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "圣卢西亚 (马耳他) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/圣卢西亚_(马耳他)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

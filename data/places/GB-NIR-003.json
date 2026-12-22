@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-NIR-003",
+  "name": "贝尔法斯特",
+  "alias": "Belfast",
+  "level": "city",
+  "parent": "GB-NIR",
+  "center": [
+    -5.9443,
+    54.5968
+  ],
+  "status": "草稿",
+  "summary": "贝尔法斯特（ ；），位于爱尔兰岛东北沿海的拉根河口，在贝尔法斯特湾的西南侧，是英国北爱尔兰的最大城市及最大港口，也是爱尔兰岛的第二大城市，仅次于都柏林。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝尔法斯特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%94%E6%B3%95%E6%96%AF%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

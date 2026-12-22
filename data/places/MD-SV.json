@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-SV",
+  "name": "Stefan Voda",
+  "alias": "",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    29.7165,
+    46.5038
+  ],
+  "status": "草稿",
+  "summary": "斯特凡大公区是摩尔多瓦东南部的一个区，东邻乌克兰，面积 998 平方公里，首府斯特凡大公城。2004 年人口 70,594 人，其中摩尔多瓦人占 92.5%，其次是乌克兰人 3.1%、俄罗斯人 2.7% 和罗马尼亚人 0.8%。",
+  "stats": {
+    "首府": "斯特凡大公城",
+    "面积": "998 平方千米",
+    "人口": "70,594（2004 年）；信息框作 62,072（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯特凡大公区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯特凡大公區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

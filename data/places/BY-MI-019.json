@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-MI-019",
+  "name": "斯托尔布齐",
+  "alias": "Stowbtsy",
+  "level": "city",
+  "parent": "BY-MI",
+  "center": [
+    26.651,
+    53.6268
+  ],
+  "status": "草稿",
+  "summary": "斯托尔布齐（，；，）是白俄罗斯的城镇，由明斯克州负责管辖，位于首都明斯克西南78公里的尼曼河右岸，始建于十六世纪初期，居民大多数是犹太裔，2010年人口15,367。",
+  "stats": {
+    "人口": "15,367 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯托尔布齐 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%89%98%E5%B0%94%E5%B8%83%E9%BD%90",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

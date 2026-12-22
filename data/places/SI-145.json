@@ -1,0 +1,61 @@
+{
+  "adcode": "SI-145",
+  "name": "普图伊",
+  "alias": "Ptuj",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.8741,
+    46.4419
+  ],
+  "status": "草稿",
+  "summary": "普图伊是斯洛文尼亚东北部普图伊城市市镇内的城市及其行政中心，2020年人口17959人。普图伊是斯洛文尼亚历史最悠久的城市。德语称佩陶（Pettau）。",
+  "stats": {
+    "人口": "17959（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "普图伊是斯洛文尼亚历史最悠久的城市。石器时代该地即有居民居住。在铁器时代晚期，该地为凯尔特人地。公元前1世纪，该地为罗马帝国属地。1555年，成为施蒂里亚公国的领地。",
+  "timeline": [
+    {
+      "period": "石器时代",
+      "event": "该地已有居民居住。",
+      "source": "https://zh.wikipedia.org/wiki/普图伊"
+    },
+    {
+      "period": "铁器时代晚期",
+      "event": "该地为凯尔特人聚居之地。",
+      "source": "https://zh.wikipedia.org/wiki/普图伊"
+    },
+    {
+      "period": "1555年",
+      "event": "普图伊成为施蒂里亚公国的领地。",
+      "source": "https://zh.wikipedia.org/wiki/普图伊"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普图伊",
+      "url": "https://zh.wikipedia.org/wiki/普图伊",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

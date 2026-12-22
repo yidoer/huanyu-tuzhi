@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-107",
+  "name": "索尔福德",
+  "alias": "Salford",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.3708,
+    53.4887
+  ],
+  "status": "草稿",
+  "summary": "索尔福德（ ）是英格兰西北部的一座城市，位于大曼彻斯特郡。索尔福德位于厄维尔河西岸，东邻曼彻斯特市中心，与曼彻斯特构成了共同的都市圈。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "索尔福德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E5%B0%94%E7%A6%8F%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,101 @@
+{
+  "adcode": "FI-06",
+  "name": "Tavastia Proper",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    24.3256,
+    60.9189
+  ],
+  "status": "草稿",
+  "summary": "芬兰南部的行政区，面积 5,707.63 平方千米，2021 年 6 月人口 170,740 人，区府海门林纳。全区下分十一个市镇；区鸟为鹗，区鱼为欧鳊，区花为肾叶白头翁。",
+  "stats": {
+    "区府": "海门林纳",
+    "面积": "5,707.63 平方千米",
+    "人口": "170,740（2021 年 6 月）",
+    "市镇": "11 个",
+    "区鸟": "鹗"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于芬兰南部，面积 5,708 平方公里，下分十一个市镇，区府为海门林纳。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-06-001",
+      "name": "福尔萨"
+    },
+    {
+      "adcode": "FI-06-002",
+      "name": "哈图拉"
+    },
+    {
+      "adcode": "FI-06-003",
+      "name": "豪斯耶尔维"
+    },
+    {
+      "adcode": "FI-06-004",
+      "name": "洪皮拉"
+    },
+    {
+      "adcode": "FI-06-005",
+      "name": "海门林纳"
+    },
+    {
+      "adcode": "FI-06-006",
+      "name": "亚纳卡拉"
+    },
+    {
+      "adcode": "FI-06-007",
+      "name": "约基奥伊宁"
+    },
+    {
+      "adcode": "FI-06-008",
+      "name": "洛皮"
+    },
+    {
+      "adcode": "FI-06-009",
+      "name": "里希迈基"
+    },
+    {
+      "adcode": "FI-06-010",
+      "name": "坦梅拉"
+    },
+    {
+      "adcode": "FI-06-011",
+      "name": "于派耶"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坎塔海梅区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/坎塔海梅區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

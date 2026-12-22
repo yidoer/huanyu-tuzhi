@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-09-005",
+  "name": "阿尔哈内斯-阿斯泰鲁夏",
+  "alias": "Archanes-Asterousia",
+  "level": "city",
+  "parent": "GR-09",
+  "center": [
+    25.1873,
+    35.0927
+  ],
+  "status": "草稿",
+  "summary": "阿尔哈内斯-阿斯泰鲁夏（）是希腊克里特大区伊拉克利翁专区的一个市镇，位于克里特岛中部偏东。市镇面积为337.1平方公里，2011年人口数量为16,692人。",
+  "stats": {
+    "面积": "337.1 平方千米",
+    "人口": "16,692 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔哈内斯-阿斯泰鲁夏 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E5%93%88%E5%86%85%E6%96%AF-%E9%98%BF%E6%96%AF%E6%B3%B0%E9%B2%81%E5%A4%8F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

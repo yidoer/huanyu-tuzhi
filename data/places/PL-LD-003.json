@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-LD-003",
+  "name": "斯凯尔涅维采",
+  "alias": "Skierniewice",
+  "level": "city",
+  "parent": "PL-LD",
+  "center": [
+    20.1558,
+    51.9595
+  ],
+  "status": "草稿",
+  "summary": "斯凯尔涅维采（）是波兰中部罗兹省的城市，人口约4.5万，是该省第七大城市。在瓜分波兰中，该镇被纳入普鲁士王国管治范围。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯凯尔涅维采 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%87%AF%E5%B0%94%E6%B6%85%E7%BB%B4%E9%87%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

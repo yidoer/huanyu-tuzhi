@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-19",
+  "name": "戈雷尼斯卡地区采尔克列",
+  "alias": "Cerklje na Gorenjskem",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.5,
+    46.2528
+  ],
+  "status": "草稿",
+  "summary": "戈雷尼斯卡地区采尔克列是斯洛文尼亚西北部戈雷尼斯卡地区采尔克列市镇内的村庄及其行政中心，2020年人口1710人。德语称 Zirklach。",
+  "stats": {
+    "人口": "1710（2020年）",
+    "海拔": "391.2 米",
+    "邮编": "4207 Cerklje na Gorenjskem"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "戈雷尼斯卡地区采尔克列位于克瓦韦茨山山脚下，被森林、田野和其他农业区所环绕。",
+  "customs": "戈雷尼斯卡地区采尔克列是远足、骑自行车以及附近其他活动（如在克瓦韦茨山滑雪、登山和玩滑翔伞）的热门起点。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "戈雷尼斯卡地区采尔克列",
+      "url": "https://zh.wikipedia.org/wiki/戈雷尼斯卡地区采尔克列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

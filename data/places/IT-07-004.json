@@ -1,0 +1,43 @@
+{
+  "adcode": "IT-07-004",
+  "name": "罗马省",
+  "alias": "Roma",
+  "level": "city",
+  "parent": "IT-07",
+  "center": [
+    12.5713,
+    41.9231
+  ],
+  "status": "草稿",
+  "summary": "罗马省（）是意大利拉齐奥大区曾经的一个省。2015年成为罗马首都广域市。罗马省是意大利人口最多的地区，罗马为首府。罗马省的存在时间为1870年至2014年12月31日。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗马省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

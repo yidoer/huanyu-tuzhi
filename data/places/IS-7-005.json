@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-7-005",
+  "name": "弗廖斯达尔区",
+  "alias": "Fljótsdalshreppur",
+  "level": "city",
+  "parent": "IS-7",
+  "center": [
+    -15.2802,
+    64.8419
+  ],
+  "status": "草稿",
+  "summary": "弗廖斯达尔区（）是冰岛东部区的市镇。市镇面积为1,516平方公里，人口数量为96人（2023年）。冰岛作家贡纳尔·贡纳尔松出生于此地区。",
+  "stats": {
+    "面积": "1,516 平方千米",
+    "人口": "96 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗廖斯达尔区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E5%BB%96%E6%96%AF%E8%BE%BE%E5%B0%94%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BY-076",
+  "name": "伦-格拉布费尔德县",
+  "alias": "Rhön-Grabfeld",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    10.2549,
+    50.3713
+  ],
+  "status": "草稿",
+  "summary": "伦-格拉布费尔德县（；得名于伦山和格拉布费尔德地区）是德国巴伐利亚州最北部的一个县，隶属于下弗兰肯行政区，首府萨勒河畔巴特诺伊施塔特。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伦-格拉布费尔德县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%A6-%E6%A0%BC%E6%8B%89%E5%B8%83%E8%B4%B9%E5%B0%94%E5%BE%B7%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

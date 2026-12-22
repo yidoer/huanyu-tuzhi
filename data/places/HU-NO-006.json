@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-NO-006",
+  "name": "塞切尼区",
+  "alias": "Szécsény",
+  "level": "city",
+  "parent": "HU-NO",
+  "center": [
+    19.5588,
+    48.0741
+  ],
+  "status": "草稿",
+  "summary": "塞切尼区（），是匈牙利诺格拉德州的一个区，总面积285.26平方公里，总人口19,587人（2011年），人口密度69人/平方公里。",
+  "stats": {
+    "面积": "285.26 平方千米",
+    "人口": "19,587 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "塞切尼区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E5%88%87%E5%B0%BC%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

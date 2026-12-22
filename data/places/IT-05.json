@@ -1,0 +1,157 @@
+{
+  "adcode": "IT-05",
+  "name": "艾米利亚-罗马涅",
+  "alias": "Emilia-Romagna",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    11.0418,
+    44.5234
+  ],
+  "status": "草稿",
+  "summary": "艾米利亚-罗马涅位于意大利北部，由历史上的艾米利亚与罗马涅两个大区组成，辖区形状如三角形，东临亚得里亚海，北隔波河与伦巴第、威尼托毗邻，西临皮埃蒙特和利古里亚，南接托斯卡纳、马尔凯与圣马力诺。面积 22,447 平方千米，人口约 443 万（2010 年），首府波隆那，是意大利最发达的大区之一。",
+  "stats": {
+    "首府": "波隆那",
+    "面积": "22,447 平方千米",
+    "人口": "约 442.98 万（2010 年 11 月 30 日）",
+    "人口密度": "约 180 人/平方千米",
+    "主要城市": "帕尔马、皮亚琴察、雷焦艾米利亚、摩德纳、里米尼、费拉拉、拉文纳"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "古时艾米利亚-罗马涅属伊特鲁里亚文明的一部分，古罗马时代成为罗马帝国的一部分。「艾米利亚-罗马涅」的由来得益于其与古罗马的渊源：「艾米利亚」指艾米利亚大道，即古罗马人修建的一条从罗马到意大利北部的古道；而「罗马涅」一词则是伦巴第人对拉文纳及其周边地区（包括今托斯卡纳和马尔凯的部分地区）的称呼。\n\n中世纪出现了世界上最古老的大学——波隆那大学。19 世纪意大利统一后，当地开始出现一些工业，包括多家著名跑车厂如法拉利、兰博基尼等。农业是该区最重要的经济来源，谷物、马铃薯、玉米、番茄和洋葱是重要作物，葡萄和其它水果的大量栽种使其成为意大利葡萄酒的主产区，畜牧业也十分发达；工业以食品加工业、机械、建筑材料和汽车制造业为主。",
+  "timeline": [
+    {
+      "period": "古罗马时代",
+      "event": "艾米利亚-罗马涅成为罗马帝国的一部分，罗马人修建了从罗马通往意大利北部的艾米利亚大道。",
+      "source": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区"
+    },
+    {
+      "period": "中世纪",
+      "event": "出现世界上最古老的大学——波隆那大学。",
+      "source": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区"
+    },
+    {
+      "period": "19 世纪",
+      "event": "意大利统一后开始出现工业，包括法拉利、兰博基尼等著名跑车厂。",
+      "source": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区"
+    }
+  ],
+  "layout": "大区面积 22,447 平方千米，辖区形状如三角形：东临亚得里亚海，北界隔波河与伦巴第大区和威尼托大区毗邻，西临皮埃蒙特和利古里亚大区，托斯卡纳大区、马尔凯大区和圣马力诺共和国位于其南部。大区人口约 4 百万，人口密度约 180 人/平方千米。首府波隆那是意大利重要的历史文化名城，其它城市有帕尔马、皮亚琴察、雷焦艾米利亚、摩德纳、里米尼、费拉拉、拉文纳等。",
+  "customs": "大区被称为意大利著名的美食天堂，农业与食品加工业是其经济支柱：谷物、马铃薯、玉米、番茄和洋葱为主要作物，葡萄与其它水果的大量栽种使其成为意大利葡萄酒的主产区。赛车文化同样是当地传统，多支赛车队伍进驻于此——位于摩德纳省南部马拉内罗的法拉利和位于法恩扎的 RBF1 车队参加一级方程式，位于首府博洛尼亚的杜卡迪车队参加 MotoGP 及 WSBK；区内还建有举办 F1 的安佐与迪诺·法拉利赛道和举办 MotoGP 的赛道。大区共有 11 支足球队伍参加意大利各级别职业联赛，其中波隆那和萨索罗参加意甲联赛。",
+  "sights": [
+    {
+      "name": "波隆那",
+      "level": "首府城市",
+      "where": "大区中部",
+      "desc": "大区首府，意大利重要的历史文化名城，中世纪即出现世界上最古老的大学。",
+      "source": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区"
+    },
+    {
+      "name": "波隆那大学",
+      "level": "大学",
+      "where": "波隆那",
+      "desc": "中世纪出现的世界上最古老的大学。",
+      "source": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区"
+    },
+    {
+      "name": "安佐与迪诺·法拉利赛道",
+      "level": "赛车场",
+      "where": "大区境内",
+      "desc": "举办一级方程式赛事的赛道，与举办 MotoGP 的另一条赛道同建于此区。",
+      "source": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区"
+    },
+    {
+      "name": "马拉内罗",
+      "level": "城镇",
+      "where": "摩德纳省南部",
+      "desc": "法拉利车队所在地，法拉利亦在此设厂。",
+      "source": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区"
+    },
+    {
+      "name": "拉文纳",
+      "level": "城市",
+      "where": "大区东部",
+      "desc": "「罗马涅」一词即源于伦巴第人对拉文纳及其周边地区的称呼。",
+      "source": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区"
+    },
+    {
+      "name": "里米尼",
+      "level": "城市",
+      "where": "亚得里亚海沿岸",
+      "desc": "大区沿海城市之一，与费拉拉、拉文纳等并列为区内主要城市。",
+      "source": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "葡萄酒",
+      "note": "葡萄和其它水果的大量栽种使艾米利亚-罗马涅成为意大利葡萄酒的主产区。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "IT-05-001",
+      "name": "博洛尼亚省"
+    },
+    {
+      "adcode": "IT-05-002",
+      "name": "费拉拉省"
+    },
+    {
+      "adcode": "IT-05-003",
+      "name": "Forli'-Cesena"
+    },
+    {
+      "adcode": "IT-05-004",
+      "name": "摩德纳省"
+    },
+    {
+      "adcode": "IT-05-005",
+      "name": "帕尔马省"
+    },
+    {
+      "adcode": "IT-05-006",
+      "name": "皮亚琴察省"
+    },
+    {
+      "adcode": "IT-05-007",
+      "name": "拉韦纳省"
+    },
+    {
+      "adcode": "IT-05-008",
+      "name": "Reggio nell'Emilia"
+    },
+    {
+      "adcode": "IT-05-009",
+      "name": "里米尼省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "艾米利亚-罗马涅大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/艾米利亚-罗马涅大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

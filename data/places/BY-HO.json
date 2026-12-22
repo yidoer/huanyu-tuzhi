@@ -1,0 +1,139 @@
+{
+  "adcode": "BY-HO",
+  "name": "戈梅利",
+  "alias": "Gomel",
+  "level": "province",
+  "parent": "112",
+  "center": [
+    29.6714,
+    52.2994
+  ],
+  "status": "草稿",
+  "summary": "戈梅利州是白俄罗斯东南部的一个州，面积 40,400 平方公里，2013 年人口 1,426,674 人。该州与乌克兰、俄罗斯相连；由于风向的关系，与莫吉廖夫州同是切尔诺贝利核事故的重灾区。",
+  "stats": {
+    "面积": "40,400 平方千米",
+    "人口": "1,426,674（2013 年）",
+    "邻接": "乌克兰、俄罗斯"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "由于风向的关系，戈梅利州与莫吉廖夫州同是切尔诺贝利核事故的重灾区。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BY-HO-001",
+      "name": "Akciabrski"
+    },
+    {
+      "adcode": "BY-HO-002",
+      "name": "Brahin"
+    },
+    {
+      "adcode": "BY-HO-003",
+      "name": "布达卡沙廖瓦"
+    },
+    {
+      "adcode": "BY-HO-004",
+      "name": "察车尔斯克"
+    },
+    {
+      "adcode": "BY-HO-005",
+      "name": "多布鲁什"
+    },
+    {
+      "adcode": "BY-HO-006",
+      "name": "戈梅利"
+    },
+    {
+      "adcode": "BY-HO-007",
+      "name": "卡林科维奇"
+    },
+    {
+      "adcode": "BY-HO-008",
+      "name": "业"
+    },
+    {
+      "adcode": "BY-HO-009",
+      "name": "霍伊尼基"
+    },
+    {
+      "adcode": "BY-HO-010",
+      "name": "洛耶夫"
+    },
+    {
+      "adcode": "BY-HO-011",
+      "name": "列利奇齐"
+    },
+    {
+      "adcode": "BY-HO-012",
+      "name": "莫济里"
+    },
+    {
+      "adcode": "BY-HO-013",
+      "name": "Naroulia"
+    },
+    {
+      "adcode": "BY-HO-014",
+      "name": "彼得里科夫"
+    },
+    {
+      "adcode": "BY-HO-015",
+      "name": "罗加乔夫"
+    },
+    {
+      "adcode": "BY-HO-016",
+      "name": "列奇察"
+    },
+    {
+      "adcode": "BY-HO-017",
+      "name": "Svietlahorsk"
+    },
+    {
+      "adcode": "BY-HO-018",
+      "name": "Vietka"
+    },
+    {
+      "adcode": "BY-HO-019",
+      "name": "Yelʹsk"
+    },
+    {
+      "adcode": "BY-HO-020",
+      "name": "日洛宾"
+    },
+    {
+      "adcode": "BY-HO-021",
+      "name": "日特科维奇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM1（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "戈梅利州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/戈梅利州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

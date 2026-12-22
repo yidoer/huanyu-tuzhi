@@ -1,0 +1,108 @@
+{
+  "adcode": "LU-RD",
+  "name": "Canton Redange",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    5.8886,
+    49.7991
+  ],
+  "status": "草稿",
+  "summary": "雷当日县是卢森堡西部的一个县，首府雷当日，属北部区。面积 267.49 平方千米，为全国第 2 大县；2005 年人口 14,499 人（第 9）。全县由 10 个市镇组成；境内最高点海拔 554 米，居全国第 2。",
+  "stats": {
+    "首府": "雷当日",
+    "面积": "267.49 平方千米（全国第 2 名）",
+    "人口": "14,499（2005 年，全国第 9 名）",
+    "选区": "北部区",
+    "市镇数": "10"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，雷当日县曾属于迪基希区。县内市镇有过两次调整：1846 年 7 月 25 日，旧市镇 Oberpallen 被纳入市镇贝克里希；1979 年 1 月 1 日，旧市镇 Arsdorf、Bigonville、Folschette 与 Perlé（全部来自雷当日县）合并成立市镇朗布鲁克，成立朗布鲁克的法律于 1978 年 7 月 27 日获得通过。",
+  "timeline": [
+    {
+      "period": "1846 年 7 月 25 日",
+      "event": "旧市镇 Oberpallen 被纳入市镇贝克里希。",
+      "source": "https://zh.wikipedia.org/wiki/雷当日县"
+    },
+    {
+      "period": "1979 年 1 月 1 日",
+      "event": "Arsdorf、Bigonville、Folschette 与 Perlé 合并成立市镇朗布鲁克。",
+      "source": "https://zh.wikipedia.org/wiki/雷当日县"
+    }
+  ],
+  "layout": "雷当日县位于卢森堡西部，属北部区，首府为雷当日。全县由 10 个市镇组成：贝克里希、埃尔、格罗斯布斯、普雷策道尔、朗布鲁克、雷当日、索伊尔、于塞尔当日、维希滕、瓦尔。境内最高点海拔 554 米（第 2 名），最低点海拔 232 米（第 10 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-RD-001",
+      "name": "Beckerich"
+    },
+    {
+      "adcode": "LU-RD-002",
+      "name": "埃尔 (卢森堡)"
+    },
+    {
+      "adcode": "LU-RD-003",
+      "name": "Grosbous"
+    },
+    {
+      "adcode": "LU-RD-004",
+      "name": "普雷策道尔"
+    },
+    {
+      "adcode": "LU-RD-005",
+      "name": "Rambrouch"
+    },
+    {
+      "adcode": "LU-RD-006",
+      "name": "Redange"
+    },
+    {
+      "adcode": "LU-RD-007",
+      "name": "Saeul"
+    },
+    {
+      "adcode": "LU-RD-008",
+      "name": "Useldange"
+    },
+    {
+      "adcode": "LU-RD-009",
+      "name": "Vichten"
+    },
+    {
+      "adcode": "LU-RD-010",
+      "name": "Wahl"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雷当日县",
+      "url": "https://zh.wikipedia.org/wiki/雷当日县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

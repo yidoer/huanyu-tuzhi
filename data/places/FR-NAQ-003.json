@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-NAQ-003",
+  "name": "科雷兹省",
+  "alias": "Corrèze",
+  "level": "city",
+  "parent": "FR-NAQ",
+  "center": [
+    1.8777,
+    45.3573
+  ],
+  "status": "草稿",
+  "summary": "科雷兹省（，）是法国新阿基坦大区所辖的省份，位于法国西南部，新阿基坦大区东部偏北，得名于科雷兹河。该省编号为19，省会蒂勒。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科雷兹省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E9%9B%B7%E5%85%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,54 @@
+{
+  "adcode": "SI-76",
+  "name": "克尔卡地区科斯塔涅维察",
+  "alias": "Kostanjevica na Krki",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.4207,
+    45.8375
+  ],
+  "status": "草稿",
+  "summary": "克尔卡地区科斯塔涅维察是斯洛文尼亚克尔卡地区科斯塔涅维察市镇的城镇及行政中心。城镇面积为2.4平方公里，2012年人口数量为703人。它是这一地区历史最古老的城镇，镇内有一座18世纪的巴洛克风格修道院。",
+  "stats": {
+    "面积": "2.4 平方公里",
+    "人口": "703（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "科斯塔涅维察修道院",
+      "level": "宗教建筑",
+      "where": "克尔卡地区科斯塔涅维察镇上",
+      "desc": "18世纪的巴洛克风格修道院。",
+      "source": "https://zh.wikipedia.org/wiki/克尔卡地区科斯塔涅维察"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "克尔卡地区科斯塔涅维察",
+      "url": "https://zh.wikipedia.org/wiki/克尔卡地区科斯塔涅维察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

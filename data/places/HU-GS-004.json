@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-GS-004",
+  "name": "莫雄马扎尔古堡区",
+  "alias": "Mosonmagyaróvár",
+  "level": "city",
+  "parent": "HU-GS",
+  "center": [
+    17.2714,
+    47.8492
+  ],
+  "status": "草稿",
+  "summary": "莫雄马扎尔古堡区（），是匈牙利杰尔-莫松-肖普朗州的一个区，总面积899.97平方公里，总人口72,609人（2011年），人口密度81人/平方公里。",
+  "stats": {
+    "面积": "899.97 平方千米",
+    "人口": "72,609 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "莫雄马扎尔古堡区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%9B%84%E9%A9%AC%E6%89%8E%E5%B0%94%E5%8F%A4%E5%A0%A1%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

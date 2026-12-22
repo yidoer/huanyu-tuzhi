@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-017",
+  "name": "灵达尔",
+  "alias": "Lyngdal",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    7.2047,
+    58.2546
+  ],
+  "status": "草稿",
+  "summary": "灵达尔（）是挪威阿格德尔郡的一个市镇，行政中心为阿伦镇。市镇面积为643平方公里，人口数量为10,365人（2020年），人口密度为每平方公里17.1人。",
+  "stats": {
+    "面积": "643 平方千米",
+    "人口": "10,365 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "灵达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%81%B5%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

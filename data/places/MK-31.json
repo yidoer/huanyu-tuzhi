@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-31",
+  "name": "Karbintsi",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.2989,
+    41.7941
+  ],
+  "status": "草稿",
+  "summary": "卡尔宾齐市镇是北马其顿东部的一个市镇，属东部统计区，行政中心为卡尔宾齐村。市镇总面积 229.7 平方公里，总人口 4,012 人，南邻拉多维什市镇与什蒂普市镇。",
+  "stats": {
+    "统计区": "东部统计区",
+    "行政中心": "卡尔宾齐村",
+    "面积": "229.7 平方公里",
+    "人口": "4,012"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东部，行政中心设在卡尔宾齐村。条目所列相邻单位为：北邻普罗比什蒂普市镇、切希诺沃-奥布莱舍沃市镇、兹尔诺夫齐市镇，南邻拉多维什市镇、什蒂普市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡尔宾齐市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡尔宾齐市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

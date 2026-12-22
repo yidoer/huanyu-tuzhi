@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-067",
+  "name": "奥格雷市镇",
+  "alias": "Ogres novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    24.9704,
+    56.7897
+  ],
+  "status": "草稿",
+  "summary": "奥格雷市镇是拉脱维亚的市镇，位于该国中部，行政中心为奥格雷国家级城市。市镇面积 1,839 平方公里，2021 年人口 57,617 人。市镇设立于 2002 年，2021 年 7 月 1 日与三个市镇合并。",
+  "stats": {
+    "行政中心": "奥格雷（国家级城市）",
+    "面积": "1,839 平方千米",
+    "人口": "57,617（2021 年）",
+    "设立": "2002 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "奥格雷市镇设立于 2002 年。2021 年 7 月 1 日，奥格雷市镇、伊克什基莱市镇、利耶尔瓦尔代市镇及基耶古姆斯市镇合并为新的奥格雷市镇。",
+  "timeline": [
+    {
+      "period": "2002 年",
+      "event": "奥格雷市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/奥格雷市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "奥格雷市镇、伊克什基莱市镇、利耶尔瓦尔代市镇及基耶古姆斯市镇合并为新的奥格雷市镇。",
+      "source": "https://zh.wikipedia.org/wiki/奥格雷市镇"
+    }
+  ],
+  "layout": "奥格雷市镇位于拉脱维亚中部，行政中心为奥格雷国家级城市。新市镇与 2009 年之前的奥格雷区的范围相同。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "奥格雷路德宗教堂",
+      "level": "教堂",
+      "where": "奥格雷",
+      "desc": "条目图集所配图片的说明为「奥格雷路德宗教堂」。",
+      "source": "https://zh.wikipedia.org/wiki/奥格雷市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥格雷市镇",
+      "url": "https://zh.wikipedia.org/wiki/奥格雷市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

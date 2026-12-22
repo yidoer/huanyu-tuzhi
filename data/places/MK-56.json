@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-56",
+  "name": "Plasnitsa",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.1119,
+    41.4529
+  ],
+  "status": "草稿",
+  "summary": "普拉斯尼察市镇是北马其顿共和国的一个市镇，属西南统计区，行政中心为普拉斯尼察村。市镇总面积 54.44 平方公里，2020 年人口 4,512 人，四周为基切沃、克鲁舍沃等市镇环绕。",
+  "stats": {
+    "统计区": "西南统计区",
+    "行政中心": "普拉斯尼察村",
+    "面积": "54.44 平方公里",
+    "人口": "4,512（2020 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿西部，行政中心设在普拉斯尼察村。条目所列相邻单位为：东北面是马其顿布罗德市镇，东南面是克鲁舍沃市镇，西南、西边及西北面是基切沃市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普拉斯尼察市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/普拉斯尼察市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

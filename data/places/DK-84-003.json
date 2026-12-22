@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-84-003",
+  "name": "巴勒鲁普市镇",
+  "alias": "Ballerup",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    12.3604,
+    55.73
+  ],
+  "status": "草稿",
+  "summary": "巴勒鲁普市镇（）是丹麦的一个市镇，位于西兰岛东北部、哥本哈根西北。属首都大区。面积34.09平方公里，2009年人口47,398人。",
+  "stats": {
+    "面积": "34.09 平方千米",
+    "人口": "47,398 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴勒鲁普市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%8B%92%E9%B2%81%E6%99%AE%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

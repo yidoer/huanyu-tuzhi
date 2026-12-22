@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-BY-007",
+  "name": "阿沙芬堡",
+  "alias": "Aschaffenburg, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    9.1458,
+    49.9639
+  ],
+  "status": "草稿",
+  "summary": "阿沙芬堡（，；，）是德国巴伐利亚州下弗兰肯行政区的非县辖城市，也是阿沙芬堡县的县治，面积62.45平方千米，人口为人，是下弗兰肯行政区第二大城市，仅次于维尔茨堡。",
+  "stats": {
+    "面积": "62.45 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿沙芬堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B2%99%E8%8A%AC%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

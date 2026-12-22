@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-WLS-009",
+  "name": "弗林特郡",
+  "alias": "Flintshire",
+  "level": "city",
+  "parent": "GB-WLS",
+  "center": [
+    -3.1607,
+    53.2091
+  ],
+  "status": "草稿",
+  "summary": "弗林特郡（；）是英国威尔士东北部的一个郡，面积共438平方公里，首府为莫尔德，北面为爱尔兰海，南面与雷克瑟姆接壤，西面为登比郡，东面为英格兰柴郡。",
+  "stats": {
+    "面积": "438 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗林特郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9E%97%E7%89%B9%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

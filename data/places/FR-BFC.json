@@ -1,0 +1,100 @@
+{
+  "adcode": "FR-BFC",
+  "name": "勃艮第-弗朗什-孔泰大区",
+  "alias": "Bourgogne-Franche-Comté",
+  "level": "province",
+  "parent": "250",
+  "center": [
+    4.8069,
+    47.2343
+  ],
+  "status": "草稿",
+  "summary": "勃艮第-弗朗什-孔泰大区是法国的大区之一，由勃艮第与弗朗什-孔泰两个大区合并而成，2016年1月1日起生效。首府为第戎，面积47,784平方千米，2012年统计人口2,816,814人，下辖8个省。",
+  "stats": {
+    "首府": "第戎",
+    "面积": "47,784 平方千米",
+    "人口": "2,816,814（2012年统计）",
+    "省份数": "8 个",
+    "组成": "勃艮第、弗朗什-孔泰两个大区合并"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "18世纪时，今勃艮第-弗朗什-孔泰大区的范围分属勃艮第公国、勃艮第伯国（弗朗什-孔泰）、讷韦尔行省、香槟行省、阿尔萨斯、奥尔良行省、蒙贝利亚公国与法兰西岛行省等。\n\n该大区依2014年大区重划规划设立，由原弗朗什-孔泰与勃艮第两个大区合并，2016年1月1日起生效。",
+  "timeline": [
+    {
+      "period": "2014年",
+      "event": "法国确定大区重划方案，将勃艮第与弗朗什-孔泰合并为一个大区。",
+      "source": "https://zh.wikipedia.org/wiki/勃艮第-弗朗什-孔泰大区"
+    },
+    {
+      "period": "2016年1月1日",
+      "event": "合并后的勃艮第-弗朗什-孔泰大区正式成立。",
+      "source": "https://zh.wikipedia.org/wiki/勃艮第-弗朗什-孔泰大区"
+    }
+  ],
+  "layout": "大区下辖8个省：科多尔省，省会第戎；杜省，省会贝桑松；汝拉省，省会隆斯勒索涅；涅夫勒省，省会讷韦尔；上索恩省，省会沃苏勒；索恩-卢瓦尔省，省会马孔；约讷省，省会欧塞尔；贝尔福地区省，省会贝尔福。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FR-BFC-001",
+      "name": "科多尔省"
+    },
+    {
+      "adcode": "FR-BFC-002",
+      "name": "杜省"
+    },
+    {
+      "adcode": "FR-BFC-003",
+      "name": "上索恩省"
+    },
+    {
+      "adcode": "FR-BFC-004",
+      "name": "汝拉省"
+    },
+    {
+      "adcode": "FR-BFC-005",
+      "name": "涅夫勒省"
+    },
+    {
+      "adcode": "FR-BFC-006",
+      "name": "索恩-卢瓦尔省"
+    },
+    {
+      "adcode": "FR-BFC-007",
+      "name": "贝尔福地区省"
+    },
+    {
+      "adcode": "FR-BFC-008",
+      "name": "约讷省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM1（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "勃艮第-弗朗什-孔泰大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/勃艮第-弗朗什-孔泰大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

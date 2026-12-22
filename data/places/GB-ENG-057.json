@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-057",
+  "name": "赫特福德郡",
+  "alias": "Hertfordshire",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -0.217,
+    51.8301
+  ],
+  "status": "草稿",
+  "summary": "赫特福德郡（，简称：Herts），英国英格兰东部的郡。赫特福德是郡治。以人口计算，是第1大自治市镇（Borough），圣奥尔本斯市和区是第2大自治市镇，第1大（亦是唯一一个）城市；",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "赫特福德郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B5%AB%E7%89%B9%E7%A6%8F%E5%BE%B7%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

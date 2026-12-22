@@ -1,0 +1,89 @@
+{
+  "adcode": "IE-MH",
+  "name": "米斯郡",
+  "alias": "Meath",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -6.732,
+    53.6315
+  ],
+  "status": "草稿",
+  "summary": "米斯郡又译中土郡，俗称「皇家郡」，位于爱尔兰岛东部，历史上属伦斯特省，海岸线长 10 公里。面积 2,342 平方公里，2011 年人口 184,135 人，郡治为纳文。被列入世界遗产的博因河谷位于本郡。",
+  "stats": {
+    "郡治": "纳文",
+    "面积": "2,342 平方千米",
+    "人口": "184,135（2011 年）",
+    "省份": "伦斯特",
+    "姐妹城市": "卡瑞（美国）、贵阳（中国）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于爱尔兰岛东部，海岸线长 10 公里；被列入世界遗产的博因河谷位于本郡。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "博因河谷",
+      "level": "世界遗产",
+      "where": "米斯郡",
+      "desc": "条目载明「被列入世界遗产的博因河谷位于本郡」。",
+      "source": "https://zh.wikipedia.org/wiki/米斯郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-MH-001",
+      "name": "阿什伯恩"
+    },
+    {
+      "adcode": "IE-MH-002",
+      "name": "Kells"
+    },
+    {
+      "adcode": "IE-MH-003",
+      "name": "Laytown—Bettystown"
+    },
+    {
+      "adcode": "IE-MH-004",
+      "name": "纳文"
+    },
+    {
+      "adcode": "IE-MH-005",
+      "name": "Ratoath"
+    },
+    {
+      "adcode": "IE-MH-006",
+      "name": "特里姆"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "米斯郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/米斯郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-GR-001",
+  "name": "埃姆斯代尔塔",
+  "alias": "Eemsdelta",
+  "level": "city",
+  "parent": "NL-GR",
+  "center": [
+    6.8757,
+    53.3338
+  ],
+  "status": "草稿",
+  "summary": "埃姆斯代尔塔（，）是荷兰格罗宁根省东北部的市镇，于2021年1月1日建立，由阿平厄丹、代尔夫宰尔、洛珀瑟姆合并而成。截至2020年，埃姆斯代尔塔的人口约为4.6万人。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃姆斯代尔塔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%A7%86%E6%96%AF%E4%BB%A3%E5%B0%94%E5%A1%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

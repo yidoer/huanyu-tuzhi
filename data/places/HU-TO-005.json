@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-TO-005",
+  "name": "塞克萨德区",
+  "alias": "Szekszárd",
+  "level": "city",
+  "parent": "HU-TO",
+  "center": [
+    18.7244,
+    46.308
+  ],
+  "status": "草稿",
+  "summary": "塞克萨德区（），是匈牙利托尔瑙州的一个区，总面积656.18平方公里，总人口60,122人（2011年），人口密度92人/平方公里。",
+  "stats": {
+    "面积": "656.18 平方千米",
+    "人口": "60,122 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "塞克萨德区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E5%85%8B%E8%90%A8%E5%BE%B7%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

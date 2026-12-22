@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NH-001",
+  "name": "阿尔斯梅尔",
+  "alias": "Aalsmeer",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    4.755,
+    52.2577
+  ],
+  "status": "草稿",
+  "summary": "阿尔斯梅尔（，）是荷兰北荷兰省的一个市镇，位于阿姆斯特丹西南方13公里。其名还自于荷兰文中的“鳗鱼”（aal）和“湖”（meer）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔斯梅尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E6%96%AF%E6%A2%85%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

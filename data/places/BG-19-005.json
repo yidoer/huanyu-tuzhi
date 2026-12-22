@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-19-005",
+  "name": "锡利斯特拉",
+  "alias": "Silistra",
+  "level": "city",
+  "parent": "BG-19",
+  "center": [
+    27.1818,
+    44.0345
+  ],
+  "status": "草稿",
+  "summary": "锡利斯特拉（）是位于保加利亚东北部多布罗加的一个港口城市。靠近罗马尼亚边境。锡利斯特拉州的首府所在地，也是南多布罗加的一个重要城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "锡利斯特拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%94%A1%E5%88%A9%E6%96%AF%E7%89%B9%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,78 @@
+{
+  "adcode": "SI-36",
+  "name": "卢布尔雅那附近多尔",
+  "alias": "Dol pri Ljubljani",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.673,
+    46.094
+  ],
+  "status": "草稿",
+  "summary": "卢布尔雅那附近多尔是斯洛文尼亚中部同名市镇的聚居地及其行政中心，为上卡尼奥拉传统地区的一部分，现纳入中斯洛文尼亚统计区。面积0.4平方公里，2012年人口241人，海拔271米。",
+  "stats": {
+    "面积": "0.4 平方公里",
+    "人口": "241（2012年）",
+    "海拔": "271 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "多尔宅邸遗迹位于聚居地东部略偏南，由亚历山大·加伦伯格（Alexander Gallenberg）于1540年建造，此后多次转手。在拥有者约瑟夫·卡拉桑兹·冯·埃尔伯格（Josef Kalasanz von Erberg）主持下，宅邸于1808年改为自然史、技术、艺术与文学史博物馆，1810年又增设图书馆和档案馆，成为卡尼奥拉地区最大的私人收藏。宅邸周围曾建植物园，有数千种植物。埃尔伯格家族最后一位成员去世后，宅邸数度易主，1882年被弗兰·波夫舍买下，1944年被游击队烧毁。",
+  "timeline": [
+    {
+      "period": "1540年",
+      "event": "亚历山大·加伦伯格建造多尔宅邸",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那附近多尔"
+    },
+    {
+      "period": "1808年",
+      "event": "宅邸改为自然史、技术、艺术与文学史博物馆，1810年增设图书馆与档案馆",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那附近多尔"
+    },
+    {
+      "period": "1944年",
+      "event": "宅邸被游击队烧毁，今存遗迹",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那附近多尔"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "多尔宅邸遗迹",
+      "level": "历史建筑",
+      "where": "聚居地东部略偏南",
+      "desc": "1540年由亚历山大·加伦伯格建造，1808年改为博物馆并藏书数千卷，1944年被游击队烧毁，今仅存遗迹。",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那附近多尔"
+    },
+    {
+      "name": "圣玛格丽特堂区教堂",
+      "level": "宗教建筑",
+      "where": "卢布尔雅那附近多尔",
+      "desc": "属天主教卢布尔雅那总教区，最初为哥特式教堂，18世纪重新设计为巴洛克风格。",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那附近多尔"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卢布尔雅那附近多尔",
+      "url": "https://zh.wikipedia.org/wiki/卢布尔雅那附近多尔",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

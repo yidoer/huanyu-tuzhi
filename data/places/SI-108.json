@@ -1,0 +1,53 @@
+{
+  "adcode": "SI-108",
+  "name": "Mengel",
+  "alias": "",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.5576,
+    46.1596
+  ],
+  "status": "草稿",
+  "summary": "门盖什市镇是斯洛文尼亚北部的一个市镇，行政中心为门盖什，距首都卢布尔雅那约15公里。市镇面积22.5平方公里，海拔315米，2012年人口7,407人。该市镇设立于1995年。",
+  "stats": {
+    "面积": "22.5 平方公里",
+    "人口": "7407（2012年）",
+    "海拔": "315 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1995年",
+      "event": "门盖什市镇设立",
+      "source": "https://zh.wikipedia.org/wiki/門蓋什市鎮"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "門蓋什市鎮",
+      "url": "https://zh.wikipedia.org/wiki/門蓋什市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-23-023",
+  "name": "兹拉蒂察",
+  "alias": "Zlatitsa",
+  "level": "city",
+  "parent": "BG-23",
+  "center": [
+    24.0791,
+    42.6706
+  ],
+  "status": "草稿",
+  "summary": "兹拉蒂察（）是保加利亚中部索菲亚州兹拉蒂察市镇的城镇及行政中心，距离首都索菲亚75公里，海拔高度680米，受大陆性气候影响，2007年人口5,286，居民主要信奉东正教。",
+  "stats": {
+    "人口": "5,286 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "兹拉蒂察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%B9%E6%8B%89%E8%92%82%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

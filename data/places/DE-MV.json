@@ -1,0 +1,183 @@
+{
+  "adcode": "DE-MV",
+  "name": "梅克伦堡－前波美拉尼亚",
+  "alias": "Mecklenburg-Vorpommern",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    12.5452,
+    53.7549
+  ],
+  "status": "草稿",
+  "summary": "梅克伦堡-前波美拉尼亚位于德国东北部，北临波罗的海，面积 23,174 平方千米，人口约 165.2 万（2009年），首府什未林、最大城市罗斯托克。境内有一千多个湖泊，号称“千湖之州”，吕根岛为德国最大岛屿，是德国重要的旅游风景区之一。",
+  "stats": {
+    "首府": "什未林",
+    "最大城市": "罗斯托克",
+    "面积": "23,174 平方千米",
+    "人口": "1,652,000（2009年11月1日）",
+    "经济总量": "GDP 357.8 亿欧元（2010年），约占德国 1.4%"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "梅克伦堡-前波美拉尼亚由原梅克伦堡约三分之二的区域、西波美拉尼亚、以及北部乌克马克的一小部分组成，1990 年两德统一后成为联邦德国的新州。其东部所在的波美拉尼亚地区，自斯堪的纳维亚而来的东日耳曼族群鲁基人最先在史前时代居住于此，公元 500 年后斯拉夫族群成为当地新居民，“波美拉尼亚人”的名称最早出现于 1000 年。10 世纪后期波兰大公梅什科一世征服波美拉尼亚，1138 年该地成为波兰的一部分；1181 年其西部与德意志贵族结盟，从 1181 年到 1806 年，西波美拉尼亚是神圣罗马帝国的领土，1309 年东波美拉尼亚被条顿骑士团征服而成为普鲁士一部分。\n\n中世纪后期，梅克伦堡、勃兰登堡、波兰乃至条顿骑士团都宣称拥有波美拉尼亚；1200 年起德裔居民与农业开发者渐自西而来，进入原本以斯拉夫居民为主的地区。宗教改革后当地人口渐以信义宗为主。1637 年末代波美拉尼亚公爵博古斯瓦夫十四世去世而无嗣，三十年战争期间瑞典国王古斯塔夫二世占领波美拉尼亚；据威斯特伐利亚和约，瑞典得到西波美拉尼亚、普鲁士得到东波美拉尼亚，双方关于西波美拉尼亚的争议直到 1720 年斯德哥尔摩条约才平息，勃兰登堡-普鲁士据此获得斯德丁。1815 年瑞典把西波美拉尼亚割让给普鲁士，1871 年随着普鲁士统一德国，波美拉尼亚全境归入德意志帝国。\n\n1945 年后这一地区属东德，1990 年两德统一后以梅克伦堡-前波美拉尼亚之名重建为联邦州。该州在德国失业率较高、经济实力相对较弱，2016 年 1 月失业率达 11.5%，远高于德国全国 5.0% 的平均水平，为全德各州最高；近年来经济有所起色，工业主要依靠渔业、造船、海运与港口，食品产业与造船业是重要支柱，生物产业与旅游业的重要性日渐提升。",
+  "timeline": [
+    {
+      "period": "10世纪后期",
+      "event": "波兰大公梅什科一世征服波美拉尼亚，该地区进入波兰统治范围。",
+      "source": "https://zh.wikipedia.org/wiki/波美拉尼亞"
+    },
+    {
+      "period": "1181年",
+      "event": "波美拉尼亚西部与德意志贵族结盟，此后至 1806 年为神圣罗马帝国领土。",
+      "source": "https://zh.wikipedia.org/wiki/波美拉尼亞"
+    },
+    {
+      "period": "1637年",
+      "event": "末代波美拉尼亚公爵博古斯瓦夫十四世去世且无嗣，三十年战争中瑞典占领波美拉尼亚。",
+      "source": "https://zh.wikipedia.org/wiki/波美拉尼亞"
+    },
+    {
+      "period": "1720年",
+      "event": "斯德哥尔摩条约签署，勃兰登堡-普鲁士获得斯德丁，与瑞典的西波美拉尼亚争议平息。",
+      "source": "https://zh.wikipedia.org/wiki/波美拉尼亞"
+    },
+    {
+      "period": "1815年",
+      "event": "瑞典把西波美拉尼亚割让给普鲁士。",
+      "source": "https://zh.wikipedia.org/wiki/波美拉尼亞"
+    },
+    {
+      "period": "1990年",
+      "event": "两德统一，梅克伦堡-前波美拉尼亚成为联邦德国的新州。",
+      "source": "https://zh.wikipedia.org/wiki/梅克伦堡-前波莫瑞"
+    }
+  ],
+  "layout": "梅克伦堡-前波美拉尼亚南接勃兰登堡州，北临波罗的海，西邻石勒苏益格-荷尔斯泰因州，西南面为下萨克森州，东边是波兰。该州拥有很长的海岸线与一些岛屿，包括珀尔岛、吕根岛与乌瑟多姆半岛，其中吕根岛是德国最大岛屿，岛上有著名的白垩岩，也是本州最出名的旅游区。全州湖泊众多，共有大小湖泊一千多个，被称为“千湖之州”；当地没有大城市，却有许多小城市，重要城市包括三个汉萨同盟城市罗斯托克、施特拉尔松德和维斯马，以及首府什未林。行政上分为什未林（130.46 平方千米）与罗斯托克（181.44 平方千米）两个城市县，以及西北梅克伦堡县、路德维希斯卢斯特-帕尔希姆县、罗斯托克县、梅克伦堡湖区县、波美拉尼亚-吕根县与波美拉尼亚-格赖夫斯瓦尔德县六个乡村县。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "吕根岛",
+      "level": "岛屿",
+      "where": "波罗的海",
+      "desc": "德国最大的岛屿，岛上有著名的白垩岩，是本州最出名的旅游区。",
+      "source": "https://zh.wikipedia.org/wiki/梅克伦堡-前波莫瑞"
+    },
+    {
+      "name": "什未林湖心宫殿",
+      "level": "宫殿",
+      "where": "什未林",
+      "desc": "首府什未林的湖心宫殿，与波罗的海沙滩、汉萨城市一同构成州内重要旅游资源。",
+      "source": "https://zh.wikipedia.org/wiki/梅克伦堡-前波莫瑞"
+    },
+    {
+      "name": "罗斯托克",
+      "level": "汉萨城市",
+      "where": "波罗的海沿岸",
+      "desc": "州内最大城市与三个汉萨同盟城市之一，罗斯托克大学建于 1419 年。",
+      "source": "https://zh.wikipedia.org/wiki/梅克伦堡-前波莫瑞"
+    },
+    {
+      "name": "施特拉尔松德",
+      "level": "汉萨城市",
+      "where": "波罗的海沿岸",
+      "desc": "三个汉萨同盟城市之一，今为波美拉尼亚-吕根县首府。",
+      "source": "https://zh.wikipedia.org/wiki/梅克伦堡-前波莫瑞"
+    },
+    {
+      "name": "维斯马",
+      "level": "汉萨城市",
+      "where": "波罗的海沿岸",
+      "desc": "三个汉萨同盟城市之一，今为西北梅克伦堡县首府。",
+      "source": "https://zh.wikipedia.org/wiki/梅克伦堡-前波莫瑞"
+    },
+    {
+      "name": "乌瑟多姆半岛",
+      "level": "半岛",
+      "where": "波罗的海沿岸",
+      "desc": "州内长海岸线上的半岛之一，与珀尔岛、吕根岛同属沿海岛屿与半岛群。",
+      "source": "https://zh.wikipedia.org/wiki/梅克伦堡-前波莫瑞"
+    }
+  ],
+  "people": [
+    {
+      "name": "曼努埃拉·施韦西希",
+      "era": "当代",
+      "note": "德国社会民主党成员，任梅克伦堡-前波美拉尼亚州州长。",
+      "source": "https://zh.wikipedia.org/wiki/梅克伦堡-前波莫瑞"
+    },
+    {
+      "name": "博古斯瓦夫十四世",
+      "era": "17世纪",
+      "note": "末代波美拉尼亚公爵，1637 年去世且无子女继位。",
+      "source": "https://zh.wikipedia.org/wiki/波美拉尼亞"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DE-MV-002",
+      "name": "罗斯托克县"
+    },
+    {
+      "adcode": "DE-MV-003",
+      "name": "路德维希斯卢斯特-帕尔希姆县"
+    },
+    {
+      "adcode": "DE-MV-004",
+      "name": "梅克伦堡湖区县"
+    },
+    {
+      "adcode": "DE-MV-006",
+      "name": "西北梅克伦堡县"
+    },
+    {
+      "adcode": "DE-MV-008",
+      "name": "罗斯托克"
+    },
+    {
+      "adcode": "DE-MV-009",
+      "name": "什未林"
+    },
+    {
+      "adcode": "DE-MV-011",
+      "name": "波美拉尼亚-格赖夫斯瓦尔德县"
+    },
+    {
+      "adcode": "DE-MV-013",
+      "name": "前波美拉尼亚-吕根县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅克伦堡-前波莫瑞 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梅克伦堡-前波莫瑞",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波美拉尼亞 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波美拉尼亞",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

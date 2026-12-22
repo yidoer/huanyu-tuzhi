@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-26-005",
+  "name": "柳比梅茨",
+  "alias": "Lyubimets",
+  "level": "city",
+  "parent": "BG-26",
+  "center": [
+    26.0524,
+    41.8013
+  ],
+  "status": "草稿",
+  "summary": "柳比梅茨是保加利亚的城镇，位于该国中南部，距离首府哈斯科沃公里，由哈斯科沃州负责管辖，海拔高度56米，该镇在2011年3月15日设立难民营，2009年人口7,670。",
+  "stats": {
+    "人口": "7,670 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "柳比梅茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9F%B3%E6%AF%94%E6%A2%85%E8%8C%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

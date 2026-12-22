@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-21-007",
+  "name": "内代利诺",
+  "alias": "Nedelino",
+  "level": "city",
+  "parent": "BG-21",
+  "center": [
+    25.0941,
+    41.4709
+  ],
+  "status": "草稿",
+  "summary": "内代利诺是保加利亚的城镇，位于该国南部，距离首府斯莫梁55公里，由斯莫梁州负责管辖，面积43.33平方公里，海拔高度526米，受大陆性气候影响，2010年人口4,549，居民主要信奉伊斯兰教。",
+  "stats": {
+    "面积": "43.33 平方千米",
+    "人口": "4,549 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "内代利诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%86%85%E4%BB%A3%E5%88%A9%E8%AF%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

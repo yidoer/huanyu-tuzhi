@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-DS-003",
+  "name": "瓦乌布日赫",
+  "alias": "Wałbrzych",
+  "level": "city",
+  "parent": "PL-DS",
+  "center": [
+    16.29,
+    50.7864
+  ],
+  "status": "草稿",
+  "summary": "瓦乌布日赫（，；德语西里西亚方言：Walmbrig、Walmbrich；）是波兰西南部下西里西亚省的城市，人口约10万人，是该省第二大城。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦乌布日赫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E4%B9%8C%E5%B8%83%E6%97%A5%E8%B5%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

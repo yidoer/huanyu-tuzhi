@@ -1,0 +1,80 @@
+{
+  "adcode": "LU-VD",
+  "name": "Canton Vianden",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    6.1609,
+    49.9293
+  ],
+  "status": "草稿",
+  "summary": "菲安登县是卢森堡北部的一个县，首府菲安登，属北部区。面积 78.52 平方千米，人口 5,163 人（2018 年），面积与人口均列全国 12 个县的第 12 位。全县仅由 3 个市镇组成：皮特沙伊德、坦德尔、菲安登。",
+  "stats": {
+    "首府": "菲安登",
+    "面积": "78.52 平方千米（全国第 12 名）",
+    "人口": "5,163（2018 年，全国第 12 名）",
+    "选区": "北部区",
+    "市镇数": "3"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，菲安登县曾属于迪基希区。2006 年 1 月 1 日，旧市镇巴斯滕多夫（来自迪基希县）与富伦（来自菲安登县）合并为新市镇坦德尔，坦德尔属菲安登县；菲安登县因此从迪基希县获得了 24.44 平方千米的土地。成立市镇坦德尔的法律于 2004 年 12 月 21 日获得通过。",
+  "timeline": [
+    {
+      "period": "2004 年 12 月 21 日",
+      "event": "成立市镇坦德尔的法律获得通过。",
+      "source": "https://zh.wikipedia.org/wiki/菲安登县"
+    },
+    {
+      "period": "2006 年 1 月 1 日",
+      "event": "巴斯滕多夫与富伦合并为新市镇坦德尔，菲安登县从迪基希县获得 24.44 平方千米土地。",
+      "source": "https://zh.wikipedia.org/wiki/菲安登县"
+    }
+  ],
+  "layout": "菲安登县位于卢森堡北部，属北部区，首府为菲安登。全县仅由 3 个市镇组成：皮特沙伊德、坦德尔、菲安登。境内最高点海拔 542 米（第 3 名），最低点海拔 190 米（第 5 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-VD-001",
+      "name": "Putscheid"
+    },
+    {
+      "adcode": "LU-VD-002",
+      "name": "坦德尔"
+    },
+    {
+      "adcode": "LU-VD-003",
+      "name": "Vianden"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "菲安登县",
+      "url": "https://zh.wikipedia.org/wiki/菲安登县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

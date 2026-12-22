@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-022",
+  "name": "内东福尔",
+  "alias": "Indre Østfold",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    11.2163,
+    59.5966
+  ],
+  "status": "草稿",
+  "summary": "内东福尔（）是挪威东福尔郡的一个市镇。市镇面积为791.93平方公里，2020年人口数量为45,201人。该市镇成立于2020年1月1日，由原五个市镇阿希姆、埃德斯贝格、霍伯尔、斯彼得贝格、特勒格斯塔合并而成。",
+  "stats": {
+    "面积": "791.93 平方千米",
+    "人口": "45,201 人（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "内东福尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%86%85%E4%B8%9C%E7%A6%8F%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

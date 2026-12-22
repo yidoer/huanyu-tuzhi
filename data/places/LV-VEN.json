@@ -1,0 +1,64 @@
+{
+  "adcode": "LV-VEN",
+  "name": "文茨皮尔斯",
+  "alias": "Ventspils",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    21.6,
+    57.4056
+  ],
+  "status": "草稿",
+  "summary": "拉脱维亚西北部波罗的海沿岸城市，得名于穿越该市的文塔河，面积 57.97 平方公里，2021 年人口 33,372 人。该城 1378 年获得城市权，属温带海洋性气候，设有该国重要机场之一的文茨皮尔斯机场。",
+  "stats": {
+    "面积": "57.97 平方公里",
+    "人口": "33,372（2021 年）",
+    "城市权": "1378 年"
+  },
+  "climate": {
+    "气候类型": "温带海洋性气候",
+    "气温与降水": "2 月平均气温 -1.1 ℃，8 月平均气温 17.8 ℃，年降水量 692.9 毫米，夏季气温很少超过 30 ℃；2014 年 8 月 4 日曾出现 37.8 ℃，打破拉脱维亚历史高温纪录"
+  },
+  "admin": "",
+  "history": "文茨皮尔斯位于拉脱维亚西北部波罗的海沿岸，得名于穿越该市的文塔河，1378 年获得城市权。",
+  "timeline": [
+    {
+      "period": "1378年",
+      "event": "文茨皮尔斯获得城市权。",
+      "source": "https://zh.wikipedia.org/wiki/文茨皮尔斯"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "文茨皮尔斯城堡",
+      "level": "城堡",
+      "where": "文茨皮尔斯",
+      "desc": "由利沃尼亚骑士团建立，1995 年设为博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/文茨皮尔斯"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "文茨皮尔斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/文茨皮尔斯",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

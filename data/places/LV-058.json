@@ -1,0 +1,59 @@
+{
+  "adcode": "LV-058",
+  "name": "卢扎市镇",
+  "alias": "Ludzas novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    27.832,
+    56.518
+  ],
+  "status": "草稿",
+  "summary": "卢扎市镇是拉脱维亚的市镇，位于该国东部，行政中心为卢扎。市镇面积 2,411.4 平方公里，2018 年人口 26,732 人。市镇设立于 2009 年，2021 年 7 月 1 日与齐布拉、卡尔萨瓦、济卢佩三个市镇合并。",
+  "stats": {
+    "行政中心": "卢扎",
+    "面积": "2,411.4 平方千米",
+    "人口": "26,732（2018 年）",
+    "设立": "2009 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "卢扎市镇设立于 2009 年。2021 年 7 月 1 日，卢扎市镇、齐布拉市镇、卡尔萨瓦市镇和济卢佩市镇合并为新的卢扎市镇。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "卢扎市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/卢扎市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "卢扎市镇、齐布拉市镇、卡尔萨瓦市镇和济卢佩市镇合并为新的卢扎市镇。",
+      "source": "https://zh.wikipedia.org/wiki/卢扎市镇"
+    }
+  ],
+  "layout": "卢扎市镇位于拉脱维亚东部，行政中心为卢扎。新的市镇与 2009 年之前的卢扎区范围相同。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢扎市镇",
+      "url": "https://zh.wikipedia.org/wiki/卢扎市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

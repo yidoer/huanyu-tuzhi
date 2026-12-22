@@ -1,0 +1,55 @@
+{
+  "adcode": "MK-73",
+  "name": "泰托沃",
+  "alias": "Tetovo",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    20.8961,
+    42.038
+  ],
+  "status": "草稿",
+  "summary": "泰托沃市镇是北马其顿共和国的一个市镇，属波洛格统计区，行政中心为泰托沃。市镇总面积 261.89 平方公里，2021 年人口 94,582 人，北面与西面均与科索沃接壤。",
+  "stats": {
+    "面积": "261.89 平方公里",
+    "人口": "94,582（2021 年）",
+    "统计区": "波洛格统计区",
+    "行政中心": "泰托沃"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇行政中心设在泰托沃。条目所列相邻单位为：北面和西面是科索沃，东北面是泰阿尔采市镇，东临耶古诺夫采市镇，东南面是热利诺市镇，南毗布尔韦尼察市镇，西南面是博戈维涅市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "泰托沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%89%98%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "泰托沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泰托沃市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

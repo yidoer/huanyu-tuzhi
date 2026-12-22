@@ -1,0 +1,43 @@
+{
+  "adcode": "HR-17-006",
+  "name": "奥米什",
+  "alias": "Grad Omiš",
+  "level": "city",
+  "parent": "HR-17",
+  "center": [
+    16.7504,
+    43.4777
+  ],
+  "status": "草稿",
+  "summary": "奥米什（，）是克罗地亚南部斯普利特-达尔马提亚县的城市，位于采蒂纳河注入亚得里亚海的位置，西北距离县府斯普利特25公里。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥米什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E7%B1%B3%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-23-005",
+  "name": "切洛佩奇",
+  "alias": "Chelopech",
+  "level": "city",
+  "parent": "BG-23",
+  "center": [
+    24.0514,
+    42.7175
+  ],
+  "status": "草稿",
+  "summary": "切洛佩奇（），是保加利亚的城镇，位于该国西部，由索菲亚州负责管辖，是切洛佩奇市的首府，面积44.4平方公里，海拔高度705米，2015年人口1,714，人口密度每平方公里38.6人。",
+  "stats": {
+    "面积": "44.4 平方千米",
+    "人口": "1,714 人（2015年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "切洛佩奇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%87%E6%B4%9B%E4%BD%A9%E5%A5%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

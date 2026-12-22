@@ -1,0 +1,109 @@
+{
+  "adcode": "HU-SZ",
+  "name": "Szabolcs-Szatmár-Bereg",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    22.0476,
+    47.9856
+  ],
+  "status": "草稿",
+  "summary": "匈牙利东北部的州，与斯洛伐克、乌克兰及罗马尼亚接壤。面积 5,936 平方公里，2015 年人口 562,357。首府为尼赖吉哈佐，全州划分为 13 个区；下设 1 个州级市、27 个城镇、15 个大村和 186 个村庄。",
+  "stats": {
+    "首府": "尼赖吉哈佐",
+    "面积": "5,936 平方公里",
+    "人口": "562,357（2015 年）",
+    "区": "13 个",
+    "市镇": "1 个州级市、27 个城镇、15 个大村、186 个村庄"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-SZ-001",
+      "name": "包克陶洛兰特哈佐区"
+    },
+    {
+      "adcode": "HU-SZ-002",
+      "name": "琴盖尔区"
+    },
+    {
+      "adcode": "HU-SZ-003",
+      "name": "费黑尔焦尔毛特区"
+    },
+    {
+      "adcode": "HU-SZ-004",
+      "name": "伊布拉尼区"
+    },
+    {
+      "adcode": "HU-SZ-005",
+      "name": "凯迈切区"
+    },
+    {
+      "adcode": "HU-SZ-006",
+      "name": "小瓦尔道区"
+    },
+    {
+      "adcode": "HU-SZ-007",
+      "name": "马泰绍尔考区"
+    },
+    {
+      "adcode": "HU-SZ-008",
+      "name": "大卡洛区"
+    },
+    {
+      "adcode": "HU-SZ-009",
+      "name": "尼尔巴托尔区"
+    },
+    {
+      "adcode": "HU-SZ-010",
+      "name": "尼赖吉哈佐"
+    },
+    {
+      "adcode": "HU-SZ-011",
+      "name": "蒂萨铁堡区"
+    },
+    {
+      "adcode": "HU-SZ-012",
+      "name": "瓦沙罗什瑙梅尼区"
+    },
+    {
+      "adcode": "HU-SZ-013",
+      "name": "扎霍尼区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "索博尔奇-索特马尔-拜赖格州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/索博尔奇-索特马尔-拜赖格州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

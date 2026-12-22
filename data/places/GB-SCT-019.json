@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-SCT-019",
+  "name": "马里",
+  "alias": "Moray",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -3.2656,
+    57.4745
+  ],
+  "status": "草稿",
+  "summary": "马里共和国（），通称马里，是位于西非萨赫勒地区的内陆国家，北部地区北接阿尔及利亚、东接尼日尔、西面毛里塔尼亚，南部西接塞内加尔、西南接几内亚、南邻布基纳法索和科特迪瓦，是西非面积第二大的国家。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E9%87%8C",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

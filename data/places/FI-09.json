@@ -1,0 +1,92 @@
+{
+  "adcode": "FI-09",
+  "name": "Kymenlaakso",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    26.9709,
+    60.8067
+  ],
+  "status": "草稿",
+  "summary": "芬兰南部的行政区，废省前属南芬兰省，南临芬兰湾，东邻俄罗斯，1997 年从原屈米省分出。2021 年面积 4,947.65 平方千米、6 月人口 162,545 人，区府为科沃拉和科特卡两地。",
+  "stats": {
+    "区府": "科沃拉、科特卡",
+    "面积": "4,947.65 平方千米",
+    "人口": "162,545（2021 年 6 月）",
+    "市镇": "6 个",
+    "区鸟": "欧亚鸴"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "屈米河谷区于 1997 年从原屈米省分出，废省之前隶属南芬兰省。\n\n2021 年 1 月 1 日，原属本区的伊蒂市镇划归派耶特海梅区。",
+  "timeline": [
+    {
+      "period": "1997 年",
+      "event": "屈米河谷区从原屈米省分出，废省之前隶属南芬兰省。",
+      "source": "https://zh.wikipedia.org/wiki/屈米河谷区"
+    },
+    {
+      "period": "2021 年 1 月 1 日",
+      "event": "原属屈米河谷区的伊蒂市镇加入派耶特海梅区。",
+      "source": "https://zh.wikipedia.org/wiki/屈米河谷区"
+    }
+  ],
+  "layout": "位于芬兰南部，南临芬兰湾，东邻俄罗斯，废省前属南芬兰省。面积 4,948 平方公里，下分六个市镇，其中哈米纳、科特卡与科沃拉三个使用“城市”称呼；区府为科沃拉和科特卡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-09-001",
+      "name": "哈米纳"
+    },
+    {
+      "adcode": "FI-09-002",
+      "name": "Kotka"
+    },
+    {
+      "adcode": "FI-09-003",
+      "name": "科沃拉"
+    },
+    {
+      "adcode": "FI-09-004",
+      "name": "米耶希凯莱"
+    },
+    {
+      "adcode": "FI-09-005",
+      "name": "皮赫泰"
+    },
+    {
+      "adcode": "FI-09-006",
+      "name": "维罗拉赫蒂"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "屈米河谷区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/屈米河谷区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

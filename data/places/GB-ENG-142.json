@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-142",
+  "name": "西伯克郡",
+  "alias": "West Berkshire",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.3038,
+    51.4493
+  ],
+  "status": "草稿",
+  "summary": "西伯克郡（），英国英格兰东南区域的二级行政区（区级），拥有单一管理区地位，有150,700人口，占地704.17平方公里，行政总部位于纽伯里。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西伯克郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E4%BC%AF%E5%85%8B%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

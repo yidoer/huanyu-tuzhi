@@ -1,0 +1,112 @@
+{
+  "adcode": "CH-NW",
+  "name": "Nidwalden",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    8.4053,
+    46.9268
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士中部，面积 276 平方千米、2005 年人口 39,866，首府施坦斯，为传统上的「半州」。北面临琉森湖，东南西三面被山脉环绕，最高点洛特施托利峰海拔 2,901 米；1291 年与乌里、施维茨在吕特利缔结盟约，是瑞士邦联的创始成员。",
+  "stats": {
+    "首府": "施坦斯",
+    "面积": "276 平方千米",
+    "人口": "39,866（2005 年）",
+    "加入联邦": "1291 年",
+    "官方语言": "德语",
+    "最高点": "洛特施托利峰 2,901 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "下瓦尔登在 1291 年与乌里州及施维茨州在吕特利（Rütli）缔结盟约，成立瑞士邦联。州政府要到十四世纪末才成立，包括议会及法庭。\n\n在十四及十五世纪期间，上、下瓦尔登人民在大事上会共同商议，可是两个半州从来没有合并过，例如上瓦尔登并无参与侵略贝林佐纳、里维埃拉及布莱尼奥地区的行动。在 1500 年左右有很多下瓦尔登人去当雇佣兵，他们有很多当兵后索性移居外地，例如法国的阿尔萨斯地区，这纾缓了下瓦尔登人口过多的问题。\n\n法国大革命后，拿破仑开始扩张版图，下瓦尔登人民拒绝接受他颁布的新宪法后，法军就在 1798 年 9 月 9 日攻击下瓦尔登，最少 400 名居民被杀。拿破仑对下瓦尔登的统治在 1814 年结束，统治期间作出的改变都被回复过来；之后，下瓦尔登只在 1877 年修改过宪法。",
+  "timeline": [
+    {
+      "period": "1291年",
+      "event": "与乌里州及施维茨州在吕特利缔结盟约，成立瑞士邦联。",
+      "source": "https://zh.wikipedia.org/wiki/下瓦尔登州"
+    },
+    {
+      "period": "1798年9月9日",
+      "event": "因拒绝接受拿破仑颁布的新宪法，法军攻击下瓦尔登，最少 400 名居民被杀。",
+      "source": "https://zh.wikipedia.org/wiki/下瓦尔登州"
+    },
+    {
+      "period": "1814年",
+      "event": "拿破仑对下瓦尔登的统治结束，统治期间作出的改变都被回复过来。",
+      "source": "https://zh.wikipedia.org/wiki/下瓦尔登州"
+    },
+    {
+      "period": "1877年",
+      "event": "修改州宪法，此后至今未再修改。",
+      "source": "https://zh.wikipedia.org/wiki/下瓦尔登州"
+    }
+  ],
+  "layout": "此州位于瑞士中部，北面连接琉森湖，东南西面被山脉环绕。西面和南面接壤上瓦尔登州，东接乌里州，北面与卢塞恩州及施维茨州隔琉森湖相望。州内最高点是洛特施托利峰（Rotstöckli），海拔 2,901 米。全州划分为 11 个市级行政区，州行政局（Regierungsrat）由七位成员组成，本地议会有 60 席。",
+  "customs": "当地团体致力保护下瓦尔登的传统文化，例如传统音乐、约德尔调（Yodelling）、舞蹈、服饰、戏剧及节日等，当地不时举办演奏会和画展。",
+  "sights": [
+    {
+      "name": "施坦斯峰",
+      "level": "山峰、度假地",
+      "where": "施坦斯附近",
+      "desc": "州内主要度假村所在的山峰之一，冬季与夏季都吸引大量游客。",
+      "source": "https://zh.wikipedia.org/wiki/下瓦尔登州"
+    },
+    {
+      "name": "比尔根山",
+      "level": "山地度假地",
+      "where": "琉森湖畔",
+      "desc": "州内主要度假村集中的山地之一。",
+      "source": "https://zh.wikipedia.org/wiki/下瓦尔登州"
+    },
+    {
+      "name": "克莱文阿尔普",
+      "level": "山地度假地",
+      "where": "州境南部",
+      "desc": "州内主要的度假村集中地之一。",
+      "source": "https://zh.wikipedia.org/wiki/下瓦尔登州"
+    },
+    {
+      "name": "巴纳尔普",
+      "level": "山地度假地",
+      "where": "州境南部",
+      "desc": "州内主要的度假村集中地之一。",
+      "source": "https://zh.wikipedia.org/wiki/下瓦尔登州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-NW-001",
+      "name": "Nidwalden"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "下瓦尔登州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/下瓦尔登州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

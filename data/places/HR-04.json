@@ -1,0 +1,145 @@
+{
+  "adcode": "HR-04",
+  "name": "卡尔洛瓦茨县",
+  "alias": "Karlovac",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    15.4749,
+    45.2879
+  ],
+  "status": "草稿",
+  "summary": "卡尔洛瓦茨县是克罗地亚中部的一个县，西北邻斯洛文尼亚，东南邻波黑，首府卡尔洛瓦茨。正文记面积 3,622 平方公里，2001 年人口 141,787 人，2011 年 128,899 人；下分五市、十七镇，县议会 44 席。",
+  "stats": {
+    "首府": "卡尔洛瓦茨",
+    "面积": "3,622 平方千米（信息框作 3,626）",
+    "人口": "141,787（2001 年）；128,899（2011 年）",
+    "下辖": "五市、十七镇",
+    "县议会": "44 席"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于克罗地亚中部，西北邻斯洛文尼亚，东南邻波黑。全县下分五市、十七镇，县议会有 44 席。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-04-001",
+      "name": "杜加雷萨"
+    },
+    {
+      "adcode": "HR-04-002",
+      "name": "卡尔洛瓦茨"
+    },
+    {
+      "adcode": "HR-04-003",
+      "name": "奥古林"
+    },
+    {
+      "adcode": "HR-04-004",
+      "name": "奥扎利"
+    },
+    {
+      "adcode": "HR-04-005",
+      "name": "斯卢尼"
+    },
+    {
+      "adcode": "HR-04-006",
+      "name": "巴利洛维奇"
+    },
+    {
+      "adcode": "HR-04-007",
+      "name": "波斯利耶沃"
+    },
+    {
+      "adcode": "HR-04-008",
+      "name": "瑟丁格勒"
+    },
+    {
+      "adcode": "HR-04-009",
+      "name": "Općina Draganić"
+    },
+    {
+      "adcode": "HR-04-010",
+      "name": "Općina Generalski Stol"
+    },
+    {
+      "adcode": "HR-04-011",
+      "name": "约希普德尔"
+    },
+    {
+      "adcode": "HR-04-012",
+      "name": "Općina Kamanje"
+    },
+    {
+      "adcode": "HR-04-013",
+      "name": "Općina Krnjak"
+    },
+    {
+      "adcode": "HR-04-014",
+      "name": "拉辛亚"
+    },
+    {
+      "adcode": "HR-04-015",
+      "name": "Općina Netretić"
+    },
+    {
+      "adcode": "HR-04-016",
+      "name": "普拉希奇"
+    },
+    {
+      "adcode": "HR-04-017",
+      "name": "Općina Rakovica"
+    },
+    {
+      "adcode": "HR-04-018",
+      "name": "Općina Ribnik"
+    },
+    {
+      "adcode": "HR-04-019",
+      "name": "萨波尔斯克"
+    },
+    {
+      "adcode": "HR-04-020",
+      "name": "Općina Tounj"
+    },
+    {
+      "adcode": "HR-04-021",
+      "name": "沃尼奇"
+    },
+    {
+      "adcode": "HR-04-022",
+      "name": "Općina Žakanje"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡尔洛瓦茨县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡爾洛瓦茨縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

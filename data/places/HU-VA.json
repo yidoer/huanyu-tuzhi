@@ -1,0 +1,91 @@
+{
+  "adcode": "HU-VA",
+  "name": "沃什州",
+  "alias": "Vas",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    16.7772,
+    47.1465
+  ],
+  "status": "草稿",
+  "summary": "匈牙利西部的州，西邻奥地利。面积 3,336 平方公里，2015 年人口 253,997。首府为松博特海伊，全州划分为 7 个区，下设一个州级市、12 个城镇和 203 个村庄。德语称艾森堡州（Komitat Eisenburg）。",
+  "stats": {
+    "首府": "松博特海伊",
+    "面积": "3,336 平方公里",
+    "人口": "253,997（2015 年）",
+    "区": "7 个",
+    "德语名": "Komitat Eisenburg（艾森堡州）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "沃什州原属于奥匈帝国匈牙利王国，属德意志西匈牙利地区。1920 年后，圣日耳曼条约和特里亚农条约裁定该地区归属匈牙利。",
+  "timeline": [
+    {
+      "period": "1920 年后",
+      "event": "圣日耳曼条约和特里亚农条约裁定该地区归属匈牙利。",
+      "source": "https://zh.wikipedia.org/wiki/沃什州"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-VA-001",
+      "name": "采尔德默尔克区"
+    },
+    {
+      "adcode": "HU-VA-002",
+      "name": "克尔门德区"
+    },
+    {
+      "adcode": "HU-VA-003",
+      "name": "克塞格区"
+    },
+    {
+      "adcode": "HU-VA-004",
+      "name": "圣戈特哈德区"
+    },
+    {
+      "adcode": "HU-VA-005",
+      "name": "松博特海伊区"
+    },
+    {
+      "adcode": "HU-VA-006",
+      "name": "沙尔堡区"
+    },
+    {
+      "adcode": "HU-VA-007",
+      "name": "沃什堡区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "沃什州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沃什州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

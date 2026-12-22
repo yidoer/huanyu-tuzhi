@@ -1,0 +1,43 @@
+{
+  "adcode": "PT-11-002",
+  "name": "阿马多拉",
+  "alias": "Amadora",
+  "level": "city",
+  "parent": "PT-11",
+  "center": [
+    -9.2332,
+    38.7803
+  ],
+  "status": "草稿",
+  "summary": "阿马多拉（，），正式名称为阿马多拉市（），是葡萄牙里斯本区的市镇，也是首都里斯本的卫星城市。在过去曾是葡萄牙富裕阶级的避暑都市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿马多拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%A9%AC%E5%A4%9A%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

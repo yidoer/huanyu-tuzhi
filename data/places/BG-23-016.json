@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-23-016",
+  "name": "米尔科沃",
+  "alias": "Mirkovo",
+  "level": "city",
+  "parent": "BG-23",
+  "center": [
+    23.9466,
+    42.675
+  ],
+  "status": "草稿",
+  "summary": "米尔科沃（），是保加利亚西部索菲亚州米尔科沃市镇的村庄及行政中心，面积63.39平方公里，海拔高度715米，2015年人口1,643，人口密度每平方公里25.92人。",
+  "stats": {
+    "面积": "63.39 平方千米",
+    "人口": "1,643 人（2015年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "米尔科沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%B0%94%E7%A7%91%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

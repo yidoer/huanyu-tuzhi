@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-09-012",
+  "name": "耶拉彼得拉",
+  "alias": "Ierapetra",
+  "level": "city",
+  "parent": "GR-09",
+  "center": [
+    25.7867,
+    35.0577
+  ],
+  "status": "草稿",
+  "summary": "耶拉彼得拉（）是希腊克里特大区拉西锡专区的一个市镇，位于克里特岛东南部。市镇面积为554平方公里，2011年人口数量为27,338人。",
+  "stats": {
+    "面积": "554 平方千米",
+    "人口": "27,338 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "耶拉彼得拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%B6%E6%8B%89%E5%BD%BC%E5%BE%97%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

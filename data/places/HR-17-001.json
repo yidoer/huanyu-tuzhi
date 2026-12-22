@@ -1,0 +1,43 @@
+{
+  "adcode": "HR-17-001",
+  "name": "赫瓦尔岛",
+  "alias": "Grad Hvar",
+  "level": "city",
+  "parent": "HR-17",
+  "center": [
+    16.4879,
+    43.1739
+  ],
+  "status": "草稿",
+  "summary": "赫瓦尔岛（；，查方言：'或'，，，）是克罗地亚的一个岛屿，位于亚德里亚海内，达尔马提亚离岸，布拉奇岛、科尔丘拉岛和维斯岛之间，长约",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "赫瓦尔岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B5%AB%E7%93%A6%E5%B0%94%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

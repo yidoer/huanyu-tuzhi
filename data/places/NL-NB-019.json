@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NB-019",
+  "name": "埃因霍温",
+  "alias": "Eindhoven",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    5.4585,
+    51.4502
+  ],
+  "status": "草稿",
+  "summary": "埃因霍温（，）是一个位于荷兰南部北布拉邦省的市镇，是荷兰的第五大城市。埃因霍温是欧洲领先的科技中心之一，地处西欧悠久科技中心的战略位置，在科技领域排名第一，一个多世纪以来一直是飞利浦电子研究和发展设施的基地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃因霍温 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%9B%A0%E9%9C%8D%E6%B8%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

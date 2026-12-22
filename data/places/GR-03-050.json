@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-03-050",
+  "name": "帕帕古-霍拉尔戈斯",
+  "alias": "Papagou-Cholargos",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.8033,
+    37.9849
+  ],
+  "status": "草稿",
+  "summary": "帕帕古-霍拉尔戈斯（）是希腊阿提卡大区北雅典专区的市镇，位于雅典都会区的东北部，行政中心为霍拉尔戈斯镇。市镇面积为7.325平方公里，2021年人口数量为45,266人。",
+  "stats": {
+    "面积": "7.325 平方千米",
+    "人口": "45,266 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "帕帕古-霍拉尔戈斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E5%B8%95%E5%8F%A4-%E9%9C%8D%E6%8B%89%E5%B0%94%E6%88%88%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,164 @@
+{
+  "adcode": "ES-15",
+  "name": "Illes Balears",
+  "alias": "",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    2.9124,
+    39.5741
+  ],
+  "status": "草稿",
+  "summary": "巴利阿里群岛是位于西地中海的群岛，也是西班牙的自治区之一，由马略卡岛、梅诺卡岛、伊维萨岛与福门特拉岛四座主要岛屿及周围小岛组成，较小的卡夫雷拉岛是国家公园所在地。面积 4992 平方千米，2021 年人口 121.9 万，首府帕尔马。",
+  "stats": {
+    "首府": "帕尔马",
+    "面积": "4,992 平方千米（第 17 位）",
+    "人口": "1,219,423（2021 年，第 14 位）",
+    "人口密度": "每平方千米 214.59 人",
+    "建立": "1983 年 3 月 1 日（巴利阿里群岛大区成立）"
+  },
+  "climate": {
+    "类型": "典型的地中海气候",
+    "气温": "以首府帕尔马为代表，1981—2010 年平均气温 18.2 °C，1 月平均 11.9 °C，8 月平均 26.2 °C",
+    "降水与日照": "年降水量 449 毫米，年日照 2779 小时"
+  },
+  "admin": "",
+  "history": "这一列群岛曾为罗马帝国、汪达尔人、拜占庭帝国、阿拉伯人及阿拉贡王国所占领。阿拉贡王国原将巴利阿里群岛作属国马略卡王国管治，至 1344 年才将它并入帝国版图，其后整个帝国又被西班牙吞并。\n\n18 世纪初为英国所占，1833 年成为西班牙的一个省份。19 世纪出现地区性的独立运动，但没有成效；1931 年已有建议将它改为自治区，但 1983 年才正式落实。西班牙内战时期，意大利王国托管了巴利阿里群岛的马略卡岛和伊维萨岛，以防落入西班牙共和军手中，但梅诺卡岛仍为共和军控制直到内战完结；1939 年西班牙国民军战胜后，意大利交还了巴利阿里群岛予西班牙国。",
+  "timeline": [
+    {
+      "period": "1344 年",
+      "event": "阿拉贡王国将作为属国管治的马略卡王国并入帝国版图。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "period": "18 世纪初",
+      "event": "群岛为英国所占。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "period": "1833 年",
+      "event": "成为西班牙的一个省份。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "period": "1931 年",
+      "event": "已有建议将群岛改为自治区。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "period": "1939 年",
+      "event": "西班牙国民军战胜后，意大利交还巴利阿里群岛予西班牙国。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "period": "1983 年 3 月 1 日",
+      "event": "巴利阿里群岛大区正式成立。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    }
+  ],
+  "layout": "群岛位于西地中海，由马略卡岛、梅诺卡岛、伊维萨岛与福门特拉岛四座主要岛屿及周围其他小岛组成，较小的卡夫雷拉岛是国家公园的所在地；伊维萨岛和福门特拉岛在地理上属于松树群岛（Pitiüses），约在马略卡岛西南 100 公里、西班牙大陆东面 80 公里。首府为帕尔马。",
+  "customs": "加泰罗尼亚语在社会生活中使用广泛：2003 年的调查显示，群岛有 74.6% 的居民会说加泰罗尼亚语，93.1% 的居民能够理解对话。足球方面，位于帕尔马的皇家马略卡体育会创立于 1916 年，2003 年夺得西班牙国王杯，1998—99 赛季赢得欧洲杯赛冠军杯亚军。旅游业是群岛最重要的产业，赏鲸是当地旅游业的主要来源之一。",
+  "sights": [
+    {
+      "name": "马略卡岛",
+      "level": "岛屿",
+      "where": "巴利阿里群岛",
+      "desc": "群岛四座主要岛屿之一。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "name": "梅诺卡岛",
+      "level": "岛屿",
+      "where": "巴利阿里群岛",
+      "desc": "群岛四座主要岛屿之一。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "name": "伊维萨岛",
+      "level": "岛屿",
+      "where": "松树群岛",
+      "desc": "群岛四座主要岛屿之一，与福门特拉岛同属松树群岛，约在马略卡岛西南 100 公里、西班牙大陆东面 80 公里。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "name": "福门特拉岛",
+      "level": "岛屿",
+      "where": "松树群岛",
+      "desc": "群岛四座主要岛屿之一，与伊维萨岛同属松树群岛。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "name": "卡夫雷拉岛国家公园",
+      "level": "国家公园",
+      "where": "卡夫雷拉岛",
+      "desc": "较小的卡夫雷拉岛是国家公园的所在地。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "name": "特拉蒙塔纳山脉",
+      "level": "山脉",
+      "where": "马略卡岛",
+      "desc": "条目图集所列景点，图集收有马略卡岛特拉蒙塔纳山脉的照片。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    }
+  ],
+  "people": [
+    {
+      "name": "拉斐尔·纳达尔",
+      "era": "",
+      "note": "网球运动员，前 ATP 男单世界第一，22 座大满贯得主，出生于马略卡。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "name": "卡洛斯·莫亚",
+      "era": "",
+      "note": "前网球运动员，2010 年 11 月退役。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "name": "米格尔·安赫尔·纳达尔",
+      "era": "",
+      "note": "已退役的西班牙足球运动员，前西班牙国家队主力，也是拉斐尔·纳达尔的叔叔。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    },
+    {
+      "name": "豪尔赫·洛伦佐",
+      "era": "2010、2012、2015 年",
+      "note": "世界摩托车锦标赛冠军。",
+      "source": "https://zh.wikipedia.org/wiki/巴利阿里群岛"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-15-001",
+      "name": "Balears, Illes"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴利阿里群岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴利阿里群岛",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

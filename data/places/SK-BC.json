@@ -1,0 +1,132 @@
+{
+  "adcode": "SK-BC",
+  "name": "班斯卡-比斯特里察州",
+  "alias": "Region of Banská Bystrica",
+  "level": "province",
+  "parent": "703",
+  "center": [
+    19.5039,
+    48.5157
+  ],
+  "status": "草稿",
+  "summary": "班斯卡-比斯特里察州位于斯洛伐克中南部，与匈牙利接壤，面积 9,454 平方千米，2014 年人口 655,359 人。州府班斯卡-比斯特里察。全州下设 13 个区，区下再划分 514 个市镇，其中 24 个为市，54% 的居民居住在市里。",
+  "stats": {
+    "州府": "班斯卡-比斯特里察",
+    "面积": "9,454 平方千米",
+    "人口": "655,359（2014 年）",
+    "区份": "13 个区",
+    "市镇": "514 个（其中 24 个为市）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "斯洛伐克自 1949 年起（1990 至 1996 年除外）划分为多个州份，州的数量、边界和功能变化过几次。1996 年重新推出州份划分，自 1996 年 7 月 24 日起全国划分为 8 个州，每个州的名称与其首府相同。\n\n自 2002 年起，斯洛伐克划分为 8 个自治州（samosprávny kraj），在宪法上称为高级领土单位（vyšší územný celok，简称 VÚC）。自治州的领土及边界跟原先的州相同，主要不同点是自治州的机构由选举产生的州长和州议会自治，而原先州的机构由政府任命；州下分为区（okres），全国共有 79 个区。\n\n班斯卡-比斯特里察州位于斯洛伐克中南部，与匈牙利接壤，下设 13 个区。区下再划分为 514 个市镇，其中 24 个为市，全州 54% 的居民居住在市里；州域海拔介于 135 米至 2,046 米之间。",
+  "timeline": [
+    {
+      "period": "1949年",
+      "event": "斯洛伐克开始划分州份（1990 至 1996 年间中断）。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "1996年7月24日",
+      "event": "斯洛伐克重新划分州份，全国设 8 个州，班斯卡-比斯特里察州为其中之一。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "2002年",
+      "event": "斯洛伐克设立 8 个自治州，州机构改由选举产生的州长和州议会自治。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    }
+  ],
+  "layout": "州府为班斯卡-比斯特里察，全州下设 13 个区：班斯卡-比斯特里察区、班斯卡-什佳夫尼察区、布雷兹诺区、代特瓦区、克鲁皮纳区、卢切内茨区、波尔塔尔区、雷武察区、里马夫斯卡索博塔区、大克尔季什区、兹沃伦区、扎尔诺瓦察区及赫龙河畔日亚尔区。区下再划分为 514 个市镇，其中 24 个为市；州域海拔介于 135 米至 2,046 米之间。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SK-BC-001",
+      "name": "District of Banskk vtiavnica"
+    },
+    {
+      "adcode": "SK-BC-002",
+      "name": "District of Bansks Bystrica"
+    },
+    {
+      "adcode": "SK-BC-003",
+      "name": "布雷兹诺"
+    },
+    {
+      "adcode": "SK-BC-004",
+      "name": "代特瓦"
+    },
+    {
+      "adcode": "SK-BC-005",
+      "name": "District of Giar nad Hronom"
+    },
+    {
+      "adcode": "SK-BC-006",
+      "name": "克鲁皮纳"
+    },
+    {
+      "adcode": "SK-BC-007",
+      "name": "District of Lucenec"
+    },
+    {
+      "adcode": "SK-BC-008",
+      "name": "District of Poltcr"
+    },
+    {
+      "adcode": "SK-BC-009",
+      "name": "District of Revnca"
+    },
+    {
+      "adcode": "SK-BC-010",
+      "name": "District of Rimavsk"
+    },
+    {
+      "adcode": "SK-BC-011",
+      "name": "District of Tarnovica"
+    },
+    {
+      "adcode": "SK-BC-012",
+      "name": "District of Velka Krta"
+    },
+    {
+      "adcode": "SK-BC-013",
+      "name": "兹沃伦"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "班斯卡-比斯特里察州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/班斯卡-比斯特里察州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "斯洛伐克州份 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯洛伐克州份",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

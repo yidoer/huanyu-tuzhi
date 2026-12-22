@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-26-006",
+  "name": "马贾罗沃",
+  "alias": "Madzharovo",
+  "level": "city",
+  "parent": "BG-26",
+  "center": [
+    25.876,
+    41.6734
+  ],
+  "status": "草稿",
+  "summary": "马贾罗沃是保加利亚的城镇，位于该国南部，距离首府哈斯科沃60公里，由哈斯科沃州负责管辖，面积20.17平方公里，海拔高度310米，2010年人口675，居民主要信奉东正教。",
+  "stats": {
+    "面积": "20.17 平方千米",
+    "人口": "675 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "马贾罗沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E8%B4%BE%E7%BD%97%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

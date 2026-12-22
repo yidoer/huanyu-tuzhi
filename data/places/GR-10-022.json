@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-10-022",
+  "name": "纳克索斯和小基克拉泽斯",
+  "alias": "Naxos and Lesser Cyclades",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    25.4932,
+    37.0519
+  ],
+  "status": "草稿",
+  "summary": "纳克索斯和小基克拉泽斯（）是希腊南爱琴大区纳克索斯专区的市镇，行政中心为纳克索斯镇。市镇面积为495.9平方公里，2021年人口数量为20,578人。",
+  "stats": {
+    "面积": "495.9 平方千米",
+    "人口": "20,578 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "纳克索斯和小基克拉泽斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E5%85%8B%E7%B4%A2%E6%96%AF%E5%92%8C%E5%B0%8F%E5%9F%BA%E5%85%8B%E6%8B%89%E6%B3%BD%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

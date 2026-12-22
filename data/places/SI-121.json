@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-121",
+  "name": "穆尔斯卡索博塔",
+  "alias": "Murska Sobota",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.1548,
+    46.6484
+  ],
+  "status": "草稿",
+  "summary": "穆尔斯卡索博塔是斯洛文尼亚东北部穆尔斯卡索博塔城市市镇内的城市及其行政中心，毗邻奥地利和匈牙利。面积14.5平方公里，2020年人口11,107人，海拔190米。",
+  "stats": {
+    "面积": "14.5 平方公里",
+    "人口": "11107（2020年）",
+    "海拔": "190 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "穆尔斯卡索博塔",
+      "url": "https://zh.wikipedia.org/wiki/穆尔斯卡索博塔",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

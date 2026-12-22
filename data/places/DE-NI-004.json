@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-004",
+  "name": "不伦瑞克",
+  "alias": "Braunschweig, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    10.5242,
+    52.2753
+  ],
+  "status": "草稿",
+  "summary": "不伦瑞克（，，低地德语：Brunswiek）是德国下萨克森州东部的一个城市，居民数约为24.5万人，是该州继汉诺威后的第二大城市和区域中心。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "不伦瑞克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E4%BC%A6%E7%91%9E%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

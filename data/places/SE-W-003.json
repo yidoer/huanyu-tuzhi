@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-W-003",
+  "name": "法伦",
+  "alias": "Falun",
+  "level": "city",
+  "parent": "SE-W",
+  "center": [
+    15.8647,
+    60.7697
+  ],
+  "status": "草稿",
+  "summary": "法伦（），是一个位于瑞典中部的城市，也是法伦市镇和达拉纳省的首府，人口至2010年为止约有37,291人。地理位置是北纬60°36'，东经15°38'。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "法倫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%80%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

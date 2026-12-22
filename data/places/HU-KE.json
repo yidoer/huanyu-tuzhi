@@ -1,0 +1,110 @@
+{
+  "adcode": "HU-KE",
+  "name": "Komárom-Esztergom",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    18.3255,
+    47.6035
+  ],
+  "status": "草稿",
+  "summary": "匈牙利中部的州，北接斯洛伐克，属中外多瑙统计区。面积 2,265 平方公里，人口 299,110（2015 年）。首府为陶陶巴尼奥，全州划分为 6 个区；面积在各州中列第 19 位。",
+  "stats": {
+    "首府": "陶陶巴尼奥",
+    "面积": "2,265 平方公里（全国第 19 位）",
+    "人口": "299,110（2015 年）",
+    "区": "6 个",
+    "排位": "面积居各州第 19 位"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "埃斯泰尔戈姆城堡山",
+      "level": "城堡遗址",
+      "where": "埃斯泰尔戈姆",
+      "desc": "条目图集题注列出的州内景观之一，位于埃斯泰尔戈姆。",
+      "source": "https://zh.wikipedia.org/wiki/科马罗姆-埃斯泰尔戈姆州"
+    },
+    {
+      "name": "埃斯泰尔戈姆圣殿",
+      "level": "教堂",
+      "where": "埃斯泰尔戈姆",
+      "desc": "条目图集题注中以「大教堂」列出，位于埃斯泰尔戈姆。",
+      "source": "https://zh.wikipedia.org/wiki/科马罗姆-埃斯泰尔戈姆州"
+    },
+    {
+      "name": "塞利姆洞",
+      "level": "洞穴",
+      "where": "州内",
+      "desc": "条目图集题注列出的洞穴景观。",
+      "source": "https://zh.wikipedia.org/wiki/科马罗姆-埃斯泰尔戈姆州"
+    },
+    {
+      "name": "图鲁尔纪念碑",
+      "level": "纪念碑",
+      "where": "陶陶巴尼奥",
+      "desc": "条目图集题注列出的纪念碑，位于陶陶巴尼奥。",
+      "source": "https://zh.wikipedia.org/wiki/科马罗姆-埃斯泰尔戈姆州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-KE-001",
+      "name": "埃斯泰尔戈姆区"
+    },
+    {
+      "adcode": "HU-KE-002",
+      "name": "小贝尔区"
+    },
+    {
+      "adcode": "HU-KE-003",
+      "name": "Komárom"
+    },
+    {
+      "adcode": "HU-KE-004",
+      "name": "俄罗斯拉妮区"
+    },
+    {
+      "adcode": "HU-KE-005",
+      "name": "陶陶区"
+    },
+    {
+      "adcode": "HU-KE-006",
+      "name": "陶陶巴尼奥区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科马罗姆-埃斯泰尔戈姆州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/科马罗姆-埃斯泰尔戈姆州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

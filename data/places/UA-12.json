@@ -1,0 +1,64 @@
+{
+  "adcode": "UA-12",
+  "name": "第聂伯罗彼得罗夫斯克州",
+  "alias": "Dnipropetrovsk Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    34.8437,
+    48.3009
+  ],
+  "status": "草稿",
+  "summary": "第聂伯罗彼得罗夫斯克州位于乌克兰东部，州府为第聂伯罗。全州面积 31,914 平方公里，2022 年人口 3,096,485 人，面积与人口均列乌克兰第 2 位。2019 年乌克兰宪法法院批准将该州更名为锡切斯拉夫州，该变更尚未实施。",
+  "stats": {
+    "州府": "第聂伯罗",
+    "面积": "31,914 平方公里（第 2 位）",
+    "人口": "3,096,485（2022 年，第 2 位）",
+    "成立": "1932 年 2 月 27 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "根据 1756 年的乌克兰哥萨克名册，在克里米亚汗国频繁袭扰引发的激烈冲突背景下，当时约有 10,000 名哥萨克家庭成员居住在这一现代区域的领土上。\n\n19 世纪时，叶卡捷琳诺斯拉夫省位于此地；现代行政区划是在 1930 年代引入的。\n\n2019 年，乌克兰宪法法院批准将该州更名为锡切斯拉夫州（Січеславська область），该变更尚未实施。",
+  "timeline": [
+    {
+      "period": "1756年",
+      "event": "据当年的乌克兰哥萨克名册，约有 10,000 名哥萨克家庭成员居住在这一现代区域的领土上。",
+      "source": "https://zh.wikipedia.org/wiki/第聂伯罗彼得罗夫斯克州"
+    },
+    {
+      "period": "19世纪",
+      "event": "叶卡捷琳诺斯拉夫省位于此地；现代行政区划于 1930 年代引入。",
+      "source": "https://zh.wikipedia.org/wiki/第聂伯罗彼得罗夫斯克州"
+    },
+    {
+      "period": "2019年",
+      "event": "乌克兰宪法法院批准将该州更名为锡切斯拉夫州，该变更尚未实施。",
+      "source": "https://zh.wikipedia.org/wiki/第聂伯罗彼得罗夫斯克州"
+    }
+  ],
+  "layout": "2020 年 7 月 18 日乌克兰行政区划改革后，第聂伯罗彼得罗夫斯克州划分为 7 个区：第聂伯罗区、卡姆扬斯克区、克里维里赫区、尼科波尔区、萨马尔区、巴甫洛赫拉德区、锡内利尼科韦区，每个区再划分为若干市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "第聂伯罗彼得罗夫斯克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/第聂伯罗彼得罗夫斯克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

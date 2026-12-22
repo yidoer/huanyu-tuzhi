@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-GES-006",
+  "name": "马恩省",
+  "alias": "Marne",
+  "level": "city",
+  "parent": "FR-GES",
+  "center": [
+    4.2385,
+    48.9499
+  ],
+  "status": "草稿",
+  "summary": "马恩省（）是法国大东部大区所辖的省份，位于法国东北部，以流经省内的马恩河（罗马时代称马罗那）命名。 该省编号为51。马恩省省会是香槟地区沙隆（以前称为马恩河畔沙隆），副省会是埃佩尔奈、兰斯、圣默努和维特里勒弗朗索瓦。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马恩省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%81%A9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

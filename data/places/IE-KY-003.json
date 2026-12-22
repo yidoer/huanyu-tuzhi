@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-KY-003",
+  "name": "基拉尼",
+  "alias": "Killarney",
+  "level": "city",
+  "parent": "IE-KY",
+  "center": [
+    -9.4368,
+    52.0382
+  ],
+  "status": "草稿",
+  "summary": "基拉尼（；）是爱尔兰凯里郡的一个城镇，位于莱恩湖东北岸。总人口14,219（2011年）。该城镇为一知名旅游目的地。",
+  "stats": {
+    "人口": "14 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基拉尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E6%8B%89%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

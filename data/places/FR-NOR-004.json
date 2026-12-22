@@ -1,0 +1,46 @@
+{
+  "adcode": "FR-NOR-004",
+  "name": "奥恩省",
+  "alias": "Orne",
+  "level": "city",
+  "parent": "FR-NOR",
+  "center": [
+    0.1278,
+    48.6231
+  ],
+  "status": "草稿",
+  "summary": "奥恩省（）是法国西北部诺曼底大区所辖的省份。奥恩省得名于奥恩河。奥恩省面积6,103平方公里，总人口292,609 (2007)。",
+  "stats": {
+    "面积": "6,103 平方千米",
+    "人口": "292 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥恩省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%81%A9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

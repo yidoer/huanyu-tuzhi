@@ -1,0 +1,155 @@
+{
+  "adcode": "FI-08",
+  "name": "Central Finland",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    25.4236,
+    62.5193
+  ],
+  "status": "草稿",
+  "summary": "芬兰中部的行政区，面积 19,011.98 平方千米，2021 年 6 月人口 272,112 人，区府于韦斯屈莱。全区下分二十二个市镇，其中六个使用“城市”称呼；2021 年起库赫莫伊宁市镇划归皮尔坎马区。",
+  "stats": {
+    "区府": "于韦斯屈莱",
+    "面积": "19,011.98 平方千米",
+    "人口": "272,112（2021 年 6 月）",
+    "市镇": "22 个",
+    "区鸟": "松鸡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2021 年 1 月 1 日，原属本区的库赫莫伊宁市镇加入皮尔坎马区。",
+  "timeline": [
+    {
+      "period": "2021 年 1 月 1 日",
+      "event": "原属中芬兰区的库赫莫伊宁市镇加入皮尔坎马区。",
+      "source": "https://zh.wikipedia.org/wiki/中芬蘭區"
+    }
+  ],
+  "layout": "位于芬兰中部，面积 19,012 平方公里，下分二十二个市镇，其中六个使用“城市”称呼，区府为于韦斯屈莱。区内市镇分属艾内科斯基、耶姆赛、约察、于韦斯屈莱、凯乌鲁、萨里耶尔维-维塔萨里等次区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-08-001",
+      "name": "汉卡萨尔米"
+    },
+    {
+      "adcode": "FI-08-002",
+      "name": "约察"
+    },
+    {
+      "adcode": "FI-08-003",
+      "name": "于韦斯屈莱"
+    },
+    {
+      "adcode": "FI-08-004",
+      "name": "耶姆赛"
+    },
+    {
+      "adcode": "FI-08-005",
+      "name": "坎农科斯基"
+    },
+    {
+      "adcode": "FI-08-006",
+      "name": "卡尔斯图拉"
+    },
+    {
+      "adcode": "FI-08-007",
+      "name": "凯乌鲁"
+    },
+    {
+      "adcode": "FI-08-008",
+      "name": "金努拉"
+    },
+    {
+      "adcode": "FI-08-009",
+      "name": "基维耶尔维"
+    },
+    {
+      "adcode": "FI-08-010",
+      "name": "孔内韦西"
+    },
+    {
+      "adcode": "FI-08-011",
+      "name": "库赫莫伊宁"
+    },
+    {
+      "adcode": "FI-08-012",
+      "name": "屈耶尔维"
+    },
+    {
+      "adcode": "FI-08-013",
+      "name": "劳卡"
+    },
+    {
+      "adcode": "FI-08-014",
+      "name": "卢汉卡"
+    },
+    {
+      "adcode": "FI-08-015",
+      "name": "穆尔蒂亚"
+    },
+    {
+      "adcode": "FI-08-016",
+      "name": "穆拉梅"
+    },
+    {
+      "adcode": "FI-08-017",
+      "name": "佩泰耶韦西"
+    },
+    {
+      "adcode": "FI-08-018",
+      "name": "皮赫蒂普达斯"
+    },
+    {
+      "adcode": "FI-08-019",
+      "name": "萨里耶尔维"
+    },
+    {
+      "adcode": "FI-08-020",
+      "name": "托伊瓦卡"
+    },
+    {
+      "adcode": "FI-08-021",
+      "name": "乌拉伊宁"
+    },
+    {
+      "adcode": "FI-08-022",
+      "name": "维塔萨里"
+    },
+    {
+      "adcode": "FI-08-023",
+      "name": "艾内科斯基"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "中芬兰区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中芬蘭區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

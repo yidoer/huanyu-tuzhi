@@ -1,0 +1,43 @@
+{
+  "adcode": "NO-54-025",
+  "name": "北角",
+  "alias": "Nordkapp",
+  "level": "city",
+  "parent": "NO-54",
+  "center": [
+    25.8014,
+    70.972
+  ],
+  "status": "草稿",
+  "summary": "北角（）位于香港岛东区，是香港最早期发展的地区之一，是香港岛的最北端。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北角 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E8%A7%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

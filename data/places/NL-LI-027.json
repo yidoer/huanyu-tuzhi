@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-LI-027",
+  "name": "法肯堡",
+  "alias": "Valkenburg aan de Geul",
+  "level": "city",
+  "parent": "NL-LI",
+  "center": [
+    5.8239,
+    50.8607
+  ],
+  "status": "草稿",
+  "summary": "赫尔河畔法尔肯堡（，），通称法尔肯堡，是荷兰东南部的市镇，由林堡省负责管辖，面积36.92平方公里，主要经济活动是旅游业，2007年人口17,180，人口密度为每平方公里468人。",
+  "stats": {
+    "面积": "36.92 平方千米",
+    "人口": "17,180 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "法肯堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%82%AF%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

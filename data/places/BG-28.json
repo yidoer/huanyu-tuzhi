@@ -1,0 +1,77 @@
+{
+  "adcode": "BG-28",
+  "name": "扬博尔州",
+  "alias": "Yambol",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    26.6211,
+    42.2937
+  ],
+  "status": "草稿",
+  "summary": "扬博尔州是保加利亚东南部的一个州，南面与土耳其相邻。全州面积 3,335.5 平方公里，2006 年人口 156,631 人，州府为扬博尔，下分 5 个市镇，居民大多信奉东正教。",
+  "stats": {
+    "州府": "扬博尔",
+    "面积": "3,335.5 平方公里",
+    "人口": "156,631（2006 年）",
+    "市镇数": "5",
+    "宗教": "居民大多信奉东正教"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "扬博尔州位于保加利亚东南部，南面与土耳其接壤。全州下设 5 个市镇，州府为扬博尔。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-28-001",
+      "name": "博利亚罗沃"
+    },
+    {
+      "adcode": "BG-28-002",
+      "name": "埃尔霍沃"
+    },
+    {
+      "adcode": "BG-28-003",
+      "name": "斯特拉尔贾"
+    },
+    {
+      "adcode": "BG-28-004",
+      "name": "登萨河"
+    },
+    {
+      "adcode": "BG-28-005",
+      "name": "扬博尔"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "扬博尔州",
+      "url": "https://zh.wikipedia.org/wiki/扬博尔州",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

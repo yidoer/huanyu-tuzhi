@@ -1,0 +1,43 @@
+{
+  "adcode": "PT-20-010",
+  "name": "蓬塔德尔加达",
+  "alias": "Ponta Delgada",
+  "level": "city",
+  "parent": "PT-20",
+  "center": [
+    -25.7507,
+    37.8247
+  ],
+  "status": "草稿",
+  "summary": "蓬塔德尔加达。全市管辖有24个堂区。蓬塔德尔加达1976年宪法修正案后成为自治区的行政首府，司法首府和天主教教区首府保留在群岛原首府英雄港，同时亚速尔立法议会设立在奥尔塔。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "蓬塔德尔加达 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%93%AC%E5%A1%94%E5%BE%B7%E5%B0%94%E5%8A%A0%E8%BE%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

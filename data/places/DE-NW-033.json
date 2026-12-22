@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-033",
+  "name": "明斯特",
+  "alias": "Münster, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    7.6236,
+    51.9543
+  ],
+  "status": "草稿",
+  "summary": "明斯特（ ；：Mönster ）是德国北莱茵-威斯特法伦州北部的非县辖城市，亦是威斯特法伦地区的文化中心，并为明斯特行政区首府。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "明斯特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%96%AF%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

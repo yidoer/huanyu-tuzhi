@@ -1,0 +1,45 @@
+{
+  "adcode": "CH-AG-007",
+  "name": "伦茨堡",
+  "alias": "Lenzburg",
+  "level": "city",
+  "parent": "CH-AG",
+  "center": [
+    8.1843,
+    47.3711
+  ],
+  "status": "草稿",
+  "summary": "伦茨堡（，；、；、）是德国石勒苏益格-荷尔斯泰因州伦茨堡-埃肯弗德县的城市，也是伦茨堡-埃肯弗德县的县治，面积23.75平方千米，人口为人。",
+  "stats": {
+    "面积": "23.75 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伦茨堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E8%8C%A8%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

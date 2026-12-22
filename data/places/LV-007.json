@@ -1,0 +1,62 @@
+{
+  "adcode": "LV-007",
+  "name": "阿卢克斯内市镇",
+  "alias": "Alūksnes novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    27.1528,
+    57.4112
+  ],
+  "status": "草稿",
+  "summary": "阿卢克斯内市镇是拉脱维亚的市镇，位于该国东北部，行政中心为阿卢克斯内。市镇面积 1,697.58 平方公里，2021 年人口 13,861 人。该市镇设立于 2009 年。",
+  "stats": {
+    "行政中心": "阿卢克斯内",
+    "面积": "1,697.58 平方千米",
+    "人口": "13,861（2021 年）",
+    "设立": "2009 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "阿卢克斯内市镇设立于 2009 年。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "阿卢克斯内市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/阿卢克斯内市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "阿卢克斯内新城堡",
+      "level": "城堡",
+      "where": "阿卢克斯内",
+      "desc": "条目图集所配图片的说明为「阿卢克斯内新城堡」。",
+      "source": "https://zh.wikipedia.org/wiki/阿卢克斯内市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿卢克斯内市镇",
+      "url": "https://zh.wikipedia.org/wiki/阿卢克斯内市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

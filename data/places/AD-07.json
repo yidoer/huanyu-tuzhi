@@ -1,0 +1,73 @@
+{
+  "adcode": "AD-07",
+  "name": "安道尔城",
+  "alias": "Andorra la Vella",
+  "level": "province",
+  "parent": "020",
+  "center": [
+    1.5145,
+    42.4937
+  ],
+  "status": "草稿",
+  "summary": "安道尔的首都与堂区，位于比利牛斯山东部，与埃斯卡尔德斯-恩戈尔达尼、马萨纳、圣胡利娅-德洛里亚及西班牙加泰罗尼亚相邻。2015 年人口 22,886。老城海拔 1,023 米，是欧洲海拔最高的首都，以观光业与避税港地位著称。",
+  "stats": {
+    "面积": "12 平方千米",
+    "人口": "22,886（2015 年）",
+    "海拔": "1,023 米",
+    "都会区人口": "约四万人"
+  },
+  "climate": {
+    "年均气温": "9.8℃（1971—2000 年，海拔 1,075 米观测站）",
+    "年降水量": "812.3 毫米"
+  },
+  "admin": "",
+  "history": "原名 Andorra la Vella 意为“安道尔城”，用以从整个安道尔公国区分出来。加泰罗尼亚语中的 Vella 并非源自意为“老的”的拉丁词 vetula，而是源自意为“城镇”的拉丁词 villa。",
+  "timeline": [],
+  "layout": "位于比利牛斯山东部，与埃斯卡尔德斯-恩戈尔达尼、马萨纳、圣胡利娅-德洛里亚三堂区及西班牙加泰罗尼亚自治区相邻。观光业是主要产业；安道尔虽非欧盟成员国，但与欧盟有海关安排并使用欧元。居民中安道尔人约占三分之一，西班牙人 43%、葡萄牙人 11%、法国人 7%。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "老安道尔（Andorra la Vella 老城）",
+      "level": "历史城区",
+      "where": "堂区中部高地",
+      "desc": "海拔 1,023 米的高地城区，是欧洲各国首都中海拔最高者，也是颇受欢迎的滑雪胜地。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%AE%89%E9%81%93%E5%B0%94%E5%9F%8E"
+    }
+  ],
+  "people": [
+    {
+      "name": "蒙特塞拉特·普霍尔",
+      "era": "当代",
+      "note": "田径运动员，曾代表安道尔参加奥运会。",
+      "source": "https://zh.wikipedia.org/wiki/%E5%AE%89%E9%81%93%E5%B0%94%E5%9F%8E"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AND ADM1（geoBoundaries, Wikimedia Commons，2007；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AND/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "安道尔城 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E9%81%93%E5%B0%94%E5%9F%8E",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "安道尔城 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安道尔城",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

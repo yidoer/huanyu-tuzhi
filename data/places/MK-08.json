@@ -1,0 +1,47 @@
+{
+  "adcode": "MK-08",
+  "name": "Brvenitsa",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.041,
+    41.8816
+  ],
+  "status": "草稿",
+  "summary": "布尔韦尼察市镇是北马其顿西部的一个市镇，行政中心为布尔韦尼察村。市镇总面积 164.3 平方公里，2002 年总人口 15,855 人，地处波洛格谷地，四周为泰托沃、戈斯蒂瓦尔等市镇环绕。",
+  "stats": {
+    "行政中心": "布尔韦尼察村",
+    "面积": "164.3 平方公里",
+    "人口": "15,855（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿西部，行政中心设在布尔韦尼察村。条目所列相邻单位为：西临弗拉普契什泰市镇、博戈维涅市镇，北邻泰托沃市镇，东邻热利诺市镇，南邻马其顿布罗德市镇、戈斯蒂瓦尔市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布尔韦尼察市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布尔韦尼察市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

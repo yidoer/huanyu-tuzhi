@@ -1,0 +1,47 @@
+{
+  "adcode": "UA-59",
+  "name": "苏梅州",
+  "alias": "Sumy Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    34.1239,
+    51.1061
+  ],
+  "status": "草稿",
+  "summary": "苏梅州位于乌克兰东北部，东北邻俄罗斯，首府苏梅。面积 23,834 平方公里，2021 年人口 1,053,402 人，面积列第 16 位、人口第 19 位。",
+  "stats": {
+    "州府": "苏梅",
+    "面积": "23,834 平方公里（第 16 位）",
+    "人口": "1,053,402（2021 年，第 19 位）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "在 2020 年乌克兰行政区划改革后，苏梅州划分为 5 个区：科诺托普区、奥赫特尔卡区、罗姆内区、绍斯特卡区、苏梅区，每个区再下分为若干市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "苏梅州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/苏梅州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

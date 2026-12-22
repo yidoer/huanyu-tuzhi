@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-7-008",
+  "name": "罗伊特县",
+  "alias": "Reutte",
+  "level": "city",
+  "parent": "AT-7",
+  "center": [
+    10.5834,
+    47.3806
+  ],
+  "status": "草稿",
+  "summary": "罗伊特县（）是奥地利蒂罗尔州的一个县，位于该州的西北部，北邻德国巴伐利亚州。面积1,236.82平方公里。2001年人口31,584人。",
+  "stats": {
+    "面积": "1,237 平方千米",
+    "人口": "31,584 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗伊特县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E4%BC%8A%E7%89%B9%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

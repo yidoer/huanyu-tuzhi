@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-MZ-003",
+  "name": "普沃茨克",
+  "alias": "Płock",
+  "level": "city",
+  "parent": "PL-MZ",
+  "center": [
+    19.7016,
+    52.5375
+  ],
+  "status": "草稿",
+  "summary": "普沃茨克（）是位于波兰中部马佐夫舍省的城市，坐落于维斯瓦河畔，人口约11万，是该省第三大城市。普沃茨克在1079–1138年曾是波兰王国的首都，是马佐夫舍的历史名城。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普沃茨克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B2%83%E8%8C%A8%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

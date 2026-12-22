@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-039",
+  "name": "西图滕",
+  "alias": "Vestre Toten",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    10.6227,
+    60.6449
+  ],
+  "status": "草稿",
+  "summary": "西图滕（）是挪威的一个市镇，位于内陆郡，行政中心为赖于福斯镇。市镇面积为249平方公里，人口数量为12,597人（2004年），人口密度为每平方公里54人。",
+  "stats": {
+    "面积": "249 平方千米",
+    "人口": "12,597 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西图滕 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%9B%BE%E6%BB%95",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

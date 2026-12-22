@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-03-040",
+  "name": "迈加拉",
+  "alias": "Megara",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.278,
+    38.0291
+  ],
+  "status": "草稿",
+  "summary": "迈加拉。墨伽拉曾是阿提卡四个地区之一，那四个地区分别由神话里的国王潘狄翁二世（Pandion II）的四个儿子管治，尼索斯就是墨伽拉的统治者。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "迈加拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%88%E5%8A%A0%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

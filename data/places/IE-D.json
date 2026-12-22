@@ -1,0 +1,73 @@
+{
+  "adcode": "IE-D",
+  "name": "都柏林地区",
+  "alias": "Dublin",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -6.285,
+    53.3923
+  ],
+  "status": "草稿",
+  "summary": "都柏林地区原称都柏林郡，位于爱尔兰岛东部海岸，历史上属伦斯特省。面积 921 平方千米，2006 年人口 1,186,821 人（2011 年 1,270,603 人）。首府都柏林。该地区包括都柏林市、南都柏林郡、芬戈郡和邓莱里-拉斯当郡。",
+  "stats": {
+    "首府": "都柏林",
+    "面积": "921 平方千米",
+    "人口": "1,270,603（2011 年）；正文另作 2006 年 1,186,821 人",
+    "历史省份": "伦斯特省",
+    "下辖": "都柏林市、南都柏林郡、芬戈郡、邓莱里-拉斯当郡"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "都柏林地区位于爱尔兰岛东部海岸，范围包括都柏林市、南都柏林郡、芬戈郡和邓莱里-拉斯当郡，首府为都柏林。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-D-001",
+      "name": "Dublin City"
+    },
+    {
+      "adcode": "IE-D-002",
+      "name": "Dun Laoghaire—Rathdown"
+    },
+    {
+      "adcode": "IE-D-003",
+      "name": "芬戈尔郡"
+    },
+    {
+      "adcode": "IE-D-004",
+      "name": "南都柏林郡"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "都柏林地区",
+      "url": "https://zh.wikipedia.org/wiki/都柏林地区",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

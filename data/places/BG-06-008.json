@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-06-008",
+  "name": "奥里亚霍沃",
+  "alias": "Oryahovo",
+  "level": "city",
+  "parent": "BG-06",
+  "center": [
+    24.0679,
+    43.6661
+  ],
+  "status": "草稿",
+  "summary": "奥里亚霍沃是保加利亚的城镇，位于该国西北部多瑙河右岸，距离首府弗拉察70公里，由弗拉察州负责管辖，海拔高度173米，受大陆性气候影响，2009年人口5,400。",
+  "stats": {
+    "人口": "5,400 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "奥里亚霍沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E9%87%8C%E4%BA%9A%E9%9C%8D%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

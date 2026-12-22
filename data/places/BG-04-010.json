@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-04-010",
+  "name": "兹拉塔里察",
+  "alias": "Zlataritsa",
+  "level": "city",
+  "parent": "BG-04",
+  "center": [
+    25.9484,
+    43.0496
+  ],
+  "status": "草稿",
+  "summary": "兹拉塔里察（，）是保加利亚北中部大特尔诺沃州的一个城镇，邻近埃伦娜、罗迪纳、利亚斯科韦茨、斯特拉日察及安东诺沃。兹拉塔里察是兹拉塔里察市的行政中心，座落在巴尔干山脉的北面，属于典型的内陆气候。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "兹拉塔里察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%B9%E6%8B%89%E5%A1%94%E9%87%8C%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

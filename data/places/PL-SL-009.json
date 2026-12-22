@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-SL-009",
+  "name": "亚斯琴别-兹德鲁伊",
+  "alias": "Jastrzębie-Zdrój",
+  "level": "city",
+  "parent": "PL-SL",
+  "center": [
+    18.6138,
+    49.9551
+  ],
+  "status": "草稿",
+  "summary": "亚斯琴别-兹德鲁伊（，）是位于波兰南部西里西亚省的一个城市，邻近与捷克接壤的边境，2025年人口约8.1万，排名该省第十四。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "亞斯琴別-茲德魯伊 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%9E%E6%96%AF%E7%90%B4%E5%88%A5-%E8%8C%B2%E5%BE%B7%E9%AD%AF%E4%BC%8A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

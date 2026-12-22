@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-LI-011",
+  "name": "霍斯特安德马斯",
+  "alias": "Horst aan de Maas",
+  "level": "city",
+  "parent": "NL-LI",
+  "center": [
+    6.0417,
+    51.4449
+  ],
+  "status": "草稿",
+  "summary": "马斯河畔霍斯特（）是荷兰的一个市镇，位于荷兰东南部，在行政区划上属于林堡省。2010年，塞文姆（Sevenum）和米尔洛-万苏姆（Meerlo-Wanssum）的部分地区并入马斯河畔霍斯特。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "霍斯特安德马斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E6%96%AF%E7%89%B9%E5%AE%89%E5%BE%B7%E9%A9%AC%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

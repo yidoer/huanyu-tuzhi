@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-12-005",
+  "name": "德尔斐",
+  "alias": "Delphi",
+  "level": "city",
+  "parent": "GR-12",
+  "center": [
+    22.3664,
+    38.5521
+  ],
+  "status": "草稿",
+  "summary": "德尔斐（Δελφοί），在荷马时代旧名皮托（Πυθώ），为古希腊地区的重要城镇，被古希腊人认为是世界的中心，为一处奉献给阿波罗的，亦为阿波罗神女祭司皮媞亚的驻地，在此传达德尔菲神谕。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "德尔斐 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B0%94%E6%96%90",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

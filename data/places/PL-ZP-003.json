@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-ZP-003",
+  "name": "什切青",
+  "alias": "Szczecin",
+  "level": "city",
+  "parent": "PL-ZP",
+  "center": [
+    14.6142,
+    53.4318
+  ],
+  "status": "草稿",
+  "summary": "什切青（，；又译斯塞新），旧称斯德丁（）是波兰的第七大城市、第二大港口以及西滨海省的省会，人口约39万。什切青位于波兰西北部，奥得河下游，北面靠近波罗的海的斯德丁湾和，包括栋别湖的西南湖滨和奥得河两岸以及河流东西两道分叉之间的几个大岛屿。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "什切青 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BB%80%E5%88%87%E9%9D%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

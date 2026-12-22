@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-ZA-001",
+  "name": "凯斯特海伊区",
+  "alias": "Keszthely",
+  "level": "city",
+  "parent": "HU-ZA",
+  "center": [
+    17.2027,
+    46.7785
+  ],
+  "status": "草稿",
+  "summary": "凯斯特海伊区（），是匈牙利佐洛州的一个区，位于该国西部，区府设于凯斯特海伊，面积536平方公里，2011年人口49,421，人口密度每平方公里92人。",
+  "stats": {
+    "面积": "536 平方千米",
+    "人口": "49,421 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "凯斯特海伊区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%87%AF%E6%96%AF%E7%89%B9%E6%B5%B7%E4%BC%8A%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

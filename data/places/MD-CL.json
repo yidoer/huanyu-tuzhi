@@ -1,0 +1,55 @@
+{
+  "adcode": "MD-CL",
+  "name": "克勒拉希区",
+  "alias": "Calarasi",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.3061,
+    47.3005
+  ],
+  "status": "草稿",
+  "summary": "克勒拉希区是摩尔多瓦的一个区，首府克勒拉希。本条目正文记面积 1,147 平方公里、2004 年人口 75,075 人；〈摩尔多瓦行政区划〉表则记面积 753 平方公里、2014 年人口 64,401 人。",
+  "stats": {
+    "首府": "克勒拉希",
+    "面积": "753 平方千米（行政区划表；本条目正文作 1,147）",
+    "人口": "75,075（2004 年）；行政区划表作 64,401（2014 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克勒拉希区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/克勒拉希區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "摩尔多瓦行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/摩尔多瓦行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Calarasi"
+}

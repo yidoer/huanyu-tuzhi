@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-14-001",
+  "name": "贝利马纳斯蒂尔",
+  "alias": "Grad Beli Manastir",
+  "level": "city",
+  "parent": "HR-14",
+  "center": [
+    18.6061,
+    45.7686
+  ],
+  "status": "草稿",
+  "summary": "贝利马纳斯蒂尔（）是克罗地亚的城镇，位于该国东部，距离首府奥西耶克32公里，由奥西耶克-巴拉尼亚县负责管辖，面积55平方公里，2011年人口10,058。",
+  "stats": {
+    "面积": "55 平方千米",
+    "人口": "10,058 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝利马纳斯蒂尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%88%A9%E9%A9%AC%E7%BA%B3%E6%96%AF%E8%92%82%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

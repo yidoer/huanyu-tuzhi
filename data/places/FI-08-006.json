@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-08-006",
+  "name": "卡尔斯图拉",
+  "alias": "Karstula",
+  "level": "city",
+  "parent": "FI-08",
+  "center": [
+    24.7734,
+    62.8856
+  ],
+  "status": "草稿",
+  "summary": "卡尔斯图拉是芬兰的城镇，位于该国中部，由中芬兰区负责管辖，始建于1867年，面积963平方公里，最高点海拔高度241米，2013年人口4,386，人口密度为每平方公里4.94人。",
+  "stats": {
+    "面积": "963 平方千米",
+    "人口": "4,386 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡尔斯图拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%94%E6%96%AF%E5%9B%BE%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

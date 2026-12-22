@@ -1,0 +1,57 @@
+{
+  "adcode": "EE-49",
+  "name": "约盖瓦县",
+  "alias": "Jõgeva maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    26.4459,
+    58.7136
+  ],
+  "status": "草稿",
+  "summary": "约盖瓦县是爱沙尼亚东部的一个县，又译约格瓦县，东隔佩普西湖与俄罗斯相望。面积 2,544.86 平方千米，2021 年人口 28,218 人。县府为约盖瓦。全县划分为 3 个乡村型市镇。",
+  "stats": {
+    "首府": "约盖瓦",
+    "面积": "2,544.86 平方千米",
+    "人口": "28,218（2021 年）",
+    "位置": "东隔佩普西湖与俄罗斯相望",
+    "市镇数": "3（均为乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "约盖瓦县位于爱沙尼亚东部，东隔佩普西湖与俄罗斯相望，县府为约盖瓦。全县划分成 3 个乡村型市镇：约盖瓦（2018 年人口 13,889 人，面积 1,038 平方千米）、穆斯特韦（5,643 人，615 平方千米）、珀尔察马（10,012 人，891 平方千米）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "珀尔察马城堡",
+      "level": "城堡遗址",
+      "where": "珀尔察马",
+      "desc": "条目信息框所载的珀尔察马城堡废墟。",
+      "source": "https://zh.wikipedia.org/wiki/约盖瓦县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "约盖瓦县",
+      "url": "https://zh.wikipedia.org/wiki/约盖瓦县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-NB-007",
+  "name": "贝亨奥普佐姆",
+  "alias": "Bergen op Zoom",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    4.2883,
+    51.5035
+  ],
+  "status": "草稿",
+  "summary": "贝亨奥普佐姆（，）是荷兰西部北布拉班特省的一个市镇，面积93.13平方公里，市内有文化中心和博物馆，2007年人口65,454，人口密度为每平方公里810人。",
+  "stats": {
+    "面积": "93.13 平方千米",
+    "人口": "65,454 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝亨奥普佐姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E4%BA%A8%E5%A5%A5%E6%99%AE%E4%BD%90%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

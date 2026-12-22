@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-18-001",
+  "name": "佩鲁贾省",
+  "alias": "Perugia",
+  "level": "city",
+  "parent": "IT-18",
+  "center": [
+    12.5312,
+    43.0665
+  ],
+  "status": "草稿",
+  "summary": "佩鲁贾省（）是意大利翁布里亚大区的一个省。面积6,334平方公里，2005年人口606,413人。首府佩鲁贾。意大利中部面积最大的湖泊特拉西梅诺湖位于该省。",
+  "stats": {
+    "面积": "6,334 平方千米",
+    "人口": "606,413 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "佩鲁贾省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E9%B2%81%E8%B4%BE%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

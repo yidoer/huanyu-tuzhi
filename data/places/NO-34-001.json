@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-001",
+  "name": "阿尔夫达尔",
+  "alias": "Alvdal",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    10.5078,
+    62.0677
+  ],
+  "status": "草稿",
+  "summary": "阿尔夫达尔（）是挪威的一个市镇，位于内陆郡，行政中心为阿尔夫达尔村。市镇面积为943平方公里，人口数量为2,424人（2018年），人口密度为每平方公里2.6人。",
+  "stats": {
+    "面积": "943 平方千米",
+    "人口": "2,424 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔夫达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E5%A4%AB%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

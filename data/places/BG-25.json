@@ -1,0 +1,80 @@
+{
+  "adcode": "BG-25",
+  "name": "特尔戈维什特州",
+  "alias": "Targovishte",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    26.3374,
+    43.2469
+  ],
+  "status": "草稿",
+  "summary": "特尔戈维什特州位于保加利亚东北部。全州面积 2,716.5 平方公里，2006 年人口 170,200 人，州府为特尔戈维什特，下分 5 个市镇。该州多数居民信奉东正教。",
+  "stats": {
+    "首府": "特尔戈维什特",
+    "面积": "2,716.5 平方公里",
+    "人口": "170,200（2006 年）",
+    "市镇": "5 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚东北部。全州面积 2,716.5 平方公里，下设 5 个市镇，州府为特尔戈维什特。",
+  "customs": "该州多数居民信奉东正教。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-25-001",
+      "name": "安东诺沃"
+    },
+    {
+      "adcode": "BG-25-002",
+      "name": "Byala"
+    },
+    {
+      "adcode": "BG-25-002",
+      "name": "Omurtag"
+    },
+    {
+      "adcode": "BG-25-003",
+      "name": "奥帕卡"
+    },
+    {
+      "adcode": "BG-25-004",
+      "name": "Popovo"
+    },
+    {
+      "adcode": "BG-25-005",
+      "name": "特尔戈维什特"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "特爾戈維什特州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/特爾戈維什特州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-08-011",
+  "name": "库赫莫伊宁",
+  "alias": "Kuhmoinen",
+  "level": "city",
+  "parent": "FI-08",
+  "center": [
+    25.1824,
+    61.6119
+  ],
+  "status": "草稿",
+  "summary": "库赫莫伊宁（）是芬兰皮尔坎马区的市镇，位于该国南部派延奈湖西岸。始建于1922年，市镇面积为937平方公里，2023年人口数量为2,099人，人口密度为每平方公里3.18人。",
+  "stats": {
+    "面积": "937 平方千米",
+    "人口": "2,099 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库赫莫伊宁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%93%E8%B5%AB%E8%8E%AB%E4%BC%8A%E5%AE%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

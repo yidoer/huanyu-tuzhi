@@ -1,0 +1,133 @@
+{
+  "adcode": "ES-12",
+  "name": "Comunitat Valenciana",
+  "alias": "",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -0.5547,
+    39.4014
+  ],
+  "status": "草稿",
+  "summary": "巴伦西亚自治区（Comunitat Valenciana）位于西班牙东南部，东濒地中海，下辖阿利坎特、卡斯特利翁与巴伦西亚三省，首府巴伦西亚。面积 23255 平方千米，人口约 505.7 万，官方语言为瓦伦西亚语和西班牙语。",
+  "stats": {
+    "首府": "巴伦西亚",
+    "面积": "23,255 平方千米（第 8 位）",
+    "人口": "5,057,353（第 4 位；条目未注统计年份）",
+    "官方语言": "瓦伦西亚语、西班牙语",
+    "建立": "1982 年（2006 年 4 月 10 日修订）"
+  },
+  "climate": {
+    "气候": "东濒地中海、背靠广阔的平原，四季常青，气候宜人"
+  },
+  "admin": "",
+  "history": "巴伦西亚于公元前 138 年为罗马人所建，公元五至八世纪前后为西哥特人和摩尔人所占。1238 年至 1707 年曾为瓦伦西亚王国；十一世纪曾为瓦伦西亚王国都城，十五世纪并入卡斯蒂利亚王国后经济和文化繁盛。\n\n区内多古迹，称为「百钟楼城」，最著名的有哥特式米格莱特钟楼（Micalet de la Seu，1381—1424 年建）和圣卡塔尼那六边形钟楼（Seu de València，1688—1705 年建）等，十三世纪所建的拉西奥教堂内有名画家戈雅的宗教画。当地多大学、科研机构，巴伦西亚大学建于 1502 年，有植物园和博物馆。",
+  "timeline": [
+    {
+      "period": "公元前 138 年",
+      "event": "巴伦西亚为罗马人所建。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    },
+    {
+      "period": "公元五至八世纪",
+      "event": "该地先后为西哥特人和摩尔人所占。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    },
+    {
+      "period": "1238—1707 年",
+      "event": "为瓦伦西亚王国；十一世纪曾为其都城。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    },
+    {
+      "period": "十五世纪",
+      "event": "并入卡斯蒂利亚王国后经济和文化繁盛。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    },
+    {
+      "period": "1982 年",
+      "event": "自治区建立，自治章程于 2006 年 4 月 10 日修订。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    }
+  ],
+  "layout": "自治区位于西班牙东南部，东濒地中海，背靠广阔的平原，分为阿利坎特省、卡斯特利翁省和巴伦西亚省三省，巴伦西亚省省会巴伦西亚市同时是自治区首府。市郊机场有地铁直达，市中心有瓦伦西亚北站等主要火车站，公路、铁路、水路和航空运输服务良好，与欧洲 30 多所大城市之间有直达航线。",
+  "customs": "每年 3 月的法雅节（Las Fallas）是西班牙三大节庆之一，以火焚巨像欢度，冲天的烈焰漫城四起；火节原就是让民众以戏谑的方式发泄情绪。每年 8 月的最后一个星期三，巴伦西亚省的布尼奥尔举行番茄大战，起源于 1944 年，参与者在大街上投掷超过 100 吨熟透多汁的番茄，约 30000 人参加，数倍于布尼奥尔 9000 的正常人口；街道两旁的商店在大战前紧闭门窗并用塑胶布遮盖。",
+  "sights": [
+    {
+      "name": "米格莱特钟楼",
+      "level": "钟楼",
+      "where": "巴伦西亚",
+      "desc": "哥特式钟楼，1381—1424 年建，为「百钟楼城」中最著名的古迹之一。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    },
+    {
+      "name": "圣卡塔尼那六边形钟楼",
+      "level": "钟楼",
+      "where": "巴伦西亚",
+      "desc": "1688—1705 年建，与米格莱特钟楼并列为区内最著名的钟楼。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    },
+    {
+      "name": "拉西奥教堂",
+      "level": "教堂",
+      "where": "巴伦西亚",
+      "desc": "十三世纪所建，内有名画家戈雅的宗教画。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    },
+    {
+      "name": "巴伦西亚大学",
+      "level": "大学",
+      "where": "巴伦西亚",
+      "desc": "建于 1502 年，设有植物园和博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    },
+    {
+      "name": "布尼奥尔",
+      "level": "市镇",
+      "where": "巴伦西亚省",
+      "desc": "距巴伦西亚 38 公里，以每年 8 月最后一个星期三的番茄大战闻名。",
+      "source": "https://zh.wikipedia.org/wiki/巴伦西亚自治区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-12-001",
+      "name": "阿利坎特省"
+    },
+    {
+      "adcode": "ES-12-002",
+      "name": "Castellon"
+    },
+    {
+      "adcode": "ES-12-003",
+      "name": "巴伦西亚省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴伦西亚自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴伦西亚自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

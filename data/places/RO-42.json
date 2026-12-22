@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-42",
+  "name": "弗朗恰县",
+  "alias": "Vrancea",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    26.9786,
+    45.7878
+  ],
+  "status": "草稿",
+  "summary": "弗朗恰县位于罗马尼亚东南部，属摩尔达维亚与蒙特尼亚历史地区、东南发展地区，首府为福克沙尼。面积 4,857 平方公里，2011 年人口 340,310 人，人口密度约每平方公里 70 人。",
+  "stats": {
+    "首府": "福克沙尼",
+    "面积": "4,857 平方公里",
+    "人口": "340,310（2011 年）",
+    "人口密度": "70 人/平方公里",
+    "发展地区": "东南"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 2 市、3 镇、68 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗朗恰縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗朗恰縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

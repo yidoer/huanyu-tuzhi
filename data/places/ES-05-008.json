@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-05-008",
+  "name": "巴利亚多利德省",
+  "alias": "Valladolid",
+  "level": "city",
+  "parent": "ES-05",
+  "center": [
+    -4.8472,
+    41.6341
+  ],
+  "status": "草稿",
+  "summary": "巴利亚多利德省（，），是西班牙西部的一个省，隶属卡斯蒂利亚-莱昂自治区，位于该自治区的中部。周边省份有萨莫拉省、莱昂省、帕伦西亚省、布尔戈斯省、塞哥维亚省、阿维拉省、萨拉曼卡省。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴利亚多利德省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%88%A9%E4%BA%9A%E5%A4%9A%E5%88%A9%E5%BE%B7%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

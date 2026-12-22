@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-BK-011",
+  "name": "蒂萨凯奇凯区",
+  "alias": "Tiszakécske",
+  "level": "city",
+  "parent": "HU-BK",
+  "center": [
+    19.9967,
+    46.8967
+  ],
+  "status": "草稿",
+  "summary": "蒂萨凯奇凯区（），是匈牙利巴奇-基什孔州的一个区，位于该国南部，区府设于蒂萨凯奇凯，面积406平方公里，2011年人口23,582，人口密度每平方公里58人。",
+  "stats": {
+    "面积": "406 平方千米",
+    "人口": "23,582 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂萨凯奇凯区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E8%90%A8%E5%87%AF%E5%A5%87%E5%87%AF%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

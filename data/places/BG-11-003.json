@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-11-003",
+  "name": "洛维奇",
+  "alias": "Lovech",
+  "level": "city",
+  "parent": "BG-11",
+  "center": [
+    24.7675,
+    43.1659
+  ],
+  "status": "草稿",
+  "summary": "洛维奇（）是位于保加利亚中北部的一个城市。人口约有50000人。距保加利亚首都索菲亚约有150公里。洛维奇是洛维奇州的首府所在地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "洛维奇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E7%BB%B4%E5%A5%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

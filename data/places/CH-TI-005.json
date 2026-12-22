@@ -1,0 +1,46 @@
+{
+  "adcode": "CH-TI-005",
+  "name": "卢加诺",
+  "alias": "Lugano",
+  "level": "city",
+  "parent": "CH-TI",
+  "center": [
+    8.9415,
+    46.0317
+  ],
+  "status": "草稿",
+  "summary": "卢加诺（，意大利语发音：[luˈɡaːno]；）是瑞士提契诺州的一个意大利语区城市，也是最南端的城市。人口63,583（2015年10月），面积26.2平方公里，是瑞士第九大城市，也是提契诺州最大的城市，同时也是意大利之外最大的意大利语聚集区。",
+  "stats": {
+    "面积": "26.2 平方千米",
+    "人口": "63 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢加诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E5%8A%A0%E8%AF%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

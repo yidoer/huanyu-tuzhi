@@ -1,0 +1,57 @@
+{
+  "adcode": "EE-65",
+  "name": "珀尔瓦县",
+  "alias": "Põlva maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    27.1635,
+    58.041
+  ],
+  "status": "草稿",
+  "summary": "珀尔瓦县是爱沙尼亚东南部的一个县，东隔皮赫克瓦湖（普斯科夫湖）与俄罗斯相望。面积 1,823 平方千米，信息框所载 2021 年人口 24,733 人（正文另作 27,028 人）。首府珀尔瓦。全县划分为 3 个乡村型市镇。",
+  "stats": {
+    "首府": "珀尔瓦",
+    "面积": "1,823 平方千米",
+    "人口": "24,733（2021 年，信息框）；正文另作 27,028 人",
+    "位置": "东隔皮赫克瓦湖（普斯科夫湖）与俄罗斯相望",
+    "市镇数": "3（均为乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "珀尔瓦县位于爱沙尼亚东南部，东隔皮赫克瓦湖（普斯科夫湖）与俄罗斯相望，首府为珀尔瓦。全县划分为 3 个乡村型市镇：卡内皮（2018 年人口 4,864 人，面积 525 平方千米）、珀尔瓦（14,273 人，706 平方千米）、赖皮纳（6,518 人，591 平方千米）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "皮卡耶尔韦庄园",
+      "level": "庄园",
+      "where": "皮卡耶尔韦",
+      "desc": "条目信息框图所载的皮卡耶尔韦庄园主楼。",
+      "source": "https://zh.wikipedia.org/wiki/珀尔瓦县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "珀尔瓦县",
+      "url": "https://zh.wikipedia.org/wiki/珀尔瓦县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

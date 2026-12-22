@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-036",
+  "name": "德文郡",
+  "alias": "Devon",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -3.8106,
+    50.7606
+  ],
+  "status": "草稿",
+  "summary": "德云郡（），为英国英格兰西南部的一个郡，以人口计算，普利茅斯是第一大城市、自治市镇（Borough），埃克塞特是第二大城市（亦是郡治），托贝是第二大自治市镇，托基是第一大镇（Town），佩恩顿是第二大镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德文郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%96%87%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

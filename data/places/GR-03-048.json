@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-03-048",
+  "name": "旧法利罗",
+  "alias": "Palaio Faliro",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.7053,
+    37.9295
+  ],
+  "status": "草稿",
+  "summary": "旧法利罗（）是希腊阿提卡大区南雅典专区的市镇，位于大雅典地区的南部，萨罗尼科斯湾畔。市镇面积为4.574平方公里，2021年人口数量为64,863人。",
+  "stats": {
+    "面积": "4.574 平方千米",
+    "人口": "64,863 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "旧法利罗 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%97%A7%E6%B3%95%E5%88%A9%E7%BD%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

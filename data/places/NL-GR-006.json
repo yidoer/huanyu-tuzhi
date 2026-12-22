@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-GR-006",
+  "name": "佩克拉",
+  "alias": "Pekela",
+  "level": "city",
+  "parent": "NL-GR",
+  "center": [
+    6.973,
+    53.0706
+  ],
+  "status": "草稿",
+  "summary": "佩克拉（，）是荷兰东北部格罗宁根省的一个市镇，面积为50.20平方公里，2007年人口为13,237。",
+  "stats": {
+    "面积": "50.2 平方千米",
+    "人口": "13,237 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "佩克拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%85%8B%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

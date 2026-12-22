@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-51",
+  "name": "诺沃塞洛",
+  "alias": "Novo Selo",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.8915,
+    41.4231
+  ],
+  "status": "草稿",
+  "summary": "诺沃塞洛市镇是北马其顿的一个市镇，属东南统计区，行政中心为诺沃塞洛村。市镇面积 237.45 平方公里，2002 年人口 11,567 人，东邻保加利亚，南与希腊接壤。",
+  "stats": {
+    "统计区": "东南统计区",
+    "行政中心": "诺沃塞洛村",
+    "面积": "237.45 平方公里",
+    "人口": "11,567（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东南端，东邻保加利亚、南界希腊。条目所列相邻单位为：北接贝罗沃市镇，西北面是博西洛沃市镇，西临斯特鲁米察市镇，东邻保加利亚，南毗希腊。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "诺沃塞洛市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/諾沃塞洛市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

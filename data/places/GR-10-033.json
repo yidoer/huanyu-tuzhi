@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-10-033",
+  "name": "蒂洛斯岛",
+  "alias": "Tilos",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    27.3546,
+    36.4252
+  ],
+  "status": "草稿",
+  "summary": "蒂洛斯岛（）是希腊的岛屿，位于爱琴海，行政上隶属于南爱琴大区罗得专区的蒂洛斯市镇。岛长14.5公里、宽8公里，面积61平方公里，最高海拔高度612米，该岛自旧石器时代有人类居住，2021年人口数量为746人。",
+  "stats": {
+    "面积": "61 平方千米",
+    "人口": "746 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂洛斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E6%B4%9B%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

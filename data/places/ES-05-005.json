@@ -1,0 +1,46 @@
+{
+  "adcode": "ES-05-005",
+  "name": "萨拉曼卡省",
+  "alias": "Salamanca",
+  "level": "city",
+  "parent": "ES-05",
+  "center": [
+    -6.0655,
+    40.805
+  ],
+  "status": "草稿",
+  "summary": "萨拉曼卡省（；）位于西班牙西部卡斯蒂利亚-莱昂自治区，首府为萨拉曼卡，面积12,350平方公里，2017年人口333,603人。",
+  "stats": {
+    "面积": "12,350 平方千米",
+    "人口": "333,603 人（2017年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨拉曼卡省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E6%8B%89%E6%9B%BC%E5%8D%A1%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

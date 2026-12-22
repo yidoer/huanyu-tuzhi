@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-01-001",
+  "name": "班斯科",
+  "alias": "Bansko",
+  "level": "city",
+  "parent": "BG-01",
+  "center": [
+    23.591,
+    41.7862
+  ],
+  "status": "草稿",
+  "summary": "班斯科（，）是保加利亚西南部布拉戈耶夫格勒州班斯科市镇的城镇及行政中心，距离该州首府布拉戈耶夫格勒56公里，海拔高度925米，每年平均降雨量694毫米，2011年人口13,088。",
+  "stats": {
+    "人口": "13,088 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "班斯科 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%8F%AD%E6%96%AF%E7%A7%91",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

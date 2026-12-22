@@ -1,0 +1,185 @@
+{
+  "adcode": "GR-11",
+  "name": "伯罗奔尼撒大区",
+  "alias": "Peloponnisoy",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    22.4579,
+    37.3432
+  ],
+  "status": "草稿",
+  "summary": "希腊13个大区之一，位于伯罗奔尼撒半岛东南部，行政中心特里波利斯。面积15,490平方公里，2021年人口538,366，通过东北部的科林斯地峡与希腊大陆连接，境内最高峰为2,410米的塔伊耶托斯山。",
+  "stats": {
+    "行政中心": "特里波利斯",
+    "面积": "15,490 平方千米",
+    "人口": "538,366（2021 年）",
+    "专区": "5 个",
+    "最高峰": "塔伊耶托斯山 2,410 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "伯罗奔尼撒大区设立于1987年的行政改革中。在2010年卡利克拉提斯改革方案中，大区的权力和职责完全重新定义并扩大。大区通过东北部的科林斯地峡同希腊大陆连接；2004年建成的里翁-安迪里翁大桥将半岛的北部与希腊大陆相连，极大地改善了半岛与大陆的交通。",
+  "timeline": [
+    {
+      "period": "1987年",
+      "event": "伯罗奔尼撒大区在行政改革中设立。",
+      "source": "https://zh.wikipedia.org/wiki/伯罗奔尼撒大区"
+    },
+    {
+      "period": "2004年",
+      "event": "里翁-安迪里翁大桥建成，将半岛北部与希腊大陆相连，极大改善了半岛与大陆的交通。",
+      "source": "https://zh.wikipedia.org/wiki/伯罗奔尼撒大区"
+    },
+    {
+      "period": "2010年",
+      "event": "卡利克拉提斯改革方案重新定义并扩大大区的权力和职责。",
+      "source": "https://zh.wikipedia.org/wiki/伯罗奔尼撒大区"
+    }
+  ],
+  "layout": "大区位于伯罗奔尼撒半岛东南部，通过东北部的科林斯地峡同希腊大陆连接，境内多山地和曲折的海岸线，最高峰为2,410米的塔伊耶托斯山。大区划分为5个专区（对应改革前的州份）：阿卡迪亚、阿尔戈利斯、科林西亚、拉科尼亚和麦西尼亚专区，这些专区再下分为26个市镇。大区内最大的城市为卡拉马塔，行政中心为特里波利斯。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "里翁-安迪里翁大桥",
+      "level": "桥梁",
+      "where": "半岛北部",
+      "desc": "2004年建成，将半岛的北部与希腊大陆相连，极大地改善了半岛与大陆的交通。",
+      "source": "https://zh.wikipedia.org/wiki/伯罗奔尼撒大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-11-001",
+      "name": "阿尔戈斯-迈锡尼"
+    },
+    {
+      "adcode": "GR-11-002",
+      "name": "Corinth"
+    },
+    {
+      "adcode": "GR-11-003",
+      "name": "东马尼"
+    },
+    {
+      "adcode": "GR-11-004",
+      "name": "埃皮达鲁斯"
+    },
+    {
+      "adcode": "GR-11-005",
+      "name": "埃尔米奥尼扎"
+    },
+    {
+      "adcode": "GR-11-006",
+      "name": "Evrotas"
+    },
+    {
+      "adcode": "GR-11-007",
+      "name": "戈尔蒂尼亚"
+    },
+    {
+      "adcode": "GR-11-008",
+      "name": "卡拉马塔"
+    },
+    {
+      "adcode": "GR-11-009",
+      "name": "Loutraki-Agioi Theodoroi"
+    },
+    {
+      "adcode": "GR-11-010",
+      "name": "大都市带"
+    },
+    {
+      "adcode": "GR-11-011",
+      "name": "麦西尼"
+    },
+    {
+      "adcode": "GR-11-012",
+      "name": "莫奈姆瓦夏"
+    },
+    {
+      "adcode": "GR-11-013",
+      "name": "纳夫普利翁"
+    },
+    {
+      "adcode": "GR-11-014",
+      "name": "涅墨亚"
+    },
+    {
+      "adcode": "GR-11-015",
+      "name": "北基努里亚"
+    },
+    {
+      "adcode": "GR-11-016",
+      "name": "Oichalia"
+    },
+    {
+      "adcode": "GR-11-017",
+      "name": "皮洛斯-奈斯托拉斯"
+    },
+    {
+      "adcode": "GR-11-018",
+      "name": "西基翁"
+    },
+    {
+      "adcode": "GR-11-019",
+      "name": "南基努里亚"
+    },
+    {
+      "adcode": "GR-11-020",
+      "name": "斯巴达"
+    },
+    {
+      "adcode": "GR-11-021",
+      "name": "特里菲利亚"
+    },
+    {
+      "adcode": "GR-11-022",
+      "name": "的黎波里"
+    },
+    {
+      "adcode": "GR-11-023",
+      "name": "韦洛-沃哈"
+    },
+    {
+      "adcode": "GR-11-024",
+      "name": "西马尼"
+    },
+    {
+      "adcode": "GR-11-025",
+      "name": "克西洛卡斯特龙-埃夫罗斯蒂纳"
+    },
+    {
+      "adcode": "GR-11-026",
+      "name": "扎哈罗"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伯罗奔尼撒大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伯罗奔尼撒大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-AB-016",
+  "name": "斯德哥尔摩",
+  "alias": "Stockholm",
+  "level": "city",
+  "parent": "SE-AB",
+  "center": [
+    17.9927,
+    59.3152
+  ],
+  "status": "草稿",
+  "summary": "斯德哥尔摩（，；当地华人有时称其为斯京），瑞典的首都及最大城市，亦是斯德哥尔摩省首府。瑞典王国政府、国会以及瑞典王室的官方宫殿都设在斯德哥尔摩。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯德哥尔摩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%BE%B7%E5%93%A5%E5%B0%94%E6%91%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

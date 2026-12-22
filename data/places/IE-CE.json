@@ -1,0 +1,91 @@
+{
+  "adcode": "IE-CE",
+  "name": "克莱尔郡",
+  "alias": "Clare",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -9.0428,
+    52.8404
+  ],
+  "status": "草稿",
+  "summary": "克莱尔郡位于爱尔兰岛西岸，东以德格湖—香农河为界，历史上属芒斯特省。面积 3,450 平方千米，2011 年人口 117,196 人，郡治恩尼斯。郡内西部的布伦是独特的喀斯特地貌区，临大西洋一侧有著名的莫赫悬崖。",
+  "stats": {
+    "郡治": "恩尼斯",
+    "面积": "3,450 平方千米（传统 32 郡中第 7 位；正文另作 3,147 平方千米）",
+    "人口": "117,196（2011 年）",
+    "历史省份": "芒斯特省",
+    "别称": "旗帜县"
+  },
+  "climate": {
+    "气温": "年值最高 13.5 摄氏度、最低 6.7 摄氏度；最热 7 月最高 19.3 摄氏度",
+    "降水": "全年合计 38.8 英寸，各月在 2.3 至 4.2 英寸之间"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "郡界大致由水域划分：东南方是爱尔兰最长的河流香农河，南方为香农河口，东北方为爱尔兰第三大湖泊德格湖，西临大西洋，北至戈尔韦湾。郡内最高点玛伊欧莎山海拔 532 米，斯里贝尔纳山位于郡的东部。外海有欧威希、鹿岛、羊岛与斯卡特律岛等岛屿。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "莫赫悬崖",
+      "level": "自然景观",
+      "where": "布伦地区西缘，临大西洋",
+      "desc": "布伦喀斯特地貌区西侧临大西洋的悬崖，是郡内最著名的自然景观。",
+      "source": "https://zh.wikipedia.org/wiki/克莱尔郡"
+    },
+    {
+      "name": "布伦",
+      "level": "喀斯特地貌区",
+      "where": "克莱尔郡西部",
+      "desc": "郡内独特的喀斯特地貌区，区内有珍贵花卉和物种。",
+      "source": "https://zh.wikipedia.org/wiki/克莱尔郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-CE-001",
+      "name": "恩尼斯"
+    },
+    {
+      "adcode": "IE-CE-002",
+      "name": "Killaloe"
+    },
+    {
+      "adcode": "IE-CE-003",
+      "name": "香农"
+    },
+    {
+      "adcode": "IE-CE-004",
+      "name": "West Clare"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克莱尔郡",
+      "url": "https://zh.wikipedia.org/wiki/克莱尔郡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

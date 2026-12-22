@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NB-042",
+  "name": "罗素德米尔登",
+  "alias": "Reusel-De Mierden",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    5.1477,
+    51.3783
+  ],
+  "status": "草稿",
+  "summary": "勒瑟尔-德米尔登（）是荷兰的一个市镇，位于荷兰南部，在行政区划上属于北布拉班特省。勒瑟尔-德米尔登面积，有人口。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗素德米尔登 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E7%B4%A0%E5%BE%B7%E7%B1%B3%E5%B0%94%E7%99%BB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

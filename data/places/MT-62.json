@@ -1,0 +1,42 @@
+{
+  "adcode": "MT-62",
+  "name": "绍基亚",
+  "alias": "Xewkija",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.2611,
+    36.0334
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "绍基亚位于岛首府维多利亚和艾因西莱姆之间，为戈佐岛最古老的村庄，在1678年11月27日成为维多利亚之外的第一个堂区。其名字源自阿拉伯语单词，意为“蓟”或“荆棘”。",
+  "timeline": [
+    {
+      "period": "1678年11月27日",
+      "event": "成为维多利亚之外戈佐岛的第一个堂区",
+      "source": "https://zh.wikipedia.org/wiki/绍基亚"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-29"
+}

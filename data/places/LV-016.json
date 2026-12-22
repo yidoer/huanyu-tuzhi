@@ -1,0 +1,74 @@
+{
+  "adcode": "LV-016",
+  "name": "包斯卡市镇",
+  "alias": "Bauskas novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    24.3768,
+    56.4774
+  ],
+  "status": "草稿",
+  "summary": "包斯卡市镇是拉脱维亚的市镇，位于该国南部，行政中心为包斯卡。市镇面积 2,174.9 平方公里，2018 年人口 47,104 人。拉脱维亚首任总统雅尼斯·恰克斯特出生于此市镇。",
+  "stats": {
+    "行政中心": "包斯卡",
+    "面积": "2,174.9 平方千米",
+    "人口": "47,104（2018 年）",
+    "设立": "2009 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "包斯卡市镇设立于 2009 年。2021 年 7 月 1 日，原包斯卡市镇、耶察瓦市镇、伦达莱市镇和旧乌姆涅基市镇合并成新的包斯卡市镇。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "包斯卡市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/包斯卡市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "原包斯卡市镇、耶察瓦市镇、伦达莱市镇和旧乌姆涅基市镇合并成新的包斯卡市镇。",
+      "source": "https://zh.wikipedia.org/wiki/包斯卡市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "包斯卡城堡",
+      "level": "城堡",
+      "where": "包斯卡",
+      "desc": "条目图集以包斯卡城堡为市镇的代表图像。",
+      "source": "https://zh.wikipedia.org/wiki/包斯卡市镇"
+    }
+  ],
+  "people": [
+    {
+      "name": "雅尼斯·恰克斯特",
+      "era": "拉脱维亚首任总统",
+      "note": "条目载明拉脱维亚首任总统雅尼斯·恰克斯特出生于此市镇。",
+      "source": "https://zh.wikipedia.org/wiki/包斯卡市镇"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "包斯卡市镇",
+      "url": "https://zh.wikipedia.org/wiki/包斯卡市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

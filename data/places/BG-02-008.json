@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-02-008",
+  "name": "普里莫尔斯科",
+  "alias": "Primorsko",
+  "level": "city",
+  "parent": "BG-02",
+  "center": [
+    27.6553,
+    42.2375
+  ],
+  "status": "草稿",
+  "summary": "普里莫尔斯科（）是保加利亚的城镇，位于该国东南部黑海沿岸，距离首府布尔加斯45公里，由布尔加斯州负责管辖，2010年人口3,685，居民主要信奉东正教。",
+  "stats": {
+    "人口": "3,685 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普里莫尔斯科 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%87%8C%E8%8E%AB%E5%B0%94%E6%96%AF%E7%A7%91",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

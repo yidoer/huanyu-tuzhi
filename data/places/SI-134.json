@@ -1,0 +1,61 @@
+{
+  "adcode": "SI-134",
+  "name": "皮兰",
+  "alias": "Piran / Pirano",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.5775,
+    45.5312
+  ],
+  "status": "草稿",
+  "summary": "皮兰是斯洛文尼亚西南隅皮兰市镇的城镇及行政中心，面临亚得里亚海的皮兰湾，南部接克罗地亚国界，北部与意大利海域相邻。它是斯洛文尼亚重要的观光城市，巷弄间风情独特；作曲家塔替尼出生于此，市中心的塔替尼广场即以他的名字命名。官方场合併用斯洛文尼亚语和意大利语。",
+  "stats": {
+    "面积": "42.2 平方公里",
+    "人口": "16758（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "塔替尼广场",
+      "level": "城市广场",
+      "where": "皮兰市中心",
+      "desc": "以出生于皮兰的作曲家塔替尼命名，是城镇的中心广场。",
+      "source": "https://zh.wikipedia.org/wiki/皮蘭"
+    }
+  ],
+  "people": [
+    {
+      "name": "塔替尼",
+      "era": "",
+      "note": "作曲家，出生于皮兰；市中心的塔替尼广场以他的名字命名。",
+      "source": "https://zh.wikipedia.org/wiki/皮蘭"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "皮兰",
+      "url": "https://zh.wikipedia.org/wiki/皮蘭",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

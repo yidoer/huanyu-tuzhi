@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-038",
+  "name": "多塞特郡",
+  "alias": "Dorset",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.3365,
+    50.8076
+  ],
+  "status": "草稿",
+  "summary": "多塞特郡（），英国英格兰西南部的郡，其西北部与萨默塞特郡接壤，东北部与威尔特郡接壤，东部与汉普郡接壤，南部与英吉利海峡接壤，西部与德文郡接壤。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "多塞特郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%A1%9E%E7%89%B9%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

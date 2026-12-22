@@ -1,0 +1,46 @@
+{
+  "adcode": "MT-41",
+  "name": "Pietà",
+  "alias": "",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4935,
+    35.893
+  ],
+  "status": "草稿",
+  "summary": "皮塔（Pietà，马耳他语 Tal-Pietà）是马耳他岛东北部的市镇，面积仅0.5平方公里，2019年人口4,892人。",
+  "stats": {
+    "面积": "0.5 平方公里",
+    "人口": "4,892（2019 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "皮塔 (马耳他) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/皮塔_(马耳他)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

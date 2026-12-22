@@ -1,0 +1,64 @@
+{
+  "adcode": "RU-ME",
+  "name": "马里埃尔共和国",
+  "alias": "Mari El",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    47.9373,
+    56.5768
+  ],
+  "status": "草稿",
+  "summary": "位于东欧平原东部、伏尔加河在南部边界流过，属伏尔加联邦管区。面积 23,200 平方公里，2010 年人口 696,459 人，首府约什卡尔奥拉；俄罗斯人占总人口 47.5%，马里人占 42.9%，鞑靼人占 6%。",
+  "stats": {
+    "首府": "约什卡尔奥拉",
+    "面积": "23,200 平方公里",
+    "人口": "696,459（2010 年）",
+    "成立": "1936 年 12 月 5 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "马里埃尔共和国前身为成立于 1920 年 11 月 4 日的马里埃尔自治州，1936 年 12 月 5 日改称马里苏维埃社会主义自治共和国，1990 年 12 月 22 日改称马里苏维埃社会主义共和国，1992 年 7 月 8 日改为今名。",
+  "timeline": [
+    {
+      "period": "1920年11月4日",
+      "event": "马里埃尔自治州成立。",
+      "source": "https://zh.wikipedia.org/wiki/马里埃尔共和国"
+    },
+    {
+      "period": "1936年12月5日",
+      "event": "改称马里苏维埃社会主义自治共和国。",
+      "source": "https://zh.wikipedia.org/wiki/马里埃尔共和国"
+    },
+    {
+      "period": "1992年7月8日",
+      "event": "改称马里埃尔共和国。",
+      "source": "https://zh.wikipedia.org/wiki/马里埃尔共和国"
+    }
+  ],
+  "layout": "共和国位于东欧平原东部，伏尔加河在南部边界流过，属伏尔加联邦管区，首府为约什卡尔奥拉。人口中俄罗斯人占总人口 47.5%，马里人（旧称「切列米斯人」）占 42.9%，鞑靼人则占 6%。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马里埃尔共和国 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/马里埃尔共和国",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

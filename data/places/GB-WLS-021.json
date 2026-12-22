@@ -1,0 +1,46 @@
+{
+  "adcode": "GB-WLS-021",
+  "name": "格拉摩根谷",
+  "alias": "Vale of Glamorgan",
+  "level": "city",
+  "parent": "GB-WLS",
+  "center": [
+    -3.3993,
+    51.4458
+  ],
+  "status": "草稿",
+  "summary": "格拉摩根谷地郡（； ），也称谷地郡（），是英国构成国威尔士南部的一个郡，首府为巴里，面积共335平方公里，人口为126,300人。",
+  "stats": {
+    "面积": "335 平方千米",
+    "人口": "126,300 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格拉摩根谷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E6%91%A9%E6%A0%B9%E8%B0%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

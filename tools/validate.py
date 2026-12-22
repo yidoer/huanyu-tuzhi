@@ -10,6 +10,7 @@
   - 有实质内容（summary/history/layout/customs/sights）时，sources 不得为空
   - status == 已核实 时，sources 必须非空
   - 若 geo/ 中存在该 adcode 的边界，则 adcode 应能在其中找到
+  - 任何文本字段都不得残留 HTML 标签（语料是维基表格，<small>/<br> 会漏进 JSON）
 
 用法：
     uv run python validate.py            # 报告问题，有问题退出码 1
@@ -114,7 +115,35 @@ def validate_file(f: Path) -> list[str]:
             if not p.exists():
                 errs.append(f"images[{i}].src 指向的文件不存在: {src}")
 
+    # 文本字段里不得残留 HTML 标签。语料是维基表格，单元格常带 <small>/<br>；
+    # 解析器漏掉一处，标签就会原样落进 JSON 并渲染到页面上——实际发生过：
+    # 370781 青州市的名胜名成了「驼山石窟，含<small>」（2026-11-26 验收发现）。
+    # 这种错误不会让页面报错，只会在页面角落露出一截标签，人工抽查极易漏掉。
+    errs.extend(_tag_leaks(o))
     return errs
+
+
+TAG_RE = re.compile(r"<\s*/?\s*[a-zA-Z][a-zA-Z0-9]*(\s[^>]*)?/?\s*>")
+
+
+def _tag_leaks(o: dict) -> list[str]:
+    """扫描条目里所有字符串，报出残留的 HTML 标签。"""
+    out: list[str] = []
+
+    def walk(v, path: str) -> None:
+        if isinstance(v, dict):
+            for k, vv in v.items():
+                walk(vv, f"{path}.{k}")
+        elif isinstance(v, list):
+            for i, vv in enumerate(v):
+                walk(vv, f"{path}[{i}]")
+        elif isinstance(v, str):
+            m = TAG_RE.search(v)
+            if m:
+                out.append(f"{path.lstrip('.')} 残留 HTML 标签 {m.group(0)!r}: {v[:60]}")
+
+    walk(o, "")
+    return out
 
 
 def main() -> int:

@@ -1,0 +1,55 @@
+{
+  "adcode": "MK-22",
+  "name": "多尔内尼市镇",
+  "alias": "Dolneni",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.4154,
+    41.4667
+  ],
+  "status": "草稿",
+  "summary": "多尔内尼市镇是北马其顿共和国的一个市镇，行政中心为多尔内尼村。市镇总面积 412.43 平方公里，总人口 13,598 人（2020 年），北邻查什卡市镇，南接普里莱普市镇与克里沃加什塔尼市镇。",
+  "stats": {
+    "行政中心": "多尔内尼村",
+    "面积": "412.43 平方公里",
+    "人口": "13,598（2020 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇行政中心设在多尔内尼村。条目所列相邻单位为：西临克鲁舍沃市镇、马其顿布罗德市镇，北邻查什卡市镇，南邻普里莱普市镇、克里沃加什塔尼市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "多尔内尼市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%B0%94%E5%86%85%E5%B0%BC%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "多尔内尼市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/多尔内尼市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Dolneni"
+}

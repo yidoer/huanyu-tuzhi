@@ -1,0 +1,69 @@
+{
+  "adcode": "SI-119",
+  "name": "摩拉瓦托普利采",
+  "alias": "Moravske Toplice",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.2702,
+    46.7093
+  ],
+  "status": "草稿",
+  "summary": "摩拉瓦托普利采是斯洛文尼亚东北部普雷克穆列传统地区摩拉瓦托普利采市镇的聚居地及行政中心，最出名的是当地的水疗中心。面积8.6平方公里，2012年人口752人，海拔203.4米。",
+  "stats": {
+    "面积": "8.6 平方公里",
+    "人口": "752（2012年）",
+    "海拔": "203.4 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "3000温泉（Terme 3000）",
+      "level": "温泉疗养地",
+      "where": "摩拉瓦托普利采",
+      "desc": "当地两处温泉中较大的一处，包含三家酒店、露营地、「Prekmurska vas」公寓群和一系列传统稻草覆盖小屋，可供5000平方米水域使用，设附多个水滑梯的室内外泳池。",
+      "source": "https://zh.wikipedia.org/wiki/摩拉瓦托普利采"
+    },
+    {
+      "name": "Vivat 温泉",
+      "level": "温泉疗养地",
+      "where": "摩拉瓦托普利采",
+      "desc": "当地较小的一处温泉；Vivat 酒店完全适合残疾人士入住，是斯洛文尼亚第一家专为听障人士设计的酒店。",
+      "source": "https://zh.wikipedia.org/wiki/摩拉瓦托普利采"
+    },
+    {
+      "name": "路德会教堂",
+      "level": "宗教建筑",
+      "where": "摩拉瓦托普利采",
+      "desc": "坐落在一座改为宗教用途的前庄园遗址上，钟楼建于1925年，中殿建于1962年庄园被夷平之后。",
+      "source": "https://zh.wikipedia.org/wiki/摩拉瓦托普利采"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "摩拉瓦托普利采",
+      "url": "https://zh.wikipedia.org/wiki/摩拉瓦托普利采",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

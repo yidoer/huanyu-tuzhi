@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-12-005",
+  "name": "诺瓦拉省",
+  "alias": "Novara",
+  "level": "city",
+  "parent": "IT-12",
+  "center": [
+    8.5538,
+    45.5636
+  ],
+  "status": "草稿",
+  "summary": "诺瓦拉省（）是意大利皮埃蒙特大区的一个省。面积1,339平方公里，2012年人口373,081人。首府诺瓦拉。下分88市镇。",
+  "stats": {
+    "面积": "1,339 平方千米",
+    "人口": "373,081 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "诺瓦拉省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E7%93%A6%E6%8B%89%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

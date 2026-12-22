@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-014",
+  "name": "布拉德福德",
+  "alias": "Bradford",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.8539,
+    53.8448
+  ],
+  "status": "草稿",
+  "summary": "布拉德福德（）是英格兰西约克郡的一座城市。该市于1847年成为自治市镇，1897年获得城市特许状，自1972年地方政府法案改革后，城市地位归属于更大的布拉德福德都会区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布拉德福德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%8B%89%E5%BE%B7%E7%A6%8F%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

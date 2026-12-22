@@ -1,0 +1,153 @@
+{
+  "adcode": "PT-18",
+  "name": "维塞乌区",
+  "alias": "VISEU",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -7.8696,
+    40.7992
+  ],
+  "status": "草稿",
+  "summary": "维塞乌区位于葡萄牙中北部内陆，地跨中部大区与北部大区，历史省份为上贝拉省，另有部分位于滨海杜罗省。首府维塞乌，面积5,007平方千米，2001年人口394,927人，下分24个市镇、372个堂区。",
+  "stats": {
+    "首府": "维塞乌",
+    "面积": "5,007 平方千米",
+    "人口": "394,927（2001年）",
+    "市镇数": "24",
+    "堂区数": "372"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙中北部内陆，地跨中部大区与北部大区；历史省份为上贝拉省，另有部分位于滨海杜罗省。首府设于维塞乌，下辖24个市镇、372个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-18-001",
+      "name": "阿马马尔"
+    },
+    {
+      "adcode": "PT-18-002",
+      "name": "卡雷加尔-杜萨尔"
+    },
+    {
+      "adcode": "PT-18-003",
+      "name": "代雷堡"
+    },
+    {
+      "adcode": "PT-18-004",
+      "name": "Cinfaes"
+    },
+    {
+      "adcode": "PT-18-005",
+      "name": "拉梅古"
+    },
+    {
+      "adcode": "PT-18-006",
+      "name": "曼瓜尔迪"
+    },
+    {
+      "adcode": "PT-18-007",
+      "name": "莫伊门塔-达贝拉"
+    },
+    {
+      "adcode": "PT-18-008",
+      "name": "Mortagua"
+    },
+    {
+      "adcode": "PT-18-009",
+      "name": "内拉什"
+    },
+    {
+      "adcode": "PT-18-011",
+      "name": "奥利韦拉-迪弗拉迪什"
+    },
+    {
+      "adcode": "PT-18-012",
+      "name": "佩纳尔瓦堡"
+    },
+    {
+      "adcode": "PT-18-013",
+      "name": "佩内多努"
+    },
+    {
+      "adcode": "PT-18-014",
+      "name": "Resende"
+    },
+    {
+      "adcode": "PT-18-015",
+      "name": "Santa Comba Dao"
+    },
+    {
+      "adcode": "PT-18-016",
+      "name": "Sao Joao da Pesqueira"
+    },
+    {
+      "adcode": "PT-18-017",
+      "name": "Sao Pedro do Sul"
+    },
+    {
+      "adcode": "PT-18-018",
+      "name": "Satao"
+    },
+    {
+      "adcode": "PT-18-019",
+      "name": "塞南塞利"
+    },
+    {
+      "adcode": "PT-18-020",
+      "name": "Tabuaco"
+    },
+    {
+      "adcode": "PT-18-021",
+      "name": "塔罗卡"
+    },
+    {
+      "adcode": "PT-18-022",
+      "name": "通德拉"
+    },
+    {
+      "adcode": "PT-18-023",
+      "name": "派瓦新镇"
+    },
+    {
+      "adcode": "PT-18-024",
+      "name": "维塞乌"
+    },
+    {
+      "adcode": "PT-18-025",
+      "name": "沃泽拉"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "维塞乌区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/维塞乌区",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

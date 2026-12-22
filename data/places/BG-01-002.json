@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-01-002",
+  "name": "贝利察",
+  "alias": "Belitsa",
+  "level": "city",
+  "parent": "BG-01",
+  "center": [
+    23.6328,
+    41.9519
+  ],
+  "status": "草稿",
+  "summary": "贝利察（）是保加利亚西南部布拉戈耶夫格勒州贝利察市镇的城镇及行政中心，距离首府布拉戈耶夫格勒70公里，面积72.92平方公里，海拔高度953米，2010年人口3,278，居民主要信奉伊斯兰教。",
+  "stats": {
+    "面积": "72.92 平方千米",
+    "人口": "3,278 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贝利察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%88%A9%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

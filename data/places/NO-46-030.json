@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-030",
+  "name": "松达尔",
+  "alias": "Sogndal",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    6.7896,
+    61.2934
+  ],
+  "status": "草稿",
+  "summary": "松达尔（）是挪威韦斯特兰郡的一个市镇，行政中心为赫曼斯沃克村。市镇面积为1,258平方公里，人口数量为11,847人（2020年），人口密度为每平方公里9.6人。",
+  "stats": {
+    "面积": "1,258 平方千米",
+    "人口": "11,847 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "松达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-01-009",
+  "name": "雪卡尔",
+  "alias": "Kökar",
+  "level": "city",
+  "parent": "FI-01",
+  "center": [
+    20.9302,
+    59.9357
+  ],
+  "status": "草稿",
+  "summary": "雪卡尔（）是芬兰的市镇，由奥兰群岛负责管辖，面积2,165.01平方公里，该地区自超过3,000年前有人类居住，2013年人口244，人口密度为每平方公里3.84人。",
+  "stats": {
+    "面积": "2,165 平方千米",
+    "人口": "244 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雪卡尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%8D%A1%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

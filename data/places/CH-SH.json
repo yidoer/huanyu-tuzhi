@@ -1,0 +1,117 @@
+{
+  "adcode": "CH-SH",
+  "name": "沙夫豪森",
+  "alias": "Schaffhausen",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    8.5917,
+    47.7136
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士最北部、莱茵河北岸，面积 298 平方千米、2017 年人口 81,351，首府沙夫豪森。州境几乎被德国包围，并把德国的布辛根隔离成飞地；兰登山脉覆盖大部分州域，莱茵瀑布是欧洲大陆第二大瀑布。",
+  "stats": {
+    "首府": "沙夫豪森",
+    "面积": "298 平方千米",
+    "人口": "81,351（2017 年 12 月 31 日）",
+    "加入联邦": "1501 年",
+    "官方语言": "德语",
+    "最高点": "哈根塔 912 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "沙夫豪森州于 1501 年加入瑞士联邦。该州复杂的边界在 18、19 和 20 世纪的区划变更中被反复简化和调整。\n\n该州是瑞士最北端的州，除了莱茵河畔施泰因的一小部分以外，全境都位于莱茵河北岸，且几乎被德国包围。",
+  "timeline": [
+    {
+      "period": "1501年",
+      "event": "加入瑞士联邦。",
+      "source": "https://zh.wikipedia.org/wiki/沙夫豪森州"
+    }
+  ],
+  "layout": "沙夫豪森州是瑞士最北端的州，除了莱茵河畔施泰因的一小部分以外，该州全境都位于莱茵河北岸，且几乎被德国包围。沙夫豪森州的主体部分将其南部的布辛根隔离成德国的飞地，同时该州还拥有两个较小的飞地：吕德林根-布赫贝格位于主体部分的西南方向，拉姆森和莱茵河畔施泰因位于主体部分东部。该州在南部以莱茵河为界，与苏黎世州和图尔高州接壤；边境总长度为 185.4 公里，其中与德国构成的边界（包括飞地布辛根）长 151.8 公里，与苏黎世州边界长 23.2 公里，与图尔高州边界长 10.4 公里。州域大部分位于由侏罗山余脉兰登山脉构成的高地上，具有丘陵特征，兰登山脉大部分被森林所覆盖；最高点位于兰登山脉上的哈根塔，海拔 912 米，最低点位于布赫贝格附近的莱茵河，海拔 344 米。兰登山脉南部有一片肥沃而平坦的克莱特高谷地，主要产业是葡萄和其他农作物种植。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "莱茵瀑布",
+      "level": "瀑布",
+      "where": "州境内的莱茵河上",
+      "desc": "欧洲大陆的第二大瀑布（水量仅次于挪威的萨尔普瀑布），落差为 23 米。",
+      "source": "https://zh.wikipedia.org/wiki/沙夫豪森州"
+    },
+    {
+      "name": "兰登山脉",
+      "level": "山地",
+      "where": "州境大部",
+      "desc": "侏罗山的余脉，大部分被森林覆盖，最高点哈根塔海拔 912 米。",
+      "source": "https://zh.wikipedia.org/wiki/沙夫豪森州"
+    },
+    {
+      "name": "克莱特高谷地",
+      "level": "谷地",
+      "where": "兰登山脉南部",
+      "desc": "肥沃而平坦的谷地，在 5 万多年前由早期莱茵河形成，主要产业是葡萄和其他农作物种植。",
+      "source": "https://zh.wikipedia.org/wiki/沙夫豪森州"
+    },
+    {
+      "name": "莱茵河畔施泰因",
+      "level": "城镇",
+      "where": "州境东部飞地",
+      "desc": "位于莱茵河畔的城镇，其一小部分位于莱茵河南岸，是该州唯一不在北岸的辖地。",
+      "source": "https://zh.wikipedia.org/wiki/沙夫豪森州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-SH-001",
+      "name": "Oberklettgau"
+    },
+    {
+      "adcode": "CH-SH-002",
+      "name": "莱亚特"
+    },
+    {
+      "adcode": "CH-SH-004",
+      "name": "沙夫豪森"
+    },
+    {
+      "adcode": "CH-SH-005",
+      "name": "Schleitheim"
+    },
+    {
+      "adcode": "CH-SH-006",
+      "name": "石头"
+    },
+    {
+      "adcode": "CH-SH-007",
+      "name": "Unterklettgau"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沙夫豪森州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沙夫豪森州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

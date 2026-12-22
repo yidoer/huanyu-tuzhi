@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-NIR-002",
+  "name": "阿马",
+  "alias": "Armagh City, Banbridge and Craigavon",
+  "level": "city",
+  "parent": "GB-NIR",
+  "center": [
+    -6.4566,
+    54.3692
+  ],
+  "status": "草稿",
+  "summary": "阿马（， ；, ），英国北爱尔兰阿马郡阿马区的城市，北爱尔兰五座城市之一。罗马天主教和圣公会的全爱尔兰主教长、阿马总主教均驻此，设有天主教圣巴特利爵主教座堂和圣公会圣派翠克座堂。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿馬 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%A6%AC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

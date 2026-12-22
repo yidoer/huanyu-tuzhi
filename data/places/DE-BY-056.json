@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BY-056",
+  "name": "米斯巴赫县",
+  "alias": "Miesbach",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    11.809,
+    47.7416
+  ],
+  "status": "草稿",
+  "summary": "米斯巴赫县（）是德国巴伐利亚州的一个县，隶属于上巴伐利亚行政区，首府米斯巴赫。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "米斯巴赫县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E6%96%AF%E5%B7%B4%E8%B5%AB%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-PE-006",
+  "name": "贾尔区",
+  "alias": "Gyál",
+  "level": "city",
+  "parent": "HU-PE",
+  "center": [
+    19.2278,
+    47.3122
+  ],
+  "status": "草稿",
+  "summary": "贾尔区（），是匈牙利佩斯州的一个区，位于该国北部区府设于贾尔，面积171平方公里，2011年人口40,853，人口密度每平方公里239人。",
+  "stats": {
+    "面积": "171 平方千米",
+    "人口": "40,853 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贾尔区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E5%B0%94%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

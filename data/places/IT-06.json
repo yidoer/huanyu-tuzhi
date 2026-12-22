@@ -1,0 +1,137 @@
+{
+  "adcode": "IT-06",
+  "name": "Friuli Venezia Giulia",
+  "alias": "",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    13.0529,
+    46.1543
+  ],
+  "status": "草稿",
+  "summary": "弗留利-威尼斯朱利亚位于意大利东北部，毗邻威尼托大区、奥地利、斯洛文尼亚和亚得里亚海，是意大利五个特殊地位大区之一。面积约 7,858 平方千米，人口约 122 万（2012 年底），首府为的里雅斯特，主要城市还有乌迪内。除意大利语外，弗留利语与斯洛文尼亚语在区内广泛使用。",
+  "stats": {
+    "首府": "的里雅斯特",
+    "面积": "7,858 平方千米",
+    "人口": "约 121.9 万（2012 年 12 月 31 日）",
+    "地位": "意大利五个特殊地位大区之一",
+    "主要城市": "的里雅斯特（约 21 万）、乌迪内（约 9.5 万）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "大区长期划分为四个省份。大区议会投票决定自 2017 年 9 月 30 日废除省份，但最大的乌迪内省议会直至 2018 年 4 月 22 日仍继续执行部分行政责任；自 2020 年 7 月 1 日起，这些省份重新以「区域权力下放实体」的形式运作。与此同时，2017 至 2018 年后原来的 4 个省改为 18 个「市际领土联合体」（unioni territoriali intercomunali，UTI）。",
+  "timeline": [
+    {
+      "period": "2017 年 9 月 30 日",
+      "event": "大区议会决议废除四个省份。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    },
+    {
+      "period": "2017 至 2018 年",
+      "event": "原 4 个省改设为 18 个市际领土联合体（UTI）。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    },
+    {
+      "period": "2018 年 4 月 22 日",
+      "event": "乌迪内省议会至此日仍继续执行部分行政责任。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    },
+    {
+      "period": "2020 年 7 月 1 日",
+      "event": "原省份以「区域权力下放实体」的形式重新运作。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    }
+  ],
+  "layout": "大区面积约 7,858 平方千米，位于意大利东北部，毗邻威尼托大区、奥地利、斯洛文尼亚和亚得里亚海。主要城市为的里雅斯特（人口约 21 万）和乌迪内（人口约 9.5 万）。现设 18 个市际领土联合体，其前身为四个省份，2020 年 7 月起以区域权力下放实体运作：波代诺内 2,273 平方千米、311,931 人；乌迪内 4,905 平方千米、539,224 人；戈里齐亚 466 平方千米、142,392 人；的里雅斯特 212 平方千米、236,445 人，其中的里雅斯特的人口密度高达每平方千米 1,115.3 人。",
+  "customs": "除意大利语外，弗留利语在整个大区也很流行，一些语言学家把它当作意大利语的方言，另一些人则认为它是一门完全独立的语言；区内还有相当多一部分人属于讲斯洛文尼亚语的少数民族。",
+  "sights": [
+    {
+      "name": "的里雅斯特",
+      "level": "首府城市",
+      "where": "亚得里亚海沿岸",
+      "desc": "大区首府，人口约 21 万，为区内最大城市。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    },
+    {
+      "name": "乌迪内",
+      "level": "城市",
+      "where": "大区中部",
+      "desc": "人口约 9.5 万，原乌迪内省省会，为区内第二大城。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    },
+    {
+      "name": "波代诺内",
+      "level": "城市",
+      "where": "大区西部",
+      "desc": "原波代诺内省省会，现为区域权力下放实体之一，面积 2,273 平方千米。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    },
+    {
+      "name": "戈里齐亚",
+      "level": "城市",
+      "where": "大区东部",
+      "desc": "原戈里齐亚省省会，同时是科利奥-上伊松佐市际领土联合体的首府。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    },
+    {
+      "name": "蒙法尔科内",
+      "level": "城市",
+      "where": "大区南部海岸",
+      "desc": "卡尔索-伊松佐-亚得里亚市际领土联合体的首府。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    },
+    {
+      "name": "托尔梅佐",
+      "level": "城镇",
+      "where": "卡尔尼亚山区",
+      "desc": "卡尔尼亚市际领土联合体首府，该联合体下辖 28 个市镇，为各联合体中数量最多者。",
+      "source": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-06-001",
+      "name": "戈里齐亚省"
+    },
+    {
+      "adcode": "IT-06-002",
+      "name": "波代诺内省"
+    },
+    {
+      "adcode": "IT-06-003",
+      "name": "的里雅斯特省"
+    },
+    {
+      "adcode": "IT-06-004",
+      "name": "乌迪内省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗留利-威尼斯朱利亚大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗留利-威尼斯朱利亚大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

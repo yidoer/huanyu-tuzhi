@@ -1,0 +1,93 @@
+{
+  "adcode": "IS-4",
+  "name": "Westfjords",
+  "alias": "",
+  "level": "province",
+  "parent": "352",
+  "center": [
+    -22.5665,
+    65.8133
+  ],
+  "status": "草稿",
+  "summary": "西峡湾区是冰岛八个地区之一，位于该国西北部，西南、西北、东三面分别是布雷扎湾、丹麦海峡和格陵兰海，区府为伊萨菲厄泽。面积 9,409 平方公里，2021 年人口 7,108 人；2024 年时下辖 8 个市镇。",
+  "stats": {
+    "所属国家": "冰岛",
+    "区府": "伊萨菲厄泽",
+    "面积": "9,409 平方公里",
+    "人口": "7,108（2021 年）",
+    "市镇数": "8 个（2024 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "西峡湾区位于冰岛西北部，西南、西北、东三面分别是布雷扎湾、丹麦海峡和格陵兰海，区府为伊萨菲厄泽。2024 年时下辖 8 个市镇：奥尔内斯区、博隆加维克、伊萨菲亚扎拜尔、卡尔德拉纳内斯区、雷克侯拉尔区、斯特兰达比格兹、苏扎维克区与韦斯特比格兹。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IS-4-001",
+      "name": "Bolungarvíkurkaupstaður"
+    },
+    {
+      "adcode": "IS-4-002",
+      "name": "卡尔德拉纳内斯区"
+    },
+    {
+      "adcode": "IS-4-003",
+      "name": "雷克侯拉尔区"
+    },
+    {
+      "adcode": "IS-4-004",
+      "name": "斯特兰达比格兹"
+    },
+    {
+      "adcode": "IS-4-005",
+      "name": "苏扎维克区"
+    },
+    {
+      "adcode": "IS-4-006",
+      "name": "陶尔克纳峡湾区"
+    },
+    {
+      "adcode": "IS-4-007",
+      "name": "韦斯特比格兹"
+    },
+    {
+      "adcode": "IS-4-008",
+      "name": "奥尔内斯区"
+    },
+    {
+      "adcode": "IS-4-009",
+      "name": "伊萨菲亚扎拜尔"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西峡湾区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西峡湾区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

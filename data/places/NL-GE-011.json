@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-GE-011",
+  "name": "屈伦博赫",
+  "alias": "Culemborg",
+  "level": "city",
+  "parent": "NL-GE",
+  "center": [
+    5.2104,
+    51.9458
+  ],
+  "status": "草稿",
+  "summary": "屈伦博赫（）（原亦拼写为Kuilenburg或Kuylenburgh）是荷兰海尔德兰省的一个城市和市镇，坐落于莱克河（Lek）以南。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "屈伦博赫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B1%88%E4%BC%A6%E5%8D%9A%E8%B5%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

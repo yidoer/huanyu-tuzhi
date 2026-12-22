@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-OR",
+  "name": "奥尔海伊区",
+  "alias": "Orhei",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.7978,
+    47.4158
+  ],
+  "status": "草稿",
+  "summary": "奥尔海伊区是摩尔多瓦中部的一个区，首府奥尔海伊，面积 1,228 平方公里。2004 年人口 116,271 人，其中摩尔多瓦人占 86.4%，其次是罗马尼亚人 7.1%、乌克兰人 3.9% 和俄罗斯人 1.9%。",
+  "stats": {
+    "首府": "奥尔海伊",
+    "面积": "1,228 平方千米",
+    "人口": "116,271（2004 年）；信息框作 101,502（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥尔海伊区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奧爾海伊區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

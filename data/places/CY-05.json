@@ -1,0 +1,64 @@
+{
+  "adcode": "CY-05",
+  "name": "Paphos",
+  "alias": "",
+  "level": "province",
+  "parent": "196",
+  "center": [
+    32.5296,
+    34.9076
+  ],
+  "status": "草稿",
+  "summary": "帕福斯区位于塞浦路斯岛西部，全部由塞浦路斯共和国控制，首府为帕福斯。全区总面积 1,393 平方公里，占全国面积的 15.1%，下分 4 个市镇和 121 个社区，2021 年 10 月 1 日人口 101,900 人。",
+  "stats": {
+    "所属国家": "塞浦路斯",
+    "首府": "帕福斯",
+    "面积": "1,393 平方公里（占全国面积 15.1%）",
+    "人口": "101,900（2021 年 10 月 1 日）；76,100（2007 年）",
+    "市镇与社区": "4 个市镇、121 个社区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "帕福斯区位于塞浦路斯岛西部，全部由塞浦路斯共和国控制，首府为帕福斯。全区总面积 1,393 平方公里，占全国面积的 15.1%，下分为 4 个市镇和 121 个社区；已列出的社区有圣玛丽娜-赫里索胡斯与法苏拉。阿卡马斯半岛位于帕福斯区西北部。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "阿卡马斯半岛",
+      "level": "半岛",
+      "where": "帕福斯区西北部",
+      "desc": "位于帕福斯区西北部的半岛。",
+      "source": "https://zh.wikipedia.org/wiki/帕福斯区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CYP ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CYP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "帕福斯区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/帕福斯区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "Census of Population and Housing 2021, Preliminary Results",
+      "url": "https://www.cystat.gov.cy/en/PressRelease?id=66208",
+      "publisher": "塞浦路斯共和国统计局",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "ES-14-002",
+  "name": "卢戈省",
+  "alias": "Lugo",
+  "level": "city",
+  "parent": "ES-14",
+  "center": [
+    -7.4464,
+    43.0118
+  ],
+  "status": "草稿",
+  "summary": "卢戈省（）是西班牙西北部的一个省，隶属加利西亚自治区。周边省份包括奥伦塞省、蓬特韦德拉省、拉科鲁尼亚省、莱昂省。该省总面积9856平方公里，2006年总人口333,634，其中约四分之一居住于省会卢戈。",
+  "stats": {
+    "面积": "9,856 平方千米",
+    "人口": "333,634 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢戈省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E6%88%88%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

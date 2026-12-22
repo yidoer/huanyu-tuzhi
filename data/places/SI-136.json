@@ -1,0 +1,74 @@
+{
+  "adcode": "SI-136",
+  "name": "波德切特泰克市镇",
+  "alias": "Podcetrtek",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.5859,
+    46.1431
+  ],
+  "status": "草稿",
+  "summary": "波德切特泰克是斯洛文尼亚东部波德切特泰克市镇的聚居地及行政中心。当地属下施蒂里亚传统地区，现在包含在萨维尼亚统计区中。德语旧称 Windisch Landsberg。",
+  "stats": {
+    "面积": "6.4 平方公里",
+    "人口": "578（2019年）",
+    "海拔": "219.3 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "17世纪初",
+      "event": "波德切特泰克城堡的主体结构建成，为带中央庭院和两座南塔楼的两层建筑。",
+      "source": "https://zh.wikipedia.org/wiki/波德切特泰克"
+    },
+    {
+      "period": "18世纪后期",
+      "event": "城堡改建为巴洛克风格，保留原有特色。",
+      "source": "https://zh.wikipedia.org/wiki/波德切特泰克"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "波德切特泰克城堡",
+      "level": "城堡",
+      "where": "聚居地上方小山",
+      "desc": "目前的大部分结构可以追溯到17世纪初，当时建造了一座带有中央庭院和两座南塔楼的两层建筑。它在18世纪后期改建为巴洛克风格，但保留了原有的特色。1945年之后被洗劫一空、年久失修，但这座位于聚居地上方小山上的雄伟建筑仍然是一个显著的地标。",
+      "source": "https://zh.wikipedia.org/wiki/波德切特泰克"
+    },
+    {
+      "name": "圣劳伦斯堂区教堂",
+      "level": "宗教建筑",
+      "where": "波德切特泰克",
+      "desc": "当地堂区教堂献给圣劳伦斯，属天主教采列教区。中殿建于14世纪，钟楼建于17世纪；教堂在18世纪初期曾经扩建。",
+      "source": "https://zh.wikipedia.org/wiki/波德切特泰克"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波德切特泰克",
+      "url": "https://zh.wikipedia.org/wiki/波德切特泰克",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Podcetrtek"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-20-014",
+  "name": "圣克鲁什-达格拉西奥萨",
+  "alias": "Santa Cruz da Graciosa",
+  "level": "city",
+  "parent": "PT-20",
+  "center": [
+    -28.0176,
+    39.0549
+  ],
+  "status": "草稿",
+  "summary": "圣克鲁什-达格拉西奥萨（，）是葡萄牙亚速尔自治区的市镇，位于亚速尔群岛的格拉西奥萨岛（包括整个岛屿）。市镇面积为60.66平方公里，2010年人口数量为4,391人。",
+  "stats": {
+    "面积": "60.66 平方千米",
+    "人口": "4,391 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "圣克鲁什-达格拉西奥萨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%85%8B%E9%B2%81%E4%BB%80-%E8%BE%BE%E6%A0%BC%E6%8B%89%E8%A5%BF%E5%A5%A5%E8%90%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

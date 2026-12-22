@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-01",
+  "name": "艾罗德龙市镇",
+  "alias": "Aerodrom",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.5013,
+    41.9696
+  ],
+  "status": "草稿",
+  "summary": "艾罗德龙市镇是北马其顿共和国首都斯科普里市十个市镇中人口最多的一个，属斯科普里统计区。市镇面积 20 平方公里，2021 年人口 77,735 人。西南临基塞拉沃达市镇，西北临岑塔尔市镇，东北临加齐巴巴市镇，南临斯图代尼查尼市镇。",
+  "stats": {
+    "统计区": "斯科普里统计区",
+    "面积": "20 平方公里",
+    "人口": "77,735（2021 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇为首都斯科普里市十个市镇之一。条目所列四邻为：西南临基塞拉沃达市镇，西北临岑塔尔市镇，东北临加齐巴巴市镇，南临斯图代尼查尼市镇。市长为 Timčo Mucunski（马其顿内部革命组织－马其顿民族统一民主党），官方网站为 aerodrom.gov.mk。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "艾罗德龙市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/艾罗德龙市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Aerodrom"
+}

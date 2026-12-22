@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-11-018",
+  "name": "西基翁",
+  "alias": "Sikyona",
+  "level": "city",
+  "parent": "GR-11",
+  "center": [
+    22.4681,
+    37.888
+  ],
+  "status": "草稿",
+  "summary": "西基翁。市镇面积为602.5平方公里，2021年人口数量为21,187人。西基翁的名称来自位于此地的希腊古城西库翁。此市镇设立于2011年地方政府改革中，由原3个市镇合并而成，原市镇则成为新市镇的3个市区。",
+  "stats": {
+    "面积": "602.5 平方千米",
+    "人口": "21,187 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "西基翁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%9F%BA%E7%BF%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,77 @@
+{
+  "adcode": "SI-160",
+  "name": "罗加泰茨",
+  "alias": "Rogatec",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.7421,
+    46.2386
+  ],
+  "status": "草稿",
+  "summary": "罗加泰茨是斯洛文尼亚东部罗加泰茨市镇的小镇及行政中心，与克罗地亚接壤。当地传统上属下施蒂里亚地区，现在包含在萨维尼亚统计区中。德语称 Rohitsch。罗加泰茨位于格罗贝尔诺（斯洛文尼亚）至扎博克（克罗地亚）的铁路线上。",
+  "stats": {
+    "面积": "4.6 平方公里",
+    "人口": "1540（2012年）",
+    "海拔": "229.6 米"
+  },
+  "climate": {
+    "柯本气候分类": "Cfb（温带海洋性气候）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1363年",
+      "event": "堂区教堂首次见于书面文件。",
+      "source": "https://zh.wikipedia.org/wiki/羅加泰茨"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣巴托洛缪堂区教堂",
+      "level": "宗教建筑",
+      "where": "罗加泰茨",
+      "desc": "镇上的堂区教堂献给圣巴托洛缪（斯洛文尼亚语 sveti Jernej），属天主教采列教区。它在可追溯到1363年的书面文件中首次被提及，但目前的建筑建于1738年至1743年间。",
+      "source": "https://zh.wikipedia.org/wiki/羅加泰茨"
+    },
+    {
+      "name": "圣雅钦大教堂",
+      "level": "宗教建筑",
+      "where": "罗加泰茨镇北部",
+      "desc": "该镇北部的第二座教堂，建于1730年代，献给圣雅钦大（Saint Hyacintha Mariscotti）。",
+      "source": "https://zh.wikipedia.org/wiki/羅加泰茨"
+    },
+    {
+      "name": "斯特摩尔宅邸",
+      "level": "历史建筑",
+      "where": "罗加泰茨老城西北方小山",
+      "desc": "一座15世纪的宅邸，坐落在罗加泰茨老城西北方的一座小山上。",
+      "source": "https://zh.wikipedia.org/wiki/羅加泰茨"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "罗加泰茨",
+      "url": "https://zh.wikipedia.org/wiki/羅加泰茨",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

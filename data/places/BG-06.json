@@ -1,0 +1,97 @@
+{
+  "adcode": "BG-06",
+  "name": "弗拉察州",
+  "alias": "Vratsa",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    23.7503,
+    43.3988
+  ],
+  "status": "草稿",
+  "summary": "弗拉察州位于保加利亚西北部，北隔多瑙河与罗马尼亚相望。面积 3,621.8 平方公里，2006 年人口 235,189 人，州府为弗拉察，下分 10 个市镇。",
+  "stats": {
+    "首府": "弗拉察",
+    "面积": "3,621.8 平方公里",
+    "人口": "235,189（2006 年）；信息框另载 2011 年 2 月为 186,848 人",
+    "市镇": "10 个",
+    "车牌省码": "BP"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚西北部，北以多瑙河与罗马尼亚为界。全州分为 10 个市镇，条目表格所列 2009 年 12 月人口（括号内为行政中心人口）为：弗拉察市镇 75,842 人（弗拉察 61,011 人）、白斯拉蒂纳市镇 27,104 人（12,433 人）、梅兹德拉市镇 22,622 人（10,896 人）、科兹洛杜伊市镇 22,269 人（13,934 人）、奥里亚霍沃市镇 12,314 人（5,400 人）、克里沃多尔市镇 10,460 人（3,282 人）、米济亚市镇 7,466 人（3,354 人）、罗曼市镇 7,342 人（3,157 人）、博罗万市镇 6,107 人（2,646 人）、海雷丁市镇 5,303 人（1,584 人）。州府为弗拉察，车牌省码为 BP。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-06-001",
+      "name": "博罗万"
+    },
+    {
+      "adcode": "BG-06-002",
+      "name": "白斯拉蒂纳"
+    },
+    {
+      "adcode": "BG-06-003",
+      "name": "海雷丁"
+    },
+    {
+      "adcode": "BG-06-004",
+      "name": "科兹洛杜伊"
+    },
+    {
+      "adcode": "BG-06-005",
+      "name": "Krivodol"
+    },
+    {
+      "adcode": "BG-06-006",
+      "name": "梅兹德拉"
+    },
+    {
+      "adcode": "BG-06-007",
+      "name": "Miziya"
+    },
+    {
+      "adcode": "BG-06-008",
+      "name": "奥里亚霍沃"
+    },
+    {
+      "adcode": "BG-06-009",
+      "name": "罗马人"
+    },
+    {
+      "adcode": "BG-06-010",
+      "name": "弗拉察"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "弗拉察州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗拉察州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

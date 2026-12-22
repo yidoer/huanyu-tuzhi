@@ -1,0 +1,172 @@
+{
+  "adcode": "NO-11",
+  "name": "罗加兰郡",
+  "alias": "Rogaland",
+  "level": "province",
+  "parent": "578",
+  "center": [
+    6.2133,
+    59.1125
+  ],
+  "status": "草稿",
+  "summary": "罗加兰郡位于挪威西南部，郡治斯塔万格，1662 年设立，下辖 23 个市镇。面积 9,377.31 平方千米（陆地 8,575.70、水域 801.61），2021 年人口 482,645 人。条目称罗加兰郡是挪威石油工业的中心。",
+  "stats": {
+    "行政中心": "斯塔万格",
+    "面积": "9,377.31 平方千米（陆地 8,575.70、水域 801.61）",
+    "人口": "482,645 人（2021 年）；条目另载 478,910 人（2019 年）",
+    "设立时间": "1662 年",
+    "下辖市镇": "23 个",
+    "官方书面语言": "中立"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "罗加兰郡设立于 1662 年，位于挪威西南部，郡治为斯塔万格。索肯达尔、伦、布耶尔克勒姆、克莱普、蒂默、斯特兰、叙尔达尔等市镇自 1838 年 1 月 1 日起即为市镇，此后经历多次合并：海于格松于 1855 年 2 月 1 日由 Torvestad 析设，赛于达于 1842 年、博肯与蒂斯韦尔于 1849 年设立，耶尔默兰于 1884 年 7 月 1 日、兰达贝格于 1922 年 7 月 1 日、克维特绥于 1923 年 1 月 1 日、于特西拉于 1924 年 7 月 1 日、苏拉于 1930 年 7 月 1 日、霍于 1964 年 1 月 1 日、卡默于与埃伊格尔松于 1965 年 1 月 1 日、温达菲尤尔于 2006 年 1 月 1 日设立；斯塔万格与桑内斯则都在 2020 年 1 月 1 日完成新一轮合并。\n\n2020 年 1 月 1 日，斯塔万格市镇由原 1103 Stavanger、1141 Finnøy、1142 Rennesøy 合并而成，桑内斯市镇同时并入原 Forsand。条目称罗加兰郡是挪威石油工业的中心。",
+  "timeline": [],
+  "layout": "罗加兰郡位于挪威西南部，郡治斯塔万格，下辖 23 个市镇，官方书面语言为中立。主要市镇包括郡治斯塔万格、桑内斯、海于格松、埃伊格尔松与卡默于：斯塔万格于 2020 年 1 月 1 日并入 Finnøy、Rennesøy，桑内斯同年并入 Forsand，海于格松自 1855 年 2 月 1 日起以 Torvestad 为基础建制，卡默于由七处旧市镇于 1965 年合并而成。条目以“罗加兰郡是挪威石油工业的中心”概括其经济地位。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "斯塔万格",
+      "level": "城市（郡治）",
+      "where": "罗加兰郡",
+      "desc": "郡治所在市镇，2020 年 1 月 1 日由原 1103 Stavanger、1141 Finnøy、1142 Rennesøy 合并而成。",
+      "source": "https://zh.wikipedia.org/wiki/罗加兰郡"
+    },
+    {
+      "name": "海于格松",
+      "level": "城市",
+      "where": "罗加兰郡北部",
+      "desc": "1855 年 2 月 1 日由 Torvestad 设立的市镇，市镇编号 1106。",
+      "source": "https://zh.wikipedia.org/wiki/罗加兰郡"
+    },
+    {
+      "name": "卡默于",
+      "level": "市镇",
+      "where": "罗加兰郡西部",
+      "desc": "1965 年 1 月 1 日由 Skudeneshavn、Kopervik、Avaldsnes、Stangaland、Åkra、Skudenes、Torvastad 七处合并设立。",
+      "source": "https://zh.wikipedia.org/wiki/罗加兰郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NO-11-001",
+      "name": "布耶尔克勒姆"
+    },
+    {
+      "adcode": "NO-11-002",
+      "name": "博肯"
+    },
+    {
+      "adcode": "NO-11-003",
+      "name": "埃伊格尔松"
+    },
+    {
+      "adcode": "NO-11-004",
+      "name": "耶斯达尔"
+    },
+    {
+      "adcode": "NO-11-005",
+      "name": "海于格松"
+    },
+    {
+      "adcode": "NO-11-006",
+      "name": "耶尔默兰"
+    },
+    {
+      "adcode": "NO-11-007",
+      "name": "霍"
+    },
+    {
+      "adcode": "NO-11-008",
+      "name": "卡默于"
+    },
+    {
+      "adcode": "NO-11-009",
+      "name": "克莱普"
+    },
+    {
+      "adcode": "NO-11-010",
+      "name": "克维特绥"
+    },
+    {
+      "adcode": "NO-11-011",
+      "name": "矮林"
+    },
+    {
+      "adcode": "NO-11-012",
+      "name": "兰达贝格"
+    },
+    {
+      "adcode": "NO-11-013",
+      "name": "桑内斯"
+    },
+    {
+      "adcode": "NO-11-014",
+      "name": "赛于达"
+    },
+    {
+      "adcode": "NO-11-015",
+      "name": "索肯达尔"
+    },
+    {
+      "adcode": "NO-11-016",
+      "name": "苏拉"
+    },
+    {
+      "adcode": "NO-11-017",
+      "name": "斯塔万格"
+    },
+    {
+      "adcode": "NO-11-018",
+      "name": "滩"
+    },
+    {
+      "adcode": "NO-11-019",
+      "name": "叙尔达尔"
+    },
+    {
+      "adcode": "NO-11-020",
+      "name": "Time"
+    },
+    {
+      "adcode": "NO-11-021",
+      "name": "蒂斯韦尔"
+    },
+    {
+      "adcode": "NO-11-022",
+      "name": "于特西拉"
+    },
+    {
+      "adcode": "NO-11-023",
+      "name": "温达菲尤尔"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM1（Kartverket，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗加兰郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/罗加兰郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

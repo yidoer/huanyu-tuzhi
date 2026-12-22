@@ -1,0 +1,43 @@
+{
+  "adcode": "LU-LU-006",
+  "name": "桑德韦勒",
+  "alias": "Sandweiler",
+  "level": "city",
+  "parent": "LU-LU",
+  "center": [
+    6.2136,
+    49.6143
+  ],
+  "status": "草稿",
+  "summary": "桑德韦勒（德语、法语、卢森堡语：Sandweiler）是卢森堡南部的一个市镇和城镇，位于卢森堡城以东。卢森堡机场（卢森堡唯一的国际机场及欧洲第五繁忙的货运机场）在该地具有重要地位，该机场位于桑德韦勒镇的北部和西部。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "桑德韦勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A1%91%E5%BE%B7%E9%9F%A6%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

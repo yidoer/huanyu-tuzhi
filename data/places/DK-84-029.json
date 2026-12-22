@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-84-029",
+  "name": "瓦伦斯拜克市镇",
+  "alias": "Vallensbæk",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    12.3757,
+    55.6317
+  ],
+  "status": "草稿",
+  "summary": "瓦伦斯拜克市镇（）是丹麦的一个市镇，位于西兰岛东岸。属首都大区。面积9.15平方公里，2009年人口13,365人。首府瓦伦斯拜克。",
+  "stats": {
+    "面积": "9.15 平方千米",
+    "人口": "13,365 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦伦斯拜克市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E4%BC%A6%E6%96%AF%E6%8B%9C%E5%85%8B%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

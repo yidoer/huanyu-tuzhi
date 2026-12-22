@@ -1,0 +1,111 @@
+{
+  "adcode": "CH-TI",
+  "name": "Ticino",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    8.8087,
+    46.2958
+  ],
+  "status": "草稿",
+  "summary": "瑞士南部的一个州，正式名称为提契诺共和国和州，是瑞士意大利语区的主要组成部分。首府贝林佐纳，卢加诺为全州第一大城，洛迦诺以洛迦诺电影节闻名。面积 2,812 平方千米，2020 年人口 350,986，与意大利接壤。",
+  "stats": {
+    "首府": "贝林佐纳",
+    "面积": "2,812 平方千米",
+    "人口": "350,986（2020 年）",
+    "加入联邦": "1803 年",
+    "官方语言": "意大利语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于瑞士南部，与意大利接壤，是瑞士意大利语区的主要组成部分。首府为贝林佐纳，卢加诺是全州第一大城，重要城市还有举办洛迦诺电影节的洛迦诺。提契诺这一名称源自境内的同名河流，提契诺河是波河的支流，其拉丁文原名 Tīcīnus 可能源于凯尔特语。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "贝林佐纳",
+      "level": "州首府",
+      "where": "州境内",
+      "desc": "提契诺州首府。",
+      "source": "https://zh.wikipedia.org/wiki/提契诺州"
+    },
+    {
+      "name": "卢加诺",
+      "level": "城市",
+      "where": "州境内",
+      "desc": "全州第一大城。",
+      "source": "https://zh.wikipedia.org/wiki/提契诺州"
+    },
+    {
+      "name": "洛迦诺",
+      "level": "城市",
+      "where": "州境内",
+      "desc": "举办洛迦诺电影节的城市，为州内重要城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/提契诺州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-TI-001",
+      "name": "贝林佐纳"
+    },
+    {
+      "adcode": "CH-TI-002",
+      "name": "布莱尼奥"
+    },
+    {
+      "adcode": "CH-TI-003",
+      "name": "Leventina"
+    },
+    {
+      "adcode": "CH-TI-004",
+      "name": "洛迦诺"
+    },
+    {
+      "adcode": "CH-TI-005",
+      "name": "卢加诺"
+    },
+    {
+      "adcode": "CH-TI-006",
+      "name": "门德里西奥"
+    },
+    {
+      "adcode": "CH-TI-007",
+      "name": "里维耶拉"
+    },
+    {
+      "adcode": "CH-TI-008",
+      "name": "Vallemaggia"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "提契诺州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/提契诺州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-028",
+  "name": "乌斯特略",
+  "alias": "Osterøy",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    5.5534,
+    60.5365
+  ],
+  "status": "草稿",
+  "summary": "乌斯特略（）是挪威的一个市镇，位于韦斯特兰郡，行政中心为卢讷沃格村。市镇面积为255平方公里，人口数量为8,098人（2020年），人口密度为每平方公里33.2人。",
+  "stats": {
+    "面积": "255 平方千米",
+    "人口": "8,098 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌斯特略 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E6%96%AF%E7%89%B9%E7%95%A5",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

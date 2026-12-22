@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-VI-009",
+  "name": "列佩利",
+  "alias": "Lyepyel",
+  "level": "city",
+  "parent": "BY-VI",
+  "center": [
+    28.6702,
+    54.836
+  ],
+  "status": "草稿",
+  "summary": "列佩利（）是白俄罗斯的城镇，距离首府维捷布斯克115公里，由维捷布斯克州负责管辖，2009年人口18,600。第二次世界大战期间，纳粹德国在1941年7月3日至1944年6月28日占领该镇。",
+  "stats": {
+    "人口": "18,600 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "列佩利 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%97%E4%BD%A9%E5%88%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

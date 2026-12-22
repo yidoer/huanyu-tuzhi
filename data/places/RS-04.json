@@ -1,0 +1,96 @@
+{
+  "adcode": "RS-04",
+  "name": "南巴纳特区",
+  "alias": "South Banat District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    20.9778,
+    45.0061
+  ],
+  "status": "草稿",
+  "summary": "南巴纳特区是塞尔维亚伏伊伏丁那自治省东南部的行政区，行政中心为潘切沃。该区位于贝尔格莱德东北，东邻罗马尼亚，南隔多瑙河与中塞尔维亚相望，面积为4,245平方公里，2022年人口260,244人。全区包括两个城市和六个市镇，共94个聚居地。",
+  "stats": {
+    "行政中心": "潘切沃",
+    "面积": "4,245 平方公里",
+    "人口": "260,244（2022 年）",
+    "人口密度": "61.3 人/平方公里",
+    "下辖": "2 个城市、6 个市镇，94 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "南巴纳特区的范围包括两个城市和六个市镇：潘切沃（城市）、弗尔沙茨（城市）、阿利布纳尔、贝拉茨尔克瓦、科温、科瓦契察、奥波沃、普兰迪什泰。全区共有94个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-04-001",
+      "name": "阿利布纳尔"
+    },
+    {
+      "adcode": "RS-04-002",
+      "name": "贝拉茨尔克瓦"
+    },
+    {
+      "adcode": "RS-04-003",
+      "name": "Kovacica Municipality"
+    },
+    {
+      "adcode": "RS-04-004",
+      "name": "科温"
+    },
+    {
+      "adcode": "RS-04-005",
+      "name": "奥波沃"
+    },
+    {
+      "adcode": "RS-04-006",
+      "name": "Pancevo City"
+    },
+    {
+      "adcode": "RS-04-007",
+      "name": "Plandiste Municipality"
+    },
+    {
+      "adcode": "RS-04-008",
+      "name": "Vrsac Municipality"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南巴纳特区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南巴納特區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

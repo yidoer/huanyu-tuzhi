@@ -1,0 +1,63 @@
+{
+  "adcode": "MT-29",
+  "name": "姆迪纳",
+  "alias": "Mdina",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4081,
+    35.884
+  ],
+  "status": "草稿",
+  "summary": "姆迪纳（L-Imdina）是马耳他的市镇，位于马耳他岛中部，曾是马耳他的首都。市镇面积0.9平方公里，2014年人口数量为292人，又名“宁静的城市”。",
+  "stats": {
+    "面积": "0.9 平方公里",
+    "人口": "292（2014 年）",
+    "邮政编码": "MDN"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "姆迪纳曾是马耳他的首都。它紧邻拉巴特，“拉巴特”源自阿拉伯语单词，意为“郊区”，拉巴特的人口数量超过11,000人。姆迪纳又名“宁静的城市”。",
+  "timeline": [],
+  "layout": "姆迪纳城紧邻拉巴特，两者以城墙相隔，城内以圣保禄主教座堂为中心。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣保禄主教座堂",
+      "level": "教堂",
+      "where": "姆迪纳城内",
+      "desc": "姆迪纳的著名景点。",
+      "source": "https://zh.wikipedia.org/wiki/姆迪纳"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "姆迪纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A7%86%E8%BF%AA%E7%BA%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "姆迪纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/姆迪纳",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Mdina"
+}

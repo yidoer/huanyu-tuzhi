@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-14-016",
+  "name": "萨尔瓦特拉-迪马古什",
+  "alias": "Salvaterra de Magos",
+  "level": "city",
+  "parent": "PT-14",
+  "center": [
+    -8.7036,
+    39.1004
+  ],
+  "status": "草稿",
+  "summary": "萨尔瓦特拉-迪马古什（葡萄牙语：Salvaterra de Magos，）是葡萄牙的城镇，位于该国中部，由圣塔伦区负责管辖，始建于1295年，面积243.93平方公里，2011年人口22,159，人口密度每平方公里90.84人。",
+  "stats": {
+    "面积": "243.93 平方千米",
+    "人口": "22,159 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "萨尔瓦特拉-迪马古什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E7%93%A6%E7%89%B9%E6%8B%89-%E8%BF%AA%E9%A9%AC%E5%8F%A4%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

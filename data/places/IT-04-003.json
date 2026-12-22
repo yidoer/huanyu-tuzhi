@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-04-003",
+  "name": "卡塞塔省",
+  "alias": "Caserta",
+  "level": "city",
+  "parent": "IT-04",
+  "center": [
+    14.1608,
+    41.2174
+  ],
+  "status": "草稿",
+  "summary": "卡塞塔省（）是意大利坎帕尼亚的一个省。面积2,639平方公里，2005年人口879,342人。首府卡塞塔。下分104市镇。",
+  "stats": {
+    "面积": "2,639 平方千米",
+    "人口": "879,342 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡塞塔省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%A1%9E%E5%A1%94%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

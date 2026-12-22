@@ -1,0 +1,45 @@
+{
+  "adcode": "FI-05-002",
+  "name": "卡亚尼",
+  "alias": "Kajaani",
+  "level": "city",
+  "parent": "FI-05",
+  "center": [
+    27.4339,
+    64.1352
+  ],
+  "status": "草稿",
+  "summary": "卡亚尼（，），是芬兰共和国北部一城市，位于奥卢湖东南岸，是凯努区的首府，成立于1651年。辖区总面积2264.06平方千米，其中陆地面积1835.40平方千米、水域面积428.66平方千米。",
+  "stats": {
+    "面积": "2,264 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡亚尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E4%BA%9A%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

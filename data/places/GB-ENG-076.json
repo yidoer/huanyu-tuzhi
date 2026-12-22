@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-076",
+  "name": "利物浦",
+  "alias": "Liverpool",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.9162,
+    53.4043
+  ],
+  "status": "草稿",
+  "summary": "利物浦（ ），旧译梨花埠，是英格兰西北部著名港口城市，为默西赛德都市郡的5个自治市之一，由利物浦市议会治理。1207年时以自治市镇的身份成立，1880年获得城市地位。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利物浦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%A9%E7%89%A9%E6%B5%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

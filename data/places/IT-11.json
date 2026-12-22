@@ -1,0 +1,124 @@
+{
+  "adcode": "IT-11",
+  "name": "莫利塞",
+  "alias": "Molise",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    14.5953,
+    41.6843
+  ],
+  "status": "草稿",
+  "summary": "莫利塞位于意大利中部，是意大利第二小的大区，西北临阿布鲁佐，西接拉齐奥，南界坎帕尼亚，东南邻普利亚，东北临亚得里亚海。面积 4,438 平方千米，人口约 31 万（2012 年），首府坎波巴索，下分坎波巴索与伊塞尔尼亚两省。区内大多数地区由分散于山区之间的小城镇组成。",
+  "stats": {
+    "首府": "坎波巴索",
+    "面积": "4,438 平方千米",
+    "人口": "约 31.24 万（2012 年 10 月）",
+    "下辖省份": "坎波巴索、伊塞尔尼亚 2 省",
+    "面积排名": "意大利第二小的大区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "莫利塞大区的前身是阿布鲁齐莫利塞区的一部分，直至 1963 年前与阿布鲁齐大区合并，现时已分成两个个别的大区。\n\n第二次世界大战期间，大区内有很多社区受到破坏。大批盟军地面部队以坎波巴索为基地，被加拿大士兵称为「枫叶城」。其中一个能在战争中逃过一劫的古老城镇是拿里路，该镇历史悠久的镇中心是南意大利最大的镇中心之一；该镇能免受摧毁，某程度上是因为它被山谷包围、位于山谷内一块突出的土地上，所以该镇的建设也严格受到市政府控制。在 2002 年的数次地震中复原之后，拿里路表现出莫利塞地区于 18 及 19 世纪的景象。",
+  "timeline": [
+    {
+      "period": "1963 年前",
+      "event": "莫利塞与阿布鲁齐同属阿布鲁齐莫利塞区，此后分为两个个别的大区。",
+      "source": "https://zh.wikipedia.org/wiki/莫利塞大区"
+    },
+    {
+      "period": "第二次世界大战期间",
+      "event": "大批盟军地面部队以坎波巴索为基地，该城被加拿大士兵称为「枫叶城」。",
+      "source": "https://zh.wikipedia.org/wiki/莫利塞大区"
+    },
+    {
+      "period": "2002 年",
+      "event": "拿里路在数次地震后复原，重现莫利塞地区 18 及 19 世纪的景象。",
+      "source": "https://zh.wikipedia.org/wiki/莫利塞大区"
+    }
+  ],
+  "layout": "大区面积 4,438 平方千米，西北临阿布鲁佐大区，西临拉齐奥大区，南界坎帕尼亚大区，东南临普利亚大区，东北界临亚得里亚海。首府为坎波巴索，全区分成坎波巴索省及伊塞尔尼亚省两个省份。大多数地区都由小城镇组成，分散于山区之间；其它重要城市包括泰尔莫利、韦纳夫罗、拉里诺及博亚诺，其中博亚诺曾是古代萨姆奈特人的首都。大区内有其中一间全世界历史最旧的制钟厂，称为阿格能，该厂现时还使用旧式方法制钟。",
+  "customs": "大区内有两个少数民族：一个是莫利塞克罗地亚人，当中有 2,500 人说塞尔维亚-克罗地亚语中的一种方言；另一个是莫利塞-阿尔巴尼亚人，他们另说阿尔巴尼亚语中的一种古代方言，这种语言跟现时亚得里亚海对岸民族所说的阿尔巴尼亚语有很大分别，莫利塞-阿尔巴尼亚人一般信奉正教（意大利阿尔巴尼亚礼天主教会）。",
+  "sights": [
+    {
+      "name": "坎波巴索",
+      "level": "首府城市",
+      "where": "大区中部",
+      "desc": "大区首府，二战期间为盟军地面部队基地，被加拿大士兵称为「枫叶城」。",
+      "source": "https://zh.wikipedia.org/wiki/莫利塞大区"
+    },
+    {
+      "name": "拿里路",
+      "level": "古镇",
+      "where": "山谷之中",
+      "desc": "在二战中免于摧毁的古老城镇，镇中心为南意大利最大的镇中心之一。",
+      "source": "https://zh.wikipedia.org/wiki/莫利塞大区"
+    },
+    {
+      "name": "阿格能制钟厂",
+      "level": "工业遗产",
+      "where": "阿格能",
+      "desc": "全世界历史最旧的制钟厂之一，现时仍使用旧式方法制钟。",
+      "source": "https://zh.wikipedia.org/wiki/莫利塞大区"
+    },
+    {
+      "name": "博亚诺",
+      "level": "古镇",
+      "where": "大区南部",
+      "desc": "古代萨姆奈特人的首都，为大区其它重要城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/莫利塞大区"
+    },
+    {
+      "name": "泰尔莫利",
+      "level": "城市",
+      "where": "亚得里亚海沿岸",
+      "desc": "大区沿海的重要城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/莫利塞大区"
+    },
+    {
+      "name": "韦纳夫罗",
+      "level": "城镇",
+      "where": "大区西部",
+      "desc": "大区其它重要城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/莫利塞大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-11-001",
+      "name": "坎波巴索省"
+    },
+    {
+      "adcode": "IT-11-002",
+      "name": "伊塞尔尼亚省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莫利塞大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莫利塞大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

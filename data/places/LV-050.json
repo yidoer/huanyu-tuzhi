@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-050",
+  "name": "库尔迪加市镇",
+  "alias": "Kuldīgas novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    21.9518,
+    56.8854
+  ],
+  "status": "草稿",
+  "summary": "库尔迪加市镇是拉脱维亚的市镇，位于该国西部，行政中心为库尔迪加。市镇面积 2,505.2 平方公里，2018 年人口 31,633 人。市镇设立于 2009 年，2021 年 7 月 1 日阿尔松加、斯克伦达两个市镇并入。",
+  "stats": {
+    "行政中心": "库尔迪加",
+    "面积": "2,505.2 平方千米",
+    "人口": "31,633（2018 年）",
+    "设立": "2009 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "库尔迪加市镇设立于 2009 年。2021 年 7 月 1 日，阿尔松加市镇和斯克伦达市镇合并至库尔迪加市镇；合并后的库尔迪加市镇与 2009 年之前的库尔迪加区范围相同。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "库尔迪加市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/库尔迪加市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "阿尔松加市镇和斯克伦达市镇合并至库尔迪加市镇，合并后的范围与 2009 年之前的库尔迪加区相同。",
+      "source": "https://zh.wikipedia.org/wiki/库尔迪加市镇"
+    }
+  ],
+  "layout": "库尔迪加市镇位于拉脱维亚西部，行政中心为库尔迪加。合并后的市镇与 2009 年之前的库尔迪加区范围相同。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "库尔迪加市政厅",
+      "level": "历史建筑",
+      "where": "库尔迪加",
+      "desc": "条目图集所配图片的说明为「库尔迪加市政厅」。",
+      "source": "https://zh.wikipedia.org/wiki/库尔迪加市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库尔迪加市镇",
+      "url": "https://zh.wikipedia.org/wiki/库尔迪加市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

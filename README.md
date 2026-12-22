@@ -3,7 +3,7 @@
 一部**可浏览的地理图志**：从中国河南省起步，逐级下钻到地级市与区县，
 记录各地的**名胜、风土、城市布局、历史文化、气候变迁**，最终扩展为覆盖世界的「地图」。
 
-> 项目位置：`C:\Users\34748\Documents\寰宇图志\`（独立项目，独立 git 仓库）
+> 在线访问：<https://huanyu-tuzhi-4z4.pages.dev/>　·　源码：<https://github.com/yidoer/huanyu-tuzhi>
 
 ---
 

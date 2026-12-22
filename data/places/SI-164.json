@@ -1,0 +1,68 @@
+{
+  "adcode": "SI-164",
+  "name": "塞米奇市镇",
+  "alias": "Semic",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.1443,
+    45.6516
+  ],
+  "status": "草稿",
+  "summary": "塞米奇是斯洛文尼亚东南部塞米奇市镇内的一个聚居地及其行政中心。当地属下卡尼奥拉传统地区，今属东南斯洛文尼亚统计区。德语称 Semitsch。",
+  "stats": {
+    "面积": "11.47 平方公里",
+    "人口": "2017（2012年）",
+    "海拔": "318.5 米",
+    "邮编": "8333 Semič"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该聚居地在13世纪首次被提及，当时白卡尼奥拉一直到库帕河一带被斯洛文尼亚和德国农民垦殖。其地名来自塞米奇城堡，它曾经矗立在聚居地上方的一座小山上。",
+  "timeline": [
+    {
+      "period": "13世纪",
+      "event": "塞米奇首次见于文献记载。",
+      "source": "https://zh.wikipedia.org/wiki/塞米奇"
+    },
+    {
+      "period": "1228年",
+      "event": "圣斯蒂芬教区教堂最早见于书面资料。",
+      "source": "https://zh.wikipedia.org/wiki/塞米奇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣斯蒂芬教区教堂",
+      "level": "宗教建筑",
+      "where": "塞米奇",
+      "desc": "塞米奇教区教堂献给圣斯蒂芬，属天主教新梅斯托教区。它最早是在可追溯到1228年的书面资料中提到的。",
+      "source": "https://zh.wikipedia.org/wiki/塞米奇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "塞米奇",
+      "url": "https://zh.wikipedia.org/wiki/塞米奇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Semic"
+}

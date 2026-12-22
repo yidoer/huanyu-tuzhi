@@ -1,0 +1,75 @@
+{
+  "adcode": "IE-OY",
+  "name": "奥法利郡",
+  "alias": "Offaly",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -7.6002,
+    53.2079
+  ],
+  "status": "草稿",
+  "summary": "奥法利郡位于爱尔兰岛中部，历史上属伦斯特省，1556 年设郡。设郡时以英王玛丽一世之夫菲利浦二世命名为「国王郡」，郡治初设于丹甘。面积 2,000 平方公里，2011 年人口 76,687 人，首府为塔拉莫尔。",
+  "stats": {
+    "郡治": "塔拉莫尔",
+    "面积": "2,000 平方千米（正文作 1,999）",
+    "人口": "76,687（2011 年）",
+    "省份": "伦斯特",
+    "车辆牌照": "OY"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1556 年设郡，并以英王玛丽一世的夫君菲利浦二世命名为 King's County，郡治设于丹甘（19 世纪前称 Philipstown）。首府今为塔拉莫尔。",
+  "timeline": [
+    {
+      "period": "1556 年",
+      "event": "奥法利设郡，以英王玛丽一世之夫菲利浦二世命名为 King's County，郡治设于丹甘（时称 Philipstown）。",
+      "source": "https://zh.wikipedia.org/wiki/奧法利郡"
+    }
+  ],
+  "layout": "位于爱尔兰岛中部，历史上属伦斯特省。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-OY-001",
+      "name": "Birr"
+    },
+    {
+      "adcode": "IE-OY-002",
+      "name": "Edenderry"
+    },
+    {
+      "adcode": "IE-OY-003",
+      "name": "塔拉莫尔"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥法利郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奧法利郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

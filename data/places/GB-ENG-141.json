@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-141",
+  "name": "沃里克郡",
+  "alias": "Warwickshire",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.5603,
+    52.3003
+  ],
+  "status": "草稿",
+  "summary": "华威郡-{zh-cn:，或作华威郡;zh-tw:，或音译沃里克郡;zh-hk:，或作华威郡、沃里克郡;}-（，缩写为Warks或Warwicks），英格兰西米德兰兹的郡，华威是郡治。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "華威郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8F%AF%E5%A8%81%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

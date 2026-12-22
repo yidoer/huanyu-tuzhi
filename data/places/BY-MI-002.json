@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-MI-002",
+  "name": "别列津诺",
+  "alias": "Byerazino",
+  "level": "city",
+  "parent": "BY-MI",
+  "center": [
+    29.0473,
+    53.8293
+  ],
+  "status": "草稿",
+  "summary": "别列津诺（；）是白俄罗斯中部明斯克州别列津诺区内的城市及该区的行政中心，位于首都明斯克以东94公里的别列津纳河畔，海拔高度147米，经济产业包括木材业和纺织业，2011年人口11,997。",
+  "stats": {
+    "人口": "11,997 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "别列津诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%AB%E5%88%97%E6%B4%A5%E8%AF%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

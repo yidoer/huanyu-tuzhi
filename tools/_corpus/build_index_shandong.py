@@ -53,6 +53,16 @@ def clean(x: str) -> str:
     x = re.sub(r"\[\[([^\]|]+)\|([^\]]+)\]\]", r"\2", x)
     x = re.sub(r"\[\[([^\]]+)\]\]", r"\1", x)
     x = re.sub(r"\{\{[^}]*\}\}", "", x)
+    # 行内 HTML 必须先折成文字，再统一去标签。表格里有一格写成
+    # 「[[驼山石窟]]，含<small>」，子项却写在下一行的 `*[[云门山石窟]]及石刻`
+    # （见 row_cells 的说明）。只去 `[[...]]` 而不管标签，名字会变成
+    # 「驼山石窟，含<small>」——半截标签会直接落进条目 JSON 并渲染到页面上
+    # （实际发生过，见 CHANGELOG 2026-11-26）。这里把标签整个去掉，再把因此
+    # 悬空的「，含」收尾一并去掉，得到名录里的正式名称「驼山石窟」；
+    # 子项「含云门山石窟及石刻」记在条目 sight 的 desc 里，不塞进名称。
+    x = re.sub(r"<br\s*/?>", "", x)
+    x = re.sub(r"<[^>]*>", "", x)               # 含半截的 `<small`、`</small>`
+    x = re.sub(r"[，,]\s*含\s*$", "", x)
     return re.sub(r"\s+", "", x)
 
 
@@ -63,6 +73,11 @@ def row_cells(r: str) -> list[str]:
     per line (`| cell`), while the 第七批/第八批 tail collapses them onto a single
     line with `||` separators (`| cell || cell || ...`). Parsing only the first form
     silently drops the last 34 sites.
+
+    Continuation lines starting with `*` are sub-item lists (大运河 has fifteen of
+    them, 驼山石窟 one); they are annotations on the name, not extra cells, and are
+    deliberately left out of the cell text — `clean()` copes with the half-open
+    `<small>` they leave behind.
     """
     if "||" in r:
         line = next((l for l in r.split("\n") if l.startswith("|")), "")

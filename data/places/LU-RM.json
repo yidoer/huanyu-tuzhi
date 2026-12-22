@@ -1,0 +1,100 @@
+{
+  "adcode": "LU-RM",
+  "name": "Canton Remich",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    6.313,
+    49.5467
+  ],
+  "status": "草稿",
+  "summary": "雷米希县是卢森堡东部的一个县，首府雷米希，属东部区。面积 127.87 平方千米，为全国第 11 位；2018 年人口 22,366 人（第 7）。全县由 8 个市镇组成，其中包括申根；境内最低点海拔 140 米，列全国第 2 名。",
+  "stats": {
+    "首府": "雷米希",
+    "面积": "127.87 平方千米（全国第 11 名）",
+    "人口": "22,366（2018 年，全国第 7 名）",
+    "选区": "东部区",
+    "市镇数": "8"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，雷米希县曾属于格雷文马赫区。2012 年 1 月 1 日，旧市镇比尔默朗日与韦伦施泰因（均来自雷米希县）并入市镇申根，扩张申根的法律于 2011 年 5 月 30 日获得通过。",
+  "timeline": [
+    {
+      "period": "2011 年 5 月 30 日",
+      "event": "扩张申根的法律获得通过。",
+      "source": "https://zh.wikipedia.org/wiki/雷米希县"
+    },
+    {
+      "period": "2012 年 1 月 1 日",
+      "event": "旧市镇比尔默朗日与韦伦施泰因并入市镇申根。",
+      "source": "https://zh.wikipedia.org/wiki/雷米希县"
+    }
+  ],
+  "layout": "雷米希县位于卢森堡东部，属东部区，首府为雷米希。全县由 8 个市镇组成：布斯、达尔海姆、伦宁根、蒙多夫莱班、雷米希、申根、施塔特布雷迪穆斯、瓦尔德布雷迪穆斯。境内最高点海拔 368 米（第 12 名），最低点海拔 140 米（第 2 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-RM-001",
+      "name": "布斯"
+    },
+    {
+      "adcode": "LU-RM-002",
+      "name": "Dalheim"
+    },
+    {
+      "adcode": "LU-RM-003",
+      "name": "Lenningen"
+    },
+    {
+      "adcode": "LU-RM-004",
+      "name": "Mondorf-les-Bains"
+    },
+    {
+      "adcode": "LU-RM-005",
+      "name": "Remich"
+    },
+    {
+      "adcode": "LU-RM-006",
+      "name": "申根"
+    },
+    {
+      "adcode": "LU-RM-007",
+      "name": "Stadtbredimus"
+    },
+    {
+      "adcode": "LU-RM-008",
+      "name": "Waldbredimus"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雷米希县",
+      "url": "https://zh.wikipedia.org/wiki/雷米希县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

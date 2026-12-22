@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-RP-031",
+  "name": "特里尔",
+  "alias": "Trier, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-RP",
+  "center": [
+    6.655,
+    49.7627
+  ],
+  "status": "草稿",
+  "summary": "特里尔（；），德国最古老的城市，位于莱茵兰-普法尔茨州西南部，摩泽尔河岸，靠近卢森堡边境。开埠于公元前16年，曾为罗马帝国四帝共治制时期西部凯撒（副皇帝）的驻节地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特里尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

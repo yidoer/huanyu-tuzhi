@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-FL-005",
+  "name": "于尔克",
+  "alias": "Urk",
+  "level": "city",
+  "parent": "NL-FL",
+  "center": [
+    5.4815,
+    52.6931
+  ],
+  "status": "草稿",
+  "summary": "于尔克（）是荷兰弗莱福兰省的一个市镇。于尔克原为须德海的一个小岛，1939年因须德海工程，连结于尔克岛与莱默的堤防完工，在填海造陆下，1942年于尔克已完全与东北圩田连为一体。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "于尔克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%8E%E5%B0%94%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

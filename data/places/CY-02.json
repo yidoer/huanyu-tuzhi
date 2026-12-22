@@ -1,0 +1,63 @@
+{
+  "adcode": "CY-02",
+  "name": "Limassol",
+  "alias": "",
+  "level": "province",
+  "parent": "196",
+  "center": [
+    32.9551,
+    34.7901
+  ],
+  "status": "草稿",
+  "summary": "利马索尔区位于塞浦路斯南部，由塞浦路斯共和国政府控制，主要城镇与区府为利马索尔。全区分为 6 个市镇和 106 个社区，2021 年 10 月 1 日人口 258,900 人；塞浦路斯英属基地区的一部分亚克罗提利位于该区南边。",
+  "stats": {
+    "所属国家": "塞浦路斯",
+    "区府": "利马索尔",
+    "人口": "258,900（2021 年 10 月 1 日）",
+    "市镇与社区": "6 个市镇、106 个社区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "利马索尔区位于塞浦路斯南部，由塞浦路斯共和国政府控制，主要城镇与区府为利马索尔；塞浦路斯英属基地区的一部分亚克罗提利位于该区南边。全区分为 6 个市镇和 106 个社区，已列出的市镇与社区包括利马索尔、下波莱米季亚两个市镇，以及法苏拉、奥莫佐斯等社区。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "亚克罗提利",
+      "level": "英属基地区",
+      "where": "利马索尔区南边",
+      "desc": "塞浦路斯英属基地区的一部分，位于利马索尔区南边。",
+      "source": "https://zh.wikipedia.org/wiki/利马索尔区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CYP ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CYP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利马索尔区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/利马索尔区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "Census of Population and Housing 2021, Preliminary Results",
+      "url": "https://www.cystat.gov.cy/en/PressRelease?id=66208",
+      "publisher": "塞浦路斯共和国统计局",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

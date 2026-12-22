@@ -7,6 +7,324 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (Europe content brought up to the China-region standard)
+
+Europe's entries now carry the same prose structure as the China region — the
+Bavaria entry renders 4,469 characters across 12 sections against Henan's 4,484
+across 11 — and the coverage gap has been narrowed from "province level only" to
+"both levels, partially".
+
+- **A generated layer for Europe, mirroring the architecture the China region
+  already uses.** `tools/build_europe_summary.py` fetches each unit's Chinese
+  Wikipedia article, takes the lead paragraph, cleans it and writes it to
+  `summary` with that article's URL recorded as an S2 source;
+  `tools/build_europe_stats.py` then lifts 面积/人口 out of that summary into
+  `stats`. Both are idempotent and only touch entries that have no content, so
+  they can be re-run as the backlog shrinks. First-level coverage went from 75%
+  to 93% for `summary` and 93% for `stats`; second-level from 0% to 37%/21%.
+- **`tools/qa_europe_summary.py`**, an audit of the generated layer's
+  *attribution*: it flags summaries that never name their own country or parent,
+  and summaries that mention a distant country the unit does not belong to.
+  `--clear` empties a suspect entry back to `待补充` while keeping its S0 boundary
+  source.
+- **`tools/fix_foreign_names.py`**, which resolves Chinese names from the
+  zh.wikipedia summary articles for countries where per-unit lookups fail
+  (`斯洛文尼亚市镇` carries all 212 municipality names with their Slovene
+  originals, `马耳他行政区划` all 68 local councils). It normalises the official
+  name — dropping `Občina `/`Muniċipalità `/`Општина ` prefixes, diacritics and
+  disambiguation suffixes — then matches, with a fuzzy prefix pass and an
+  en.wikipedia/Wikidata fallback using title variants such as
+  `X Municipality, Skopje`. 98 names recovered that per-unit lookup had missed.
+- **`tools/dedupe_fragments.py`**, **`tools/resync_europe.py`** and
+  **`tools/apply_name_fix.py`** — see the parallel-authoring fixes below.
+- **`tools/_europe_pending.json`**: 1,741 units that already have a Chinese name
+  but no prose, recorded so the backfill can resume from a list instead of being
+  recomputed.
+
+### Fixed (generated summaries were attributing places to the wrong country)
+
+Taken together these are the most dangerous class of defect this repository has
+hit: not a missing fact but a *plausible* wrong one, rendered exactly like a
+correct entry.
+
+- **Both Maltese Rabats were given Morocco's capital.** Malta has two localities
+  named Rabat, on Malta and on Gozo; both matched the article for Rabat,
+  Morocco, because the lead says "首都" and the place-word whitelist accepted
+  that as proof. The gate now **requires** the country or parent name to appear;
+  place-words only help when the name itself opens the lead.
+- **Same failure in five more places**, caught by the new audit and cleared:
+  「蒙大拿州」→ US Montana, 「策勒县」→ Xinjiang's Qira County, 「克莱沃县」→ a
+  Luxembourg canton, 「罗马人」→ the Roman *people*, 「拉基火山」→ an Icelandic
+  volcano, plus a dozen Swiss entries that resolved to German towns of the same
+  name.
+- **The audit itself had to be taught the difference between "wrong" and
+  "mentions it"**: Basilicata contains 「巴西」 (Brazil), Dogana contains 「加纳」
+  (Ghana), Chukotka genuinely faces the United States across the Bering Strait,
+  and "名称源自土耳其语" is etymology, not misattribution. Clearing on any of
+  these would delete true content, so neighbour context, etymology, nationality
+  adjectives and a false-friend list are all excluded.
+- **Infobox comments leaked into prose.** `{{Infobox settlement}}` contains
+  unbalanced `}}`, so brace-pairing terminated early and stranded half a comment
+  in the lead — a dozen Macedonian leads began
+  "Default is list if up to 5 items, coll if more than 5-->". Infoboxes are now
+  dropped by scanning lines from `{{` to `}}`, not by counting braces.
+- **`stats`人口 was capturing population density.** Austrian leads read
+  "总人口39601，人口密度87人/平方公里"; the loose pattern returned 87, which would
+  have labelled a 39,601-person district as 87 people. The pattern now requires
+  the number to be followed by 「人」 but not 「人/平方公里」, or by a comma
+  directly after 「总人口」.
+- **Two Maltese Rabats still collided after renaming**, because both were called
+  「拉巴特」. They are disambiguated by latitude — Gozo sits north of Malta — into
+  「拉巴特（戈佐）」 and 「拉巴特（马耳他）」.
+- **2298 generated summaries were traditional Chinese** straight from the wiki
+  lead; all converted to simplified, and the generator now converts before
+  writing.
+
+### Fixed (parallel authoring corrupted merged content in three ways)
+
+- **Two lanes wrote the same unit.** Fragments merge in filename order, so the
+  later file silently overwrote the earlier one — Russia's `RU-SPE`…`RU-UD` and
+  Croatia's `HR-13`…`HR-21` were each written twice. `dedupe_fragments.py` keeps
+  the richer fragment and moves it into the alphabetically-later file, making the
+  outcome independent of which lane finished first; `merge_europe_content.py`
+  now warns when one adcode appears in several fragments.
+- **Deletions never propagated.** The merger only unions, so when a subagent
+  removed a line it had decided was wrong, the line stayed in the entry forever —
+  which is how a self-invented "Pühtitsa Convent" survived in `EE-44` after its
+  author deleted it. `resync_europe.py` recomputes list fields wholesale from the
+  fragment while still merging `sources` by URL, so S0 boundary provenance is
+  never lost.
+- **`NAME_FIX` could not reach finished entries.** `write_place` deliberately
+  refuses to overwrite entries that have prose, so a correction added later never
+  landed — 13 Moldovan districts kept their Romanian names for exactly this
+  reason. `apply_name_fix.py` applies the table directly and syncs the `geo/`
+  feature names the map labels read.
+- **The fragment glob was too broad.** `SRC.glob("*.json")` also picked up other
+  lanes' scratch files whose top-level value was a list, crashing the merger with
+  `AttributeError: 'list' object has no attribute 'get'`. Narrowed to
+  `batch-*.json`.
+
+### Added (Europe drilled down to city/county level)
+
+Europe now behaves like China: `world → country → province → city`, with real
+boundaries and clickable maps at every level, not just country outlines.
+
+- **44 European countries carried to their second administrative level**, built
+  by `tools/build_europe.py`: 1,086 first-level units (Länder, régions,
+  regioni, comunidades, counties, cantons, län …) and 5,253 second-level units
+  (Kreise, départements, province, municipalities …). 461 new `geo/*.json`
+  files hold the simplified boundaries and every unit gets an entry under
+  `data/places/`. Vatican City has no geoBoundaries dataset, so it ships as an
+  entry without a boundary rather than a fabricated outline.
+- **A per-country level mapping, because geoBoundaries ADM numbering is not
+  comparable across countries.** In Germany the Kreise sit at ADM3 (ADM2 is the
+  38 Regierungsbezirke that only four Länder have); in Italy ADM1 is five
+  statistical macro-regions and the real regioni are ADM2; in Greece ADM1 is
+  eight decentralised administrations. The table in `build_europe.py` names,
+  per country, which ADM level is the province and which is the city, and why.
+  Countries whose next level is stale or abolished (Estonia's pre-2017
+  municipalities, Albania's 2000-abolished rrethe, Ukraine's 2006 raions) stop
+  at the level that is still real instead of publishing a superseded map.
+- **Site-local adcode scheme for foreign subdivisions**, documented in
+  `docs/数据规范.md`: country = ISO 3166-1 numeric; first level = ISO 3166-2
+  where the source provides it (`DE-BY`, `FR-IDF`), otherwise `{ISO2}-{nn}`;
+  second level = `{first-level code}-{nnn}`. Sequence numbers follow the
+  official names and are frozen in `tools/_europe_manifest.json`, so a rebuild
+  never moves a published URL.
+- **Chinese names resolved from Wikidata cross-language links**, batched 50
+  titles per request and cached per country: 3,223 of 6,416 units resolved.
+  Where no Chinese name could be verified the entry keeps the official name
+  (`Plovdiv`, `Osijek-Baranja`) instead of inventing a transliteration — the
+  never-fabricate rule applies to toponyms too.
+- **Content layer for 25 new European countries** (Austria, Belgium, Bulgaria,
+  Croatia, Cyprus, Denmark, Finland, Greece, Iceland, Ireland, Luxembourg,
+  Malta, Monaco, Montenegro, the Netherlands, Portugal, Romania, San Marino,
+  Serbia, Slovenia, North Macedonia, Bosnia and Herzegovina, Andorra,
+  Liechtenstein, Vatican City): summary, statistics, climate, history,
+  timeline, layout, customs, sights, people and foods, each adapted from the
+  Chinese Wikipedia article with per-item URLs. Merged by
+  `tools/merge_europe_content.py`, which refuses a fragment whose content has no
+  `sources` and never lowers an entry's maturity.
+- **`tools/qa_europe.py`**, a structural acceptance check that reads the
+  built index rather than individual files: the level chain must be consistent,
+  every province/city entry must have exactly one feature in its parent's
+  `geo/` file (and vice versa), content must carry sources with per-item URLs
+  for sights/people/timeline, and `已核实` must not rest on S2/S3 sources. It
+  also prints the Chinese-name coverage per country, so the known gaps in
+  official-name fallbacks stay visible instead of silently passing.
+- **`tools/check_europe_render.cjs`**, a browser regression that derives every
+  expectation from `data/index.json` instead of hardcoded codes: region count
+  must equal the number of child entries, labels must be Chinese, clicking must
+  change the hash, drilling to a leaf must show that place's name and must not
+  clear the map, and a country with no subdivisions must not request a boundary
+  that cannot exist (Vatican City).
+- **geoBoundaries attribution and per-country licensing** in `NOTICE`. gbOpen
+  has no single licence: some countries are public domain or CC0, others
+  CC BY 4.0, Etalab, DL-DE-BY, OGL or ODbL. Each entry's `sources` records the
+  licence, publisher and data year for its own boundary, and the ODbL-derived
+  `geo/` files are offered under ODbL rather than the site's content licence.
+
+### Fixed (three defects the Europe pipeline surfaced)
+
+- **Wikidata batch lookups were silently returning nothing.** `normalize=1` is
+  rejected when several titles are passed together with `sites=`; the API
+  answers `params-illegal` and the response has no `entities` key, so all 50
+  titles in that batch were cached as "no Chinese name" — the first German run
+  resolved 1 unit out of 444. Removed `normalize`, added `sitefilter`, and made
+  an API `error` raise instead of being recorded as a miss.
+- **Same-named units collided in the code manifest.** Slovenia's ADM2 contains
+  two features named `Maribor`; keyed by name alone the second overwrote the
+  first, leaving `SI-104` as an entry with no geometry — the map drew 213
+  regions for 214 child entries. Manifest keys now carry an occurrence suffix,
+  and `prune_orphans` deletes content-free entries whose boundary no longer
+  exists (an entry with prose is kept and reported instead).
+- **`BA-BRC*` broke the build.** The ISO 3166-2 code for Brčko District
+  contains an asterisk, which is a wildcard in Windows filenames, so writing
+  `data/places/BA-BRC*.json` raised `OSError Errno 22`. Codes are now filtered
+  to ASCII alphanumerics and hyphens — after the manifest lookup too, since a
+  bad code already stored in the manifest would otherwise pass straight through.
+- **Small units were simplified out of existence.** A fixed Douglas-Peucker
+  tolerance of 0.006° (about 660 m) is fine for a German Land and fatal for
+  Monaco's nine quarters or Hamburg's boroughs: the polygon collapsed below four
+  points, the feature was dropped, and the entry stayed in the child list while
+  the map could not draw it. The tolerance now scales with each shape's own
+  bounding-box diagonal (2%, floor 0.0002°), so small units survive.
+- **Duplicated source features produced duplicated entries.** geoBoundaries
+  splits some units into several polygons: Bremen and Bremerhaven each appear
+  twice in the German ADM3 set, and Norway, Portugal, Bulgaria, Switzerland,
+  Finland and Greece have the same pattern. Keyed by name they became two
+  entries per unit sharing one adcode, with the geometry drawn twice. Same-named
+  features are now merged into one MultiPolygon — an exclave is part of the
+  unit, so dropping it would lose area.
+- **Dense views had no labels at all.** `map.js` refused to label any flat map
+  with more than 40 regions (a rule written for the 177-country globe). With
+  European second-level units that meant Bavaria's 96 Kreise and Slovenia's 213
+  municipalities rendered completely unlabelled. Labels are now capped at the 30
+  largest regions that clear a minimum pixel area, so the major units are named
+  while small ones stay discoverable by hover and click.
+
+### Added (province-level content for Europe, and three tools the parallel work proved necessary)
+
+- **817 of 1,085 European first-level units now carry prose** (summary, statistics,
+  history, timeline, sights, people, food), up from 44 country entries only.
+  **Forty countries are complete at that level.** The three that are not —
+  North Macedonia 5/84, Malta 0/68, Slovenia 91/212 — are blocked by corpus, not
+  effort: 64 of North Macedonia's 84 municipalities, 33 of Malta's 68 local
+  councils and 121 of Slovenia's 212 municipalities have no Chinese Wikipedia
+  article, and this repository does not transliterate place names.
+- **`tools/qa_europe.py`** reads the built index rather than single entries, so it
+  sees what `validate.py` cannot: level-chain consistency, one `geo/` feature per
+  entry and vice versa, per-item sources, `已核实` never resting on S2/S3, plus
+  Chinese-name coverage per country, mojibake (`Ã`/`Â`) and duplicate names within
+  a country. The duplicate-name check found two "Sofia" provinces, two "Minsk"
+  entries and two "Maribor" entries.
+- **`tools/dedupe_fragments.py`** resolves the case where two parallel lanes wrote
+  the same unit: it keeps the richer fragment and writes it to the
+  alphabetically-later file, so the merge result is deterministic instead of
+  depending on which lane happened to finish last.
+- **`tools/resync_europe.py`** treats a fragment as the authority for derived
+  fields. `merge_europe_content.py` only unions, so a line a subagent *removed*
+  from its fragment survived in the entry forever — that is how a self-invented
+  "Pühtitsa Convent" stayed in `EE-44` after its author deleted it. Resync
+  recomputes list fields wholesale while preserving the skeleton's S0 boundary
+  source.
+- **`tools/apply_name_fix.py`** applies `NAME_FIX` to entries that already have
+  prose. `build_europe.py`'s `write_place` deliberately refuses to overwrite
+  content-bearing entries, so a name added to `NAME_FIX` afterwards never reached
+  them — 13 Moldovan districts kept their Romanian names for exactly this reason.
+  Every name in `NAME_FIX` was verified to exist as a zh.wikipedia title first.
+
+### Fixed (China-region acceptance: fabricated source URLs, wrong heritage claims, leaked HTML)
+
+A full acceptance pass over the China-region layer (3,299 entries) ran with a real
+browser, the local HTTP server and the local proxy, and turned up four classes of
+defect that no existing check caught. All are fixed here; each fix ships with the
+check that would have caught it.
+
+- **328 entries carried a fabricated `sources[].url`.** The climate generator
+  registered the Wikipedia article's transcluded `{{Weather box}}` as if it were a
+  page of its own, and built the URL by string concatenation:
+  `https://zh.wikipedia.org/wiki/{place}条目内_{Weather_box}（…）`. That page has
+  never existed — every one of the 328 returns 404 (probed through the proxy). A
+  citation that cannot be opened is worse than no citation: it claims verification
+  that did not happen. `tools/fix_climate_source_urls.py` replaces each with the
+  real article URL when that article is unambiguous and unique, points parent-city
+  citations at the parent city's article, and **deletes** the record when the bare
+  name is ambiguous across provinces (e.g. 朝阳区 in both 北京 and 吉林, where the
+  bare title is a disambiguation page — inventing a URL there would just create a
+  second wrong citation). All 242 replacement targets were probed and return 200
+  before the rewrite was applied. The 2,014 entries citing `Template:xxx气候数据`
+  are unaffected: those pages are real (probed 200) and stay.
+- **`220104` 长春市朝阳区 carried 北京市朝阳区's climate verbatim** (January mean
+  −3 °C, annual mean 12.9 °C, 582 mm) while its own cached article contains no
+  climate section at all — a name-collision in the climate fill step. Changchun's
+  January mean is near −15 °C, so this was a wrong fact, not just a wrong citation.
+  The field is now empty per the "leave it blank rather than invent it" rule. A
+  scan of all 1,817 distinct climate blocks found exactly one cross-province
+  identical pair, which was this one.
+- **`370781` 青州市 had a sight named `驼山石窟，含<small>`** — a half-open HTML tag
+  from the wikitext table, rendered straight onto the page. Root cause was in
+  `tools/_corpus/build_index_shandong.py`: `row_cells()` kept only lines starting
+  with `|`, so the cell's continuation line was dropped and `<small>` was left
+  unterminated; `clean()` then stripped `[[…]]` but not tags. Fixed in both places
+  (tags are removed, and a dangling `，含` left by the dropped continuation is
+  trimmed). The register index was rebuilt; the only two lines that changed are the
+  name. The sight now reads 驼山石窟, matching the official 第三批 list entry
+  (3-0046-4-005), with 含云门山石窟及石刻 moved into `desc`.
+  **`tools/validate.py` now rejects any HTML tag in any string field**, so this
+  class cannot come back silently. Falsified: re-inserting the defect makes
+  validate exit 1; reverting makes it exit 0.
+- **Three wrong national-heritage claims and one wrong person, found by the
+  content audit and corrected against the S1 registers:**
+  - `610400` 咸阳市 安国寺 was listed as 全国重点文物保护单位. The 咸阳市 wiki page
+    says so, but the Shaanxi register has no such entry and 渭城区 government pages
+    list it as a **渭城区文物保护单位 (1990-01)**. Downgraded, with the source moved
+    to the dedicated 安國寺 (咸陽) article.
+  - `610628` 富县 had one sight bundling 「开元寺塔、柏山寺塔、福严院塔、万凤塔」.
+    Three of those already exist as their own rows in the same entry, and 万凤塔
+    belongs to **洛川县**, not 富县 (it is correctly listed under `610629`). The
+    bundle is removed; 富县 now matches the register's five rows exactly.
+  - `610681` 子长市 listed 瓦窑堡会议旧址 and 北钟山石窟（钟山石窟） as separate
+    国保 alongside 瓦窑堡革命旧址 and 钟山石窟 — the same two units under variant
+    names. The variants are removed; `tools/dedupe_sights.py` now catches
+    name+level duplicates (deliberately not name-only: 140200 大同市 keeps both its
+    国保 and its 世界文化遗产 云冈石窟 rows, which differ in level and complement
+    each other).
+  - `130000` 河北省 listed 詹天佑 under `people`. The cited page mentions him only
+    as the engineer of the 京张铁路; he was born in 广东南海 with ancestral home in
+    江西婺源. The record is removed.
+- **`tools/check_sources_links.py`** (new) probes every `sources[].url` and
+  `images[].origin` through the proxy, with per-host grouping, dead-link detail and
+  a non-zero exit when the dead-link rate exceeds a threshold. `tools/region_scope.py`
+  (new) reports entry/source counts split by region, because the existing counters
+  (`xianyu_check.py`, `qa_sources.py`) are whole-repository and now include the
+  overseas lane.
+
+### Added (product shell, image pipeline, and a read-only API)
+
+- **A read-only HTTP API** (`tools/api.py`) layers addressable JSON over the
+  existing static data: `GET /places/{adcode}`, `/search`, `/sights`,
+  `/heritage`, `/meta` and `/health`. It changes no source files and has a
+  regression check (`tools/check_api.py`) asserting the externally-visible
+  contract (adcode echo, type filtering, 404 on a missing entry, license
+  declaration in `/meta`).
+- **Image optimization pipeline** (`tools/optimize_images.py`) with four
+  sub-commands (`--report`, `--convert`, `--prune`, `--check`). It re-encodes
+  local JPG/PNG entry images to WebP only when the result is smaller, rewrites
+  `images[].src` accordingly, and prunes the orphaned originals. The
+  `images[].origin` field is intentionally left untouched: it already holds the
+  external source URL per `fetch_images.py`, and recording a local path there
+  would become a dead link after pruning.
+- **Product-compliance pages** (`docs/隐私政策.md`, `docs/服务条款.md`,
+  `docs/联系我们.md`) and footer links to them from `index.html` and
+  `about.html`. The pages state plainly that the site collects no personal
+  data, that content is CC BY-SA 4.0, and that the maps are simplified,
+  non-audited geometry.
+- **Cloudflare deployment guide** (`docs/部署-Cloudflare.md`) and a `_headers`
+  security baseline for a Pages deployment, plus notes on gating the site
+  behind Cloudflare Access for private access. No credentials or deployment
+  state were committed.
+
 ### Fixed (the Pages deployment was incomplete)
 
 The project deployed on 2026-10-22 was missing every file the site links to for
@@ -1296,6 +1614,21 @@ exists.
 - **410422's 霸王鞭 carried an unverified「花鞭舞」alternate name.** The
   provincial listing is a third-batch (2011) item named 霸王鞭; the
   parenthetical was dropped.
+
+### Changed (public access and first GitHub release)
+
+- **Cloudflare Access removed; the site is public again.** The two self-hosted
+  Access applications that gated the whole site since 2026-10-22 —
+  `huanyu-tuzhi` for `huanyu-tuzhi-4z4.pages.dev` and `huanyu-tuzhi-wildcard`
+  for `*.huanyu-tuzhi-4z4.pages.dev` previews — were deleted on 2026-12-22.
+  Verified externally: `/` and `/data/index.json` return 200 with no redirect
+  to `cloudflareaccess.com`, and the account's Access app list is empty.
+  `docs/部署-Cloudflare.md` now records the public state and keeps the steps
+  for optionally re-enabling Access.
+- **Published as a public GitHub repository** at
+  <https://github.com/yidoer/huanyu-tuzhi> (code MIT, prose and structured
+  content CC BY-SA 4.0, images under their own licences; see `LICENSE`,
+  `LICENSE-CONTENT`, `NOTICE`).
 
 ## [1.6.2] - 2026-10-11
 

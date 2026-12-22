@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-152",
+  "name": "约克",
+  "alias": "York",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.0606,
+    53.9587
+  ],
+  "status": "草稿",
+  "summary": "约克（，），位于英国英格兰约克郡-亨伯区域北约克郡，英格兰的城市、单一管理区，位于乌斯河畔、利兹东北偏东，起初为盖尔人的居点，后为罗马人、盎格鲁人、丹麦人和诺曼人占领。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "约克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

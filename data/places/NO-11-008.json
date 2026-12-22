@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-11-008",
+  "name": "卡默于",
+  "alias": "Karmøy",
+  "level": "city",
+  "parent": "NO-11",
+  "center": [
+    5.2681,
+    59.2759
+  ],
+  "status": "草稿",
+  "summary": "卡默于（）是挪威罗加兰郡的市镇，行政中心为科珀维克镇。该市镇的大部分位于挪威语原名同名的卡姆岛上。市镇面积为230平方公里，人口数量为42,186人（2020年），人口密度为每平方公里192.2人。",
+  "stats": {
+    "面积": "230 平方千米",
+    "人口": "42,186 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡默于 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E9%BB%98%E4%BA%8E",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-09-006",
+  "name": "洛迪省",
+  "alias": "Lodi",
+  "level": "city",
+  "parent": "IT-09",
+  "center": [
+    9.5796,
+    45.2312
+  ],
+  "status": "草稿",
+  "summary": "洛迪省 （）是意大利伦巴第大区的一个省。面积782平方公里，2005年5月底人口209,874人。首府洛迪。下分60市镇。",
+  "stats": {
+    "面积": "782 平方千米",
+    "人口": "209,874 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "洛迪省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E8%BF%AA%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

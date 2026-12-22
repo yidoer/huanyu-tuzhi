@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-89",
+  "name": "利蒂亚",
+  "alias": "Litija",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.9196,
+    46.0563
+  ],
+  "status": "草稿",
+  "summary": "利蒂亚是斯洛文尼亚中部利蒂亚盆地的城镇，为利蒂亚市镇的行政中心，位于萨瓦河谷、首都卢布尔雅那以东，传统上属上卡尼奥拉地区，现属中萨瓦统计区。面积5.3平方公里，2013年人口6505人。",
+  "stats": {
+    "面积": "5.3 平方公里",
+    "人口": "6505（2013年）",
+    "人口密度": "1231 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "利蒂亚位于萨瓦河谷，城镇跨萨瓦河两岸。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣尼古拉斯堂区教堂",
+      "level": "宗教建筑",
+      "where": "利蒂亚",
+      "desc": "属天主教卢布尔雅那总教区，现有建筑建于1884年，并于1997年扩建。",
+      "source": "https://zh.wikipedia.org/wiki/利蒂亚"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "利蒂亚",
+      "url": "https://zh.wikipedia.org/wiki/利蒂亚",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

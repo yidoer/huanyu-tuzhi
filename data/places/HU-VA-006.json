@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-VA-006",
+  "name": "沙尔堡区",
+  "alias": "Sárvár",
+  "level": "city",
+  "parent": "HU-VA",
+  "center": [
+    16.9375,
+    47.2548
+  ],
+  "status": "草稿",
+  "summary": "沙尔堡区（），是匈牙利沃什州的一个区，总面积685.46平方公里，总人口38,684人（2011年），人口密度56人/平方公里。",
+  "stats": {
+    "面积": "685.46 平方千米",
+    "人口": "38,684 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "沙尔堡区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E5%B0%94%E5%A0%A1%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-3-020",
+  "name": "塔亚河畔魏德霍芬县",
+  "alias": "Waidhofen an der Thaya",
+  "level": "city",
+  "parent": "AT-3",
+  "center": [
+    15.3488,
+    48.8528
+  ],
+  "status": "草稿",
+  "summary": "塔亚河畔魏德霍芬县（）是奥地利下奥地利州所辖的一个县。总面积669.1平方公里，总人口28197，人口密度42人/平方公里（2001年）。",
+  "stats": {
+    "面积": "669.1 平方千米",
+    "人口": "28,197 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "塔亚河畔魏德霍芬县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E4%BA%9A%E6%B2%B3%E7%95%94%E9%AD%8F%E5%BE%B7%E9%9C%8D%E8%8A%AC%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

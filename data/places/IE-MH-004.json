@@ -1,0 +1,43 @@
+{
+  "adcode": "IE-MH-004",
+  "name": "纳文",
+  "alias": "Navan",
+  "level": "city",
+  "parent": "IE-MH",
+  "center": [
+    -6.7067,
+    53.6429
+  ],
+  "status": "草稿",
+  "summary": "纳文（爱尔兰语：、；）位于爱尔兰也是米斯郡的郡治。纳文的英语名称于1971年颁布。2006年，纳文市区人口共有3,166人。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "纳文 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E6%96%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

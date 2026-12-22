@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-IDF-006",
+  "name": "瓦兹河谷省",
+  "alias": "Val-d'Oise",
+  "level": "city",
+  "parent": "FR-IDF",
+  "center": [
+    2.1308,
+    49.0827
+  ],
+  "status": "草稿",
+  "summary": "瓦兹河谷省（，），或音译为瓦勒德瓦兹省，是法国法兰西岛大区所辖的省份。该省编号为95，属于巴黎的市郊地带。瓦兹河谷省的编号95不像法国其它省份那样按照字母顺序排列成的，其原因是它是1968年将塞纳-瓦兹省分裂后才建立的一个省。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦兹河谷省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%85%B9%E6%B2%B3%E8%B0%B7%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

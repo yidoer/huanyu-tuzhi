@@ -1,0 +1,152 @@
+{
+  "adcode": "FR-OCC",
+  "name": "Occitanie",
+  "alias": "",
+  "level": "province",
+  "parent": "250",
+  "center": [
+    2.1439,
+    43.7023
+  ],
+  "status": "草稿",
+  "summary": "法国南部的大区，2016 年 1 月 1 日由朗格多克-鲁西永与南比利牛斯两个大区合并设立，首府图卢兹，下辖 13 省，面积 72,724 平方千米，2016 年人口 5,808,435，为法国本土面积第二大的大区。",
+  "stats": {
+    "首府": "图卢兹",
+    "面积": "72,724 平方千米（法国第三大、本土第二大）",
+    "人口": "5,808,435（2016 年 1 月 1 日）",
+    "下辖省份": "13 个",
+    "人口密度": "80 人/平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2014 年，法国政府开始谋划行政区划改革方案，最终确定合并朗格多克-鲁西永与南部-比利牛斯两个大区。2016 年 1 月 1 日新的大区成立，并启用临时名称「朗格多克-鲁西永-南部-比利牛斯」；同年 6 月 24 日由地方议会确定改名为「奥克西塔尼」，9 月 28 日经法国最高行政法院批准正式通过。\n\n合并前的两个大区各有规模：朗格多克-鲁西永位于法国南部，别称「法国南部」，南邻加泰罗尼亚与地中海，面积 27,376 平方千米，人口 2,295,648，辖奥德省、加尔省、埃罗省、洛泽尔省及东比利牛斯省；南部-比利牛斯南与西班牙及安道尔接壤，面积 45,349 平方千米，人口 2,551,687，辖阿列日、阿韦龙、上加龙、热尔、洛特、上比利牛斯、塔恩、塔恩-加龙八省。",
+  "timeline": [
+    {
+      "period": "2014 年",
+      "event": "法国政府开始谋划行政区划改革，最终确定合并朗格多克-鲁西永与南部-比利牛斯两个大区。",
+      "source": "https://zh.wikipedia.org/wiki/奥克西塔尼大区"
+    },
+    {
+      "period": "2016 年 1 月 1 日",
+      "event": "新的大区正式成立，启用临时名称「朗格多克-鲁西永-南部-比利牛斯」。",
+      "source": "https://zh.wikipedia.org/wiki/奥克西塔尼大区"
+    },
+    {
+      "period": "2016 年 6 月 24 日",
+      "event": "由地方议会确定改名为「奥克西塔尼」。",
+      "source": "https://zh.wikipedia.org/wiki/奥克西塔尼大区"
+    },
+    {
+      "period": "2016 年 9 月 28 日",
+      "event": "「奥克西塔尼」一名正式通过法国最高行政法院批准。",
+      "source": "https://zh.wikipedia.org/wiki/奥克西塔尼大区"
+    }
+  ],
+  "layout": "大区位于法国南部，面积 72,724 平方千米，是法国第三大行政区、法国本土第二大，仅次于新阿基坦大区和法属圭亚那。境域由四部分构成：西部的阿基坦盆地（热尔省、上比利牛斯省北部、阿列日省北部、上加龙省中部和北部、塔恩-加龙省中部和西部、塔恩省西部、洛特省南部）、南部的比利牛斯山脉、北部的中央高原（阿韦龙省、洛泽尔省、洛特省中部和北部等），以及东部的地中海盆地。它与新阿基坦大区、奥弗涅-罗纳-阿尔卑斯大区、普罗旺斯-阿尔卑斯-蓝色海岸大区接壤，南部与西班牙、安道尔相邻。人口分布极不均衡：有图卢兹与蒙彼利埃两个重要的大都市、相对密集的地中海沿岸人口，也有属于「空心地带」的农村地区。大区议会的总部、行政机构和总办事处设在图卢兹，议会全体会议则在蒙彼利埃举行；最大城市图卢兹同时也是首府，第二大都市蒙彼利埃保留了多个行政机构。",
+  "customs": "大区在历史与文化上属于奥克西塔尼亚地区，这一地区历史上通用奥克语；法国地理学当中的「奥克西塔尼亚」泛指包括普罗旺斯和阿基坦在内的整个法国南方地区。区内文化并不单一：西部受法国西南部的文化和烹饪影响，沿海省份则主要受法国东南部的地中海文化影响。",
+  "sights": [
+    {
+      "name": "加尔桥",
+      "level": "罗马时代建筑",
+      "where": "大区境内",
+      "desc": "罗马时代兴建的桥梁，是大区条目的图示景观。",
+      "source": "https://zh.wikipedia.org/wiki/奥克西塔尼大区"
+    },
+    {
+      "name": "富瓦城堡",
+      "level": "城堡",
+      "where": "阿列日省富瓦",
+      "desc": "见于大区条目「名称由来」一节的城堡；富瓦为阿列日省省会。",
+      "source": "https://zh.wikipedia.org/wiki/奥克西塔尼大区"
+    }
+  ],
+  "people": [
+    {
+      "name": "卡萝尔·德尔加",
+      "era": "当代",
+      "note": "社会党人，现任大区区域委员会主席。",
+      "source": "https://zh.wikipedia.org/wiki/奥克西塔尼大区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FR-OCC-001",
+      "name": "阿列日省"
+    },
+    {
+      "adcode": "FR-OCC-002",
+      "name": "奥德省"
+    },
+    {
+      "adcode": "FR-OCC-003",
+      "name": "阿韦龙省"
+    },
+    {
+      "adcode": "FR-OCC-004",
+      "name": "加尔省"
+    },
+    {
+      "adcode": "FR-OCC-005",
+      "name": "热尔省"
+    },
+    {
+      "adcode": "FR-OCC-006",
+      "name": "上加龙省"
+    },
+    {
+      "adcode": "FR-OCC-007",
+      "name": "上比利牛斯省"
+    },
+    {
+      "adcode": "FR-OCC-008",
+      "name": "埃罗省"
+    },
+    {
+      "adcode": "FR-OCC-009",
+      "name": "洛特省"
+    },
+    {
+      "adcode": "FR-OCC-010",
+      "name": "洛泽尔省"
+    },
+    {
+      "adcode": "FR-OCC-011",
+      "name": "东比利牛斯省"
+    },
+    {
+      "adcode": "FR-OCC-012",
+      "name": "塔恩省"
+    },
+    {
+      "adcode": "FR-OCC-013",
+      "name": "塔恩-加龙省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM1（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥克西塔尼大区",
+      "url": "https://zh.wikipedia.org/wiki/奥克西塔尼大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

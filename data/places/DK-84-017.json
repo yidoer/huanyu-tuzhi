@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-84-017",
+  "name": "海尔斯市镇",
+  "alias": "Halsnæs",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    11.9927,
+    55.9646
+  ],
+  "status": "草稿",
+  "summary": "海尔斯市镇（）是丹麦的一个市镇，位于西兰岛东北部，西临罗斯基勒湾，东临阿勒湖，属首都大区。面积121.19平方公里，2009年人口31,013人。",
+  "stats": {
+    "面积": "121.19 平方千米",
+    "人口": "31,013 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海尔斯市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%B0%94%E6%96%AF%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

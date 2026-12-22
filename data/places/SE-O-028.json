@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-O-028",
+  "name": "乌鲁斯特岛",
+  "alias": "Orust",
+  "level": "city",
+  "parent": "SE-O",
+  "center": [
+    11.6426,
+    58.1631
+  ],
+  "status": "草稿",
+  "summary": "乌鲁斯特岛（）是瑞典第三大岛屿，与瑞典大陆和雪恩岛分隔，位于布胡斯。乌鲁斯特岛和附近小岛屿组成西约塔兰省乌鲁斯特市镇。这岛长久以来都是造船中心，制造的悠闲船只享誉国际。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌鲁斯特岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%B2%81%E6%96%AF%E7%89%B9%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

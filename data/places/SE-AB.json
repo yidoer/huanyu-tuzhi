@@ -1,0 +1,167 @@
+{
+  "adcode": "SE-AB",
+  "name": "斯德哥尔摩省",
+  "alias": "Stockholms län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    18.1485,
+    59.4773
+  ],
+  "status": "草稿",
+  "summary": "斯德哥尔摩省位于瑞典东海岸，以波罗的海和梅拉伦湖为界，与南曼兰省和乌普萨拉省相邻。面积 6519 平方千米，2006 年人口 191.8 万，为全国人口最多的省份。首府斯德哥尔摩同时是瑞典首都。",
+  "stats": {
+    "首府": "斯德哥尔摩",
+    "面积": "6519 平方千米（全国第 16 位）",
+    "人口": "1,918,104（2006 年 12 月 31 日，全国第 1 位）",
+    "建立时间": "1714 年",
+    "市镇数": "26 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1714 年",
+      "event": "斯德哥尔摩省设立。",
+      "source": "https://zh.wikipedia.org/wiki/斯德哥尔摩省"
+    }
+  ],
+  "layout": "斯德哥尔摩省以波罗的海和梅拉伦湖为界，与南曼兰省和乌普萨拉省相邻。全省划分为 26 个市镇，除首府斯德哥尔摩外，胡丁厄、纳卡、南泰利耶、布特许尔卡与哈宁厄等市镇人口较多；北泰利耶市镇面积 2015 平方千米，是省内面积最大的市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-AB-001",
+      "name": "布特许尔卡市镇"
+    },
+    {
+      "adcode": "SE-AB-002",
+      "name": "Danderyd"
+    },
+    {
+      "adcode": "SE-AB-003",
+      "name": "埃克勒市镇"
+    },
+    {
+      "adcode": "SE-AB-004",
+      "name": "哈宁厄市镇"
+    },
+    {
+      "adcode": "SE-AB-005",
+      "name": "胡丁厄市镇"
+    },
+    {
+      "adcode": "SE-AB-006",
+      "name": "耶尔费拉市镇"
+    },
+    {
+      "adcode": "SE-AB-007",
+      "name": "利丁厄市镇"
+    },
+    {
+      "adcode": "SE-AB-008",
+      "name": "纳卡市镇"
+    },
+    {
+      "adcode": "SE-AB-009",
+      "name": "北泰利耶市镇"
+    },
+    {
+      "adcode": "SE-AB-010",
+      "name": "尼克旺"
+    },
+    {
+      "adcode": "SE-AB-011",
+      "name": "尼奈斯港"
+    },
+    {
+      "adcode": "SE-AB-012",
+      "name": "塞勒姆"
+    },
+    {
+      "adcode": "SE-AB-013",
+      "name": "锡格蒂纳市镇"
+    },
+    {
+      "adcode": "SE-AB-014",
+      "name": "索伦蒂纳市镇"
+    },
+    {
+      "adcode": "SE-AB-015",
+      "name": "索尔纳市镇"
+    },
+    {
+      "adcode": "SE-AB-016",
+      "name": "斯德哥尔摩"
+    },
+    {
+      "adcode": "SE-AB-017",
+      "name": "Sundbyberg"
+    },
+    {
+      "adcode": "SE-AB-018",
+      "name": "南泰利耶市镇"
+    },
+    {
+      "adcode": "SE-AB-019",
+      "name": "蒂勒瑟市镇"
+    },
+    {
+      "adcode": "SE-AB-020",
+      "name": "泰比市镇"
+    },
+    {
+      "adcode": "SE-AB-021",
+      "name": "乌普兰斯韦斯比市镇"
+    },
+    {
+      "adcode": "SE-AB-022",
+      "name": "乌普兰斯布罗市镇"
+    },
+    {
+      "adcode": "SE-AB-023",
+      "name": "瓦伦蒂纳市镇"
+    },
+    {
+      "adcode": "SE-AB-024",
+      "name": "瓦克斯霍尔姆"
+    },
+    {
+      "adcode": "SE-AB-025",
+      "name": "韦姆德市镇"
+    },
+    {
+      "adcode": "SE-AB-026",
+      "name": "Österåker"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯德哥尔摩省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯德哥尔摩省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,337 @@
+{
+  "adcode": "NL-GE",
+  "name": "海尔德兰省",
+  "alias": "Gelderland",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    5.9391,
+    52.0617
+  ],
+  "status": "草稿",
+  "summary": "海尔德兰省位于荷兰中部，东部与德国接壤，首府阿纳姆，最大城市奈梅亨。就土地面积而言是荷兰最大的省（陆地 4,975 平方千米）。2005 年人口 1,970,865 人，全省传统上分为费吕沃、贝蒂沃与阿赫特胡克三个区域。",
+  "stats": {
+    "首府": "阿纳姆",
+    "面积": "陆地 4,975 平方千米、水域 161 平方千米（土地面积全国第 1 位）",
+    "人口": "1,970,865（2005 年）；1,975,704（2006 年），密度 397 人/平方千米",
+    "最大城市": "奈梅亨",
+    "宗教": "新教 31%、天主教 29%（1999 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "海尔德兰省现在的版图承袭历史三个公国的领地。11 世纪海尔德兰开始有国家组织的出现，当时是神圣罗马帝国下属的一个公国，版图包含了现代的林堡省以及位于德国北莱茵-威斯特法伦州的克莱沃县。\n\n1543 年，哈布斯堡王朝因为继承勃艮地的遗产而把该地并入版图；尽管不是人口稠密的地区，海尔德兰也是耳熟能详的「七省联盟」成员之一。\n\n第二次世界大战期间，该省是荷兰战况相当惨烈的地区，市场花园行动是此战著名的战役之一。",
+  "timeline": [
+    {
+      "period": "11 世纪",
+      "event": "海尔德兰开始有国家组织的出现，为神圣罗马帝国下属的一个公国，版图包含现代的林堡省与德国北莱茵-威斯特法伦州的克莱沃县。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    },
+    {
+      "period": "1543 年",
+      "event": "哈布斯堡王朝因继承勃艮地的遗产而把海尔德兰并入版图，该地亦为「七省联盟」成员之一。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    },
+    {
+      "period": "第二次世界大战期间",
+      "event": "该省是荷兰战况相当惨烈的地区，市场花园行动是此战著名的战役之一。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    },
+    {
+      "period": "2000 年 1 月 1 日",
+      "event": "Hoevelaken 被并入奈凯尔克（Nijkerk）。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    },
+    {
+      "period": "2005 年 1 月 1 日",
+      "event": "一批市镇被取消并并入邻近市镇，另有多组市镇合并后重新命名，如贝尔克兰、布龙克霍斯特、蒙特弗兰、旧艾瑟尔斯特雷克与东海尔勒。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    }
+  ],
+  "layout": "海尔德兰位于荷兰中部，东部与德国接壤，相邻的省份有上艾瑟尔省、弗莱福兰省、乌得勒支省、南荷兰省、林堡省与北布拉班特省。全省传统上分成三个区域：北部的费吕沃、西南部的贝蒂沃，以及东部的阿赫特胡克（字面意思即「后面的街角」，又称赫拉夫斯哈普）。就土地面积而言海尔德兰是荷兰最大的省，但若包括水域面积则弗里斯兰省位居第一。首府为阿纳姆，最大的城市是奈梅亨，另外两个较小的重要城市是阿珀尔多伦和埃德。2000 年 1 月 1 日 Hoevelaken 被并入奈凯尔克，2005 年 1 月 1 日又有一批市镇被取消并入邻近市镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "阿纳姆",
+      "level": "首府",
+      "where": "省境中部",
+      "desc": "海尔德兰省首府，国王专员为 Clemens Cornielje。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    },
+    {
+      "name": "奈梅亨",
+      "level": "最大城市",
+      "where": "省境东南部",
+      "desc": "海尔德兰省最大的城市。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    },
+    {
+      "name": "费吕沃",
+      "level": "自然区域",
+      "where": "省境北部",
+      "desc": "海尔德兰传统三区之一，位于省境北部。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    },
+    {
+      "name": "贝蒂沃",
+      "level": "自然区域",
+      "where": "省境西南部",
+      "desc": "海尔德兰传统三区之一，位于省境西南部。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    },
+    {
+      "name": "阿赫特胡克",
+      "level": "自然区域",
+      "where": "省境东部",
+      "desc": "海尔德兰传统三区之一，位于省境东部，字面意思即「后面的街角」，又称赫拉夫斯哈普。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    },
+    {
+      "name": "阿梅索耶城堡",
+      "level": "城堡",
+      "where": "海尔德兰省",
+      "desc": "海尔德兰省拥有许多古典欧洲城堡，包括水城堡、防御型城堡等；阿梅索耶城堡为其中之一，部分城堡归属于 Geldersch Landschap & Kasteelen 组织，由此组织统一修缮和维护。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    }
+  ],
+  "people": [
+    {
+      "name": "Clemens Cornielje",
+      "era": "现任",
+      "note": "海尔德兰省国王专员。",
+      "source": "https://zh.wikipedia.org/wiki/海尔德兰省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-GE-001",
+      "name": "Aalten"
+    },
+    {
+      "adcode": "NL-GE-002",
+      "name": "Apeldoorn"
+    },
+    {
+      "adcode": "NL-GE-003",
+      "name": "阿纳姆"
+    },
+    {
+      "adcode": "NL-GE-004",
+      "name": "Barneveld"
+    },
+    {
+      "adcode": "NL-GE-005",
+      "name": "贝赫和达尔村"
+    },
+    {
+      "adcode": "NL-GE-006",
+      "name": "贝尔克兰"
+    },
+    {
+      "adcode": "NL-GE-007",
+      "name": "Beuningen"
+    },
+    {
+      "adcode": "NL-GE-008",
+      "name": "布龙克霍斯特"
+    },
+    {
+      "adcode": "NL-GE-009",
+      "name": "Brummen"
+    },
+    {
+      "adcode": "NL-GE-010",
+      "name": "Buren"
+    },
+    {
+      "adcode": "NL-GE-011",
+      "name": "屈伦博赫"
+    },
+    {
+      "adcode": "NL-GE-012",
+      "name": "杜斯伯格"
+    },
+    {
+      "adcode": "NL-GE-013",
+      "name": "Doetinchem"
+    },
+    {
+      "adcode": "NL-GE-014",
+      "name": "德鲁登"
+    },
+    {
+      "adcode": "NL-GE-015",
+      "name": "Duiven"
+    },
+    {
+      "adcode": "NL-GE-016",
+      "name": "Ede"
+    },
+    {
+      "adcode": "NL-GE-017",
+      "name": "Elburg"
+    },
+    {
+      "adcode": "NL-GE-018",
+      "name": "Epe"
+    },
+    {
+      "adcode": "NL-GE-019",
+      "name": "Ermelo"
+    },
+    {
+      "adcode": "NL-GE-020",
+      "name": "哈尔德韦克"
+    },
+    {
+      "adcode": "NL-GE-021",
+      "name": "哈特姆"
+    },
+    {
+      "adcode": "NL-GE-022",
+      "name": "Heerde"
+    },
+    {
+      "adcode": "NL-GE-023",
+      "name": "Heumen"
+    },
+    {
+      "adcode": "NL-GE-024",
+      "name": "灵厄瓦尔德"
+    },
+    {
+      "adcode": "NL-GE-025",
+      "name": "Lochem"
+    },
+    {
+      "adcode": "NL-GE-026",
+      "name": "马斯德里尔"
+    },
+    {
+      "adcode": "NL-GE-027",
+      "name": "Montferland"
+    },
+    {
+      "adcode": "NL-GE-028",
+      "name": "Neder-Betuwe"
+    },
+    {
+      "adcode": "NL-GE-029",
+      "name": "Nijkerk"
+    },
+    {
+      "adcode": "NL-GE-030",
+      "name": "奈梅亨"
+    },
+    {
+      "adcode": "NL-GE-031",
+      "name": "Nunspeet"
+    },
+    {
+      "adcode": "NL-GE-032",
+      "name": "Oldebroek"
+    },
+    {
+      "adcode": "NL-GE-033",
+      "name": "东格尔雷"
+    },
+    {
+      "adcode": "NL-GE-034",
+      "name": "旧埃瑟尔斯德雷克"
+    },
+    {
+      "adcode": "NL-GE-035",
+      "name": "上贝蒂沃"
+    },
+    {
+      "adcode": "NL-GE-036",
+      "name": "Putten"
+    },
+    {
+      "adcode": "NL-GE-037",
+      "name": "Renkum"
+    },
+    {
+      "adcode": "NL-GE-038",
+      "name": "Rheden"
+    },
+    {
+      "adcode": "NL-GE-039",
+      "name": "罗赞达尔"
+    },
+    {
+      "adcode": "NL-GE-040",
+      "name": "Scherpenzeel"
+    },
+    {
+      "adcode": "NL-GE-041",
+      "name": "蒂尔"
+    },
+    {
+      "adcode": "NL-GE-042",
+      "name": "Voorst"
+    },
+    {
+      "adcode": "NL-GE-043",
+      "name": "Wageningen"
+    },
+    {
+      "adcode": "NL-GE-044",
+      "name": "西贝蒂沃"
+    },
+    {
+      "adcode": "NL-GE-045",
+      "name": "西马斯恩瓦尔"
+    },
+    {
+      "adcode": "NL-GE-046",
+      "name": "威斯特福特"
+    },
+    {
+      "adcode": "NL-GE-047",
+      "name": "Wijchen"
+    },
+    {
+      "adcode": "NL-GE-048",
+      "name": "Winterswijk"
+    },
+    {
+      "adcode": "NL-GE-049",
+      "name": "Zaltbommel"
+    },
+    {
+      "adcode": "NL-GE-050",
+      "name": "Zevenaar"
+    },
+    {
+      "adcode": "NL-GE-051",
+      "name": "Zutphen"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海尔德兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/海尔德兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,177 @@
+{
+  "adcode": "ES-18",
+  "name": "阿斯图里亚斯自治区",
+  "alias": "Principado de Asturias",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -5.9935,
+    43.2924
+  ],
+  "status": "草稿",
+  "summary": "阿斯图里亚斯自治区正式名称为阿斯图里亚斯亲王国，是西班牙的单省自治区，北向坎塔布里亚海，南接卡斯蒂利亚-莱昂，西邻加利西亚，东连坎塔布里亚。首府奥维耶多，最大城市为港城希洪。面积 10604 平方千米，2017 年人口 103.5 万。",
+  "stats": {
+    "首府": "奥维耶多",
+    "最大城市": "希洪",
+    "面积": "10,604 平方千米",
+    "人口": "1,034,960（2017 年，占西班牙 2.4%）",
+    "成立": "1982 年 1 月 11 日"
+  },
+  "climate": {
+    "类型": "柯本气候分类法下大部分为海洋性气候（Cfb），也有地中海气候（Csb），雨水充沛，被称为「绿色海岸」（Costa Verde）",
+    "气温": "奥维耶多 1981—2010 年平均气温 13.3 °C，1 月平均 8.3 °C，8 月平均 19.1 °C",
+    "降水": "奥维耶多年降水量 960 毫米、年日照 1756 小时；希洪 1971—2000 年年降水量 971 毫米"
+  },
+  "admin": "",
+  "history": "711 年，阿拉伯帝国倭马亚王朝的军队入侵伊比利亚半岛，整个半岛只有阿斯图里亚斯未被征服。当时有个叫佩拉约的西哥特贵族逃到这里，聚集山民揭竿而起，建立了阿斯图里亚斯王国。722 年，他们在欧罗巴山背后的科瓦东加用大石块扔向从狭窄山沟进犯的摩尔人，打了一个大胜仗，这是基督徒首次战胜摩尔人，揭开了光复运动的序幕；这场运动前后持续近 800 年，直到 1492 年才胜利结束，实现了西班牙的统一。人们把阿斯图里亚斯誉为「光复运动的策源地」「西班牙民族主义的摇篮」，佩拉约就是西班牙王室的鼻祖，历代西班牙王储都被授予阿斯图里亚斯亲王的头衔，立储仪式就在科瓦东加举行。\n\n18 世纪，阿斯图里亚斯开始发展煤炭工业，成为全国的采煤基地，产业工人的力量也迅速壮大。西班牙内战爆发前的 1934 年，以矿工为主举行了武装起义，控制了奥维耶多等大片地区；1936 年内战爆发，工人武装组织与佛朗哥指挥的军队进行了一年多的战争，并建立独立的阿斯图里亚斯和莱昂主权委员会。1982 年 1 月 11 日，阿斯图里亚斯正式成为西班牙的自治区。",
+  "timeline": [
+    {
+      "period": "711 年",
+      "event": "倭马亚王朝军队入侵伊比利亚半岛，整个半岛只有阿斯图里亚斯未被征服。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "period": "722 年",
+      "event": "佩拉约率众在科瓦东加战胜摩尔人，基督徒首次战胜摩尔人，揭开光复运动序幕。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "period": "1492 年",
+      "event": "光复运动持续近 800 年后胜利结束，实现西班牙的统一。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "period": "18 世纪",
+      "event": "阿斯图里亚斯开始发展煤炭工业，成为全国的采煤基地。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "period": "1934 年",
+      "event": "以矿工为主举行武装起义，控制了奥维耶多等大片地区。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "period": "1982 年 1 月 11 日",
+      "event": "阿斯图里亚斯正式成为西班牙的自治区。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    }
+  ],
+  "layout": "自治区东西沿海岸伸展，北向坎塔布里亚海、南接卡斯蒂利亚-莱昂自治区、西邻加利西亚自治区、东连坎塔布里亚自治区；4/5 的面积为山地，欧罗巴山为最高峰，顶峰海拔 2648 米，与大海仅 30 公里之隔，坎塔布连山脉是阿斯图里亚斯和莱昂省的天然分界线。海岸线甚长，有许多干净的沙滩，多被悬崖包围。首府奥维耶多，最大城市为港城希洪，全自治区近半的人口集中在这两大城市；阿斯图里亚斯机场是区内唯一的国际机场，距阿维莱斯 15 公里、希洪 40 公里、奥维耶多 47 公里。",
+  "customs": "旅游业以海滩、山峦和众多名胜古迹著称，尤以阿斯图里亚斯美食闻名于世；本地丰富的农畜产品和渔产为美食提供原料，最有历史的名菜是法瓦达（Fabada），奶酪也是名产，种类超过 20 种，鲑鱼和贝类海鲜相当有名，传统饮料是苹果酒（Sidra）。区内多橡树、栗树、松树和苹果树，苹果产量很大，酿造的苹果酒闻名全国；林业和以奶牛、肉牛为主的畜牧业相当发达。",
+  "sights": [
+    {
+      "name": "欧罗巴山",
+      "level": "山峰",
+      "where": "阿斯图里亚斯自治区",
+      "desc": "自治区最高峰，顶峰海拔 2648 米，与大海仅 30 公里之隔。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "name": "寂静的沙滩（Playa del Silencio）",
+      "level": "海滩",
+      "where": "阿斯图里亚斯海岸",
+      "desc": "自治区海岸线甚长、沙滩众多，这是条目举出的著名例子；大部分沙滩都很干净，被悬崖包围。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "name": "奥斯卡·尼迈耶国际文化中心",
+      "level": "文化中心",
+      "where": "阿维莱斯河口",
+      "desc": "阿维莱斯河口附近建有一座国际性文化中心。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "name": "科瓦东加",
+      "level": "历史遗址",
+      "where": "欧罗巴山",
+      "desc": "722 年基督徒在此首次战胜摩尔人，揭开光复运动序幕；西班牙王储的立储仪式就在这个具有历史意义的小村庄举行。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "name": "奥维耶多",
+      "level": "首府城市",
+      "where": "阿斯图里亚斯自治区",
+      "desc": "自治区首府，奥维耶多大学是该地区唯一的大学；全自治区近半人口集中在奥维耶多与希洪两城。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "name": "希洪",
+      "level": "城市",
+      "where": "阿斯图里亚斯自治区",
+      "desc": "自治区最大城市，是一座港城。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "霍维利亚诺斯",
+      "era": "1744—1811 年",
+      "note": "新古典主义政治家、作家、哲学家。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "name": "塞韦罗·奥乔亚",
+      "era": "1905—1993 年",
+      "note": "1959 年诺贝尔医学奖得主。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "name": "费尔南多·阿隆索",
+      "era": "1981 年出生",
+      "note": "一级方程式赛车车手，2005 年和 2006 年 F1 世界车手冠军。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    },
+    {
+      "name": "莱蒂西亚",
+      "era": "",
+      "note": "奥维耶多人，国王费利佩六世之妻，平民王后。",
+      "source": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "法瓦达（Fabada）",
+      "note": "阿斯图里亚斯最有历史的名菜。"
+    },
+    {
+      "name": "阿斯图里亚斯奶酪",
+      "note": "当地名产，种类超过 20 种。"
+    },
+    {
+      "name": "苹果酒（Sidra）",
+      "note": "本地传统饮料，以区内大量出产的苹果酿造，闻名全国。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "ES-18-001",
+      "name": "Asturias"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿斯图里亚斯自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿斯图里亚斯自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

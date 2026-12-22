@@ -1,0 +1,88 @@
+{
+  "adcode": "IE-SO",
+  "name": "斯莱戈郡",
+  "alias": "Sligo",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -8.6235,
+    54.1575
+  ],
+  "status": "草稿",
+  "summary": "斯莱戈郡位于爱尔兰岛西北海岸，历史上属康诺特省。面积 1,837 平方公里，2022 年人口 70,198 人。斯莱戈既是郡内行政首府也是最大城镇，郡政由郡议会执掌。此地以布尔本山闻名，是爱尔兰非常独特的自然景观。",
+  "stats": {
+    "郡治": "斯莱戈",
+    "面积": "1,837 平方千米",
+    "人口": "70,198（2022 年）",
+    "省份": "康诺特",
+    "车辆牌照": "SO"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "斯莱戈郡于 1585 年由爱尔兰副勋爵亨利·西德尼建立，但直到 1603 年九年战争的混乱结束才正式成立。",
+  "timeline": [
+    {
+      "period": "1585 年",
+      "event": "爱尔兰副勋爵亨利·西德尼建立斯莱戈郡。",
+      "source": "https://zh.wikipedia.org/wiki/斯萊戈郡"
+    },
+    {
+      "period": "1603 年",
+      "event": "九年战争结束，斯莱戈郡正式成立。",
+      "source": "https://zh.wikipedia.org/wiki/斯萊戈郡"
+    }
+  ],
+  "layout": "位于爱尔兰岛西北海岸。斯莱戈是郡内行政首府以及最大的城镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "布尔本山",
+      "level": "自然景观",
+      "where": "斯莱戈郡",
+      "desc": "条目称此地以布尔本山闻名，是爱尔兰非常独特的自然景观。",
+      "source": "https://zh.wikipedia.org/wiki/斯萊戈郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-SO-001",
+      "name": "Ballymote—Tobercurry"
+    },
+    {
+      "adcode": "IE-SO-002",
+      "name": "斯莱戈"
+    },
+    {
+      "adcode": "IE-SO-003",
+      "name": "Sligo—Drumcliff"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯莱戈郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯萊戈郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

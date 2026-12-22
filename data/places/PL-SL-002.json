@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-SL-002",
+  "name": "别尔斯科-比亚瓦",
+  "alias": "Bielsko-Biała",
+  "level": "city",
+  "parent": "PL-SL",
+  "center": [
+    19.0389,
+    49.813
+  ],
+  "status": "草稿",
+  "summary": "别尔斯科-比亚瓦（，；；）是波兰西里西亚省的一座城市，人口约16.5万，是该省的第六大城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "别尔斯科-比亚瓦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%AB%E5%B0%94%E6%96%AF%E7%A7%91-%E6%AF%94%E4%BA%9A%E7%93%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

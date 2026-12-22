@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-09-008",
+  "name": "曼泰加什",
+  "alias": "Manteigas",
+  "level": "city",
+  "parent": "PT-09",
+  "center": [
+    -7.5595,
+    40.4173
+  ],
+  "status": "草稿",
+  "summary": "曼泰加什（），是葡萄牙的城镇，位于该国中北部，由瓜达区负责管辖，始建于1188年，面积121.98平方公里，2011年人口3,430，该城镇人口密度每平方公里28.12人。",
+  "stats": {
+    "面积": "121.98 平方千米",
+    "人口": "3,430 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "曼泰加什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E6%B3%B0%E5%8A%A0%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

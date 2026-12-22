@@ -1,0 +1,168 @@
+{
+  "adcode": "IT-13",
+  "name": "普利亚",
+  "alias": "Puglia",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    16.6195,
+    40.9845
+  ],
+  "status": "草稿",
+  "summary": "普利亚也译作阿普利亚，位于意大利南部，东邻亚得里亚海，东南面临爱奥尼亚海，南面邻近奥特朗托海峡及塔兰托湾，北邻莫利塞，西临坎帕尼亚，西南接巴斯利卡塔。面积 19,366 平方千米，人口约 389 万（2023 年），首府巴里。南部的萨伦托半岛组成了意大利「皮靴」的一部分。",
+  "stats": {
+    "首府": "巴里",
+    "面积": "19,366 平方千米",
+    "人口": "约 388.89 万（2023 年 6 月 30 日）",
+    "下辖省份": "巴里广域市、布林迪西、福贾、莱切、塔兰托、巴列塔-安德里亚-特拉尼 6 个",
+    "别译": "阿普利亚（Apulia）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在古代，只有该区北部被称为普利亚，南面则称作卡拉布里亚，被称呼为意大利「皮靴」的脚尖。于公元前 4 世纪被罗马人征服之前，该区是古意大利人及希腊殖民者定居的地方。公元 5 世纪西罗马帝国灭亡之后，普利亚依次被东哥特人、伦巴第人及拜占庭帝国占据。\n\n于 11 世纪，普利亚被诺曼人征服，罗伯特·吉斯卡尔于 1059 年建立了普利亚公国。11 世纪末诺曼人征服西西里之后，巴勒莫取代了美菲（Melfi，现时普利亚西部）成为诺曼统治权力的中心，此后普利亚仅仅只是起初的西西里王国、以及接着的那不勒斯王国的一个省分。由 12 世纪末到 13 世纪早期，普利亚是霍亨斯陶芬王朝皇帝喜爱的居住地点，特别是腓特烈二世。海岸地区后来被奥斯曼帝国及威尼斯人占领，1861 年该区加入了意大利。\n\n封建制度长期盛行于普利亚的农村地区，社会和农业的革命于 19 世纪进展缓慢，到 20 世纪中期步伐才加快。普利亚地区于 11 至 13 世纪时的建筑特色受到古希腊、阿拉伯、诺曼人及比萨建筑风格的影响，大区内的巴里及莱切市都设有大学。长期以来该区主要以农业为主，是全意大利发展比较迟缓的地区之一；但自千禧年起开始设立一些工业园，包括纺织、钢铁、机械、石油等，意大利石油公司埃尼、汽车配件商 Magneti Marelli 和航天公司芬梅卡尼卡都在普利亚设厂。",
+  "timeline": [
+    {
+      "period": "公元前 4 世纪",
+      "event": "普利亚被罗马人征服，此前该区是古意大利人及希腊殖民者的定居地。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "period": "公元 5 世纪",
+      "event": "西罗马帝国灭亡后，普利亚依次被东哥特人、伦巴第人及拜占庭帝国占据。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "period": "1059 年",
+      "event": "罗伯特·吉斯卡尔建立普利亚公国。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "period": "11 世纪末",
+      "event": "诺曼人征服西西里后，巴勒莫取代美菲成为诺曼统治权力的中心。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "period": "1861 年",
+      "event": "普利亚加入意大利。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "period": "2005 年",
+      "event": "新设巴列塔-安德里亚-特拉尼省。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    }
+  ],
+  "layout": "大区面积 19,366 平方千米，东邻亚得里亚海，东南面临爱奥尼亚海，南面邻近奥特朗托海峡及塔兰托湾，并隔着这两片海与希腊和阿尔巴尼亚相邻；北邻莫利塞大区，西临坎帕尼亚大区，西南为巴斯利卡塔大区。区内地势主要是平原，低洼海岸被北方格加奴山区阻断，中北部都有山脉；大区还向北扩展至莫特—格加奴地区，那里是第二次布匿战争中最后一次围城发生的地方。首府为巴里，大区分成巴里广域市、布林迪西省、福贾省、莱切省及塔兰托省，并于 2005 年新设巴列塔-安德里亚-特拉尼省。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "萨伦托半岛",
+      "level": "半岛",
+      "where": "大区南部",
+      "desc": "普利亚南部知名的半岛，组成了意大利「皮靴」的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "name": "巴里",
+      "level": "首府城市",
+      "where": "亚得里亚海沿岸",
+      "desc": "大区首府与最大城市，设有大学。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "name": "莱切",
+      "level": "城市",
+      "where": "萨伦托半岛",
+      "desc": "大区南部城市，与巴里同为本区设有大学的城市。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "name": "美菲",
+      "level": "古镇",
+      "where": "大区西部",
+      "desc": "11 世纪末以前曾是诺曼统治权力的中心，后为巴勒莫取代。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "name": "巴列塔-安德里亚-特拉尼",
+      "level": "城市群",
+      "where": "大区中北部",
+      "desc": "2005 年新设的省份，由巴列塔、安德里亚与特拉尼三座城市组成。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "name": "莫特—格加奴地区",
+      "level": "历史地区",
+      "where": "大区北部",
+      "desc": "大区向北扩展所至的地区，第二次布匿战争最后一次围城发生于此。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    }
+  ],
+  "people": [
+    {
+      "name": "罗伯特·吉斯卡尔",
+      "era": "11 世纪",
+      "note": "诺曼人领袖，1059 年建立普利亚公国。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    },
+    {
+      "name": "腓特烈二世",
+      "era": "12 至 13 世纪",
+      "note": "霍亨斯陶芬王朝皇帝，特别喜爱在普利亚居住。",
+      "source": "https://zh.wikipedia.org/wiki/普利亚大区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-13-001",
+      "name": "巴里省"
+    },
+    {
+      "adcode": "IT-13-002",
+      "name": "巴尔莱塔-安德里亚-特兰尼省"
+    },
+    {
+      "adcode": "IT-13-003",
+      "name": "布林迪西省"
+    },
+    {
+      "adcode": "IT-13-004",
+      "name": "福贾省"
+    },
+    {
+      "adcode": "IT-13-005",
+      "name": "莱切省"
+    },
+    {
+      "adcode": "IT-13-006",
+      "name": "塔兰托省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普利亚大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/普利亚大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

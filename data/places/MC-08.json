@@ -1,0 +1,88 @@
+{
+  "adcode": "MC-08",
+  "name": "蒙特卡洛",
+  "alias": "Monte-Carlo",
+  "level": "province",
+  "parent": "492",
+  "center": [
+    7.4261,
+    43.7403
+  ],
+  "status": "草稿",
+  "summary": "摩纳哥最著名的一区，以豪华的赌场闻名于世。ATP 世界巡回赛 1000 大师赛之一的蒙特卡洛大师赛以该地命名（但举办地在附近的法国罗克布吕讷-卡普马丹）。",
+  "stats": {
+    "面积": "0.61 平方千米（城区）",
+    "人口": "16,407（地区）／3,834（市街）",
+    "邮编": "98000"
+  },
+  "climate": {
+    "气候类型": "地中海气候（柯本 Csa）",
+    "特征": "夏季温暖干燥，冬季寒冷多雨"
+  },
+  "admin": "",
+  "history": "Monte-Carlo 一词源于意大利语，是为了纪念摩纳哥亲王查理三世在世的统治，此称呼最早始于 1866 年。1856 年，摩纳哥亲王查理三世为解决财政危机，允许在北边的岬角上兴建一所赌场。经过一次在摩纳哥老城中失败的尝试，1862 年在蒙特卡洛兴建了一所简陋的赌博娱乐场所；赌场于 1863 年落成，但附近一直都没有人盖房屋。直至黑森州巴特洪堡的赌场经理 François Blanc 接手赌场后，他凭借个人才能与雄厚资金建立了一座集豪华奢侈的都市。\n\n自 1970 年起，民房的建造逐年增加以解决蒙特卡洛土地面积狭小的问题，在一定程度上破坏了蒙特卡洛的景色。",
+  "timeline": [
+    {
+      "period": "1856 年",
+      "event": "摩纳哥亲王查理三世为解决财政危机，允许在北边岬角兴建赌场。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B"
+    },
+    {
+      "period": "1863 年",
+      "event": "蒙特卡洛的赌场落成。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B"
+    },
+    {
+      "period": "1866 年",
+      "event": "Monte-Carlo 这一称呼最早开始使用，以纪念亲王查理三世。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B"
+    }
+  ],
+  "layout": "位于摩纳哥北部岬角。区内的摩纳哥赛道是一级方程式赛车场地，单圈长度 3.340 千米，78 圈，比赛距离 260.520 千米，是世界公认最具挑战性的一级方程式赛道之一。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "蒙特卡洛赌场",
+      "level": "赌场",
+      "where": "蒙特卡洛区",
+      "desc": "1863 年落成的赌场，使蒙特卡洛以豪华闻名于世。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B"
+    },
+    {
+      "name": "蒙特卡洛歌剧院",
+      "level": "歌剧院",
+      "where": "蒙特卡洛区",
+      "desc": "蒙特卡洛区内的歌剧院。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B"
+    },
+    {
+      "name": "摩纳哥赛道",
+      "level": "一级方程式赛道",
+      "where": "蒙特卡洛区",
+      "desc": "一级方程式赛车场地，单圈 3.340 千米、78 圈、比赛距离 260.520 千米，是世界公认最具挑战性的赛道之一。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MCO ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MCO/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒙特卡洛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

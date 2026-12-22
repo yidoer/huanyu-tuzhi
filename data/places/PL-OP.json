@@ -1,0 +1,126 @@
+{
+  "adcode": "PL-OP",
+  "name": "奥波莱省",
+  "alias": "Opole Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    17.8999,
+    50.6471
+  ],
+  "status": "草稿",
+  "summary": "奥波莱省位于波兰南部，南邻捷克，面积 9,412 平方千米，2006 年人口 1,055,667 人，是波兰面积最小的省份。首府奥波莱。1999 年由原奥波莱省和琴斯托霍瓦省合并而成，属西里西亚地区的一部分，下分 1 个县级市、11 个县。",
+  "stats": {
+    "首府": "奥波莱",
+    "面积": "9,412 平方千米",
+    "人口": "1,055,667（2006 年）",
+    "下辖": "1 个县级市、11 个县",
+    "市镇": "71 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "奥波莱省于 1950 年自卡托维兹省分出。1965 年面积 9,506 平方千米、人口 1,009,200 人；1998 年面积 8,535 平方千米、人口 1,022,100 人。\n\n1999 年，原奥波莱省与琴斯托霍瓦省合并为现今的奥波莱省。它是波兰面积最小的省份，属西里西亚地区的一部分，境内中小企业较多。",
+  "timeline": [
+    {
+      "period": "1950年",
+      "event": "奥波莱省自卡托维兹省分出。",
+      "source": "https://zh.wikipedia.org/wiki/奧波萊省"
+    },
+    {
+      "period": "1965年",
+      "event": "全省面积 9,506 平方千米，人口 1,009,200 人。",
+      "source": "https://zh.wikipedia.org/wiki/奧波萊省"
+    },
+    {
+      "period": "1998年",
+      "event": "全省面积 8,535 平方千米，人口 1,022,100 人。",
+      "source": "https://zh.wikipedia.org/wiki/奧波萊省"
+    },
+    {
+      "period": "1999年",
+      "event": "原奥波莱省与琴斯托霍瓦省合并为现今的奥波莱省。",
+      "source": "https://zh.wikipedia.org/wiki/奧波萊省"
+    }
+  ],
+  "layout": "首府奥波莱。全省划分为 1 个县级市、11 个县与 71 个市镇，南面与捷克接壤。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-OP-001",
+      "name": "奥波莱"
+    },
+    {
+      "adcode": "PL-OP-002",
+      "name": "powiat brzeski"
+    },
+    {
+      "adcode": "PL-OP-003",
+      "name": "powiat głubczycki"
+    },
+    {
+      "adcode": "PL-OP-004",
+      "name": "powiat kluczborski"
+    },
+    {
+      "adcode": "PL-OP-005",
+      "name": "powiat krapkowicki"
+    },
+    {
+      "adcode": "PL-OP-006",
+      "name": "powiat kędzierzyńsko-kozielski"
+    },
+    {
+      "adcode": "PL-OP-007",
+      "name": "powiat namysłowski"
+    },
+    {
+      "adcode": "PL-OP-008",
+      "name": "powiat nyski"
+    },
+    {
+      "adcode": "PL-OP-009",
+      "name": "powiat oleski"
+    },
+    {
+      "adcode": "PL-OP-010",
+      "name": "powiat opolski"
+    },
+    {
+      "adcode": "PL-OP-011",
+      "name": "powiat prudnicki"
+    },
+    {
+      "adcode": "PL-OP-012",
+      "name": "powiat strzelecki"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥波莱省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奧波萊省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

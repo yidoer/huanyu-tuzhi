@@ -1,0 +1,46 @@
+{
+  "adcode": "GB-SCT-022",
+  "name": "北拉纳克郡",
+  "alias": "North Lanarkshire",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -3.9467,
+    55.8744
+  ],
+  "status": "草稿",
+  "summary": "北拉纳克郡（，），是英国苏格兰的32个一级行政区之一。地处最大城市格拉斯哥以东，人口众多，镇落密集。面积470km²，人口337,730（2013年）。",
+  "stats": {
+    "面积": "470 平方千米",
+    "人口": "337 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北拉纳克郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%8B%89%E7%BA%B3%E5%85%8B%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

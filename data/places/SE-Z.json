@@ -1,0 +1,95 @@
+{
+  "adcode": "SE-Z",
+  "name": "耶姆特兰省",
+  "alias": "Jämtlands län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    14.3128,
+    63.2462
+  ],
+  "status": "草稿",
+  "summary": "耶姆特兰省位于瑞典北部，西面与挪威的南特伦德拉格郡和北特伦德拉格郡接壤，与达拉纳省、耶夫勒堡省、西诺尔兰省和西博滕省相邻。面积 49443 平方千米，2006 年人口 12.70 万。首府厄斯特松德。",
+  "stats": {
+    "首府": "厄斯特松德",
+    "面积": "49443 平方千米（全国第 3 位）",
+    "人口": "127,020（2006 年 12 月 31 日，全国第 20 位）",
+    "人口密度": "每平方千米 3 人",
+    "建立时间": "1810 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1810 年",
+      "event": "耶姆特兰省设立。",
+      "source": "https://zh.wikipedia.org/wiki/耶姆特兰省"
+    }
+  ],
+  "layout": "全省划分为 8 个市镇：贝里、布赖克、海里耶达伦、克鲁库姆、拉贡达、斯特伦松德、奥勒与厄斯特松德。西面与挪威南特伦德拉格郡、北特伦德拉格郡接壤，并与达拉纳省、耶夫勒堡省、西诺尔兰省和西博滕省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-Z-001",
+      "name": "山"
+    },
+    {
+      "adcode": "SE-Z-002",
+      "name": "布赖克市镇"
+    },
+    {
+      "adcode": "SE-Z-003",
+      "name": "海里耶达伦"
+    },
+    {
+      "adcode": "SE-Z-004",
+      "name": "克鲁库姆"
+    },
+    {
+      "adcode": "SE-Z-005",
+      "name": "拉贡达市镇"
+    },
+    {
+      "adcode": "SE-Z-006",
+      "name": "斯特伦松德"
+    },
+    {
+      "adcode": "SE-Z-007",
+      "name": "奥勒市镇"
+    },
+    {
+      "adcode": "SE-Z-008",
+      "name": "厄斯特松德"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "耶姆特兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/耶姆特兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

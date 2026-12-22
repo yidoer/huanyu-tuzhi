@@ -1,0 +1,194 @@
+{
+  "adcode": "PT-30",
+  "name": "马德拉自治区",
+  "alias": "Região Autónoma da Madeira",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -16.9512,
+    32.7508
+  ],
+  "status": "草稿",
+  "summary": "马德拉自治区是葡萄牙两个自治区之一，位于国土西南方的北大西洋中央，由马德拉岛、圣港岛和两个无人居住的小岛群组成，首府丰沙尔。面积801平方千米，2021年人口250,769人，下分11个市镇。",
+  "stats": {
+    "首府": "丰沙尔",
+    "面积": "801 平方千米",
+    "人口": "250,769（2021年）",
+    "市镇数": "11",
+    "自治区地位": "1976年4月30日"
+  },
+  "climate": {
+    "类型": "地中海气候，岛上各个地区有多种不同的气候",
+    "南北差异": "岛的北部多雨，南部则亚热带温暖；夏季受东北季风影响，冬季则受西风带影响",
+    "气温": "日平均气温十二月和一月在19度左右，七月和八月在25度左右"
+  },
+  "admin": "",
+  "history": "马德拉（葡萄牙语 Madeira）在葡萄牙语中是木头之意，明代《坤舆万国全图》即把马德拉岛称为“木岛”。群岛南距加纳利群岛的特内里费岛仅有400公里，东北距里斯本约1000千米，东南距离西北非摩洛哥的海岸线约600千米。由马德拉岛、圣港岛和两个无人居住的小岛群（德塞塔群岛和萨维奇群岛，今天是自然保护区）组成，首府丰沙尔位于主岛的南海岸。\n\n在恩里克王子时期，葡萄牙人就发现了马德拉并宣称其为葡萄牙领土（1419年）。1420年，葡萄牙人开始在马德拉上建立殖民地，这是葡萄牙在地理大发现时代的第一次发现与扩张。自从1976年以来，群岛成为葡萄牙的两个自治省之一。《马斯特里赫特条约》的299-2条规定，它是欧洲联盟特别领域的外延地区。\n\n今天，马德拉群岛是一处受欢迎的全年度假地，每年大约有一百万游客访问，是当地人口的三倍。该地区以马德拉酒、美食、历史和文化价值、植物和动物、被列为世界遗产的风景（月桂树林）和刺绣工匠而闻名。丰沙尔港是葡萄牙最繁忙的港口之一，是超过半数前往葡萄牙的邮轮的目的地，也是来往于欧洲与加勒比、北非的大西洋轮渡乘客重要的中途停靠站点。",
+  "timeline": [
+    {
+      "period": "前6世纪",
+      "event": "腓尼基人就已经发现马德拉；老普林尼说他们知道一个叫做“猩红群岛”的地方。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "period": "900-1030年",
+      "event": "考古证据表明维京人可能登陆过群岛。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "period": "1339年",
+      "event": "地图上出现了马德拉群岛。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "period": "1419年",
+      "event": "扎尔科、特谢拉与巴尔托洛梅乌·佩雷斯特雷洛带领一支殖民队来到圣港岛，宣称这里是葡萄牙领土；随后发现面积更大的马德拉岛。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "period": "1420年",
+      "event": "葡萄牙殖民者开始在马德拉岛上定居，这是葡萄牙在地理大发现时代的第一次发现与扩张。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "period": "1976年4月30日",
+      "event": "马德拉获得自治区地位，成为葡萄牙两个自治区之一。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    }
+  ],
+  "layout": "马德拉群岛与它的近邻亚速尔群岛和加那利群岛一样都是火山岛，由一个热点形成，水面上的部分是整个火山区最上部的四分之一，水下到大洋盆底部的深度达4000米。马德拉的火山已经不活跃，最后一次喷发约在40万年前。马德拉岛的最高峰高1862米；海岸陡峭多石，南岸的一个陡壁高580米，是世界上第二高的陡壁。通过一个非常完整的、开放的水道系统，马德拉人将岛北的雨水引到岛南来灌溉庄园和花园。自治区下分11个市镇：卡列塔、卡马拉-德洛布什、丰沙尔、马希库、蓬塔-杜索尔、莫尼什港、圣港、里贝拉布拉瓦、圣克鲁什、圣安娜、圣维森特。",
+  "customs": "马德拉的文化主要受葡萄牙和法国殖民者影响，与农业、捕鲸业相关的传统在几个世纪里影响着群岛文化。当地特产还有蓬沙酒，由甘蔗烧酒、蜂蜜、橘汁和柠檬汁混合而成；每年一次的新年烟火秀曾于2006年被吉尼斯世界纪录认证为世界上最大的烟火秀。",
+  "sights": [
+    {
+      "name": "马德拉月桂树公园",
+      "level": "世界遗产",
+      "where": "马德拉岛",
+      "desc": "岛上特有的常绿月桂树林生态系统，1999年12月2日被列入联合国世界遗产，登录名称为 Laurisilva of Madeira，编号 934。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "name": "丰沙尔",
+      "level": "首府城市",
+      "where": "马德拉岛南海岸",
+      "desc": "自治区首府，其港口是葡萄牙最繁忙的港口之一，也是超过半数前往葡萄牙的邮轮的目的地。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "name": "鲁伊峰",
+      "level": "山峰",
+      "where": "马德拉岛",
+      "desc": "马德拉岛最高峰，海拔1862米。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "name": "马德拉机场",
+      "level": "机场",
+      "where": "马德拉岛",
+      "desc": "紧贴山和海筑成，从1984年到1986年扩建，使用钢筋水泥柱向海上延伸了几乎一倍。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "name": "圣港岛",
+      "level": "岛屿",
+      "where": "马德拉岛东北",
+      "desc": "群岛中的岛屿之一，岛上有近九千米长的沙滩。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    }
+  ],
+  "people": [
+    {
+      "name": "克里斯蒂亚诺·罗纳尔多",
+      "era": "当代",
+      "note": "世界著名足球运动员，马德拉本地著名人物，曾获得世界足球先生和金球奖等荣誉。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    },
+    {
+      "name": "卡尔一世",
+      "era": "1922年逝世",
+      "note": "奥匈帝国末代皇帝，退位后携妻儿流亡至此，1922年4月1日逝世并被葬在丰沙尔附近。",
+      "source": "https://zh.wikipedia.org/wiki/马德拉群岛"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "炸带鱼配炸香蕉",
+      "note": "黑等鳍叉尾带鱼是马德拉的特产之一，炸带鱼配炸香蕉是当地名菜。"
+    },
+    {
+      "name": "肉串",
+      "note": "马德拉的特产肉串长一米，是用月桂树枝串起来的。"
+    },
+    {
+      "name": "马德拉酒",
+      "note": "马德拉岛特产的加强葡萄酒，酒精度约在18%到21%之间，每年产量530万瓶。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "PT-30-002",
+      "name": "Camara de Lobos"
+    },
+    {
+      "adcode": "PT-30-003",
+      "name": "丰沙尔"
+    },
+    {
+      "adcode": "PT-30-004",
+      "name": "Machico"
+    },
+    {
+      "adcode": "PT-30-005",
+      "name": "Ponta do Sol"
+    },
+    {
+      "adcode": "PT-30-006",
+      "name": "莫尼什港"
+    },
+    {
+      "adcode": "PT-30-007",
+      "name": "圣港岛"
+    },
+    {
+      "adcode": "PT-30-008",
+      "name": "Ribeira Brava"
+    },
+    {
+      "adcode": "PT-30-009",
+      "name": "圣克鲁斯"
+    },
+    {
+      "adcode": "PT-30-010",
+      "name": "Santana"
+    },
+    {
+      "adcode": "PT-30-011",
+      "name": "Sao Vicente"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "马德拉群岛（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/马德拉群岛",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

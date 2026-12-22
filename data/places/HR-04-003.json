@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-04-003",
+  "name": "奥古林",
+  "alias": "Grad Ogulin",
+  "level": "city",
+  "parent": "HR-04",
+  "center": [
+    15.1474,
+    45.2319
+  ],
+  "status": "草稿",
+  "summary": "奥古林是克罗地亚的城镇，位于该国西北部，距离首府卡尔洛瓦茨50公里，由卡尔洛瓦茨县负责管辖，面积542.32平方公里，海拔高度323米，2001年人口15,054。",
+  "stats": {
+    "面积": "542.32 平方千米",
+    "人口": "15,054 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥古林 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8F%A4%E6%9E%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,50 @@
+{
+  "adcode": "ME-05",
+  "name": "布德瓦市镇",
+  "alias": "Budva Municipality",
+  "level": "province",
+  "parent": "499",
+  "center": [
+    18.8996,
+    42.2657
+  ],
+  "status": "草稿",
+  "summary": "黑山南部的市镇，为全国 24 个市镇之一，行政中心为布德瓦。面积 122 平方公里，2011 年人口 19,218，人口密度每平方公里 157 人，气候属地中海式气候。",
+  "stats": {
+    "行政中心": "布德瓦",
+    "面积": "122 平方公里",
+    "人口": "19,218（2011 年）",
+    "人口密度": "157 人/平方公里"
+  },
+  "climate": {
+    "柯本气候分类": "Csa（地中海式气候）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MNE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MNE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布德瓦市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布德瓦市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

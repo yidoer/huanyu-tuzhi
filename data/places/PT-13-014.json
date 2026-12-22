@@ -1,0 +1,45 @@
+{
+  "adcode": "PT-13-014",
+  "name": "波尔图",
+  "alias": "Porto",
+  "level": "city",
+  "parent": "PT-13",
+  "center": [
+    -8.6304,
+    41.1842
+  ],
+  "status": "草稿",
+  "summary": "波尔图（，），澳门又译砵度，是葡萄牙北部一个面向大西洋的港口城市，2021年都市人口有231,800人，大都会区人口约240万，城市面积为389平方千米。",
+  "stats": {
+    "面积": "389 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波尔图 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%B0%94%E5%9B%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

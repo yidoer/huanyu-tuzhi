@@ -1,0 +1,43 @@
+{
+  "adcode": "CH-SH-004",
+  "name": "沙夫豪森",
+  "alias": "Schaffhausen",
+  "level": "city",
+  "parent": "CH-SH",
+  "center": [
+    8.605,
+    47.7152
+  ],
+  "status": "草稿",
+  "summary": "沙夫豪森（德语：Schaffhausen；法语：Schaffhouse；意大利语：Sciaffusa；罗曼什语：Schaffusa）位于瑞士联邦沙夫豪森州的首府。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沙夫豪森 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E5%A4%AB%E8%B1%AA%E6%A3%AE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

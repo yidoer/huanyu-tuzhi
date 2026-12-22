@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-211",
+  "name": "萨瓦河畔扎戈列",
+  "alias": "Zagorje ob Savi",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.9516,
+    46.1338
+  ],
+  "status": "草稿",
+  "summary": "萨瓦河畔扎戈列是斯洛文尼亚中部萨瓦河畔扎戈列市镇的城镇及行政中心，距首都卢布尔雅那52公里。城镇面积为2.8平方公里，海拔高度224米，2002年人口数量为6893人。",
+  "stats": {
+    "面积": "2.8 平方公里",
+    "人口": "6893（2002年）",
+    "海拔": "224 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "萨瓦河畔扎戈列",
+      "url": "https://zh.wikipedia.org/wiki/萨瓦河畔扎戈列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

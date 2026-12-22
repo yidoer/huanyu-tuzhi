@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-SCT-024",
+  "name": "珀斯-金罗斯",
+  "alias": "Perth and Kinross",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -3.8234,
+    56.5667
+  ],
+  "status": "草稿",
+  "summary": "珀斯和金罗斯（，），是英国苏格兰32个一级行政区之一。其管辖区域基本是过去旧体制下的珀斯郡和金罗斯郡。境内西北部属于苏格兰高地，苏格兰主要河流之一泰河从境内的泰湖（Loch Tay）发源，向东流入北海。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "珀斯-金罗斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%8F%80%E6%96%AF-%E9%87%91%E7%BD%97%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,167 @@
+{
+  "adcode": "HR-19",
+  "name": "杜布罗夫尼克-内雷特瓦县",
+  "alias": "Dubrovnik-Neretva",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    17.5645,
+    42.8677
+  ],
+  "status": "草稿",
+  "summary": "杜布罗夫尼克-内雷特瓦县是克罗地亚最南部的一个县份，位于达尔马提亚地区，西傍亚德里亚海，与波黑及黑山接壤，县府杜布罗夫尼克。波黑内乌姆市镇把本县分成两块不连接、仅靠领海相连的陆地。",
+  "stats": {
+    "县府": "杜布罗夫尼克",
+    "面积": "1,781 平方千米",
+    "人口": "115,564（2021 年）",
+    "下辖": "5 个城市、17 个市镇",
+    "电话区号": "020"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "波黑的内乌姆市镇把本县分成两个不连接、仅靠领海相连的陆地，西傍亚德里亚海，与波黑及黑山接壤。行政区划分为 5 个城市与 17 个市镇；城市中杜布罗夫尼克 2021 年人口 41,562 人，梅特科维奇 15,235 人，普洛切 8,220 人，科尔丘拉 5,415 人，奥普曾 2,838 人。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "杜布罗夫尼克",
+      "level": "城市",
+      "where": "县境亚得里亚海沿岸",
+      "desc": "县府，2021 年人口 41,562 人，为全县人口最多的城市；条目图集另列有杜布罗夫尼克老城区。",
+      "source": "https://zh.wikipedia.org/wiki/杜布羅夫尼克-內雷特瓦縣"
+    },
+    {
+      "name": "科尔丘拉岛",
+      "level": "岛屿",
+      "where": "县境亚得里亚海一侧",
+      "desc": "条目图集所列的县内岛屿，岛上设有同名城市科尔丘拉，2021 年人口 5,415 人。",
+      "source": "https://zh.wikipedia.org/wiki/杜布羅夫尼克-內雷特瓦縣"
+    },
+    {
+      "name": "斯通与盐田",
+      "level": "市镇与盐田",
+      "where": "县境佩列沙茨半岛",
+      "desc": "条目图集所列景观，斯通为县内市镇，2021 年人口 2,491 人。",
+      "source": "https://zh.wikipedia.org/wiki/杜布羅夫尼克-內雷特瓦縣"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-19-001",
+      "name": "杜布罗夫尼克"
+    },
+    {
+      "adcode": "HR-19-002",
+      "name": "科尔丘拉岛"
+    },
+    {
+      "adcode": "HR-19-003",
+      "name": "梅特科维奇"
+    },
+    {
+      "adcode": "HR-19-004",
+      "name": "奥普曾"
+    },
+    {
+      "adcode": "HR-19-005",
+      "name": "普洛切"
+    },
+    {
+      "adcode": "HR-19-006",
+      "name": "Općina Blato"
+    },
+    {
+      "adcode": "HR-19-007",
+      "name": "Općina Dubrovačko primorje"
+    },
+    {
+      "adcode": "HR-19-008",
+      "name": "扬伊纳"
+    },
+    {
+      "adcode": "HR-19-009",
+      "name": "科纳夫莱"
+    },
+    {
+      "adcode": "HR-19-010",
+      "name": "库拉诺林斯卡"
+    },
+    {
+      "adcode": "HR-19-011",
+      "name": "拉斯托沃岛"
+    },
+    {
+      "adcode": "HR-19-012",
+      "name": "伦巴尔达"
+    },
+    {
+      "adcode": "HR-19-013",
+      "name": "姆列特岛"
+    },
+    {
+      "adcode": "HR-19-014",
+      "name": "奥雷比奇"
+    },
+    {
+      "adcode": "HR-19-015",
+      "name": "波耶泽列"
+    },
+    {
+      "adcode": "HR-19-016",
+      "name": "Općina Slivno"
+    },
+    {
+      "adcode": "HR-19-017",
+      "name": "Općina Smokvica"
+    },
+    {
+      "adcode": "HR-19-018",
+      "name": "斯通"
+    },
+    {
+      "adcode": "HR-19-019",
+      "name": "特尔帕尼"
+    },
+    {
+      "adcode": "HR-19-020",
+      "name": "韦拉卢卡"
+    },
+    {
+      "adcode": "HR-19-021",
+      "name": "扎扎布列"
+    },
+    {
+      "adcode": "HR-19-022",
+      "name": "茹帕杜布罗瓦奇卡"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "杜布罗夫尼克-内雷特瓦县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/杜布羅夫尼克-內雷特瓦縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

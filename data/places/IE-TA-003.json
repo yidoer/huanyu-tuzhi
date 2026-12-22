@@ -1,0 +1,43 @@
+{
+  "adcode": "IE-TA-003",
+  "name": "尼纳",
+  "alias": "Nenagh",
+  "level": "city",
+  "parent": "IE-TA",
+  "center": [
+    -8.1914,
+    52.8937
+  ],
+  "status": "草稿",
+  "summary": "尼纳（英语：Nenagh/niːˈnɑː/；爱尔兰语：Aonach Urmhumhan），是爱尔兰蒂珀雷里郡的一个城镇，位于该郡北部。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尼纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E7%BA%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

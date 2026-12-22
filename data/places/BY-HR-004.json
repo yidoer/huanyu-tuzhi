@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-HR-004",
+  "name": "佳特洛沃",
+  "alias": "Dzyatlava",
+  "level": "city",
+  "parent": "BY-HR",
+  "center": [
+    25.3829,
+    53.4263
+  ],
+  "status": "草稿",
+  "summary": "佳特洛沃（；）是白俄罗斯格罗德诺州佳特洛沃区内的城市及该区的行政中心。该市距离州府格罗德诺165公里，镇上有历史博物馆，2009年人口7,853。",
+  "stats": {
+    "人口": "7,853 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "佳特洛沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%B3%E7%89%B9%E6%B4%9B%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

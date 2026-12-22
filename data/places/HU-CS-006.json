@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-CS-006",
+  "name": "塞格德区",
+  "alias": "Szeged",
+  "level": "city",
+  "parent": "HU-CS",
+  "center": [
+    20.1455,
+    46.2752
+  ],
+  "status": "草稿",
+  "summary": "塞格德区（），是匈牙利琼格拉德州的一个区，总面积741.10平方公里，总人口197,615人（2011年），人口密度276人/平方公里。",
+  "stats": {
+    "面积": "741.1 平方千米",
+    "人口": "197,615 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "塞格德区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%A0%BC%E5%BE%B7%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

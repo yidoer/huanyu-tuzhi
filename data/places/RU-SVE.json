@@ -1,0 +1,69 @@
+{
+  "adcode": "RU-SVE",
+  "name": "斯维尔德洛夫斯克州",
+  "alias": "Sverdlovsk Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    61.5305,
+    58.5873
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦主体，属乌拉尔联邦管区，首府叶卡捷琳堡。该州大部分位于乌拉尔山脉东麓，面积 194,800 平方公里，2021 年人口为 4,268,998 人；1993 年当地曾建立短暂存在的乌拉尔共和国政权。",
+  "stats": {
+    "首府": "叶卡捷琳堡",
+    "面积": "194,800 平方公里",
+    "人口": "4,268,998（2021 年）",
+    "成立": "1934 年 1 月 17 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "斯维尔德洛夫斯克州是俄罗斯联邦主体，属于乌拉尔联邦管区，首府叶卡捷琳堡。1993 年，当地建立了短暂存在的乌拉尔共和国政权。",
+  "timeline": [
+    {
+      "period": "1993年",
+      "event": "当地建立了短暂存在的乌拉尔共和国政权。",
+      "source": "https://zh.wikipedia.org/wiki/斯維爾德洛夫斯克州"
+    }
+  ],
+  "layout": "本州主要散落于乌拉尔山脉的中部和北部向东的山麓及西西伯利亚平原，只有西南面延伸至乌拉尔山脉的西麓。州内最高的山峰均位于乌拉尔山脉的北部，山脉的中部虽然多山，但少有突尖起来的高峰，平均海拔为海平面上 300 到 500 公尺。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "叶卡捷琳堡",
+      "level": "首府城市",
+      "where": "乌拉尔山脉东麓",
+      "desc": "斯维尔德洛夫斯克州首府。",
+      "source": "https://zh.wikipedia.org/wiki/斯維爾德洛夫斯克州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯維爾德洛夫斯克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯維爾德洛夫斯克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "斯维尔德洛夫斯克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯维尔德洛夫斯克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

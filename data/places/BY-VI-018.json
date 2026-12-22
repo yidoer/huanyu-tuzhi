@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-VI-018",
+  "name": "塔拉钦",
+  "alias": "Talachyn",
+  "level": "city",
+  "parent": "BY-VI",
+  "center": [
+    29.746,
+    54.4457
+  ],
+  "status": "草稿",
+  "summary": "塔拉钦（，），又按俄语名译为托洛钦（），是白俄罗斯东北部维捷布斯克州塔拉钦区内的城市及该区的行政中心，该市位于首府维捷布斯克西南124公里，市内的历史博物馆收藏超过7,500年展品，2009年人口10,155。",
+  "stats": {
+    "人口": "10,155 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "塔拉钦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E6%8B%89%E9%92%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

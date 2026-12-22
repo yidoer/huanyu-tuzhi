@@ -1,0 +1,45 @@
+{
+  "adcode": "PT-03-007",
+  "name": "法菲",
+  "alias": "Fafe",
+  "level": "city",
+  "parent": "PT-03",
+  "center": [
+    -8.1651,
+    41.4952
+  ],
+  "status": "草稿",
+  "summary": "法菲（Fafe）是葡萄牙的一座城市。面积219.1平方公里。人口有53,528人，其中市区人口有14,144人。全市管辖有36个堂区。",
+  "stats": {
+    "面积": "219.1 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "法菲 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%8F%B2",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

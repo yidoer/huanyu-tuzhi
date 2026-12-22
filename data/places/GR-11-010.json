@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-11-010",
+  "name": "大都市带",
+  "alias": "Megalopolis",
+  "level": "city",
+  "parent": "GR-11",
+  "center": [
+    22.1337,
+    37.2967
+  ],
+  "status": "草稿",
+  "summary": "大都市带（，亦作megapolis、megaregion或supercity），又译大都市、城市群，通指大致相邻的都会区的链，它们可能在某种程度上分离，也可能连成一片连续的城市区域。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "大都市带 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%83%BD%E5%B8%82%E5%B8%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

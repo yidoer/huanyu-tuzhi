@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-03-001",
+  "name": "帕尔马斯",
+  "alias": "Palmas, Las",
+  "level": "city",
+  "parent": "ES-03",
+  "center": [
+    -14.4913,
+    28.1104
+  ],
+  "status": "草稿",
+  "summary": "帕尔马斯（Palmas）可以指：* 帕尔马斯 (巴拉那州)：巴西巴拉那州的一个市镇* 帕尔马斯 (托坎廷斯州)：巴西托坎廷斯州的首府和最大城市*帕尔马斯 (葡萄牙堂区)：葡萄牙阿威罗区的一个堂区*帕尔马斯岛：又名米昂阿斯岛",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "帕尔马斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E5%B0%94%E9%A9%AC%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

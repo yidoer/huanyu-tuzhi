@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-03-007",
+  "name": "考哈约基",
+  "alias": "Kauhajoki",
+  "level": "city",
+  "parent": "FI-03",
+  "center": [
+    22.2574,
+    62.3402
+  ],
+  "status": "草稿",
+  "summary": "考哈约基（）是芬兰南博滕区的一座城市。2008年9月23日，考哈约基塞伊奈约基工学院发生校园枪击案，凶手在杀死10人后自杀身亡。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "考哈约基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%83%E5%93%88%E7%BA%A6%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

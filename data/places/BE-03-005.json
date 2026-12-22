@@ -1,0 +1,46 @@
+{
+  "adcode": "BE-03-005",
+  "name": "瓦隆布拉班特省",
+  "alias": "Waals-Brabant",
+  "level": "city",
+  "parent": "BE-03",
+  "center": [
+    4.5838,
+    50.6693
+  ],
+  "status": "草稿",
+  "summary": "瓦隆布拉班特省（ ； ； ；），比利时瓦隆大区中南部省份，省会瓦夫尔，面积1090km²，人口403,599（2019年），是比利时面积最小的省份，也是比利时最年轻的省份之一。",
+  "stats": {
+    "面积": "1,090 平方千米",
+    "人口": "403 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BEL ADM2（Statistics Belgium，2015；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦隆布拉班特省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%9A%86%E5%B8%83%E6%8B%89%E7%8F%AD%E7%89%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

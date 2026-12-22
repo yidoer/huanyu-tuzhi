@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-03-012",
+  "name": "韦特里诺",
+  "alias": "Vetrino",
+  "level": "city",
+  "parent": "BG-03",
+  "center": [
+    27.3897,
+    43.3203
+  ],
+  "status": "草稿",
+  "summary": "韦特里诺（），是保加利亚东北部瓦尔纳州韦特里诺市镇的村庄及行政中心，距离瓦尔纳约45公里，海拔高度205米，2009年人口1,036。",
+  "stats": {
+    "人口": "1,036 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "韦特里诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9F%A6%E7%89%B9%E9%87%8C%E8%AF%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-06-001",
+  "name": "博罗万",
+  "alias": "Borovan",
+  "level": "city",
+  "parent": "BG-06",
+  "center": [
+    23.7298,
+    43.4538
+  ],
+  "status": "草稿",
+  "summary": "博罗万（），是保加利亚西北部弗拉察州博罗万市镇的村庄及行政中心，面积81.46平方公里，海拔高度162米，2015年人口2,505，人口密度每平方公里30.75人。",
+  "stats": {
+    "面积": "81.46 平方千米",
+    "人口": "2,505 人（2015年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "博罗万 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E7%BD%97%E4%B8%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

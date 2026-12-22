@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-028",
+  "name": "斯唐厄",
+  "alias": "Stange",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    11.3331,
+    60.644
+  ],
+  "status": "草稿",
+  "summary": "斯唐厄（）是挪威内陆郡的市镇，位于该国东南部米约萨湖东岸，面积724平方公里，2004年人口18,288，人口密度为每平方公里29人。",
+  "stats": {
+    "面积": "724 平方千米",
+    "人口": "18,288 人（2004年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯唐厄 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%94%90%E5%8E%84",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

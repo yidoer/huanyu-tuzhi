@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-198",
+  "name": "大拉什切市镇",
+  "alias": "大拉什切市镇",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.5871,
+    45.8432
+  ],
+  "status": "草稿",
+  "summary": "大拉什切市镇是斯洛文尼亚南部的一个市镇，行政中心为大拉什切。市镇面积为103.2平方公里，2011年人口数量为4190人。",
+  "stats": {
+    "面积": "103.2 平方公里",
+    "人口": "4190（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "大拉什切市镇",
+      "url": "https://zh.wikipedia.org/wiki/大拉什切市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "大拉什切市镇"
+}

@@ -1,0 +1,53 @@
+{
+  "adcode": "AD-04",
+  "name": "马萨纳",
+  "alias": "La Massana",
+  "level": "province",
+  "parent": "020",
+  "center": [
+    1.4821,
+    42.5549
+  ],
+  "status": "草稿",
+  "summary": "安道尔中部偏西的堂区，东邻首都安道尔城与恩坎普，北接奥尔迪诺，南与西班牙加泰罗尼亚自治区相邻。面积 65 平方公里，2015 年人口 10,359。",
+  "stats": {
+    "面积": "65 平方公里",
+    "人口": "10,359（2015 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AND ADM1（geoBoundaries, Wikimedia Commons，2007；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AND/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马萨纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E8%90%A8%E7%BA%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "马萨纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/马萨纳",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

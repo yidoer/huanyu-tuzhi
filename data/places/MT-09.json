@@ -1,0 +1,62 @@
+{
+  "adcode": "MT-09",
+  "name": "弗洛里亚纳",
+  "alias": "Floriana",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.5042,
+    35.8906
+  ],
+  "status": "草稿",
+  "summary": "弗洛里亚纳（Il-Furjana，又作Il-Floriana）是马耳他的市镇，位于首都瓦莱塔城外。市镇面积0.94平方公里，海拔38米，2019年人口数量为2,032人。",
+  "stats": {
+    "面积": "0.94 平方公里",
+    "人口": "2,032（2019 年）",
+    "海拔": "38 米",
+    "邮政编码": "FRN"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1724年",
+      "event": "弗洛里亚纳建立",
+      "source": "https://zh.wikipedia.org/wiki/弗洛里亚纳"
+    }
+  ],
+  "layout": "市镇位于首都瓦莱塔城外。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗洛里亚纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%B4%9B%E9%87%8C%E4%BA%9A%E7%BA%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "弗洛里亚纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗洛里亚纳",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Floriana"
+}

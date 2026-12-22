@@ -1,0 +1,96 @@
+{
+  "adcode": "CZ-72",
+  "name": "兹林州",
+  "alias": "Zlínský kraj",
+  "level": "province",
+  "parent": "203",
+  "center": [
+    17.7474,
+    49.2205
+  ],
+  "status": "草稿",
+  "summary": "兹林州位于摩拉维亚中部和东部，面积 3,964 平方千米，2019 年人口 582,921。州名取自州府兹林，全州下分克罗梅日什、乌赫尔堡、弗塞廷、兹林 4 个县。",
+  "stats": {
+    "州府": "兹林",
+    "面积": "3,964 平方千米",
+    "人口": "582,921（2019 年）",
+    "下辖": "4 个县",
+    "最高点": "1,206 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "兹林州位于摩拉维亚地区的中部和东部，州名取自其州府兹林。捷克共和国 1993 年 1 月 1 日独立后初期实行七州一市，波希米亚地区分为东西南北中五州，摩拉维亚地区分为南北两州，首都布拉格为直辖市。\n\n2000 年 1 月 1 日起正式施行新的行政区划，全国依照波希米亚、摩拉维亚和西里西亚三个传统地区分为 13 州和布拉格直辖市，共 14 个一级行政区，兹林州为其中之一，全州下分 4 个县。",
+  "timeline": [
+    {
+      "period": "1993年1月1日",
+      "event": "捷克共和国独立，初期实行七州一市。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "1999年",
+      "event": "行政改革后县的重要性降低，其主要行政功能转移至某些指定的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2000年1月1日",
+      "event": "新的行政区划正式施行，兹林州设立，州府为兹林。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    }
+  ],
+  "layout": "州府为兹林。全州下分 4 个县：克罗梅日什县、乌赫尔堡县、弗塞廷县与兹林县。州域位于摩拉维亚中部和东部，最高点海拔 1,206 米。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CZ-72-001",
+      "name": "克罗梅日什县"
+    },
+    {
+      "adcode": "CZ-72-002",
+      "name": "乌赫尔堡县"
+    },
+    {
+      "adcode": "CZ-72-003",
+      "name": "弗塞廷县"
+    },
+    {
+      "adcode": "CZ-72-004",
+      "name": "兹林县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM1（Czech Office for Surveying，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "兹林州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兹林州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "捷克行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷克行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

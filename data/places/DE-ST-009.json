@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-ST-009",
+  "name": "马格德堡",
+  "alias": "Magdeburg, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-ST",
+  "center": [
+    11.6413,
+    52.1165
+  ],
+  "status": "草稿",
+  "summary": "马格德堡（，）是德国萨克森-安哈尔特州的首府，该州仅次于哈雷的第二大城市，也是该州三个非县辖城市之一。马格德堡位于易北河畔，是基督教和天主教的主教教区首邑，拥有两所高等学府，马格德堡奥托·冯·格里克大学和马格德堡-施滕达尔应用科学大学。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马格德堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%A0%BC%E5%BE%B7%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

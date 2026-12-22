@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-031",
+  "name": "南艾于达尔",
+  "alias": "Sør-Aurdal",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    9.6317,
+    60.6794
+  ],
+  "status": "草稿",
+  "summary": "南艾于达尔（）是挪威的一个市镇，位于内陆郡，行政中心为邦恩村。市镇面积为1,109平方公里，人口数量为3,251人（2004年），人口密度为每平方公里3人。",
+  "stats": {
+    "面积": "1,109 平方千米",
+    "人口": "3,251 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南艾于達爾 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%89%BE%E4%BA%8E%E9%81%94%E7%88%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

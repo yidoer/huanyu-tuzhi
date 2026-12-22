@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NH-041",
+  "name": "韦德米伦",
+  "alias": "Wijdemeren",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    5.0848,
+    52.2262
+  ],
+  "status": "草稿",
+  "summary": "韦德梅伦（）是荷兰的一个市镇，在行政区划上属于北荷兰省。韦德梅伦境内有众多湖泊。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "韦德梅伦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9F%A6%E5%BE%B7%E6%A2%85%E4%BC%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

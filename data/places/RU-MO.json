@@ -1,0 +1,49 @@
+{
+  "adcode": "RU-MO",
+  "name": "Republic of Mordovia",
+  "alias": "",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    44.462,
+    54.3584
+  ],
+  "status": "草稿",
+  "summary": "莫尔多瓦共和国是俄罗斯联邦主体之一，属伏尔加联邦管区，面积26,200平方公里，2010年人口834,755，其中莫尔多瓦人占40%。俄语、莫克沙语和埃尔齐亚语同为官方语言，首府萨兰斯克。",
+  "stats": {
+    "首府": "萨兰斯克",
+    "面积": "26,200平方公里",
+    "人口": "834,755（2010年）",
+    "成立": "1934年12月20日",
+    "联邦管区": "伏尔加联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "莫尔多瓦地区人类最早的考古学迹象来自新石器时代。芬兰-乌戈尔莫尔多瓦人在6世纪的文献中被提及。后来，莫尔多瓦人受到伏尔加保加利亚和基辅罗斯的影响。莫尔多瓦王子有时袭击了穆罗马和伏尔加保加利亚，经常掠夺对方的财物。",
+  "timeline": [],
+  "layout": "",
+  "customs": "莫尔多瓦人是一个伏尔加芬兰民族，讲莫克沙语和埃尔齐亚语两门相关语言，并自认为分属埃尔齐亚人与莫克沙人两个民族。在所有使用莫尔多瓦语的人中，只有三分之一住在莫尔多瓦共和国。苏联时期，每种语言都出版了学校教科书。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莫尔多瓦共和国 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莫尔多瓦共和国",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

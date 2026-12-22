@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-ENG-097",
+  "name": "彼得伯勒",
+  "alias": "Peterborough",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -0.2536,
+    52.6084
+  ],
+  "status": "草稿",
+  "summary": "彼得伯勒（）位于英国东英格兰剑桥郡、伦敦以北119公里处，是英格兰的单一管理区、城市。2007年时约有人口161,800人。",
+  "stats": {
+    "人口": "161,800 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "彼得伯勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%E4%BC%AF%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

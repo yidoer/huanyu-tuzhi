@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-11-007",
+  "name": "卡斯凯什",
+  "alias": "Cascais",
+  "level": "city",
+  "parent": "PT-11",
+  "center": [
+    -9.3981,
+    38.7394
+  ],
+  "status": "草稿",
+  "summary": "卡斯凯什（）是位于葡萄牙西部里斯本大区的一座沿海城市，面积97.4平方公里，人口181,444人。",
+  "stats": {
+    "面积": "97.4 平方千米",
+    "人口": "181,444 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡斯凯什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E5%87%AF%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-05-004",
+  "name": "帕伦西亚省",
+  "alias": "Palencia",
+  "level": "city",
+  "parent": "ES-05",
+  "center": [
+    -4.5358,
+    42.3719
+  ],
+  "status": "草稿",
+  "summary": "帕伦西亚省（）是西班牙北部的一个省，隶属卡斯蒂利亚-莱昂自治区。周边省份有坎塔布里亚、莱昂省、布尔戈斯省、瓦拉多利德省。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "帕伦西亚省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E4%BC%A6%E8%A5%BF%E4%BA%9A%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

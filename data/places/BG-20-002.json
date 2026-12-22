@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-20-002",
+  "name": "新扎戈拉",
+  "alias": "Nova Zagora",
+  "level": "city",
+  "parent": "BG-20",
+  "center": [
+    26.0265,
+    42.4447
+  ],
+  "status": "草稿",
+  "summary": "新扎戈拉（保加利亚语︰Нова Загора）是保加利亚东南部斯利文州新扎戈拉市镇的城镇及行政中心，位于非常肥沃的平原上，盛产葡萄、向日葵和谷物等农作物，气候温和，冬天平均温度摄氏1.2度，8月平均温度摄氏23.5度。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "新扎戈拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%89%8E%E6%88%88%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

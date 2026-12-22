@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-08-015",
+  "name": "基尔基斯",
+  "alias": "Kilkis",
+  "level": "city",
+  "parent": "GR-08",
+  "center": [
+    22.8933,
+    41.044
+  ],
+  "status": "草稿",
+  "summary": "基尔基斯（）是希腊北部中马其顿大区基尔基斯专区的市镇，及该专区的首府。市镇面积为1,599.6平方公里，2021年人口数量为45,308人。",
+  "stats": {
+    "面积": "1,600 平方千米",
+    "人口": "45,308 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "基尔基斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E5%B0%94%E5%9F%BA%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-28-003",
+  "name": "斯特拉尔贾",
+  "alias": "Straldzha",
+  "level": "city",
+  "parent": "BG-28",
+  "center": [
+    26.7636,
+    42.471
+  ],
+  "status": "草稿",
+  "summary": "斯特拉尔贾是保加利亚的城镇，位于该国东南部，距离首府扬博尔17公里，由扬博尔州负责管辖，面积79.31平方公里，海拔高度139米，受大陆性气候影响，2010年人口6,355，居民主要信奉东正教。",
+  "stats": {
+    "面积": "79.31 平方千米",
+    "人口": "6,355 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯特拉尔贾 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E7%89%B9%E6%8B%89%E5%B0%94%E8%B4%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

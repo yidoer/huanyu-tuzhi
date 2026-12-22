@@ -1,0 +1,46 @@
+{
+  "adcode": "SK-TC-002",
+  "name": "伊拉瓦",
+  "alias": "District of Ilava",
+  "level": "city",
+  "parent": "SK-TC",
+  "center": [
+    18.2512,
+    48.9959
+  ],
+  "status": "草稿",
+  "summary": "伊拉瓦（）是斯洛伐克的城镇，位于该国西北部，由特伦钦州负责管辖，面积24.3平方公里，海拔高度255米，2005年人口5,414，其中八成居民信奉罗马天主教。",
+  "stats": {
+    "面积": "24.3 平方千米",
+    "人口": "5,414 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊拉瓦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%8B%89%E7%93%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

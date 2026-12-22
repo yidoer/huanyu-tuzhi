@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-002",
+  "name": "艾兹克劳克莱市镇",
+  "alias": "Aizkraukles novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    25.3415,
+    56.5296
+  ],
+  "status": "草稿",
+  "summary": "艾兹克劳克莱市镇是拉脱维亚的市镇，行政中心为艾兹克劳克莱。市镇面积 2,274.3 平方公里，2018 年人口 33,493 人。该市镇最初设立于 2001 年，2021 年 7 月 1 日与另外 5 个市镇合并为新的市镇。",
+  "stats": {
+    "行政中心": "艾兹克劳克莱",
+    "面积": "2,274.3 平方千米",
+    "人口": "33,493（2018 年）",
+    "设立": "2001 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "艾兹克劳克莱市镇设立于 2001 年。2021 年 7 月 1 日，原艾兹克劳克莱市镇与另外 5 个市镇合并成新的艾兹克劳克莱市镇。",
+  "timeline": [
+    {
+      "period": "2001 年",
+      "event": "艾兹克劳克莱市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/艾兹克劳克莱市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "原艾兹克劳克莱市镇与另外 5 个市镇合并成新的艾兹克劳克莱市镇。",
+      "source": "https://zh.wikipedia.org/wiki/艾兹克劳克莱市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "艾兹克劳克莱天主教堂",
+      "level": "教堂",
+      "where": "艾兹克劳克莱",
+      "desc": "条目图集所配图片的说明为「艾兹克劳克莱的天主教堂」。",
+      "source": "https://zh.wikipedia.org/wiki/艾兹克劳克莱市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "艾兹克劳克莱市镇",
+      "url": "https://zh.wikipedia.org/wiki/艾兹克劳克莱市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

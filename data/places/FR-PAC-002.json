@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-PAC-002",
+  "name": "上普罗旺斯阿尔卑斯省",
+  "alias": "Alpes-de-Haute-Provence",
+  "level": "city",
+  "parent": "FR-PAC",
+  "center": [
+    6.2447,
+    44.1063
+  ],
+  "status": "草稿",
+  "summary": "上普罗旺斯阿尔卑斯（，；），旧称下阿尔卑斯（Basses-Alpes），是法国普罗旺斯-阿尔卑斯-蔚蓝海岸大区的一个省份（编号04），位于法国东南方，其省会为迪涅莱班。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "上普罗旺斯阿尔卑斯省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%99%AE%E7%BD%97%E6%97%BA%E6%96%AF%E9%98%BF%E5%B0%94%E5%8D%91%E6%96%AF%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

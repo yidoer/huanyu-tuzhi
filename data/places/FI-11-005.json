@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-11-005",
+  "name": "康阿斯阿拉",
+  "alias": "Kangasala",
+  "level": "city",
+  "parent": "FI-11",
+  "center": [
+    24.3158,
+    61.4806
+  ],
+  "status": "草稿",
+  "summary": "康阿斯阿拉（）是芬兰南部皮尔坎马区以“城市”为称呼的市镇，距离坦佩雷17公里。始建于1865年，市镇面积为971平方公里，2023年人口数量为33,478人。",
+  "stats": {
+    "面积": "971 平方千米",
+    "人口": "33,478 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "康阿斯阿拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E9%98%BF%E6%96%AF%E9%98%BF%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-6-008",
+  "name": "利岑县",
+  "alias": "Liezen",
+  "level": "city",
+  "parent": "AT-6",
+  "center": [
+    14.2141,
+    47.5215
+  ],
+  "status": "草稿",
+  "summary": "利岑县（）是奥地利施泰尔马克州所辖的一个县。总面积3270.4平方公里，总人口82235，人口密度25人/平方公里（2001年）。",
+  "stats": {
+    "面积": "3,270 平方千米",
+    "人口": "82,235 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利岑县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%A9%E5%B2%91%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

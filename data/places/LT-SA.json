@@ -1,0 +1,54 @@
+{
+  "adcode": "LT-SA",
+  "name": "Siauliai County",
+  "alias": "希奥利艾县",
+  "level": "province",
+  "parent": "440",
+  "center": [
+    23.308,
+    55.9387
+  ],
+  "status": "草稿",
+  "summary": "希奥利艾县是立陶宛十个县份之一，位于该国北部。面积 8,537 平方千米，2020 年人口 261,452 人，首府希奥利艾，下辖 7 个市镇。",
+  "stats": {
+    "首府": "希奥利艾",
+    "面积": "8,537 平方千米（占全国总面积 13.1%）",
+    "人口": "261,452（2020 年，十县中第四，占全国 10.4%）",
+    "市镇数": "7"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2010 年 7 月 1 日",
+      "event": "立陶宛撤销县级行政机构，希奥利艾县此后仅保留为领土及统计单位。",
+      "source": "https://zh.wikipedia.org/wiki/希奥利艾县"
+    }
+  ],
+  "layout": "希奥利艾县位于立陶宛北部。全县下设 7 个市镇：阿克梅内区、约尼什基斯区、凯尔梅区、帕克鲁奥伊斯区、拉德维利什基斯区、希奥利艾市、希奥利艾区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LTU ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LTU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "希奥利艾县",
+      "url": "https://zh.wikipedia.org/wiki/希奥利艾县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

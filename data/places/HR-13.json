@@ -1,0 +1,196 @@
+{
+  "adcode": "HR-13",
+  "name": "扎达尔县",
+  "alias": "Zadar County",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    15.5933,
+    44.1954
+  ],
+  "status": "草稿",
+  "summary": "扎达尔县位于克罗地亚达尔马提亚北部、利卡地区东南部，东邻波黑，西傍亚德里亚海，县府扎达尔。陆地面 3,646 平方公里，2011 年人口 170,017 人；下分六个城市与二十八个市镇。",
+  "stats": {
+    "县府": "扎达尔",
+    "陆地面积": "3,646 平方千米",
+    "总面积": "7,854 平方千米",
+    "人口": "170,017（2011 年）",
+    "下辖": "6 个城市、28 个市镇"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县总面积 7,854 平方公里，其中陆地面积 3,646 平方公里，占克罗地亚领土的 6.4%；海域面积 3,632 平方公里，约占克罗地亚领海面积的 12%。境内拥有 300 多个大大小小的岛屿（扎达尔群岛），岛屿总面积 580 平方公里，海岸线（包括岛屿）长达 1,300 公里。行政区划分为六个城市（扎达尔、本科瓦茨、比奥格勒、尼恩、奥布罗瓦茨、帕格）和二十八个市镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "扎达尔群岛",
+      "level": "群岛",
+      "where": "县境亚德里亚海面",
+      "desc": "全县拥有 300 多个大大小小的岛屿，岛屿总面积 580 平方公里。",
+      "source": "https://zh.wikipedia.org/wiki/扎达尔县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-13-001",
+      "name": "本科瓦茨"
+    },
+    {
+      "adcode": "HR-13-002",
+      "name": "比奥格勒"
+    },
+    {
+      "adcode": "HR-13-003",
+      "name": "Grad Nin"
+    },
+    {
+      "adcode": "HR-13-004",
+      "name": "Grad Obrovac"
+    },
+    {
+      "adcode": "HR-13-005",
+      "name": "Grad Pag"
+    },
+    {
+      "adcode": "HR-13-006",
+      "name": "扎达尔"
+    },
+    {
+      "adcode": "HR-13-007",
+      "name": "比比涅"
+    },
+    {
+      "adcode": "HR-13-008",
+      "name": "Općina Galovac"
+    },
+    {
+      "adcode": "HR-13-009",
+      "name": "格拉查茨"
+    },
+    {
+      "adcode": "HR-13-010",
+      "name": "Općina Jasenice"
+    },
+    {
+      "adcode": "HR-13-011",
+      "name": "时母"
+    },
+    {
+      "adcode": "HR-13-012",
+      "name": "Općina Kolan"
+    },
+    {
+      "adcode": "HR-13-013",
+      "name": "库克利察"
+    },
+    {
+      "adcode": "HR-13-014",
+      "name": "Općina Novigrad"
+    },
+    {
+      "adcode": "HR-13-015",
+      "name": "帕科什塔内"
+    },
+    {
+      "adcode": "HR-13-016",
+      "name": "帕什曼岛"
+    },
+    {
+      "adcode": "HR-13-017",
+      "name": "波拉查"
+    },
+    {
+      "adcode": "HR-13-018",
+      "name": "波利奇尼克"
+    },
+    {
+      "adcode": "HR-13-019",
+      "name": "波塞达列"
+    },
+    {
+      "adcode": "HR-13-020",
+      "name": "波夫利亚纳"
+    },
+    {
+      "adcode": "HR-13-021",
+      "name": "普雷科"
+    },
+    {
+      "adcode": "HR-13-023",
+      "name": "拉扎纳茨"
+    },
+    {
+      "adcode": "HR-13-024",
+      "name": "Općina Sali"
+    },
+    {
+      "adcode": "HR-13-025",
+      "name": "斯塔里格勒 (消歧义)"
+    },
+    {
+      "adcode": "HR-13-026",
+      "name": "苏科尚"
+    },
+    {
+      "adcode": "HR-13-027",
+      "name": "圣菲利普和雅科夫"
+    },
+    {
+      "adcode": "HR-13-028",
+      "name": "特孔"
+    },
+    {
+      "adcode": "HR-13-029",
+      "name": "Općina Vir"
+    },
+    {
+      "adcode": "HR-13-030",
+      "name": "弗尔西"
+    },
+    {
+      "adcode": "HR-13-031",
+      "name": "下泽穆尼克"
+    },
+    {
+      "adcode": "HR-13-032",
+      "name": "什卡布尔尼亚"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "扎达尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/扎达尔县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "扎达尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/扎達爾縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

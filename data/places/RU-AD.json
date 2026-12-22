@@ -1,0 +1,83 @@
+{
+  "adcode": "RU-AD",
+  "name": "阿迪格共和国",
+  "alias": "Adygea",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    39.9932,
+    44.5971
+  ],
+  "status": "草稿",
+  "summary": "阿迪格共和国是俄罗斯联邦主体之一，属南部联邦管区，位于高加索山脉北麓，四周为克拉斯诺达尔边疆区包围。面积7,600平方公里，人口500,591（2024年），首府迈科普，是俄联邦主体中面积第二小的共和国。",
+  "stats": {
+    "首府": "迈科普",
+    "面积": "7,600 平方公里",
+    "人口": "500,591（2024年）",
+    "联邦管区": "南部联邦管区",
+    "官方语言": "阿迪格语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "阿迪格自治州于1922年7月27日建立，居民主要为切尔克斯人，当时以克拉斯诺达尔为行政中心；同年8月2日更名阿迪格（切尔克斯）自治州。最初两年它隶属俄罗斯苏维埃联邦社会主义共和国，1924年10月17日划归新成立的北高加索边疆区管辖。\n\n1928年7月复名阿迪格自治州。1934年1月10日，自治州随新亚速黑海边疆区从北高加索边疆区析出；1936年迈科普成为自治州行政中心，1937年9月13日阿迪格改属克拉斯诺达尔边疆区。\n\n1991年7月3日，自治州升格为俄罗斯联邦管辖下的共和国，首任总统为1992年1月5日当选的阿斯兰·扎里莫夫。",
+  "timeline": [
+    {
+      "period": "1922年7月27日",
+      "event": "阿迪格自治州建立，以克拉斯诺达尔为行政中心，同年8月2日更名阿迪格（切尔克斯）自治州。",
+      "source": "https://zh.wikipedia.org/wiki/阿迪格共和国"
+    },
+    {
+      "period": "1936年",
+      "event": "迈科普取代克拉斯诺达尔，成为自治州的行政中心。",
+      "source": "https://zh.wikipedia.org/wiki/阿迪格共和国"
+    },
+    {
+      "period": "1937年9月13日",
+      "event": "阿迪格自治州成为克拉斯诺达尔边疆区的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/阿迪格共和国"
+    },
+    {
+      "period": "1991年7月3日",
+      "event": "自治州升格为俄罗斯联邦管辖下的共和国。",
+      "source": "https://zh.wikipedia.org/wiki/阿迪格共和国"
+    }
+  ],
+  "layout": "共和国位于高加索山脉北麓，四周为克拉斯诺达尔边疆区所包围。全境分为吉阿金斯卡亚区、科舍哈布利区、赤卫军城区、迈科普区、塔赫塔穆凯区、捷乌切日区、绍夫格诺夫区七个区，以及阿迪格斯克、迈科普两个市镇区；首府迈科普设有小型机场，另有多条铁路穿过共和国。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "阿斯兰·扎里莫夫",
+      "era": "1992年",
+      "note": "阿迪格共和国首任总统，1992年1月5日当选。",
+      "source": "https://zh.wikipedia.org/wiki/阿迪格共和国"
+    },
+    {
+      "name": "穆拉特·库姆皮洛夫",
+      "era": "2012年前后在任",
+      "note": "阿迪格共和国首脑，条目所载政府信息截至2012年6月。",
+      "source": "https://zh.wikipedia.org/wiki/阿迪格共和国"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿迪格共和国 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿迪格共和国",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

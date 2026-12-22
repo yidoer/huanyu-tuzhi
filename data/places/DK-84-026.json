@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-84-026",
+  "name": "鲁泽斯代市镇",
+  "alias": "Rudersdal",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    12.4993,
+    55.8263
+  ],
+  "status": "草稿",
+  "summary": "鲁泽斯代市镇（）是丹麦的一个市镇，位于西兰岛东部，东隔厄勒海峡与瑞典相望。属首都大区。面积73.8平方公里，2009年人口53,915人。",
+  "stats": {
+    "面积": "73.8 平方千米",
+    "人口": "53,915 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "鲁泽斯代市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%B2%81%E6%B3%BD%E6%96%AF%E4%BB%A3%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

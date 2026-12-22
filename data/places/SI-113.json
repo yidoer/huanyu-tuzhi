@@ -1,0 +1,48 @@
+{
+  "adcode": "SI-113",
+  "name": "米尔纳",
+  "alias": "Mirna",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.0569,
+    45.9452
+  ],
+  "status": "草稿",
+  "summary": "米尔纳是斯洛文尼亚中部米尔纳市镇的城镇及行政中心，德语旧称 Neydeck 或 Neudegg。面积3.9平方公里，2012年1月1日人口1371人，海拔263米，人口密度约347人/平方公里。",
+  "stats": {
+    "面积": "3.9 平方公里",
+    "人口": "1371（2012年1月1日）",
+    "海拔": "263 米",
+    "人口密度": "约 347 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "米尔纳",
+      "url": "https://zh.wikipedia.org/wiki/米尔纳",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

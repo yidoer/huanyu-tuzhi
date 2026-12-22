@@ -1,0 +1,93 @@
+{
+  "adcode": "FI-05",
+  "name": "Kainuu",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    28.5832,
+    64.5207
+  ],
+  "status": "草稿",
+  "summary": "芬兰东部的行政区，撤省之前属奥卢省，东面与俄罗斯接壤。面积 22,688 平方千米，2021 年 6 月底人口 71,511 人，区府卡亚尼。全区下分八个市镇，其中卡亚尼与库赫莫使用“城市”称呼。",
+  "stats": {
+    "区府": "卡亚尼",
+    "面积": "22,687.86 平方千米",
+    "人口": "71,511（2021 年 6 月）",
+    "市镇": "8 个",
+    "区鸟": "北噪鸦"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于芬兰东部，东面与俄罗斯相邻，撤省之前隶属奥卢省。面积 22,688 平方公里，下分八个市镇，其中卡亚尼与库赫莫使用“城市”称呼，区府为卡亚尼。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-05-001",
+      "name": "许林萨尔米"
+    },
+    {
+      "adcode": "FI-05-002",
+      "name": "卡亚尼"
+    },
+    {
+      "adcode": "FI-05-003",
+      "name": "库赫莫"
+    },
+    {
+      "adcode": "FI-05-004",
+      "name": "帕尔塔莫"
+    },
+    {
+      "adcode": "FI-05-005",
+      "name": "普奥兰卡"
+    },
+    {
+      "adcode": "FI-05-006",
+      "name": "里斯蒂耶尔维"
+    },
+    {
+      "adcode": "FI-05-007",
+      "name": "索特卡莫"
+    },
+    {
+      "adcode": "FI-05-008",
+      "name": "苏奥穆斯萨尔米"
+    },
+    {
+      "adcode": "FI-05-009",
+      "name": "瓦拉"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "凯努区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/凱努區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-WLS-013",
+  "name": "蒙茅斯郡",
+  "alias": "Monmouthshire",
+  "level": "city",
+  "parent": "GB-WLS",
+  "center": [
+    -2.8725,
+    51.7665
+  ],
+  "status": "草稿",
+  "summary": "蒙茅斯郡（；），是威尔士东南部的一个郡，源于历史上的同名的旧蒙茅斯郡，大约占其固有面积的东部60%。最大的城镇为阿勃盖文尼（Abergavenny），其他主要的城镇有卡尔地括特（Caldicot）、切普斯托（Chepstow）及郡治所在地蒙茅斯。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒙茅斯郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E8%8C%85%E6%96%AF%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

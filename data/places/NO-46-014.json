@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-014",
+  "name": "菲恰尔",
+  "alias": "Fitjar",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    5.3407,
+    59.9009
+  ],
+  "status": "草稿",
+  "summary": "菲恰尔（）是挪威韦斯特兰郡的市镇，位于该国西南部，面积142.8平方公里，每年平均降雨量1,610毫米，镇上的教堂建于1867年，2012年人口2,944。",
+  "stats": {
+    "面积": "142.8 平方千米",
+    "人口": "2,944 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "菲恰尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E6%81%B0%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

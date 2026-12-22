@@ -1,0 +1,362 @@
+{
+  "adcode": "NL-NB",
+  "name": "北布拉班特省",
+  "alias": "Noord-Brabant",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    5.1848,
+    51.5611
+  ],
+  "status": "草稿",
+  "summary": "北布拉班特省地处荷兰南部，南面与比利时交接，马斯河位其北面，东靠林堡省，西连泽兰省。省会斯海尔托亨博斯，最大城市埃因霍温。陆地面积 4,919 平方千米，2006 年人口 2,415,946 人。1815 年建立北布拉班特省。",
+  "stats": {
+    "省会": "斯海尔托亨博斯",
+    "面积": "陆地 4,919 平方千米、水域 162 平方千米（全国第 2 位）",
+    "人口": "2,415,946（2006 年），密度 491 人/平方千米",
+    "最大城市": "埃因霍温",
+    "宗教": "天主教徒 67%、新教徒 7%（1999 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 17 世纪之前，现今的北布拉班特省的大部分区域都是布拉班特公国的一部分，布拉班特公国的南部亦即是现今的比利时。14 及 15 世纪，这地区经历了黄金时期，特别是鲁汶、安特卫普（这两座城市都位于现今的比利时）、布雷达及斯海尔托亨博斯。\n\n乌特勒支联盟在 1579 年成立，荷兰共和国与西班牙在荷兰南部爆发战争，布拉班特公国成为战场。根据西发里亚和约的协议，布拉班特公国的北部划归荷兰所有，属布拉班特公国的一部分，归联邦统治。这地区作为军事缓冲区，1796 年法国在荷兰建立巴达维亚共和国，布拉班特公国成为该国的一个省份；法国的重组打破了这一状况，这里被分为多个区域。\n\n1815 年，比利时及荷兰组成荷兰联合王国，建立北布拉班特省，以区分比利时的南布拉班特省，比利时在 1830 年脱离荷兰联合王国。比利时及荷兰的边界很特别，两国的边界存在着一些飞地，如巴勒海托赫；北布拉班特省的边界扩大到荷兰省的部分地区及拉芬斯泰因，还有多个有自治权的地区，拉芬斯泰因以往隶属克莱沃公国。19 世纪末，北布拉班特省逐渐工业化，飞利浦公司及 DAF 都在艾恩德霍芬设有厂房，使埃因霍温成为国家第五大城市，蒂尔堡和海尔蒙德是纺织业的中心。",
+  "timeline": [
+    {
+      "period": "14 及 15 世纪",
+      "event": "该地区经历黄金时期，鲁汶、安特卫普、布雷达及斯海尔托亨博斯等城市繁荣。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "period": "1579 年",
+      "event": "乌特勒支联盟成立，荷兰共和国与西班牙在荷兰南部爆发战争，布拉班特公国成为战场。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "period": "1796 年",
+      "event": "法国在荷兰建立巴达维亚共和国，布拉班特公国成为该国的一个省份；法国的重组随后把这里分为多个区域。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "period": "1815 年",
+      "event": "比利时及荷兰组成荷兰联合王国，建立北布拉班特省，以区分比利时的南布拉班特省。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "period": "1830 年",
+      "event": "比利时脱离荷兰联合王国。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "period": "19 世纪末",
+      "event": "北布拉班特省逐渐工业化，飞利浦公司与 DAF 在艾恩德霍芬设厂，蒂尔堡和海尔蒙德成为纺织业中心。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    }
+  ],
+  "layout": "北布拉班特省地处荷兰南部，南面与比利时交接，马斯河位其北面，东靠林堡省，西连泽兰省。与大部分荷兰地区一样地势平坦，大部分人口居住在城区，其他土地作农业用途，森林、丘地都可见于省内；默兹河为北界，并流经比斯博斯国家公园。经济以农业、工业及服务行业为主，主要农产品是小麦及甜菜，并畜养牛只及猪只，工业以汽车制造、电子、纺织及制鞋为支柱，20 世纪旅游业成为重要经济活动。全省现分成 68 个市镇，传统上几乎每一个镇都是一个自治地方，但九十年代后市镇数量不断减少。地方议会共有 79 席，以国王（女王）专员为首，基督教民主党现得 29 席，是议会最大政党；日常事务由 Gedeputeerde Staten 负责，向国王专员负责。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "斯海尔托亨博斯",
+      "level": "省会",
+      "where": "省境北部",
+      "desc": "北布拉班特省省会，14 及 15 世纪黄金时期经历繁荣的城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "name": "埃因霍温",
+      "level": "最大城市",
+      "where": "省境东南部",
+      "desc": "北布拉班特省最大城市；飞利浦公司及 DAF 都在此设有厂房，使其成为国家第五大城市。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "name": "比斯博斯国家公园",
+      "level": "国家公园",
+      "where": "默兹河沿线",
+      "desc": "默兹河流经这座国家公园，该河也是北布拉班特省的北界。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "name": "艾夫特琳",
+      "level": "主题公园",
+      "where": "卡茨赫弗尔",
+      "desc": "比荷卢关税联盟最大的主题公园，也是北布拉班特省的旅游热点。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "name": "布雷达",
+      "level": "城市",
+      "where": "省境西部",
+      "desc": "14 及 15 世纪黄金时期经历繁荣的城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    },
+    {
+      "name": "巴勒海托赫",
+      "level": "飞地",
+      "where": "荷兰与比利时边界",
+      "desc": "比利时及荷兰边界上存在着一些飞地，巴勒海托赫即为其中之一。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ina Adema",
+      "era": "现任",
+      "note": "北布拉班特省国王专员，属自由民主人民党。",
+      "source": "https://zh.wikipedia.org/wiki/北布拉班特省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-NB-001",
+      "name": "斯海尔托亨博斯"
+    },
+    {
+      "adcode": "NL-NB-002",
+      "name": "阿尔芬-哈姆"
+    },
+    {
+      "adcode": "NL-NB-003",
+      "name": "Altena"
+    },
+    {
+      "adcode": "NL-NB-004",
+      "name": "Asten"
+    },
+    {
+      "adcode": "NL-NB-005",
+      "name": "巴勒纳绍"
+    },
+    {
+      "adcode": "NL-NB-006",
+      "name": "Bergeijk"
+    },
+    {
+      "adcode": "NL-NB-007",
+      "name": "贝亨奥普佐姆"
+    },
+    {
+      "adcode": "NL-NB-008",
+      "name": "贝恩赫泽"
+    },
+    {
+      "adcode": "NL-NB-009",
+      "name": "贝斯特"
+    },
+    {
+      "adcode": "NL-NB-010",
+      "name": "Bladel"
+    },
+    {
+      "adcode": "NL-NB-011",
+      "name": "Boekel"
+    },
+    {
+      "adcode": "NL-NB-012",
+      "name": "Boxtel"
+    },
+    {
+      "adcode": "NL-NB-013",
+      "name": "布雷达"
+    },
+    {
+      "adcode": "NL-NB-014",
+      "name": "科兰恩东克"
+    },
+    {
+      "adcode": "NL-NB-015",
+      "name": "Deurne"
+    },
+    {
+      "adcode": "NL-NB-016",
+      "name": "Dongen"
+    },
+    {
+      "adcode": "NL-NB-017",
+      "name": "Drimmelen"
+    },
+    {
+      "adcode": "NL-NB-018",
+      "name": "Eersel"
+    },
+    {
+      "adcode": "NL-NB-019",
+      "name": "埃因霍温"
+    },
+    {
+      "adcode": "NL-NB-020",
+      "name": "埃滕-勒尔"
+    },
+    {
+      "adcode": "NL-NB-021",
+      "name": "海尔特雷登贝赫"
+    },
+    {
+      "adcode": "NL-NB-022",
+      "name": "海尔德罗普-米尔罗"
+    },
+    {
+      "adcode": "NL-NB-023",
+      "name": "海默特-巴克尔"
+    },
+    {
+      "adcode": "NL-NB-024",
+      "name": "希尔泽和赖恩"
+    },
+    {
+      "adcode": "NL-NB-025",
+      "name": "Goirle"
+    },
+    {
+      "adcode": "NL-NB-026",
+      "name": "哈尔德贝赫"
+    },
+    {
+      "adcode": "NL-NB-027",
+      "name": "海泽-伦德"
+    },
+    {
+      "adcode": "NL-NB-028",
+      "name": "海尔蒙德"
+    },
+    {
+      "adcode": "NL-NB-029",
+      "name": "Heusden"
+    },
+    {
+      "adcode": "NL-NB-030",
+      "name": "Hilvarenbeek"
+    },
+    {
+      "adcode": "NL-NB-031",
+      "name": "Laarbeek"
+    },
+    {
+      "adcode": "NL-NB-032",
+      "name": "Land van Cuijk"
+    },
+    {
+      "adcode": "NL-NB-033",
+      "name": "Loon op Zand"
+    },
+    {
+      "adcode": "NL-NB-034",
+      "name": "Maashorst"
+    },
+    {
+      "adcode": "NL-NB-035",
+      "name": "迈厄赖斯塔德"
+    },
+    {
+      "adcode": "NL-NB-036",
+      "name": "Moerdijk"
+    },
+    {
+      "adcode": "NL-NB-037",
+      "name": "尼嫩、海尔文和下韦滕"
+    },
+    {
+      "adcode": "NL-NB-038",
+      "name": "Oirschot"
+    },
+    {
+      "adcode": "NL-NB-039",
+      "name": "Oisterwijk"
+    },
+    {
+      "adcode": "NL-NB-040",
+      "name": "Oosterhout"
+    },
+    {
+      "adcode": "NL-NB-041",
+      "name": "Oss"
+    },
+    {
+      "adcode": "NL-NB-042",
+      "name": "罗素德米尔登"
+    },
+    {
+      "adcode": "NL-NB-043",
+      "name": "罗森达尔"
+    },
+    {
+      "adcode": "NL-NB-044",
+      "name": "Rucphen"
+    },
+    {
+      "adcode": "NL-NB-045",
+      "name": "Sint-Michielsgestel"
+    },
+    {
+      "adcode": "NL-NB-046",
+      "name": "Someren"
+    },
+    {
+      "adcode": "NL-NB-047",
+      "name": "松和布勒赫尔"
+    },
+    {
+      "adcode": "NL-NB-048",
+      "name": "Steenbergen"
+    },
+    {
+      "adcode": "NL-NB-049",
+      "name": "蒂尔堡"
+    },
+    {
+      "adcode": "NL-NB-050",
+      "name": "Valkenswaard"
+    },
+    {
+      "adcode": "NL-NB-051",
+      "name": "费尔德霍芬"
+    },
+    {
+      "adcode": "NL-NB-052",
+      "name": "Vught"
+    },
+    {
+      "adcode": "NL-NB-053",
+      "name": "Waalre"
+    },
+    {
+      "adcode": "NL-NB-054",
+      "name": "Waalwijk"
+    },
+    {
+      "adcode": "NL-NB-055",
+      "name": "Woensdrecht"
+    },
+    {
+      "adcode": "NL-NB-056",
+      "name": "Zundert"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北布拉班特省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北布拉班特省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

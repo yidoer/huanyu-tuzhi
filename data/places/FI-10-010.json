@@ -1,0 +1,45 @@
+{
+  "adcode": "FI-10-010",
+  "name": "佩洛",
+  "alias": "Pello",
+  "level": "city",
+  "parent": "FI-10",
+  "center": [
+    24.3024,
+    66.7782
+  ],
+  "status": "草稿",
+  "summary": "佩洛（）是芬兰的市镇，位于该国西北部，在拉普兰区内，距离北极圈约20公里，始建于1867年，面积1864平方公里，2013年人口有3902名，人口密度为每平方公里2.25人。",
+  "stats": {
+    "面积": "1,864 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "佩洛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E6%B4%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "SE-O-023",
+  "name": "玛丽斯塔德",
+  "alias": "Mariestad",
+  "level": "city",
+  "parent": "SE-O",
+  "center": [
+    13.7686,
+    58.8003
+  ],
+  "status": "草稿",
+  "summary": "玛丽斯塔德（）是位于瑞典西约塔兰省的一个城市，也是玛丽斯塔德市的行政中心。据2010年统计，玛丽斯塔德有人口15,591人。",
+  "stats": {
+    "人口": "15,591 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "玛丽斯塔德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%8E%9B%E4%B8%BD%E6%96%AF%E5%A1%94%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-GE-044",
+  "name": "西贝蒂沃",
+  "alias": "West Betuwe",
+  "level": "city",
+  "parent": "NL-GE",
+  "center": [
+    5.2093,
+    51.8616
+  ],
+  "status": "草稿",
+  "summary": "西贝蒂沃（）是荷兰海尔德兰省西南部的一个市镇。该市镇于2019年1月1日由前市镇海尔德马尔森、内赖嫩和灵厄瓦尔合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西贝蒂沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%B4%9D%E8%92%82%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

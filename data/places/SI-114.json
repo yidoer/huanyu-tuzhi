@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-114",
+  "name": "米尔纳佩奇市镇",
+  "alias": "Mirna Pec",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.0821,
+    45.8546
+  ],
+  "status": "草稿",
+  "summary": "米尔纳佩奇市镇是斯洛文尼亚东南部的一个市镇，行政中心为米尔纳佩奇。市镇面积48平方公里，2002年人口2702人。",
+  "stats": {
+    "面积": "48 平方公里",
+    "人口": "2702（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "米尔纳佩奇市镇",
+      "url": "https://zh.wikipedia.org/wiki/米尔纳佩奇市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Mirna Pec"
+}

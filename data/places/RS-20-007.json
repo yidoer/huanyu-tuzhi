@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-20-007",
+  "name": "斯夫尔利格",
+  "alias": "Svrljig Municipality",
+  "level": "city",
+  "parent": "RS-20",
+  "center": [
+    22.1244,
+    43.4363
+  ],
+  "status": "草稿",
+  "summary": "斯夫尔利格是塞尔维亚的城镇，由尼沙瓦州负责管辖，位于该国东南部，距离首府尼什30公里，面积497平方公里，海拔高度379米，该镇曾经是工业中心，2011年人口7,543。",
+  "stats": {
+    "面积": "497 平方千米",
+    "人口": "7,543 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯夫尔利格 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%AB%E5%B0%94%E5%88%A9%E6%A0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

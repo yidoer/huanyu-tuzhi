@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-01-005",
+  "name": "阿威罗",
+  "alias": "Aveiro",
+  "level": "city",
+  "parent": "PT-01",
+  "center": [
+    -8.6438,
+    40.6602
+  ],
+  "status": "草稿",
+  "summary": "阿威罗（，）是葡萄牙西部大西洋沿岸的市镇，为阿威罗区的首府。市镇面积为199.9平方公里，2021年人口数量为80,954人。",
+  "stats": {
+    "面积": "199.9 平方千米",
+    "人口": "80,954 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿威罗 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%A8%81%E7%BD%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

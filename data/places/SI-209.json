@@ -1,0 +1,46 @@
+{
+  "adcode": "SI-209",
+  "name": "弗尔赫尼卡",
+  "alias": "Vrhnika",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.2948,
+    45.9592
+  ],
+  "status": "草稿",
+  "summary": "弗尔赫尼卡是斯洛文尼亚中西部弗尔赫尼卡市镇的城镇及行政中心，位于卢布尔雅尼察河畔，距首都卢布尔雅那21公里。城镇面积为18.9平方公里，2012年人口数量为8454人。",
+  "stats": {
+    "面积": "18.9 平方公里",
+    "人口": "8454（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "弗尔赫尼卡",
+      "url": "https://zh.wikipedia.org/wiki/弗尔赫尼卡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

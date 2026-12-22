@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-40",
+  "name": "Valcea",
+  "alias": "",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    24.1091,
+    45.0957
+  ],
+  "status": "草稿",
+  "summary": "沃尔恰县位于罗马尼亚西南部，属瓦拉几亚历史地区与西南发展地区，首府为勒姆尼库沃尔恰。面积 5,765 平方公里，2011 年人口 355,320 人，人口密度约每平方公里 61.63 人。",
+  "stats": {
+    "首府": "勒姆尼库沃尔恰",
+    "面积": "5,765 平方公里",
+    "人口": "355,320（2011 年）",
+    "人口密度": "61.63 人/平方公里",
+    "历史地区": "瓦拉几亚"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "关于沃尔恰（Vâlcea）这个地名的来源有两种说法：vâlcea 一词在罗马尼亚语中是「小山谷」的意思，但其重音与地名不同——地名的重音在第一个音节，而该词的重音在最后一个音节。另一种说法更可靠，认为地名来自 13 世纪当地克内兹（首领）法尔卡什的名字，该名在匈牙利语中意为「狼」，而沃尔恰来自「狼」一词的斯拉夫语。",
+  "timeline": [],
+  "layout": "全县划分为 2 市、9 镇、78 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃爾恰縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沃爾恰縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NH-035",
+  "name": "斯特德布罗埃克",
+  "alias": "Stede Broec",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    5.2268,
+    52.7001
+  ],
+  "status": "草稿",
+  "summary": "斯泰德布鲁克（Stede Broec）是荷兰的一个城市和市镇，位于西弗里斯兰地区。在行政区划上，斯泰德布鲁克属于北荷兰省。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯泰德布鲁克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%B3%B0%E5%BE%B7%E5%B8%83%E9%B2%81%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

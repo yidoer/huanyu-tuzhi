@@ -1,0 +1,54 @@
+{
+  "adcode": "SI-166",
+  "name": "申特鲁佩尔特市镇",
+  "alias": "Sentrupert",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.0896,
+    45.9843
+  ],
+  "status": "草稿",
+  "summary": "申特鲁佩尔特市镇（或译圣鲁珀特市镇）是斯洛文尼亚东南部的一个市镇，行政中心为申特鲁佩尔特。该市镇是下卡尼奥拉传统地区的一部分，现在被包括在东南斯洛文尼亚统计区。市镇面积49平方公里，2018年人口2900人。",
+  "stats": {
+    "面积": "49 平方公里",
+    "人口": "2900（2018年）",
+    "邮编": "8232"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2006年6月14日",
+      "event": "申特鲁佩尔特市镇成立，从特雷布涅市镇析出。",
+      "source": "https://zh.wikipedia.org/wiki/申特魯佩爾特市鎮"
+    }
+  ],
+  "layout": "除行政中心申特鲁佩尔特之外，该市镇还包括 Bistrica、Brinje、Dolenje Jesenice、Draga pri Šentrupertu、Gorenje Jesenice、Hom、Hrastno、Kamnje、Kostanjevica、Mali Cirnik pri Šentjanžu、Okrog、Prelesje、Ravne nad Šentrupertom、Rakovnik pri Šentrupertu、Ravnik、Roženberk、Škrljevo、Slovenska Vas、Straža、Trstenik、Vesela Gora、Vrh、Zabukovje、Zaloka 等聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "申特鲁佩尔特市镇",
+      "url": "https://zh.wikipedia.org/wiki/申特魯佩爾特市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Sentrupert"
+}

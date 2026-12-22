@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-01-025",
+  "name": "玛丽亚戈里察",
+  "alias": "Općina Marija Gorica",
+  "level": "city",
+  "parent": "HR-01",
+  "center": [
+    15.7284,
+    45.9109
+  ],
+  "status": "草稿",
+  "summary": "玛丽亚戈里察（）是克罗地亚萨格勒布县西部的市镇，行政中心为同名村庄。市镇面积为17.1平方公里，2021年人口数量为2,094人。",
+  "stats": {
+    "面积": "17.1 平方千米",
+    "人口": "2,094 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "玛丽亚戈里察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%8E%9B%E4%B8%BD%E4%BA%9A%E6%88%88%E9%87%8C%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

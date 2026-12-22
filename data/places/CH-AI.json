@@ -1,0 +1,86 @@
+{
+  "adcode": "CH-AI",
+  "name": "Appenzell Innerrhoden",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    9.4164,
+    47.3172
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士东北部，面积 173 平方千米、2003 年人口约 1.5 万，是瑞士人口最少、面积第二小的州，只比巴塞尔城市州大，首府阿彭策尔。1597 年因宗教分歧从原阿彭策尔州分出，以放牧牛只与乳制品生产为主，至今保留州民大会式的直接民主。",
+  "stats": {
+    "首府": "阿彭策尔",
+    "面积": "173 平方千米",
+    "人口": "15,000（2003 年）",
+    "加入联邦": "1513 年",
+    "官方语言": "德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "内阿彭策尔是在 1597 年，前阿彭策尔州由于宗教问题而分裂时所产生的其中一州，另一州为外阿彭策尔州。\n\n此州的宪法订定于 1872 年。每年 4 月的最后一个星期天，州内公民会至首府参与一场称为「州民大会」（Landsgemeinde）的集会，制定法律并选出政府官员。此外，内阿彭策尔州的女性直到 1990 年才获得州层级的选举权。",
+  "timeline": [
+    {
+      "period": "1513年",
+      "event": "作为阿彭策尔州的一部分加入瑞士联邦。",
+      "source": "https://zh.wikipedia.org/wiki/内阿彭策尔州"
+    },
+    {
+      "period": "1597年",
+      "event": "阿彭策尔州因宗教问题分裂，内阿彭策尔州与外阿彭策尔州分立。",
+      "source": "https://zh.wikipedia.org/wiki/内阿彭策尔州"
+    },
+    {
+      "period": "1872年",
+      "event": "州宪法订定。",
+      "source": "https://zh.wikipedia.org/wiki/内阿彭策尔州"
+    },
+    {
+      "period": "1990年",
+      "event": "州内女性获得州层级的选举权。",
+      "source": "https://zh.wikipedia.org/wiki/内阿彭策尔州"
+    }
+  ],
+  "layout": "州境位于瑞士东北方，面积仅 173 平方千米，在 26 州中排名倒数第二，只比巴塞尔城市州大；首府为阿彭策尔。当地以农牧业为主，放牧牛只与乳制品生产是主要生计。",
+  "customs": "每年 4 月的最后一个星期天，州内公民会聚集到首府参加「州民大会」（Landsgemeinde），当场制定法律并选出政府官员。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-AI-001",
+      "name": "Appenzell Ausserrhoden"
+    },
+    {
+      "adcode": "CH-AI-002",
+      "name": "Appenzell Innerrhoden"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "内阿彭策尔州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/内阿彭策尔州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

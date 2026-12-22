@@ -1,0 +1,92 @@
+{
+  "adcode": "HU-FE",
+  "name": "Fejér",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    18.545,
+    47.1082
+  ],
+  "status": "草稿",
+  "summary": "费耶尔州位于匈牙利中部，首府塞克什白堡。全州面积 4,358.45 平方公里，人口 417,651（2015 年）。下辖 8 个区，市镇方面设 2 个市、15 个镇、11 个大村和 78 个村。",
+  "stats": {
+    "首府": "塞克什白堡",
+    "面积": "4,358.45 平方公里",
+    "人口": "417,651（2015 年）",
+    "区份": "8 个区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全州划分为 8 个区：比奇凯区、多瑙新城区、埃宁格区、加尔多尼区、毛尔通瓦沙尔区、莫尔区、沙尔博加德区、塞克什白堡区（波尔加迪区已在 2015 年并入其它区份）。市镇上下设 2 个市、15 个镇、11 个大村和 78 个村。首府塞克什白堡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-FE-001",
+      "name": "比奇凯区"
+    },
+    {
+      "adcode": "HU-FE-002",
+      "name": "多瑙新城区"
+    },
+    {
+      "adcode": "HU-FE-003",
+      "name": "埃宁格区"
+    },
+    {
+      "adcode": "HU-FE-004",
+      "name": "加尔多尼区"
+    },
+    {
+      "adcode": "HU-FE-005",
+      "name": "毛尔通瓦沙尔区"
+    },
+    {
+      "adcode": "HU-FE-006",
+      "name": "莫尔区"
+    },
+    {
+      "adcode": "HU-FE-007",
+      "name": "Polgard"
+    },
+    {
+      "adcode": "HU-FE-008",
+      "name": "塞克什白堡区"
+    },
+    {
+      "adcode": "HU-FE-009",
+      "name": "沙尔博加德区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "费耶尔州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/费耶尔州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

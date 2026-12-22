@@ -1,0 +1,176 @@
+{
+  "adcode": "PL-PK",
+  "name": "Subcarpathian Voivodeship",
+  "alias": "",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    22.1691,
+    49.9537
+  ],
+  "status": "草稿",
+  "summary": "喀尔巴阡山省位于波兰南部，首府热舒夫，面积 17,845 平方千米，2022 年人口 2,085,000 人。省名来源于附近的喀尔巴阡山脉。1999 年 1 月 1 日成立，由热舒夫、普热梅希尔、克罗斯诺三省及塔尔努夫、塔尔诺布热格两省的部分地区合并组成。",
+  "stats": {
+    "首府": "热舒夫",
+    "面积": "17,845 平方千米",
+    "人口": "2,085,000（2022 年）",
+    "下辖": "4 个县级市、21 个县",
+    "市镇": "159 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "喀尔巴阡山省成立于 1999 年 1 月 1 日，由原先的热舒夫省、普热梅希尔省和克罗斯诺省，以及塔尔努夫省和塔尔诺布热格省的部分地区合并组成。省名来源于附近的喀尔巴阡山脉。\n\n此次组建是 1998 年议会立法的结果，该轮改革将全国由 49 个小省改划为 16 个省，并恢复县与市镇建制。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，确定 16 省、县、市镇三级区划，1999 年 1 月 1 日生效。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年1月1日",
+      "event": "喀尔巴阡山省成立，由热舒夫、普热梅希尔、克罗斯诺三省及塔尔努夫、塔尔诺布热格两省的部分地区合并组成。",
+      "source": "https://zh.wikipedia.org/wiki/喀爾巴阡山省"
+    }
+  ],
+  "layout": "首府热舒夫；全省划分为 4 个县级市、21 个县与 159 个市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-PK-001",
+      "name": "克罗斯诺"
+    },
+    {
+      "adcode": "PL-PK-002",
+      "name": "普热梅希尔"
+    },
+    {
+      "adcode": "PL-PK-003",
+      "name": "热舒夫"
+    },
+    {
+      "adcode": "PL-PK-004",
+      "name": "塔尔诺布热格"
+    },
+    {
+      "adcode": "PL-PK-005",
+      "name": "powiat bieszczadzki"
+    },
+    {
+      "adcode": "PL-PK-006",
+      "name": "powiat brzozowski"
+    },
+    {
+      "adcode": "PL-PK-007",
+      "name": "powiat dębicki"
+    },
+    {
+      "adcode": "PL-PK-008",
+      "name": "powiat jarosławski"
+    },
+    {
+      "adcode": "PL-PK-009",
+      "name": "powiat jasielski"
+    },
+    {
+      "adcode": "PL-PK-010",
+      "name": "powiat kolbuszowski"
+    },
+    {
+      "adcode": "PL-PK-012",
+      "name": "powiat leski"
+    },
+    {
+      "adcode": "PL-PK-013",
+      "name": "powiat leżajski"
+    },
+    {
+      "adcode": "PL-PK-014",
+      "name": "powiat lubaczowski"
+    },
+    {
+      "adcode": "PL-PK-015",
+      "name": "powiat mielecki"
+    },
+    {
+      "adcode": "PL-PK-016",
+      "name": "powiat niżański"
+    },
+    {
+      "adcode": "PL-PK-017",
+      "name": "powiat przemyski"
+    },
+    {
+      "adcode": "PL-PK-018",
+      "name": "powiat przeworski"
+    },
+    {
+      "adcode": "PL-PK-019",
+      "name": "powiat ropczycko-sędziszowski"
+    },
+    {
+      "adcode": "PL-PK-020",
+      "name": "powiat rzeszowski"
+    },
+    {
+      "adcode": "PL-PK-021",
+      "name": "powiat sanocki"
+    },
+    {
+      "adcode": "PL-PK-022",
+      "name": "powiat stalowowolski"
+    },
+    {
+      "adcode": "PL-PK-023",
+      "name": "powiat strzyżowski"
+    },
+    {
+      "adcode": "PL-PK-024",
+      "name": "powiat tarnobrzeski"
+    },
+    {
+      "adcode": "PL-PK-025",
+      "name": "powiat łańcucki"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "喀尔巴阡山省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/喀爾巴阡山省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

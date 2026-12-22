@@ -1,0 +1,88 @@
+{
+  "adcode": "BG-08",
+  "name": "多布里奇州",
+  "alias": "Dobrich",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    27.9374,
+    43.6537
+  ],
+  "status": "草稿",
+  "summary": "多布里奇州位于保加利亚东北部，北与罗马尼亚接壤。全州面积 4,719.7 平方公里，2022 年人口 147,208 人，州府为多布里奇，下分 8 个市镇。",
+  "stats": {
+    "首府": "多布里奇",
+    "面积": "4,719.7 平方公里",
+    "人口": "147,208（2022 年）",
+    "市镇": "8 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚东北部，北面与罗马尼亚接壤，面积 4,719.7 平方公里。全州划分为 8 个市镇，条目表格所列 2009 年人口（括号内为行政中心人口）为：巴尔奇克市镇 21,832 人（12,196 人）、多布里奇市镇 92,672 人（多布里奇 92,672 人）、多布里奇卡市镇 24,292 人（行政中心为多布里奇，但不属于本市镇）、托舍夫将军市镇 16,714 人（托舍夫将军村 7,130 人）、卡瓦尔纳市镇 15,861 人（11,397 人）、克鲁沙里市镇 5,296 人（1,619 人）、沙布拉市镇 5,580 人（3,586 人）、泰尔韦尔市镇 17,458 人（6,667 人）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-08-001",
+      "name": "巴尔奇克"
+    },
+    {
+      "adcode": "BG-08-002",
+      "name": "多布里奇"
+    },
+    {
+      "adcode": "BG-08-003",
+      "name": "Dobrichka"
+    },
+    {
+      "adcode": "BG-08-004",
+      "name": "托舍夫将军村"
+    },
+    {
+      "adcode": "BG-08-005",
+      "name": "卡瓦尔纳"
+    },
+    {
+      "adcode": "BG-08-006",
+      "name": "克鲁沙里"
+    },
+    {
+      "adcode": "BG-08-007",
+      "name": "沙布拉"
+    },
+    {
+      "adcode": "BG-08-008",
+      "name": "Tervel"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多布里奇州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/多布里奇州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

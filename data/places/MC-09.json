@@ -1,0 +1,67 @@
+{
+  "adcode": "MC-09",
+  "name": "Sainte-Dévote",
+  "alias": "",
+  "level": "province",
+  "parent": "492",
+  "center": [
+    7.4204,
+    43.7378
+  ],
+  "status": "草稿",
+  "summary": "摩纳哥的一个区，以圣德沃特峡谷（Ravin de Sainte-Dévote）为名，区内有供奉摩纳哥主保圣人圣德沃特的小圣堂。圣德沃特小堂的档案记载最早见于 1070 年的文献。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "圣德沃特小堂的档案记载最早见于 1070 年，最初建在 Vallon des Gaumates 的墙边，即今圣髑小堂所占的位置，16 世纪曾予修复。1606 年，奥诺雷二世亲王增建了一跨；1637 年又加建门廊。立面于 1870 年重建，1891 年以「18 世纪新希腊式」风格再度整修。花窗玻璃由沙特尔（Chartres）的 Nicolas Lorin 制作，二战期间摩纳哥遭轰炸时被毁，1948 年由尼斯的 Fassi Cadet 修复。该堂于 1887 年成为堂区教堂。",
+  "timeline": [
+    {
+      "period": "1070 年",
+      "event": "档案文献中首次提及圣德沃特小堂，建于 Vallon des Gaumates 墙边。",
+      "source": "https://en.wikipedia.org/wiki/Sainte-D%C3%A9vote_Chapel"
+    },
+    {
+      "period": "1887 年",
+      "event": "小堂成为堂区教堂。",
+      "source": "https://en.wikipedia.org/wiki/Sainte-D%C3%A9vote_Chapel"
+    },
+    {
+      "period": "1948 年",
+      "event": "二战中被毁的花窗玻璃由尼斯的 Fassi Cadet 修复。",
+      "source": "https://en.wikipedia.org/wiki/Sainte-D%C3%A9vote_Chapel"
+    }
+  ],
+  "layout": "",
+  "customs": "按摩纳哥传统，亲王婚礼仪式结束后，新娘会到这座小堂献上新娘捧花。小堂之名也被用来称呼摩纳哥赛道（摩纳哥大奖赛赛道）的第一个弯角「Sainte-Dévote」。",
+  "sights": [
+    {
+      "name": "圣德沃特小堂（Chapelle Sainte Dévote）",
+      "level": "罗马天主教小圣堂",
+      "where": "圣德沃特峡谷",
+      "desc": "供奉摩纳哥主保圣人圣德沃特，文献记载最早见于 1070 年，1870 年重建立面，1887 年成为堂区教堂。",
+      "source": "https://en.wikipedia.org/wiki/Sainte-D%C3%A9vote_Chapel"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MCO ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MCO/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "Sainte-Dévote Chapel — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sainte-D%C3%A9vote_Chapel",
+      "publisher": "维基百科（英文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-096",
+  "name": "牛津郡",
+  "alias": "Oxfordshire",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.3229,
+    51.7658
+  ],
+  "status": "草稿",
+  "summary": "牛津郡（），英国英格兰东南部的郡，高261米的白马丘陵（怀特霍斯丘陵）是最高点。以人口计算，牛津是第1大（亦是唯一一个）城市、自治市镇（Borough），班伯里是第1大镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "牛津郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%9B%E6%B4%A5%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

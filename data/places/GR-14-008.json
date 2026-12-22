@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-14-008",
+  "name": "普萨拉岛",
+  "alias": "Psara",
+  "level": "city",
+  "parent": "GR-14",
+  "center": [
+    25.57,
+    38.5785
+  ],
+  "status": "草稿",
+  "summary": "普萨拉岛（）是希腊的岛屿，位于爱琴海北部，距离希俄斯岛81公里，长10公里、宽8公里，面积44.5平方公里，最高点海拔高度531米，2011年人口448。",
+  "stats": {
+    "面积": "44.5 平方千米",
+    "人口": "448 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普萨拉岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E8%90%A8%E6%8B%89%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

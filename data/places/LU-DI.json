@@ -1,0 +1,113 @@
+{
+  "adcode": "LU-DI",
+  "name": "Canton Diekirch",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    6.1316,
+    49.8612
+  ],
+  "status": "草稿",
+  "summary": "迪基希县是卢森堡北部的一个县，首府迪基希，属北部区。面积 214.93 平方千米（全国第 5），2021 年人口 33,944 人（第 4）。全县由 10 个市镇组成，其中迪基希与埃特尔布吕克为城市；2006 年曾将土地划给菲安登县。",
+  "stats": {
+    "首府": "迪基希",
+    "面积": "214.93 平方千米（全国第 5 名）",
+    "人口": "33,944（2021 年，全国第 4 名）",
+    "选区": "北部区",
+    "市镇数": "10"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，迪基希县曾属于迪基希区。2006 年 1 月 1 日，旧市镇巴斯滕多夫（来自迪基希县）与富伦（来自菲安登县）合并为新市镇坦德尔，坦德尔划归菲安登县，迪基希县因此将 24.44 平方千米的土地划给了菲安登县；建立坦德尔的法律于 2004 年 12 月 21 日获得通过。2012 年 1 月 1 日，旧市镇埃姆斯多夫与梅德纳赫合并为新市镇瓦莱德莱恩茨。",
+  "timeline": [
+    {
+      "period": "2004 年 12 月 21 日",
+      "event": "建立市镇坦德尔的法律获得通过。",
+      "source": "https://zh.wikipedia.org/wiki/迪基希县"
+    },
+    {
+      "period": "2006 年 1 月 1 日",
+      "event": "巴斯滕多夫与富伦合并为坦德尔并划归菲安登县，迪基希县因此划出 24.44 平方千米土地。",
+      "source": "https://zh.wikipedia.org/wiki/迪基希县"
+    },
+    {
+      "period": "2012 年 1 月 1 日",
+      "event": "旧市镇埃姆斯多夫与梅德纳赫合并为新市镇瓦莱德莱恩茨。",
+      "source": "https://zh.wikipedia.org/wiki/迪基希县"
+    }
+  ],
+  "layout": "迪基希县位于卢森堡北部，属北部区，首府为迪基希。全县由 10 个市镇组成：贝滕多夫、布尔沙伊德、迪基希、叙尔河畔埃佩尔当日、埃特尔布吕克、福伊伦、梅尔齐希、赖斯多夫、希伦、瓦莱德莱恩茨。境内最高点海拔 525 米（第 5 名），最低点海拔 175 米（第 4 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-DI-001",
+      "name": "贝滕多尔夫"
+    },
+    {
+      "adcode": "LU-DI-002",
+      "name": "Bourscheid"
+    },
+    {
+      "adcode": "LU-DI-003",
+      "name": "Diekirch"
+    },
+    {
+      "adcode": "LU-DI-004",
+      "name": "Erpeldange-sur-Sûre"
+    },
+    {
+      "adcode": "LU-DI-005",
+      "name": "Ettelbruck"
+    },
+    {
+      "adcode": "LU-DI-006",
+      "name": "Feulen"
+    },
+    {
+      "adcode": "LU-DI-007",
+      "name": "Mertzig"
+    },
+    {
+      "adcode": "LU-DI-008",
+      "name": "Reisdorf"
+    },
+    {
+      "adcode": "LU-DI-009",
+      "name": "席伦"
+    },
+    {
+      "adcode": "LU-DI-010",
+      "name": "Vallée de l'Ernz"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "迪基希县",
+      "url": "https://zh.wikipedia.org/wiki/迪基希县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

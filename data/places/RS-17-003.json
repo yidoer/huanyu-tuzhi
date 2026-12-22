@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-17-003",
+  "name": "伊万尼察",
+  "alias": "Ivanjica Municipality",
+  "level": "city",
+  "parent": "RS-17",
+  "center": [
+    20.2189,
+    43.4871
+  ],
+  "status": "草稿",
+  "summary": "伊万尼察（，）是塞尔维亚摩拉维察区的市镇。市镇面积为1,090平方公里，受大陆性气候影响，该镇自1930年代是疗养胜地，2022年人口数量为27,751人。",
+  "stats": {
+    "面积": "1,090 平方千米",
+    "人口": "27,751 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊万尼察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E4%B8%87%E5%B0%BC%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

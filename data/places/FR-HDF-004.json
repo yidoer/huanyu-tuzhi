@@ -1,0 +1,45 @@
+{
+  "adcode": "FR-HDF-004",
+  "name": "加来海峡省",
+  "alias": "Pas-de-Calais",
+  "level": "city",
+  "parent": "FR-HDF",
+  "center": [
+    2.2886,
+    50.4929
+  ],
+  "status": "草稿",
+  "summary": "加来海峡省（，）是法国上法兰西大区所辖的省份。该省编号为62。2006年有人口1,453,387人，因濒临加来海峡而得名。",
+  "stats": {
+    "人口": "1,453,387 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "加来海峡省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E6%9D%A5%E6%B5%B7%E5%B3%A1%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

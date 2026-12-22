@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-3-011",
+  "name": "利林费尔德县",
+  "alias": "Lilienfeld",
+  "level": "city",
+  "parent": "AT-3",
+  "center": [
+    15.5835,
+    47.9283
+  ],
+  "status": "草稿",
+  "summary": "利林费尔德县（）是奥地利下奥地利州所辖的一个县。总面积931.6平方公里，总人口27084，人口密度29人/平方公里（2001年）。",
+  "stats": {
+    "面积": "931.6 平方千米",
+    "人口": "27,084 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利林费尔德县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%A9%E6%9E%97%E8%B4%B9%E5%B0%94%E5%BE%B7%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

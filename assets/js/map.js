@@ -246,7 +246,7 @@ const MapView = (() => {
   /**
    * 渲染地图。
    * @param {HTMLElement} el 容器
-   * @param {object} opts { fc, level, globe, idOf, labelOf, onSelect, activeId, hasEntryOf }
+   * @param {object} opts { fc, level, globe, idOf, labelOf, hideLabelOf, onSelect, activeId, hasEntryOf }
    */
   function render(el, opts) {
     ensureSvg(el);
@@ -411,7 +411,7 @@ const MapView = (() => {
     }
 
     // ---- 标注 ----
-    drawLabels(fc, labelOf, reduce, opts.hasEntryOf, idOf);
+    drawLabels(fc, labelOf, reduce, opts.hasEntryOf, idOf, opts.hideLabelOf);
 
     // 整图淡入
     if (!reduce) {
@@ -442,18 +442,41 @@ const MapView = (() => {
    * 平面图上区域少，全部标注并做去重叠。
    * 球体上国家有 177 个，全标会糊成一团，所以只标「本站有条目」的少数几个——
    * 读者才知道哪里可以点进去；其余靠悬停 tooltip 提示。
+   *
+   * hideLabel 只压掉**画出来的那行字**：悬停提示、<title> 与点击下钻仍用
+   * labelOf，所以一块地可以「不标注但照样能点」。用于避免把某个板块标成
+   * 与邻块平级的实体（例如世界图上的台湾，见 app.js 的 WORLD_HIDE_LABEL）。
    */
-  function drawLabels(fc, labelOf, reduce, hasEntry, idOf) {
+  function drawLabels(fc, labelOf, reduce, hasEntry, idOf, hideLabel) {
     state.labels.selectAll("text.map-label").remove();
     const n = fc.features.length;
 
     let feats = fc.features;
     if (n > 40) {
-      if (!state.globe) return;                 // 平面图区域太多时干脆不标，保持干净
-      // hasEntryOf 收的是**标识**（adcode / ISO 码），不是 feature，这里要转一次
-      feats = fc.features.filter(f => hasEntry && idOf && hasEntry(idOf(f)));
+      // 区域太多时不能全标（会糊成一团），但也不能一个都不标。
+      //
+      // 原先是「平面图上多于 40 块就 return，一个字都不画」——那是按世界图
+      // （177 国）写的规则。欧洲二级政区接进来以后这条规则撞上了新场景：
+      // 巴伐利亚 96 个县、斯洛文尼亚 213 个市镇，整页地图没有一个地名，
+      // 只剩悬停才知道是什么（实测截图确认）。
+      //
+      // 现在的做法：先筛出「本站有条目」的块（点了能进得去，世界图上尤其
+      // 重要），再按**投影面积**从大到小取前 MAX_LABELS 个、且面积够放字的。
+      // 读者能认出主要几块，小块的名称仍可从悬停、浮窗里看。
+      const MAX_LABELS = 30;
+      const MIN_AREA_PX = 600;          // 约 25×24 px，够放 2–3 个汉字
+      let cand = fc.features;
+      if (hasEntry && idOf) cand = cand.filter(f => hasEntry(idOf(f)));
+      feats = cand
+        .map(f => ({ f, a: Math.abs(state.path.area(f)) }))
+        .filter(o => o.a >= MIN_AREA_PX)
+        .sort((x, y) => y.a - x.a)
+        .slice(0, MAX_LABELS)
+        .map(o => o.f);
       if (!feats.length) return;
     }
+    // 明确不标注的板块先摘掉：它们不落字、也不参与去重叠
+    if (hideLabel) feats = feats.filter(f => !hideLabel(f));
     // 无名要素（九段线）不生成标注：空 <text> 会以 0 尺寸参与去重叠，
     // 既占一个位次又可能挡住旁边真名的标注
     feats = feats.filter(f => labelOf(f));

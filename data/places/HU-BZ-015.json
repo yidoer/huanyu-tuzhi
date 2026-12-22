@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-BZ-015",
+  "name": "托考伊区",
+  "alias": "Tokaj",
+  "level": "city",
+  "parent": "HU-BZ",
+  "center": [
+    21.3597,
+    48.1437
+  ],
+  "status": "草稿",
+  "summary": "托考伊区（），是匈牙利包尔绍德-奥包乌伊-曾普伦州的一个区，总面积255.81平方公里，总人口13,331人（2011年），人口密度52人/平方公里。",
+  "stats": {
+    "面积": "255.81 平方千米",
+    "人口": "13,331 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "托考伊区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%89%98%E8%80%83%E4%BC%8A%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

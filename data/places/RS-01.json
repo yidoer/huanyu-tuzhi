@@ -1,0 +1,76 @@
+{
+  "adcode": "RS-01",
+  "name": "North Backa District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    19.6169,
+    45.9252
+  ],
+  "status": "草稿",
+  "summary": "北巴奇卡区是塞尔维亚伏伊伏丁那自治省北部的行政区，行政中心为苏博蒂察。该区北邻匈牙利，行政区面积为1,784平方公里，2020年人口数量为160,163人。全区包括一个城市和两个市镇，共45个聚居地。",
+  "stats": {
+    "行政中心": "苏博蒂察",
+    "面积": "1,784 平方公里",
+    "人口": "160,163（2020 年）",
+    "人口密度": "89.8 人/平方公里",
+    "下辖": "1 个城市、2 个市镇，45 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "北巴奇卡区的范围包括一个城市和两个市镇：苏博蒂察（城市）、巴奇卡托波拉、小伊焦什。全区共有45个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-01-001",
+      "name": "Backa Topola Municipality"
+    },
+    {
+      "adcode": "RS-01-002",
+      "name": "Mali Idjos Municipality"
+    },
+    {
+      "adcode": "RS-01-003",
+      "name": "苏博蒂察"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北巴奇卡区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北巴奇卡區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,60 @@
+{
+  "adcode": "RU-KC",
+  "name": "卡拉恰伊-切尔克斯共和国",
+  "alias": "Karachay-Cherkessia",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    41.7538,
+    43.7707
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦主体之一，属北高加索联邦管区，位于大高加索北麓，南邻格鲁吉亚，北邻斯塔夫罗波尔边疆区，西邻克拉斯诺达尔边疆区，东邻卡巴尔达-巴尔卡尔共和国。面积14,100平方公里，2010年人口477,859，首府切尔克斯克。",
+  "stats": {
+    "首府": "切尔克斯克",
+    "面积": "14,100 平方公里",
+    "人口": "477,859（2010 年）",
+    "联邦管区": "北高加索联邦管区",
+    "官方语言": "俄语、卡拉恰伊-巴尔卡尔语、卡巴尔达语、阿巴扎语、诺盖语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "条目正文记载该共和国成立于1922年2月13日；信息框另列1991年7月3日为成立日期，当日俄罗斯苏维埃联邦社会主义共和国最高苏维埃通过法令，把包括卡拉恰伊-切尔克斯在内的数个自治州改为苏维埃社会主义共和国。\n\n切尔克斯人是组成后期马木留克军团的重要部分。",
+  "timeline": [
+    {
+      "period": "1922年2月13日",
+      "event": "卡拉恰伊-切尔克斯成立，条目正文记为该共和国成立日。",
+      "source": "https://zh.wikipedia.org/wiki/卡拉恰伊-切尔克斯共和国"
+    },
+    {
+      "period": "1991年7月3日",
+      "event": "俄罗斯苏维埃联邦社会主义共和国最高苏维埃通过法令，将卡拉恰伊-切尔克斯自治州改为苏维埃社会主义共和国。",
+      "source": "https://zh.wikipedia.org/wiki/卡拉恰伊-切尔克斯共和国"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡拉恰伊-切尔克斯共和国 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡拉恰伊-切尔克斯共和国",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

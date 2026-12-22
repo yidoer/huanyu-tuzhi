@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-6-005",
+  "name": "哈特贝格-菲尔斯滕费尔德县",
+  "alias": "Hartberg-Fürstenfeld",
+  "level": "city",
+  "parent": "AT-6",
+  "center": [
+    15.9468,
+    47.2857
+  ],
+  "status": "草稿",
+  "summary": "哈特贝格-菲尔斯滕费尔德县（）是奥地利施泰尔马克州所辖的一个县。总面积1224平方公里，总人口90619，人口密度74人/平方公里（2021年），县府哈特贝格。",
+  "stats": {
+    "面积": "1,224 平方千米",
+    "人口": "90,619 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哈特贝格-菲尔斯滕费尔德县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%89%B9%E8%B4%9D%E6%A0%BC-%E8%8F%B2%E5%B0%94%E6%96%AF%E6%BB%95%E8%B4%B9%E5%B0%94%E5%BE%B7%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

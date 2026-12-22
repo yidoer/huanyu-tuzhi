@@ -1,0 +1,73 @@
+{
+  "adcode": "IE-LK",
+  "name": "利默里克郡",
+  "alias": "Limerick",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -8.7497,
+    52.4959
+  ],
+  "status": "草稿",
+  "summary": "利默里克郡位于爱尔兰岛西南部，香农河在此注入大西洋，历史上属芒斯特省。面积 2,686 平方千米，2006 年人口 183,863 人（含首府利默里克），郡治为利默里克。",
+  "stats": {
+    "郡治": "利默里克",
+    "面积": "2,686 平方千米（infobox 作 2,755，32 郡中第 10）",
+    "人口": "183,863（2006 年，含首府；不含首府为 131,303 人）",
+    "历史省份": "芒斯特省",
+    "车辆牌照": "LK、L"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "利默里克郡位于爱尔兰岛西南部，香农河在境内注入大西洋，郡治为利默里克；地方政府由郡议会与市议会分设。下议院选区包括北凯瑞-西利默里克、利默里克与利默里克市，属欧盟议会南选区。",
+  "customs": "利默里克郡的郡训为爱尔兰语 Cuimhnigh ar Luimneach，意为「铭记利默里克」。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-LK-001",
+      "name": "Adare—Rathkeale"
+    },
+    {
+      "adcode": "IE-LK-002",
+      "name": "Cappamore—Kilmallock"
+    },
+    {
+      "adcode": "IE-LK-003",
+      "name": "利默里克"
+    },
+    {
+      "adcode": "IE-LK-004",
+      "name": "西纽卡斯尔"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利默里克郡",
+      "url": "https://zh.wikipedia.org/wiki/利默里克郡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

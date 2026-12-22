@@ -1,0 +1,76 @@
+{
+  "adcode": "RS-10",
+  "name": "波杜纳夫列区",
+  "alias": "Podunavlje District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    20.9723,
+    44.4586
+  ],
+  "status": "草稿",
+  "summary": "波杜纳夫列区是塞尔维亚中部的行政区，行政中心为斯梅代雷沃。该区位于首都贝尔格莱德东南，北隔多瑙河与伏伊伏丁那相望，面积为1,248平方公里，2022年人口175,573人，是面积相对较小的行政区。全区包括一个城市和两个市镇，共58个聚居地。",
+  "stats": {
+    "行政中心": "斯梅代雷沃",
+    "面积": "1,248 平方公里",
+    "人口": "175,573（2022 年）",
+    "人口密度": "140.7 人/平方公里",
+    "下辖": "1 个城市、2 个市镇，58 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "波杜纳夫列区的范围包括一个城市和两个市镇：斯梅代雷沃（城市）、斯梅代雷沃帕兰卡、大普拉纳。全区共有58个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-10-001",
+      "name": "斯梅代雷沃"
+    },
+    {
+      "adcode": "RS-10-002",
+      "name": "Smederevska Palanka Municipal*"
+    },
+    {
+      "adcode": "RS-10-003",
+      "name": "大普拉纳"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波杜纳夫列区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波杜纳夫列区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

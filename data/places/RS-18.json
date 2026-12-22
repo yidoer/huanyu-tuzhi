@@ -1,0 +1,84 @@
+{
+  "adcode": "RS-18",
+  "name": "Raska District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    20.5565,
+    43.3699
+  ],
+  "status": "草稿",
+  "summary": "拉什卡区是塞尔维亚西南部的行政区，行政中心为克拉列沃。该区西南邻黑山，东南与科索沃相连，面积为3,918平方公里，2022年人口数量为296,532人。全区包括两个城市和三个市镇，共359个聚居地。",
+  "stats": {
+    "行政中心": "克拉列沃",
+    "面积": "3,918 平方公里",
+    "人口": "296,532（2022 年）",
+    "人口密度": "75.7 人/平方公里",
+    "下辖": "2 个城市、3 个市镇，359 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "拉什卡区的范围包括两个城市和三个市镇：克拉列沃（城市）、新帕扎尔（城市）、拉什卡、图廷、弗尔尼亚奇卡矿泉镇。全区共有359个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-18-001",
+      "name": "克拉列沃"
+    },
+    {
+      "adcode": "RS-18-002",
+      "name": "新帕扎尔"
+    },
+    {
+      "adcode": "RS-18-003",
+      "name": "Raska Municipality"
+    },
+    {
+      "adcode": "RS-18-004",
+      "name": "Tutin Municipality"
+    },
+    {
+      "adcode": "RS-18-005",
+      "name": "Vrnjacka Banja Municipality"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉什卡区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/拉什卡区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

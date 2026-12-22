@@ -1,0 +1,58 @@
+{
+  "adcode": "MT-49",
+  "name": "圣约翰 (消歧义)",
+  "alias": "Saint John",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4745,
+    35.9089
+  ],
+  "status": "草稿",
+  "summary": "圣季万（San Ġwann）是马耳他岛中北部的市镇，面积2.6平方公里，2021年人口14,244人。该地原为比尔基卡拉与圣朱利安斯之间的分散社区，1965年成为新堂区，1968年定为城镇，1993年确认为单独市镇。",
+  "stats": {
+    "面积": "2.6 平方公里",
+    "人口": "14,244（2021 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在成为独立的市镇之前，圣季万是个分散的社区，由比尔基卡拉和圣朱利安斯的部分区域组成。1965年圣季万成为新的堂区，并在1968年正式确定为城镇。1993年的地方议会法确认圣季万为单独的市镇，拥有法律上的地方政府机构；第一届圣季万市镇议会选举于1994年4月16日举行。",
+  "timeline": [
+    {
+      "period": "1968年",
+      "event": "正式确定为城镇",
+      "source": "https://zh.wikipedia.org/wiki/聖季萬"
+    },
+    {
+      "period": "1993年",
+      "event": "地方议会法确认其为单独市镇",
+      "source": "https://zh.wikipedia.org/wiki/聖季萬"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "聖季萬 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/聖季萬",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Saint John"
+}

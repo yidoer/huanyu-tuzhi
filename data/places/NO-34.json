@@ -1,0 +1,257 @@
+{
+  "adcode": "NO-34",
+  "name": "内陆郡",
+  "alias": "Innlandet",
+  "level": "province",
+  "parent": "578",
+  "center": [
+    10.4257,
+    61.445
+  ],
+  "status": "草稿",
+  "summary": "内陆郡位于挪威，2020 年 1 月 1 日由原奥普兰郡和海德马克郡合并而成，郡治哈马尔，下辖 46 个市镇。面积 52,072 平方千米，2021 年人口 370,603 人。特罗姆斯-芬马克郡重拆后为挪威面积第一大郡。",
+  "stats": {
+    "行政中心": "哈马尔",
+    "面积": "52,072 平方千米（陆地 49,391、水域 2,681）；特罗姆斯-芬马克郡重拆后为全国面积第一大郡",
+    "人口": "370,603 人（2021 年）",
+    "设立时间": "2020 年 1 月 1 日",
+    "下辖市镇": "46 个",
+    "官方书面语言": "中立"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "内陆郡成立于 2020 年 1 月 1 日，由原奥普兰郡和海德马克郡合并而成；原属奥普兰郡的耶夫纳克尔和伦内尔两市镇则在同日划归维肯郡。新郡面积为 52,072 平方千米，自特罗姆斯-芬马克郡重拆为两个郡之后成为面积第一大郡。\n\n郡内 46 个市镇全部在 2020 年 1 月 1 日取得新的市镇编号，其中 26 个来自原海德马克郡（如哈马尔、孔斯温厄尔、埃尔沃吕姆、灵萨克、斯唐厄、特吕西尔、廷瑟、奥斯内斯等），20 个来自原奥普兰郡（如利勒哈默尔、约维克、洛姆、多夫勒、莱沙、北弗龙、南弗龙、旺、沃戈、北艾于达尔、南艾于达尔等）。",
+  "timeline": [],
+  "layout": "内陆郡下设 46 个市镇，郡治为哈马尔。市镇全部于 2020 年 1 月 1 日重新编号：海德马克一侧包括哈马尔（3403）、孔斯温厄尔（3401）、埃尔沃吕姆、灵萨克、斯唐厄、勒滕、北奥达尔、南奥达尔、埃兹库格、格吕厄、奥斯内斯、沃勒、特吕西尔、廷瑟、托尔加、伦达伦、大埃尔夫达尔、奥莫特、阿尔夫达尔、福尔达尔、恩厄达尔、乌斯等；奥普兰一侧包括利勒哈默尔（3405）、约维克（3407）、洛姆、多夫勒、莱沙、塞尔、肖克、沃戈、旺、北弗龙、南弗龙、灵厄比、奥于厄尔、南艾于达尔、北艾于达尔、埃特讷达尔、西斯利德勒、东斯利德勒、格兰、南兰、北兰、西图滕、东图滕、盖于斯达尔等。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "哈马尔",
+      "level": "城市（郡治）",
+      "where": "内陆郡",
+      "desc": "郡治，市镇编号 3403，原属海德马克郡，2020 年 1 月 1 日取得新编号。",
+      "source": "https://zh.wikipedia.org/wiki/内陆郡"
+    },
+    {
+      "name": "利勒哈默尔",
+      "level": "城市",
+      "where": "内陆郡",
+      "desc": "市镇编号 3405，原属奥普兰郡，2020 年 1 月 1 日取得新编号。",
+      "source": "https://zh.wikipedia.org/wiki/内陆郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NO-34-001",
+      "name": "阿尔夫达尔"
+    },
+    {
+      "adcode": "NO-34-002",
+      "name": "多夫勒"
+    },
+    {
+      "adcode": "NO-34-003",
+      "name": "埃兹库格"
+    },
+    {
+      "adcode": "NO-34-004",
+      "name": "埃尔沃吕姆"
+    },
+    {
+      "adcode": "NO-34-005",
+      "name": "恩厄达尔"
+    },
+    {
+      "adcode": "NO-34-006",
+      "name": "埃特讷达尔"
+    },
+    {
+      "adcode": "NO-34-007",
+      "name": "福尔达尔"
+    },
+    {
+      "adcode": "NO-34-008",
+      "name": "盖于斯达尔"
+    },
+    {
+      "adcode": "NO-34-009",
+      "name": "约维克"
+    },
+    {
+      "adcode": "NO-34-010",
+      "name": "欧洲云杉"
+    },
+    {
+      "adcode": "NO-34-011",
+      "name": "格吕厄"
+    },
+    {
+      "adcode": "NO-34-012",
+      "name": "哈马尔"
+    },
+    {
+      "adcode": "NO-34-013",
+      "name": "孔斯温厄尔"
+    },
+    {
+      "adcode": "NO-34-014",
+      "name": "莱沙"
+    },
+    {
+      "adcode": "NO-34-015",
+      "name": "利勒哈默尔"
+    },
+    {
+      "adcode": "NO-34-016",
+      "name": "洛姆"
+    },
+    {
+      "adcode": "NO-34-017",
+      "name": "勒滕"
+    },
+    {
+      "adcode": "NO-34-018",
+      "name": "北艾于达尔"
+    },
+    {
+      "adcode": "NO-34-019",
+      "name": "北弗龙"
+    },
+    {
+      "adcode": "NO-34-020",
+      "name": "北奥达尔"
+    },
+    {
+      "adcode": "NO-34-021",
+      "name": "北兰"
+    },
+    {
+      "adcode": "NO-34-022",
+      "name": "Os"
+    },
+    {
+      "adcode": "NO-34-023",
+      "name": "伦达伦"
+    },
+    {
+      "adcode": "NO-34-024",
+      "name": "灵厄比"
+    },
+    {
+      "adcode": "NO-34-025",
+      "name": "灵萨克"
+    },
+    {
+      "adcode": "NO-34-026",
+      "name": "Sel"
+    },
+    {
+      "adcode": "NO-34-027",
+      "name": "肖克"
+    },
+    {
+      "adcode": "NO-34-028",
+      "name": "斯唐厄"
+    },
+    {
+      "adcode": "NO-34-029",
+      "name": "大埃尔夫达尔"
+    },
+    {
+      "adcode": "NO-34-030",
+      "name": "南兰"
+    },
+    {
+      "adcode": "NO-34-031",
+      "name": "南艾于达尔"
+    },
+    {
+      "adcode": "NO-34-032",
+      "name": "南弗龙"
+    },
+    {
+      "adcode": "NO-34-033",
+      "name": "南奥达尔"
+    },
+    {
+      "adcode": "NO-34-034",
+      "name": "托尔加"
+    },
+    {
+      "adcode": "NO-34-035",
+      "name": "特吕西尔"
+    },
+    {
+      "adcode": "NO-34-036",
+      "name": "廷瑟"
+    },
+    {
+      "adcode": "NO-34-037",
+      "name": "旺"
+    },
+    {
+      "adcode": "NO-34-038",
+      "name": "西斯利德勒"
+    },
+    {
+      "adcode": "NO-34-039",
+      "name": "西图滕"
+    },
+    {
+      "adcode": "NO-34-040",
+      "name": "沃戈"
+    },
+    {
+      "adcode": "NO-34-041",
+      "name": "Våler i Innlandet"
+    },
+    {
+      "adcode": "NO-34-042",
+      "name": "奥莫特"
+    },
+    {
+      "adcode": "NO-34-043",
+      "name": "奥斯内斯"
+    },
+    {
+      "adcode": "NO-34-044",
+      "name": "东图滕"
+    },
+    {
+      "adcode": "NO-34-045",
+      "name": "Øyer"
+    },
+    {
+      "adcode": "NO-34-046",
+      "name": "东斯利德勒"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM1（Kartverket，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "内陆郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/内陆郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

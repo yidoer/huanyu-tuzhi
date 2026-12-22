@@ -1,0 +1,557 @@
+{
+  "adcode": "DE-BY",
+  "name": "巴伐利亚州",
+  "alias": "Bayern",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    11.4198,
+    48.9474
+  ],
+  "status": "草稿",
+  "summary": "巴伐利亚自由州位于德国东南部，面积 70,541.57 平方千米，是德国面积最大的州，人口约 1267 万（2012年），首府慕尼黑。南部为阿尔卑斯山地与山前湖区，北部是中山地与弗兰肯高地，经济总量约占德国 GDP 的 18%。",
+  "stats": {
+    "首府": "慕尼黑",
+    "面积": "70,541.57 平方千米",
+    "人口": "约 1,267 万（2012年）",
+    "州长": "马库斯·索德",
+    "经济总量": "GDP 6,904 亿欧元（2020年），约占德国 18%"
+  },
+  "climate": {
+    "气候类型": "自西北向东由海洋性气候（Cfb）渐变为大陆性气候（Dfb）",
+    "总体特征": "每年约 100 天气温低于 0℃，最热月为七月、最冷月为一月；焚风影响整个阿尔卑斯前山区，局部延伸至弗兰肯高地，北部比南部更干燥温暖",
+    "气温与降水": "西风带来年均约 700 毫米降水，阿尔卑斯山北坡局部可达每年 1800 毫米；年均日照 1600 至 1900 小时"
+  },
+  "admin": "",
+  "history": "巴伐利亚得名于曾居住于此的巴伐利人。青铜时代的凯尔特部落如博伊人是阿尔卑斯山区最早有记载的居民；公元前 1 世纪罗马帝国征服该地，奥古斯都于公元前 8 至 5 年下令在今日慕尼黑西北 60 公里处建立军营，后发展为奥古斯塔·温德利科卢姆并成为雷蒂亚行省首府。公元 180 年，康茂德放弃对巴伐利亚地区的占领，控制权交还凯尔特与日耳曼部落。约公元 500 年，部分获胜的马科曼尼人组成巴伐利人联盟；约 554 至 788 年阿吉洛尔芬王朝统治巴伐利亚公国，直至塔西洛三世被查理曼罢黜，8 世纪初圣博尼法斯完成当地居民的基督教化。\n\n1180 年，韦尔夫家族的亨利狮子因对抗皇帝腓特烈一世被罢黜，巴伐利亚被封给维特尔斯巴赫家族，该家族统治巴伐利亚长达 738 年直至 1918 年；亨利狮子建立了慕尼黑。1255 年巴伐利亚首次被瓜分，14 至 15 世纪上、下地区数度再分裂，1392 年后共有施特劳宾、兰茨胡特、因戈尔施塔特与慕尼黑四个公国；1506 年兰茨胡特继承战争后重新统一，慕尼黑成为唯一首都，该地亦成为反宗教改革的重要中心。1623 年三十年战争初期，巴伐利亚公爵取代普法尔茨分支亲戚获得选帝侯头衔。1806 年巴伐利亚升格为王国并加入莱茵邦联，首席大臣蒙特格拉斯推行仿效拿破仑法国的现代化政策，1808 年颁布首部宪法、1818 年修订建立两院制议会；1871 年巴伐利亚加入德意志帝国，保留君主制与铁路、邮政及和平时期军队指挥权等特权。\n\n1918 年 11 月 8 日，巴伐利亚成为德国首个废除君主制的地区，库尔特·艾斯纳宣布成立“巴伐利亚自由州”，他于 1919 年被暗杀，随后更激进的巴伐利亚苏维埃共和国成立并在一个月后被镇压；1919 年 8 月班贝格宪法通过后巴伐利亚自由邦成立并加入魏玛共和国。1923 年啤酒馆政变后，慕尼黑与纽伦堡成为纳粹的根据地，1933 年后巴伐利亚议会被解散、州被拆分为七个大区。战后巴伐利亚由美军占领，1945 年 9 月 19 日重新设立为州，1946 年 12 月 1 日新宪法经公民投票通过；到 1950 年 9 月已有 215.5 万名被驱逐者在巴伐利亚避难，约占总人口的 27%。自 1960 年代以来该州发展为欧洲领先的经济区之一。",
+  "timeline": [
+    {
+      "period": "约500年",
+      "event": "部分获胜的马科曼尼人组成巴伐利人联盟，统合波希米亚与巴伐利亚地区。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "period": "1180年",
+      "event": "亨利狮子被罢黜，巴伐利亚封给维特尔斯巴赫家族，该家族统治至 1918 年。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "period": "1506年",
+      "event": "兰茨胡特继承战争后巴伐利亚重新统一，慕尼黑成为唯一首都。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "period": "1806年",
+      "event": "巴伐利亚升格为巴伐利亚王国，并加入莱茵邦联。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "period": "1918年",
+      "event": "11 月 8 日巴伐利亚成为德国首个废除君主制的地区，宣布成立“巴伐利亚自由州”。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "period": "1946年",
+      "event": "12 月 1 日新《巴伐利亚宪法》经公民投票通过，同日举行战后首次州议会选举。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    }
+  ],
+  "layout": "巴伐利亚位于德国东南部，边界总长 2705 公里，东接捷克，东南与南接奥地利，西南通过博登湖与瑞士相邻，西部、西北、北部与东北分别与巴登-符腾堡、黑森、图林根和萨克森接壤。南部属北石灰岩阿尔卑斯山，是德国唯一拥有阿尔卑斯山部分的联邦州，最高点为维特施泰因山脉的楚格峰，海拔 2962 米，也是德国最高峰；最低点在下弗兰肯的美因河畔卡尔，海拔约 100 米。多瑙河自西向东流经南部，在乌尔姆入境、帕绍出境，南岸支流有伊勒河、莱希河、伊萨尔河与因河，北岸有沃尔尼茨河、阿尔特米尔河、纳布河与雷根河；弗兰肯大部分地区经美因河向西汇入莱茵河。阿尔卑斯前山区的冰碛地形中分布泰根湖、施塔恩贝格湖与施利尔湖，境内最大湖泊为基姆湖。全州分 7 个行政区（旧巴伐利亚、法兰克尼亚、施瓦本三大地区），下辖 71 个农村县与 25 个非县辖市。",
+  "customs": "巴伐利亚主要通行三种德语方言：奥地利-巴伐利亚语通行于上巴伐利亚、下巴伐利亚与上普法尔茨，施瓦本德语属阿勒曼尼语分支通行于西南部施瓦本行政区，东法兰克德语通行于北部法兰肯地区；上弗兰肯克罗纳赫县的路德维希施塔特居民则通行图林根方言。居民大多信奉天主教。社交文化集中体现在每年举办的慕尼黑啤酒节上，该节庆是全球规模最大的啤酒节，每年吸引约六百万名访客；传统啤酒花园中顾客可自带食物，但必须向花园所属酒厂购买啤酒与饮料。巴伐利亚传统民族舞舒普拉特勒舞起源于 1050 年，被认为是最古老的欧洲舞蹈；东南德的民族服装、烤猪脚与酸菜料理同样是当地文化标志。",
+  "sights": [
+    {
+      "name": "新天鹅堡",
+      "level": "城堡",
+      "where": "巴伐利亚",
+      "desc": "国王路德维希二世把精力用于建造的城堡，今为巴伐利亚最著名的文化标志之一。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "name": "楚格峰",
+      "level": "山峰",
+      "where": "维特施泰因山脉",
+      "desc": "海拔 2962 米，为巴伐利亚与德国的最高峰。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "name": "基姆湖",
+      "level": "湖泊",
+      "where": "巴伐利亚东南部",
+      "desc": "巴伐利亚境内最大的湖泊，湖中有女人岛、男人岛与草药岛。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "name": "贝希特斯加登国家公园",
+      "level": "国家公园",
+      "where": "贝希特斯加登阿尔卑斯",
+      "desc": "巴伐利亚两个国家公园之一，另一处为巴伐利亚森林国家公园；贝希特斯加登地区另设有生物圈保护区。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "name": "慕尼黑",
+      "level": "首府城市",
+      "where": "上巴伐利亚",
+      "desc": "州首府与最大城市，德国南部人口最多的城市，慕尼黑啤酒节举办地。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "name": "纽伦堡",
+      "level": "城市",
+      "where": "中弗兰肯行政区",
+      "desc": "巴伐利亚第二大城市与北拜仁最大城市，纳粹党代会曾在此举行。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    }
+  ],
+  "people": [
+    {
+      "name": "亨利狮子",
+      "era": "12世纪",
+      "note": "韦尔夫家族的巴伐利亚公爵，建立了慕尼黑，1180 年因对抗皇帝腓特烈一世被罢黜。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "name": "路德维希二世",
+      "era": "19世纪",
+      "note": "巴伐利亚国王，把精力用于建造新天鹅堡。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "name": "库尔特·艾斯纳",
+      "era": "20世纪",
+      "note": "1918 年 11 月 8 日宣布成立巴伐利亚自由州并任临时总理，1919 年被暗杀。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    },
+    {
+      "name": "马库斯·索德",
+      "era": "当代",
+      "note": "基社盟成员，2023 年州议会选举后再度当选巴伐利亚州州长。",
+      "source": "https://zh.wikipedia.org/wiki/巴伐利亚"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "巴伐利亚白香肠",
+      "note": "巴伐利亚饮食的代表性香肠。"
+    },
+    {
+      "name": "德国烤猪脚",
+      "note": "与酸菜一同构成巴伐利亚的标志性菜肴。"
+    },
+    {
+      "name": "啤酒",
+      "note": "慕尼黑啤酒节为全球规模最大的啤酒节，传统啤酒花园须向所属酒厂购买啤酒与饮料。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "DE-BY-001",
+      "name": "艾夏赫-弗里德贝格县"
+    },
+    {
+      "adcode": "DE-BY-002",
+      "name": "阿尔多廷县"
+    },
+    {
+      "adcode": "DE-BY-003",
+      "name": "安贝格"
+    },
+    {
+      "adcode": "DE-BY-004",
+      "name": "安贝格-苏尔茨巴赫县"
+    },
+    {
+      "adcode": "DE-BY-005",
+      "name": "安斯巴赫"
+    },
+    {
+      "adcode": "DE-BY-006",
+      "name": "安斯巴赫县"
+    },
+    {
+      "adcode": "DE-BY-007",
+      "name": "阿沙芬堡"
+    },
+    {
+      "adcode": "DE-BY-008",
+      "name": "阿沙芬堡县"
+    },
+    {
+      "adcode": "DE-BY-009",
+      "name": "奥格斯堡"
+    },
+    {
+      "adcode": "DE-BY-010",
+      "name": "奥格斯堡县"
+    },
+    {
+      "adcode": "DE-BY-011",
+      "name": "巴特基辛根县"
+    },
+    {
+      "adcode": "DE-BY-012",
+      "name": "巴特特尔茨-沃尔夫拉茨豪森县"
+    },
+    {
+      "adcode": "DE-BY-013",
+      "name": "班贝格"
+    },
+    {
+      "adcode": "DE-BY-014",
+      "name": "班贝格县"
+    },
+    {
+      "adcode": "DE-BY-015",
+      "name": "拜雷乌特"
+    },
+    {
+      "adcode": "DE-BY-016",
+      "name": "拜罗伊特县"
+    },
+    {
+      "adcode": "DE-BY-017",
+      "name": "贝希特斯加登地区县"
+    },
+    {
+      "adcode": "DE-BY-018",
+      "name": "卡姆县"
+    },
+    {
+      "adcode": "DE-BY-019",
+      "name": "科堡"
+    },
+    {
+      "adcode": "DE-BY-020",
+      "name": "科堡县"
+    },
+    {
+      "adcode": "DE-BY-021",
+      "name": "达豪县"
+    },
+    {
+      "adcode": "DE-BY-022",
+      "name": "代根多夫县"
+    },
+    {
+      "adcode": "DE-BY-023",
+      "name": "Dillingen a.d. Donau"
+    },
+    {
+      "adcode": "DE-BY-024",
+      "name": "丁戈尔芬-兰道县"
+    },
+    {
+      "adcode": "DE-BY-025",
+      "name": "多瑙-里斯县"
+    },
+    {
+      "adcode": "DE-BY-026",
+      "name": "埃伯斯贝格县"
+    },
+    {
+      "adcode": "DE-BY-027",
+      "name": "艾希施泰特县"
+    },
+    {
+      "adcode": "DE-BY-028",
+      "name": "埃尔丁县"
+    },
+    {
+      "adcode": "DE-BY-029",
+      "name": "埃朗根"
+    },
+    {
+      "adcode": "DE-BY-030",
+      "name": "埃尔朗根-赫希施塔特县"
+    },
+    {
+      "adcode": "DE-BY-031",
+      "name": "福希海姆县"
+    },
+    {
+      "adcode": "DE-BY-032",
+      "name": "弗赖辛县"
+    },
+    {
+      "adcode": "DE-BY-033",
+      "name": "弗赖翁-格拉弗瑙县"
+    },
+    {
+      "adcode": "DE-BY-034",
+      "name": "菲斯滕费尔德布鲁克县"
+    },
+    {
+      "adcode": "DE-BY-035",
+      "name": "菲尔特"
+    },
+    {
+      "adcode": "DE-BY-036",
+      "name": "菲尔特县"
+    },
+    {
+      "adcode": "DE-BY-037",
+      "name": "加米施-帕滕基兴县"
+    },
+    {
+      "adcode": "DE-BY-038",
+      "name": "金茨堡县"
+    },
+    {
+      "adcode": "DE-BY-039",
+      "name": "哈斯山县"
+    },
+    {
+      "adcode": "DE-BY-040",
+      "name": "Hof, Kreisfreie Stadt"
+    },
+    {
+      "adcode": "DE-BY-041",
+      "name": "霍夫县"
+    },
+    {
+      "adcode": "DE-BY-042",
+      "name": "英戈尔施塔"
+    },
+    {
+      "adcode": "DE-BY-043",
+      "name": "考夫博伊伦"
+    },
+    {
+      "adcode": "DE-BY-044",
+      "name": "凯尔海姆县"
+    },
+    {
+      "adcode": "DE-BY-045",
+      "name": "肯普滕"
+    },
+    {
+      "adcode": "DE-BY-046",
+      "name": "基青根县"
+    },
+    {
+      "adcode": "DE-BY-047",
+      "name": "克罗纳赫县"
+    },
+    {
+      "adcode": "DE-BY-048",
+      "name": "库尔姆巴赫县"
+    },
+    {
+      "adcode": "DE-BY-049",
+      "name": "莱希河畔兰茨贝格县"
+    },
+    {
+      "adcode": "DE-BY-050",
+      "name": "兰茨胡特"
+    },
+    {
+      "adcode": "DE-BY-051",
+      "name": "兰茨胡特县"
+    },
+    {
+      "adcode": "DE-BY-052",
+      "name": "利希腾费尔斯县"
+    },
+    {
+      "adcode": "DE-BY-053",
+      "name": "博登湖畔林道县"
+    },
+    {
+      "adcode": "DE-BY-054",
+      "name": "美因-斯佩萨特县"
+    },
+    {
+      "adcode": "DE-BY-055",
+      "name": "梅明根"
+    },
+    {
+      "adcode": "DE-BY-056",
+      "name": "米斯巴赫县"
+    },
+    {
+      "adcode": "DE-BY-057",
+      "name": "米尔腾贝格县"
+    },
+    {
+      "adcode": "DE-BY-058",
+      "name": "Mühldorf a. Inn"
+    },
+    {
+      "adcode": "DE-BY-059",
+      "name": "慕尼黑"
+    },
+    {
+      "adcode": "DE-BY-060",
+      "name": "慕尼黑县"
+    },
+    {
+      "adcode": "DE-BY-061",
+      "name": "新乌尔姆县"
+    },
+    {
+      "adcode": "DE-BY-062",
+      "name": "诺伊堡-施罗本豪森县"
+    },
+    {
+      "adcode": "DE-BY-063",
+      "name": "Neumarkt i.d. OPf."
+    },
+    {
+      "adcode": "DE-BY-064",
+      "name": "Neustadt a.d. Aisch-Bad Windsheim"
+    },
+    {
+      "adcode": "DE-BY-065",
+      "name": "Neustadt a.d. Waldnaab"
+    },
+    {
+      "adcode": "DE-BY-066",
+      "name": "纽伦堡"
+    },
+    {
+      "adcode": "DE-BY-067",
+      "name": "纽伦堡地区县"
+    },
+    {
+      "adcode": "DE-BY-068",
+      "name": "上阿尔高县"
+    },
+    {
+      "adcode": "DE-BY-069",
+      "name": "东阿尔高县"
+    },
+    {
+      "adcode": "DE-BY-070",
+      "name": "帕绍"
+    },
+    {
+      "adcode": "DE-BY-071",
+      "name": "帕绍县"
+    },
+    {
+      "adcode": "DE-BY-072",
+      "name": "Pfaffenhofen a.d. Ilm"
+    },
+    {
+      "adcode": "DE-BY-073",
+      "name": "雷根县"
+    },
+    {
+      "adcode": "DE-BY-074",
+      "name": "雷根斯堡"
+    },
+    {
+      "adcode": "DE-BY-075",
+      "name": "雷根斯堡县"
+    },
+    {
+      "adcode": "DE-BY-076",
+      "name": "伦-格拉布费尔德县"
+    },
+    {
+      "adcode": "DE-BY-077",
+      "name": "罗森海姆"
+    },
+    {
+      "adcode": "DE-BY-078",
+      "name": "罗森海姆县"
+    },
+    {
+      "adcode": "DE-BY-079",
+      "name": "罗特县"
+    },
+    {
+      "adcode": "DE-BY-080",
+      "name": "罗特河谷-因县"
+    },
+    {
+      "adcode": "DE-BY-081",
+      "name": "施瓦巴赫"
+    },
+    {
+      "adcode": "DE-BY-082",
+      "name": "施万多夫县"
+    },
+    {
+      "adcode": "DE-BY-083",
+      "name": "施韦因富特"
+    },
+    {
+      "adcode": "DE-BY-084",
+      "name": "施韦因富特县"
+    },
+    {
+      "adcode": "DE-BY-085",
+      "name": "施塔恩贝格县"
+    },
+    {
+      "adcode": "DE-BY-086",
+      "name": "施特劳宾"
+    },
+    {
+      "adcode": "DE-BY-087",
+      "name": "施特劳宾-博根县"
+    },
+    {
+      "adcode": "DE-BY-088",
+      "name": "蒂申罗伊特县"
+    },
+    {
+      "adcode": "DE-BY-089",
+      "name": "特劳恩施泰因县"
+    },
+    {
+      "adcode": "DE-BY-090",
+      "name": "下阿尔高县"
+    },
+    {
+      "adcode": "DE-BY-091",
+      "name": "Weiden i.d. Opf, Kreisfreie Stadt"
+    },
+    {
+      "adcode": "DE-BY-092",
+      "name": "魏尔海姆-雄高县"
+    },
+    {
+      "adcode": "DE-BY-093",
+      "name": "魏森堡-贡岑豪森县"
+    },
+    {
+      "adcode": "DE-BY-094",
+      "name": "Wunsiedel i. Fichtelgebirge"
+    },
+    {
+      "adcode": "DE-BY-095",
+      "name": "维尔茨堡"
+    },
+    {
+      "adcode": "DE-BY-096",
+      "name": "维尔茨堡县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴伐利亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴伐利亚",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

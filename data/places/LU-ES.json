@@ -1,0 +1,113 @@
+{
+  "adcode": "LU-ES",
+  "name": "Canton Esch-sur-Alzette",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    6.0255,
+    49.5221
+  ],
+  "status": "草稿",
+  "summary": "阿尔泽特河畔埃施县是卢森堡西南部的一个县，首府阿尔泽特河畔埃施，属南部区。面积 242.77 平方千米（全国第 4），2018 年人口 176,820 人，为全国人口第二多的县。全县由 14 个市镇组成。",
+  "stats": {
+    "首府": "阿尔泽特河畔埃施",
+    "面积": "242.77 平方千米（全国第 4 名）",
+    "人口": "176,820（2018 年，全国第 2 名）",
+    "选区": "南部区",
+    "市镇数": "14"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，阿尔泽特河畔埃施县曾属于卢森堡区。",
+  "timeline": [],
+  "layout": "阿尔泽特河畔埃施县位于卢森堡西南部，属南部区，首府为阿尔泽特河畔埃施。全县由 14 个市镇组成：贝唐堡、迪弗当日、迪德朗日、阿尔泽特河畔埃施、弗里桑日、凯勒、勒德朗日、蒙代康日、佩唐日、梅斯河畔雷康日、勒瑟、吕姆朗日、萨内姆、希夫朗日。境内最高点海拔 435 米（第 7 名），最低点海拔 224 米（第 7 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-ES-001",
+      "name": "Bettembourg"
+    },
+    {
+      "adcode": "LU-ES-002",
+      "name": "Differdange"
+    },
+    {
+      "adcode": "LU-ES-003",
+      "name": "Dudelange"
+    },
+    {
+      "adcode": "LU-ES-004",
+      "name": "Esch-sur-Alzette"
+    },
+    {
+      "adcode": "LU-ES-005",
+      "name": "Frisange"
+    },
+    {
+      "adcode": "LU-ES-006",
+      "name": "Kayl"
+    },
+    {
+      "adcode": "LU-ES-007",
+      "name": "Leudelange"
+    },
+    {
+      "adcode": "LU-ES-008",
+      "name": "Mondercange"
+    },
+    {
+      "adcode": "LU-ES-009",
+      "name": "Pétange"
+    },
+    {
+      "adcode": "LU-ES-010",
+      "name": "Reckange-sur-Mess"
+    },
+    {
+      "adcode": "LU-ES-011",
+      "name": "Roeser"
+    },
+    {
+      "adcode": "LU-ES-012",
+      "name": "Rumelange"
+    },
+    {
+      "adcode": "LU-ES-013",
+      "name": "Sanem"
+    },
+    {
+      "adcode": "LU-ES-014",
+      "name": "Schifflange"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔泽特河畔埃施县",
+      "url": "https://zh.wikipedia.org/wiki/阿尔泽特河畔埃施县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

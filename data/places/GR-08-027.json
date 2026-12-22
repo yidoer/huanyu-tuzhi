@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-08-027",
+  "name": "波利伊罗斯",
+  "alias": "Polygyros",
+  "level": "city",
+  "parent": "GR-08",
+  "center": [
+    23.4322,
+    40.3983
+  ],
+  "status": "草稿",
+  "summary": "波利伊罗斯（）是希腊北部中马其顿大区哈尔基季基专区的市镇，及该专区的首府。位于哈尔基季基半岛中部，面积为947.4平方公里，2011年人口数量为22,048人。",
+  "stats": {
+    "面积": "947.4 平方千米",
+    "人口": "22,048 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波利伊罗斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%88%A9%E4%BC%8A%E7%BD%97%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

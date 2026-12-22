@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-09-005",
+  "name": "皮赫泰",
+  "alias": "Pyhtää",
+  "level": "city",
+  "parent": "FI-09",
+  "center": [
+    26.6432,
+    60.5167
+  ],
+  "status": "草稿",
+  "summary": "皮赫泰（，）是芬兰屈米河谷区的市镇，位于该国南部，距离首都赫尔辛基118公里，始建于1380年，面积780.96平方公里，2025年人口5,016，人口密度为每平方公里15.45人。",
+  "stats": {
+    "面积": "780.96 平方千米",
+    "人口": "5,016 人（2025年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "皮赫泰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E8%B5%AB%E6%B3%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

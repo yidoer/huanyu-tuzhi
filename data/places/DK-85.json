@@ -1,0 +1,131 @@
+{
+  "adcode": "DK-85",
+  "name": "西兰大区",
+  "alias": "Sjælland",
+  "level": "province",
+  "parent": "208",
+  "center": [
+    11.7042,
+    55.2972
+  ],
+  "status": "草稿",
+  "summary": "西兰大区是丹麦五大区之一，2007 年 1 月 1 日由罗斯基勒郡、西西兰郡与斯托海峡郡合并而成，下分 17 个市镇。面积 7,273 平方千米，2008 年人口 81.94 万，行政中心索勒。",
+  "stats": {
+    "行政中心": "索勒",
+    "面积": "7,273 平方千米",
+    "人口": "819,427（2008 年）",
+    "市镇数": "17 个",
+    "建立时间": "2007 年 1 月 1 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西兰大区成立于 2007 年 1 月 1 日，由原来的罗斯基勒郡、西西兰郡和斯托海峡郡合并而成。",
+  "timeline": [
+    {
+      "period": "2007 年 1 月 1 日",
+      "event": "罗斯基勒郡、西西兰郡与斯托海峡郡合并，设立西兰大区。",
+      "source": "https://zh.wikipedia.org/wiki/西兰大区"
+    }
+  ],
+  "layout": "大区下分 17 个市镇，行政中心设于索勒。辖域由原罗斯基勒郡、西西兰郡和斯托海峡郡组成。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DK-85-001",
+      "name": "法克瑟自治市"
+    },
+    {
+      "adcode": "DK-85-002",
+      "name": "格雷沃自治市"
+    },
+    {
+      "adcode": "DK-85-003",
+      "name": "古尔堡松自治市"
+    },
+    {
+      "adcode": "DK-85-004",
+      "name": "霍尔拜克自治市"
+    },
+    {
+      "adcode": "DK-85-005",
+      "name": "凯隆堡市镇"
+    },
+    {
+      "adcode": "DK-85-006",
+      "name": "克厄自治市"
+    },
+    {
+      "adcode": "DK-85-007",
+      "name": "莱尔市镇"
+    },
+    {
+      "adcode": "DK-85-008",
+      "name": "洛兰市镇"
+    },
+    {
+      "adcode": "DK-85-009",
+      "name": "奈斯特韦兹市镇"
+    },
+    {
+      "adcode": "DK-85-010",
+      "name": "奥斯海勒兹市镇"
+    },
+    {
+      "adcode": "DK-85-011",
+      "name": "灵斯泰兹市镇"
+    },
+    {
+      "adcode": "DK-85-012",
+      "name": "罗斯基勒市镇"
+    },
+    {
+      "adcode": "DK-85-013",
+      "name": "斯劳厄尔瑟市镇"
+    },
+    {
+      "adcode": "DK-85-014",
+      "name": "索尔勒市镇"
+    },
+    {
+      "adcode": "DK-85-015",
+      "name": "索勒市镇"
+    },
+    {
+      "adcode": "DK-85-016",
+      "name": "斯泰温斯市镇"
+    },
+    {
+      "adcode": "DK-85-017",
+      "name": "沃尔丁堡市镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM1（geoBoundaries, Web Vectors Map，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西兰大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西兰大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

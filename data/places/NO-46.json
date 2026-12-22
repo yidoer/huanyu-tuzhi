@@ -1,0 +1,252 @@
+{
+  "adcode": "NO-46",
+  "name": "韦斯特兰郡",
+  "alias": "Vestland",
+  "level": "province",
+  "parent": "578",
+  "center": [
+    6.4294,
+    60.9255
+  ],
+  "status": "草稿",
+  "summary": "韦斯特兰郡是挪威 15 个郡之一，2020 年 1 月 1 日由原霍达兰郡和松恩-菲尤拉讷郡组成（霍宁达尔市镇除外），郡治卑尔根，下辖 43 个市镇。面积 33,871 平方千米，2021 年人口 638,821 人，官方书面语为新挪威语。",
+  "stats": {
+    "行政中心": "卑尔根",
+    "面积": "33,871 平方千米（陆地 31,969、水域 1,902）",
+    "人口": "638,821 人（2021 年）",
+    "设立时间": "2020 年 1 月 1 日",
+    "下辖市镇": "43 个",
+    "官方书面语言": "新挪威语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "韦斯特兰郡成立于 2020 年 1 月 1 日，是挪威 15 个郡之一，由原霍达兰郡和松恩-菲尤拉讷郡组成，但不包括霍宁达尔市镇——霍宁达尔市镇并入了默勒-鲁姆斯达尔郡的沃尔达市镇。\n\n郡内 43 个市镇全部于 2020 年 1 月 1 日取得新的市镇编号，其中大部分来自原霍达兰郡，欣、居伦、索伦、许勒斯塔、赫扬厄尔、维克、松达尔、艾于兰、莱达尔、奥达尔、吕斯特、阿斯克沃尔、弗亚勒、南菲尤尔、布雷芒厄、斯塔、格洛彭、斯特林等则来自原松恩-菲尤拉讷郡。多个市镇由旧市镇合并而成：于伦斯旺由 Jondal、Odda、Ullensvang 合并，沃斯由 Granvin 与 Voss 合并，比约纳菲尤伦由 Fusa 与 Os 合并，厄于加伦由 Sund、Fjell、Øygarden 合并，阿尔韦尔由 Meland、Radøy、Lindås 合并，松达尔由 Balestrand、Leikanger、Sogndal 合并，南菲尤尔由 Gaular、Jølster、Førde、Naustdal 合并，斯塔由 Selje 与 Eid 合并，欣由 Flora 与 Vågsøy 合并。",
+  "timeline": [],
+  "layout": "韦斯特兰郡下辖 43 个市镇，郡治为卑尔根（4601）。原属霍达兰郡的市镇包括卑尔根、埃特讷、斯韦奥、伯姆卢、斯图尔、菲恰尔、蒂斯内斯、克温赫拉、于伦斯旺、埃德菲尤尔、于尔维克、沃斯、克瓦姆、萨姆南厄尔、比约纳菲尤伦、艾于斯特沃尔、厄于加伦、阿斯克于、瓦克斯达尔、莫达伦、乌斯特略、阿尔韦尔、艾于斯特尔海姆、菲迪厄、马斯菲尤恩；原属松恩-菲尤拉讷郡的市镇包括欣、居伦、索伦、许勒斯塔、赫扬厄尔、维克、松达尔、艾于兰、莱达尔、奥达尔、吕斯特、阿斯克沃尔、弗亚勒、南菲尤尔、布雷芒厄、斯塔、格洛彭、斯特林。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "卑尔根",
+      "level": "城市（郡治）",
+      "where": "韦斯特兰郡",
+      "desc": "郡治，市镇编号 4601，原属霍达兰郡。",
+      "source": "https://zh.wikipedia.org/wiki/韦斯特兰郡"
+    },
+    {
+      "name": "松达尔",
+      "level": "市镇",
+      "where": "韦斯特兰郡",
+      "desc": "2020 年 1 月 1 日由原 1418 Balestrand、1419 Leikanger、1420 Sogndal 合并而成，市镇编号 4640。",
+      "source": "https://zh.wikipedia.org/wiki/韦斯特兰郡"
+    },
+    {
+      "name": "南菲尤尔",
+      "level": "市镇",
+      "where": "韦斯特兰郡",
+      "desc": "2020 年 1 月 1 日由原 1430 Gaular、1431 Jølster、1432 Førde、1433 Naustdal 四个市镇合并而成，市镇编号 4647。",
+      "source": "https://zh.wikipedia.org/wiki/韦斯特兰郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NO-46-001",
+      "name": "阿尔韦尔"
+    },
+    {
+      "adcode": "NO-46-002",
+      "name": "阿斯克沃尔"
+    },
+    {
+      "adcode": "NO-46-003",
+      "name": "阿斯克于"
+    },
+    {
+      "adcode": "NO-46-004",
+      "name": "艾于兰"
+    },
+    {
+      "adcode": "NO-46-005",
+      "name": "艾于斯特沃尔"
+    },
+    {
+      "adcode": "NO-46-006",
+      "name": "艾于斯特尔海姆"
+    },
+    {
+      "adcode": "NO-46-007",
+      "name": "Bergen"
+    },
+    {
+      "adcode": "NO-46-008",
+      "name": "比约纳峡湾"
+    },
+    {
+      "adcode": "NO-46-009",
+      "name": "布雷芒厄"
+    },
+    {
+      "adcode": "NO-46-010",
+      "name": "伯姆卢"
+    },
+    {
+      "adcode": "NO-46-011",
+      "name": "埃德菲尤尔"
+    },
+    {
+      "adcode": "NO-46-012",
+      "name": "埃特讷"
+    },
+    {
+      "adcode": "NO-46-013",
+      "name": "菲迪厄"
+    },
+    {
+      "adcode": "NO-46-014",
+      "name": "菲恰尔"
+    },
+    {
+      "adcode": "NO-46-015",
+      "name": "弗亚勒"
+    },
+    {
+      "adcode": "NO-46-016",
+      "name": "格洛彭"
+    },
+    {
+      "adcode": "NO-46-017",
+      "name": "居伦"
+    },
+    {
+      "adcode": "NO-46-018",
+      "name": "许勒斯塔"
+    },
+    {
+      "adcode": "NO-46-019",
+      "name": "赫扬厄尔"
+    },
+    {
+      "adcode": "NO-46-021",
+      "name": "欣"
+    },
+    {
+      "adcode": "NO-46-022",
+      "name": "克瓦姆"
+    },
+    {
+      "adcode": "NO-46-023",
+      "name": "克温赫拉"
+    },
+    {
+      "adcode": "NO-46-024",
+      "name": "吕斯特"
+    },
+    {
+      "adcode": "NO-46-025",
+      "name": "莱达尔"
+    },
+    {
+      "adcode": "NO-46-026",
+      "name": "马斯菲尤恩"
+    },
+    {
+      "adcode": "NO-46-027",
+      "name": "莫达伦"
+    },
+    {
+      "adcode": "NO-46-028",
+      "name": "乌斯特略"
+    },
+    {
+      "adcode": "NO-46-029",
+      "name": "萨姆南厄尔"
+    },
+    {
+      "adcode": "NO-46-030",
+      "name": "松达尔"
+    },
+    {
+      "adcode": "NO-46-031",
+      "name": "索伦"
+    },
+    {
+      "adcode": "NO-46-032",
+      "name": "斯塔半岛"
+    },
+    {
+      "adcode": "NO-46-033",
+      "name": "斯图尔"
+    },
+    {
+      "adcode": "NO-46-034",
+      "name": "斯特林"
+    },
+    {
+      "adcode": "NO-46-035",
+      "name": "南峡湾区"
+    },
+    {
+      "adcode": "NO-46-036",
+      "name": "斯韦奥"
+    },
+    {
+      "adcode": "NO-46-037",
+      "name": "蒂斯内斯"
+    },
+    {
+      "adcode": "NO-46-038",
+      "name": "Ullensvang"
+    },
+    {
+      "adcode": "NO-46-039",
+      "name": "于尔维克"
+    },
+    {
+      "adcode": "NO-46-040",
+      "name": "瓦克斯达尔"
+    },
+    {
+      "adcode": "NO-46-041",
+      "name": "维克"
+    },
+    {
+      "adcode": "NO-46-042",
+      "name": "沃斯"
+    },
+    {
+      "adcode": "NO-46-043",
+      "name": "奥达尔"
+    },
+    {
+      "adcode": "NO-46-044",
+      "name": "Øygarden"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM1（Kartverket，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "韦斯特兰郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/韦斯特兰郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

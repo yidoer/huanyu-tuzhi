@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-KP-004",
+  "name": "托伦",
+  "alias": "Toruń",
+  "level": "city",
+  "parent": "PL-KP",
+  "center": [
+    18.6189,
+    53.0211
+  ],
+  "status": "草稿",
+  "summary": "托伦（，，托恩）是波兰的城市，是库亚维-波美拉尼亚省的其中一个省会以及第二大城市，约有19万名居民。1233年条顿骑士团在这里建立了堡垒。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "托伦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%89%98%E4%BC%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

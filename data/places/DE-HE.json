@@ -1,0 +1,228 @@
+{
+  "adcode": "DE-HE",
+  "name": "黑森州",
+  "alias": "Hessen",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    9.0311,
+    50.6032
+  ],
+  "status": "草稿",
+  "summary": "黑森州位于德国中部，面积 21,114.73 平方千米，人口约 604 万（2013年），首府威斯巴登，州内第一大城市为法兰克福。全境由无数中等高度的山峦构成，最高点为倫山的瓦瑟库珀（950.2 米），南部莱茵河与美因河沿岸人口稠密。",
+  "stats": {
+    "首府": "威斯巴登",
+    "最大城市": "法兰克福",
+    "面积": "21,114.73 平方千米",
+    "人口": "6,040,000（2013年9月30日）",
+    "州长": "鲍里斯·莱茵（基民盟）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1981年",
+      "event": "黑森州在区域上划分为达姆施塔特、吉森与卡塞尔三个行政区域。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    },
+    {
+      "period": "2003年",
+      "event": "2 月 2 日州议会选举中，德国基督教民主联盟首次在黑森州取得绝对多数（56 席）。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    },
+    {
+      "period": "2018年",
+      "event": "黑森州经公投废除州宪法中保留的死刑条款。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    }
+  ],
+  "layout": "黑森州与北莱茵-威斯特法伦、下萨克森、图林根、巴伐利亚、巴登-符腾堡和莱茵兰-普法尔茨六州相邻。风景由不计其数的中等高度山峦组成，按高度依次为倫山、陶努斯山、Upland、福格尔斯山、Hoher Meißner、Kellerwald、韦斯特林山、Kaufunger Wald、Knüllgebirge、Habichtswald、奥登林山、Stölzinger Gebirge、施佩萨特山等，最高点为倫山的瓦瑟库珀，海拔 950.2 米。莱茵河在西南部构成与莱茵兰-普法尔茨州的州界，内卡河在南部一段构成与巴登-符腾堡州的界线，维拉河与福达河在东部与北黑森形成与图林根、下萨克森之间的天然分界；州内没有较大的天然湖，最大的储水湖是北黑森的埃德湖。以人口计的最大城市为法兰克福，其后是威斯巴登、卡塞尔、达姆施塔特、美因河畔奥芬巴赫、哈瑙、马尔堡、吉森与富尔达。全州设 3 个行政区域、5 个自立市、21 个县与 426 个自然村。",
+  "customs": "黑森州大部分人口生活在南部沿莱茵河与美因河的地区，另一处集居地位于州北部的卡塞尔；当地口音以法兰克式的黑森腔为主，属德国中西部方言区。州徽为蓝底一只直立的狮，身体由九道银红相间的条纹分割，狮子作为徽章最早源于图林根，因图林根至 1247 年一直统治今黑森地区而为黑森所采用；州旗为红白色，用作州象征时中央加上州徽。州内最大的企业包括德国汉莎、雷弗超市、德国铁路、欧宝、德意志银行、西门子、大众汽车与法兰克福国际机场等。",
+  "sights": [
+    {
+      "name": "瓦瑟库珀",
+      "level": "山峰",
+      "where": "倫山",
+      "desc": "海拔 950.2 米，为黑森州最高点。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    },
+    {
+      "name": "埃德湖",
+      "level": "水库湖泊",
+      "where": "北黑森",
+      "desc": "州内没有大型天然湖，埃德湖是最大的储水湖。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    },
+    {
+      "name": "法兰克福",
+      "level": "城市",
+      "where": "美因河畔",
+      "desc": "以人口计的州内第一大城市。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    },
+    {
+      "name": "威斯巴登",
+      "level": "首府城市",
+      "where": "莱茵河畔",
+      "desc": "黑森州首府，人口居州内第二。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    },
+    {
+      "name": "卡塞尔",
+      "level": "城市",
+      "where": "北黑森",
+      "desc": "州北部的人口集居地，人口居州内第三。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    }
+  ],
+  "people": [
+    {
+      "name": "鲍里斯·莱茵",
+      "era": "当代",
+      "note": "德国基督教民主联盟成员，现任黑森州州长。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    },
+    {
+      "name": "罗兰·科赫",
+      "era": "当代",
+      "note": "1999 年至 2010 年任黑森州州长，基民盟成员。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    },
+    {
+      "name": "福尔克·布菲耶",
+      "era": "当代",
+      "note": "2010 年起任黑森州州长，基民盟成员。",
+      "source": "https://zh.wikipedia.org/wiki/黑森"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DE-HE-001",
+      "name": "达姆施塔特"
+    },
+    {
+      "adcode": "DE-HE-002",
+      "name": "达姆施塔特-迪堡县"
+    },
+    {
+      "adcode": "DE-HE-003",
+      "name": "美因河畔法兰克福"
+    },
+    {
+      "adcode": "DE-HE-004",
+      "name": "富尔达县"
+    },
+    {
+      "adcode": "DE-HE-005",
+      "name": "吉森县"
+    },
+    {
+      "adcode": "DE-HE-006",
+      "name": "大盖劳县"
+    },
+    {
+      "adcode": "DE-HE-007",
+      "name": "赫斯费尔德-罗滕堡县"
+    },
+    {
+      "adcode": "DE-HE-008",
+      "name": "上陶努斯县"
+    },
+    {
+      "adcode": "DE-HE-009",
+      "name": "卡塞尔"
+    },
+    {
+      "adcode": "DE-HE-010",
+      "name": "卡塞尔县"
+    },
+    {
+      "adcode": "DE-HE-011",
+      "name": "兰-迪尔县"
+    },
+    {
+      "adcode": "DE-HE-012",
+      "name": "林堡-魏尔堡县"
+    },
+    {
+      "adcode": "DE-HE-013",
+      "name": "美因-金齐希县"
+    },
+    {
+      "adcode": "DE-HE-014",
+      "name": "美因-陶努斯县"
+    },
+    {
+      "adcode": "DE-HE-015",
+      "name": "马尔堡-比登科普夫县"
+    },
+    {
+      "adcode": "DE-HE-016",
+      "name": "奥登瓦尔德县"
+    },
+    {
+      "adcode": "DE-HE-017",
+      "name": "美因河畔奥芬巴赫"
+    },
+    {
+      "adcode": "DE-HE-018",
+      "name": "奥芬巴赫县"
+    },
+    {
+      "adcode": "DE-HE-019",
+      "name": "莱茵高-陶努斯县"
+    },
+    {
+      "adcode": "DE-HE-020",
+      "name": "施瓦尔姆-埃德尔县"
+    },
+    {
+      "adcode": "DE-HE-021",
+      "name": "福格尔斯山县"
+    },
+    {
+      "adcode": "DE-HE-022",
+      "name": "瓦尔德克-弗兰肯贝格县"
+    },
+    {
+      "adcode": "DE-HE-023",
+      "name": "威拉-迈斯讷县"
+    },
+    {
+      "adcode": "DE-HE-024",
+      "name": "韦特劳县"
+    },
+    {
+      "adcode": "DE-HE-025",
+      "name": "威斯巴登"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "黑森 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/黑森",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

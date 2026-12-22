@@ -1,0 +1,47 @@
+{
+  "adcode": "MK-35",
+  "name": "基塞拉沃达市镇",
+  "alias": "Kisela Voda",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.4863,
+    41.9482
+  ],
+  "status": "草稿",
+  "summary": "基塞拉沃达市镇是北马其顿共和国的一个市镇，市镇总面积 46.86 平方公里，2002 年人口 57,236 人。市镇西北面是卡尔波什市镇，北接岑塔尔市镇，南邻斯图代尼查尼市镇。",
+  "stats": {
+    "面积": "46.86 平方公里",
+    "人口": "57,236（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "条目所列相邻单位为：西北面是卡尔波什市镇，北接岑塔尔市镇，东北面是艾罗德龙市镇，南邻斯图代尼查尼市镇，西接索皮什泰市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基塞拉沃达市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/基塞拉沃達市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Kisela Voda"
+}

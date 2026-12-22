@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-18-002",
+  "name": "新帕扎尔",
+  "alias": "Novi Pazar City",
+  "level": "city",
+  "parent": "RS-18",
+  "center": [
+    20.4757,
+    43.1477
+  ],
+  "status": "草稿",
+  "summary": "新帕扎尔（）是塞尔维亚西南部拉什卡区的城市。城市面积为742平方公里，2022年人口数量为106,720人，中心城区的人口数量则为71,462人。",
+  "stats": {
+    "面积": "742 平方千米",
+    "人口": "106,720 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "新帕扎尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%B8%95%E6%89%8E%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-ENG-081",
+  "name": "米德尔斯伯勒",
+  "alias": "Middlesbrough",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.2216,
+    54.5421
+  ],
+  "status": "草稿",
+  "summary": "米德斯堡（， ）是位于英国东北部的一座城市。在行政上属英格兰北约克郡的米德斯堡区。据， 当地人口为678,400人。发现新西兰的库克船长也出生在米德斯堡。",
+  "stats": {
+    "人口": "678,400 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "米杜士堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E6%9D%9C%E5%A3%AB%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

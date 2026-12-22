@@ -1,0 +1,92 @@
+{
+  "adcode": "RS-07",
+  "name": "斯雷姆",
+  "alias": "Syrmia District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    19.7469,
+    44.9862
+  ],
+  "status": "草稿",
+  "summary": "斯雷姆区是塞尔维亚伏伊伏丁那自治省西南部的行政区，行政中心为斯雷姆斯卡米特罗维察。该区西邻克罗地亚与波黑，东北临多瑙河，东、南邻中塞尔维亚与贝尔格莱德，面积3,486平方公里，2020年人口282,547人。全区含一个城市、六个市镇。",
+  "stats": {
+    "行政中心": "斯雷姆斯卡米特罗维察",
+    "面积": "3,486 平方公里",
+    "人口": "282,547（2020 年）",
+    "人口密度": "81.1 人/平方公里",
+    "下辖": "1 个城市、6 个市镇，109 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "斯雷姆区的范围包括一个城市和六个市镇：斯雷姆斯卡米特罗维察（城市）、因吉亚、伊里格、佩钦齐、鲁马、旧帕佐瓦、希德。全区共有109个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-07-001",
+      "name": "Indjija Municipality"
+    },
+    {
+      "adcode": "RS-07-002",
+      "name": "Irig Municipality"
+    },
+    {
+      "adcode": "RS-07-003",
+      "name": "Pecinci Municipality"
+    },
+    {
+      "adcode": "RS-07-004",
+      "name": "鲁马"
+    },
+    {
+      "adcode": "RS-07-005",
+      "name": "Sid Municipality"
+    },
+    {
+      "adcode": "RS-07-006",
+      "name": "斯雷姆斯卡米特罗维察"
+    },
+    {
+      "adcode": "RS-07-007",
+      "name": "旧帕佐瓦"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯雷姆区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯雷姆區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

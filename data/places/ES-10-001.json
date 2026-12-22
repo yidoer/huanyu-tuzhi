@@ -1,0 +1,45 @@
+{
+  "adcode": "ES-10-001",
+  "name": "纳瓦拉自治区",
+  "alias": "Navarra",
+  "level": "city",
+  "parent": "ES-10",
+  "center": [
+    -1.6485,
+    42.6672
+  ],
+  "status": "草稿",
+  "summary": "纳瓦拉特许共同体，通称纳瓦拉自治区，2017年总人口643,234。首府为潘普洛纳。",
+  "stats": {
+    "人口": "643,234 人（2017年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "纳瓦拉自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%93%A6%E6%8B%89%E8%87%AA%E6%B2%BB%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

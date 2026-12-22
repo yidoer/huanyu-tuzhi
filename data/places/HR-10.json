@@ -1,0 +1,121 @@
+{
+  "adcode": "HR-10",
+  "name": "维罗维蒂察-波德拉维纳县",
+  "alias": "Virovitica-Podravina",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    17.6103,
+    45.7311
+  ],
+  "status": "草稿",
+  "summary": "维罗维蒂察-波德拉维纳县是克罗地亚斯拉沃尼亚地区北部的一个县，北邻匈牙利，首府维罗维蒂察。正文记面积 2,021 平方公里、2001 年人口 93,389 人；下分三市、十三镇，县议会有 42 席。",
+  "stats": {
+    "首府": "维罗维蒂察",
+    "面积": "2,021 平方千米（信息框作 2,024）",
+    "人口": "93,389（2001 年）；信息框作 70,660（2021 年）",
+    "下辖": "三市、十三镇",
+    "县议会": "42 席"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于斯拉沃尼亚地区北部，北邻匈牙利。全县下分三市、十三镇，县议会有 42 席。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-10-001",
+      "name": "奥拉霍维察"
+    },
+    {
+      "adcode": "HR-10-002",
+      "name": "Grad Slatina"
+    },
+    {
+      "adcode": "HR-10-003",
+      "name": "维罗维蒂察"
+    },
+    {
+      "adcode": "HR-10-004",
+      "name": "Općina Crnac"
+    },
+    {
+      "adcode": "HR-10-005",
+      "name": "Općina Gradina"
+    },
+    {
+      "adcode": "HR-10-006",
+      "name": "Općina Lukač"
+    },
+    {
+      "adcode": "HR-10-007",
+      "name": "Općina Mikleuš"
+    },
+    {
+      "adcode": "HR-10-008",
+      "name": "Općina Nova Bukovica"
+    },
+    {
+      "adcode": "HR-10-009",
+      "name": "Općina Pitomača"
+    },
+    {
+      "adcode": "HR-10-010",
+      "name": "Općina Sopje"
+    },
+    {
+      "adcode": "HR-10-011",
+      "name": "苏霍泼杰"
+    },
+    {
+      "adcode": "HR-10-012",
+      "name": "沃钦"
+    },
+    {
+      "adcode": "HR-10-013",
+      "name": "Općina Zdenci"
+    },
+    {
+      "adcode": "HR-10-014",
+      "name": "Općina Čačinci"
+    },
+    {
+      "adcode": "HR-10-015",
+      "name": "Općina Čađavica"
+    },
+    {
+      "adcode": "HR-10-016",
+      "name": "Općina Špišić Bukovica"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "维罗维蒂察-波德拉维纳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/維羅維蒂察-波德拉維納縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

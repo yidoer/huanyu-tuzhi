@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-05-004",
+  "name": "松博尔",
+  "alias": "Sombor City",
+  "level": "city",
+  "parent": "RS-05",
+  "center": [
+    19.1395,
+    45.8282
+  ],
+  "status": "草稿",
+  "summary": "松博尔（，；），或译索姆博尔，是塞尔维亚伏伊伏丁那自治省北部西巴奇卡区的城市及该区的行政中心。城市面积为1,216.80平方公里，2022年人口数量为70,818人，中心城区的人口数量为41,814人。",
+  "stats": {
+    "面积": "1,217 平方千米",
+    "人口": "70,818 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "松博尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%8D%9A%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

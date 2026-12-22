@@ -1,0 +1,45 @@
+{
+  "adcode": "FR-OCC-004",
+  "name": "加尔省",
+  "alias": "Gard",
+  "level": "city",
+  "parent": "FR-OCC",
+  "center": [
+    4.1799,
+    43.9936
+  ],
+  "status": "草稿",
+  "summary": "加尔省（，）是法国奥克西塔尼大区所辖的省份，南邻地中海。该省编号为30。截至2019年，它的人口为748,437人；其省会城市为尼姆。",
+  "stats": {
+    "人口": "748,437 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "加尔省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%B0%94%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

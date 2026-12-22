@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-02-012",
+  "name": "欧里基",
+  "alias": "Ourique",
+  "level": "city",
+  "parent": "PT-02",
+  "center": [
+    -8.2959,
+    37.6557
+  ],
+  "status": "草稿",
+  "summary": "欧里基（，）是葡萄牙贝雅区的市镇，位于该国南部，面积663.31平方公里，2021年总人口为4,840人。1139年欧里基战役发生于此。",
+  "stats": {
+    "面积": "663.31 平方千米",
+    "人口": "4,840 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "欧里基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E9%87%8C%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

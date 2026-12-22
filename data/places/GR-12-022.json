@@ -1,0 +1,45 @@
+{
+  "adcode": "GR-12-022",
+  "name": "斯基罗斯岛",
+  "alias": "Skyros",
+  "level": "city",
+  "parent": "GR-12",
+  "center": [
+    24.5496,
+    38.8698
+  ],
+  "status": "草稿",
+  "summary": "斯基罗斯岛（）是希腊北斯波拉泽斯群岛中面积最大的岛屿，面积约209平方公里，位于爱琴海中部、埃维亚岛东方，岛上人口数量约为3,000人（2021年）。",
+  "stats": {
+    "面积": "209 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯基罗斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%9F%BA%E7%BD%97%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,136 @@
+{
+  "adcode": "PL-LB",
+  "name": "卢布斯卡省",
+  "alias": "Lubusz Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    15.3427,
+    52.1961
+  ],
+  "status": "草稿",
+  "summary": "卢布斯卡省位于波兰西部，西邻德国，面积 13,988 平方千米，2024 年人口 972,140 人。首府为大波兰地区戈茹夫与绿山城，省名本意为“卢布什之省”。1999 年由原戈茹夫省和绿山省合并而成，下分 2 个县级市、12 个县，共 83 个市镇。",
+  "stats": {
+    "首府": "大波兰地区戈茹夫、绿山城",
+    "面积": "13,987.72 平方千米",
+    "人口": "972,140（2024 年）",
+    "下辖": "2 个县级市、12 个县",
+    "市镇": "83 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "卢布斯卡省于 1999 年由原戈茹夫省和绿山省合并而成，位于波兰西部，西面与德国接壤。省名本意为“卢布什之省”。\n\n此次合并是 1998 年议会立法的结果：该轮改革将波兰自 1975 年以来的 49 个小省改划为 16 个省，并恢复县与市镇两级建制，新制于 1999 年 1 月 1 日生效。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，确定 16 省、县、市镇三级区划。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年",
+      "event": "原戈茹夫省与绿山省合并为卢布斯卡省。",
+      "source": "https://zh.wikipedia.org/wiki/盧布斯卡省"
+    }
+  ],
+  "layout": "首府分设于大波兰地区戈茹夫与绿山城。全省划分为 2 个县级市、12 个县与 83 个市镇，西面与德国接壤。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-LB-001",
+      "name": "大波兰地区戈茹夫"
+    },
+    {
+      "adcode": "PL-LB-002",
+      "name": "绿山城"
+    },
+    {
+      "adcode": "PL-LB-003",
+      "name": "powiat gorzowski"
+    },
+    {
+      "adcode": "PL-LB-004",
+      "name": "powiat krośnieński"
+    },
+    {
+      "adcode": "PL-LB-005",
+      "name": "powiat międzyrzecki"
+    },
+    {
+      "adcode": "PL-LB-006",
+      "name": "powiat nowosolski"
+    },
+    {
+      "adcode": "PL-LB-007",
+      "name": "powiat strzelecko-drezdenecki"
+    },
+    {
+      "adcode": "PL-LB-008",
+      "name": "powiat sulęciński"
+    },
+    {
+      "adcode": "PL-LB-009",
+      "name": "powiat słubicki"
+    },
+    {
+      "adcode": "PL-LB-010",
+      "name": "powiat wschowski"
+    },
+    {
+      "adcode": "PL-LB-011",
+      "name": "powiat zielonogórski"
+    },
+    {
+      "adcode": "PL-LB-012",
+      "name": "powiat świebodziński"
+    },
+    {
+      "adcode": "PL-LB-013",
+      "name": "powiat żagański"
+    },
+    {
+      "adcode": "PL-LB-014",
+      "name": "powiat żarski"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢布斯卡省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/盧布斯卡省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

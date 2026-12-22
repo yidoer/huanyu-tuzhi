@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-008",
+  "name": "伯明翰",
+  "alias": "Birmingham",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.8743,
+    52.4889
+  ],
+  "status": "草稿",
+  "summary": "伯明翰（ ，本地发音：）是英国英格兰西米德兰兹区域西米德兰兹郡的大型工业城市，据2024年统计数字，该城人口有120万，是英国除伦敦外最大的城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伯明翰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E6%98%8E%E7%BF%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

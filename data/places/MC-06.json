@@ -1,0 +1,51 @@
+{
+  "adcode": "MC-06",
+  "name": "Les Monegetti",
+  "alias": "",
+  "level": "province",
+  "parent": "492",
+  "center": [
+    7.4177,
+    43.7364
+  ],
+  "status": "草稿",
+  "summary": "摩纳哥的 4 个传统区之一拉孔达米讷的一部分，因与拉孔达米讷核心地区风貌明显不同，有时也被视为第 5 个传统区。在新的行政区划里，它是 10 个行政区之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于全国的中北部，临近边境，紧邻法国滨海阿尔卑斯省的博索莱伊，并挨着丰维埃耶、摩纳哥城与拉孔达米讷三个传统区，还挨着圣米歇尔、拉科勒及莱雷瓦尔等行政区。这里是摩纳哥全国最安静的住宅区，但也有不少商店。",
+  "customs": "莫内盖蒂在大公国的旅游业中扮演重要角色，拥有大约 50 家酒店，尽管许多只有 15 至 20 间客房。",
+  "sights": [
+    {
+      "name": "摩纳哥蒙特卡洛站",
+      "level": "火车站",
+      "where": "莫内盖蒂区",
+      "desc": "摩纳哥唯一的火车站，就位于本区。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%86%85%E7%9B%96%E8%92%82"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MCO ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MCO/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莫内盖蒂 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%86%85%E7%9B%96%E8%92%82",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

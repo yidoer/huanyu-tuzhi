@@ -1,0 +1,164 @@
+{
+  "adcode": "DE-HH",
+  "name": "汉堡",
+  "alias": "Hamburg",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    10.0128,
+    53.5474
+  ],
+  "status": "草稿",
+  "summary": "汉堡汉萨自由市位于德国北部易北河出海口，面积 755 平方千米，人口近 189 万，是仅次于柏林的德国第二大城市，也是德国三个城市州之一。汉堡港为德国最大港口、世界第 20 大港口，城市以航空航天、生命科学、媒体与物流业著称。",
+  "stats": {
+    "面积": "755 平方千米",
+    "人口": "1,786,448（2010年），近 189 万",
+    "经济总量": "GDP 1,093 亿欧元（2015年）",
+    "行政首长": "第一市长",
+    "最高海拔": "116 米"
+  },
+  "climate": {
+    "气候类型": "温带海洋性气候",
+    "总体特征": "终年温和湿润，年降雨量 774 毫米，一年中平均 52 天有雾，秋冬季节常出现暴风雨；天气多变，春秋时节一日之内阴雨与晴天可多次交替",
+    "气温": "最热月 7 月平均 17.4℃，最冷月 1 月平均 1.3℃；2006 年 7 月 20 日曾测得 38.5℃ 的最高气温"
+  },
+  "admin": "",
+  "history": "汉堡之名来自该地首个永久建筑：公元 808 年，查理曼为抵御斯拉夫民族入侵，下令在阿尔斯特河与易北河之间的沼泽上建立名为 Hammaburg 的堡垒，“burg”意为堡垒。834 年，汉堡被“北方使徒”安斯加尔主教选为主教座堂所在地；845 年，600 艘维京战舰进入易北河摧毁汉堡，当时当地约有 500 多名居民。1520 年代该市皈依路德宗，并接收了来自荷兰与法国的新教难民；当时它处于丹麦统治之下，同时也是神圣罗马帝国的一部分，1768 年丹麦承认它是一个帝国自由城市。\n\n第二次世界大战后汉堡城市几乎化为废墟，经过战后几十年的城市建设，今天仍能找到许多旧建筑的遗迹。城市天际线由五座教堂的高塔勾勒，其中圣尼古拉教堂塔楼作为战争纪念物保留为废墟，该塔楼在 1874 至 1876 年间曾是世界上最高的建筑；1897 年建成的市政厅拥有 647 个装饰华丽的厅堂和房间。政治上，2004 年 2 月选举中基民盟首次获得绝对多数并组建政府，终结了社民党此前长达 44 年的执政；2011 年地方议会选举中社民党在 121 席中获得 62 席过半。",
+  "timeline": [
+    {
+      "period": "808年",
+      "event": "查理曼下令在阿尔斯特河与易北河之间的沼泽上建立名为 Hammaburg 的堡垒，为汉堡之名的来源。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "period": "834年",
+      "event": "汉堡被“北方使徒”安斯加尔主教选为主教座堂所在地。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "period": "845年",
+      "event": "600 艘维京战舰进入易北河摧毁汉堡，当时当地约有 500 多名居民。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "period": "1520年代",
+      "event": "汉堡皈依路德宗，接收来自荷兰与法国的新教难民。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "period": "1768年",
+      "event": "丹麦承认汉堡为帝国自由城市。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "period": "2017年",
+      "event": "港口新城的易北爱乐音乐厅建成，由 Herzog & de Meuron 设计，耗资 7.89 亿欧元。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    }
+  ],
+  "layout": "汉堡位于易北河、阿尔斯特河与比勒河的入海口处，距北海 110 多公里，主要处于平原地区，城市最高海拔 116 米，北部与石勒苏益格-荷尔斯泰因州、南部与下萨克森州接壤。天然港口延伸到整个宽阔的易北河，港区主要分布在南岸，对岸是圣保利与阿尔托纳城区。易北河支流阿斯特河在市中心被人工阻截成阿尔斯特湖，以伦巴第桥与肯尼迪桥为界分为内阿尔斯特湖与外阿尔斯特湖，内湖四周是汉堡最古老也最有代表性的建筑群。城市河道纵横，建有超过 2500 座桥梁，为欧洲桥梁最多的城市。汉堡分为中区、阿尔托纳、艾姆斯比特尔、北区、万德斯贝克、贝格多夫与哈尔堡 7 个区域；西北面 100 公里处北海中的 3 个小岛及汉堡瓦登海国家公园也属汉堡管辖。",
+  "customs": "低地德语在 19 世纪前一直是汉堡的通用语言，如今已被标准德语取代，但低地德语的影响在日常生活中仍很普遍，汉堡口音被称为标准德语与低地德语的混合；1960 年以来外来人口增加，港口区形成“葡萄牙语社区”，土耳其语、波兰语与俄语也很常见。城市格言为拉丁文的“继来者谨以尊严守护由先辈争取而来之自由”，刻在市政厅大门上。汉堡被称为德国的音乐剧首都，德国的第一座公共歌剧院于 1678 年在此落成；一年一度的同性恋自豪大游行、汉堡大教堂烟火表演、汉堡港口节与汉堡电影节每年吸引成千上万游客。体育方面，汉堡体育俱乐部是德甲创始 14 支球队之一并曾 55 年未降级，球队于 2017/2018 赛季首次降级；汉堡举办过 1974 年与 2006 年两届男足世界杯及 2007 年手球世界锦标赛。",
+  "sights": [
+    {
+      "name": "汉堡市政厅",
+      "level": "市政建筑",
+      "where": "市中心阿尔斯特湖旁",
+      "desc": "1897 年建成，城堡式建筑拥有 647 个装饰华丽的厅堂和房间，大门上刻有城市格言。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "name": "圣米迦勒教堂",
+      "level": "教堂",
+      "where": "汉堡市中心",
+      "desc": "五座铜屋顶主要教堂之一，被视为汉堡的城市标志。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "name": "圣尼古拉教堂塔楼废墟",
+      "level": "战争纪念物",
+      "where": "汉堡市中心",
+      "desc": "作为第二次世界大战纪念物保留的塔楼废墟，1874 至 1876 年间曾是世界上最高的建筑。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "name": "易北爱乐音乐厅",
+      "level": "音乐厅",
+      "where": "港口新城",
+      "desc": "港口新城显眼的船型地标建筑，由 Herzog & de Meuron 设计，历经 10 年、耗资 7.89 亿欧元，2017 年建成。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "name": "微缩景观世界",
+      "level": "博物馆",
+      "where": "汉堡",
+      "desc": "全球最大的铁路模型博物馆，位于一处曾经的仓库中，铁路总长度 15.4 公里。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "name": "汉堡港",
+      "level": "港口",
+      "where": "易北河出海口",
+      "desc": "德国最大港口与热门旅游景点，港口区每年吸引超过八百万游客。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    }
+  ],
+  "people": [
+    {
+      "name": "约翰内斯·布拉姆斯",
+      "era": "19世纪",
+      "note": "演奏家、指挥家与作曲家。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "name": "戈特霍尔德·埃夫莱姆·莱辛",
+      "era": "18世纪",
+      "note": "作家与文艺理论家。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "name": "海因里希·鲁道夫·赫兹",
+      "era": "19世纪",
+      "note": "物理学家。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    },
+    {
+      "name": "卡尔·拉格斐",
+      "era": "20—21世纪",
+      "note": "时装设计师。",
+      "source": "https://zh.wikipedia.org/wiki/汉堡"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DE-HH-002",
+      "name": "汉堡"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "汉堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汉堡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

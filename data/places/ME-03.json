@@ -1,0 +1,48 @@
+{
+  "adcode": "ME-03",
+  "name": "贝拉内市镇",
+  "alias": "Berane Municipality",
+  "level": "province",
+  "parent": "499",
+  "center": [
+    19.8572,
+    42.8308
+  ],
+  "status": "草稿",
+  "summary": "黑山东北部的市镇，为全国 24 个市镇之一，行政中心为贝拉内。面积 544 平方公里，2011 年人口 33,970，人口密度每平方公里 62 人。",
+  "stats": {
+    "行政中心": "贝拉内",
+    "面积": "544 平方公里",
+    "人口": "33,970（2011 年）",
+    "人口密度": "62 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MNE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MNE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝拉内市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贝拉内市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

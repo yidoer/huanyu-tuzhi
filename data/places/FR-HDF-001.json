@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-HDF-001",
+  "name": "埃纳省",
+  "alias": "Aisne",
+  "level": "city",
+  "parent": "FR-HDF",
+  "center": [
+    3.5592,
+    49.5611
+  ],
+  "status": "草稿",
+  "summary": "埃纳省（，；）是法国的第02省，位于上法兰西大区，它因流经的同名河流埃纳河而得名。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃纳省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E7%BA%B3%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

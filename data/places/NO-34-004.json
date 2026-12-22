@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-004",
+  "name": "埃尔沃吕姆",
+  "alias": "Elverum",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    11.7363,
+    60.9592
+  ],
+  "status": "草稿",
+  "summary": "埃尔沃吕姆（ ）是挪威的一个市镇，位于内陆郡，行政中心为埃尔沃吕姆镇。市镇面积为1,229平方公里，人口数量为21,211人（2018年），人口密度为每平方公里17.5人。",
+  "stats": {
+    "面积": "1,229 平方千米",
+    "人口": "21,211 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃尔沃吕姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%B0%94%E6%B2%83%E5%90%95%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

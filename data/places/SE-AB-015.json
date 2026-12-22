@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-AB-015",
+  "name": "索尔纳市镇",
+  "alias": "Solna",
+  "level": "city",
+  "parent": "SE-AB",
+  "center": [
+    18.0057,
+    59.3704
+  ],
+  "status": "草稿",
+  "summary": "索尔纳市镇（ 或 Solna Stad，也称为索尔纳市）是瑞典斯德哥尔摩省总部的一个市镇，位于瑞典首都斯德哥尔摩的正北方。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "索尔纳市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E5%B0%94%E7%BA%B3%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

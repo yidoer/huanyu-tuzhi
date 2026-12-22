@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-036",
+  "name": "廷瑟",
+  "alias": "Tynset",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    10.5392,
+    62.4005
+  ],
+  "status": "草稿",
+  "summary": "廷瑟（）是挪威的一个市镇，位于内陆郡，行政中心为廷瑟村。市镇面积为1,879平方公里，人口数量为5,463人（2004年），人口密度为每平方公里3人。",
+  "stats": {
+    "面积": "1,879 平方千米",
+    "人口": "5,463 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "廷瑟 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BB%B7%E7%91%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

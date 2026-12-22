@@ -1,0 +1,50 @@
+{
+  "adcode": "ME-19",
+  "name": "蒂瓦特市镇",
+  "alias": "Tivat Municipality",
+  "level": "province",
+  "parent": "499",
+  "center": [
+    18.6909,
+    42.403
+  ],
+  "status": "草稿",
+  "summary": "黑山南部的市镇，行政中心为蒂瓦特。面积 46 平方公里，2011 年人口 14,031，人口密度每平方公里 310 人，气候属地中海式气候。",
+  "stats": {
+    "行政中心": "蒂瓦特",
+    "面积": "46 平方公里",
+    "人口": "14,031（2011 年）",
+    "人口密度": "310 人/平方公里"
+  },
+  "climate": {
+    "柯本气候分类": "Csa（地中海式气候）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MNE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MNE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂瓦特市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蒂瓦特市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

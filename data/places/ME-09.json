@@ -1,0 +1,48 @@
+{
+  "adcode": "ME-09",
+  "name": "科拉欣市镇",
+  "alias": "Kolašin Municipality",
+  "level": "province",
+  "parent": "499",
+  "center": [
+    19.4232,
+    42.797
+  ],
+  "status": "草稿",
+  "summary": "黑山中部的市镇，为全国 24 个市镇之一，行政中心为科拉欣。面积 897 平方公里，2011 年人口 8,380，市镇人口密度每平方公里 9 人。",
+  "stats": {
+    "行政中心": "科拉欣",
+    "面积": "897 平方公里",
+    "人口": "8,380（2011 年）",
+    "人口密度": "9 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MNE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MNE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科拉欣市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/科拉欣市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

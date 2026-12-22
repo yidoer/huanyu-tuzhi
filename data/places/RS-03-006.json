@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-03-006",
+  "name": "森塔",
+  "alias": "Senta Municipality",
+  "level": "city",
+  "parent": "RS-03",
+  "center": [
+    19.9634,
+    45.895
+  ],
+  "status": "草稿",
+  "summary": "森塔（）是塞尔维亚伏伊伏丁那自治省北巴纳特区的市镇，位于蒂萨河畔、地理上的巴奇卡地区。市镇面积为293平方公里，2022年人口数量为17,953人，中心城镇内的人口数量则为14,452人。",
+  "stats": {
+    "面积": "293 平方千米",
+    "人口": "17,953 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "森塔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A3%AE%E5%A1%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

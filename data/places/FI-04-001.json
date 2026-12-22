@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-04-001",
+  "name": "埃农科斯基",
+  "alias": "Enonkoski",
+  "level": "city",
+  "parent": "FI-04",
+  "center": [
+    28.8894,
+    62.125
+  ],
+  "status": "草稿",
+  "summary": "埃农科斯基（）是芬兰东南部南萨沃区的市镇。距离萨翁林纳约30公里，始建于1882年，面积419.21平方公里，2013年人口1,532，人口密度为每平方公里5.01人。",
+  "stats": {
+    "面积": "419.21 平方千米",
+    "人口": "1,532 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃农科斯基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%86%9C%E7%A7%91%E6%96%AF%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

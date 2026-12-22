@@ -1,0 +1,314 @@
+{
+  "adcode": "NL-NH",
+  "name": "北荷兰省",
+  "alias": "Noord-Holland",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    4.9118,
+    52.6642
+  ],
+  "status": "草稿",
+  "summary": "北荷兰省位于荷兰西北部，处于北海和艾瑟尔湖之间的半岛上，省会哈勒姆，境内主要城市包括荷兰首都阿姆斯特丹与阿尔克马尔。陆地面积 2,670 平方千米，2006 年人口 2,606,584 人，境内超过一半地区低于海平面，属围海造田形成的陆地。",
+  "stats": {
+    "省会": "哈勒姆",
+    "面积": "陆地 2,670 平方千米、水域 1,421 平方千米（全国第 6 位）",
+    "人口": "2,606,584（2006 年），密度 976 人/平方千米（全国第 2 位）",
+    "最大城市": "阿姆斯特丹（亦为荷兰全国人口规模最大者）",
+    "宗教": "天主教 18%、新教 8%、伊斯兰教 8%（2005 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "北荷兰省大部分的历史，都是「荷兰」（指北荷兰省和南荷兰省所组成的荷兰地区，非现今所称的荷兰）不可或缺的一部分。9 世纪至 16 世纪，「荷兰」是由荷兰伯爵所统治；这段时期，西菲士兰地区（今日北荷兰省的一部分）并入「荷兰」，之后数百年「荷兰」的正式名称为「荷兰与西菲士兰」。\n\n从 16 世纪至 1795 年，「荷兰」是荷兰共和国最富裕也最重要的省份，作为最富裕且最有权力的省份控制了共和国。这段期间有时会有「北区」（Noorderkwartier）和「南区」（Zuiderkwartier）之分，大约是现今的北荷兰与南荷兰省。\n\n今日的北荷兰省源自 1795 年至 1813 年的法国统治时期。1795 年巴达维亚共和国成立，旧有的省份被废止；1798 年 4 月 23 日颁布的宪法彻底改变旧有分界，共和国分为八个省，其中「荷兰」分成特塞尔、阿姆斯特尔、代尔夫、须尔德与马斯和莱因五省。1801 年在原来的「荷兰」地区成立荷兰省；1807 年再分为「阿姆斯特兰」（相当于现今的北荷兰省）与「马斯兰」（相当于现今的南荷兰省）两省。1810 年全荷兰并入法兰西帝国，1813 年法国战败，1814 年宪法颁布后须德海省和马斯河口重新合并为「荷兰省」，同时设立两个执政单位，一个是先前的阿姆斯特兰，另一个是马斯兰。哈勒默梅尔在 1855 年开始干涸成为陆地后，也成为北荷兰省的一部分；1864 年南荷兰省接收大型市镇 Leimuiden。1942 年弗利兰岛以及泰尔斯海灵岛被划为菲士兰省，1950 年当时仍是岛屿的于尔克被划为上塞瑟尔省。",
+  "timeline": [
+    {
+      "period": "9 世纪至 16 世纪",
+      "event": "「荷兰」由荷兰伯爵所统治，西菲士兰地区并入「荷兰」，此后数百年正式名称为「荷兰与西菲士兰」。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "period": "16 世纪至 1795 年",
+      "event": "「荷兰」是荷兰共和国最富裕也最重要的省份，并控制共和国；其间有「北区」与「南区」之分。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "period": "1798 年 4 月 23 日",
+      "event": "巴达维亚共和国颁布宪法，共和国分为八个省，「荷兰」被分成特塞尔、阿姆斯特尔、代尔夫、须尔德与马斯和莱因五省。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "period": "1807 年",
+      "event": "「荷兰」再度改制，分为阿姆斯特兰（相当于今北荷兰省）与马斯兰（相当于今南荷兰省）两省。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "period": "1855 年",
+      "event": "哈勒默梅尔开始干涸成为陆地，随后成为北荷兰省的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "period": "1942 年",
+      "event": "弗利兰岛以及泰尔斯海灵岛被划为菲士兰省。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    }
+  ],
+  "layout": "北荷兰省位于荷兰西北部，处于北海和艾瑟尔湖之间的一个半岛上，境内超过一半的地区低于海平面，属于围海造田所形成的陆地。省会为哈勒姆，境内主要城市包括荷兰首都阿姆斯特丹与阿尔克马尔等；较大的市镇有阿姆斯特丹、哈伦、赞斯塔德、哈勒默梅尔与阿尔克马尔，另有希尔弗瑟姆、阿姆斯特尔芬、皮尔默伦德、霍伦、费尔森与海尔许霍瓦德等人口约 5 万至 10 万的中型市镇，泰瑟尔岛也是省的一部分。全省因历史等因素拥有多重区域界定，官方与非官方的区域包括阿姆斯特兰、博伦斯特雷克、霍伊、艾蒙德、肯内默兰、诺德夸蒂尔、诺德弗勒赫尔、兰斯台德、泰瑟尔、费赫茨特雷克、瓦特兰、西菲士兰与赞斯特雷克等。",
+  "customs": "北荷兰省大部分历史都是「荷兰」地区不可或缺的一部分，作为其中一员的西菲士兰人至今仍有强烈的身份认知。省歌为《Ik houd van het groen in je wei》。宗教方面，新教占 8%、天主教 18%、伊斯兰教 8%（2005 年）。荷兰的特别行政区「BES 岛屿」（博奈尔、萨巴岛与圣尤斯特歇斯）原属荷属安的列斯，尽管解体之后仍名义上隶属于该省，并以荷兰欧洲本土平等的地位共组荷兰王国。",
+  "sights": [
+    {
+      "name": "阿姆斯特丹",
+      "level": "首都",
+      "where": "省境南部",
+      "desc": "荷兰首都，也是荷兰全国人口规模最大的城市，为北荷兰省境内主要城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "name": "哈勒姆",
+      "level": "省会",
+      "where": "省境西部",
+      "desc": "北荷兰省省会。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "name": "泰瑟尔",
+      "level": "岛屿",
+      "where": "省境北部",
+      "desc": "北荷兰省的一部分，为瓦登海中的岛屿。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "name": "阿尔克马尔",
+      "level": "城市",
+      "where": "省境北部",
+      "desc": "境内主要城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "name": "赞斯塔德",
+      "level": "城市",
+      "where": "省境中部",
+      "desc": "省内较大的市镇之一，人口约 10 万。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    },
+    {
+      "name": "哈勒默梅尔",
+      "level": "圩田市镇",
+      "where": "省境南部",
+      "desc": "1855 年开始干涸成为陆地后，成为北荷兰省的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    }
+  ],
+  "people": [
+    {
+      "name": "Johan Remkes",
+      "era": "现任",
+      "note": "北荷兰省国王专员。",
+      "source": "https://zh.wikipedia.org/wiki/北荷兰省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-NH-001",
+      "name": "阿尔斯梅尔"
+    },
+    {
+      "adcode": "NL-NH-002",
+      "name": "阿尔克马尔"
+    },
+    {
+      "adcode": "NL-NH-003",
+      "name": "阿姆斯特尔芬"
+    },
+    {
+      "adcode": "NL-NH-004",
+      "name": "阿姆斯特丹"
+    },
+    {
+      "adcode": "NL-NH-005",
+      "name": "Bergen (NH)"
+    },
+    {
+      "adcode": "NL-NH-006",
+      "name": "贝弗韦克"
+    },
+    {
+      "adcode": "NL-NH-007",
+      "name": "布拉里克姆"
+    },
+    {
+      "adcode": "NL-NH-008",
+      "name": "Bloemendaal"
+    },
+    {
+      "adcode": "NL-NH-009",
+      "name": "Castricum"
+    },
+    {
+      "adcode": "NL-NH-010",
+      "name": "登海尔德"
+    },
+    {
+      "adcode": "NL-NH-011",
+      "name": "迪门"
+    },
+    {
+      "adcode": "NL-NH-012",
+      "name": "Dijk en Waard"
+    },
+    {
+      "adcode": "NL-NH-013",
+      "name": "Drechterland"
+    },
+    {
+      "adcode": "NL-NH-014",
+      "name": "埃丹-福伦丹"
+    },
+    {
+      "adcode": "NL-NH-015",
+      "name": "恩克赫伊森"
+    },
+    {
+      "adcode": "NL-NH-016",
+      "name": "霍伊湖镇"
+    },
+    {
+      "adcode": "NL-NH-017",
+      "name": "哈勒姆"
+    },
+    {
+      "adcode": "NL-NH-018",
+      "name": "哈勒默梅尔"
+    },
+    {
+      "adcode": "NL-NH-019",
+      "name": "海姆斯凯尔克"
+    },
+    {
+      "adcode": "NL-NH-020",
+      "name": "Heemstede"
+    },
+    {
+      "adcode": "NL-NH-021",
+      "name": "海洛"
+    },
+    {
+      "adcode": "NL-NH-022",
+      "name": "希尔弗瑟姆"
+    },
+    {
+      "adcode": "NL-NH-023",
+      "name": "Hollands Kroon"
+    },
+    {
+      "adcode": "NL-NH-024",
+      "name": "Hoorn"
+    },
+    {
+      "adcode": "NL-NH-025",
+      "name": "赫伊曾"
+    },
+    {
+      "adcode": "NL-NH-026",
+      "name": "科根兰"
+    },
+    {
+      "adcode": "NL-NH-027",
+      "name": "朗斯莫"
+    },
+    {
+      "adcode": "NL-NH-028",
+      "name": "Laren"
+    },
+    {
+      "adcode": "NL-NH-029",
+      "name": "Medemblik"
+    },
+    {
+      "adcode": "NL-NH-030",
+      "name": "奥斯特赞"
+    },
+    {
+      "adcode": "NL-NH-031",
+      "name": "奥普梅尔"
+    },
+    {
+      "adcode": "NL-NH-032",
+      "name": "旧阿姆斯特尔"
+    },
+    {
+      "adcode": "NL-NH-033",
+      "name": "皮尔默伦德"
+    },
+    {
+      "adcode": "NL-NH-034",
+      "name": "Schagen"
+    },
+    {
+      "adcode": "NL-NH-035",
+      "name": "斯特德布罗埃克"
+    },
+    {
+      "adcode": "NL-NH-036",
+      "name": "泰瑟尔"
+    },
+    {
+      "adcode": "NL-NH-037",
+      "name": "厄伊特海斯特"
+    },
+    {
+      "adcode": "NL-NH-038",
+      "name": "奥特霍伦"
+    },
+    {
+      "adcode": "NL-NH-039",
+      "name": "费尔森"
+    },
+    {
+      "adcode": "NL-NH-040",
+      "name": "Waterland"
+    },
+    {
+      "adcode": "NL-NH-041",
+      "name": "韦德米伦"
+    },
+    {
+      "adcode": "NL-NH-042",
+      "name": "沃莫兰"
+    },
+    {
+      "adcode": "NL-NH-043",
+      "name": "赞斯塔德"
+    },
+    {
+      "adcode": "NL-NH-044",
+      "name": "赞德福特"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北荷兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北荷兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

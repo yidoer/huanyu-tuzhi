@@ -1,0 +1,48 @@
+{
+  "adcode": "RU-VLG",
+  "name": "沃洛格达州",
+  "alias": "Vologda Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    40.5438,
+    59.9541
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦主体之一，属西北部联邦管区。面积 145,700 平方公里，人口 1,142,827（2021 年），首府及最大城市为沃洛格达，第二大城市为切列波韦茨，1937 年 9 月 23 日设州。",
+  "stats": {
+    "首府": "沃洛格达",
+    "面积": "145,700 平方公里",
+    "人口": "1,142,827（2021 年）",
+    "设州": "1937 年 9 月 23 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境属西北部联邦管区，首府及最大城市为沃洛格达，第二大城市为切列波韦茨。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃洛格达州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沃洛格达州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

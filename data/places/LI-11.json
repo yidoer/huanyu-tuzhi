@@ -1,0 +1,109 @@
+{
+  "adcode": "LI-11",
+  "name": "瓦杜兹",
+  "alias": "Vaduz",
+  "level": "province",
+  "parent": "438",
+  "center": [
+    9.54,
+    47.1424
+  ],
+  "status": "草稿",
+  "summary": "列支敦士登的首都，坐落于莱茵河河谷沿岸的一处高地上，面积 17.3 平方千米，2020 年 6 月人口 5,701，海拔 455 米。今日的瓦杜兹是重要的金融中心，市区设有美术馆与邮票博物馆，观光业兴盛。",
+  "stats": {
+    "面积": "17.3 平方千米",
+    "人口": "5,701（2020 年 6 月）",
+    "海拔": "455 米",
+    "邮编": "9490"
+  },
+  "climate": {
+    "气候类型": "海洋西海岸气候（Cfb）",
+    "特征": "夏季温和、冬季凉爽，十二个月都有降雨"
+  },
+  "admin": "",
+  "history": "相传瓦杜兹的起源，是 13 世纪时在这里建立了一座城堡（1322 年），但 1499 年时掌控该城堡的韦登贝格支系后继无人，城堡与周围的领土遂落入瑞士手中。1712 年列支敦士登家族购入了瓦杜兹，自此瓦杜兹成为列支敦士登的领土兼政治中心。\n\n在 17 世纪，列支敦士登家族寻求在帝国议会中占一席位，然而没有帝国土地的他们不能符合进入议会的基本资格，于是看中了那些成为帝国直辖采邑的土地。他们从霍恩埃姆斯伯爵手中买下微小的施伦贝格庄园和瓦杜兹（分别于 1699 年和 1712 年）。皇帝查理六世于购地之后的 1719 年 1 月 23 日颁布施伦贝格和瓦杜兹合并，晋升其地位至亲王国，并以「列支敦士登」命名。",
+  "timeline": [
+    {
+      "period": "1322 年",
+      "event": "瓦杜兹城堡被提及；1499 年施瓦本战争期间被瑞士人摧毁，整座城镇也遭到破坏。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2"
+    },
+    {
+      "period": "1712 年",
+      "event": "列支敦士登家族购入瓦杜兹，瓦杜兹成为其领土兼政治中心。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2"
+    },
+    {
+      "period": "1719 年 1 月 23 日",
+      "event": "皇帝查理六世颁布施伦贝格和瓦杜兹合并，晋升为亲王国并以「列支敦士登」命名。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2"
+    }
+  ],
+  "layout": "坐落于莱茵河河谷沿岸的一处高地上，属高地选区，下辖埃本霍尔茨、米勒霍尔茨。全市属海洋西海岸气候（Cfb），夏季降雨显著增加，但整年十二个月都有降雨，7 月最温暖，1 月最冷。瓦杜兹是少数世界上没有机场或火车站的首都之一，最近的机场是苏黎世机场，最近的火车站是沙恩-瓦杜兹车站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "瓦杜兹城堡",
+      "level": "城堡",
+      "where": "城市中部陡峭的山顶",
+      "desc": "列支敦士登在位亲王的居所，坐落在城市中部陡峭的山顶上，几乎可见于瓦杜兹的任何位置。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2"
+    },
+    {
+      "name": "圣弗洛林大教堂",
+      "level": "主教座堂",
+      "where": "瓦杜兹市区",
+      "desc": "天主教瓦杜兹总教区的主教座堂，新哥特式建筑，修建于 1874 年。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2"
+    },
+    {
+      "name": "列支敦士登艺术博物馆",
+      "level": "美术馆",
+      "where": "瓦杜兹市区",
+      "desc": "展出当代艺术与列支敦士登亲王私人收藏，2000 年 11 月完工，由有色混凝土和黑色玄武岩石材构成「黑匣子」。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2"
+    },
+    {
+      "name": "列支敦士登国家博物馆",
+      "level": "博物馆",
+      "where": "瓦杜兹市区",
+      "desc": "永久展出关于列支敦士登文化和自然历史的展品，另有邮票博物馆和滑雪博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2"
+    }
+  ],
+  "people": [
+    {
+      "name": "汉斯·亚当二世",
+      "era": "1945 年—",
+      "note": "列支敦士登君主和国家元首，居住于瓦杜兹城堡。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2"
+    },
+    {
+      "name": "约瑟夫·赖因贝格尔",
+      "era": "1839—1901 年",
+      "note": "作曲家和管风琴家。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LIE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LIE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦都茲 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%83%BD%E8%8C%B2",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,218 @@
+{
+  "adcode": "GR-09",
+  "name": "克里特大区",
+  "alias": "Kritis",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    24.8449,
+    35.2292
+  ],
+  "status": "草稿",
+  "summary": "希腊第一大岛克里特岛及附近小岛组成的希腊13个大区之一，首府伊拉克利翁。全岛东西长244公里、最宽处56公里，总面积8,300平方公里，中部高山最高峰海拔2,740米，居民多集中于北岸。",
+  "stats": {
+    "首府": "伊拉克利翁",
+    "面积": "8,300 平方千米（全岛）",
+    "东西长度": "244 千米",
+    "最宽处": "56 千米",
+    "最高海拔": "2,740 米",
+    "专区": "4 个"
+  },
+  "climate": {
+    "气候类型": "地中海气候"
+  },
+  "admin": "",
+  "history": "克里特是最古老的欧洲文明「米诺斯文明」的中心，该文明留下的文字记录不多，使用的是一种称作「线性文字A」的文字，如今已无法解读，但留下了大量精美的宫殿、房屋、道路、绘画以及雕塑。最早的定居点可追溯到无陶新石器时代。公元前1450年左右，克里特岛的宫殿遭到人为破坏，可能是由于巴尔干半岛希腊人（多利安人）的入侵，此后希腊人成为克里特岛的主宰，克里特文明亦随之结束。\n\n在罗马共和国时期，克里特因被怀疑暗中加入米特里达梯六世的阵营而卷入米特里达梯战争。罗马人派出马克·安东尼·克里提库斯于公元前71年攻打克里特却被击败，接着昆图斯·卡埃基利乌斯·梅特鲁斯·克雷提库斯率领3个军团的兵力，经过3年苦战，才在公元前69年征服了克里特。之后格尔蒂成为一个包括昔兰尼加的克里特省的首府。\n\n克里特很长一段时间是东罗马帝国（拜占廷）的属地，直到公元824年落入阿拉伯人之手，成为独立的埃米尔国；960年尼基福鲁斯·福卡斯让拜占廷重新接管克里特。1204年第四次十字军东征期间君士坦丁堡沦陷，克里特归属威尼斯；1669年奥斯曼帝国击败威尼斯占据克里特岛。众多克里特人参加了开始于1821年的希腊独立战争，1821—1828年间该岛都是战争的中心。二战时期，克里特岛在1941年5月希腊陷落后的克里特岛战役中成为关键战场。",
+  "timeline": [
+    {
+      "period": "公元前1450年左右",
+      "event": "克里特岛的宫殿遭到人为破坏，可能是由于巴尔干半岛希腊人（多利安人）的入侵，克里特文明亦随之结束。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    },
+    {
+      "period": "公元前69年",
+      "event": "昆图斯·卡埃基利乌斯·梅特鲁斯·克雷提库斯率3个军团经3年苦战征服克里特，此后格尔蒂成为包括昔兰尼加的克里特省首府。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    },
+    {
+      "period": "824年",
+      "event": "克里特落入阿拉伯人之手，成为独立的埃米尔国。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    },
+    {
+      "period": "1204年",
+      "event": "第四次十字军东征期间君士坦丁堡沦陷，拜占庭帝国被瓜分后克里特归属威尼斯。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    },
+    {
+      "period": "1669年",
+      "event": "奥斯曼帝国击败威尼斯，占据克里特岛。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    },
+    {
+      "period": "1941年5月",
+      "event": "希腊陷落后的克里特岛战役中，纳粹德国伞兵夺取了英联邦军队对岛的控制权。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    }
+  ],
+  "layout": "克里特岛位于地中海北部，东西长244公里，最宽处56公里，总面积8,300平方公里。中部为高山，最高峰海拔2,740公尺，南部山势陡峻，特别是西南部全为峭壁，难以开辟公路；北部较平缓，居民多集中北岸。克里特岛及其附近的小岛在行政上组成为克里特大区，设立于1987年的行政区划改革中，划分为4个专区（对应于原州份），从西到东分别为哈尼亚专区、雷西姆农专区、伊拉克利翁专区和拉西锡专区，这些专区再下分为24个市镇，首府为伊拉克利翁。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "克诺索斯",
+      "level": "考古遗址",
+      "where": "伊拉克利翁一带",
+      "desc": "米诺斯王宫遗迹，是大区旅游业列出的首要遗址。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    },
+    {
+      "name": "斐斯托斯",
+      "level": "考古遗址",
+      "where": "克里特岛",
+      "desc": "大区旅游业列出的米诺斯时期遗址之一。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    },
+    {
+      "name": "伊拉克利翁考古学博物馆",
+      "level": "博物馆",
+      "where": "伊拉克利翁",
+      "desc": "大区旅游业列出的主要博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    }
+  ],
+  "people": [
+    {
+      "name": "米诺斯",
+      "era": "希腊神话",
+      "note": "克里特神话中的王；岛上最古老的欧洲文明「米诺斯文明」即以其命名。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    },
+    {
+      "name": "埃庇米尼得斯",
+      "era": "公元前 6 世纪",
+      "note": "古希腊哲学家，提出说谎者悖论，即「所有克里特人都是说谎者」。",
+      "source": "https://zh.wikipedia.org/wiki/克里特岛"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-09-001",
+      "name": "Agios Nikolaos"
+    },
+    {
+      "adcode": "GR-09-002",
+      "name": "Agios Vasileios"
+    },
+    {
+      "adcode": "GR-09-003",
+      "name": "Amari"
+    },
+    {
+      "adcode": "GR-09-004",
+      "name": "阿波科罗纳斯"
+    },
+    {
+      "adcode": "GR-09-005",
+      "name": "阿尔哈内斯-阿斯泰鲁夏"
+    },
+    {
+      "adcode": "GR-09-006",
+      "name": "哈尼亚"
+    },
+    {
+      "adcode": "GR-09-007",
+      "name": "费斯托斯"
+    },
+    {
+      "adcode": "GR-09-008",
+      "name": "加夫佐斯岛"
+    },
+    {
+      "adcode": "GR-09-009",
+      "name": "戈尔蒂纳"
+    },
+    {
+      "adcode": "GR-09-010",
+      "name": "伊拉克利翁"
+    },
+    {
+      "adcode": "GR-09-011",
+      "name": "赫尔索尼索斯"
+    },
+    {
+      "adcode": "GR-09-012",
+      "name": "耶拉彼得拉"
+    },
+    {
+      "adcode": "GR-09-013",
+      "name": "坎达诺斯-塞利诺"
+    },
+    {
+      "adcode": "GR-09-014",
+      "name": "基萨莫斯"
+    },
+    {
+      "adcode": "GR-09-015",
+      "name": "拉西锡高原"
+    },
+    {
+      "adcode": "GR-09-016",
+      "name": "马莱维齐"
+    },
+    {
+      "adcode": "GR-09-017",
+      "name": "米诺阿佩迪亚达"
+    },
+    {
+      "adcode": "GR-09-018",
+      "name": "Mylopotamos"
+    },
+    {
+      "adcode": "GR-09-019",
+      "name": "普拉坦亚斯"
+    },
+    {
+      "adcode": "GR-09-020",
+      "name": "雷西姆诺"
+    },
+    {
+      "adcode": "GR-09-021",
+      "name": "斯法基亚"
+    },
+    {
+      "adcode": "GR-09-022",
+      "name": "锡蒂亚"
+    },
+    {
+      "adcode": "GR-09-023",
+      "name": "维安诺斯"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "克里特岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/克里特岛",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

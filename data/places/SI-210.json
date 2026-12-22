@@ -1,0 +1,54 @@
+{
+  "adcode": "SI-210",
+  "name": "武泽尼察",
+  "alias": "Vuzenica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.1599,
+    46.5686
+  ],
+  "status": "草稿",
+  "summary": "武泽尼察是斯洛文尼亚北部武泽尼察市镇内的城镇及其行政中心，属卡林西亚地区。面积2.9平方公里，人口1522人，人口密度约520人/平方公里。",
+  "stats": {
+    "面积": "2.9 平方公里",
+    "人口": "1522",
+    "人口密度": "约 520 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "武泽尼察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%B3%BD%E5%B0%BC%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "武泽尼察",
+      "url": "https://zh.wikipedia.org/wiki/武泽尼察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

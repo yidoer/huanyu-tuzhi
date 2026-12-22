@@ -1,0 +1,43 @@
+{
+  "adcode": "IT-15-005",
+  "name": "墨西拿省",
+  "alias": "Messina",
+  "level": "city",
+  "parent": "IT-15",
+  "center": [
+    14.9427,
+    38.0386
+  ],
+  "status": "草稿",
+  "summary": "墨西拿省（，），是意大利西西里岛自治区的一个省。首府为墨西拿。2015年时被墨西拿广域市所取代。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "墨西拿省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A2%A8%E8%A5%BF%E6%8B%BF%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

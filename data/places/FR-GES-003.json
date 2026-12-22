@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-GES-003",
+  "name": "下莱茵省",
+  "alias": "Bas-Rhin",
+  "level": "city",
+  "parent": "FR-GES",
+  "center": [
+    7.552,
+    48.6714
+  ],
+  "status": "草稿",
+  "summary": "下莱茵省（，）是法国的一个省，属于大东部大区，编号为67。2021年1月1日，下莱茵省与上莱茵省的领土集体合并为阿尔萨斯欧洲集体。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "下莱茵省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E8%8E%B1%E8%8C%B5%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

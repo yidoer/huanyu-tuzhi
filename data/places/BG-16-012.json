@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-16-012",
+  "name": "普罗夫迪夫",
+  "alias": "Plovdiv",
+  "level": "city",
+  "parent": "BG-16",
+  "center": [
+    24.722,
+    42.1461
+  ],
+  "status": "草稿",
+  "summary": "普罗夫迪夫（；）是保加利亚第二大城市和普罗夫迪夫州的首府，人口376,918人，以古老、多样的文化和六千年以上的历史而闻名，也是欧洲已知之最古老的城市。",
+  "stats": {
+    "人口": "376,918 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普罗夫迪夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E7%BD%97%E5%A4%AB%E8%BF%AA%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

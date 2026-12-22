@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-107",
+  "name": "梅德沃代",
+  "alias": "Medvode",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.4004,
+    46.131
+  ],
+  "status": "草稿",
+  "summary": "梅德沃代是斯洛文尼亚梅德沃代市镇的小镇及行政中心。萨瓦河与索拉河在此汇合，镇名意为「水之间」。面积4.20平方公里，2019年人口5380人，海拔313.6米。",
+  "stats": {
+    "面积": "4.20 平方公里",
+    "人口": "5380（2019年）",
+    "海拔": "313.6 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "第二次世界大战之后，南斯拉夫曾在梅德沃代设置政治犯劳改营。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "梅德沃代水力发电厂",
+      "level": "工业遗产",
+      "where": "萨瓦河上",
+      "desc": "萨瓦河在梅德沃代设有一座水力发电厂，其一部分是二战后为关押的政治犯、天主教神父强制劳动所建造。",
+      "source": "https://zh.wikipedia.org/wiki/梅德沃代"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "梅德沃代",
+      "url": "https://zh.wikipedia.org/wiki/梅德沃代",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

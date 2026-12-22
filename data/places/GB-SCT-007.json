@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-SCT-007",
+  "name": "邓弗里斯-加洛韦",
+  "alias": "Dumfries and Galloway",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -3.9609,
+    55.0771
+  ],
+  "status": "草稿",
+  "summary": "邓弗里斯-加洛韦（，，），英国苏格兰地区的32个一级行政区之一。它地处苏格兰与英格兰的边界，南面与英格兰坎布里亚郡接壤。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "邓弗里斯-加洛韦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%BC%97%E9%87%8C%E6%96%AF-%E5%8A%A0%E6%B4%9B%E9%9F%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

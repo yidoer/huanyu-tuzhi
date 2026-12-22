@@ -1,0 +1,46 @@
+{
+  "adcode": "SI-10",
+  "name": "博罗夫尼察",
+  "alias": "Borovnica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.3782,
+    45.9131
+  ],
+  "status": "草稿",
+  "summary": "博罗夫尼察是斯洛文尼亚中部博罗夫尼察市镇的聚居地及行政中心，距首都卢布尔雅那约20公里。面积0.96平方公里，2002年人口2,674人。",
+  "stats": {
+    "面积": "0.96 平方公里",
+    "人口": "2674（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "博罗夫尼察",
+      "url": "https://zh.wikipedia.org/wiki/博罗夫尼察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

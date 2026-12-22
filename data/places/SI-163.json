@@ -1,0 +1,61 @@
+{
+  "adcode": "SI-163",
+  "name": "德拉瓦河畔塞尔尼察",
+  "alias": "Selnica ob Dravi",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.4833,
+    46.5864
+  ],
+  "status": "草稿",
+  "summary": "德拉瓦河畔塞尔尼察是斯洛文尼亚德拉瓦河左岸德拉瓦河畔塞尔尼察市镇的村庄及行政中心。当地属下施蒂利亚传统地区，今属波德拉夫统计区。",
+  "stats": {
+    "面积": "2.61 平方公里",
+    "人口": "1348（2019年）",
+    "海拔": "314.6 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1372年",
+      "event": "堂区教堂首次见于书面文件。",
+      "source": "https://zh.wikipedia.org/wiki/德拉瓦河畔塞尔尼察"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣玛格丽特堂区教堂",
+      "level": "宗教建筑",
+      "where": "德拉瓦河畔塞尔尼察村中心",
+      "desc": "村里的堂区教堂献给圣玛格丽特，属天主教马里博尔总教区。它建在村子的中心，最早在可追溯到1372年的书面文件中被提及。最初是一座哥特式建筑，在18世纪早期和晚期扩建。",
+      "source": "https://zh.wikipedia.org/wiki/德拉瓦河畔塞尔尼察"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "德拉瓦河畔塞尔尼察",
+      "url": "https://zh.wikipedia.org/wiki/德拉瓦河畔塞尔尼察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

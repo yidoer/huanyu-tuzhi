@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-13-024",
+  "name": "沃洛斯",
+  "alias": "Volos",
+  "level": "city",
+  "parent": "GR-13",
+  "center": [
+    22.898,
+    39.3523
+  ],
+  "status": "草稿",
+  "summary": "沃洛斯（，）是希腊色萨利大区马格尼西亚专区的市镇，为马格尼西亚专区的首府。市镇面积为385.6平方公里，2021年人口数量为139,670人。",
+  "stats": {
+    "面积": "385.6 平方千米",
+    "人口": "139,670 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "沃洛斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E6%B4%9B%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

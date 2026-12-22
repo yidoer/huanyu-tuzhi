@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-Z-008",
+  "name": "厄斯特松德",
+  "alias": "Östersund",
+  "level": "city",
+  "parent": "SE-Z",
+  "center": [
+    14.8945,
+    63.2511
+  ],
+  "status": "草稿",
+  "summary": "厄斯特松德（，；）是位于瑞典西部耶姆特兰地区的一个城市。厄斯特松德也是耶姆特兰省的省府所在地。位于斯图尔湖东岸。厄斯特松德有人口约4.4万人，是瑞典人口第24多的城市及斯堪的那维亚人口第46多的城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "厄斯特松德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8E%84%E6%96%AF%E7%89%B9%E6%9D%BE%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

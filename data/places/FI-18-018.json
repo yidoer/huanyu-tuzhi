@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-18-018",
+  "name": "波尔奈宁",
+  "alias": "Pornainen",
+  "level": "city",
+  "parent": "FI-18",
+  "center": [
+    25.3594,
+    60.4823
+  ],
+  "status": "草稿",
+  "summary": "波尔奈宁（）是芬兰新地区的市镇，位于该国南部，距离首都赫尔辛基40公里，始建于1869年，面积150平方公里，2013年人口5,131，人口密度为每平方公里35.02人。",
+  "stats": {
+    "面积": "150 平方千米",
+    "人口": "5,131 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波尔奈宁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%B0%94%E5%A5%88%E5%AE%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

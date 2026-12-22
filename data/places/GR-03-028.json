@@ -1,0 +1,45 @@
+{
+  "adcode": "GR-03-028",
+  "name": "卡利塞亚",
+  "alias": "Kallithea",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.7006,
+    37.9504
+  ],
+  "status": "草稿",
+  "summary": "卡利塞亚（）是希腊阿提卡大区南雅典专区的市镇。2001年普查时人口数量为109,609人，为雅典都市区内人口第四多及整个希腊人口第八多的城市，人口密度也很高。",
+  "stats": {
+    "人口": "109,609 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡利塞亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%88%A9%E5%A1%9E%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

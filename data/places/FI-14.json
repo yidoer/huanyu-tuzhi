@@ -1,0 +1,202 @@
+{
+  "adcode": "FI-14",
+  "name": "Northern Ostrobothnia",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    26.6087,
+    64.965
+  ],
+  "status": "草稿",
+  "summary": "芬兰北部的行政区，濒临波的尼亚湾东岸。面积 39,192.65 平方千米，2021 年 6 月人口 414,536 人，区府奥卢。奥卢是本区经济、科教与交通中心，以信息技术与电子通信产业闻名，曾是诺基亚重要研发基地。",
+  "stats": {
+    "区府": "奥卢",
+    "面积": "39,192.65 平方千米",
+    "人口": "414,536（2021 年 6 月）",
+    "区鸟": "灰鹤",
+    "区花": "杜香"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "此地传统上属于波赫扬马文化圈，早期居民以狩猎、捕鱼与农耕为生，瑞典统治时期归入奥斯特罗波赫滕省范围。\n\n近代奥卢逐步发展成为北欧北部重要商贸港口。在芬兰现代行政区划调整后，北波赫扬马正式确立一级行政区地位。区内长期存在芬兰语、瑞典语双语社群，沿海不少市镇保留瑞典语使用传统。",
+  "timeline": [],
+  "layout": "地处芬兰北部，濒临波的尼亚湾东岸；西侧为博滕海，南部与中波赫扬马区接壤，东面毗邻凯努区与拉普兰区。沿海地带是平缓海岸平原，分布众多河口与沙滩，往内陆过渡为丘陵林地，北部逐渐进入针叶林荒野与沼泽地带，拥有大片泥炭沼泽与湖泊；奥卢河、锡卡河等主要河流自东向西注入海湾。\n\n奥卢是本区经济、科教与交通中心，以信息技术、电子通信产业闻名，曾是诺基亚重要研发基地。沿海市镇依托港口发展航运、渔业与食品加工，内陆区域支柱产业为林业、畜牧业、浆果采集与旅游业。奥卢拥有国际机场，干线公路与铁路以奥卢为枢纽。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "奥卢",
+      "level": "城市",
+      "where": "区境西部沿海",
+      "desc": "芬兰北部最大城市，拥有奥卢大学；一年一度的奥卢冰雪节是北欧知名冬季文化活动。",
+      "source": "https://zh.wikipedia.org/wiki/北波赫扬马区"
+    },
+    {
+      "name": "鲁卡滑雪场",
+      "level": "滑雪度假区",
+      "where": "库萨莫",
+      "desc": "芬兰北部标杆滑雪胜地，兼顾冬季滑雪、夏季徒步与山地活动。",
+      "source": "https://zh.wikipedia.org/wiki/北波赫扬马区"
+    },
+    {
+      "name": "海卢奥托岛",
+      "level": "岛屿",
+      "where": "波的尼亚湾",
+      "desc": "波的尼亚湾大型近海岛屿，拥有沙滩海岸与候鸟栖息地，是热门夏日度假地点。",
+      "source": "https://zh.wikipedia.org/wiki/北波赫扬马区"
+    },
+    {
+      "name": "奥卢城堡遗址",
+      "level": "历史遗址",
+      "where": "奥卢",
+      "desc": "瑞典时期建立的海滨要塞，是奥卢城市历史的起源地标。",
+      "source": "https://zh.wikipedia.org/wiki/北波赫扬马区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-14-001",
+      "name": "阿拉维耶斯卡"
+    },
+    {
+      "adcode": "FI-14-002",
+      "name": "哈帕耶尔维"
+    },
+    {
+      "adcode": "FI-14-003",
+      "name": "哈帕韦西"
+    },
+    {
+      "adcode": "FI-14-004",
+      "name": "海卢奥托"
+    },
+    {
+      "adcode": "FI-14-005",
+      "name": "伊镇"
+    },
+    {
+      "adcode": "FI-14-006",
+      "name": "卡拉约基"
+    },
+    {
+      "adcode": "FI-14-007",
+      "name": "肯佩莱"
+    },
+    {
+      "adcode": "FI-14-008",
+      "name": "库萨莫"
+    },
+    {
+      "adcode": "FI-14-009",
+      "name": "凯尔赛迈基"
+    },
+    {
+      "adcode": "FI-14-010",
+      "name": "利明卡"
+    },
+    {
+      "adcode": "FI-14-011",
+      "name": "卢米约基"
+    },
+    {
+      "adcode": "FI-14-012",
+      "name": "梅里耶尔维"
+    },
+    {
+      "adcode": "FI-14-013",
+      "name": "穆霍斯"
+    },
+    {
+      "adcode": "FI-14-014",
+      "name": "尼瓦拉"
+    },
+    {
+      "adcode": "FI-14-015",
+      "name": "欧拉伊宁"
+    },
+    {
+      "adcode": "FI-14-016",
+      "name": "奥卢"
+    },
+    {
+      "adcode": "FI-14-017",
+      "name": "普达斯耶尔维"
+    },
+    {
+      "adcode": "FI-14-018",
+      "name": "皮海约基"
+    },
+    {
+      "adcode": "FI-14-019",
+      "name": "皮海耶尔维"
+    },
+    {
+      "adcode": "FI-14-020",
+      "name": "皮汉泰"
+    },
+    {
+      "adcode": "FI-14-021",
+      "name": "拉赫"
+    },
+    {
+      "adcode": "FI-14-022",
+      "name": "雷斯耶尔维"
+    },
+    {
+      "adcode": "FI-14-023",
+      "name": "谢维"
+    },
+    {
+      "adcode": "FI-14-024",
+      "name": "锡卡约基"
+    },
+    {
+      "adcode": "FI-14-025",
+      "name": "锡卡拉特瓦"
+    },
+    {
+      "adcode": "FI-14-026",
+      "name": "泰瓦尔科斯基"
+    },
+    {
+      "adcode": "FI-14-027",
+      "name": "蒂尔内韦"
+    },
+    {
+      "adcode": "FI-14-028",
+      "name": "乌塔耶尔维"
+    },
+    {
+      "adcode": "FI-14-029",
+      "name": "上维耶斯卡"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北波赫扬马区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北波赫扬马区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

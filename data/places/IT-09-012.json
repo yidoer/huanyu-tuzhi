@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-09-012",
+  "name": "瓦雷泽省",
+  "alias": "Varese",
+  "level": "city",
+  "parent": "IT-09",
+  "center": [
+    8.776,
+    45.8049
+  ],
+  "status": "草稿",
+  "summary": "瓦雷泽省（）是意大利伦巴第大区的一个省。面积1,198.11平方公里，2021年12月底人口878,059人。首府瓦雷泽。",
+  "stats": {
+    "面积": "1,198 平方千米",
+    "人口": "878,059 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦雷泽省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E9%9B%B7%E6%B3%BD%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

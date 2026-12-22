@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-PK-002",
+  "name": "普热梅希尔",
+  "alias": "Przemyśl",
+  "level": "city",
+  "parent": "PL-PK",
+  "center": [
+    22.7769,
+    49.7805
+  ],
+  "status": "草稿",
+  "summary": "普热梅希尔（，；，）是波兰东南部喀尔巴阡山省的城市，人口约5.6万，是该省第三大城。普热梅希尔拥有悠久的历史，和有利的地理位置，位处，一个连接山地和平原的地区，交通便利，土壤肥沃，又濒临适于航行的桑河。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普热梅希尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E7%83%AD%E6%A2%85%E5%B8%8C%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

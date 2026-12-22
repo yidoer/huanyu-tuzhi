@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-ST-008",
+  "name": "耶里肖地区县",
+  "alias": "Jerichower Land",
+  "level": "city",
+  "parent": "DE-ST",
+  "center": [
+    12.0266,
+    52.2608
+  ],
+  "status": "草稿",
+  "summary": "耶里肖地区县（）是德国萨克森-安哈尔特州东北部的一个县，首府布尔格。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "耶里肖地区县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%B6%E9%87%8C%E8%82%96%E5%9C%B0%E5%8C%BA%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

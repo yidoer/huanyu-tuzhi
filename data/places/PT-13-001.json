@@ -1,0 +1,45 @@
+{
+  "adcode": "PT-13-001",
+  "name": "阿马兰蒂",
+  "alias": "Amarante",
+  "level": "city",
+  "parent": "PT-13",
+  "center": [
+    -8.0721,
+    41.2911
+  ],
+  "status": "草稿",
+  "summary": "阿马兰蒂（，），葡萄牙波尔图区市镇，位于葡萄牙北部。总面积301.33平方公里，总人口56264（2011年）。阿马兰蒂分为26个堂区。",
+  "stats": {
+    "面积": "301.33 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿马兰蒂 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%A9%AC%E5%85%B0%E8%92%82",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

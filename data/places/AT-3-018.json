@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-3-018",
+  "name": "沙伊布斯县",
+  "alias": "Scheibbs",
+  "level": "city",
+  "parent": "AT-3",
+  "center": [
+    15.0903,
+    47.9286
+  ],
+  "status": "草稿",
+  "summary": "沙伊布斯县（）是奥地利下奥地利州所辖的一个县。总面积1023.5平方公里，总人口41329，人口密度40人/平方公里（2001年）。",
+  "stats": {
+    "面积": "1,024 平方千米",
+    "人口": "41,329 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沙伊布斯县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E4%BC%8A%E5%B8%83%E6%96%AF%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

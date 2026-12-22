@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-05-009",
+  "name": "里米尼省",
+  "alias": "Rimini",
+  "level": "city",
+  "parent": "IT-05",
+  "center": [
+    12.4401,
+    43.9058
+  ],
+  "status": "草稿",
+  "summary": "里米尼省（）是意大利艾米利亚-罗马涅的一个省。面积534平方公里，2005年人口286,796人。首府里米尼。下分27市镇。",
+  "stats": {
+    "面积": "534 平方千米",
+    "人口": "286,796 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "里米尼省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%87%8C%E7%B1%B3%E5%B0%BC%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,110 @@
+{
+  "adcode": "HU-GS",
+  "name": "Győr-Moson-Sopron",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    17.291,
+    47.6421
+  ],
+  "status": "草稿",
+  "summary": "杰尔-莫雄-肖普朗州位于匈牙利西北部，与斯洛伐克及奥地利接壤，首府杰尔。全州面积 4,208.05 平方公里，人口 463,201（2018 年）。下辖 7 个区，市镇方面设 2 个州级市、10 个城镇、4 个大村和 167 个村庄。",
+  "stats": {
+    "首府": "杰尔",
+    "面积": "4,208.05 平方公里",
+    "人口": "463,201（2018 年）",
+    "区份": "7 个区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1950 年创建时，该州的名字叫杰尔-肖普朗州，由杰尔-莫雄州和肖普朗州合并而成。1921 年，莫雄州和肖普朗州都被分为东西两个部分，其中西半部分是属于奥地利的布尔根兰州。从 1921 年开始，杰尔州和莫雄州成为「行政上统一的杰尔-莫雄-肖普朗州」的一部分。1945 年后更名为杰尔-莫雄州。1947 年，伴随着匈牙利签订和平条约，杰尔-莫雄州最北侧的三个村庄被划入捷克斯洛伐克，导致该州的领土变小。虽然杰尔是首府，但是肖普朗同样是著名的文化中心，两者之间存在着竞争关系。1990 年，正式改名为现在的「杰尔-莫雄-肖普朗州」。",
+  "timeline": [
+    {
+      "period": "1921 年",
+      "event": "莫雄州和肖普朗州被分为东西两部分，西半部分属于奥地利的布尔根兰州；杰尔州和莫雄州自此成为「行政上统一的杰尔-莫雄-肖普朗州」的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/杰尔-莫雄-肖普朗州"
+    },
+    {
+      "period": "1945 年后",
+      "event": "更名为杰尔-莫雄州。",
+      "source": "https://zh.wikipedia.org/wiki/杰尔-莫雄-肖普朗州"
+    },
+    {
+      "period": "1947 年",
+      "event": "匈牙利签订和平条约，杰尔-莫雄州最北侧的三个村庄被划入捷克斯洛伐克，该州领土变小。",
+      "source": "https://zh.wikipedia.org/wiki/杰尔-莫雄-肖普朗州"
+    },
+    {
+      "period": "1950 年",
+      "event": "该州创建，名为杰尔-肖普朗州，由杰尔-莫雄州和肖普朗州合并而成。",
+      "source": "https://zh.wikipedia.org/wiki/杰尔-莫雄-肖普朗州"
+    },
+    {
+      "period": "1990 年",
+      "event": "正式改名为现在的「杰尔-莫雄-肖普朗州」。",
+      "source": "https://zh.wikipedia.org/wiki/杰尔-莫雄-肖普朗州"
+    }
+  ],
+  "layout": "全州划分为 7 个区：乔尔瑙区、杰尔区、考普堡区、莫雄马扎尔古堡区、蓬农豪尔毛区、肖普朗区、泰特区。市镇上下设 2 个州级市、10 个城镇、4 个大村和 167 个村庄。首府杰尔，肖普朗同为著名的文化中心，两者之间存在竞争关系。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-GS-001",
+      "name": "乔尔瑙区"
+    },
+    {
+      "adcode": "HU-GS-002",
+      "name": "杰尔区"
+    },
+    {
+      "adcode": "HU-GS-003",
+      "name": "考普堡区"
+    },
+    {
+      "adcode": "HU-GS-004",
+      "name": "莫雄马扎尔古堡区"
+    },
+    {
+      "adcode": "HU-GS-005",
+      "name": "蓬农豪尔毛区"
+    },
+    {
+      "adcode": "HU-GS-006",
+      "name": "肖普朗区"
+    },
+    {
+      "adcode": "HU-GS-007",
+      "name": "泰特区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "杰尔-莫雄-肖普朗州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/杰尔-莫雄-肖普朗州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

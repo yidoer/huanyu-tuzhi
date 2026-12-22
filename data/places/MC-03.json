@@ -1,0 +1,73 @@
+{
+  "adcode": "MC-03",
+  "name": "La Condamine",
+  "alias": "",
+  "level": "province",
+  "parent": "492",
+  "center": [
+    7.424,
+    43.7347
+  ],
+  "status": "草稿",
+  "summary": "摩纳哥亲王国的中央行政区，面积 0.295843 平方千米，2008 年人口 3,694，人口密度每平方千米 12,502 人。地标包括赫库勒港，武器广场的农夫市场始建于 1880 年。",
+  "stats": {
+    "面积": "0.295843 平方千米",
+    "人口": "3,694（2008 年）",
+    "人口密度": "12,502 人/平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "名字来自中世纪，意思是村落或城堡脚下可耕作的土地。扩建的拉孔达米讷埃尔屈勒港（Port Hercule）扩大了 0.03 平方千米，2010 年完工。",
+  "timeline": [
+    {
+      "period": "1880 年",
+      "event": "武器广场的农夫市场始建。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%AD%94%E8%BE%BE%E7%B1%B3%E8%AE%B7"
+    },
+    {
+      "period": "2010 年",
+      "event": "埃尔屈勒港扩建工程完工。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%AD%94%E8%BE%BE%E7%B1%B3%E8%AE%B7"
+    }
+  ],
+  "layout": "广义上拉孔达米讷是四个传统区之一；在现代的 10 个区当中，它还包含莫内盖蒂、莱雷瓦尔和拉科勒等区。摩纳哥赛道的一部分蜿蜒通过本区以及码头的一部分。摩纳哥大公的游艇通常停放在本区最大的码头埃尔屈勒港。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "埃尔屈勒港（Port Hercule）",
+      "level": "港口",
+      "where": "拉孔达米讷区",
+      "desc": "本区最大的码头，摩纳哥大公的游艇通常停放于此；2010 年完成扩建。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%AD%94%E8%BE%BE%E7%B1%B3%E8%AE%B7"
+    },
+    {
+      "name": "武器广场农夫市场",
+      "level": "市场",
+      "where": "拉孔达米讷区",
+      "desc": "始建于 1880 年，是当地具有十分「地道摩纳哥风情」的市场。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%AD%94%E8%BE%BE%E7%B1%B3%E8%AE%B7"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MCO ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MCO/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉孔达米讷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%AD%94%E8%BE%BE%E7%B1%B3%E8%AE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

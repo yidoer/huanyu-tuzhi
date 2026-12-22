@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-12-001",
+  "name": "贝尔科维察",
+  "alias": "Berkovitsa",
+  "level": "city",
+  "parent": "BG-12",
+  "center": [
+    23.139,
+    43.2646
+  ],
+  "status": "草稿",
+  "summary": "贝尔科维察（）是保加利亚的城镇，位于该国西北部，距离首府蒙塔纳23公里，毗邻与塞尔维亚接壤的边境，由蒙塔纳州负责管辖，海拔高度371米，2009年人口13,917。",
+  "stats": {
+    "人口": "13,917 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贝尔科维察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%94%E7%A7%91%E7%BB%B4%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

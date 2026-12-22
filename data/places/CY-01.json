@@ -1,0 +1,54 @@
+{
+  "adcode": "CY-01",
+  "name": "Nicosia",
+  "alias": "",
+  "level": "province",
+  "parent": "196",
+  "center": [
+    33.109,
+    35.0819
+  ],
+  "status": "草稿",
+  "summary": "尼科西亚区是塞浦路斯的一个区，包含首都尼科西亚及周边地区，区府即尼科西亚。该区北部由土耳其支持的北塞浦路斯土耳其共和国控制，政府控制区内人口为 351,600 人（2021 年 10 月 1 日）。",
+  "stats": {
+    "所属国家": "塞浦路斯",
+    "区府": "尼科西亚",
+    "人口": "351,600（2021 年 10 月 1 日，政府控制区内）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "尼科西亚区包含首都尼科西亚及周边地区，区府设于尼科西亚，使用欧洲东部时间（EET），夏令时为东欧夏令时间（EEST）。该区北部由土耳其支持的北塞浦路斯土耳其共和国控制：北尼科西亚西部被北塞方面建制为莫尔富区与莱夫卡区，中部与东部建制为同名区份；拉纳卡区的土耳其聚居区也由北塞方面的同名区份管理。政府控制区内人口为 351,600 人（2021 年 10 月 1 日）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CYP ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CYP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尼科西亚区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/尼科西亚区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "Census of Population and Housing 2021, Preliminary Results by District, Municipality/Community",
+      "url": "https://www.cystat.gov.cy/en/PressRelease?id=66208",
+      "publisher": "塞浦路斯共和国统计局",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

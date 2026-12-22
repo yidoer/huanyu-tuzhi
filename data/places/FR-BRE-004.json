@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-BRE-004",
+  "name": "莫尔比昂省",
+  "alias": "Morbihan",
+  "level": "city",
+  "parent": "FR-BRE",
+  "center": [
+    -2.8113,
+    47.8464
+  ],
+  "status": "草稿",
+  "summary": "莫尔比昂省（，；，，意为“小海”）是法国布列塔尼的一个省。这个省和阿摩尔滨海省、菲尼斯泰尔省、伊勒-维莱讷省、大西洋卢瓦尔省四个省接壤。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莫尔比昂省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%B0%94%E6%AF%94%E6%98%82%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

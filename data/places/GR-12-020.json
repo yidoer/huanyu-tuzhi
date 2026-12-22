@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-12-020",
+  "name": "卡迈纳武尔拉",
+  "alias": "Molos-Agios Konstantinos",
+  "level": "city",
+  "parent": "GR-12",
+  "center": [
+    22.72,
+    38.7535
+  ],
+  "status": "草稿",
+  "summary": "卡迈纳武尔拉（）是希腊中希腊大区弗西奥蒂斯专区的市镇，行政中心为卡迈纳武尔拉镇。市镇面积为339.0平方公里，2021年人口数量为10,924人。",
+  "stats": {
+    "面积": "339 平方千米",
+    "人口": "10,924 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡迈纳武尔拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%BF%88%E7%BA%B3%E6%AD%A6%E5%B0%94%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

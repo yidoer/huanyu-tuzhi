@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-MV-009",
+  "name": "什未林",
+  "alias": "Schwerin, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-MV",
+  "center": [
+    11.4166,
+    53.6215
+  ],
+  "status": "草稿",
+  "summary": "什未林（，又译作-{zh-hans:施威林、诗威林;zh-hant:诗威林、什未林}-），德国的一座古老城市，位于什未林湖区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "什未林 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BB%80%E6%9C%AA%E6%9E%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

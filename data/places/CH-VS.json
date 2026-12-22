@@ -1,0 +1,121 @@
+{
+  "adcode": "CH-VS",
+  "name": "Valais",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    7.6059,
+    46.2094
+  ],
+  "status": "草稿",
+  "summary": "瑞士西南部与意大利接壤的一个州，州府及最大城市均为锡永，官方语言为法语和德语。面积 5,224 平方千米，2003 年人口 278,200。全州分为 13 个区，州旗上的 13 颗星星即代表这 13 个区。",
+  "stats": {
+    "首府": "锡永",
+    "面积": "5,224 平方千米",
+    "人口": "278,200（2003 年）",
+    "加入联邦": "1815 年",
+    "官方语言": "法语、德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于瑞士西南部，与意大利接壤，为双语州，官方语言为法语和德语。全州分为 13 个区，州旗上的 13 颗星星代表这 13 个区；州府及最大城市均为锡永。按德语发音，该州亦译作瓦利斯州。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "锡永",
+      "level": "州府",
+      "where": "州境内",
+      "desc": "瓦莱州州府及最大城市。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-VS-001",
+      "name": "布里格"
+    },
+    {
+      "adcode": "CH-VS-002",
+      "name": "孔泰"
+    },
+    {
+      "adcode": "CH-VS-003",
+      "name": "Entremont"
+    },
+    {
+      "adcode": "CH-VS-004",
+      "name": "Goms"
+    },
+    {
+      "adcode": "CH-VS-005",
+      "name": "Hérens"
+    },
+    {
+      "adcode": "CH-VS-006",
+      "name": "洛伊克"
+    },
+    {
+      "adcode": "CH-VS-007",
+      "name": "马尔蒂尼"
+    },
+    {
+      "adcode": "CH-VS-008",
+      "name": "蒙泰"
+    },
+    {
+      "adcode": "CH-VS-009",
+      "name": "拉龙"
+    },
+    {
+      "adcode": "CH-VS-010",
+      "name": "Saint-Maurice"
+    },
+    {
+      "adcode": "CH-VS-011",
+      "name": "Sierre"
+    },
+    {
+      "adcode": "CH-VS-012",
+      "name": "Sion"
+    },
+    {
+      "adcode": "CH-VS-013",
+      "name": "菲斯普"
+    },
+    {
+      "adcode": "CH-VS-014",
+      "name": "West Raron"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦莱州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦莱州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

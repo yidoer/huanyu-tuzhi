@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-17-040",
+  "name": "波斯蒂拉",
+  "alias": "Općina Postira",
+  "level": "city",
+  "parent": "HR-17",
+  "center": [
+    16.6388,
+    43.332
+  ],
+  "status": "草稿",
+  "summary": "波斯蒂拉（）是克罗地亚南部斯普利特-达尔马提亚县的市镇。市镇面积为46.9平方公里，2021年人口数量为1,538人。",
+  "stats": {
+    "面积": "46.9 平方千米",
+    "人口": "1,538 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波斯蒂拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E8%92%82%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

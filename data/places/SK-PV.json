@@ -1,0 +1,136 @@
+{
+  "adcode": "SK-PV",
+  "name": "普雷绍夫州",
+  "alias": "Region of Prešov",
+  "level": "province",
+  "parent": "703",
+  "center": [
+    21.2246,
+    49.1237
+  ],
+  "status": "草稿",
+  "summary": "普雷绍夫州位于斯洛伐克东部，与波兰和乌克兰接壤，面积 8,974 平方千米，2013 年人口 818,916 人。州府普雷绍夫。全州划分为 13 个区，区下再划分 666 个市镇，其中 23 个为市，州内半数居民居住在市里。",
+  "stats": {
+    "州府": "普雷绍夫",
+    "面积": "8,973.69 平方千米",
+    "人口": "818,916（2013 年）",
+    "区份": "13 个区",
+    "市镇": "666 个（其中 23 个为市）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "斯洛伐克自 1949 年起（1990 至 1996 年除外）划分为多个州份，州的数量、边界和功能变化过几次。1996 年重新推出州份划分，自 1996 年 7 月 24 日起全国划分为 8 个州，每个州的名称与其首府相同。\n\n自 2002 年起，斯洛伐克划分为 8 个自治州（samosprávny kraj），在宪法上称为高级领土单位（vyšší územný celok，简称 VÚC）。自治州的领土及边界跟原先的州相同，主要不同点是自治州的机构由选举产生的州长和州议会自治，而原先州的机构由政府任命；州下分为区（okres），全国共有 79 个区。\n\n普雷绍夫州位于斯洛伐克东部，与波兰和乌克兰接壤，划分为 13 个区。区下再划分为 666 个市镇，其中 23 个为市，州内半数居民居住在市里。",
+  "timeline": [
+    {
+      "period": "1949年",
+      "event": "斯洛伐克开始划分州份（1990 至 1996 年间中断）。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "1996年7月24日",
+      "event": "斯洛伐克重新划分州份，全国设 8 个州，普雷绍夫州为其中之一。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "2002年",
+      "event": "斯洛伐克设立 8 个自治州，州机构改由选举产生的州长和州议会自治。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    }
+  ],
+  "layout": "州府为普雷绍夫，全州划分为 13 个区：巴尔代约夫区、胡门内区、凯日马罗克区、莱沃恰区、梅济拉博尔采区、波普拉德区、普雷绍夫区、萨比诺夫区、斯尼纳区、旧柳博夫尼察区、斯特罗普特夫区、斯维德尼克区及托普拉河畔弗拉诺夫区。区下再划分为 666 个市镇，其中 23 个为市。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SK-PV-001",
+      "name": "巴尔代约夫"
+    },
+    {
+      "adcode": "SK-PV-002",
+      "name": "District of Humennn"
+    },
+    {
+      "adcode": "SK-PV-003",
+      "name": "District of Kermarok"
+    },
+    {
+      "adcode": "SK-PV-004",
+      "name": "District of Kovice - okolie"
+    },
+    {
+      "adcode": "SK-PV-005",
+      "name": "District of Levoca"
+    },
+    {
+      "adcode": "SK-PV-006",
+      "name": "梅济拉博尔采"
+    },
+    {
+      "adcode": "SK-PV-007",
+      "name": "波普拉德"
+    },
+    {
+      "adcode": "SK-PV-008",
+      "name": "District of Predov"
+    },
+    {
+      "adcode": "SK-PV-009",
+      "name": "萨比诺夫"
+    },
+    {
+      "adcode": "SK-PV-010",
+      "name": "斯尼纳"
+    },
+    {
+      "adcode": "SK-PV-011",
+      "name": "District of Stark Lubovna"
+    },
+    {
+      "adcode": "SK-PV-012",
+      "name": "斯特罗普科夫"
+    },
+    {
+      "adcode": "SK-PV-013",
+      "name": "District of Svidnsk"
+    },
+    {
+      "adcode": "SK-PV-014",
+      "name": "District of Vranov nad Toplou"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普雷绍夫州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/普雷绍夫州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "斯洛伐克州份 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯洛伐克州份",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

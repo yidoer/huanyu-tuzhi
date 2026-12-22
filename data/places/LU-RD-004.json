@@ -1,0 +1,43 @@
+{
+  "adcode": "LU-RD-004",
+  "name": "普雷策道尔",
+  "alias": "Préizerdaul",
+  "level": "city",
+  "parent": "LU-RD",
+  "center": [
+    5.9316,
+    49.801
+  ],
+  "status": "草稿",
+  "summary": "普雷策道尔（，）是卢森堡西部的一个市镇，属于雷当日县。2001年7月17日，该市镇将以前的德语源名称“Bettborn”更改为当今的卢森堡语源名称“Préizerdaul”。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普雷策道尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%9B%B7%E7%AD%96%E9%81%93%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

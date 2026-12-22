@@ -1,0 +1,46 @@
+{
+  "adcode": "GB-ENG-060",
+  "name": "怀特岛郡",
+  "alias": "Isle of Wight",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.2977,
+    50.6747
+  ],
+  "status": "草稿",
+  "summary": "怀特岛（郡）（，又译威特岛），大不列颠岛南岸岛屿，南临英伦海峡，北临索伦特海峡，英国英格兰的名誉郡、非都市郡、单一管理区，郡治是纽波特，人口为141538人（2022年），面积380平方公里。",
+  "stats": {
+    "面积": "380 平方千米",
+    "人口": "141,538 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "怀特岛郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%80%80%E7%89%B9%E5%B2%9B%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

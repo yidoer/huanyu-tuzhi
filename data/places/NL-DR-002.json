@@ -1,0 +1,45 @@
+{
+  "adcode": "NL-DR-002",
+  "name": "阿森",
+  "alias": "Assen",
+  "level": "city",
+  "parent": "NL-DR",
+  "center": [
+    6.5525,
+    53.0013
+  ],
+  "status": "草稿",
+  "summary": "阿森（）是位于荷兰东北部的一座城市和市镇，也是德伦特省的首府，人口62,645人（2005年）。这座城市的轻工业，如纺织业和印刷业；",
+  "stats": {
+    "人口": "62,645 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿森 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%A3%AE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

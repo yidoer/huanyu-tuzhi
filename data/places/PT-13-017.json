@@ -1,0 +1,45 @@
+{
+  "adcode": "PT-13-017",
+  "name": "特罗法",
+  "alias": "Trofa",
+  "level": "city",
+  "parent": "PT-13",
+  "center": [
+    -8.5852,
+    41.338
+  ],
+  "status": "草稿",
+  "summary": "thumb|150px|市徽thumb|150px|市旗特罗法（葡萄牙语：Trofa），是葡萄牙波尔图区的一个城市。 特罗法市总面积71,88 km² ，总人口38 999（2011年），人口密度542.56 人/km²。",
+  "stats": {
+    "面积": "7,188 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "特罗法 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E7%BD%97%E6%B3%95",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,48 @@
+{
+  "adcode": "ME-23",
+  "name": "佩特尼察市镇",
+  "alias": "Petnjica Municipality",
+  "level": "province",
+  "parent": "499",
+  "center": [
+    20.0038,
+    42.9354
+  ],
+  "status": "草稿",
+  "summary": "黑山东北部的市镇，行政中心为佩特尼察。面积 173 平方公里，2011 年人口 6,686，人口密度每平方公里 39 人。",
+  "stats": {
+    "行政中心": "佩特尼察",
+    "面积": "173 平方公里",
+    "人口": "6,686（2011 年）",
+    "人口密度": "39 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MNE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MNE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "佩特尼察市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/佩特尼察市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

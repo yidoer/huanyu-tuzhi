@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-09-004",
+  "name": "菲盖拉-迪卡斯特卢罗德里古",
+  "alias": "Figueira de Castelo Rodrigo",
+  "level": "city",
+  "parent": "PT-09",
+  "center": [
+    -6.9762,
+    40.8984
+  ],
+  "status": "草稿",
+  "summary": "菲盖拉迪卡斯特卢罗德里古（），是葡萄牙的城镇，位于该国中北部，由瓜达区负责管辖，始建于1209年，面积508.58平方公里，2011年人口6,260，人口密度每平方公里12.31人。",
+  "stats": {
+    "面积": "508.58 平方千米",
+    "人口": "6,260 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "菲盖拉-迪卡斯特卢罗德里古 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E7%9B%96%E6%8B%89-%E8%BF%AA%E5%8D%A1%E6%96%AF%E7%89%B9%E5%8D%A2%E7%BD%97%E5%BE%B7%E9%87%8C%E5%8F%A4",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

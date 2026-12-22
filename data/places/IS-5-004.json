@@ -1,0 +1,43 @@
+{
+  "adcode": "IS-5-004",
+  "name": "西胡纳辛",
+  "alias": "Húnaþing vestra",
+  "level": "city",
+  "parent": "IS-5",
+  "center": [
+    -20.764,
+    65.2307
+  ],
+  "status": "草稿",
+  "summary": "西胡纳辛（）是冰岛西北区的市镇，位于胡纳湾畔。该市镇成立于1998年6月7日，由原西胡纳潟湖县里所有7个乡村市镇合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西胡纳辛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%83%A1%E7%BA%B3%E8%BE%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

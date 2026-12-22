@@ -1,0 +1,69 @@
+{
+  "adcode": "IE-LD",
+  "name": "朗福德郡",
+  "alias": "Longford",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -7.7251,
+    53.7126
+  ],
+  "status": "草稿",
+  "summary": "朗福德郡位于爱尔兰岛中部，历史上属伦斯特省，西面以香农河与里湖为界。面积 1,091 平方千米，2006 年人口 34,361 人，首府为朗福德。",
+  "stats": {
+    "郡治": "朗福德",
+    "面积": "1,091 平方千米（32 郡中第 29）",
+    "人口": "34,361（2006 年；infobox 作 2011 年 39,000，第 31 位）",
+    "历史省份": "伦斯特省",
+    "车辆牌照": "LD"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "朗福德郡位于爱尔兰岛中部，历史上属伦斯特省，西面以香农河与里湖为界，郡治为朗福德。下议院选区为朗福德-西米斯，属欧盟议会东选区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-LD-001",
+      "name": "巴利马洪"
+    },
+    {
+      "adcode": "IE-LD-002",
+      "name": "格兰纳德"
+    },
+    {
+      "adcode": "IE-LD-003",
+      "name": "朗福德"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "朗福德郡",
+      "url": "https://zh.wikipedia.org/wiki/朗福德郡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

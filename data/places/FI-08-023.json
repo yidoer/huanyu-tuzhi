@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-08-023",
+  "name": "艾内科斯基",
+  "alias": "Äänekoski",
+  "level": "city",
+  "parent": "FI-08",
+  "center": [
+    25.8272,
+    62.7045
+  ],
+  "status": "草稿",
+  "summary": "艾内科斯基是芬兰的城镇，位于该国中部，距离于韦斯屈莱40公里，由中芬兰区负责管辖，面积1,138.38平方公里，2012年人口20,360，其中约99%居民的母语是芬兰语。",
+  "stats": {
+    "面积": "1,138 平方千米",
+    "人口": "20,360 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "艾内科斯基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%86%85%E7%A7%91%E6%96%AF%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

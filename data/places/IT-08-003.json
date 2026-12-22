@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-08-003",
+  "name": "拉斯佩齐亚",
+  "alias": "La Spezia",
+  "level": "city",
+  "parent": "IT-08",
+  "center": [
+    9.731,
+    44.2269
+  ],
+  "status": "草稿",
+  "summary": "拉斯佩齐亚（）位于意大利利古里亚大区东南端，是拉斯佩齐亚省的首府，面积51.39平方公里，人口94,192人（2007年）。",
+  "stats": {
+    "面积": "51.39 平方千米",
+    "人口": "94,192 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉斯佩齐亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E6%96%AF%E4%BD%A9%E9%BD%90%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

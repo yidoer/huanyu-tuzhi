@@ -1,0 +1,54 @@
+{
+  "adcode": "LT-MR",
+  "name": "Marijampole County",
+  "alias": "马里扬波莱县",
+  "level": "province",
+  "parent": "440",
+  "center": [
+    23.1719,
+    54.7051
+  ],
+  "status": "草稿",
+  "summary": "马里扬波莱县是立陶宛十个县份之一，位于该国西南部。面积 4,466 平方千米，2016 年人口 136,671 人，首府马里扬波莱，下辖 5 个市镇。",
+  "stats": {
+    "首府": "马里扬波莱",
+    "面积": "4,466 平方千米（占全国总面积 6.8%）",
+    "人口": "136,671（2016 年，十县中第六，占全国 5.4%）",
+    "市镇数": "5"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2010 年 7 月 1 日",
+      "event": "立陶宛撤销县级行政机构，马里扬波莱县此后仅保留为领土及统计单位。",
+      "source": "https://zh.wikipedia.org/wiki/馬里揚波萊縣"
+    }
+  ],
+  "layout": "马里扬波莱县位于立陶宛西南部。全县下设 5 个市镇：卡尔瓦里亚、卡兹卢鲁达、马里扬波莱、沙基艾区、维尔卡维什基斯区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LTU ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LTU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马里扬波莱县",
+      "url": "https://zh.wikipedia.org/wiki/馬里揚波萊縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-23-002",
+  "name": "博泰夫格勒",
+  "alias": "Botevgrad",
+  "level": "city",
+  "parent": "BG-23",
+  "center": [
+    23.7302,
+    42.9409
+  ],
+  "status": "草稿",
+  "summary": "博泰夫格勒（）是保加利亚西部索菲亚州博泰夫格勒市镇的城镇及行政中心。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "博泰夫格勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E6%B3%B0%E5%A4%AB%E6%A0%BC%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

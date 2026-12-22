@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-TH-007",
+  "name": "格赖茨县",
+  "alias": "Greiz",
+  "level": "city",
+  "parent": "DE-TH",
+  "center": [
+    12.0741,
+    50.7484
+  ],
+  "status": "草稿",
+  "summary": "格赖茨县（Landkreis Greiz）是德国图林根州东部的一个县，县治格赖茨。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格赖茨县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E8%B5%96%E8%8C%A8%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

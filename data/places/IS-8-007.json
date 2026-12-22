@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-8-007",
+  "name": "东朗高尔辛",
+  "alias": "Rangárþing eystra",
+  "level": "city",
+  "parent": "IS-8",
+  "center": [
+    -19.7735,
+    63.6711
+  ],
+  "status": "草稿",
+  "summary": "东朗高尔辛（）是冰岛南部区的市镇。市镇面积为1,832平方公里，人口数量为2,035人（2023年）。市镇内的最大聚居点为霍尔斯沃德吕尔及斯科加尔。",
+  "stats": {
+    "面积": "1,832 平方千米",
+    "人口": "2,035 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "东朗高尔辛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%9C%97%E9%AB%98%E5%B0%94%E8%BE%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

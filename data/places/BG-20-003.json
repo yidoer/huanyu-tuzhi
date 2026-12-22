@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-20-003",
+  "name": "斯利文",
+  "alias": "Sliven",
+  "level": "city",
+  "parent": "BG-20",
+  "center": [
+    26.2928,
+    42.6707
+  ],
+  "status": "草稿",
+  "summary": "斯利文（）是位于保加利亚东南部的一个城市。在保加利亚首都以东300公里处。2011年2月，斯利文有人口89,848人，是保加利亚第8大城市。",
+  "stats": {
+    "人口": "89,848 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯利文 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%88%A9%E6%96%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,165 @@
+{
+  "adcode": "PL-LD",
+  "name": "罗兹省",
+  "alias": "Łódź Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    19.4176,
+    51.6049
+  ],
+  "status": "草稿",
+  "summary": "罗兹省位于波兰中部，首府罗兹，面积 18,219 平方千米，2003 年人口 2,597,000 人。现行区划自 1999 年 1 月 1 日施行，由旧罗兹省与谢拉兹、彼得库夫-特雷布纳尔斯基、斯凯尔涅维采、普沃茨克四省（部）合并而成，下分 3 个县级市、21 个县。",
+  "stats": {
+    "首府": "罗兹",
+    "面积": "18,219 平方千米",
+    "人口": "2,597,000（2003 年）",
+    "下辖": "3 个县级市、21 个县",
+    "市镇": "177 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "罗兹省现行管辖范围划定于 1999 年 1 月 1 日，由旧的罗兹省、谢拉兹省、彼得库夫-特雷布纳尔斯基省、斯凯尔涅维采省和普沃茨克省的一部份组成。\n\n旧罗兹省 1965 年面积 17,064 平方千米、人口 1,665,200 人；1998 年面积 1,523 平方千米、人口 1,099,700 人。",
+  "timeline": [
+    {
+      "period": "1965年",
+      "event": "旧罗兹省面积 17,064 平方千米，人口 1,665,200 人。",
+      "source": "https://zh.wikipedia.org/wiki/罗兹省"
+    },
+    {
+      "period": "1998年",
+      "event": "旧罗兹省面积 1,523 平方千米，人口 1,099,700 人。",
+      "source": "https://zh.wikipedia.org/wiki/罗兹省"
+    },
+    {
+      "period": "1999年1月1日",
+      "event": "现行区划施行，罗兹省由旧罗兹省等五省（部）合并而成。",
+      "source": "https://zh.wikipedia.org/wiki/罗兹省"
+    }
+  ],
+  "layout": "省域以首府罗兹为中心，2003 年人口密度为每平方千米 145.5 人。全省划分为 3 个县级市、21 个县与 177 个市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-LD-001",
+      "name": "库特诺县"
+    },
+    {
+      "adcode": "PL-LD-002",
+      "name": "彼得库夫特雷布纳尔斯基"
+    },
+    {
+      "adcode": "PL-LD-003",
+      "name": "斯凯尔涅维采"
+    },
+    {
+      "adcode": "PL-LD-004",
+      "name": "powiat bełchatowski"
+    },
+    {
+      "adcode": "PL-LD-005",
+      "name": "powiat brzeziński"
+    },
+    {
+      "adcode": "PL-LD-006",
+      "name": "powiat opoczyński"
+    },
+    {
+      "adcode": "PL-LD-007",
+      "name": "powiat pabianicki"
+    },
+    {
+      "adcode": "PL-LD-008",
+      "name": "powiat pajęczański"
+    },
+    {
+      "adcode": "PL-LD-009",
+      "name": "powiat piotrkowski"
+    },
+    {
+      "adcode": "PL-LD-010",
+      "name": "powiat poddębicki"
+    },
+    {
+      "adcode": "PL-LD-011",
+      "name": "powiat radomszczański"
+    },
+    {
+      "adcode": "PL-LD-012",
+      "name": "powiat rawski"
+    },
+    {
+      "adcode": "PL-LD-013",
+      "name": "powiat sieradzki"
+    },
+    {
+      "adcode": "PL-LD-014",
+      "name": "powiat skierniewicki"
+    },
+    {
+      "adcode": "PL-LD-016",
+      "name": "powiat wieluński"
+    },
+    {
+      "adcode": "PL-LD-017",
+      "name": "powiat wieruszowski"
+    },
+    {
+      "adcode": "PL-LD-018",
+      "name": "powiat zduńskowolski"
+    },
+    {
+      "adcode": "PL-LD-019",
+      "name": "powiat zgierski"
+    },
+    {
+      "adcode": "PL-LD-020",
+      "name": "powiat łaski"
+    },
+    {
+      "adcode": "PL-LD-021",
+      "name": "powiat łowicki"
+    },
+    {
+      "adcode": "PL-LD-022",
+      "name": "powiat łódzki wschodni"
+    },
+    {
+      "adcode": "PL-LD-023",
+      "name": "powiat łęczycki"
+    },
+    {
+      "adcode": "PL-LD-024",
+      "name": "罗兹"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗兹省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/罗兹省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

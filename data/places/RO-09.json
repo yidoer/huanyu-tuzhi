@@ -1,0 +1,48 @@
+{
+  "adcode": "RO-09",
+  "name": "Brasov",
+  "alias": "",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    25.3006,
+    45.7649
+  ],
+  "status": "草稿",
+  "summary": "布拉索夫县位于罗马尼亚中部，首府为布拉索夫。面积 5,363 平方公里，2011 年人口 589,028 人，人口密度约每平方公里 100 人。",
+  "stats": {
+    "首府": "布拉索夫",
+    "面积": "5,363 平方公里",
+    "人口": "589,028（2011 年）",
+    "人口密度": "100 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 4 市、6 镇、47 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布拉索夫縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布拉索夫縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

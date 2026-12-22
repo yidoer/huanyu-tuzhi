@@ -1,0 +1,89 @@
+{
+  "adcode": "FR-PAC",
+  "name": "普罗旺斯-阿尔卑斯-蔚蓝海岸大区",
+  "alias": "Provence-Alpes-Côte d'Azur",
+  "level": "province",
+  "parent": "250",
+  "center": [
+    6.0611,
+    43.9588
+  ],
+  "status": "草稿",
+  "summary": "法国东南部的大区，简称普阿蓝大区，首府马赛，南邻地中海，面积 31,400 平方千米，人口 4,506,151，下辖六省，与意大利、摩纳哥两国接壤。",
+  "stats": {
+    "首府": "马赛",
+    "简称": "普阿蓝大区",
+    "面积": "31,400 平方千米（法国第 10 位）",
+    "人口": "4,506,151",
+    "下辖省份": "6 个（上普罗旺斯阿尔卑斯、上阿尔卑斯、滨海阿尔卑斯、罗讷河口、瓦尔、沃克吕兹）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "大区位于法国东南部，南邻地中海，面积 31,400 平方千米，人口 4,506,151，与意大利、摩纳哥两个国家接壤。下辖六省：上普罗旺斯阿尔卑斯省（04，省会迪涅莱班）、上阿尔卑斯省（05，省会加普）、滨海阿尔卑斯省（06，省会尼斯）、罗讷河口省（13，省会马赛）、瓦尔省（83，省会土伦）、沃克吕兹省（84，省会阿维尼翁）。大区议会主席为 DVD 阵营的 Renaud Muselier，统计编码为 NUTS FR8；2012 年大区国内生产总值合计 1424 亿欧元，人均 28,861 欧元。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "蔚蓝海岸",
+      "level": "海岸",
+      "where": "芒通",
+      "desc": "大区条目的图示景观取自蔚蓝海岸的芒通。",
+      "source": "https://zh.wikipedia.org/wiki/普罗旺斯-阿尔卑斯-蔚蓝海岸大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FR-PAC-001",
+      "name": "滨海阿尔卑斯省"
+    },
+    {
+      "adcode": "FR-PAC-002",
+      "name": "上普罗旺斯阿尔卑斯省"
+    },
+    {
+      "adcode": "FR-PAC-003",
+      "name": "罗讷河口省"
+    },
+    {
+      "adcode": "FR-PAC-004",
+      "name": "上阿尔卑斯省"
+    },
+    {
+      "adcode": "FR-PAC-005",
+      "name": "瓦尔省"
+    },
+    {
+      "adcode": "FR-PAC-006",
+      "name": "沃克吕兹省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM1（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普罗旺斯-阿尔卑斯-蔚蓝海岸大区",
+      "url": "https://zh.wikipedia.org/wiki/普罗旺斯-阿尔卑斯-蔚蓝海岸大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-4-008",
+  "name": "林茨兰县",
+  "alias": "Linz-Land",
+  "level": "city",
+  "parent": "AT-4",
+  "center": [
+    14.2822,
+    48.1913
+  ],
+  "status": "草稿",
+  "summary": "林茨乡村县（）是奥地利上奥地利州所辖的一个县。总面积460.3平方公里，总人口138721，人口密度301人/平方公里（2011年）。",
+  "stats": {
+    "面积": "460.3 平方千米",
+    "人口": "138,721 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "林茨兰县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9E%97%E8%8C%A8%E5%85%B0%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

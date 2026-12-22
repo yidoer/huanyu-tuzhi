@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-24-005",
+  "name": "卡赞勒克",
+  "alias": "Kazanlak",
+  "level": "city",
+  "parent": "BG-24",
+  "center": [
+    25.3475,
+    42.6292
+  ],
+  "status": "草稿",
+  "summary": "卡赞勒克（）是保加利亚旧扎戈拉州卡赞勒克市镇的城镇及行政中心，2007年人口79,464。作为国内第10大工业中心，卡赞勒克是保加利亚重要的玫瑰油提炼中心。",
+  "stats": {
+    "人口": "79,464 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡赞勒克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%B5%9E%E5%8B%92%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

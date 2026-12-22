@@ -1,0 +1,164 @@
+{
+  "adcode": "PL-ZP",
+  "name": "西滨海省",
+  "alias": "West Pomeranian Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    15.5622,
+    53.5817
+  ],
+  "status": "草稿",
+  "summary": "西滨海省位于波兰西北部，西邻德国，北临波罗的海，面积 22,896 平方千米，2006 年人口 1,694,865 人。省府什切青。此地历史上曾属德国，奥德尼斯线划定之后归属波兰。1999 年由原什切青省、科沙林省等合并而成，下分 3 个县级市、18 个县。",
+  "stats": {
+    "首府": "什切青",
+    "面积": "22,896 平方千米",
+    "人口": "1,694,865（2006 年）",
+    "下辖": "3 个县级市、18 个县",
+    "市镇": "114 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西滨海省位于波兰西北部，西邻德国，北临波罗的海，在历史上曾属德国，奥德尼斯线划定之后归属波兰。\n\n1999 年，原什切青省、科沙林省及其他省的部分地区合并为现今的西滨海省。这轮改革由 1998 年议会立法确定，把全国 49 个小省改划为 16 个省，并重新设立县与市镇两级。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，确定 16 省、县、市镇三级区划。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年",
+      "event": "什切青省、科沙林省及其他省的部分地区合并为西滨海省。",
+      "source": "https://zh.wikipedia.org/wiki/西濱海省"
+    }
+  ],
+  "layout": "省府什切青；全省划分为 3 个县级市、18 个县与 114 个市镇，北面临波罗的海，西面与德国接壤。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-ZP-001",
+      "name": "Colberg County"
+    },
+    {
+      "adcode": "PL-ZP-002",
+      "name": "科沙林"
+    },
+    {
+      "adcode": "PL-ZP-003",
+      "name": "什切青"
+    },
+    {
+      "adcode": "PL-ZP-004",
+      "name": "powiat białogardzki"
+    },
+    {
+      "adcode": "PL-ZP-005",
+      "name": "powiat choszczeński"
+    },
+    {
+      "adcode": "PL-ZP-006",
+      "name": "powiat drawski"
+    },
+    {
+      "adcode": "PL-ZP-007",
+      "name": "powiat goleniowski"
+    },
+    {
+      "adcode": "PL-ZP-008",
+      "name": "powiat gryficki"
+    },
+    {
+      "adcode": "PL-ZP-009",
+      "name": "powiat gryfiński"
+    },
+    {
+      "adcode": "PL-ZP-010",
+      "name": "powiat kamieński"
+    },
+    {
+      "adcode": "PL-ZP-011",
+      "name": "powiat koszaliński"
+    },
+    {
+      "adcode": "PL-ZP-012",
+      "name": "powiat myśliborski"
+    },
+    {
+      "adcode": "PL-ZP-013",
+      "name": "powiat policki"
+    },
+    {
+      "adcode": "PL-ZP-014",
+      "name": "powiat pyrzycki"
+    },
+    {
+      "adcode": "PL-ZP-015",
+      "name": "powiat stargardzki"
+    },
+    {
+      "adcode": "PL-ZP-016",
+      "name": "powiat szczecinecki"
+    },
+    {
+      "adcode": "PL-ZP-017",
+      "name": "powiat sławieński"
+    },
+    {
+      "adcode": "PL-ZP-018",
+      "name": "powiat wałecki"
+    },
+    {
+      "adcode": "PL-ZP-019",
+      "name": "powiat łobeski"
+    },
+    {
+      "adcode": "PL-ZP-020",
+      "name": "powiat świdwiński"
+    },
+    {
+      "adcode": "PL-ZP-021",
+      "name": "希维诺乌伊希切"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西滨海省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西濱海省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

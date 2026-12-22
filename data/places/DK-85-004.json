@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-85-004",
+  "name": "霍尔拜克自治市",
+  "alias": "Holbæk",
+  "level": "city",
+  "parent": "DK-85",
+  "center": [
+    11.618,
+    55.6631
+  ],
+  "status": "草稿",
+  "summary": "霍尔拜克市镇（）是丹麦的一个市镇，位于西兰岛西北部，临伊瑟湾，包括奥尔岛等岛屿。属西兰大区。面积578.7平方公里，2009年人口69,528人。",
+  "stats": {
+    "面积": "578.7 平方千米",
+    "人口": "69,528 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "霍爾拜克市鎮 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E7%88%BE%E6%8B%9C%E5%85%8B%E5%B8%82%E9%8E%AE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

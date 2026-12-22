@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-48",
+  "name": "上彼得罗夫齐",
+  "alias": "Gornji Petrovci",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.2051,
+    46.8073
+  ],
+  "status": "草稿",
+  "summary": "上彼得罗夫齐是斯洛文尼亚东北部上彼得罗夫齐市镇的城镇及行政中心，毗邻与匈牙利和奥地利接壤的边境。面积5.3平方公里，海拔高度282.8米，2020年人口数量为411人，大多数居民信奉信义宗。",
+  "stats": {
+    "面积": "5.3 平方公里",
+    "人口": "411（2020年）",
+    "海拔": "282.8 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "上彼得罗夫齐",
+      "url": "https://zh.wikipedia.org/wiki/上彼得罗夫齐",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,49 @@
+{
+  "adcode": "MD-CM",
+  "name": "奇米什利亚区",
+  "alias": "Cimislia",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.7764,
+    46.5828
+  ],
+  "status": "草稿",
+  "summary": "奇米什利亚区是摩尔多瓦南部的一个区，东南邻乌克兰，面积 803 平方公里（信息框作 923），2004 年人口 60,925 人，首府奇米什利亚。",
+  "stats": {
+    "首府": "奇米什利亚",
+    "面积": "923 平方千米（信息框；正文作 803）",
+    "人口": "60,925（2004 年）；信息框作 49,299（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奇米什利亚区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奇米什利亞區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Cimislia"
+}

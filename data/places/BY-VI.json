@@ -1,0 +1,147 @@
+{
+  "adcode": "BY-VI",
+  "name": "维捷布斯克",
+  "alias": "Vitebsk",
+  "level": "province",
+  "parent": "112",
+  "center": [
+    28.9326,
+    55.2184
+  ],
+  "status": "草稿",
+  "summary": "维捷布斯克州是白俄罗斯的一个州，首府维捷布斯克，与立陶宛、拉脱维亚、俄罗斯接壤。面积约 40,100 平方公里，2019 年人口 1,135,731 人。该州设立于 1924 年，原为维捷布斯克省。",
+  "stats": {
+    "首府": "维捷布斯克",
+    "面积": "40,049.99 平方千米（正文作约 40,100）",
+    "人口": "1,135,731（2019 年普查）",
+    "设立": "1924 年，原为维捷布斯克省"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "亚历山大·卢卡申科",
+      "era": "当代",
+      "note": "白俄罗斯现任总统，出生于维捷布斯克州。",
+      "source": "https://zh.wikipedia.org/wiki/维捷布斯克州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BY-VI-001",
+      "name": "别申科维奇"
+    },
+    {
+      "adcode": "BY-VI-002",
+      "name": "布拉斯拉夫"
+    },
+    {
+      "adcode": "BY-VI-003",
+      "name": "恰什尼基"
+    },
+    {
+      "adcode": "BY-VI-004",
+      "name": "多克希齐"
+    },
+    {
+      "adcode": "BY-VI-005",
+      "name": "杜布罗夫诺"
+    },
+    {
+      "adcode": "BY-VI-006",
+      "name": "戈罗多克"
+    },
+    {
+      "adcode": "BY-VI-007",
+      "name": "格卢博科耶"
+    },
+    {
+      "adcode": "BY-VI-008",
+      "name": "Liozna"
+    },
+    {
+      "adcode": "BY-VI-009",
+      "name": "列佩利"
+    },
+    {
+      "adcode": "BY-VI-010",
+      "name": "米奥里"
+    },
+    {
+      "adcode": "BY-VI-011",
+      "name": "奥尔沙"
+    },
+    {
+      "adcode": "BY-VI-012",
+      "name": "波斯塔维"
+    },
+    {
+      "adcode": "BY-VI-013",
+      "name": "波洛茨克"
+    },
+    {
+      "adcode": "BY-VI-014",
+      "name": "Rasony"
+    },
+    {
+      "adcode": "BY-VI-015",
+      "name": "沙尔科夫希纳"
+    },
+    {
+      "adcode": "BY-VI-016",
+      "name": "Shumilina"
+    },
+    {
+      "adcode": "BY-VI-017",
+      "name": "先诺"
+    },
+    {
+      "adcode": "BY-VI-018",
+      "name": "塔拉钦"
+    },
+    {
+      "adcode": "BY-VI-019",
+      "name": "乌沙奇"
+    },
+    {
+      "adcode": "BY-VI-020",
+      "name": "Verkhnyadzvinsk"
+    },
+    {
+      "adcode": "BY-VI-021",
+      "name": "维捷布斯克"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM1（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "维捷布斯克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/维捷布斯克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

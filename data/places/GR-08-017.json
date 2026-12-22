@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-08-017",
+  "name": "兰加扎斯",
+  "alias": "Lagkadas",
+  "level": "city",
+  "parent": "GR-08",
+  "center": [
+    23.2021,
+    40.773
+  ],
+  "status": "草稿",
+  "summary": "兰加扎斯（）是希腊中马其顿大区塞萨洛尼基专区的市镇。市镇面积为1,222.7平方公里，2021年人口数量为37,022人。",
+  "stats": {
+    "面积": "1,223 平方千米",
+    "人口": "37,022 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "兰加扎斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%8A%A0%E6%89%8E%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

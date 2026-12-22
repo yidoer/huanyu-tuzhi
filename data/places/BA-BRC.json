@@ -1,0 +1,48 @@
+{
+  "adcode": "BA-BRC",
+  "name": "布尔奇科",
+  "alias": "Brčko District",
+  "level": "province",
+  "parent": "070",
+  "center": [
+    18.7326,
+    44.822
+  ],
+  "status": "草稿",
+  "summary": "波斯尼亚和黑塞哥维那东北部布尔奇科特区的城镇及行政中心，位于萨瓦河岸，河对岸即克罗地亚。面积 23.67 平方千米，海拔 92 米，2013 年人口 39,893。法理上特区由波黑两个实体共管，实际为波黑自治特区。",
+  "stats": {
+    "面积": "23.67 平方千米",
+    "人口": "39,893（2013 年）",
+    "海拔": "92 米",
+    "邮编": "76100 / 76120"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "法理上，布尔奇科特区由波黑的两个实体（波士尼亚与赫塞哥维纳联邦和塞族共和国）共管，但实际上不受两个实体管辖，为波黑的自治特区。据 2013 年人口普查，城区塞族 19,420 人（48.68%）、波族 17,489 人（43.84%）、克族 1,457 人（3.652%）；1991 年波族曾占 55.53%，塞族占 19.93%。",
+  "timeline": [],
+  "layout": "位于波斯尼亚和黑塞哥维那东北部，地处萨瓦河岸，河岸北边对面为克罗地亚。作为布尔奇科特区的行政中心，该镇是特区的行政与经济核心。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BIH ADM1（Wikimedia Commons，2013；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BIH/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布尔奇科 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%B0%94%E5%A5%87%E7%A7%91",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

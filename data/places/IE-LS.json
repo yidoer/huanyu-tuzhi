@@ -1,0 +1,69 @@
+{
+  "adcode": "IE-LS",
+  "name": "莱伊什郡",
+  "alias": "Laois",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -7.3559,
+    52.9837
+  ],
+  "status": "草稿",
+  "summary": "莱伊什郡位于爱尔兰岛中部，地处巴罗河与诺尔河上游，历史上属伦斯特省。面积 1,719 平方公里，2011 年人口 80,559 人，郡治为莱伊什港。郡议会格言为爱尔兰语「I bpáirt leis an bpobal」，意为「与社区合作」。",
+  "stats": {
+    "郡治": "莱伊什港",
+    "面积": "1,719 平方千米（信息框作 1,720）",
+    "人口": "80,559（2011 年）",
+    "省份": "伦斯特",
+    "车辆牌照": "LS"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上属伦斯特省。",
+  "timeline": [],
+  "layout": "位于爱尔兰岛中部，地处巴罗河和诺尔河上游。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-LS-001",
+      "name": "Borris-in-Ossory—Mountmellick"
+    },
+    {
+      "adcode": "IE-LS-002",
+      "name": "Graiguecullen—Portarlington"
+    },
+    {
+      "adcode": "IE-LS-003",
+      "name": "莱伊什港"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱伊什郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/萊伊什郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

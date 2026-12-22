@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-16-007",
+  "name": "拉赫蒂",
+  "alias": "Lahti",
+  "level": "city",
+  "parent": "FI-16",
+  "center": [
+    25.8646,
+    60.9898
+  ],
+  "status": "草稿",
+  "summary": "拉赫蒂（，；）是芬兰的一个城市，为派亚特海梅区的区中心城市。拉赫蒂距离首都赫尔辛基东北约100公里，坐落在湖畔南端，“拉赫蒂”在芬兰语的意思是海湾。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉赫蒂 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E8%B5%AB%E8%92%82",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

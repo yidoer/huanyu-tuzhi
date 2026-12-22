@@ -1,0 +1,43 @@
+{
+  "adcode": "RS-16-007",
+  "name": "普里博伊",
+  "alias": "Priboj Municipality",
+  "level": "city",
+  "parent": "RS-16",
+  "center": [
+    19.4393,
+    43.5217
+  ],
+  "status": "草稿",
+  "summary": "普里博伊（塞尔维亚语：／，）是塞尔维亚的一座城市。位于塞尔维亚西南部地区。座标位置是北纬43.59°，东经19.54°。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普里博伊 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%87%8C%E5%8D%9A%E4%BC%8A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

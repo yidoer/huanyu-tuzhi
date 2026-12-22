@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-08-011",
+  "name": "查巴尔",
+  "alias": "Grad Čabar",
+  "level": "city",
+  "parent": "HR-08",
+  "center": [
+    14.5982,
+    45.5365
+  ],
+  "status": "草稿",
+  "summary": "查巴尔（）是克罗地亚西部滨海-山区县的城市，毗邻与斯洛文尼亚接壤的边境。城市辖区面积为279.9平方公里，2021年人口数量为3,226人。",
+  "stats": {
+    "面积": "279.9 平方千米",
+    "人口": "3,226 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "查巴尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%B7%B4%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

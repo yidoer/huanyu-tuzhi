@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NH-016",
+  "name": "霍伊湖镇",
+  "alias": "Gooise Meren",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    5.1233,
+    52.318
+  ],
+  "status": "草稿",
+  "summary": "霍伊瑟梅伦（，意为“霍伊地区的湖”）是荷兰北荷兰省的一个市镇。该市镇有大约56,000居民，面积约。霍伊瑟梅伦成立于2016年，由前市镇比瑟姆、默伊登和纳尔登合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "霍伊湖镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E4%BC%8A%E6%B9%96%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-090",
+  "name": "北约克郡",
+  "alias": "North Yorkshire",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.4197,
+    54.19
+  ],
+  "status": "草稿",
+  "summary": "北约克郡（），位于英国英格兰约克郡-亨伯大区和东北英格兰大区的名誉郡，占地8,654平方公里，是英格兰面积最大的名誉郡，东临北海，北接达勒姆郡，西北接坎布里亚郡，西南接兰开郡以及西约克郡，南部一隅与南约克郡接壤，东南与东约克郡接壤。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北约克郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%BA%A6%E5%85%8B%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

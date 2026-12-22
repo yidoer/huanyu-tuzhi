@@ -1,0 +1,54 @@
+{
+  "adcode": "SI-139",
+  "name": "波利察内市镇",
+  "alias": "Poljcane",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.595,
+    46.3051
+  ],
+  "status": "草稿",
+  "summary": "波利察内是斯洛文尼亚东北部波利察内市镇的聚居地及其行政中心，位于马里博尔南边35公里和采列东北35公里处。当地是下施蒂利亚传统地区的一部分。该镇位于博奇山以北的德拉维尼亚河谷。",
+  "stats": {
+    "面积": "2.50 平方公里",
+    "人口": "1118（2019年）",
+    "海拔": "261.6 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "波利察内于1957年正式创建，当时由 Maharska Vas 和 Pekel pri Poljčanah 两个村庄合并为一个聚居地。",
+  "timeline": [
+    {
+      "period": "1957年",
+      "event": "Maharska Vas 与 Pekel pri Poljčanah 两村合并，正式设立波利察内聚居地。",
+      "source": "https://zh.wikipedia.org/wiki/波利察內"
+    }
+  ],
+  "layout": "该镇位于博奇山以北的德拉维尼亚河谷，是两条重要区域道路的交叉口：从马里博尔到罗加什卡-斯拉蒂纳的路线，以及从采列到普图伊的路线。从卢布尔雅那到马里博尔的铁路线穿过聚居地，镇上有火车站，还有一所小学、一个保健中心、一个邮局、两个超市、一个小旅馆、酒吧和一些餐馆。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波利察内",
+      "url": "https://zh.wikipedia.org/wiki/波利察內",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Poljcane"
+}

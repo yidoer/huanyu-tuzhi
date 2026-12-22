@@ -1,0 +1,56 @@
+{
+  "adcode": "RU-MOS",
+  "name": "莫斯科州",
+  "alias": "Moscow Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    37.6539,
+    55.5723
+  ],
+  "status": "草稿",
+  "summary": "莫斯科州位于俄罗斯首都莫斯科周围，属中央联邦管区，1929年1月14日成立，面积45,799平方公里，2002年人口6,618,538。州名取自被其环抱的莫斯科市，但该市是独立的联邦主体，州的大部分行政部门已迁至克拉斯诺戈尔斯克。",
+  "stats": {
+    "行政中心": "莫斯科（名义上）；克拉斯诺戈尔斯克（政府机关所在地）",
+    "面积": "45,799平方公里",
+    "人口": "6,618,538（2002年）",
+    "成立": "1929年1月14日",
+    "联邦管区": "中央联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "莫斯科州位于东欧平原的中心，伏尔加河、奥卡河、克利亚济马河和莫斯科河贯穿境内。西北临特维尔州、东北临弗拉基米尔州、东南接梁赞州、南倚图拉州、西南与卡卢加州接壤，西北与斯摩棱斯克州相接，与雅罗斯拉夫尔州也有较短边界，莫斯科市被其环抱在内；南北长310公里，东西长340公里。全州绝大部分地势平坦，西部为连绵丘陵（最高海拔160米），东部为广袤平原低地，制高点在莫扎伊斯克区的沙普基诺村，海拔310米。州内行政区域由14个地区、44个城市、2个类城市定居点和5个保密行政区构成。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "弗拉基米尔·谢尔盖耶维奇·格鲁兹杰夫",
+      "era": "当代",
+      "note": "法学博士、商人与公务员，条目列为该州著名公民。",
+      "source": "https://zh.wikipedia.org/wiki/莫斯科州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莫斯科州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莫斯科州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

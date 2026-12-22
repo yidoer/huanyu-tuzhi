@@ -1,0 +1,132 @@
+{
+  "adcode": "AT-7",
+  "name": "蒂罗尔",
+  "alias": "Tirol",
+  "level": "province",
+  "parent": "040",
+  "center": [
+    11.5022,
+    47.1952
+  ],
+  "status": "草稿",
+  "summary": "奥地利西部的州，面积 12,640.17 平方千米，2017 年人口 746,153，州府因斯布鲁克。全州被萨尔茨堡州分为北蒂罗尔与东蒂罗尔两部分，多山，最高峰大格洛克纳山海拔 3798 米，也是奥地利境内最高峰。",
+  "stats": {
+    "州府": "因斯布鲁克",
+    "面积": "12,640.17 平方千米",
+    "人口": "746,153（2017 年）",
+    "下辖": "1 市 8 县"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上，蒂罗尔州是神圣罗马帝国的一部分，随后被纳入奥匈帝国。第一次世界大战之前蒂罗尔州的边界范围要比今天的大，包括现在的蒂罗尔（北蒂罗尔和东蒂罗尔）和意大利的特伦蒂诺-上阿迪杰区。\n\n第一次世界大战以后，意大利根据《圣日耳曼条约》获得了特伦蒂诺-南蒂罗尔区，蒂罗尔州的范围遂与今日大致相同。",
+  "timeline": [
+    {
+      "period": "第一次世界大战前",
+      "event": "蒂罗尔州的边界范围大于今日，包括今北蒂罗尔、东蒂罗尔与意大利的特伦蒂诺-上阿迪杰区。",
+      "source": "https://zh.wikipedia.org/wiki/蒂罗尔州"
+    },
+    {
+      "period": "第一次世界大战后",
+      "event": "意大利根据《圣日耳曼条约》获得特伦蒂诺-南蒂罗尔区。",
+      "source": "https://zh.wikipedia.org/wiki/蒂罗尔州"
+    }
+  ],
+  "layout": "州境位于奥地利西部，西邻福拉尔贝格州，东接萨尔茨堡州和克恩顿州，被萨尔茨堡州分成两个部分：北蒂罗尔和东蒂罗尔，两地相距约 10 至 20 公里。面积较大的北蒂罗尔北边是巴伐利亚州，南边是意大利和瑞士。全州多山，最高峰为高地陶恩山脉的大格洛克纳山，海拔 3798 米；行政上分为因斯布鲁克 1 市与 8 县，较大的城市还有库夫施泰因、施瓦茨、罗伊特和兰德克。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "大格洛克纳山",
+      "level": "山峰",
+      "where": "高地陶恩山脉",
+      "desc": "海拔 3798 米，是蒂罗尔州的最高峰，也是奥地利境内最高峰。",
+      "source": "https://zh.wikipedia.org/wiki/蒂罗尔州"
+    },
+    {
+      "name": "因斯布鲁克",
+      "level": "州府城市",
+      "where": "北蒂罗尔",
+      "desc": "州府，以因斯布鲁克大学闻名，特别是其现代医学技术。",
+      "source": "https://zh.wikipedia.org/wiki/蒂罗尔州"
+    },
+    {
+      "name": "基茨比厄尔",
+      "level": "滑雪胜地",
+      "where": "北蒂罗尔",
+      "desc": "州内因地形而拥有许多著名滑雪胜地，基茨比厄尔是其中之一。",
+      "source": "https://zh.wikipedia.org/wiki/蒂罗尔州"
+    },
+    {
+      "name": "阿尔山麓圣安东",
+      "level": "滑雪胜地",
+      "where": "北蒂罗尔",
+      "desc": "州内因地形而拥有许多著名滑雪胜地，阿尔山麓圣安东是其中之一。",
+      "source": "https://zh.wikipedia.org/wiki/蒂罗尔州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "AT-7-001",
+      "name": "伊姆斯特县"
+    },
+    {
+      "adcode": "AT-7-002",
+      "name": "因斯布鲁克县"
+    },
+    {
+      "adcode": "AT-7-003",
+      "name": "Innsbruck-Stadt"
+    },
+    {
+      "adcode": "AT-7-004",
+      "name": "基茨比厄尔县"
+    },
+    {
+      "adcode": "AT-7-005",
+      "name": "库夫施泰因县"
+    },
+    {
+      "adcode": "AT-7-006",
+      "name": "兰德克县"
+    },
+    {
+      "adcode": "AT-7-007",
+      "name": "利恩茨县"
+    },
+    {
+      "adcode": "AT-7-008",
+      "name": "罗伊特县"
+    },
+    {
+      "adcode": "AT-7-009",
+      "name": "施瓦茨县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM1（geoBoundaries, Federal Office for Metrology and Survey, Austria，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂罗尔州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蒂罗尔州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-UT-016",
+  "name": "雷嫩",
+  "alias": "Rhenen",
+  "level": "city",
+  "parent": "NL-UT",
+  "center": [
+    5.5605,
+    51.9808
+  ],
+  "status": "草稿",
+  "summary": "雷嫩（）是荷兰的一个城市和市镇，位于该国中部莱茵河畔，由乌德勒支省负责管辖，面积43.74平方公里，海拔高度52米，2010年人口18,849，人口密度为每平方公里448人。",
+  "stats": {
+    "面积": "43.74 平方千米",
+    "人口": "18,849 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雷嫩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9B%B7%E5%AB%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-08-021",
+  "name": "乌拉伊宁",
+  "alias": "Uurainen",
+  "level": "city",
+  "parent": "FI-08",
+  "center": [
+    25.4113,
+    62.4721
+  ],
+  "status": "草稿",
+  "summary": "乌拉伊宁（）是芬兰中芬兰区的市镇，位于该国南部，始建于1868年，面积372平方公里，最高点海拔高度200米，2013年人口3,531，人口密度为每平方公里10.15人。",
+  "stats": {
+    "面积": "372 平方千米",
+    "人口": "3,531 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌拉伊宁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E6%8B%89%E4%BC%8A%E5%AE%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

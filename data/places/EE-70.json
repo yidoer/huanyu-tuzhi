@@ -1,0 +1,75 @@
+{
+  "adcode": "EE-70",
+  "name": "拉普拉县",
+  "alias": "Rapla maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    24.7004,
+    58.9224
+  ],
+  "status": "草稿",
+  "summary": "拉普拉县是爱沙尼亚西部的一个县，东为耶尔瓦县，南为派尔努县，西为莱内县，北为哈尔尤县。面积 2,765.06 平方千米，2021 年人口 33,383 人。首府拉普拉。2017 年行政改革后全县划分为 4 个乡村型市镇。",
+  "stats": {
+    "首府": "拉普拉",
+    "面积": "2,765.06 平方千米",
+    "人口": "33,383（2021 年）",
+    "县长": "Tiit Leier",
+    "市镇数": "4（均为乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "最早提及拉普拉的文献是早在 1241 年的丹麦人口普查记录。2017 年爱沙尼亚行政改革后，拉普拉县划分为 4 个乡村型市镇；改革前曾有 10 个市镇。",
+  "timeline": [
+    {
+      "period": "1241 年",
+      "event": "丹麦人口普查记录中最早提及拉普拉。",
+      "source": "https://zh.wikipedia.org/wiki/拉普拉县"
+    },
+    {
+      "period": "2017 年",
+      "event": "爱沙尼亚行政改革后，拉普拉县划分为 4 个乡村型市镇；改革前曾有 10 个市镇。",
+      "source": "https://zh.wikipedia.org/wiki/拉普拉县"
+    }
+  ],
+  "layout": "拉普拉县位于爱沙尼亚西部，东为耶尔瓦县，南为派尔努县，西为莱内县，北为哈尔尤县，首府为拉普拉。2017 年行政改革后全县划分为 4 个乡村型市镇：凯赫特纳（2018 年人口 5,605 人，面积 512 平方千米）、科希拉（7,096 人，230 平方千米）、迈尔亚马（7,739 人，1,174 平方千米）、拉普拉（13,334 人，849 平方千米）。县内发现的天然资源包括石灰石、白云石、泥炭和粘土。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "拉普拉教堂",
+      "level": "教堂",
+      "where": "拉普拉",
+      "desc": "建于 1901 年；内部大部分东西可追溯到几百年，有很高艺术和历史价值，教堂院子里有几个从 17 世纪保留下来的十字架。",
+      "source": "https://zh.wikipedia.org/wiki/拉普拉县"
+    },
+    {
+      "name": "凯赫特纳庄园",
+      "level": "庄园",
+      "where": "凯赫特纳",
+      "desc": "条目信息框图所载的凯赫特纳庄园主楼。",
+      "source": "https://zh.wikipedia.org/wiki/拉普拉县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉普拉县",
+      "url": "https://zh.wikipedia.org/wiki/拉普拉县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

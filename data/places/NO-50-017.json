@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-50-017",
+  "name": "梅尔许斯",
+  "alias": "Melhus",
+  "level": "city",
+  "parent": "NO-50",
+  "center": [
+    10.2712,
+    63.1589
+  ],
+  "status": "草稿",
+  "summary": "梅尔许斯（）是挪威特伦德拉格郡的一个市镇，行政中心为梅尔许斯村。市镇面积为694平方公里，人口数量为16,733人（2020年），人口密度为每平方公里25.6人。",
+  "stats": {
+    "面积": "694 平方千米",
+    "人口": "16,733 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅尔许斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E5%B0%94%E8%AE%B8%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

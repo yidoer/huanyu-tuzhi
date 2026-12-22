@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-024",
+  "name": "孔斯贝格",
+  "alias": "Kongsberg",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    9.668,
+    59.5783
+  ],
+  "status": "草稿",
+  "summary": "孔斯贝格（，，意为“皇山”），是挪威布斯克吕郡的市镇。市镇面积为792平方公里，2011年人口数量为25,090人。1624年丹麦-挪威国王克里斯蒂安四世以国王山（Konings Bierg）的名义建立的一个矿区。",
+  "stats": {
+    "面积": "792 平方千米",
+    "人口": "25,090 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "孔斯贝格 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AD%94%E6%96%AF%E8%B4%9D%E6%A0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-03-003",
+  "name": "库蒂纳",
+  "alias": "Grad Kutina",
+  "level": "city",
+  "parent": "HR-03",
+  "center": [
+    16.8135,
+    45.4953
+  ],
+  "status": "草稿",
+  "summary": "库蒂纳是克罗地亚的城镇，位于该国中部，由锡萨克-莫斯拉维纳县负责管辖，面积294.34平方公里，海拔高度149米，主要经济活动是工业，2001年人口24,597。",
+  "stats": {
+    "面积": "294.34 平方千米",
+    "人口": "24,597 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库蒂纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%93%E8%92%82%E7%BA%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

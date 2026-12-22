@@ -1,0 +1,45 @@
+{
+  "adcode": "SE-K-001",
+  "name": "卡尔斯港",
+  "alias": "Karlshamn",
+  "level": "city",
+  "parent": "SE-K",
+  "center": [
+    14.8886,
+    56.2765
+  ],
+  "status": "草稿",
+  "summary": "卡尔斯港（）是瑞典布莱金厄省卡尔斯港市镇的主城区。2010年，有人口19,075人。",
+  "stats": {
+    "人口": "19,075 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡尔斯港 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%94%E6%96%AF%E6%B8%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

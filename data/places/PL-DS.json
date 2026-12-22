@@ -1,0 +1,200 @@
+{
+  "adcode": "PL-DS",
+  "name": "下希隆斯克省",
+  "alias": "Lower Silesian Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    16.4107,
+    51.0895
+  ],
+  "status": "草稿",
+  "summary": "下西里西亚省位于波兰境内奥得河流域，省会弗罗茨瓦夫。面积 19,947 平方千米，2024 年人口 2,879,271 人。现行区划自 1999 年 1 月 1 日施行，由弗罗茨瓦夫等四省合并而成，下分 4 个县级市、26 个县和 169 个市镇。",
+  "stats": {
+    "首府": "弗罗茨瓦夫",
+    "面积": "19,947 平方千米",
+    "人口": "2,879,271（2024 年）",
+    "下辖": "4 个县级市、26 个县",
+    "市镇": "169 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "现行建制来自 1999 年 1 月 1 日生效的行政区划改革，由弗罗茨瓦夫省、莱格尼察省、瓦乌布日赫省和耶莱尼亚古拉省整体合并而成。改革前的 1975 至 1998 年，波兰曾划分为 49 个更小的省，且不设县的建制；1998 年议会通过一系列法律，设立 16 个更大的省，并重新引入县与市镇两级。\n\n1999 年设立的 16 个省大部分以历史地区命名，但省界并不总是依照历史边界。下西里西亚之名取自中欧的历史地区下西里西亚，省会弗罗茨瓦夫为全省最大城市。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，将全国改划为 16 个省并重新引入县的区划。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年1月1日",
+      "event": "现行行政区划生效，下西里西亚省由弗罗茨瓦夫、莱格尼察、瓦乌布日赫和耶莱尼亚古拉四省合并而成。",
+      "source": "https://zh.wikipedia.org/wiki/下西里西亞省_(波蘭)"
+    }
+  ],
+  "layout": "省会弗罗茨瓦夫为本省最大城市；奥得河流经省境，是省内主要水系。全省划分为 4 个县级市、26 个县与 169 个市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-DS-001",
+      "name": "耶莱尼亚古拉"
+    },
+    {
+      "adcode": "PL-DS-002",
+      "name": "莱格尼察"
+    },
+    {
+      "adcode": "PL-DS-003",
+      "name": "瓦乌布日赫"
+    },
+    {
+      "adcode": "PL-DS-004",
+      "name": "弗罗茨瓦夫"
+    },
+    {
+      "adcode": "PL-DS-005",
+      "name": "powiat bolesławiecki"
+    },
+    {
+      "adcode": "PL-DS-006",
+      "name": "powiat dzierżoniowski"
+    },
+    {
+      "adcode": "PL-DS-007",
+      "name": "powiat górowski"
+    },
+    {
+      "adcode": "PL-DS-008",
+      "name": "powiat głogowski"
+    },
+    {
+      "adcode": "PL-DS-009",
+      "name": "powiat jaworski"
+    },
+    {
+      "adcode": "PL-DS-010",
+      "name": "powiat jeleniogórski"
+    },
+    {
+      "adcode": "PL-DS-011",
+      "name": "powiat kamiennogórski"
+    },
+    {
+      "adcode": "PL-DS-012",
+      "name": "powiat kłodzki"
+    },
+    {
+      "adcode": "PL-DS-013",
+      "name": "powiat legnicki"
+    },
+    {
+      "adcode": "PL-DS-014",
+      "name": "powiat lubański"
+    },
+    {
+      "adcode": "PL-DS-015",
+      "name": "powiat lubiński"
+    },
+    {
+      "adcode": "PL-DS-016",
+      "name": "powiat lwówecki"
+    },
+    {
+      "adcode": "PL-DS-017",
+      "name": "powiat milicki"
+    },
+    {
+      "adcode": "PL-DS-018",
+      "name": "powiat oleśnicki"
+    },
+    {
+      "adcode": "PL-DS-019",
+      "name": "powiat oławski"
+    },
+    {
+      "adcode": "PL-DS-020",
+      "name": "powiat polkowicki"
+    },
+    {
+      "adcode": "PL-DS-021",
+      "name": "powiat strzeliński"
+    },
+    {
+      "adcode": "PL-DS-022",
+      "name": "powiat trzebnicki"
+    },
+    {
+      "adcode": "PL-DS-023",
+      "name": "powiat wałbrzyski"
+    },
+    {
+      "adcode": "PL-DS-024",
+      "name": "powiat wołowski"
+    },
+    {
+      "adcode": "PL-DS-025",
+      "name": "powiat wrocławski"
+    },
+    {
+      "adcode": "PL-DS-026",
+      "name": "powiat zgorzelecki"
+    },
+    {
+      "adcode": "PL-DS-027",
+      "name": "powiat ząbkowicki"
+    },
+    {
+      "adcode": "PL-DS-028",
+      "name": "powiat złotoryjski"
+    },
+    {
+      "adcode": "PL-DS-029",
+      "name": "powiat średzki"
+    },
+    {
+      "adcode": "PL-DS-030",
+      "name": "powiat świdnicki"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "下西里西亚省 (波兰) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/下西里西亞省_(波蘭)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

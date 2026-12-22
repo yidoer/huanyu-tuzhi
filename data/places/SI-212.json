@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-212",
+  "name": "扎夫尔奇市镇",
+  "alias": "Zavrc",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.0461,
+    46.3616
+  ],
+  "status": "草稿",
+  "summary": "扎夫尔奇市镇（）是斯洛文尼亚东北部的一个市镇，行政中心为扎夫尔奇。面积19.3平方公里，2002年人口1722。人口密度约89人/km2。",
+  "stats": {
+    "面积": "19.3 平方千米",
+    "人口": "1,722 人（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "扎夫尔奇市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%89%8E%E5%A4%AB%E5%B0%94%E5%A5%87%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Zavrc"
+}

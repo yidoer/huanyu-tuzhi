@@ -1,0 +1,76 @@
+{
+  "adcode": "SI-95",
+  "name": "洛加泰茨",
+  "alias": "Logatec",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.1929,
+    45.9288
+  ],
+  "status": "草稿",
+  "summary": "洛加泰茨是斯洛文尼亚洛加泰茨市镇的小镇及行政中心，大致位于内卡尼奥拉的中心，在首都卢布尔雅那和波斯托伊纳之间。面积39.50平方公里，2012年人口9091人，海拔476.5米。",
+  "stats": {
+    "面积": "39.50 平方公里",
+    "人口": "9091（2012年）",
+    "海拔": "476.5 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "自从附近通往海岸的A1高速公路建成后，洛加泰茨镇的工业和移民迅速发展。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣尼古拉斯堂区教堂",
+      "level": "宗教建筑",
+      "where": "洛加泰茨 Dolenji Logatec 地区",
+      "desc": "首次见于可追溯至1526年的书面文件，1795年至1803年在原址建造了新教堂。",
+      "source": "https://zh.wikipedia.org/wiki/洛加泰茨"
+    },
+    {
+      "name": "圣约瑟夫教堂",
+      "level": "宗教建筑",
+      "where": "洛加泰茨 Čevica 地区",
+      "desc": "洛加泰茨的三座教堂之一。",
+      "source": "https://zh.wikipedia.org/wiki/洛加泰茨"
+    },
+    {
+      "name": "圣母玛利亚教堂",
+      "level": "宗教建筑",
+      "where": "洛加泰茨 Gorenji Logatec 地区",
+      "desc": "洛加泰茨的三座教堂之一。",
+      "source": "https://zh.wikipedia.org/wiki/洛加泰茨"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "洛加泰茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%8A%A0%E6%B3%B0%E8%8C%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "洛加泰茨",
+      "url": "https://zh.wikipedia.org/wiki/洛加泰茨",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

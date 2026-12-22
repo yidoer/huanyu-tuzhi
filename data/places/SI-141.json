@@ -1,0 +1,57 @@
+{
+  "adcode": "SI-141",
+  "name": "波斯托伊纳",
+  "alias": "Postojna",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.1699,
+    45.7895
+  ],
+  "status": "草稿",
+  "summary": "波斯托伊纳是斯洛文尼亚西南部波斯托伊纳市镇的城镇及行政中心，距的里雅斯特35公里，城镇面积33.3平方公里，2020年人口9605人。该地区自旧石器时代就有人类居住，年平均降雨量1831毫米。德语旧名 Adelsberg。",
+  "stats": {
+    "面积": "33.3 平方公里",
+    "人口": "9605（2020年）",
+    "年降雨量": "1831 毫米"
+  },
+  "climate": {
+    "年降水量": "1831 毫米"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "波斯托伊纳溶洞",
+      "level": "自然遗产",
+      "where": "波斯托伊纳西南喀斯特高原",
+      "desc": "世界最长、最大的溶洞之一，位于斯洛文尼亚西南部喀斯特高原上，是当地俗称「人鱼」的洞螈的藏身之地。洞长24千米，深入地下达200米，洞内套洞、隧道相连，石钟乳与石笋遍布，并有可容千人的大厅。洞内建有小型铁路和电动游览车。溶洞由地下暗流在石灰岩地层中历经三百万年溶蚀而成，现已辟为自然保护区。东北距卢布尔雅那62公里。",
+      "source": "https://zh.wikipedia.org/wiki/波斯托伊納"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波斯托伊纳",
+      "url": "https://zh.wikipedia.org/wiki/波斯托伊納",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

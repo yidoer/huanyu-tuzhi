@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-046",
+  "name": "锡格达尔",
+  "alias": "Sigdal",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    9.4549,
+    60.1366
+  ],
+  "status": "草稿",
+  "summary": "锡格达尔（）是挪威布斯克吕郡的市镇，行政中心为普雷斯特福斯村。市镇面积为842平方公里，人口数量为3,530人（2004年），人口密度为每平方公里4人。",
+  "stats": {
+    "面积": "842 平方千米",
+    "人口": "3,530 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "锡格达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%94%A1%E6%A0%BC%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

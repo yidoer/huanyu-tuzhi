@@ -1,0 +1,96 @@
+{
+  "adcode": "CZ-51",
+  "name": "利贝雷茨州",
+  "alias": "Liberecký kraj",
+  "level": "province",
+  "parent": "203",
+  "center": [
+    14.9986,
+    50.705
+  ],
+  "status": "草稿",
+  "summary": "利贝雷茨州位于捷克北部，历史上属波希米亚，面积 3,163 平方千米，2019 年人口 442,356。州府利贝雷茨，设立于 2000 年 1 月 1 日，下分 4 个县，共 215 个市镇；主峰锅炉山海拔 1,435 米。",
+  "stats": {
+    "州府": "利贝雷茨",
+    "面积": "3,163 平方千米",
+    "人口": "442,356（2019 年）",
+    "下辖": "4 个县，共 215 个市镇",
+    "最高点": "锅炉山 1,435 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "利贝雷茨州位于捷克北部，历史上属于波希米亚。捷克共和国 1993 年 1 月 1 日独立后初期实行七州一市，波希米亚地区分为东西南北中五州，摩拉维亚地区分为南北两州，首都布拉格为直辖市。\n\n利贝雷茨州设立于 2000 年 1 月 1 日。全州下分捷克利帕、尼斯河畔亚布洛内茨、利贝雷茨与塞米利 4 个县，县之下共有 215 个市镇：塞米利县 65 个，尼斯河畔亚布洛内茨县 59 个，捷克利帕县 57 个，利贝雷茨县 34 个。",
+  "timeline": [
+    {
+      "period": "1993年1月1日",
+      "event": "捷克共和国独立，初期实行七州一市。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "1999年",
+      "event": "行政改革后县的重要性降低，其主要行政功能转移至某些指定的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2000年1月1日",
+      "event": "利贝雷茨州设立。",
+      "source": "https://zh.wikipedia.org/wiki/利贝雷茨州"
+    }
+  ],
+  "layout": "州府为利贝雷茨。全州下分捷克利帕县、尼斯河畔亚布洛内茨县、利贝雷茨县与塞米利县 4 个县，共 215 个市镇，其中塞米利县 65 个、尼斯河畔亚布洛内茨县 59 个、捷克利帕县 57 个、利贝雷茨县 34 个。州内主峰锅炉山海拔 1,435 米。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CZ-51-001",
+      "name": "尼斯河畔亚布洛内茨县"
+    },
+    {
+      "adcode": "CZ-51-002",
+      "name": "利贝雷茨县"
+    },
+    {
+      "adcode": "CZ-51-003",
+      "name": "塞米利县"
+    },
+    {
+      "adcode": "CZ-51-004",
+      "name": "捷克利帕县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM1（Czech Office for Surveying，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "利贝雷茨州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/利贝雷茨州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "捷克行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷克行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-BK-008",
+  "name": "基什孔毛伊绍区",
+  "alias": "Kiskunmajsa",
+  "level": "city",
+  "parent": "HU-BK",
+  "center": [
+    19.7321,
+    46.5072
+  ],
+  "status": "草稿",
+  "summary": "基什孔毛伊绍区（），是匈牙利巴奇-基什孔州的一个区，总面积485.13平方公里，总人口18,908人（2011年），人口密度39人/平方公里。",
+  "stats": {
+    "面积": "485.13 平方千米",
+    "人口": "18,908 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "基什孔毛伊绍区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E4%BB%80%E5%AD%94%E6%AF%9B%E4%BC%8A%E7%BB%8D%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

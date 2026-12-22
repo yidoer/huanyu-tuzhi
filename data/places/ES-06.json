@@ -1,0 +1,161 @@
+{
+  "adcode": "ES-06",
+  "name": "卡斯蒂利亚-拉曼查自治区",
+  "alias": "Castilla-La Mancha",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -3.0046,
+    39.581
+  ],
+  "status": "草稿",
+  "summary": "卡斯蒂利亚-拉曼查自治区位于西班牙中部，延伸于马德里自治区东南部，占据古老卡斯蒂利亚的南部地区，包括拉曼查地区，下辖阿尔瓦塞特、雷阿尔城、昆卡、瓜达拉哈拉、托莱多五省，首府托莱多。面积79,463平方千米，1982年8月16日建立。",
+  "stats": {
+    "首府": "托莱多",
+    "面积": "79,463 平方千米（西班牙第3位）",
+    "下辖省份": "阿尔瓦塞特、雷阿尔城、昆卡、瓜达拉哈拉、托莱多 5 省",
+    "建立": "1982年8月16日",
+    "葡萄酒": "产量占西班牙葡萄酒总产量的50%，是西班牙最大的葡萄酒产区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "“卡斯蒂利亚-拉曼查”是现代名称，出现于1982年自治区成立之时，然而早在西班牙第一共和国期间，就已有卡斯蒂利亚-曼切戈自治区的成立提案。该地区的五个省在历史上属于卡斯蒂利亚王国，而拉曼查的自然区域只包括阿尔瓦塞特、雷阿尔城、昆卡和托莱多四省，因为拉曼恰自然分区位于卡斯蒂利亚王国内，所以两个名称之间用连字符表示包含关系。\n\n“卡斯蒂利亚”作为古代王权国家的名称，在古代被表记为“Castella”或“Castiella”，语源可能来自拉丁语“castella”，中文意为“遍布城堡的土地”。“拉曼查”中的“拉”是现代西班牙语的阴性定冠词，多数学者认为“曼查”来自穆斯林入侵占领伊比利亚半岛时期的阿拉伯语，转写为“Manxaf”，意为“没有水的土地”。1982年8月10日的组织法第9/1982号文件使自治区正式成立。",
+  "timeline": [
+    {
+      "period": "1982年8月10日",
+      "event": "根据组织法第9/1982号文件，卡斯蒂利亚-拉曼查自治区正式成立。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    },
+    {
+      "period": "1986年",
+      "event": "历史名城托莱多被联合国教科文组织列为世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    },
+    {
+      "period": "1996年",
+      "event": "城墙围绕的历史名城昆卡被列为世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    },
+    {
+      "period": "2012年",
+      "event": "与斯洛文尼亚共有的汞矿遗产（阿尔马登和伊德里亚）被列为世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    }
+  ],
+  "layout": "自治区延伸于马德里自治区东南部，占据古老卡斯蒂利亚的南部地区，包括拉曼查地区，下设阿尔瓦塞特、雷阿尔城、昆卡、瓜达拉哈拉、托莱多五省。多条高速公路以马德里为起点穿越本区，通往巴塞罗那、巴伦西亚、加的斯、巴达霍斯与阿利坎特等地；五个省会城市和普埃尔托利亚诺市都拥有高速铁路车站，本区的高速铁路网络比西班牙其他自治区更广阔。",
+  "customs": "自治区有五个西班牙国际传统节日：阿尔瓦塞特节、埃林复活节、昆卡复活节、托莱多的科珀斯克里斯蒂节和托莱多复活节。在博拉尼奥斯德卡拉特拉瓦和乌尔达，人们会庆祝传统的基督节日；一月的圣安东尼篝火节和五月的五朔节也是该地区的传统节日，传统舞曲有霍塔舞曲和轮舞曲。",
+  "sights": [
+    {
+      "name": "托莱多历史名城",
+      "level": "世界文化遗产",
+      "where": "托莱多",
+      "desc": "历史名城托莱多，1986年被联合国教科文组织列为世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    },
+    {
+      "name": "昆卡历史名城",
+      "level": "世界文化遗产",
+      "where": "昆卡",
+      "desc": "城墙围绕的历史名城昆卡，1996年被列为世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    },
+    {
+      "name": "阿尔马登汞矿",
+      "level": "世界文化遗产",
+      "where": "阿尔马登",
+      "desc": "与斯洛文尼亚共有的汞矿遗产，2012年被列为世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    },
+    {
+      "name": "加贝内罗斯国家公园",
+      "level": "国家公园",
+      "where": "卡斯蒂利亚-拉曼查",
+      "desc": "卡斯蒂利亚-拉曼查拥有的两处西班牙国家公园之一。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    },
+    {
+      "name": "塔布拉斯德达伊米尔国家公园",
+      "level": "国家公园",
+      "where": "卡斯蒂利亚-拉曼查",
+      "desc": "卡斯蒂利亚-拉曼查拥有的两处西班牙国家公园之一。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    },
+    {
+      "name": "堂吉诃德之路",
+      "level": "旅游走廊",
+      "where": "自治区大部分地区",
+      "desc": "模拟重建的堂吉诃德冒险之路，总长2500公里，经过146个城市，是欧洲最长的旅游走廊。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "米格尔·德·塞万提斯",
+      "era": "16—17世纪",
+      "note": "《堂吉诃德》的作者，笔下人物的活动舞台在本自治区，使这里在世界享有盛名。",
+      "source": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "曼彻格芝士",
+      "note": "自治区以腌渍食品及碳烤肉闻名，曼彻格芝士是其中的特色食物。"
+    },
+    {
+      "name": "烤乳羊",
+      "note": "托莱多省和瓜达拉哈拉省的特色食物。"
+    },
+    {
+      "name": "焖红腿鸡",
+      "note": "托莱多省的特色食物。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "ES-06-001",
+      "name": "阿尔瓦塞特省"
+    },
+    {
+      "adcode": "ES-06-002",
+      "name": "雷阿尔城省"
+    },
+    {
+      "adcode": "ES-06-003",
+      "name": "昆卡省"
+    },
+    {
+      "adcode": "ES-06-004",
+      "name": "瓜达拉哈拉省"
+    },
+    {
+      "adcode": "ES-06-005",
+      "name": "托莱多省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡斯蒂利亚-拉曼查自治区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡斯蒂利亚-拉曼查自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

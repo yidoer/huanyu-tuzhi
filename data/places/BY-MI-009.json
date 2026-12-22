@@ -1,0 +1,46 @@
+{
+  "adcode": "BY-MI-009",
+  "name": "柳班",
+  "alias": "Lyuban",
+  "level": "city",
+  "parent": "BY-MI",
+  "center": [
+    28.103,
+    52.7177
+  ],
+  "status": "草稿",
+  "summary": "柳班区（；）是白俄罗斯中部明斯克州的一个区，行政中心为柳班，面积约1,913.75平方公里，2009年人口35,444，人口密度每平方公里18.51人。",
+  "stats": {
+    "面积": "1,914 平方千米",
+    "人口": "35,444 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "柳班區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9F%B3%E7%8F%AD%E5%8D%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "PL-SL-014",
+  "name": "拉齐布日县",
+  "alias": "Racibórz County",
+  "level": "city",
+  "parent": "PL-SL",
+  "center": [
+    18.2484,
+    50.115
+  ],
+  "status": "草稿",
+  "summary": "拉齐布日县（），是波兰的县份，位于该国南部，由西里西亚省负责管辖，首府设于拉齐布日，面积544平方公里，2006年人口111,505，人口密度每平方公里200人。",
+  "stats": {
+    "面积": "544 平方千米",
+    "人口": "111,505 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉齐布日县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E9%BD%90%E5%B8%83%E6%97%A5%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

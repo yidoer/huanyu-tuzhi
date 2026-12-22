@@ -1,0 +1,150 @@
+{
+  "adcode": "AT-2",
+  "name": "克恩顿州",
+  "alias": "Kärnten",
+  "level": "province",
+  "parent": "040",
+  "center": [
+    13.9183,
+    46.7743
+  ],
+  "status": "草稿",
+  "summary": "奥地利最南面的州，地处东阿尔卑斯山脉，南与斯洛文尼亚、意大利为邻，面积 9,535.97 平方千米，2025 年人口 570,095，首府克拉根福。该州以山脉和湖泊闻名，约两成居民从事旅游业；州名出自凯尔特语，意为「友善之地」。",
+  "stats": {
+    "首府": "克拉根福",
+    "面积": "9,535.97 平方千米",
+    "人口": "570,095（2025 年）",
+    "下辖": "2 个特别市、8 个区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "公元 7 世纪时克恩顿为一独立王国，拉丁文名称为「Carinthia」。788 年至 843 年为查理曼的法兰克帝国之一部，899 年至 927 年属于巴伐利亚公爵，随后成为神圣罗马帝国直辖的领地。995 年，阿达尔贝罗·埃本施泰因被封为卡林西亚边境总督，该家族统治卡林西亚地区至 1122 年，随后转归施蒂里亚公国。\n\n由于该家族男性后代绝嗣，1335 年这一地区的统治权转入哈布斯堡家族手中，称为卡林西亚公爵领地；1804 年该地区并入统一的奥地利帝国。第一次世界大战及第二次世界大战后，斯洛文尼亚及其后身南斯拉夫都曾试图吞并整个克恩顿地区，但遭到当地居民的抵制。1920 年举行归属公投，结果约 59% 的选民支持留在奥地利，约 41% 支持留在南斯拉夫。",
+  "timeline": [
+    {
+      "period": "7世纪",
+      "event": "克恩顿为一独立王国，拉丁文名称为「Carinthia」。",
+      "source": "https://zh.wikipedia.org/wiki/克恩顿州"
+    },
+    {
+      "period": "995年",
+      "event": "阿达尔贝罗·埃本施泰因被封为卡林西亚边境总督，其家族统治卡林西亚地区至 1122 年。",
+      "source": "https://zh.wikipedia.org/wiki/克恩顿州"
+    },
+    {
+      "period": "1335年",
+      "event": "因该家族男性后代绝嗣，地区统治权转入哈布斯堡家族手中，称卡林西亚公爵领地。",
+      "source": "https://zh.wikipedia.org/wiki/克恩顿州"
+    },
+    {
+      "period": "1804年",
+      "event": "该地区并入统一的奥地利帝国。",
+      "source": "https://zh.wikipedia.org/wiki/克恩顿州"
+    },
+    {
+      "period": "1920年",
+      "event": "举行归属公投，约 59% 的选民支持留在奥地利，约 41% 支持留在南斯拉夫。",
+      "source": "https://zh.wikipedia.org/wiki/克恩顿州"
+    }
+  ],
+  "layout": "州境位于奥地利最南部，西面与东蒂罗尔州接壤，北面与东北面为萨尔茨堡州和施泰尔马克州，南面与斯洛文尼亚及意大利为邻。地理上被划分为上克恩顿、中克恩顿、下（西）克恩顿三部分，首府克拉根福坐落在下克恩顿的克拉根福盆地，因被众多湖泊环绕而成为著名的避暑胜地。全州约 20% 的居民从事旅游业，失业率受季节影响很大；建于州内最大河流德拉瓦河上的水电站解决了整个奥地利 12% 的电力供应。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "克拉根福",
+      "level": "首府城市",
+      "where": "下克恩顿的克拉根福盆地",
+      "desc": "州首府，被众多湖泊环绕，是著名的避暑胜地，州议会亦设于此。",
+      "source": "https://zh.wikipedia.org/wiki/克恩顿州"
+    },
+    {
+      "name": "维拉赫",
+      "level": "城市",
+      "where": "州境南部",
+      "desc": "克恩顿两个拥有立法权的特别市之一，另一个为克拉根福。",
+      "source": "https://zh.wikipedia.org/wiki/克恩顿州"
+    }
+  ],
+  "people": [
+    {
+      "name": "阿达尔贝罗·埃本施泰因",
+      "era": "10世纪",
+      "note": "995 年被封为卡林西亚边境总督，其家族统治卡林西亚地区至 1122 年。",
+      "source": "https://zh.wikipedia.org/wiki/克恩顿州"
+    },
+    {
+      "name": "约尔格·海德尔",
+      "era": "20世纪末至21世纪初",
+      "note": "曾任克恩顿州州长（2005 年在任），是右翼著名领袖、原自由党（FPÖ）与奥地利未来联盟（BZÖ）党魁。",
+      "source": "https://zh.wikipedia.org/wiki/克恩顿州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "AT-2-001",
+      "name": "费尔德基兴县"
+    },
+    {
+      "adcode": "AT-2-002",
+      "name": "黑马戈尔县"
+    },
+    {
+      "adcode": "AT-2-003",
+      "name": "Klagenfurt Land"
+    },
+    {
+      "adcode": "AT-2-004",
+      "name": "Klagenfurt(Stadt)"
+    },
+    {
+      "adcode": "AT-2-005",
+      "name": "Sankt Veit an der Glan"
+    },
+    {
+      "adcode": "AT-2-006",
+      "name": "斯皮特安德劳县"
+    },
+    {
+      "adcode": "AT-2-007",
+      "name": "Villach Land"
+    },
+    {
+      "adcode": "AT-2-008",
+      "name": "Villach(Stadt)"
+    },
+    {
+      "adcode": "AT-2-009",
+      "name": "弗尔克马克特县"
+    },
+    {
+      "adcode": "AT-2-010",
+      "name": "沃尔夫斯贝格县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM1（geoBoundaries, Federal Office for Metrology and Survey, Austria，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克恩顿州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/克恩顿州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

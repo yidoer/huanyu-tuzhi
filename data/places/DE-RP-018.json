@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-RP-018",
+  "name": "路德维希港",
+  "alias": "Ludwigshafen am Rhein, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-RP",
+  "center": [
+    8.3968,
+    49.4821
+  ],
+  "status": "草稿",
+  "summary": "莱茵河畔路德维希港（，），通称路德维希港（），是德国莱茵兰-普法尔茨州的非县辖城市，也是莱茵-普法尔茨县的县治，面积77.43平方千米，人口为人，是莱茵兰-普法尔茨州第二大城市（次于美因茨之后）。",
+  "stats": {
+    "面积": "77.43 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "路德维希港 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%E6%B8%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-8-001",
+  "name": "布劳斯科加比格兹",
+  "alias": "Bláskógabyggð",
+  "level": "city",
+  "parent": "IS-8",
+  "center": [
+    -20.2843,
+    64.466
+  ],
+  "status": "草稿",
+  "summary": "布劳斯科加比格兹（）是冰岛南部区的市镇。市镇面积为3,300平方公里，人口数量为1,280人（2023年）。该市镇成立于2002年，由三个市镇合并而成。",
+  "stats": {
+    "面积": "3,300 平方千米",
+    "人口": "1,280 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布劳斯科加比格兹 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%8A%B3%E6%96%AF%E7%A7%91%E5%8A%A0%E6%AF%94%E6%A0%BC%E5%85%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

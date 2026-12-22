@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-8-012",
+  "name": "厄尔菲斯",
+  "alias": "Sveitarfélagið Ölfus",
+  "level": "city",
+  "parent": "IS-8",
+  "center": [
+    -21.4332,
+    63.9582
+  ],
+  "status": "草稿",
+  "summary": "厄尔菲斯（，），又译奥佛斯，是冰岛南部区的市镇。中心城镇为索劳克斯赫本。市镇面积为736.5平方公里，2023年时人口数量为2,573人。",
+  "stats": {
+    "面积": "736.5 平方千米",
+    "人口": "2,573 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "厄尔菲斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8E%84%E5%B0%94%E8%8F%B2%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

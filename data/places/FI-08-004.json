@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-08-004",
+  "name": "耶姆赛",
+  "alias": "Jämsä",
+  "level": "city",
+  "parent": "FI-08",
+  "center": [
+    25.0574,
+    61.9196
+  ],
+  "status": "草稿",
+  "summary": "耶姆赛（Jämsä）是芬兰的城镇，位于该国南部，距离坦佩雷92公里，由中芬兰区负责管辖，面积1,823.91平方公里，2012年人口22,511，其中约99%居民的母语是芬兰语。",
+  "stats": {
+    "面积": "1,824 平方千米",
+    "人口": "22,511 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "耶姆赛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%B6%E5%A7%86%E8%B5%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

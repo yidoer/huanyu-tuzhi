@@ -1,0 +1,55 @@
+{
+  "adcode": "MT-07",
+  "name": "丁利",
+  "alias": "Dingli",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.3826,
+    35.8599
+  ],
+  "status": "草稿",
+  "summary": "丁利（Ħad-Dingli）是马耳他的市镇及村庄，位于马耳他岛西南岸。市镇面积5.7平方公里，2021年人口数量为3,865人。",
+  "stats": {
+    "面积": "5.7 平方公里",
+    "人口": "3,865（2021 年）",
+    "邮政编码": "DGL"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "丁利距离首都瓦莱塔13公里，离最近的城镇拉巴特两公里。该村位于海拔约230米的高原，靠近马耳他的最高点。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "丁利 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%81%E5%88%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "丁利 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/丁利",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Dingli"
+}

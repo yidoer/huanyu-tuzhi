@@ -1,0 +1,100 @@
+{
+  "adcode": "CZ-63",
+  "name": "维索奇纳州",
+  "alias": "Kraj Vysočina",
+  "level": "province",
+  "parent": "203",
+  "center": [
+    15.6715,
+    49.4134
+  ],
+  "status": "草稿",
+  "summary": "维索奇纳州位于波希米亚东南部与摩拉维亚西南部，面积 6,796 平方千米，2020 年人口 509,813。州府伊赫拉瓦，下分伊赫拉瓦、佩尔赫日莫夫、特热比奇、萨扎瓦河畔日贾尔、哈夫利奇库夫布罗德 5 个县，拥有三座世界遗产。",
+  "stats": {
+    "州府": "伊赫拉瓦",
+    "面积": "6,796 平方千米",
+    "人口": "509,813（2020 年）",
+    "下辖": "5 个县",
+    "世界遗产": "3 座（捷克各州最多）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "维索奇纳州位于波希米亚的东南部和摩拉维亚西南部的一部分，历史上分属波希米亚与摩拉维亚。捷克共和国 1993 年 1 月 1 日独立后初期实行七州一市，波希米亚地区分为东西南北中五州，摩拉维亚地区分为南北两州，首都布拉格为直辖市。\n\n2000 年 1 月 1 日起正式施行新的行政区划，全国依照波希米亚、摩拉维亚和西里西亚三个传统地区分为 13 州和布拉格直辖市，共 14 个一级行政区，维索奇纳州为其中之一，州府设在伊赫拉瓦。",
+  "timeline": [
+    {
+      "period": "1993年1月1日",
+      "event": "捷克共和国独立，初期实行七州一市。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "1999年",
+      "event": "行政改革后县的重要性降低，其主要行政功能转移至某些指定的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2000年1月1日",
+      "event": "新的行政区划正式施行，维索奇纳州设立。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    }
+  ],
+  "layout": "州府为伊赫拉瓦。全州下分 5 个县：伊赫拉瓦县、佩尔赫日莫夫县、特热比奇县、萨扎瓦河畔日贾尔县与哈夫利奇库夫布罗德县。该州拥有三座世界遗产，是捷克各州之中最多的。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CZ-63-001",
+      "name": "哈夫利奇库夫布罗德县"
+    },
+    {
+      "adcode": "CZ-63-002",
+      "name": "伊赫拉瓦县"
+    },
+    {
+      "adcode": "CZ-63-003",
+      "name": "佩尔赫日莫夫县"
+    },
+    {
+      "adcode": "CZ-63-004",
+      "name": "特热比奇县"
+    },
+    {
+      "adcode": "CZ-63-005",
+      "name": "萨扎瓦河畔日贾尔县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM1（Czech Office for Surveying，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "维索奇纳州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/维索奇纳州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "捷克行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷克行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

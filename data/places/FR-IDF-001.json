@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-IDF-001",
+  "name": "埃松省",
+  "alias": "Essonne",
+  "level": "city",
+  "parent": "FR-IDF",
+  "center": [
+    2.2434,
+    48.5226
+  ],
+  "status": "草稿",
+  "summary": "埃松省（）是法国一个省份，属于法兰西岛大区，编号91。埃松河流经该省。省名和河名都源自高卢河流女神的名字Exona。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃松省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E6%9D%BE%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

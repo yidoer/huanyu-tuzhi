@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-10-008",
+  "name": "萨帕雷瓦巴尼亚",
+  "alias": "Sapareva Banya",
+  "level": "city",
+  "parent": "BG-10",
+  "center": [
+    23.2877,
+    42.2804
+  ],
+  "status": "草稿",
+  "summary": "萨帕雷瓦巴尼亚是保加利亚的城镇，位于该国西部，距离首府丘斯滕迪尔60公里，由丘斯滕迪尔州负责管辖，海拔高度983米，受大陆性气候影响，2005年人口4,425，居民主要信奉东正教。",
+  "stats": {
+    "人口": "4,425 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "萨帕雷瓦巴尼亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B8%95%E9%9B%B7%E7%93%A6%E5%B7%B4%E5%B0%BC%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

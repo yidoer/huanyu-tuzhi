@@ -1,0 +1,45 @@
+{
+  "adcode": "SE-M-030",
+  "name": "恩厄尔霍尔姆",
+  "alias": "Ängelholm",
+  "level": "city",
+  "parent": "SE-M",
+  "center": [
+    12.9893,
+    56.2906
+  ],
+  "status": "草稿",
+  "summary": "恩厄尔霍尔姆（）是瑞典南部斯科讷省的一个城市，2005年人口为22,532人。科尼赛克跑车公司（Koenigsegg Automotive AB）的总部位于此。",
+  "stats": {
+    "人口": "22,532 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "恩厄尔霍尔姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%81%A9%E5%8E%84%E5%B0%94%E9%9C%8D%E5%B0%94%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

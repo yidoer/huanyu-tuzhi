@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-022",
+  "name": "剑桥郡",
+  "alias": "Cambridgeshire",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    0.0336,
+    52.3402
+  ],
+  "status": "草稿",
+  "summary": "剑桥郡（，简称：）是位于英格兰东盎格利亚地区的郡，位于林肯郡以南，诺福克郡和萨福克郡以西，埃塞克斯郡、赫特福德郡以北，贝德福德郡、北安普敦郡以东，政府驻地为剑桥。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "剑桥郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%89%91%E6%A1%A5%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

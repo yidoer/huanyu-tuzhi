@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-38-014",
+  "name": "诺托登",
+  "alias": "Notodden",
+  "level": "city",
+  "parent": "NO-38",
+  "center": [
+    9.1519,
+    59.6531
+  ],
+  "status": "草稿",
+  "summary": "诺托登（）是挪威南部泰勒马克郡的市镇，距离首都奥斯陆120公里，面积983.89平方公里，2023年人口数量为13,025人，人口密度为每平方公里14.3人。",
+  "stats": {
+    "面积": "983.89 平方千米",
+    "人口": "13,025 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "诺托登 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E6%89%98%E7%99%BB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

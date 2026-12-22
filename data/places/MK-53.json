@@ -1,0 +1,59 @@
+{
+  "adcode": "MK-53",
+  "name": "奥斯洛梅伊市镇",
+  "alias": "Oslomej",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.0329,
+    41.5948
+  ],
+  "status": "草稿",
+  "summary": "奥斯洛梅伊市镇是北马其顿的一个旧市镇，设立于 1996 年领土区划，废置于 2013 年行政区划改革，之后并入基切沃市镇。合并前行政中心为奥斯洛梅伊村，属西南统计区，面积 121.09 平方公里。",
+  "stats": {
+    "统计区": "西南统计区",
+    "行政中心": "奥斯洛梅伊村",
+    "面积": "121.09 平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "奥斯洛梅伊市镇设立于 1996 年的领土区划，废置于 2013 年的行政区划改革，之后并入基切沃市镇。合并前该市镇的行政中心为奥斯洛梅伊村，属于西南统计区，面积为 121.09 平方公里。",
+  "timeline": [
+    {
+      "period": "1996 年",
+      "event": "奥斯洛梅伊市镇在领土区划中设立",
+      "source": "https://zh.wikipedia.org/wiki/奥斯洛梅伊市镇"
+    },
+    {
+      "period": "2013 年",
+      "event": "行政区划改革中废置，并入基切沃市镇",
+      "source": "https://zh.wikipedia.org/wiki/奥斯洛梅伊市镇"
+    }
+  ],
+  "layout": "撤销前该市镇行政中心设在奥斯洛梅伊村。条目所列相邻单位为：东接马其顿布罗德市镇，南临弗拉内什蒂察市镇，西南面是基切沃市镇，西邻扎亚斯市镇，北毗戈斯蒂瓦尔市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥斯洛梅伊市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奥斯洛梅伊市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Oslomej"
+}

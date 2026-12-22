@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-06-003",
+  "name": "昆卡省",
+  "alias": "Cuenca",
+  "level": "city",
+  "parent": "ES-06",
+  "center": [
+    -2.1956,
+    39.8961
+  ],
+  "status": "草稿",
+  "summary": "昆卡省（）是西班牙中部省份，属卡斯蒂利亚-拉曼恰自治区。昆卡省省会昆卡于1996年列入世界遗产。该省的奇岩绝壁让它有了要塞般的防御性，这是河川冲刷侵蚀而成的断崖险壁的壮观景致，还让它被称为“中了魔法的城市”。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "昆卡省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%98%86%E5%8D%A1%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

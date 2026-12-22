@@ -9,7 +9,7 @@
     24.921785
   ],
   "status": "草稿",
-  "summary": "安宁市是云南省的一个县级市，由昆明市代管，位于昆明城区以西 33 公里。全市面积 1303 平方千米，2020 年常住人口 48.38 万人，市人民政府驻连然街道。安宁古城连然，是昆明通往滇西的门户重镇，自古称「诸爨要冲」，被誉为「连然金方，螳川宝地」；境内矿产资源丰富，是云南省最大的钢铁、盐和磷化工基地。",
+  "summary": "安宁市是云南省的一个县级市，由昆明市代管，位于昆明城区以西 33 公里。全市面积 1303 平方千米，2020 年常住人口 48.38 万人，市人民政府驻连然街道。安宁古城连然，是昆明通往滇西的门户重镇，自古称“诸爨要冲”，被誉为“连然金方，螳川宝地”；境内矿产资源丰富，是云南省最大的钢铁、盐和磷化工基地。",
   "stats": {
     "面积": "1303 平方千米",
     "人口": "48.38 万人（2020 年第七次全国人口普查）",
@@ -133,7 +133,7 @@
   "districts": [],
   "images": [
     {
-      "src": "assets/img/530181-1.jpg",
+      "src": "assets/img/530181-1.webp",
       "caption": "安宁文庙-大成殿 2025-08-05 01.jpg",
       "credit": "Kcx36",
       "license": "CC BY-SA 4.0",
@@ -141,7 +141,7 @@
       "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99-%E5%A4%A7%E6%88%90%E6%AE%BF_2025-08-05_01.jpg/1280px-%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99-%E5%A4%A7%E6%88%90%E6%AE%BF_2025-08-05_01.jpg"
     },
     {
-      "src": "assets/img/530181-2.jpg",
+      "src": "assets/img/530181-2.webp",
       "caption": "安宁文庙 2025-08-05 02.jpg",
       "credit": "Kcx36",
       "license": "CC BY-SA 4.0",
@@ -149,7 +149,7 @@
       "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99_2025-08-05_02.jpg/1280px-%E5%AE%89%E5%AE%81%E6%96%87%E5%BA%99_2025-08-05_02.jpg"
     },
     {
-      "src": "assets/img/530181-3.jpg",
+      "src": "assets/img/530181-3.webp",
       "caption": "安宁文庙 侧面 2025-08-05.jpg",
       "credit": "Kcx36",
       "license": "CC BY-SA 4.0",
@@ -171,13 +171,6 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
-    },
-    {
-      "title": "安宁市条目内 {Weather box}（安宁市气象数据（1981−2010）） — 维基百科模板",
-      "url": "https://zh.wikipedia.org/wiki/安宁市条目内_{Weather_box}（安宁市气象数据（1981−2010））",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-14",
-      "tier": "S2"
     },
     {
       "title": "云南省境内的全国重点文物保护单位列表 — 维基百科",

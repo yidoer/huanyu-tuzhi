@@ -1,0 +1,200 @@
+{
+  "adcode": "NL-FR",
+  "name": "Fryslân",
+  "alias": "",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    5.6926,
+    53.1528
+  ],
+  "status": "草稿",
+  "summary": "弗里斯兰省（Fryslân）位于荷兰北部，属于弗里西亚的一部分，北临北海，首府吕伐登。人口 649,944（2020 年 1 月），以茂盛的草地、湖泊和优质奶牛群闻名世界。1997 年官方名称由 Friesland 改为 Fryslân。",
+  "stats": {
+    "首府": "吕伐登",
+    "面积": "陆地 3,349 平方千米、水域 2,392 平方千米（仅计土地为全国第三大省，含水域则为最大）",
+    "人口": "649,944（2020 年 1 月）；642,230（2006 年），密度 192 人/平方千米",
+    "语言": "西弗里斯兰语（2007 年 54.3% 居民以之为母语）",
+    "国家公园": "4 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 1996 年底以前，荷兰文的「Friesland」一直是官方名称。1997 年，正式名称改为弗里斯兰文的「Fryslân」；不过「Friesland」至今依然经常使用，并且是荷兰文翻译的官方名称。\n\n该省拥有自己的语言，即西弗里斯兰语，格罗宁根省东部也有小部分地区使用。根据 2007 年进行的一项研究，弗里斯兰省有 54.3% 的居民以西弗里斯兰语作为母语，其次是荷兰语，占 34.7%；传统上讲弗里斯兰语的人在城市地区较少，而在农村地区则占主导地位。\n\n弗里斯兰省位于荷兰西北部，北临北海，西北侧有西弗里西亚群岛。这些岛屿仅有少数人居住，大多被列为自然保护区；位于本土与群岛之间的浅海瓦登海，则因其丰富的潮间带自然景观以及野生生物多样性，被联合国教科文组织列为世界遗产。",
+  "timeline": [
+    {
+      "period": "1996 年底以前",
+      "event": "荷兰文的「Friesland」一直是该省的官方名称。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    },
+    {
+      "period": "1997 年",
+      "event": "正式名称改为弗里斯兰文的「Fryslân」，但「Friesland」仍经常使用，并是荷兰文翻译的官方名称。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    },
+    {
+      "period": "2007 年",
+      "event": "研究显示全省 54.3% 的居民以西弗里斯兰语为母语，荷兰语占 34.7%。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    },
+    {
+      "period": "2020 年 1 月",
+      "event": "全省人口为 649,944 人。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    }
+  ],
+  "layout": "弗里斯兰省位于荷兰西北部，北临北海，西北侧有西弗里西亚群岛，本土与群岛之间是浅海瓦登海。省内与大部分荷兰地区一样地势平坦，大部分在海平面以下；如包含水域，弗里斯兰是荷兰面积最大的省份，仅就土地面积而言则是第三大省。运输从早期便以水运为主，境内运河、湖泊遍布，共有三十个内陆湖泊。全省有劳沃斯湖、斯希蒙尼克岛、旧菲嫩以及德伦特-弗里斯荒原四个国家公园，其中劳沃斯湖国家公园部分位于格罗宁根省，德伦特-弗里斯荒原国家公园部分位于德伦特省。",
+  "customs": "该省拥有自己的语言西弗里斯兰语，2007 年有 54.3% 的居民以之为母语，传统上在农村地区占主导地位。体育方面有吕伐登的 SC 甘堡尔与海伦芬的海伦芬体育俱乐部两家主要足球俱乐部；十一个城市巡回赛是一项穿越全省所有 11 个历史名城的长途溜冰比赛，仅当沿整个路线的天然冰层至少有 15 厘米厚时才会举行；Fierljeppen 则是弗里斯兰人的传统水上运动，与撑竿跳高有些相似，选手须利用一枝长竹竿试着跳跃过运河。",
+  "sights": [
+    {
+      "name": "瓦登海",
+      "level": "世界遗产",
+      "where": "本土与西弗里西亚群岛之间的浅海",
+      "desc": "因其丰富的潮间带自然景观以及野生生物多样性，被联合国教科文组织列为世界遗产。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    },
+    {
+      "name": "西弗里西亚群岛",
+      "level": "群岛",
+      "where": "省境西北侧",
+      "desc": "仅有少数人居住，大多被列为自然保护区。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    },
+    {
+      "name": "吕伐登",
+      "level": "首府",
+      "where": "省境北部",
+      "desc": "弗里斯兰省首府，省内两家主要足球俱乐部之一的 SC 甘堡尔位于此地。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    },
+    {
+      "name": "斯希蒙尼克岛国家公园",
+      "level": "国家公园",
+      "where": "斯希蒙尼克奥赫",
+      "desc": "弗里斯兰省四个国家公园之一。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    },
+    {
+      "name": "旧菲嫩国家公园",
+      "level": "国家公园",
+      "where": "弗里斯兰省",
+      "desc": "弗里斯兰省四个国家公园之一。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    },
+    {
+      "name": "劳沃斯湖国家公园",
+      "level": "国家公园",
+      "where": "弗里斯兰省与格罗宁根省交界",
+      "desc": "弗里斯兰省四个国家公园之一，部分位于格罗宁根省。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    }
+  ],
+  "people": [
+    {
+      "name": "Arno Brok",
+      "era": "现任",
+      "note": "弗里斯兰省国王专员。",
+      "source": "https://zh.wikipedia.org/wiki/弗里斯兰省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-FR-001",
+      "name": "阿赫特卡斯佩伦"
+    },
+    {
+      "adcode": "NL-FR-002",
+      "name": "阿默兰岛"
+    },
+    {
+      "adcode": "NL-FR-003",
+      "name": "Dantumadiel"
+    },
+    {
+      "adcode": "NL-FR-004",
+      "name": "De Fryske Marren"
+    },
+    {
+      "adcode": "NL-FR-005",
+      "name": "Harlingen"
+    },
+    {
+      "adcode": "NL-FR-006",
+      "name": "Heerenveen"
+    },
+    {
+      "adcode": "NL-FR-007",
+      "name": "Leeuwarden"
+    },
+    {
+      "adcode": "NL-FR-008",
+      "name": "东北弗里斯兰"
+    },
+    {
+      "adcode": "NL-FR-009",
+      "name": "东斯特灵韦尔夫"
+    },
+    {
+      "adcode": "NL-FR-010",
+      "name": "奥普斯特兰"
+    },
+    {
+      "adcode": "NL-FR-011",
+      "name": "斯希蒙尼克岛"
+    },
+    {
+      "adcode": "NL-FR-012",
+      "name": "斯马林赫兰"
+    },
+    {
+      "adcode": "NL-FR-013",
+      "name": "西南菲士兰"
+    },
+    {
+      "adcode": "NL-FR-014",
+      "name": "泰尔斯海灵岛"
+    },
+    {
+      "adcode": "NL-FR-015",
+      "name": "Tytsjerksteradiel"
+    },
+    {
+      "adcode": "NL-FR-016",
+      "name": "弗利兰岛"
+    },
+    {
+      "adcode": "NL-FR-017",
+      "name": "瓦德胡克"
+    },
+    {
+      "adcode": "NL-FR-018",
+      "name": "西斯泰灵韦夫"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗里斯兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗里斯兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

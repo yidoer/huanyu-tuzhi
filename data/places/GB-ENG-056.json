@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-056",
+  "name": "赫里福德郡",
+  "alias": "Herefordshire, County of",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.7449,
+    52.1038
+  ],
+  "status": "草稿",
+  "summary": "赫里福德郡（），英格兰西米德兰兹的名誉郡、单一管理区，西接威尔士的边界。以人口计算，赫里福德是该郡最大城市（亦是郡治），莱姆斯特是第1大镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "赫里福德郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B5%AB%E9%87%8C%E7%A6%8F%E5%BE%B7%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

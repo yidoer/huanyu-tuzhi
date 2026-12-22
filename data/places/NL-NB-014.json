@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NB-014",
+  "name": "科兰恩东克",
+  "alias": "Cranendonck",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    5.5962,
+    51.2863
+  ],
+  "status": "草稿",
+  "summary": "克拉嫩东克（）是荷兰的一个市镇，位于荷兰南部。克拉嫩东克于北布拉班特省，靠近艾恩德霍芬。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科兰恩东克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%85%B0%E6%81%A9%E4%B8%9C%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

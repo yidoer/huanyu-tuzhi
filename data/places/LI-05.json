@@ -1,0 +1,48 @@
+{
+  "adcode": "LI-05",
+  "name": "普兰肯",
+  "alias": "Planken",
+  "level": "province",
+  "parent": "438",
+  "center": [
+    9.5639,
+    47.1763
+  ],
+  "status": "草稿",
+  "summary": "列支敦士登东北部的市镇，面积 5.3 平方千米，2020 年 6 月人口 479，海拔 786 米，是列支敦士登人口最少的市镇，属高地选区。",
+  "stats": {
+    "面积": "5.3 平方千米",
+    "人口": "479（2020 年 6 月）",
+    "海拔": "786 米",
+    "邮编": "9498"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于列支敦士登东北部，属高地选区，不辖其他村庄。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LIE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LIE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普兰肯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E5%85%B0%E8%82%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

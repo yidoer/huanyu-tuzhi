@@ -1,0 +1,62 @@
+{
+  "adcode": "SI-47",
+  "name": "戈尔尼格勒",
+  "alias": "Gornji Grad",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.7883,
+    46.2881
+  ],
+  "status": "草稿",
+  "summary": "戈尔尼格勒是斯洛文尼亚戈尔尼格勒市镇最大的聚居地及行政中心，传统上属于下施蒂利亚地区，如今纳入萨维尼亚统计区。面积10.9平方公里，2012年人口1067人，海拔431.3米。",
+  "stats": {
+    "面积": "10.9 平方公里",
+    "人口": "1067（2012年）",
+    "海拔": "431.3 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "戈尔尼格勒堂区教堂",
+      "level": "宗教建筑",
+      "where": "戈尔尼格勒",
+      "desc": "巴洛克风格的主教教堂，耳堂上有一个圆顶，内有18世纪的祭坛画和卢布尔雅那第一批主教的坟墓。",
+      "source": "https://zh.wikipedia.org/wiki/戈尔尼格勒"
+    },
+    {
+      "name": "抹大拉的玛丽亚教堂",
+      "level": "宗教建筑",
+      "where": "戈尔尼格勒聚居地北部",
+      "desc": "周围环绕墓地，有长方形中殿，南墙设钟楼与对称小教堂，北端多边形圣坛三面有围墙；石雕由 Andrej Cesar 于1869年创作，绘画由 Tommaso Fantoni 与 Matija Koželj 于1870年创作。",
+      "source": "https://zh.wikipedia.org/wiki/戈尔尼格勒"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "戈尔尼格勒",
+      "url": "https://zh.wikipedia.org/wiki/戈尔尼格勒",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

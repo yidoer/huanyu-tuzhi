@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-DU",
+  "name": "杜伯萨里区",
+  "alias": "Dubasari",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    29.1447,
+    47.2574
+  ],
+  "status": "草稿",
+  "summary": "杜伯萨里区是摩尔多瓦东部的一个区，分为两个不相连的部分，北部有一部分、南部完全位于德涅斯特河以东。面积 309.2 平方公里，2004 年人口 34,015 人，首府科切里。",
+  "stats": {
+    "首府": "科切里",
+    "面积": "309.2 平方千米",
+    "人口": "34,015（2004 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "区境分为两个不相连的部分：北部有一部分，南部则完全位于德涅斯特河以东。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "杜伯萨里区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/杜伯薩里區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Dubasari"
+}

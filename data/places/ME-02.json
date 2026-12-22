@@ -1,0 +1,50 @@
+{
+  "adcode": "ME-02",
+  "name": "巴尔市镇",
+  "alias": "Bar Municipality",
+  "level": "province",
+  "parent": "499",
+  "center": [
+    19.1686,
+    42.1407
+  ],
+  "status": "草稿",
+  "summary": "黑山西南部亚得里亚海沿岸的市镇，行政中心为巴尔。面积 598 平方公里，2023 年人口 46,171；下设 77 个定居点，气候属地中海式气候。",
+  "stats": {
+    "行政中心": "巴尔",
+    "面积": "598 平方公里",
+    "人口": "46,171（2023 年）",
+    "定居点": "77 个"
+  },
+  "climate": {
+    "柯本气候分类": "Csa（地中海式气候）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MNE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MNE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴尔市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴尔市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-25",
+  "name": "盖夫盖利亚",
+  "alias": "Gevgelija",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.3936,
+    41.2266
+  ],
+  "status": "草稿",
+  "summary": "盖夫盖利亚市镇是北马其顿共和国东南部的一个市镇，属东南统计区，行政中心为盖夫盖利亚。市镇总面积 317 平方公里，2020 年人口 24,983 人，南侧与希腊接壤。",
+  "stats": {
+    "统计区": "东南统计区",
+    "行政中心": "盖夫盖利亚",
+    "面积": "317 平方公里",
+    "人口": "24,983（2020 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东南部，南界希腊，行政中心设在盖夫盖利亚。条目所列相邻单位为：西临卡瓦达尔齐市镇，西北面是代米尔卡皮亚市镇，东北面是瓦兰多沃市镇，东接波格丹齐市镇，南邻希腊。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "盖夫盖利亚市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蓋夫蓋利亞市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

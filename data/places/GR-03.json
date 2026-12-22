@@ -1,0 +1,341 @@
+{
+  "adcode": "GR-03",
+  "name": "阿提卡大区",
+  "alias": "Attikis",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    23.6306,
+    37.9273
+  ],
+  "status": "草稿",
+  "summary": "希腊大区之一，包括整个雅典都市区，位于中希腊地理区域东部。面积约3,808平方公里，人口约380万，其中超过95%居住在雅典都市区；2019年人类发展指数0.912，为希腊各大区中最高。",
+  "stats": {
+    "面积": "约 3,808 平方千米",
+    "人口": "约 380 万",
+    "人类发展指数": "0.912（2019 年）",
+    "专区": "8 个",
+    "设立": "1987 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "阿提卡大区设立于1987年，至2010年为止包括雅典、东阿提卡、比雷埃夫斯、西阿提卡四个州。在2010年卡利克拉提斯方案中，大区的权力和职责完全重新定义并扩大；自2011年1月1日起，虽然受监督，但大区是一个独立自治单位，其权力跟预算与原州份类似。大区面积略大于历史上的阿提卡地区。",
+  "timeline": [
+    {
+      "period": "1987年",
+      "event": "阿提卡大区设立，至2010年为止包括雅典、东阿提卡、比雷埃夫斯、西阿提卡四个州。",
+      "source": "https://zh.wikipedia.org/wiki/阿提卡大區"
+    },
+    {
+      "period": "2010年",
+      "event": "卡利克拉提斯方案中，大区的权力和职责完全重新定义并扩大。",
+      "source": "https://zh.wikipedia.org/wiki/阿提卡大區"
+    },
+    {
+      "period": "2011年1月1日",
+      "event": "大区成为独立自治单位，权力与预算与原州份类似，并划分为八个专区。",
+      "source": "https://zh.wikipedia.org/wiki/阿提卡大區"
+    }
+  ],
+  "layout": "阿提卡大区位于中希腊地理区域的东部，包括整个雅典都市区，面积约3,808平方公里。自2011年起分成八个专区：北雅典专区、西雅典专区、中雅典专区、南雅典专区、西阿提卡专区、东阿提卡专区、比雷埃夫斯专区与岛屿专区。人口约380万，其中超过95%居住在雅典都市区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-03-001",
+      "name": "阿哈尔奈斯"
+    },
+    {
+      "adcode": "GR-03-002",
+      "name": "埃伊纳岛"
+    },
+    {
+      "adcode": "GR-03-003",
+      "name": "圣帕拉斯凯维"
+    },
+    {
+      "adcode": "GR-03-004",
+      "name": "圣瓦尔瓦拉"
+    },
+    {
+      "adcode": "GR-03-005",
+      "name": "圣阿纳伊里-卡马泰罗"
+    },
+    {
+      "adcode": "GR-03-006",
+      "name": "圣季米特里奥斯"
+    },
+    {
+      "adcode": "GR-03-007",
+      "name": "安吉斯特里岛"
+    },
+    {
+      "adcode": "GR-03-008",
+      "name": "阿利莫斯"
+    },
+    {
+      "adcode": "GR-03-009",
+      "name": "阿斯普罗皮戈斯"
+    },
+    {
+      "adcode": "GR-03-010",
+      "name": "雅典"
+    },
+    {
+      "adcode": "GR-03-011",
+      "name": "哈兰兹里"
+    },
+    {
+      "adcode": "GR-03-012",
+      "name": "扎夫尼-伊米托斯"
+    },
+    {
+      "adcode": "GR-03-013",
+      "name": "Dionysos"
+    },
+    {
+      "adcode": "GR-03-014",
+      "name": "Egaleo"
+    },
+    {
+      "adcode": "GR-03-015",
+      "name": "埃拉福尼索斯岛"
+    },
+    {
+      "adcode": "GR-03-016",
+      "name": "埃莱夫西纳"
+    },
+    {
+      "adcode": "GR-03-017",
+      "name": "埃利尼科-阿尔伊鲁波利"
+    },
+    {
+      "adcode": "GR-03-018",
+      "name": "Filadelfeia-Chalkidona"
+    },
+    {
+      "adcode": "GR-03-019",
+      "name": "菲洛塞伊-普西希科"
+    },
+    {
+      "adcode": "GR-03-020",
+      "name": "菲利"
+    },
+    {
+      "adcode": "GR-03-021",
+      "name": "加拉齐"
+    },
+    {
+      "adcode": "GR-03-022",
+      "name": "格利法扎"
+    },
+    {
+      "adcode": "GR-03-023",
+      "name": "哈伊扎里"
+    },
+    {
+      "adcode": "GR-03-024",
+      "name": "Ilion"
+    },
+    {
+      "adcode": "GR-03-025",
+      "name": "伊利乌波利斯"
+    },
+    {
+      "adcode": "GR-03-026",
+      "name": "Irakleio"
+    },
+    {
+      "adcode": "GR-03-027",
+      "name": "凯萨里亚尼"
+    },
+    {
+      "adcode": "GR-03-028",
+      "name": "卡利塞亚"
+    },
+    {
+      "adcode": "GR-03-029",
+      "name": "凯拉齐尼-兹拉派措纳"
+    },
+    {
+      "adcode": "GR-03-030",
+      "name": "Kifisia"
+    },
+    {
+      "adcode": "GR-03-031",
+      "name": "科里达洛斯"
+    },
+    {
+      "adcode": "GR-03-032",
+      "name": "克罗皮亚"
+    },
+    {
+      "adcode": "GR-03-033",
+      "name": "基西拉岛"
+    },
+    {
+      "adcode": "GR-03-034",
+      "name": "拉夫雷奥蒂基"
+    },
+    {
+      "adcode": "GR-03-035",
+      "name": "利科夫里西-派夫基"
+    },
+    {
+      "adcode": "GR-03-036",
+      "name": "曼兹拉-伊齐利亚"
+    },
+    {
+      "adcode": "GR-03-037",
+      "name": "马拉松"
+    },
+    {
+      "adcode": "GR-03-038",
+      "name": "马科普洛-梅索加亚斯"
+    },
+    {
+      "adcode": "GR-03-039",
+      "name": "马鲁西"
+    },
+    {
+      "adcode": "GR-03-040",
+      "name": "迈加拉"
+    },
+    {
+      "adcode": "GR-03-041",
+      "name": "梅塔莫尔福西"
+    },
+    {
+      "adcode": "GR-03-042",
+      "name": "莫斯哈托-塔夫罗斯"
+    },
+    {
+      "adcode": "GR-03-043",
+      "name": "新伊奥尼亚"
+    },
+    {
+      "adcode": "GR-03-044",
+      "name": "新斯米尔尼"
+    },
+    {
+      "adcode": "GR-03-045",
+      "name": "Nikaia-Agios Ioannis Rentis"
+    },
+    {
+      "adcode": "GR-03-046",
+      "name": "奥罗波斯"
+    },
+    {
+      "adcode": "GR-03-047",
+      "name": "派阿尼亚"
+    },
+    {
+      "adcode": "GR-03-048",
+      "name": "旧法利罗"
+    },
+    {
+      "adcode": "GR-03-049",
+      "name": "帕利尼"
+    },
+    {
+      "adcode": "GR-03-050",
+      "name": "帕帕古-霍拉尔戈斯"
+    },
+    {
+      "adcode": "GR-03-051",
+      "name": "Penteli"
+    },
+    {
+      "adcode": "GR-03-052",
+      "name": "派拉马"
+    },
+    {
+      "adcode": "GR-03-053",
+      "name": "佩里斯特里"
+    },
+    {
+      "adcode": "GR-03-054",
+      "name": "佩特鲁波利"
+    },
+    {
+      "adcode": "GR-03-055",
+      "name": "Pireas"
+    },
+    {
+      "adcode": "GR-03-056",
+      "name": "波罗斯岛"
+    },
+    {
+      "adcode": "GR-03-057",
+      "name": "拉菲纳-皮凯尔米"
+    },
+    {
+      "adcode": "GR-03-058",
+      "name": "Salamina"
+    },
+    {
+      "adcode": "GR-03-059",
+      "name": "Saronikos"
+    },
+    {
+      "adcode": "GR-03-060",
+      "name": "斯帕塔-阿尔泰米扎"
+    },
+    {
+      "adcode": "GR-03-061",
+      "name": "斯派采岛"
+    },
+    {
+      "adcode": "GR-03-062",
+      "name": "特里津-迈萨纳"
+    },
+    {
+      "adcode": "GR-03-063",
+      "name": "瓦里-武拉-武利亚格迈尼"
+    },
+    {
+      "adcode": "GR-03-064",
+      "name": "弗里利夏"
+    },
+    {
+      "adcode": "GR-03-065",
+      "name": "维罗纳斯"
+    },
+    {
+      "adcode": "GR-03-066",
+      "name": "Ydra"
+    },
+    {
+      "adcode": "GR-03-067",
+      "name": "佐格拉富"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿提卡大區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿提卡大區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

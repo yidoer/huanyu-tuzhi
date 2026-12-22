@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-031",
+  "name": "门兴格拉德巴赫",
+  "alias": "Mönchengladbach, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    6.412,
+    51.1672
+  ],
+  "status": "草稿",
+  "summary": "门兴格拉德巴赫（，），位于德国北莱茵-威斯特法伦州杜塞尔多夫以西的一座非县辖城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "门兴格拉德巴赫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%85%B4%E6%A0%BC%E6%8B%89%E5%BE%B7%E5%B7%B4%E8%B5%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

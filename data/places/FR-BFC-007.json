@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-BFC-007",
+  "name": "贝尔福地区省",
+  "alias": "Territoire de Belfort",
+  "level": "city",
+  "parent": "FR-BFC",
+  "center": [
+    6.9286,
+    47.6318
+  ],
+  "status": "草稿",
+  "summary": "贝尔福地区省（，）是法国勃艮第-弗朗什-孔泰大区所辖的省份，东邻上莱茵省、北接孚日省、西临上索恩省、南与杜省、瑞士相邻。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝尔福地区省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%94%E7%A6%8F%E5%9C%B0%E5%8C%BA%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

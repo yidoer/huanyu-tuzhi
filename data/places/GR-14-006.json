@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-14-006",
+  "name": "莱斯沃斯岛",
+  "alias": "Lesbos",
+  "level": "city",
+  "parent": "GR-14",
+  "center": [
+    26.2562,
+    39.1385
+  ],
+  "status": "草稿",
+  "summary": "莱斯沃斯岛（，现代希腊语转写：），或译莱斯博斯岛，位于爱琴海东北部，为希腊第三大岛屿、地中海第八大岛，行政上隶属于希腊北爱琴大区莱斯沃斯专区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "莱斯沃斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E6%96%AF%E6%B2%83%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

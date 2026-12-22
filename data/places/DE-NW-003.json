@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-003",
+  "name": "波恩",
+  "alias": "Bonn, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    7.1099,
+    50.7058
+  ],
+  "status": "草稿",
+  "summary": "波恩（），官方称波恩联邦市（），是德国北莱茵-威斯特法伦南部科隆行政区的一座非县辖城市。截至2024年12月31日，波恩拥有约32万名居民，为德国第19大都市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波恩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%81%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

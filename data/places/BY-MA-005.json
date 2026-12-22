@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-MA-005",
+  "name": "乔瑟",
+  "alias": "Chavusy",
+  "level": "city",
+  "parent": "BY-MA",
+  "center": [
+    30.9144,
+    53.7955
+  ],
+  "status": "草稿",
+  "summary": "乔瑟（；）是白俄罗斯的城镇，位于首府莫吉廖夫东南41公里，距离首都明斯克224公里，由莫吉廖夫州负责管辖，海拔高度135至195米，2009年人口10,692。",
+  "stats": {
+    "人口": "10,692 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "乔瑟 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%94%E7%91%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

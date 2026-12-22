@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BW-041",
+  "name": "斯图加特",
+  "alias": "Stuttgart, Stadtkreis",
+  "level": "city",
+  "parent": "DE-BW",
+  "center": [
+    9.172,
+    48.7746
+  ],
+  "status": "草稿",
+  "summary": "斯图加特（，；，）位于德国西南部的巴登-符腾堡州中部内卡河谷地，靠近黑森林。不仅是该州的州首府，也是斯图加特行政区首府和该州的第一大城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯图加特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

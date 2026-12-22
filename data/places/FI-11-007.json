@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-11-007",
+  "name": "伦派莱",
+  "alias": "Lempäälä",
+  "level": "city",
+  "parent": "FI-11",
+  "center": [
+    23.7776,
+    61.3456
+  ],
+  "status": "草稿",
+  "summary": "伦派莱（）是芬兰西南部皮尔坎马区的市镇。距离坦佩雷23公里，始建于1866年，市镇面积为307平方公里，2023年人口数量为24,703人。",
+  "stats": {
+    "面积": "307 平方千米",
+    "人口": "24,703 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伦派莱 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%B4%BE%E8%8E%B1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

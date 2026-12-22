@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-015",
+  "name": "巴尔维市镇",
+  "alias": "Balvu novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    27.3834,
+    57.0521
+  ],
+  "status": "草稿",
+  "summary": "巴尔维市镇是拉脱维亚的市镇，位于该国东部，行政中心为巴尔维。市镇面积 2,386.3 平方公里，2018 年人口 23,358 人。市镇设立于 2009 年，2021 年 7 月 1 日与巴尔季纳瓦、鲁加伊、维利亚卡三个市镇合并。",
+  "stats": {
+    "行政中心": "巴尔维",
+    "面积": "2,386.3 平方千米",
+    "人口": "23,358（2018 年）",
+    "设立": "2009 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "巴尔维市镇设立于 2009 年。2021 年 7 月 1 日，原巴尔维市镇、巴尔季纳瓦市镇、鲁加伊市镇和维利亚卡市镇合并成新的巴尔维市镇。新市镇的范围与 2009 年之前的巴尔维区的范围完全一样。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "巴尔维市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/巴尔维市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "原巴尔维市镇、巴尔季纳瓦市镇、鲁加伊市镇和维利亚卡市镇合并成新的巴尔维市镇。",
+      "source": "https://zh.wikipedia.org/wiki/巴尔维市镇"
+    }
+  ],
+  "layout": "巴尔维市镇位于拉脱维亚东部，行政中心为巴尔维。2021 年合并后的新市镇范围与 2009 年之前的巴尔维区完全一样。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "巴尔维教堂",
+      "level": "教堂",
+      "where": "巴尔维",
+      "desc": "条目图集所配图片的说明为「巴尔维的教堂」。",
+      "source": "https://zh.wikipedia.org/wiki/巴尔维市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴尔维市镇",
+      "url": "https://zh.wikipedia.org/wiki/巴尔维市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

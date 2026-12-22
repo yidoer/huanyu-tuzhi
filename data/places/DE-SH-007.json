@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-SH-007",
+  "name": "基尔",
+  "alias": "Kiel, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-SH",
+  "center": [
+    10.1341,
+    54.3265
+  ],
+  "status": "草稿",
+  "summary": "基尔（，）是德国石勒苏益格-荷尔斯泰因州的首府和最大城市（非县辖城市），面积118.65平方千米，人口为人。基尔位于波罗的海基尔湾的基尔峡湾，是世界上最繁忙的人工水道——基尔运河东段终点。",
+  "stats": {
+    "面积": "118.65 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

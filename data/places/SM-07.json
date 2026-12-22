@@ -1,0 +1,92 @@
+{
+  "adcode": "SM-07",
+  "name": "Città di San Marino",
+  "alias": "",
+  "level": "province",
+  "parent": "674",
+  "center": [
+    12.4394,
+    43.9279
+  ],
+  "status": "草稿",
+  "summary": "圣马力诺的首都，位于蒂塔诺山西坡、亚得里亚海海岸附近。面积 7.09 平方公里，2003 年人口 4,493；2013 年 10 月人口 4,128，为该国第三大城市。城市中心与蒂塔诺山一同列入世界遗产，经济以旅游业、邮票业与商业为主。",
+  "stats": {
+    "面积": "7.09 平方公里",
+    "人口": "4,493（2003 年）",
+    "海拔": "749 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该城由圣马力诺斯和几名基督教难民于 301 年建立，此后长期是逃离罗马迫害的基督教难民的聚集中心。城市中心由三座塔楼护卫：11 世纪的瓜伊塔以坚固闻名，13 世纪因十字军东征而建德拉弗拉塔，14 世纪的蒙塔莱塔建成后要塞防御体系才告完成。圣马力诺不以战争扩张领土，其余八座城堡是经由购买与条约取得的。",
+  "timeline": [
+    {
+      "period": "301 年",
+      "event": "圣马力诺斯与基督教难民建立该城。",
+      "source": "https://zh.wikipedia.org/wiki/聖馬力諾市"
+    },
+    {
+      "period": "11 世纪",
+      "event": "第一座塔楼瓜伊塔建成。",
+      "source": "https://zh.wikipedia.org/wiki/聖馬力諾市"
+    },
+    {
+      "period": "14 世纪",
+      "event": "第三座塔蒙塔莱塔建成，要塞防御系统完成。",
+      "source": "https://zh.wikipedia.org/wiki/聖馬力諾市"
+    }
+  ],
+  "layout": "城市中心由圣马力诺三塔护卫，防御体系自 11 世纪起逐层加建。经济以旅游业、邮票业、商业为主，每年超过三百万人次游客造访，其中 85% 是意大利人；城内有一千多家零售店。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "瓜伊塔（Guaita）",
+      "level": "塔楼",
+      "where": "蒂塔诺山",
+      "desc": "圣马力诺三塔中的第一座，建于 11 世纪，以坚不可摧闻名。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%81%96%E9%A6%AC%E5%8A%9B%E8%AB%BE%E5%B8%82"
+    },
+    {
+      "name": "德拉弗拉塔（De La Fratta）",
+      "level": "塔楼",
+      "where": "蒂塔诺山",
+      "desc": "因十字军东征而于 13 世纪建成的第二座塔。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%81%96%E9%A6%AC%E5%8A%9B%E8%AB%BE%E5%B8%82"
+    },
+    {
+      "name": "蒙塔莱塔（Montale）",
+      "level": "塔楼",
+      "where": "蒂塔诺山",
+      "desc": "建于 14 世纪的第三座塔，建成后圣马力诺要塞防御系统才告完成。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%81%96%E9%A6%AC%E5%8A%9B%E8%AB%BE%E5%B8%82"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SMR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SMR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "聖馬力諾市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%81%96%E9%A6%AC%E5%8A%9B%E8%AB%BE%E5%B8%82",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "聖馬力諾市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/聖馬力諾市",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

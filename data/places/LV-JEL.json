@@ -1,0 +1,59 @@
+{
+  "adcode": "LV-JEL",
+  "name": "Jelgavas",
+  "alias": "",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    23.7164,
+    56.651
+  ],
+  "status": "草稿",
+  "summary": "拉脱维亚中部的市镇，行政中心为叶尔加瓦，面积 1,604.1 平方公里，2021 年人口 31,696 人。该市镇设立于 2009 年，2021 年 7 月 1 日奥佐尔涅基市镇并入，合并后的范围与 2009 年之前的叶尔加瓦区一致。",
+  "stats": {
+    "行政中心": "叶尔加瓦",
+    "面积": "1,604.1 平方公里",
+    "人口": "31,696（2021 年）",
+    "设立": "2009 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "叶尔加瓦市镇设立于 2009 年。2021 年 7 月 1 日，奥佐尔涅基市镇合并至叶尔加瓦市镇，合并后的叶尔加瓦市镇与 2009 年之前的叶尔加瓦区范围一致。\n\n市镇的行政中心为叶尔加瓦，该市为独立的国家级城市，不在本市镇的管辖范围之内。",
+  "timeline": [
+    {
+      "period": "2009年",
+      "event": "叶尔加瓦市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/葉爾加瓦市鎮"
+    },
+    {
+      "period": "2021年7月1日",
+      "event": "奥佐尔涅基市镇合并至叶尔加瓦市镇，合并后的范围与 2009 年之前的叶尔加瓦区一致。",
+      "source": "https://zh.wikipedia.org/wiki/葉爾加瓦市鎮"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "葉爾加瓦市鎮 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/葉爾加瓦市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

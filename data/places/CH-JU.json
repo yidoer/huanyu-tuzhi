@@ -1,0 +1,95 @@
+{
+  "adcode": "CH-JU",
+  "name": "朱拉",
+  "alias": "Jura",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    7.1562,
+    47.3508
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士西北部，面积 838 平方千米、2004 年人口 69,100，首府德莱蒙，正式名称为「汝拉共和国和州」。1979 年从伯恩州分出，是瑞士 26 个州中最年轻的一州；州境南为汝拉山脉、北为汝拉高原，官方语言为法语。",
+  "stats": {
+    "首府": "德莱蒙",
+    "面积": "838 平方千米",
+    "人口": "69,100（2004 年）",
+    "加入联邦": "1979 年",
+    "官方语言": "法语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "此地区原属勃艮第，勃艮第王于公元 999 年把这片土地赠予巴塞尔主教。之后 800 年间，此地区成为神圣罗马帝国之内的一个主权国家。1648 年《威斯特伐利亚和约》签订后，汝拉地区与瑞士邦联便有了更紧密的关系。\n\n1814 年至 1815 年的维也纳会议决定将汝拉地区划归伯恩州。此举激起强烈抗议，原因是汝拉是法语地区，居民信奉天主教，而伯恩州居民是以说德语的新教徒为主。此后汝拉经过长时间的独立运动，最终在 1978 年全国公投通过后正式与伯恩州分离，次年汝拉州成立并加入瑞士联邦。\n\n尽管汝拉地区南部的穆捷、库特拉里及拉讷沃维尔也属于法语区，但当地居民选择留在伯恩州，此地区现称伯尔尼汝拉地区；另外，劳芬区投票加入了巴塞尔乡村半州。",
+  "timeline": [
+    {
+      "period": "999年",
+      "event": "勃艮第王将这片土地赠予巴塞尔主教，此后 800 年间该地区成为神圣罗马帝国之内的一个主权国家。",
+      "source": "https://zh.wikipedia.org/wiki/汝拉州"
+    },
+    {
+      "period": "1648年",
+      "event": "《威斯特伐利亚和约》签订后，汝拉地区与瑞士邦联有了更紧密的关系。",
+      "source": "https://zh.wikipedia.org/wiki/汝拉州"
+    },
+    {
+      "period": "1815年",
+      "event": "维也纳会议决定将汝拉地区划归伯恩州，激起当地法语天主教居民的强烈抗议。",
+      "source": "https://zh.wikipedia.org/wiki/汝拉州"
+    },
+    {
+      "period": "1978年",
+      "event": "全国公投通过，汝拉正式与伯恩州分离。",
+      "source": "https://zh.wikipedia.org/wiki/汝拉州"
+    },
+    {
+      "period": "1979年",
+      "event": "汝拉州成立并加入瑞士联邦。",
+      "source": "https://zh.wikipedia.org/wiki/汝拉州"
+    }
+  ],
+  "layout": "汝拉州地处瑞士西北部，东邻索洛图恩州和巴塞尔乡村半州，南面是伯恩州，西北与法国的杜省、贝尔福地区以及上莱茵省接壤。州境南部是汝拉山脉的一部分，北部是汝拉高原；汝拉高原丘陵起伏，地质由石灰石构成，阿茹瓦及弗朗什山地就位于此地区。主要水系包括杜河及比尔河，杜河与索恩河合流后最后注入隆河，比尔河则是莱茵河的一条支流。全州分为德莱蒙、穆捷、波朗特吕、弗朗什-山脉 4 个区，共 51 个乡镇。",
+  "customs": "官方语言为法语，居住人口绝大部分说法语，多数信奉天主教。汝拉州州徽于 1943 年设计：左侧是曾统治过该地区的巴塞尔主教的牧杖，右侧是七道红白条纹，象征汝拉的七个历史分区；七个分区中只有三个属于汝拉州，另外三个属于伯恩州，劳芬地区则投票加入了巴塞尔乡村半州。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-JU-001",
+      "name": "Delémont"
+    },
+    {
+      "adcode": "CH-JU-002",
+      "name": "Les Franches-Montagnes"
+    },
+    {
+      "adcode": "CH-JU-003",
+      "name": "Porrentruy"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "汝拉州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/汝拉州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

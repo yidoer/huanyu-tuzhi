@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-10-014",
+  "name": "萨拉",
+  "alias": "Salla",
+  "level": "city",
+  "parent": "FI-10",
+  "center": [
+    28.9086,
+    66.9961
+  ],
+  "status": "草稿",
+  "summary": "萨拉可以指：* 萨拉市镇 (瑞典)：瑞典市镇** ：同名市镇内城镇及其行政中心* 萨拉 (芬兰)：芬兰市镇* 萨拉市镇 (拉脱维亚)：拉脱维亚的旧市镇* 萨拉 (西班牙)：西班牙市镇* 萨拉县：玻利维亚圣克鲁斯省的县份",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

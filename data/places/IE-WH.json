@@ -1,0 +1,65 @@
+{
+  "adcode": "IE-WH",
+  "name": "韦斯特米斯郡",
+  "alias": "Westmeath",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -7.4432,
+    53.5286
+  ],
+  "status": "草稿",
+  "summary": "韦斯特米斯郡又译西米斯郡，昵称「湖泊之郡」，位于爱尔兰岛中部内陆，历史上属伦斯特省。面积 1,840 平方公里，2011 年人口 86,164 人，首府为马林加。郡格言意为「贵族之上的贵族」。",
+  "stats": {
+    "郡治": "马林加",
+    "面积": "1,840 平方千米（正文作 1,764）",
+    "人口": "86,164（2011 年）",
+    "省份": "伦斯特",
+    "车辆牌照": "WH"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上属伦斯特省。郡格言为爱尔兰语「Triath ós Triathaibh」，意为「贵族之上的贵族」。",
+  "timeline": [],
+  "layout": "位于爱尔兰岛中部内陆：北接卡文郡，南邻奥法利郡，东连米斯郡，西界罗斯康芒郡，西北为朗福德郡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-WH-001",
+      "name": "Athlone-Moate"
+    },
+    {
+      "adcode": "IE-WH-002",
+      "name": "Mullingar—Kinnegad"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "韦斯特米斯郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/韋斯特米斯郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

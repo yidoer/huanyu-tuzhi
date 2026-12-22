@@ -1,0 +1,46 @@
+{
+  "adcode": "CH-BE-025",
+  "name": "特拉赫塞尔瓦尔德",
+  "alias": "Trachselwald",
+  "level": "city",
+  "parent": "CH-BE",
+  "center": [
+    7.785,
+    47.0493
+  ],
+  "status": "草稿",
+  "summary": "特拉赫塞尔瓦尔德是瑞士的城镇，位于该国中西部，由伯恩州负责管辖，面积15.97平方公里，五成半土地是农业用地，海拔高度685米，2011年人口1,012，人口密度每平方公里63人。",
+  "stats": {
+    "面积": "15.97 平方千米",
+    "人口": "1,012 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特拉赫塞尔瓦尔德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E6%8B%89%E8%B5%AB%E5%A1%9E%E5%B0%94%E7%93%A6%E5%B0%94%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-DS-001",
+  "name": "耶莱尼亚古拉",
+  "alias": "Jelenia Góra",
+  "level": "city",
+  "parent": "PL-DS",
+  "center": [
+    15.7081,
+    50.8709
+  ],
+  "status": "草稿",
+  "summary": "耶莱尼亚古拉（，）是波兰下西里西亚省的城市，距离弗罗茨瓦夫90公里，人口约7.5万。旧称“希尔施贝格”（）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "耶莱尼亚古拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%B6%E8%8E%B1%E5%B0%BC%E4%BA%9A%E5%8F%A4%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

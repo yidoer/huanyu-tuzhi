@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-ENG-069",
+  "name": "兰贝斯",
+  "alias": "Lambeth",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -0.1188,
+    51.4522
+  ],
+  "status": "草稿",
+  "summary": "兰贝斯（）是英格兰中伦敦的一个行政区，位于伦敦的兰贝斯伦敦自治市。在该市又位于查令十字区东南1英里（1.6千米）处。2011年人口为303,086人。",
+  "stats": {
+    "人口": "303,086 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "兰贝斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E8%B4%9D%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BY-080",
+  "name": "罗特河谷-因县",
+  "alias": "Rottal-Inn",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    12.8674,
+    48.4245
+  ],
+  "status": "草稿",
+  "summary": "罗特河谷-因县（Landkreis Rottal-Inn）是德国巴伐利亚州的一个县，得名于和因河，隶属于下巴伐利亚行政区，首府普法尔基兴。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗特河谷-因县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E7%89%B9%E6%B2%B3%E8%B0%B7-%E5%9B%A0%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

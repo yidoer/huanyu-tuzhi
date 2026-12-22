@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-RP-008",
+  "name": "科赫姆-采尔县",
+  "alias": "Cochem-Zell",
+  "level": "city",
+  "parent": "DE-RP",
+  "center": [
+    7.1743,
+    50.1329
+  ],
+  "status": "草稿",
+  "summary": "科赫姆-采尔县（Landkreis Cochem-Zell）是德国莱茵兰-普法尔茨州的一个县，首府科赫姆。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科赫姆-采尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E8%B5%AB%E5%A7%86-%E9%87%87%E5%B0%94%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

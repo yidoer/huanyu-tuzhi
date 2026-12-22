@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-M-016",
+  "name": "隆德",
+  "alias": "Lund",
+  "level": "city",
+  "parent": "SE-M",
+  "center": [
+    13.4072,
+    55.695
+  ],
+  "status": "草稿",
+  "summary": "隆德（）是瑞典南部斯科讷省隆德市镇的城区。城市大约建立于990年左右，当时斯科讷地区归丹麦管辖。1103年隆德大教堂矗立起来，并成为大主教驻地，隆德也因此很快成为北欧基督教中心。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "隆德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9A%86%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

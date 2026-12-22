@@ -1,0 +1,45 @@
+{
+  "adcode": "FI-07-004",
+  "name": "科科拉",
+  "alias": "Kokkola",
+  "level": "city",
+  "parent": "FI-07",
+  "center": [
+    23.6161,
+    63.7989
+  ],
+  "status": "草稿",
+  "summary": "科科拉（），瑞典语称卡勒比（），是芬兰共和国中博滕区的一个使用“城市”称号的市镇，为该区首府，成立于1620年。辖区总面积2730.89平方千米，其中陆地面积1444.17平方千米、水域面积1286.72平方千米。",
+  "stats": {
+    "面积": "2,731 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科科拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E7%A7%91%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,137 @@
+{
+  "adcode": "ES-08",
+  "name": "休达",
+  "alias": "Ciudad Autónoma de Ceuta",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -5.3435,
+    35.8938
+  ],
+  "status": "草稿",
+  "summary": "休达是西班牙的两个自治市之一，位于非洲马格里布的最北部、直布罗陀海峡附近的地中海沿岸，与摩洛哥接壤。面积约18.5平方千米，2025年人口83,567，1995年3月14日取得自治地位，其法律地位介于普通城市和自治区之间。",
+  "stats": {
+    "面积": "约 18.5 平方千米",
+    "人口": "83,567（2025年）",
+    "自治日期": "1995年3月14日",
+    "位置": "非洲马格里布最北部，直布罗陀海峡附近地中海沿岸，与摩洛哥接壤",
+    "官方语言": "西班牙语"
+  },
+  "climate": {
+    "气候类型": "受海洋影响的地中海气候",
+    "气温": "年平均气温18.8℃，日均最高气温21.4℃，日均最低气温15.7℃",
+    "冬季": "由于纬度原因，冬季较为温暖"
+  },
+  "admin": "",
+  "history": "从前5世纪迦太基人（另一说为腓尼基人）统治时期开始，休达的地理位置就让它成为商路上的重镇以及军事要地。公元42年罗马人占领休达之后，这座贫穷的城市就只有了军事上的作用。425年汪达尔人占领该地，534年伊比利亚半岛的西哥特王国趁东罗马帝国在汪达尔战争消灭汪达尔王国、建立阿非利加大区之后占领了休达；在阿拉伯帝国穆斯林到来之前的200年间，休达在东罗马帝国和西哥特王国之间反复易手。\n\n710年，阿拉伯帝国穆斯林的军队逼近休达，但在休达的西哥特统治者朱利安的劝说下，这支军队转而进攻西班牙，休达由此成为塔里克·伊本·齐亚德将军率领的柏柏尔军队进攻伊比利亚半岛的根据地。1415年葡萄牙国王若昂一世占领休达，休达成为葡萄牙人的领地；1580年西班牙国王腓力二世继承葡萄牙王位，休达随葡萄牙接受西班牙统治。1640年葡萄牙王政复古战争爆发，休达选择支持西班牙；1668年西班牙国王卡洛斯二世与葡萄牙国王阿方索六世在里斯本签订条约，葡萄牙把休达割让给西班牙。1694年，摩洛哥苏丹穆莱·伊斯梅尔发动休达围城战，持续到1727年。1956年西班牙承认西属摩洛哥独立，但保留休达，认为其属西班牙领土，而摩洛哥拒绝承认；1995年3月14日休达取得自治地位。",
+  "timeline": [
+    {
+      "period": "前5世纪",
+      "event": "迦太基人（另一说为腓尼基人）统治时期开始，休达成为商路上的重镇以及军事要地。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    },
+    {
+      "period": "1415年8月14日",
+      "event": "葡萄牙国王若昂一世占领休达，休达成为葡萄牙人的领地。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    },
+    {
+      "period": "1668年",
+      "event": "西班牙国王卡洛斯二世与葡萄牙国王阿方索六世在里斯本签订条约，葡萄牙把休达割让给西班牙。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    },
+    {
+      "period": "1694—1727年",
+      "event": "摩洛哥苏丹穆莱·伊斯梅尔发动休达围城战，多数战斗发生在休达皇家城墙。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    },
+    {
+      "period": "1956年",
+      "event": "西班牙承认西属摩洛哥独立，但保留休达，摩洛哥拒绝承认。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    },
+    {
+      "period": "1995年3月14日",
+      "event": "休达取得自治地位，此前它是加的斯省的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    }
+  ],
+  "layout": "休达位于非洲马格里布的最北部、直布罗陀海峡附近的地中海沿岸，与摩洛哥接壤，面积约18.5平方千米。城内有阿乔山，从顶峰可以俯瞰休达全景，山丘上有一座西班牙驻军的碉堡。休达南部边界上有一个公路边检站，以便汽车和行人来往于休达与摩洛哥之间；北边海岸边上另有一个专供行人的边检站，其他边界上没有可以通行的边检点。市内有公共汽车交通服务，连接至两个边检站。",
+  "customs": "2010年起，休达（和梅利利亚）宣布伊斯兰教节日古尔邦节为官方假日，这是自收复失地运动以来西班牙第一次官方庆祝非基督教节日。在文化上，现代的休达可以看作安达卢西亚的一部分，它距离安达卢西亚的加的斯省海岸只有12英里；同时休达是一座国际城市，这里居住着大量的柏柏尔穆斯林、犹太人以及印度教徒。",
+  "sights": [
+    {
+      "name": "阿乔山",
+      "level": "山丘",
+      "where": "休达城内",
+      "desc": "从顶峰可以俯瞰休达全景，山丘上有一座西班牙驻军的碉堡；它与摩洛哥最北部的穆萨山都有可能是希腊传说中的赫拉克利斯海角。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    },
+    {
+      "name": "休达皇家城墙",
+      "level": "城防",
+      "where": "休达",
+      "desc": "1694年至1727年休达围城战期间，多数战斗发生在这段城墙上。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    },
+    {
+      "name": "休达港",
+      "level": "港口",
+      "where": "休达",
+      "desc": "有渡轮前往西班牙阿尔赫西拉斯市，快船航程约45分钟，每天有多次轮渡。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    }
+  ],
+  "people": [
+    {
+      "name": "穆罕默德·伊德里西",
+      "era": "1100年—1165年",
+      "note": "出生并逝世于休达的穆斯林地理学家、制图学家，曾在西西里的罗杰二世宫廷任职，编制著名地图集《罗杰地图》。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    },
+    {
+      "name": "卡迪·伊亚德",
+      "era": "1083年—1149年",
+      "note": "出生于休达的著名伊玛目和伊斯兰学者，当时该地属于穆拉比特王朝。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    },
+    {
+      "name": "胡安·赫苏斯·比瓦斯",
+      "era": "1953年生",
+      "note": "西班牙政治人物，自2001年起担任休达市长。",
+      "source": "https://zh.wikipedia.org/wiki/休达"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-08-001",
+      "name": "休达"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "休达 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/休达",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

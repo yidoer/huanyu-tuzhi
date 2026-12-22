@@ -1,0 +1,224 @@
+{
+  "adcode": "PL-SL",
+  "name": "希隆斯克省",
+  "alias": "Silesian Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    18.9941,
+    50.3311
+  ],
+  "status": "草稿",
+  "summary": "西里西亚省位于波兰南部，首府卡托维兹，面积 12,334 平方千米，2024 年人口 4,320,130 人。1999 年由卡托维兹、琴斯托霍瓦和别尔斯科-比亚瓦三省合并而来，下分 19 个县级市、17 个县；西里西亚之名源自 13 世纪的西里西亚公国。",
+  "stats": {
+    "首府": "卡托维兹",
+    "面积": "12,334 平方千米",
+    "人口": "4,320,130（2024 年）",
+    "下辖": "19 个县级市、17 个县",
+    "市镇": "167 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西里西亚省现有的行政区划建立于 1999 年 1 月 1 日，由卡托维兹省、琴斯托霍瓦省和别尔斯科-比亚瓦省整并而来。\n\n“西里西亚”这个名称源自 13 世纪时的西里西亚公国，这个公国后来被分成上西里西亚与下西里西亚。\n\n现行省界并不完全依照历史边界：希隆斯克省约一半的领土属于小波兰历史省份。",
+  "timeline": [
+    {
+      "period": "13世纪",
+      "event": "“西里西亚”之名源自当时的西里西亚公国，该公国后来分为上西里西亚与下西里西亚。",
+      "source": "https://zh.wikipedia.org/wiki/西里西亚省"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，确定 16 省、县、市镇三级区划。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年1月1日",
+      "event": "卡托维兹省、琴斯托霍瓦省与别尔斯科-比亚瓦省整并为西里西亚省。",
+      "source": "https://zh.wikipedia.org/wiki/西里西亚省"
+    }
+  ],
+  "layout": "首府卡托维兹；全省划分为 19 个县级市、17 个县与 167 个市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-SL-001",
+      "name": "别尔斯科郡 (西利西亚省)"
+    },
+    {
+      "adcode": "PL-SL-002",
+      "name": "别尔斯科-比亚瓦"
+    },
+    {
+      "adcode": "PL-SL-003",
+      "name": "比托姆"
+    },
+    {
+      "adcode": "PL-SL-004",
+      "name": "霍茹夫"
+    },
+    {
+      "adcode": "PL-SL-005",
+      "name": "琴斯托霍瓦"
+    },
+    {
+      "adcode": "PL-SL-006",
+      "name": "栋布罗瓦古尔尼恰"
+    },
+    {
+      "adcode": "PL-SL-007",
+      "name": "格利维采"
+    },
+    {
+      "adcode": "PL-SL-008",
+      "name": "格利维采县"
+    },
+    {
+      "adcode": "PL-SL-009",
+      "name": "亚斯琴别-兹德鲁伊"
+    },
+    {
+      "adcode": "PL-SL-010",
+      "name": "亚沃日诺"
+    },
+    {
+      "adcode": "PL-SL-011",
+      "name": "卡托维兹"
+    },
+    {
+      "adcode": "PL-SL-012",
+      "name": "梅斯沃维采"
+    },
+    {
+      "adcode": "PL-SL-013",
+      "name": "希隆斯克地区佩卡雷"
+    },
+    {
+      "adcode": "PL-SL-014",
+      "name": "拉齐布日县"
+    },
+    {
+      "adcode": "PL-SL-015",
+      "name": "鲁达希隆斯卡"
+    },
+    {
+      "adcode": "PL-SL-016",
+      "name": "雷布尼克"
+    },
+    {
+      "adcode": "PL-SL-017",
+      "name": "希隆斯克地区谢米亚诺维采"
+    },
+    {
+      "adcode": "PL-SL-018",
+      "name": "索斯诺维茨"
+    },
+    {
+      "adcode": "PL-SL-019",
+      "name": "塔尔诺夫斯凯古雷县"
+    },
+    {
+      "adcode": "PL-SL-020",
+      "name": "蒂黑"
+    },
+    {
+      "adcode": "PL-SL-021",
+      "name": "沃济斯瓦夫县"
+    },
+    {
+      "adcode": "PL-SL-022",
+      "name": "扎布热"
+    },
+    {
+      "adcode": "PL-SL-023",
+      "name": "powiat bieruńsko-lędziński"
+    },
+    {
+      "adcode": "PL-SL-024",
+      "name": "powiat będziński"
+    },
+    {
+      "adcode": "PL-SL-025",
+      "name": "powiat cieszyński"
+    },
+    {
+      "adcode": "PL-SL-026",
+      "name": "powiat częstochowski"
+    },
+    {
+      "adcode": "PL-SL-027",
+      "name": "powiat kłobucki"
+    },
+    {
+      "adcode": "PL-SL-028",
+      "name": "powiat lubliniecki"
+    },
+    {
+      "adcode": "PL-SL-029",
+      "name": "powiat mikołowski"
+    },
+    {
+      "adcode": "PL-SL-030",
+      "name": "powiat myszkowski"
+    },
+    {
+      "adcode": "PL-SL-031",
+      "name": "powiat pszczyński"
+    },
+    {
+      "adcode": "PL-SL-032",
+      "name": "powiat rybnicki"
+    },
+    {
+      "adcode": "PL-SL-033",
+      "name": "powiat zawierciański"
+    },
+    {
+      "adcode": "PL-SL-034",
+      "name": "powiat żywiecki"
+    },
+    {
+      "adcode": "PL-SL-035",
+      "name": "希维托赫洛维采"
+    },
+    {
+      "adcode": "PL-SL-036",
+      "name": "若雷"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西里西亚省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西里西亚省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

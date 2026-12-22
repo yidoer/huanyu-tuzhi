@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-15",
+  "name": "Constanta",
+  "alias": "",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    28.2465,
+    44.2441
+  ],
+  "status": "草稿",
+  "summary": "康斯坦察县位于罗马尼亚东南部，东临黑海，南与保加利亚接壤，属多布罗加历史地区与东南发展地区，首府为康斯坦察。面积 7,071 平方公里，2011 年普查人口 684,082 人，2002 年人口 715,151 人。",
+  "stats": {
+    "首府": "康斯坦察",
+    "面积": "7,071 平方公里",
+    "人口": "684,082（2011 年普查）",
+    "历史地区": "多布罗加",
+    "发展地区": "东南"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 3 市、9 镇、58 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "康斯坦察縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/康斯坦察縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

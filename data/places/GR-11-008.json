@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-11-008",
+  "name": "卡拉马塔",
+  "alias": "Kalamata",
+  "level": "city",
+  "parent": "GR-11",
+  "center": [
+    22.1381,
+    37.0846
+  ],
+  "status": "草稿",
+  "summary": "卡拉马塔（），是希腊伯罗奔尼撒大区麦西尼亚专区的市镇，位于伯罗奔尼撒半岛。卡拉马塔为一港口城市。市镇面积为440.3平方公里，2021年人口数量为72,906人。",
+  "stats": {
+    "面积": "440.3 平方千米",
+    "人口": "72,906 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡拉马塔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%8B%89%E9%A9%AC%E5%A1%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

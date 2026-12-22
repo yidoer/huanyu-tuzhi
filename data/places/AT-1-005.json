@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-1-005",
+  "name": "马特斯堡县",
+  "alias": "Mattersburg",
+  "level": "city",
+  "parent": "AT-1",
+  "center": [
+    16.4023,
+    47.7364
+  ],
+  "status": "草稿",
+  "summary": "马特斯堡县（）是奥地利布尔根兰州所辖的一个县。总面积237.8平方公里，总人口37446，人口密度160人/平方公里（2001年）。",
+  "stats": {
+    "面积": "237.8 平方千米",
+    "人口": "37,446 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马特斯堡县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E7%89%B9%E6%96%AF%E5%A0%A1%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

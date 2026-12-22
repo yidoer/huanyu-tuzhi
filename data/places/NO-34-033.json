@@ -1,0 +1,45 @@
+{
+  "adcode": "NO-34-033",
+  "name": "南奥达尔",
+  "alias": "Sør-Odal",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    11.7537,
+    60.2238
+  ],
+  "status": "草稿",
+  "summary": "南奥达尔（）是挪威的一个市镇，位于内陆郡，行政中心为斯卡内斯村。市镇面积为517平方公里，人口数量约为7,800人（2016年），人口密度为每平方公里16人。",
+  "stats": {
+    "面积": "517 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南奥达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%A5%A5%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

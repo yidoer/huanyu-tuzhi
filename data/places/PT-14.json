@@ -1,0 +1,141 @@
+{
+  "adcode": "PT-14",
+  "name": "圣塔伦区",
+  "alias": "SANTARÉM",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -8.4776,
+    39.2935
+  ],
+  "status": "草稿",
+  "summary": "圣塔伦区位于葡萄牙中部内陆，地跨中部大区与阿连特茹大区，历史省份为里巴特茹省，另有部分位于下贝拉省与滨海贝拉省。首府圣塔伦，面积6,747平方千米，2001年人口475,344人，下分21个市镇、193个堂区。",
+  "stats": {
+    "首府": "圣塔伦",
+    "面积": "6,747 平方千米",
+    "人口": "475,344（2001年）",
+    "市镇数": "21",
+    "堂区数": "193"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙中部内陆，地跨中部大区与阿连特茹大区；历史省份为里巴特茹省，另有部分位于下贝拉省与滨海贝拉省。首府设于圣塔伦，下辖21个市镇、193个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-14-001",
+      "name": "阿布兰特什"
+    },
+    {
+      "adcode": "PT-14-002",
+      "name": "Alcanenena"
+    },
+    {
+      "adcode": "PT-14-003",
+      "name": "阿尔科谢蒂"
+    },
+    {
+      "adcode": "PT-14-004",
+      "name": "阿尔梅林"
+    },
+    {
+      "adcode": "PT-14-005",
+      "name": "Alpiarca"
+    },
+    {
+      "adcode": "PT-14-006",
+      "name": "Benavente"
+    },
+    {
+      "adcode": "PT-14-007",
+      "name": "沙穆什卡"
+    },
+    {
+      "adcode": "PT-14-008",
+      "name": "Constancia"
+    },
+    {
+      "adcode": "PT-14-009",
+      "name": "科鲁希"
+    },
+    {
+      "adcode": "PT-14-010",
+      "name": "恩特龙卡门图"
+    },
+    {
+      "adcode": "PT-14-011",
+      "name": "Ferreira do Zezere"
+    },
+    {
+      "adcode": "PT-14-012",
+      "name": "Golega"
+    },
+    {
+      "adcode": "PT-14-013",
+      "name": "Macao"
+    },
+    {
+      "adcode": "PT-14-014",
+      "name": "Ourem"
+    },
+    {
+      "adcode": "PT-14-015",
+      "name": "里奥马约尔"
+    },
+    {
+      "adcode": "PT-14-016",
+      "name": "萨尔瓦特拉-迪马古什"
+    },
+    {
+      "adcode": "PT-14-017",
+      "name": "Santarem"
+    },
+    {
+      "adcode": "PT-14-018",
+      "name": "萨多阿尔"
+    },
+    {
+      "adcode": "PT-14-019",
+      "name": "托马尔"
+    },
+    {
+      "adcode": "PT-14-020",
+      "name": "新托里什"
+    },
+    {
+      "adcode": "PT-14-021",
+      "name": "巴尔坎哈新城"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "聖塔倫區（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/聖塔倫區",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

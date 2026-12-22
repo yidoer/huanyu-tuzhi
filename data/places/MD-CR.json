@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-CR",
+  "name": "克留莱尼区",
+  "alias": "Criuleni",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    29.0238,
+    47.1582
+  ],
+  "status": "草稿",
+  "summary": "克留莱尼区是摩尔多瓦中部的一个区，东邻乌克兰，面积 688 平方公里，首府克留莱尼。2004 年人口 72,254 人，其中摩尔多瓦人占 92.8%，其次是乌克兰人 3.7%、罗马尼亚人 1.6% 和俄罗斯人 1.4%。",
+  "stats": {
+    "首府": "克留莱尼",
+    "面积": "688 平方千米",
+    "人口": "72,254（2004 年）；信息框作 70,648（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克留莱尼区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/克留萊尼區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

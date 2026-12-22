@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-NAQ-010",
+  "name": "洛特-加龙省",
+  "alias": "Lot-et-Garonne",
+  "level": "city",
+  "parent": "FR-NAQ",
+  "center": [
+    0.4607,
+    44.3679
+  ],
+  "status": "草稿",
+  "summary": "洛特-加龙省（，；）是法国新阿基坦大区所辖的省份。该省编号为47。省名来自于流经省内的两条河流：加龙河及其支流洛特河。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "洛特-加龙省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E7%89%B9-%E5%8A%A0%E9%BE%99%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

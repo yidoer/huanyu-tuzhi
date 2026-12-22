@@ -1,0 +1,56 @@
+{
+  "adcode": "MK-06",
+  "name": "博戈维涅市镇",
+  "alias": "Bogovinje",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    20.8747,
+    41.9515
+  ],
+  "status": "草稿",
+  "summary": "博戈维涅市镇是北马其顿共和国西部的一个市镇，属波洛格统计区，行政中心为博戈维涅村。市镇总面积 141.65 平方公里，2002 年总人口 28,997 人，是波洛格统计区内人口较密的乡村市镇之一。",
+  "stats": {
+    "统计区": "波洛格统计区",
+    "行政中心": "博戈维涅村",
+    "面积": "141.65 平方公里",
+    "人口": "28,997（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿西部，西侧与塞尔维亚接壤。条目所列四邻为：北临泰托沃市镇，东临布尔韦尼察市镇，南临弗拉普契什泰市镇，西邻塞尔维亚。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博戈维涅市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E6%88%88%E7%BB%B4%E6%B6%85%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "博戈维涅市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/博戈维涅市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Bogovinje"
+}

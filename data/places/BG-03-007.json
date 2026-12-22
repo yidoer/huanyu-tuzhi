@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-03-007",
+  "name": "下奇夫利克",
+  "alias": "Dolni Chiflik",
+  "level": "city",
+  "parent": "BG-03",
+  "center": [
+    27.6413,
+    42.9725
+  ],
+  "status": "草稿",
+  "summary": "下奇夫利克是保加利亚的城镇，位于该国东部，距离首府瓦尔纳40公里，由瓦尔纳州负责管辖，海拔高度45米，受大陆性气候影响，2009年人口6,706。",
+  "stats": {
+    "人口": "6,706 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "下奇夫利克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E5%A5%87%E5%A4%AB%E5%88%A9%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

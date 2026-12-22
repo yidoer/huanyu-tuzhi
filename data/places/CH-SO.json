@@ -1,0 +1,114 @@
+{
+  "adcode": "CH-SO",
+  "name": "索洛图恩",
+  "alias": "Solothurn",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    7.6396,
+    47.3042
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士西北部，面积 791 平方千米、2005 年人口 250,614，州府索洛图恩市。南接伯尔尼州，西邻汝拉州，东接阿尔高州，北界巴塞尔乡村半州，另有两块与法国接壤、被巴塞尔乡村半州包围的外飞地；1481 年加入瑞士联邦。",
+  "stats": {
+    "首府": "索洛图恩",
+    "面积": "791 平方千米",
+    "人口": "250,614（2005 年）",
+    "加入联邦": "1481 年",
+    "官方语言": "德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "索洛图恩州的州域是首府索洛图恩领有的土地拼凑起来的，造成索洛图恩州拥有颇不规则的形状和两块外飞地。此州早于 1481 年就加入瑞士邦联，于 1798 至 1803 年间被拿破仑建立的赫尔维蒂共和国所管治。\n\n在 1803 年重新立宪后，索洛图恩与其他 18 个州回归邦联制。虽然当时信奉天主教的居民占绝大多数，但索洛图恩州没有在 1845 年加入天主教分离运动联盟（Sonderbund）。此后，联邦宪法在 1848 年及 1874 年都在此州获得通过。现行于此州的宪法可追溯至 1887 年，并在 1895 年被彻底修订。",
+  "timeline": [
+    {
+      "period": "1481年",
+      "event": "加入瑞士邦联。",
+      "source": "https://zh.wikipedia.org/wiki/索洛图恩州"
+    },
+    {
+      "period": "1798年",
+      "event": "至 1803 年间被拿破仑建立的赫尔维蒂共和国所管治。",
+      "source": "https://zh.wikipedia.org/wiki/索洛图恩州"
+    },
+    {
+      "period": "1845年",
+      "event": "虽以天主教居民为主，索洛图恩州没有加入天主教分离运动联盟（Sonderbund）。",
+      "source": "https://zh.wikipedia.org/wiki/索洛图恩州"
+    },
+    {
+      "period": "1887年",
+      "event": "现行州宪法可追溯至此年，并在 1895 年被彻底修订。",
+      "source": "https://zh.wikipedia.org/wiki/索洛图恩州"
+    }
+  ],
+  "layout": "索洛图恩州位于瑞士西北部，南面与伯尔尼州接壤，西接汝拉州，东邻阿尔高州，北界巴塞尔乡村半州。此州有两个区是外飞地，一面与法国接壤，另一面被巴塞尔乡村半州包围。州内主要的水系为阿勒河及其支流，流经的地方地势大致平坦，但州境也包含了一部分汝拉山脉的山脚。全州总面积为 791 平方公里，在全国 26 州中排名第 16 位；2005 年，本来的十个区域合并为五个选区（Amtei），此后固有的十个区域只有统计上的意义，五个选区内辖下共 125 个市。",
+  "customs": "此州的居民大部分操德语，约六成人口信奉罗马天主教，其余多数是新教徒。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-SO-001",
+      "name": "Bucheggberg"
+    },
+    {
+      "adcode": "CH-SO-002",
+      "name": "Gäu"
+    },
+    {
+      "adcode": "CH-SO-003",
+      "name": "Gösgen"
+    },
+    {
+      "adcode": "CH-SO-004",
+      "name": "Lebern"
+    },
+    {
+      "adcode": "CH-SO-005",
+      "name": "奥尔滕"
+    },
+    {
+      "adcode": "CH-SO-006",
+      "name": "索洛图恩"
+    },
+    {
+      "adcode": "CH-SO-007",
+      "name": "Thal"
+    },
+    {
+      "adcode": "CH-SO-008",
+      "name": "蒂尔斯泰因"
+    },
+    {
+      "adcode": "CH-SO-009",
+      "name": "Wasseramt"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "索洛图恩州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/索洛图恩州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

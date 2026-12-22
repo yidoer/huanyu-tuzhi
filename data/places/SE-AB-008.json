@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-AB-008",
+  "name": "纳卡市镇",
+  "alias": "Nacka",
+  "level": "city",
+  "parent": "SE-AB",
+  "center": [
+    18.2313,
+    59.2923
+  ],
+  "status": "草稿",
+  "summary": "纳卡市镇（）是瑞典中东部斯德哥尔摩省的一个市镇。其治所位于。纳卡市镇位于瑞典首都斯德哥尔摩之东，该市镇的西部被认为是斯德哥尔摩城区的郊区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "纳卡市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E5%8D%A1%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

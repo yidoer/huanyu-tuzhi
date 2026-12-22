@@ -1,0 +1,186 @@
+{
+  "adcode": "CH-FR",
+  "name": "Fribourg",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    7.0741,
+    46.7191
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士西部，面积 1,670.8 平方千米，2024 年常住人口 346,674，首府弗里堡，是瑞士面积第八大的州。法语区与德语区在此交汇，三分之二人口讲法语，为瑞士仅有的三个法定双语州之一；南部是阿尔卑斯山前部山地，北部属瑞士高原。",
+  "stats": {
+    "首府": "弗里堡",
+    "面积": "1,670.8 平方千米",
+    "人口": "346,674（2024 年 12 月 31 日）",
+    "加入联邦": "1481 年",
+    "官方语言": "法语、德语"
+  },
+  "climate": {
+    "气候类型": "温带大陆性气候（柯本气候分类 Dfb）",
+    "总体特征": "冬季相对严寒，居民区 1 月平均最低气温为 -8.5℃；夏季气候温和，8 月平均最高气温 23℃。州内前阿尔卑斯山区气候随海拔升高明显变差；山脉阻隔湿润气流，因此州南部降水相对充沛；大部分区域地处高原，盆地漏斗地形会加剧干冷北风，反气旋天气阶段常刮强劲的干冷北风，前阿尔卑斯山区还会间歇性受到焚风影响。"
+  },
+  "admin": "",
+  "history": "1157 年，哲林根家族的贝托尔德四世公爵建立弗里堡城。13 世纪，弗里堡城逐步摆脱宗主（先是基堡家族，后是哈布斯堡、萨伏依家族）的管控，逐步凌驾于周边一众小城之上。勃艮第战争期间，弗里堡、格鲁耶尔伯爵领地与洛桑主教辖区结成同盟，站在瑞士邦联一方；1481 年，弗里堡正式加入瑞士邦联。\n\n宗教改革爆发之际，该州选择坚守天主教信仰。1524 年，州政府强制全体民众宣誓信奉天主教，拒不服从者一律驱逐出境。1536 年，趁伯尔尼出兵入侵沃州之机，弗里堡顺势攻占罗蒙、阿塔朗、比勒与沙泰勒圣但尼，将这片区域划为直属官辖区；1555 年又吞并格鲁耶尔伯国下半区。至此，弗里堡州如今的疆域轮廓在 16 世纪中叶基本成型。\n\n1798 年 3 月 2 日，法国大革命军队攻入弗里堡，当地旧制度就此覆灭。1803 年《调解法案》颁布后，弗里堡恢复原有州界，这片疆界自此延续至今；因深得拿破仑赏识，弗里堡与伯尔尼、苏黎世、卢塞恩、巴塞尔、索洛图恩一同获得主政州资格。1847 年分离同盟战争爆发，杜福尔将军率领联邦军队将弗里堡定为首要进攻目标，仅经过三日作战，弗里堡便宣告陷落。1848 年上台的激进派政府将全州重新划分为七个行政区，即如今沿用至今的七大区；2004 年，弗里堡州正式颁布全新州宪法。",
+  "timeline": [
+    {
+      "period": "1157年",
+      "event": "哲林根家族的贝托尔德四世公爵建立弗里堡城。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "period": "1481年",
+      "event": "弗里堡正式加入瑞士邦联。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "period": "1524年",
+      "event": "州政府强制全体民众宣誓信奉天主教，拒不服从者一律驱逐出境。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "period": "1536年",
+      "event": "攻占罗蒙、阿塔朗、比勒与沙泰勒圣但尼，划为直属官辖区。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "period": "1798年3月2日",
+      "event": "法国大革命军队攻入弗里堡，当地旧制度就此覆灭。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "period": "1847年",
+      "event": "分离同盟战争中弗里堡陷落，随后全新的治理体系取而代之。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    }
+  ],
+  "layout": "弗里堡州通常可被分为两个自然区域：西部和北部地区属于瑞士高原，南部地区属于弗里堡州阿尔卑斯山前部山地。最高点位于该州南部的瓦尼勒努瓦尔山，海拔 2,389 米；最低点位于纳沙泰尔湖，海拔 430 米。州境西部和南部与沃州接壤，东部与伯尔尼州相邻，北部与纳沙泰尔州以纳沙泰尔湖为界。全州划分为布鲁瓦、格拉讷、格鲁耶尔、湖区、萨讷、森瑟、韦韦斯七个行政区，2026 年共有 119 个市镇。",
+  "customs": "弗里堡州是双语州，官方语言为法语和德语；2016 年居民日常使用语言中法语占 68.4%、德语占 26.2%、意大利语占 2.3%、英语占 2.9%，德语居民日常主要使用阿勒曼尼方言，书面、教学及官方公务场景统一使用瑞士标准德语。当地天主教传统深厚，1524 年州政府曾强制全体民众宣誓信奉天主教。合唱传统尤为突出：全州平均每 35 人就有一名加入正规合唱团的演唱者，弗里堡合唱联盟旗下汇聚近 7,200 名歌手，分属 234 支固定合唱团体，1992 年起弗里堡合唱之家（Cantorama）落户尧恩镇一座旧教堂内。",
+  "sights": [
+    {
+      "name": "弗里堡圣尼古拉大教堂",
+      "level": "宗教建筑",
+      "where": "弗里堡市",
+      "desc": "弗里堡市的主教座堂，是州内宗教建筑的代表之一。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "name": "格吕耶尔城堡",
+      "level": "古堡",
+      "where": "格鲁耶尔区",
+      "desc": "完整展现八个世纪以来建筑、历史与文化变迁的古堡。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "name": "比勒城堡",
+      "level": "古堡",
+      "where": "比勒",
+      "desc": "州内保存下来的古堡之一，与格吕耶尔城堡同属当地建筑遗产。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "name": "格吕耶尔HR吉格博物馆",
+      "level": "博物馆",
+      "where": "格吕耶尔",
+      "desc": "专门展出《异形》创作者汉斯·鲁迪·吉格的全部艺术作品。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "name": "格莱泰朗史前湖畔村落",
+      "level": "史前遗址",
+      "where": "格莱泰朗",
+      "desc": "瑞士独一无二的新石器史前建筑复原遗址，游客可通过实操体验先民手工艺与湖畔居民的生活方式。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "name": "凯尔泽斯蝴蝶园",
+      "level": "温室园区",
+      "where": "凯尔泽斯",
+      "desc": "场馆为直径 40 米、最高点 14 米的圆形温室剧场，园内栖息六十余种全球热带蝴蝶。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    }
+  ],
+  "people": [
+    {
+      "name": "贝托尔德四世",
+      "era": "12世纪",
+      "note": "哲林根家族公爵，1157 年建立弗里堡城。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "name": "彼得·卡尼修斯",
+      "era": "16世纪",
+      "note": "耶稣会教士，1580 年定居弗里堡，主导推动了当地印刷业与教育事业的发展。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    },
+    {
+      "name": "约瑟夫·博韦",
+      "era": "19–20世纪",
+      "note": "神父（1879–1951），将全州各地分散的歌唱力量凝聚起来，长期主导当地的合唱文化生活。",
+      "source": "https://zh.wikipedia.org/wiki/弗里堡州"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "前阿尔卑斯山麓奶酪",
+      "note": "弗里堡州前阿尔卑斯山麓一带奶酪产业蓬勃发展，沙尔梅、格朗维拉尔等地诞生了世代经营奶酪产业的豪门世家，发展巅峰出现在 18 世纪上半叶。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "CH-FR-001",
+      "name": "La Broye"
+    },
+    {
+      "adcode": "CH-FR-002",
+      "name": "La Glâne"
+    },
+    {
+      "adcode": "CH-FR-003",
+      "name": "La Gruyère"
+    },
+    {
+      "adcode": "CH-FR-004",
+      "name": "La Sarine"
+    },
+    {
+      "adcode": "CH-FR-005",
+      "name": "La Veveyse"
+    },
+    {
+      "adcode": "CH-FR-006",
+      "name": "Lac"
+    },
+    {
+      "adcode": "CH-FR-007",
+      "name": "Sense"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗里堡州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗里堡州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

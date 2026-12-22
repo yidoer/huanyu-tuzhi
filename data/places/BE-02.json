@@ -1,0 +1,135 @@
+{
+  "adcode": "BE-02",
+  "name": "弗拉芒大区",
+  "alias": "Vlaams Gewest",
+  "level": "province",
+  "parent": "056",
+  "center": [
+    4.2351,
+    51.0366
+  ],
+  "status": "草稿",
+  "summary": "比利时三个大区之一，通行荷兰语，常以对应地区“佛兰德”称之。面积 13,625 平方千米，约占全国陆地面积的 44%，2020 年 1 月 1 日人口 6,629,143，是欧洲人口密度最高的地区之一。首府布鲁塞尔并不属于该大区。",
+  "stats": {
+    "首府": "布鲁塞尔（不属该大区）",
+    "面积": "13,625 平方千米",
+    "人口": "6,629,143（2020 年 1 月 1 日）",
+    "官方语言": "荷兰语",
+    "成立": "1980 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1970 年 12 月 24 日，《比利时宪法》将比利时划分为三个大区：弗拉芒大区、瓦隆大区与布鲁塞尔大区。1980 年，《关于机构改革的特别法》颁布，弗拉芒大区正式成为管理佛兰德的行政机构。\n\n弗拉芒大区成立后，即将宪法权限移交予弗拉芒社群，即由弗拉芒社群治理。弗拉芒议会和弗拉芒政府代表全体弗拉芒人，不仅包括居住在佛兰德的弗拉芒人，还包括居住在布鲁塞尔首都大区的弗拉芒人；议会成员也包括后者选出的代表，但他们在进行与大区事务相关的议案投票时没有投票权。",
+  "timeline": [
+    {
+      "period": "1970年12月24日",
+      "event": "《比利时宪法》将比利时划分为三个大区：弗拉芒大区、瓦隆大区与布鲁塞尔大区。",
+      "source": "https://zh.wikipedia.org/wiki/弗拉芒大区"
+    },
+    {
+      "period": "1980年",
+      "event": "《关于机构改革的特别法》颁布，弗拉芒大区正式成为管理佛兰德的行政机构。",
+      "source": "https://zh.wikipedia.org/wiki/弗拉芒大区"
+    },
+    {
+      "period": "2020年1月1日",
+      "event": "大区人口为 6,629,143 人；大区下分 5 个省、22 个区与 300 个市镇。",
+      "source": "https://zh.wikipedia.org/wiki/弗拉芒大区"
+    }
+  ],
+  "layout": "位于比利时北半部，面积 13,625 平方千米（约占全国陆地面积的 44%），下分 5 个省、22 个区与 300 个市镇。五省及其首府、2020 年 1 月 1 日人口为：安特卫普（安特卫普，1,869,730）、林堡（哈瑟尔特，877,370）、东佛兰德（根特，1,525,255）、弗拉芒布拉班特（鲁汶，1,155,843）、西佛兰德（布鲁日，1,200,945）。人口最稠密的“弗拉芒钻石”包括安特卫普、根特、鲁汶与梅赫伦，约 550 万人居住。交通方面，弗拉芒政府运营的德莱恩（De Lijn）提供公共汽车与有轨电车，铁路由比利时国家铁路（NMBS）运营，政府负责约 500 公里大区道以及约 900 公里高速公路。",
+  "customs": "官方语言是荷兰语，地方语言有西弗拉芒方言、东弗拉芒方言、布拉班特方言和林堡语；在布鲁塞尔首都大区周围以及靠近瓦隆大区的“语言便利市镇”内，法语可因特定的行政管理目的而被使用。弗拉芒社群节日为 7 月 11 日，区歌为《弗拉芒之狮》。",
+  "sights": [
+    {
+      "name": "安特卫普",
+      "level": "城市",
+      "where": "安特卫普省",
+      "desc": "该大区最大的城市，2018 年人口 523,248，也是安特卫普省首府。",
+      "source": "https://zh.wikipedia.org/wiki/弗拉芒大区"
+    },
+    {
+      "name": "根特",
+      "level": "城市",
+      "where": "东佛兰德省",
+      "desc": "2018 年人口 260,341，为大区第二大城市，也是东佛兰德省首府。",
+      "source": "https://zh.wikipedia.org/wiki/弗拉芒大区"
+    },
+    {
+      "name": "布鲁日",
+      "level": "城市",
+      "where": "西佛兰德省",
+      "desc": "2018 年人口 118,284，为西佛兰德省首府。",
+      "source": "https://zh.wikipedia.org/wiki/弗拉芒大区"
+    },
+    {
+      "name": "鲁汶",
+      "level": "城市",
+      "where": "弗拉芒布拉班特省",
+      "desc": "2018 年人口 101,396，为弗拉芒布拉班特省首府。",
+      "source": "https://zh.wikipedia.org/wiki/弗拉芒大区"
+    }
+  ],
+  "people": [
+    {
+      "name": "扬·扬邦",
+      "era": "2019 年",
+      "note": "新弗拉芒人联盟（N-VA）成员，2019 年任弗拉芒政府主席。",
+      "source": "https://zh.wikipedia.org/wiki/弗拉芒大区"
+    },
+    {
+      "name": "利斯贝特·霍曼斯",
+      "era": "2019 年",
+      "note": "新弗拉芒人联盟（N-VA）成员，2019 年任弗拉芒议会议长。",
+      "source": "https://zh.wikipedia.org/wiki/弗拉芒大区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BE-02-001",
+      "name": "安特卫普省"
+    },
+    {
+      "adcode": "BE-02-002",
+      "name": "林堡省"
+    },
+    {
+      "adcode": "BE-02-003",
+      "name": "东佛兰德省"
+    },
+    {
+      "adcode": "BE-02-004",
+      "name": "弗拉芒布拉班特省"
+    },
+    {
+      "adcode": "BE-02-005",
+      "name": "西佛兰德省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BEL ADM1（Eurostat- European Commission，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BEL ADM2（Statistics Belgium，2015；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗拉芒大区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗拉芒大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

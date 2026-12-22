@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-13-003",
+  "name": "尤卡",
+  "alias": "Juuka",
+  "level": "city",
+  "parent": "FI-13",
+  "center": [
+    29.1832,
+    63.2078
+  ],
+  "status": "草稿",
+  "summary": "尤卡（）是芬兰北卡累利阿区的市镇，位于该国东部，距离约恩苏75公里，始建于1868年，面积1,847平方公里，2013年人口5,355，人口密度为每平方公里3.57人。",
+  "stats": {
+    "面积": "1,847 平方千米",
+    "人口": "5,355 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尤卡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E5%8D%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

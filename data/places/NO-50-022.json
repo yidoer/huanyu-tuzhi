@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-50-022",
+  "name": "奈略松",
+  "alias": "Nærøysund",
+  "level": "city",
+  "parent": "NO-50",
+  "center": [
+    11.6592,
+    64.9032
+  ],
+  "status": "草稿",
+  "summary": "奈略松（）是挪威特伦德拉格郡的市镇，行政中心为两个同等地位的镇和镇。市镇面积为1,346.18平方公里，2023年时人口数量为9,890人。",
+  "stats": {
+    "面积": "1,346 平方千米",
+    "人口": "9,890 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奈略松 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%88%E7%95%A5%E6%9D%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

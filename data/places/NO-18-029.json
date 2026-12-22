@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-18-029",
+  "name": "勒德于",
+  "alias": "Rødøy",
+  "level": "city",
+  "parent": "NO-18",
+  "center": [
+    13.4241,
+    66.5722
+  ],
+  "status": "草稿",
+  "summary": "勒德于（）是挪威诺尔兰郡的一个市镇，行政中心为沃加霍尔门村。市镇面积为711.28平方公里，2023年人口数量为1,139人。",
+  "stats": {
+    "面积": "711.28 平方千米",
+    "人口": "1,139 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "勒德于 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8B%92%E5%BE%B7%E4%BA%8E",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

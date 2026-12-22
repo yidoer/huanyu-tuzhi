@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-16-001",
+  "name": "阿里列",
+  "alias": "Arilje Municipality",
+  "level": "city",
+  "parent": "RS-16",
+  "center": [
+    20.0419,
+    43.6834
+  ],
+  "status": "草稿",
+  "summary": "阿里列是塞尔维亚的城镇，由兹拉提波尔州负责管辖，位于该国西部，距离首府乌日策36公里，面积349平方公里，海拔高度330米，每年平均降雨量约900毫米，2011年人口6,762。",
+  "stats": {
+    "面积": "349 平方千米",
+    "人口": "6,762 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿里列 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%E5%88%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

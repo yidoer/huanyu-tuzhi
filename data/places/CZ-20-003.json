@@ -1,0 +1,36 @@
+{
+  "adcode": "CZ-20-003",
+  "name": "克拉德诺区",
+  "alias": "Kladno",
+  "level": "city",
+  "parent": "CZ-20",
+  "center": [
+    14.0888,
+    50.2033
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-26"
+}

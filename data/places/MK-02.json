@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-02",
+  "name": "Arachinovo",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.591,
+    42.0439
+  ],
+  "status": "草稿",
+  "summary": "阿拉契诺沃市镇是北马其顿共和国北部的一个市镇，属斯科普里统计区，行政中心为阿拉契诺沃村。市镇总面积 31.3 平方公里，2002 年总人口 11,992 人。西临斯科普里市，北邻利普科沃市镇，东邻库马诺沃市镇，南邻彼得罗韦茨市镇。",
+  "stats": {
+    "统计区": "斯科普里统计区",
+    "行政中心": "阿拉契诺沃村",
+    "面积": "31.3 平方公里",
+    "人口": "11,992（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "该市镇为乡村市镇，即市镇内所有居民点均为村庄，共辖 5 个居民点。条目所列四邻为：西临斯科普里市，北邻利普科沃市镇，东邻库马诺沃市镇，南邻彼得罗韦茨市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿拉契诺沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿拉契诺沃市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

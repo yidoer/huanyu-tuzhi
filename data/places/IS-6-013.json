@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-6-013",
+  "name": "辛盖亚乡",
+  "alias": "Þingeyjarsveit",
+  "level": "city",
+  "parent": "IS-6",
+  "center": [
+    -17.5843,
+    65.3274
+  ],
+  "status": "草稿",
+  "summary": "辛盖亚乡（）是冰岛东北区的市镇。市镇面积为12,021平方公里，人口数量为1,393人（2023年）。该市镇成立于2002年6月9日，由四个区域合并而成。",
+  "stats": {
+    "面积": "12,021 平方千米",
+    "人口": "1,393 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "辛盖亚乡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E7%9B%96%E4%BA%9A%E4%B9%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

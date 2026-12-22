@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-ST-005",
+  "name": "德绍-罗斯劳",
+  "alias": "Dessau-Roßlau, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-ST",
+  "center": [
+    12.231,
+    51.8537
+  ],
+  "status": "草稿",
+  "summary": "德绍-罗斯劳（，）是德国萨克森-安哈尔特州的一座非县辖城市，居民数量位列哈勒、马格德堡之后，排名第三。位于大城市哈勒西南40公里、莱比锡约正南52公里、马格德堡西北65公里。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德绍-罗斯劳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%BB%8D-%E7%BD%97%E6%96%AF%E5%8A%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

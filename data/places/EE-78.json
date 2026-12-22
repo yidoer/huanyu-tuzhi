@@ -1,0 +1,70 @@
+{
+  "adcode": "EE-78",
+  "name": "塔尔图县",
+  "alias": "Tartu maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    26.7413,
+    58.3678
+  ],
+  "status": "草稿",
+  "summary": "塔尔图县是爱沙尼亚东南部的一个县，东隔佩普西湖（楚德湖）与俄罗斯相望，相邻县包括珀尔瓦县、瓦尔加县、维尔扬迪县和约格瓦县。面积 3,349.30 平方千米，2021 年人口 153,859 人。首府塔尔图。",
+  "stats": {
+    "首府": "塔尔图",
+    "面积": "3,349.30 平方千米",
+    "人口": "153,859（2021 年）",
+    "位置": "东隔佩普西湖（楚德湖）与俄罗斯相望",
+    "市镇数": "8（1 个城市型、7 个乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2017 年爱沙尼亚行政改革之前，塔尔图县划分为 3 个城市型市镇和 18 个乡村型市镇。改革后，约格瓦县的两个市镇（帕拉和塔比韦雷）的整体部分，以及瓦尔加县两个市镇（帕卢佩拉和普卡）的部分区域并入塔尔图县；而原梅克西市镇的大部分区域则并入珀尔瓦县的赖皮纳市镇。",
+  "timeline": [
+    {
+      "period": "2017 年",
+      "event": "爱沙尼亚行政改革：约格瓦县的帕拉、塔比韦雷整体与瓦尔加县的帕卢佩拉、普卡部分区域并入塔尔图县；原梅克西市镇大部分区域并入珀尔瓦县赖皮纳市镇。",
+      "source": "https://zh.wikipedia.org/wiki/塔尔图县"
+    }
+  ],
+  "layout": "塔尔图县位于爱沙尼亚东南部，东隔佩普西湖（楚德湖）与俄罗斯相望，相邻县包括珀尔瓦县、瓦尔加县、维尔扬迪县和约格瓦县，首府为塔尔图。全县划分为一个城市型市镇（塔尔图市，2018 年人口 99,429 人，面积 154 平方千米）和 7 个乡村型市镇：埃尔瓦、坎比亚、卡斯特雷、卢尼亚、讷奥、佩普西埃雷、塔尔图市镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "爱沙尼亚国家博物馆",
+      "level": "博物馆",
+      "where": "塔尔图",
+      "desc": "条目信息框图所载的爱沙尼亚国家博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/塔尔图县"
+    },
+    {
+      "name": "塔尔图",
+      "level": "首府",
+      "where": "塔尔图县",
+      "desc": "塔尔图县首府，县内城市型市镇，2018 年人口 99,429 人。",
+      "source": "https://zh.wikipedia.org/wiki/塔尔图县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "塔尔图县",
+      "url": "https://zh.wikipedia.org/wiki/塔尔图县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

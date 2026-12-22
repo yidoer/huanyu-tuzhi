@@ -1,0 +1,88 @@
+{
+  "adcode": "IE-TA",
+  "name": "蒂珀雷里郡",
+  "alias": "Tipperary",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -7.958,
+    52.6433
+  ],
+  "status": "草稿",
+  "summary": "蒂珀雷里郡俗称「首要之郡」，位于爱尔兰岛南部，历史上属芒斯特省。面积 4,303 平方公里，2006 年人口 149,040 人；1898 年分为南北两郡，2014 年重新归一，两部分旧郡治分别为尼纳与克朗梅尔。",
+  "stats": {
+    "郡治": "北：尼纳；南：克朗梅尔",
+    "面积": "4,303 平方千米",
+    "人口": "149,040（2006 年）",
+    "2011 年人口": "158,754",
+    "省份": "芒斯特"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上属芒斯特省。1898 年分为南、北两个蒂珀雷里郡，2014 年两郡归为一郡。",
+  "timeline": [
+    {
+      "period": "1898 年",
+      "event": "蒂珀雷里分为南蒂珀雷里郡与北蒂珀雷里郡。",
+      "source": "https://zh.wikipedia.org/wiki/蒂珀雷里郡"
+    },
+    {
+      "period": "2014 年",
+      "event": "南北两郡重新归一。",
+      "source": "https://zh.wikipedia.org/wiki/蒂珀雷里郡"
+    }
+  ],
+  "layout": "位于爱尔兰岛南部。南北两部分的郡治分别为尼纳与克朗梅尔，车辆牌照亦分作 TN（北）与 TS（南）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-TA-001",
+      "name": "Carrick-on-Suir"
+    },
+    {
+      "adcode": "IE-TA-002",
+      "name": "克郎莫尔"
+    },
+    {
+      "adcode": "IE-TA-003",
+      "name": "尼纳"
+    },
+    {
+      "adcode": "IE-TA-004",
+      "name": "瑟勒斯"
+    },
+    {
+      "adcode": "IE-TA-005",
+      "name": "Tipperary—Cahir—Cashel"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂珀雷里郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蒂珀雷里郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

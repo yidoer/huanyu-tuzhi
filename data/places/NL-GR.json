@@ -1,0 +1,176 @@
+{
+  "adcode": "NL-GR",
+  "name": "格罗宁根省",
+  "alias": "Groningen",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    6.7314,
+    53.2602
+  ],
+  "status": "草稿",
+  "summary": "格罗宁根省位于荷兰东北部，东邻德国下萨克森州，南接德伦特省，西靠弗里斯兰省，北濒瓦登海，首府格罗宁根。总面积 2,960 平方公里，2006 年人口 574,042 人。全省约 80% 的土地用于农业，大部分地区在海平面以下。",
+  "stats": {
+    "首府": "格罗宁根",
+    "面积": "总面积 2,960 平方公里（土地 2,325、水域 635 平方公里），全国第七大省",
+    "人口": "574,042（2006 年），密度 246 人/平方千米",
+    "宗教": "基督新教 29%、天主教 7%（1999 年）",
+    "市镇数": "10 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "公元 785 年左右，属于弗里西亚一部分的格罗宁根成为法兰克帝国领土，查理大帝指派 Saint Ludger 负责该地的基督教化。11 世纪，当时的格罗宁根市是德伦特的一个小村，属于乌得勒支采邑主教区，而格罗宁根省大部分地区则属明斯特教区管辖。中世纪时，格罗宁根成为城邦。\n\n1500 年左右，马克西米连一世将格罗宁根和弗里斯兰给予萨克森公爵亚伯特。1514 至 1515 年，格罗宁根成为海尔德公国，1535 年成为哈布斯堡王朝的荷兰领地。1594 年，荷兰共和国攻占格罗宁根，从此格罗宁根成为荷兰的一部分。\n\n在 19 世纪与 20 世纪，东格罗宁根的阶级斗争特别激烈。或许不是巧合，格罗宁根的贝尔塔也出现了荷兰唯一一位共产党籍的市长哈内克·雅赫尔斯玛。",
+  "timeline": [
+    {
+      "period": "785 年左右",
+      "event": "属于弗里西亚一部分的格罗宁根成为法兰克帝国领土，查理大帝指派 Saint Ludger 负责该地的基督教化。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "period": "11 世纪",
+      "event": "格罗宁根市是德伦特的一个小村，属乌得勒支采邑主教区，省大部分地区则由明斯特教区管辖。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "period": "1500 年左右",
+      "event": "马克西米连一世将格罗宁根和弗里斯兰给予萨克森公爵亚伯特。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "period": "1535 年",
+      "event": "格罗宁根成为哈布斯堡王朝的荷兰领地（1514 至 1515 年曾成为海尔德公国）。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "period": "1594 年",
+      "event": "荷兰共和国攻占格罗宁根，从此格罗宁根成为荷兰的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "period": "1959 年",
+      "event": "斯洛赫特伦附近的格罗宁根天然气田被发现，是欧洲最大、世界第十大天然气田。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    }
+  ],
+  "layout": "格罗宁根省位于荷兰东北部，东邻德国下萨克森州、南接德伦特省、西靠弗里斯兰省、北濒瓦登海。总面积 2,960 平方公里，土地平坦，大部分地区在海平面以下，约 80% 的土地用于农业。经济以农业为主，斯洛赫特伦附近有大型天然气田；首府格罗宁根市一直是荷兰北部的贸易和工业中心，众多欧洲著名企业在此设立总部和办事处。全省分为埃姆斯代尔塔、格罗宁根、海特霍赫兰、中格罗宁根、佩克拉、斯洛赫特伦、斯塔茨卡纳尔、芬丹、韦斯特夸蒂尔、韦斯特沃尔德 10 个市镇，其中埃姆斯代尔塔于 2021 年 1 月 1 日由阿平厄丹、代尔夫宰尔、洛珀瑟姆合并而成。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "格罗宁根",
+      "level": "首府",
+      "where": "省境北部",
+      "desc": "格罗宁根省首府，一直是荷兰北部的贸易和工业中心，众多欧洲著名企业在此设立总部和办事处。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "name": "格罗宁根天然气田",
+      "level": "天然气田",
+      "where": "斯洛赫特伦附近",
+      "desc": "1959 年发现，是欧洲最大的天然气田，也是世界第十大天然气田。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "name": "贝尔塔",
+      "level": "村庄",
+      "where": "东格罗宁根",
+      "desc": "荷兰唯一一位共产党籍市长哈内克·雅赫尔斯玛出自此地。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "name": "瓦登海",
+      "level": "海域",
+      "where": "省境北面",
+      "desc": "格罗宁根省北濒瓦登海。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    }
+  ],
+  "people": [
+    {
+      "name": "阿贝尔·塔斯曼",
+      "era": "年代不详",
+      "note": "探险家。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "name": "哈内克·雅赫尔斯玛",
+      "era": "19—20 世纪",
+      "note": "荷兰唯一一位共产党籍的市长，在贝尔塔任职。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    },
+    {
+      "name": "Aletta Jacobs",
+      "era": "年代不详",
+      "note": "荷兰第一位研究医学的女性。",
+      "source": "https://zh.wikipedia.org/wiki/格罗宁根省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-GR-001",
+      "name": "埃姆斯代尔塔"
+    },
+    {
+      "adcode": "NL-GR-002",
+      "name": "Groningen"
+    },
+    {
+      "adcode": "NL-GR-003",
+      "name": "海特霍赫兰"
+    },
+    {
+      "adcode": "NL-GR-004",
+      "name": "中部格罗宁根"
+    },
+    {
+      "adcode": "NL-GR-005",
+      "name": "Oldambt"
+    },
+    {
+      "adcode": "NL-GR-006",
+      "name": "佩克拉"
+    },
+    {
+      "adcode": "NL-GR-007",
+      "name": "Stadskanaal"
+    },
+    {
+      "adcode": "NL-GR-008",
+      "name": "Veendam"
+    },
+    {
+      "adcode": "NL-GR-009",
+      "name": "Westerkwartier"
+    },
+    {
+      "adcode": "NL-GR-010",
+      "name": "Westerwolde"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格罗宁根省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/格罗宁根省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

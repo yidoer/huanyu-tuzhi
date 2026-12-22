@@ -1,0 +1,101 @@
+{
+  "adcode": "FI-02",
+  "name": "South Karelia",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    28.3783,
+    61.2013
+  ],
+  "status": "草稿",
+  "summary": "芬兰东南部的行政区，原属南芬兰省，东面与俄罗斯接壤。面积 6,872.13 平方千米，2021 年 6 月人口 126,282 人，区府为拉彭兰塔。全区下分伊马特拉次区与拉彭兰塔次区两个次区，共辖九个市镇。",
+  "stats": {
+    "区府": "拉彭兰塔",
+    "面积": "6,872.13 平方千米",
+    "人口": "126,282（2021 年 6 月）",
+    "市镇": "9 个（分属两个次区）",
+    "区鸟": "欧歌鸲"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于芬兰东南部，东面与俄罗斯相邻，原隶属南芬兰省。全区面积 6,872 平方公里，下分为伊马特拉次区与拉彭兰塔次区两个次区，共辖九个市镇，其中伊马特拉与拉彭兰塔使用“城市”称呼，区府即拉彭兰塔。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "伊马特拉国家旅馆",
+      "level": "历史建筑",
+      "where": "伊马特拉",
+      "desc": "位于伊马特拉的旅馆建筑，为该区条目的题图。",
+      "source": "https://zh.wikipedia.org/wiki/南卡累利阿區"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-02-001",
+      "name": "伊马特拉"
+    },
+    {
+      "adcode": "FI-02-002",
+      "name": "拉彭兰塔"
+    },
+    {
+      "adcode": "FI-02-003",
+      "name": "莱米 (芬兰)"
+    },
+    {
+      "adcode": "FI-02-004",
+      "name": "卢迈基"
+    },
+    {
+      "adcode": "FI-02-005",
+      "name": "帕里卡拉"
+    },
+    {
+      "adcode": "FI-02-006",
+      "name": "劳特耶尔维"
+    },
+    {
+      "adcode": "FI-02-007",
+      "name": "鲁奥科拉赫蒂"
+    },
+    {
+      "adcode": "FI-02-008",
+      "name": "萨维泰帕莱"
+    },
+    {
+      "adcode": "FI-02-009",
+      "name": "泰帕尔萨里"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南卡累利阿区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南卡累利阿區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "PT-13-008",
+  "name": "马库-迪卡纳韦济什",
+  "alias": "Marco de Canaveses",
+  "level": "city",
+  "parent": "PT-13",
+  "center": [
+    -8.1877,
+    41.1783
+  ],
+  "status": "草稿",
+  "summary": "马库-迪卡纳韦济什（，）是葡萄牙的一座城市，2021年有人口49,546人。",
+  "stats": {
+    "人口": "49,546 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "马库-迪卡纳韦济什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%BA%93-%E8%BF%AA%E5%8D%A1%E7%BA%B3%E9%9F%A6%E6%B5%8E%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-038",
+  "name": "雷克灵豪森县",
+  "alias": "Recklinghausen",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    7.1592,
+    51.6725
+  ],
+  "status": "草稿",
+  "summary": "雷克灵豪森县（Kreis Recklinghausen）是德国北莱茵-威斯特法伦州北部的一个县，隶属于明斯特行政区，首府雷克灵豪森。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雷克灵豪森县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9B%B7%E5%85%8B%E7%81%B5%E8%B1%AA%E6%A3%AE%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

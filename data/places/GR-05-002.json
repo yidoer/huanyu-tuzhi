@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-05-002",
+  "name": "泽斯卡蒂",
+  "alias": "Deskati",
+  "level": "city",
+  "parent": "GR-05",
+  "center": [
+    21.7015,
+    39.9096
+  ],
+  "status": "草稿",
+  "summary": "泽斯卡蒂（）是希腊西马其顿大区格雷韦纳专区的市镇。市镇面积为431.638平方公里，2021年人口数量为5,155人。现今范围的市镇设立于2011年地方政府改革中，由原两个市镇（泽斯卡蒂和哈夏）合并而成，原市镇则成为此市镇的两个市区。",
+  "stats": {
+    "面积": "431.638 平方千米",
+    "人口": "5,155 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "泽斯卡蒂 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%BD%E6%96%AF%E5%8D%A1%E8%92%82",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

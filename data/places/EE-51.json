@@ -1,0 +1,70 @@
+{
+  "adcode": "EE-51",
+  "name": "耶尔瓦县",
+  "alias": "Järva maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    25.6587,
+    58.9175
+  ],
+  "status": "草稿",
+  "summary": "耶尔瓦县是爱沙尼亚中部的一个县，首府派德。信息框所载面积 2,674.14 平方千米（正文另作 2,623 平方千米），2021 年人口 29,844 人。全县划分为 3 个市镇，其中 2 个乡村型、1 个城市型。",
+  "stats": {
+    "首府": "派德",
+    "面积": "2,674.14 平方千米（信息框）；正文另作 2,623 平方千米",
+    "人口": "29,844（2021 年）",
+    "市镇数": "3（2 个乡村型、1 个城市型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "耶尔瓦县位于爱沙尼亚中部，首府为派德。全县划分为 3 个市镇：乡村型的耶尔瓦（2018 年人口 9,121 人，面积 1,223 平方千米）、城市型的派德（10,898 人，443 平方千米）、乡村型的蒂里（11,063 人，1,009 平方千米）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "派德市政厅",
+      "level": "市政建筑",
+      "where": "派德",
+      "desc": "条目信息框图所载的派德市政厅。",
+      "source": "https://zh.wikipedia.org/wiki/耶爾瓦縣"
+    },
+    {
+      "name": "卡特达加沼泽",
+      "level": "沼泽",
+      "where": "耶尔瓦县",
+      "desc": "条目图集所载沼泽景观，可见欧洲赤松。",
+      "source": "https://zh.wikipedia.org/wiki/耶爾瓦縣"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "耶尔瓦县",
+      "url": "https://zh.wikipedia.org/wiki/耶尔瓦县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "耶爾瓦縣",
+      "url": "https://zh.wikipedia.org/wiki/耶爾瓦縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

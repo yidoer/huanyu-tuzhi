@@ -1,0 +1,84 @@
+{
+  "adcode": "RS-02",
+  "name": "中巴纳特区",
+  "alias": "Central Banat District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    20.4982,
+    45.4628
+  ],
+  "status": "草稿",
+  "summary": "中巴纳特区是塞尔维亚伏伊伏丁那自治省东部的行政区，行政中心为兹雷尼亚宁。该区东邻罗马尼亚，西临蒂萨河，南邻贝尔格莱德，行政区面积为3,256平方公里，2020年人口数量为157,711人。全区包括一个城市和四个市镇，共55个聚居地。",
+  "stats": {
+    "行政中心": "兹雷尼亚宁",
+    "面积": "3,256 平方公里",
+    "人口": "157,711（2020 年）",
+    "人口密度": "48.4 人/平方公里",
+    "下辖": "1 个城市、4 个市镇，55 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "中巴纳特区的范围包括一个城市和四个市镇：兹雷尼亚宁（城市）、新贝切伊、新茨尔尼亚、塞查尼、日蒂什泰。全区共有55个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-02-001",
+      "name": "新茨尔尼亚"
+    },
+    {
+      "adcode": "RS-02-002",
+      "name": "Novi Becej Municipality"
+    },
+    {
+      "adcode": "RS-02-003",
+      "name": "Secanj Municipality"
+    },
+    {
+      "adcode": "RS-02-004",
+      "name": "Zitiste Municipality"
+    },
+    {
+      "adcode": "RS-02-005",
+      "name": "兹雷尼亚宁"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "中巴纳特区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中巴納特區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

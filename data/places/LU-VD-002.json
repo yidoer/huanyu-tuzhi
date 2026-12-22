@@ -1,0 +1,43 @@
+{
+  "adcode": "LU-VD-002",
+  "name": "坦德尔",
+  "alias": "Tandel",
+  "level": "city",
+  "parent": "LU-VD",
+  "center": [
+    6.1696,
+    49.9096
+  ],
+  "status": "草稿",
+  "summary": "坦德尔（德语、法语、卢森堡语：Tandel）是卢森堡东部菲安登县的一个市镇和村庄，靠近卢德边界。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坦德尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9D%A6%E5%BE%B7%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

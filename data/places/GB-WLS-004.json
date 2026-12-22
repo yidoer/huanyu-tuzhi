@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-WLS-004",
+  "name": "加地夫",
+  "alias": "Cardiff",
+  "level": "city",
+  "parent": "GB-WLS",
+  "center": [
+    -3.2056,
+    51.5105
+  ],
+  "status": "草稿",
+  "summary": "卡地夫（，；，）-{zh-cn:又译卡迪夫，;zh-hk:&#8203;;zh-tw:&#8203;;}-是威尔士的首府和最大城市，同时卡迪夫郡也是威尔士的一个第一级行政区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "加地夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%9C%B0%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,73 @@
+{
+  "adcode": "MD-CU",
+  "name": "基希讷乌",
+  "alias": "Chisinau",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.8713,
+    47.0165
+  ],
+  "status": "草稿",
+  "summary": "基希讷乌是东欧国家摩尔多瓦的首都和最大城市，也是该国的工业与商业中心，坐落在伯克河上。城区面积 120 平方公里，整个市镇面积 563 平方公里；2014 年市区人口 532,513 人，市镇人口 662,836 人。",
+  "stats": {
+    "地位": "摩尔多瓦首都、最大城市，全国最大交通枢纽",
+    "面积": "城区 120 平方千米；整个市镇 563 平方千米",
+    "人口": "市区 532,513；市镇 662,836（2014 年）",
+    "河流": "伯克河（德涅斯特河支流）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "基希讷乌于 1436 年建成，当时是摩尔达维亚公国的一个修道院村落。16 世纪成为奥斯曼帝国的领土，19 世纪初期已发展成一个有人口 7000 人的小镇。第七次俄土战争后俄土签订布加勒斯特条约，基希讷乌一带被割让予沙俄，此后成为俄国治下比萨拉比亚的首府。",
+  "timeline": [
+    {
+      "period": "1436年",
+      "event": "基希讷乌建成，当时是摩尔达维亚公国的一个修道院村落。",
+      "source": "https://zh.wikipedia.org/wiki/基希讷乌"
+    },
+    {
+      "period": "第七次俄土战争后",
+      "event": "俄土两国签订布加勒斯特条约，基希讷乌一带被割让予沙俄，此后成为俄国治下比萨拉比亚的首府。",
+      "source": "https://zh.wikipedia.org/wiki/基希讷乌"
+    },
+    {
+      "period": "1991年",
+      "event": "苏联解体，摩尔多瓦独立成为摩尔多瓦共和国，基希讷乌成为新国家的首都。",
+      "source": "https://zh.wikipedia.org/wiki/基希讷乌"
+    }
+  ],
+  "layout": "全市共分成五个行政区：Centru、Rîșcani、Botanica、Ciocana、Buiucani。市区内有一个国际铁路终点站和基希讷乌国际机场；公共汽车与无轨电车主要有三个终点站，此外也有私营的出租车与小巴系统服务市区交通。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "伟大的史蒂芬纪念碑",
+      "level": "纪念碑",
+      "where": "基希讷乌",
+      "desc": "市内的史蒂芬大帝纪念雕像，见于条目图集。",
+      "source": "https://zh.wikipedia.org/wiki/基希讷乌"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基希讷乌 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/基希讷乌",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Chisinau"
+}

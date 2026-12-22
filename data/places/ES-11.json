@@ -1,0 +1,152 @@
+{
+  "adcode": "ES-11",
+  "name": "马德里自治区",
+  "alias": "Comunidad de Madrid",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -3.717,
+    40.4951
+  ],
+  "status": "草稿",
+  "summary": "马德里自治区是西班牙的单省自治区，地处中部高原，与瓜达拉哈拉、昆卡、托莱多、阿维拉、塞哥维亚五省接壤，边界近似等边三角形。首府马德里同时是西班牙首都。面积 8028 平方千米，2017 年人口 650.7 万，主要集中在马德里市区。",
+  "stats": {
+    "首府": "马德里（兼西班牙首都）",
+    "面积": "8028 平方千米（全国第 12 位）",
+    "人口": "6,661,949（2019 年，全国第 3 位）",
+    "人口密度": "每平方千米 829.62 人",
+    "取得自治地位": "1983 年 3 月 1 日"
+  },
+  "climate": {
+    "类型": "柯本气候分类法下的地中海气候",
+    "冬季": "较冷，最低气温在 8 °C 以下，夜间霜冻频繁，一年有三或四次降雪",
+    "夏季": "炎热，七八月平均气温超过 24 °C，最高气温常突破 35 °C，昼夜温差约 10 °C"
+  },
+  "admin": "",
+  "history": "马德里的词源至今仍然未知。一说公元十世纪穆斯林统治时期，阿拉伯人将如今自治区内的一个小镇命名为 Mayrit，这个阿拉伯词经过中世纪的演化变成现在的形式即 Madrid。自治区一带自旧石器时代初期以来就曾有先民居住，主要活动于曼萨纳雷斯河、哈拉马河以及埃纳雷斯河之间的山谷；考古学者发现的钟形容器「Ciempozuelos」可追溯到公元前 1970 年至 1470 年间。在伊比利亚半岛罗马化之前的公元前四世纪左右，凯尔特伊比利亚人曾居住在现在的马德里附近。\n\n罗马帝国时代，马德里地区成为近西班牙行省的一部分，被几条罗马道路环绕，附近主要城市有 Complutum（今埃纳雷斯堡一带）、蒂图尔西亚和 Mantua（今比利亚曼塔一带）。西哥特王国统治时代，这一地区失去往日的辉煌，人口变得分散，半岛中心转移至南部的托莱多，马德里地区只是天主教托莱多总教区的一部分。从公元九世纪开始，穆斯林在这个地区建造了不同的堡垒，地区的重要性逐渐增加。\n\n中世纪时期这里发生多次战争，自穆斯林手中夺回以后，马德里隶属于卡斯蒂利亚王国。到了十六世纪，国王腓力二世将王国定都于马德里。马德里省历史上属新卡斯蒂利亚，与其它省份一起构成如今的卡斯蒂利亚-拉曼恰的一部分；由于它在经济和人口方面与其它省有巨大不同，而西班牙的首都又坐落于该区，政府遂在西班牙过渡时期结束后建立了这一单省自治区，自治条例于 1983 年 3 月 1 日通过，马德里省自此成为自治区并更名为马德里自治区。",
+  "timeline": [
+    {
+      "period": "公元前 1970—前 1470 年",
+      "event": "自治区内出土的钟形容器「Ciempozuelos」可追溯至此一时期。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "period": "公元前四世纪左右",
+      "event": "凯尔特伊比利亚人居住在现在的马德里附近。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "period": "公元九世纪起",
+      "event": "穆斯林在地区内建造堡垒，马德里地区的重要性逐渐增加。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "period": "十六世纪",
+      "event": "国王腓力二世将王国定都于马德里。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "period": "1983 年 3 月 1 日",
+      "event": "自治条例通过，马德里省成为自治区并更名为马德里自治区。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    }
+  ],
+  "layout": "自治区边界呈一个近似的等边三角形，底边在南部，北顶点正好处在索莫谢拉山。地处南部副高原的北边，地势相当平坦，平均海拔 650 米，仅在东南地区有一些不高的山峰和小型山谷；属于中央山系的瓜达拉马山脉和索莫谢拉山位于东北部和北部，最高峰佩尼亚拉拉峰高达 2430 米。塔霍河流域流经全境，区内主要河流均为其支流，最重要的是自北向南注入塔霍河的哈拉马河。马德里是西班牙高速公路放射网的中心，地铁网全长 227 公里、有 12 条线路与 1 条支线和 236 个车站；阿道弗·苏亚雷斯马德里-巴拉哈斯机场是全国最大的机场。",
+  "customs": "自治区旗为红底七星：红色背景代表卡斯蒂利亚，七颗星意指大熊星座，每颗星的五个角象征了与自治区接壤的五个省份，不过人们普遍将七颗星看作通往马德里的七座大桥。足球是区内最受欢迎的运动，皇家马德里队和马德里竞技队长年互为竞争对手，巴列卡诺闪电与赫塔费也在西甲赛场；篮球、自行车运动、摩托车运动、网球和手球同样相当流行，托雷洛多内斯等地具有独特的攀岩地貌，是登山爱好者经常光顾的地方。",
+  "sights": [
+    {
+      "name": "埃纳雷斯堡（阿卡拉·德·埃纳雷斯）历史中心",
+      "level": "历史中心",
+      "where": "埃纳雷斯堡",
+      "desc": "条目列为马德里市以外的著名景点；罗马时代的城市 Complutum 即在今埃纳雷斯堡一带。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "name": "阿兰胡埃斯皇家宫殿及花园",
+      "level": "王宫与园林",
+      "where": "阿兰胡埃斯",
+      "desc": "条目列为马德里市以外的著名景点，即阿兰胡埃斯的皇家宫殿及花园。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "name": "钦琼",
+      "level": "古镇",
+      "where": "钦琼",
+      "desc": "条目列为马德里市以外的著名景点，以典型西班牙式山谷著称。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "name": "埃斯科里亚尔修道院",
+      "level": "修道院",
+      "where": "埃斯科里亚尔",
+      "desc": "条目列为马德里市以外的著名景点，条目图集收有其远景照片。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "name": "新巴斯坦",
+      "level": "古镇",
+      "where": "新巴斯坦",
+      "desc": "条目列为马德里市以外的著名景点。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "腓力二世",
+      "era": "十六世纪",
+      "note": "在位时将王国定都于马德里，马德里自此成为王国都城。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "name": "华金·莱吉那",
+      "era": "1983—1995 年",
+      "note": "西班牙工人社会党人，自治区成立后于 1983 年至 1995 年任自治区区长。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "name": "艾斯佩朗萨·阿基莱",
+      "era": "2003—2012 年",
+      "note": "西班牙人民党人，2003 年至 2012 年任自治区区长。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    },
+    {
+      "name": "米格尔·德·塞万提斯",
+      "era": "",
+      "note": "条目列其为出生于现在的马德里自治区内的著名作家。",
+      "source": "https://zh.wikipedia.org/wiki/马德里自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-11-001",
+      "name": "Madrid"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马德里自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/马德里自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

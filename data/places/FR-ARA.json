@@ -1,0 +1,121 @@
+{
+  "adcode": "FR-ARA",
+  "name": "奥弗涅-罗讷-阿尔卑斯大区",
+  "alias": "Auvergne-Rhône-Alpes",
+  "level": "province",
+  "parent": "250",
+  "center": [
+    4.5369,
+    45.5126
+  ],
+  "status": "草稿",
+  "summary": "奥弗涅-罗讷-阿尔卑斯大区简称奥罗阿大区，是法国的大区之一，由奥弗涅与罗讷-阿尔卑斯两个大区合并而成，2016年1月1日起生效。首府为里昂，面积69,711平方千米，2013年统计人口7,757,595人。",
+  "stats": {
+    "首府": "里昂",
+    "面积": "69,711 平方千米",
+    "人口": "7,757,595（2013年统计）",
+    "简称": "奥罗阿大区",
+    "组成": "奥弗涅、罗讷-阿尔卑斯两个大区合并"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "18世纪时，今奥罗阿大区的范围分属多个行省与公国：奥文尼伯国、多菲内行省、萨伏依公国、朗格多克行省的沃莱与维瓦赖、波旁行省、里昂行省（里昂、福雷、博若莱）、勃艮第公国的布雷斯、比热、东布与热克斯，另有一部分属于普罗旺斯行省。其中萨伏依公国于1860年由萨丁尼亚移交法国。\n\n该大区依2014年大区重划规划设立，合并了奥弗涅与罗讷-阿尔卑斯两个大区，新大区于2016年1月1日起生效。",
+  "timeline": [
+    {
+      "period": "1860年",
+      "event": "萨伏依公国由萨丁尼亚移交法国，其地今属该大区。",
+      "source": "https://zh.wikipedia.org/wiki/奥弗涅-罗讷-阿尔卑斯大区"
+    },
+    {
+      "period": "2014年",
+      "event": "法国确定大区重划方案，将奥弗涅与罗讷-阿尔卑斯合并为一个大区。",
+      "source": "https://zh.wikipedia.org/wiki/奥弗涅-罗讷-阿尔卑斯大区"
+    },
+    {
+      "period": "2016年1月1日",
+      "event": "合并后的奥弗涅-罗讷-阿尔卑斯大区正式成立。",
+      "source": "https://zh.wikipedia.org/wiki/奥弗涅-罗讷-阿尔卑斯大区"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FR-ARA-001",
+      "name": "安省"
+    },
+    {
+      "adcode": "FR-ARA-002",
+      "name": "阿列省"
+    },
+    {
+      "adcode": "FR-ARA-003",
+      "name": "阿尔代什省"
+    },
+    {
+      "adcode": "FR-ARA-004",
+      "name": "康塔尔省"
+    },
+    {
+      "adcode": "FR-ARA-005",
+      "name": "德龙省"
+    },
+    {
+      "adcode": "FR-ARA-006",
+      "name": "上卢瓦尔省"
+    },
+    {
+      "adcode": "FR-ARA-007",
+      "name": "上萨瓦省"
+    },
+    {
+      "adcode": "FR-ARA-008",
+      "name": "伊泽尔省"
+    },
+    {
+      "adcode": "FR-ARA-009",
+      "name": "卢瓦尔省"
+    },
+    {
+      "adcode": "FR-ARA-010",
+      "name": "多姆山省"
+    },
+    {
+      "adcode": "FR-ARA-011",
+      "name": "罗讷省"
+    },
+    {
+      "adcode": "FR-ARA-012",
+      "name": "萨瓦省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM1（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥弗涅-罗讷-阿尔卑斯大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奥弗涅-罗讷-阿尔卑斯大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

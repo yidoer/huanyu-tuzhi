@@ -1,0 +1,89 @@
+{
+  "adcode": "FI-07",
+  "name": "Keski-Pohjanmaa",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    24.0627,
+    63.6078
+  ],
+  "status": "草稿",
+  "summary": "芬兰西部的行政区，面积 5,219.58 平方千米，2023 年 12 月人口 67,742 人，区府科科拉。全区下分八个市镇，其中坎努斯与科科拉使用“城市”称呼；区鸟为云雀，区鱼为突唇白鮭。",
+  "stats": {
+    "区府": "科科拉",
+    "面积": "5,219.58 平方千米",
+    "人口": "67,742（2023 年 12 月）",
+    "市镇": "8 个",
+    "区鸟": "云雀"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于芬兰西部，面积 5,220 平方公里，下分八个市镇，其中坎努斯与科科拉使用“城市”称呼，区府为科科拉。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-07-001",
+      "name": "哈尔苏阿"
+    },
+    {
+      "adcode": "FI-07-002",
+      "name": "Kannus"
+    },
+    {
+      "adcode": "FI-07-003",
+      "name": "考斯蒂宁"
+    },
+    {
+      "adcode": "FI-07-004",
+      "name": "科科拉"
+    },
+    {
+      "adcode": "FI-07-005",
+      "name": "莱斯蒂耶尔维"
+    },
+    {
+      "adcode": "FI-07-006",
+      "name": "Perho"
+    },
+    {
+      "adcode": "FI-07-007",
+      "name": "托霍兰皮"
+    },
+    {
+      "adcode": "FI-07-008",
+      "name": "韦泰利"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "中波赫扬马区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中波赫扬马区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

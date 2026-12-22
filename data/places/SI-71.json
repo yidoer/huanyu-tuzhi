@@ -1,0 +1,62 @@
+{
+  "adcode": "SI-71",
+  "name": "科比列",
+  "alias": "Kobilje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.391,
+    46.6809
+  ],
+  "status": "草稿",
+  "summary": "科比列是斯洛文尼亚东北部普雷克穆列地区科比列市镇的村庄及行政中心，与匈牙利接壤。科比列是该市镇唯一的聚居地，莱达瓦河的左支流科比列溪流经这里。面积19.74平方公里，2019年人口542人，海拔185.7米。",
+  "stats": {
+    "面积": "19.74 平方公里",
+    "人口": "542（2019年）",
+    "海拔": "185.7 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "科比列堂区教堂",
+      "level": "宗教建筑",
+      "where": "科比列",
+      "desc": "奉献于圣马丁与帕多瓦的圣安东尼，属天主教穆尔斯卡索博塔教区。",
+      "source": "https://zh.wikipedia.org/wiki/科比列"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科比列 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%AF%94%E5%88%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "科比列",
+      "url": "https://zh.wikipedia.org/wiki/科比列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

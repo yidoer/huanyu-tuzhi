@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-046",
+  "name": "费尔登县",
+  "alias": "Verden",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    9.1755,
+    52.9732
+  ],
+  "status": "草稿",
+  "summary": "费尔登县（Landkreis Verden）是德国下萨克森州的一个县，首府阿勒尔河畔费尔登。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "费尔登县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E5%B0%94%E7%99%BB%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

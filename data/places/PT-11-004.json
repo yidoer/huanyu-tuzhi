@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-11-004",
+  "name": "阿赞布雅",
+  "alias": "Azambuja",
+  "level": "city",
+  "parent": "PT-11",
+  "center": [
+    -8.9204,
+    39.1704
+  ],
+  "status": "草稿",
+  "summary": "阿赞布雅（），是葡萄牙的城镇，位于该国中南部，由里斯本区负责管辖，始建于1200年，面积262.66平方公里，2011年人口21,814，人口密度每平方公里83.05人。",
+  "stats": {
+    "面积": "262.66 平方千米",
+    "人口": "21,814 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿赞布雅 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%B5%9E%E5%B8%83%E9%9B%85",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

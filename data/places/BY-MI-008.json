@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-MI-008",
+  "name": "洛戈伊斯克",
+  "alias": "Lahoysk",
+  "level": "city",
+  "parent": "BY-MI",
+  "center": [
+    27.8121,
+    54.3599
+  ],
+  "status": "草稿",
+  "summary": "洛戈伊斯克（，；）是白俄罗斯的城镇，位于首都明斯克东北36公里，由明斯克州负责管辖，始建于1078年，市内有滑雪胜地，2006年人口10,100。",
+  "stats": {
+    "人口": "10,100 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "洛戈伊斯克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%88%88%E4%BC%8A%E6%96%AF%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

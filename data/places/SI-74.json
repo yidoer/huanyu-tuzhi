@@ -1,0 +1,78 @@
+{
+  "adcode": "SI-74",
+  "name": "科门达",
+  "alias": "Komenda",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.5415,
+    46.203
+  ],
+  "status": "草稿",
+  "summary": "科门达是斯洛文尼亚上卡尼奥拉地区的一个村庄，也是科门达市镇的行政中心。它包括以前独立的 Kaplja Vas 聚居地，聚居地东侧设有一座马术俱乐部。面积2.40平方公里，2012年人口896人，海拔346.8米。",
+  "stats": {
+    "面积": "2.40 平方公里",
+    "人口": "896（2012年）",
+    "海拔": "346.8 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1147年",
+      "event": "科门达教堂首次见于文件记载",
+      "source": "https://zh.wikipedia.org/wiki/科门达"
+    },
+    {
+      "period": "1726年",
+      "event": "旧教堂被拆除，为新建筑让路",
+      "source": "https://zh.wikipedia.org/wiki/科门达"
+    },
+    {
+      "period": "1729年",
+      "event": "按 Gregor Maček Jr. 的巴洛克式设计建成新教堂",
+      "source": "https://zh.wikipedia.org/wiki/科门达"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "科门达教堂建筑群",
+      "level": "宗教建筑",
+      "where": "科门达聚居地北侧高地",
+      "desc": "高地上有城堡、圣彼得堂区教堂、牧师住宅、马厩和墓园组成的建筑群。教堂在1147年的文件中首次被提及，1726年旧堂拆除，现建筑按建筑师 Gregor Maček Jr. 的巴洛克式设计建造，至1729年完成；20世纪上半叶内部与周围环境按约热·普列赤涅克的设计重新规划。",
+      "source": "https://zh.wikipedia.org/wiki/科门达"
+    }
+  ],
+  "people": [
+    {
+      "name": "塔德伊·波加萨尔",
+      "era": "1998年－",
+      "note": "职业自行车手，环法自行车赛冠军。",
+      "source": "https://zh.wikipedia.org/wiki/科门达"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科门达",
+      "url": "https://zh.wikipedia.org/wiki/科门达",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

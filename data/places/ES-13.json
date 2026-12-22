@@ -1,0 +1,111 @@
+{
+  "adcode": "ES-13",
+  "name": "埃斯特雷马杜拉自治区",
+  "alias": "Extremadura",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -6.1507,
+    39.1915
+  ],
+  "status": "草稿",
+  "summary": "埃斯特雷马杜拉自治区位于西班牙西部，包括卡塞雷斯省和巴达霍斯省，葡萄牙紧邻其西界，首府梅里达。面积 41634 平方千米，人口约 108.4 万。这里是许多西班牙探险家和征服者的故乡，如今是西班牙能源转型和去碳化计划的中心之一。",
+  "stats": {
+    "首府": "梅里达",
+    "面积": "41,634 平方千米（第 5 位）",
+    "人口": "1,083,879（第 12 位；条目未注统计年份）",
+    "人口密度": "每平方千米 26.03 人",
+    "建立": "1983 年 2 月 26 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "自治区于 1983 年 2 月 26 日建立。据 1842 年以来的户口统计，区内人口在 1842 年为 626,052 人，此后长期增长，1960 年达到 1,406,329 人的峰值；1970 年降至 1,169,396 人，1981 年为 1,064,968 人，2017 年为 1,079,920 人。",
+  "timeline": [
+    {
+      "period": "1842 年",
+      "event": "区内人口为 626,052 人。",
+      "source": "https://zh.wikipedia.org/wiki/埃斯特雷马杜拉自治区"
+    },
+    {
+      "period": "1960 年",
+      "event": "人口达到 1,406,329 人，为统计序列中的峰值。",
+      "source": "https://zh.wikipedia.org/wiki/埃斯特雷马杜拉自治区"
+    },
+    {
+      "period": "1983 年 2 月 26 日",
+      "event": "埃斯特雷马杜拉自治区建立。",
+      "source": "https://zh.wikipedia.org/wiki/埃斯特雷马杜拉自治区"
+    },
+    {
+      "period": "2017 年",
+      "event": "区内人口为 1,079,920 人。",
+      "source": "https://zh.wikipedia.org/wiki/埃斯特雷马杜拉自治区"
+    }
+  ],
+  "layout": "自治区位于西班牙西部，包括卡塞雷斯省和巴达霍斯省两省，葡萄牙紧邻其西界，首府为梅里达。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "弗朗西斯科·皮萨罗",
+      "era": "",
+      "note": "征服印加帝国的西班牙征服者，条目列其为自治区出身的名人。",
+      "source": "https://zh.wikipedia.org/wiki/埃斯特雷马杜拉自治区"
+    },
+    {
+      "name": "埃尔南·科尔特斯",
+      "era": "",
+      "note": "征服阿兹特克帝国的西班牙征服者。",
+      "source": "https://zh.wikipedia.org/wiki/埃斯特雷马杜拉自治区"
+    },
+    {
+      "name": "瓦斯科·努涅斯·德·巴尔沃亚",
+      "era": "",
+      "note": "率领一队欧洲人从美洲首次看见了太平洋。",
+      "source": "https://zh.wikipedia.org/wiki/埃斯特雷马杜拉自治区"
+    },
+    {
+      "name": "弗朗西斯科·德·苏巴朗",
+      "era": "",
+      "note": "画家，条目将其列在文学艺术类名人之下。",
+      "source": "https://zh.wikipedia.org/wiki/埃斯特雷马杜拉自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-13-001",
+      "name": "巴达霍斯省"
+    },
+    {
+      "adcode": "ES-13-002",
+      "name": "Caceres"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃斯特雷马杜拉自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/埃斯特雷马杜拉自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

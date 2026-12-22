@@ -1,0 +1,54 @@
+{
+  "adcode": "MT-40",
+  "name": "彭布罗克",
+  "alias": "Pembroke",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4765,
+    35.9314
+  ],
+  "status": "草稿",
+  "summary": "彭布罗克（Pembroke）是马耳他岛北岸的市镇，面积2.3平方公里，海拔64米，2019年人口3,842人。该地原隶属于圣朱利安斯市镇，1993年据《地方市政委员会法》成为马耳他的68个市镇之一。",
+  "stats": {
+    "面积": "2.3 平方公里",
+    "人口": "3,842（2019 年）",
+    "海拔": "64 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "彭布罗克原隶属于圣朱利安斯市镇。1993年，该地据《地方市政委员会法》而成为马耳他的68个市镇之一。",
+  "timeline": [
+    {
+      "period": "1993年",
+      "event": "据《地方市政委员会法》成为马耳他68个市镇之一",
+      "source": "https://zh.wikipedia.org/wiki/彭布罗克 (马耳他)"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "彭布罗克 (马耳他) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/彭布罗克_(马耳他)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Pembroke"
+}

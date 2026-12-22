@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-11-001",
+  "name": "阿尔戈斯-迈锡尼",
+  "alias": "Argos-Mykines",
+  "level": "city",
+  "parent": "GR-11",
+  "center": [
+    22.6256,
+    37.6545
+  ],
+  "status": "草稿",
+  "summary": "阿尔戈斯-迈锡尼（）是希腊伯罗奔尼撒大区阿尔戈利斯专区的市镇，行政中心为阿尔戈斯市。市镇面积为1,002.5平方公里，2021年人口数量为39,994人。",
+  "stats": {
+    "面积": "1,002 平方千米",
+    "人口": "39,994 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔戈斯-迈锡尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E6%88%88%E6%96%AF-%E8%BF%88%E9%94%A1%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

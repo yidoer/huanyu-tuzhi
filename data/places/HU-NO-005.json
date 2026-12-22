@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-NO-005",
+  "name": "绍尔戈陶尔扬区",
+  "alias": "Salgótarján",
+  "level": "city",
+  "parent": "HU-NO",
+  "center": [
+    19.7893,
+    48.1148
+  ],
+  "status": "草稿",
+  "summary": "绍尔戈陶尔扬区（），是匈牙利诺格拉德州的一个区，总面积525.23平方公里，总人口64,601人（2011年），人口密度123人/平方公里。",
+  "stats": {
+    "面积": "525.23 平方千米",
+    "人口": "64,601 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "绍尔戈陶尔扬区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BB%8D%E5%B0%94%E6%88%88%E9%99%B6%E5%B0%94%E6%89%AC%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

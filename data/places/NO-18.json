@@ -1,0 +1,252 @@
+{
+  "adcode": "NO-18",
+  "name": "诺尔兰郡",
+  "alias": "Nordland",
+  "level": "province",
+  "parent": "578",
+  "center": [
+    14.7364,
+    66.9066
+  ],
+  "status": "草稿",
+  "summary": "诺尔兰郡位于挪威北部，西接大西洋、东邻瑞典，面积 38,155 平方千米，2021 年人口 240,345 人，首府博德。郡治博德也是国营铁路诺尔兰铁路线北面的终点站。1662 年设立，下辖 41 个市镇（不包括扬马延岛）。",
+  "stats": {
+    "行政中心": "博德",
+    "面积": "38,155 平方千米",
+    "人口": "240,345 人（2021 年）",
+    "设立时间": "1662 年",
+    "下辖市镇": "41 个（不包括扬马延岛）",
+    "官方书面语言": "中立"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "诺尔兰郡设立于 1662 年，位于挪威北部，西接大西洋、东接瑞典，首府为博德。博德亦是国营铁路诺尔兰铁路线北面的终点站。郡内市镇多数于 1838 年 1 月 1 日建制，此后历经多次合并：登纳于 1962 年 1 月 1 日由 Nordvik、Dønnes 及部分 Herøy、Nesna 合并；拉纳于 1964 年 1 月 1 日由 Mo、Nord-Rana、Sør-Rana 及部分 Nesna 合并；纳尔维克于 2020 年 1 月 1 日由原 Narvik、Tysfjord 峡湾以东部分与 Balangen 合并；哈马略同日由原 Hamarøy 与 Tysfjord 峡湾以西部分合并。",
+  "timeline": [],
+  "layout": "诺尔兰郡下辖 41 个市镇（不包括扬马延岛），首府为博德。市镇沿挪威北部漫长的海岸与峡湾分布：博德为郡治与铁路终点；纳尔维克于 2020 年 1 月 1 日并入 Tysfjord 峡湾以东部分与 Balangen；哈马略同日并入 Tysfjord 峡湾以西部分；登纳、拉纳、安德于等市镇均于 20 世纪中叶由多处旧市镇合并而成。罗弗敦群岛一带的市镇包括沃甘、韦斯特沃格于、弗拉克斯塔、莫斯克内斯与勒斯特等。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "罗弗敦群岛",
+      "level": "群岛",
+      "where": "诺尔兰郡",
+      "desc": "条目以其风光作为郡形象图，说明文字为“罗弗敦群岛上的风光”。",
+      "source": "https://zh.wikipedia.org/wiki/诺尔兰郡"
+    },
+    {
+      "name": "博德",
+      "level": "城市（首府）",
+      "where": "诺尔兰郡",
+      "desc": "郡首府，也是国营铁路诺尔兰铁路线北面的终点站；市镇编号 1804，1838 年 1 月 1 日建制。",
+      "source": "https://zh.wikipedia.org/wiki/诺尔兰郡"
+    },
+    {
+      "name": "纳尔维克",
+      "level": "城市",
+      "where": "诺尔兰郡东北部",
+      "desc": "2020 年 1 月 1 日由原 1805 Narvik、Tysfjord 峡湾以东部分与 1854 Balangen 合并而成。",
+      "source": "https://zh.wikipedia.org/wiki/诺尔兰郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NO-18-001",
+      "name": "Aarborte – Hattfjelldal"
+    },
+    {
+      "adcode": "NO-18-002",
+      "name": "阿尔斯塔海于格"
+    },
+    {
+      "adcode": "NO-18-003",
+      "name": "安德于"
+    },
+    {
+      "adcode": "NO-18-004",
+      "name": "贝亚恩"
+    },
+    {
+      "adcode": "NO-18-005",
+      "name": "宾达尔"
+    },
+    {
+      "adcode": "NO-18-006",
+      "name": "博德"
+    },
+    {
+      "adcode": "NO-18-007",
+      "name": "布伦讷于"
+    },
+    {
+      "adcode": "NO-18-008",
+      "name": "Bø"
+    },
+    {
+      "adcode": "NO-18-009",
+      "name": "登纳"
+    },
+    {
+      "adcode": "NO-18-010",
+      "name": "埃沃内斯"
+    },
+    {
+      "adcode": "NO-18-011",
+      "name": "Fauske – Fuossko"
+    },
+    {
+      "adcode": "NO-18-012",
+      "name": "弗拉克斯塔"
+    },
+    {
+      "adcode": "NO-18-013",
+      "name": "伊勒斯科尔"
+    },
+    {
+      "adcode": "NO-18-014",
+      "name": "格拉讷"
+    },
+    {
+      "adcode": "NO-18-015",
+      "name": "格拉唐恩"
+    },
+    {
+      "adcode": "NO-18-016",
+      "name": "哈德瑟尔"
+    },
+    {
+      "adcode": "NO-18-017",
+      "name": "海姆内斯"
+    },
+    {
+      "adcode": "NO-18-018",
+      "name": "Herøy i Nordland"
+    },
+    {
+      "adcode": "NO-18-019",
+      "name": "Hábmer – Hamarøy"
+    },
+    {
+      "adcode": "NO-18-020",
+      "name": "伊伯斯塔"
+    },
+    {
+      "adcode": "NO-18-021",
+      "name": "雷尔菲尤尔"
+    },
+    {
+      "adcode": "NO-18-022",
+      "name": "吕略"
+    },
+    {
+      "adcode": "NO-18-023",
+      "name": "勒丁恩"
+    },
+    {
+      "adcode": "NO-18-024",
+      "name": "梅勒于"
+    },
+    {
+      "adcode": "NO-18-025",
+      "name": "莫斯克内斯"
+    },
+    {
+      "adcode": "NO-18-026",
+      "name": "纳尔维克"
+    },
+    {
+      "adcode": "NO-18-027",
+      "name": "内斯纳"
+    },
+    {
+      "adcode": "NO-18-028",
+      "name": "拉纳"
+    },
+    {
+      "adcode": "NO-18-029",
+      "name": "勒德于"
+    },
+    {
+      "adcode": "NO-18-030",
+      "name": "勒斯特"
+    },
+    {
+      "adcode": "NO-18-031",
+      "name": "萨尔特达尔"
+    },
+    {
+      "adcode": "NO-18-032",
+      "name": "Sortland – Suortá"
+    },
+    {
+      "adcode": "NO-18-033",
+      "name": "斯泰根"
+    },
+    {
+      "adcode": "NO-18-034",
+      "name": "瑟姆纳"
+    },
+    {
+      "adcode": "NO-18-035",
+      "name": "瑟福尔"
+    },
+    {
+      "adcode": "NO-18-036",
+      "name": "特赖纳"
+    },
+    {
+      "adcode": "NO-18-037",
+      "name": "韦夫斯恩"
+    },
+    {
+      "adcode": "NO-18-038",
+      "name": "维加"
+    },
+    {
+      "adcode": "NO-18-039",
+      "name": "韦斯特沃格于"
+    },
+    {
+      "adcode": "NO-18-040",
+      "name": "韦韦尔斯塔"
+    },
+    {
+      "adcode": "NO-18-041",
+      "name": "沃甘"
+    },
+    {
+      "adcode": "NO-18-042",
+      "name": "韦略"
+    },
+    {
+      "adcode": "NO-18-043",
+      "name": "厄克斯内斯"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM1（Kartverket，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "诺尔兰郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/诺尔兰郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

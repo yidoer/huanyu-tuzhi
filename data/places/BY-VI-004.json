@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-VI-004",
+  "name": "多克希齐",
+  "alias": "Dokshytsy",
+  "level": "city",
+  "parent": "BY-VI",
+  "center": [
+    27.8919,
+    54.8479
+  ],
+  "status": "草稿",
+  "summary": "多克希齐（；）是白俄罗斯维捷布斯克州多克希齐区内的城市及该区的行政中心，位于州府维捷布斯克以西158公里，距离首都明斯克110公里，2010年人口6,600人。",
+  "stats": {
+    "人口": "6,600 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多克希齐 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%85%8B%E5%B8%8C%E9%BD%90",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

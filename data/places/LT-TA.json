@@ -1,0 +1,62 @@
+{
+  "adcode": "LT-TA",
+  "name": "Taurage County",
+  "alias": "陶拉盖县（或作陶拉格县）",
+  "level": "province",
+  "parent": "440",
+  "center": [
+    22.4482,
+    55.3007
+  ],
+  "status": "草稿",
+  "summary": "陶拉格县是立陶宛十个县份之一，位于该国西部。面积 4,409 平方千米，2020 年人口 91,822 人，为十县中人口最少者，首府陶拉格，下辖 4 个市镇。",
+  "stats": {
+    "首府": "陶拉格",
+    "面积": "4,409 平方千米（占全国总面积 6.7%）",
+    "人口": "91,822（2020 年，十县中第十，占全国 3.7%）",
+    "市镇数": "4"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2010 年 7 月 1 日",
+      "event": "立陶宛撤销县级行政机构，陶拉格县此后仅保留为领土及统计单位。",
+      "source": "https://zh.wikipedia.org/wiki/陶拉蓋縣"
+    }
+  ],
+  "layout": "陶拉格县位于立陶宛西部。全县下设 4 个市镇：尤尔巴卡斯区、帕盖吉艾、希拉莱区、陶拉格区。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "陶拉盖城堡",
+      "level": "城堡",
+      "where": "陶拉格",
+      "desc": "条目图集收录的陶拉盖城堡（2020 年摄）。",
+      "source": "https://zh.wikipedia.org/wiki/陶拉蓋縣"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LTU ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LTU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "陶拉盖县",
+      "url": "https://zh.wikipedia.org/wiki/陶拉蓋縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

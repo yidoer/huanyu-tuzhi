@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BY-061",
+  "name": "新乌尔姆县",
+  "alias": "Neu-Ulm",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    10.1412,
+    48.2982
+  ],
+  "status": "草稿",
+  "summary": "新乌尔姆县（Landkreis Neu-Ulm）是德国巴伐利亚州的一个县，隶属于施瓦本行政区，首府新乌尔姆。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "新乌尔姆县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E4%B9%8C%E5%B0%94%E5%A7%86%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

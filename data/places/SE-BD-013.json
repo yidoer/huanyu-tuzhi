@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-BD-013",
+  "name": "上卡利克斯市镇",
+  "alias": "Överkalix",
+  "level": "city",
+  "parent": "SE-BD",
+  "center": [
+    22.5569,
+    66.4742
+  ],
+  "status": "草稿",
+  "summary": "上卡利克斯市镇（；）是瑞典北部北博滕省的一个市镇。其治所位于。上卡利克斯市徽设计于1944年，源自于某个教区徽章。市徽的具体意义已不可考，然而许多瑞典北方的行政区皆采用驯鹿、熊等动物作为徽章。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "上卡利克斯市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%8D%A1%E5%88%A9%E5%85%8B%E6%96%AF%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

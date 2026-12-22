@@ -1,0 +1,128 @@
+{
+  "adcode": "AT-5",
+  "name": "萨尔茨堡",
+  "alias": "Salzburg",
+  "level": "province",
+  "parent": "040",
+  "center": [
+    13.085,
+    47.3891
+  ],
+  "status": "草稿",
+  "summary": "奥地利中部的州，位于奥地利与德国的交界处，面积 7156.03 平方千米，州府萨尔茨堡。1803 年以前它是神圣罗马帝国内独立的大主教教区，历经 1805 年与 1809 年两次归属变动，1816 年归还奥地利，自此成为奥地利的一个州。",
+  "stats": {
+    "州府": "萨尔茨堡",
+    "面积": "7156.03 平方千米",
+    "下辖": "1 市 5 县"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "萨尔茨堡在神圣罗马帝国时期是其一个独立的大主教教区，直到 1803 年被作为赔偿割让给弗朗茨二世的兄弟、托斯卡纳大公斐迪南三世。\n\n1805 年，奥地利人在奥斯特利茨战役中失利，蒂罗尔被割让给巴伐利亚，作为交换，萨尔茨堡划归奥地利。1809 年奥地利再次失利，萨尔茨堡被移交给了巴伐利亚；1816 年拿破仑战败，萨尔茨堡归还给奥地利，自此成为奥地利的一个州。",
+  "timeline": [
+    {
+      "period": "1803年",
+      "event": "萨尔茨堡作为赔偿被割让给弗朗茨二世的兄弟、托斯卡纳大公斐迪南三世，结束了其作为独立大主教教区的地位。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔茨堡州"
+    },
+    {
+      "period": "1805年",
+      "event": "奥地利在奥斯特利茨战役中失利，蒂罗尔割让给巴伐利亚，作为交换萨尔茨堡划归奥地利。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔茨堡州"
+    },
+    {
+      "period": "1809年",
+      "event": "奥地利再次失利，萨尔茨堡被移交给巴伐利亚。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔茨堡州"
+    },
+    {
+      "period": "1816年",
+      "event": "拿破仑战败后萨尔茨堡归还奥地利，自此成为奥地利的一个州。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔茨堡州"
+    }
+  ],
+  "layout": "州境位于奥地利与德国的交界处，州府萨尔茨堡是州内唯一的独立市，其余分为滨湖采尔、蓬高地区圣约翰、塔姆斯韦格、哈莱因与萨尔茨堡城郊 5 县。蓬高圣约翰附近的小镇有列支敦士登峡谷，是阿尔卑斯山最长最深的峡谷之一。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "萨尔茨堡",
+      "level": "州府城市",
+      "where": "州境北部",
+      "desc": "萨尔茨堡州的州府，也是州内唯一的独立市，萨尔茨堡城郊县的县治同样设于此。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔茨堡州"
+    },
+    {
+      "name": "列支敦士登峡谷",
+      "level": "峡谷",
+      "where": "蓬高圣约翰附近的小镇",
+      "desc": "阿尔卑斯山最长最深的峡谷之一，位于蓬高圣约翰附近的小镇。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔茨堡州"
+    }
+  ],
+  "people": [
+    {
+      "name": "斐迪南三世",
+      "era": "18—19世纪",
+      "note": "托斯卡纳大公，1803 年萨尔茨堡作为赔偿割让给他。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔茨堡州"
+    },
+    {
+      "name": "弗朗茨二世",
+      "era": "18—19世纪",
+      "note": "神圣罗马帝国皇帝，1803 年萨尔茨堡作为赔偿割让给他的兄弟托斯卡纳大公斐迪南三世。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔茨堡州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "AT-5-001",
+      "name": "哈莱因县"
+    },
+    {
+      "adcode": "AT-5-002",
+      "name": "Salzburg(Stadt)"
+    },
+    {
+      "adcode": "AT-5-003",
+      "name": "萨尔茨堡城郊县"
+    },
+    {
+      "adcode": "AT-5-004",
+      "name": "Sankt Johann im Pongau"
+    },
+    {
+      "adcode": "AT-5-005",
+      "name": "塔姆斯韦格县"
+    },
+    {
+      "adcode": "AT-5-006",
+      "name": "平茨高马"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM1（geoBoundaries, Federal Office for Metrology and Survey, Austria，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨尔茨堡州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/萨尔茨堡州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

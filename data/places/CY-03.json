@@ -1,0 +1,64 @@
+{
+  "adcode": "CY-03",
+  "name": "Larnaca",
+  "alias": "",
+  "level": "province",
+  "parent": "196",
+  "center": [
+    33.4598,
+    34.9019
+  ],
+  "status": "草稿",
+  "summary": "拉纳卡区是塞浦路斯的一个区，主要城镇与区府为拉纳卡，大部分土地由塞浦路斯共和国政府控制，一小部分由北塞浦路斯当局控制。区内有塞浦路斯的主要机场拉纳卡国际机场；2021 年 10 月 1 日政府控制区人口 154,200 人。",
+  "stats": {
+    "所属国家": "塞浦路斯",
+    "区府": "拉纳卡",
+    "人口": "154,200（2021 年 10 月 1 日，政府控制区内）",
+    "市镇与社区": "6 个市镇、53 个社区",
+    "主要机场": "拉纳卡国际机场"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "拉纳卡区的主要城镇与区府为拉纳卡，全区下分为 6 个市镇和 53 个社区，已列出的市镇与社区包括阿拉季普与拉纳卡。该区目前大部分土地由塞浦路斯共和国政府控制，一小部分由北塞浦路斯当局控制，土控部分由北塞方面的尼科西亚区管理。区内有塞浦路斯的主要机场拉纳卡国际机场，此外还有一处该国重要的港口。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "拉纳卡国际机场",
+      "level": "机场",
+      "where": "拉纳卡区",
+      "desc": "塞浦路斯的主要机场，位于拉纳卡区内。",
+      "source": "https://zh.wikipedia.org/wiki/拉纳卡区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CYP ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CYP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉纳卡区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/拉纳卡区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "Census of Population and Housing 2021, Preliminary Results",
+      "url": "https://www.cystat.gov.cy/en/PressRelease?id=66208",
+      "publisher": "塞浦路斯共和国统计局",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

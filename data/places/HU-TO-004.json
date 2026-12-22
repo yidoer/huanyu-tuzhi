@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-TO-004",
+  "name": "保克什区",
+  "alias": "Paks",
+  "level": "city",
+  "parent": "HU-TO",
+  "center": [
+    18.7849,
+    46.6483
+  ],
+  "status": "草稿",
+  "summary": "保克什区（），是匈牙利托尔瑙州的一个区，总面积836.00平方公里，总人口49,433人（2011年），人口密度59人/平方公里。",
+  "stats": {
+    "面积": "836 平方千米",
+    "人口": "49,433 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "保克什区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BF%9D%E5%85%8B%E4%BB%80%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-09-022",
+  "name": "锡蒂亚",
+  "alias": "Sitia",
+  "level": "city",
+  "parent": "GR-09",
+  "center": [
+    26.1228,
+    35.135
+  ],
+  "status": "草稿",
+  "summary": "锡蒂亚（）是希腊克里特大区拉西锡专区的一个市镇，位于克里特岛最东部。市镇面积为627.1平方公里，2011年人口数量为18,318人。",
+  "stats": {
+    "面积": "627.1 平方千米",
+    "人口": "18,318 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "锡蒂亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%94%A1%E8%92%82%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

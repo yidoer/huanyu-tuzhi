@@ -1,0 +1,43 @@
+{
+  "adcode": "PT-10-008",
+  "name": "莱里亚",
+  "alias": "Leiria",
+  "level": "city",
+  "parent": "PT-10",
+  "center": [
+    -8.8179,
+    39.8121
+  ],
+  "status": "草稿",
+  "summary": "莱里亚（，）是位于葡萄牙中部大区莱里亚区的一个城市和市镇。该市全部人口接近120,000人，而市中心人口约达50,200人。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "莱里亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E9%87%8C%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

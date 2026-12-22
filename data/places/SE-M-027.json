@@ -1,0 +1,45 @@
+{
+  "adcode": "SE-M-027",
+  "name": "特雷勒堡",
+  "alias": "Trelleborg",
+  "level": "city",
+  "parent": "SE-M",
+  "center": [
+    13.288,
+    55.4275
+  ],
+  "status": "草稿",
+  "summary": "特雷勒堡（，）是瑞典斯科讷省的一座城市。2010年人口28290。",
+  "stats": {
+    "人口": "28,290 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特雷勒堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%9B%B7%E5%8B%92%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

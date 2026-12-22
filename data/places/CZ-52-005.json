@@ -1,0 +1,46 @@
+{
+  "adcode": "CZ-52-005",
+  "name": "特鲁特诺夫县",
+  "alias": "Trutnov",
+  "level": "city",
+  "parent": "CZ-52",
+  "center": [
+    15.8117,
+    50.5678
+  ],
+  "status": "草稿",
+  "summary": "特鲁特诺夫县（），是捷克的县份，位于该国北部，由赫拉德茨-克拉洛韦州负责管辖，首府设于特鲁特诺夫，面积1,147平方公里，2007年人口120,022，人口密度每平方公里105人。",
+  "stats": {
+    "面积": "1,147 平方千米",
+    "人口": "120,022 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "特鲁特诺夫县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%B2%81%E7%89%B9%E8%AF%BA%E5%A4%AB%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

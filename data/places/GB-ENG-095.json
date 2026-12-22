@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-095",
+  "name": "奥尔德姆",
+  "alias": "Oldham",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.0511,
+    53.5518
+  ],
+  "status": "草稿",
+  "summary": "奥尔德姆（）是英国大曼彻斯特地区的一座城镇。奥尔德姆和附近的数座都市共同组建奥尔德姆都市自治市，奥尔德姆则是自治市的行政中心都市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥尔德姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%B0%94%E5%BE%B7%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

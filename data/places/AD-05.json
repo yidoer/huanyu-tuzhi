@@ -1,0 +1,55 @@
+{
+  "adcode": "AD-05",
+  "name": "奥尔迪诺",
+  "alias": "Ordino",
+  "level": "province",
+  "parent": "020",
+  "center": [
+    1.5352,
+    42.6071
+  ],
+  "status": "草稿",
+  "summary": "安道尔西北部的堂区，与卡尼略、马萨纳及法国南部比利牛斯大区相邻。面积 85 平方公里，2017 年人口 4,858，人口密度每平方公里约 57 人，海拔约 1,300 米。与法国蒂尔结为友好城市。",
+  "stats": {
+    "面积": "85 平方公里",
+    "人口": "4,858（2017 年）",
+    "海拔": "1,300 米",
+    "人口密度": "57.15 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AND ADM1（geoBoundaries, Wikimedia Commons，2007；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AND/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥尔迪诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%B0%94%E8%BF%AA%E8%AF%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "奥尔迪诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奥尔迪诺",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

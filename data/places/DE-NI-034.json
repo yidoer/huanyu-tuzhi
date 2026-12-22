@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-NI-034",
+  "name": "奥斯纳布吕克",
+  "alias": "Osnabrück, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    8.047,
+    52.2777
+  ],
+  "status": "草稿",
+  "summary": "奥斯纳布吕克（，；）是德国下萨克森州的非县辖城市，也是奥斯纳布吕克县的县治，面积119.8平方千米，人口为人。它是继汉诺威和不伦瑞克后的下萨克森州第三大城市和该州的一个地区中心，整个地区有80至100万名居民。",
+  "stats": {
+    "面积": "119.8 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥斯纳布吕克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E7%BA%B3%E5%B8%83%E5%90%95%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

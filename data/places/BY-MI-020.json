@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-MI-020",
+  "name": "乌兹达",
+  "alias": "Uzda",
+  "level": "city",
+  "parent": "BY-MI",
+  "center": [
+    27.2996,
+    53.4438
+  ],
+  "status": "草稿",
+  "summary": "乌兹达（）是白俄罗斯的城镇，由明斯克州负责管辖，位于首都明斯克西南72公里，毗邻斯托尔布齐和捷尔任斯克，海拔高度172米，始建于1450年，2009年人口10,000。",
+  "stats": {
+    "人口": "10,000 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "乌兹达 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%85%B9%E8%BE%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

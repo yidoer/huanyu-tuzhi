@@ -1,0 +1,47 @@
+{
+  "adcode": "UA-53",
+  "name": "波尔塔瓦州",
+  "alias": "Poltava Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    33.7785,
+    49.7325
+  ],
+  "status": "草稿",
+  "summary": "波尔塔瓦州位于乌克兰中部，首府波尔塔瓦。面积 28,748 平方公里，2021 年人口 1,371,529 人，面积列第 6 位、人口第 12 位。该州是乌克兰的石油和天然气工业中心，境内有许多石油钻井和输油管道。",
+  "stats": {
+    "州府": "波尔塔瓦",
+    "面积": "28,748 平方公里（第 6 位）",
+    "人口": "1,371,529（2021 年，第 12 位）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "2020 年 7 月 18 日乌克兰行政区划改革后，波尔塔瓦州划分为 4 个区：克雷门丘克区、卢布尼区、米尔霍罗德区、波尔塔瓦区，每个区再划分为若干市镇。2020 年 7 月前，波尔塔瓦州划分为 24 个区和 6 个州辖市。波尔塔瓦州是乌克兰的石油和天然气工业的中心，在其地界上有许多石油钻井和输油管道，乌克兰主要的石油精炼厂就位于该州的克雷门丘克，同时重要的铁矿石处理设备也位于该州。",
+  "customs": "据信，标准乌克兰语就是以波尔塔瓦州当地农民使用的方言为基础的。不过现在该州至少有一半人或者讲俄语，或者讲俄语与乌克兰语的混合语，这主要是由当年俄对乌的工业迁移引起。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波尔塔瓦州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波尔塔瓦州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

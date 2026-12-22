@@ -1,0 +1,57 @@
+{
+  "adcode": "MT-34",
+  "name": "姆西达",
+  "alias": "Msida",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4837,
+    35.8976
+  ],
+  "status": "草稿",
+  "summary": "姆西达（L-Imsida）是马耳他的市镇，位于马耳他岛东北部，受地中海气候影响。市镇面积1.7平方公里，2019年人口数量为13,713人。",
+  "stats": {
+    "面积": "1.7 平方公里",
+    "人口": "13,713（2019 年）",
+    "邮政编码": "MSD"
+  },
+  "climate": {
+    "气候类型": "地中海气候"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "马耳他大学校舍设于该镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "姆西达 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/姆西達",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "姆西达 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/姆西达",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Msida"
+}

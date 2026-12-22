@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-02-013",
+  "name": "察雷沃",
+  "alias": "Tsarevo",
+  "level": "city",
+  "parent": "BG-02",
+  "center": [
+    27.8304,
+    42.0722
+  ],
+  "status": "草稿",
+  "summary": "察雷沃是保加利亚的城镇，位于该国东南部黑海沿岸，距离首府布尔加斯70公里，由布尔加斯州负责管辖，2009年人口5,884，居民主要信奉东正教。",
+  "stats": {
+    "人口": "5,884 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "察雷沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AF%9F%E9%9B%B7%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

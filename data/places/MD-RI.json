@@ -1,0 +1,49 @@
+{
+  "adcode": "MD-RI",
+  "name": "勒什卡尼区",
+  "alias": "RIscani",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    27.4926,
+    47.9167
+  ],
+  "status": "草稿",
+  "summary": "勒什卡尼区是摩尔多瓦西北部的一个区，西隔普鲁特河与罗马尼亚相望。面积 1,062 平方公里（信息框作 936），2004 年人口 69,454 人，首府勒什卡尼。",
+  "stats": {
+    "首府": "勒什卡尼",
+    "面积": "936 平方千米（信息框；正文作 1,062）",
+    "人口": "69,454（2004 年）；信息框作 59,226（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "勒什卡尼区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/勒什卡尼區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "RIscani"
+}

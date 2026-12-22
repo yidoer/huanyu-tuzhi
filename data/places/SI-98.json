@@ -1,0 +1,71 @@
+{
+  "adcode": "SI-98",
+  "name": "波霍列山区洛夫伦茨",
+  "alias": "Lovrenc na Pohorju",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.3836,
+    46.5259
+  ],
+  "status": "草稿",
+  "summary": "波霍列山区洛夫伦茨是斯洛文尼亚东北部波霍列山区洛夫伦茨市镇的聚居地及行政中心，位于马里博尔以西的波霍列山。当地属下施蒂里亚传统地区，现包含在波德拉夫统计区。2012年人口1992人。",
+  "stats": {
+    "人口": "1992（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "当地堂区教堂最早出现在12世纪的书面文件中，1407年重建，并在18世纪进行大规模改建。",
+  "timeline": [
+    {
+      "period": "12世纪",
+      "event": "圣劳伦斯堂区教堂首次见于书面文件",
+      "source": "https://zh.wikipedia.org/wiki/波霍列山区洛夫伦茨"
+    },
+    {
+      "period": "1407年",
+      "event": "堂区教堂重建",
+      "source": "https://zh.wikipedia.org/wiki/波霍列山区洛夫伦茨"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣劳伦斯堂区教堂",
+      "level": "宗教建筑",
+      "where": "波霍列山区洛夫伦茨",
+      "desc": "属天主教马里博尔总教区，最早见于12世纪书面文件，1407年重建，18世纪大规模改建。",
+      "source": "https://zh.wikipedia.org/wiki/波霍列山区洛夫伦茨"
+    },
+    {
+      "name": "圣拉德贡德教堂",
+      "level": "宗教建筑",
+      "where": "波霍列山区洛夫伦茨",
+      "desc": "可追溯至17世纪。",
+      "source": "https://zh.wikipedia.org/wiki/波霍列山区洛夫伦茨"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波霍列山区洛夫伦茨",
+      "url": "https://zh.wikipedia.org/wiki/波霍列山区洛夫伦茨",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

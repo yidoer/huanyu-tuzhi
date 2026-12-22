@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-07-002",
+  "name": "达鲁瓦尔",
+  "alias": "Grad Daruvar",
+  "level": "city",
+  "parent": "HR-07",
+  "center": [
+    17.2234,
+    45.5896
+  ],
+  "status": "草稿",
+  "summary": "达鲁瓦尔是克罗地亚的城镇，位于该国东部，距离萨格勒布125公里，由别洛瓦尔-比洛戈拉县负责管辖，面积64平方公里，海拔高度190米，2001年人口13,243。",
+  "stats": {
+    "面积": "64 平方千米",
+    "人口": "13,243 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "达鲁瓦尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E9%B2%81%E7%93%A6%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,53 @@
+{
+  "adcode": "SI-170",
+  "name": "斯洛文尼亚比斯特里察",
+  "alias": "Slovenska Bistrica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.5338,
+    46.414
+  ],
+  "status": "草稿",
+  "summary": "斯洛文尼亚比斯特里察是斯洛文尼亚东北部斯洛文尼亚比斯特里察市镇的城镇及行政中心，距离马里博尔1小时车程，始建于13世纪。城镇面积7.97平方公里，海拔275米，2019年人口8118人。",
+  "stats": {
+    "面积": "7.97 平方公里",
+    "人口": "8118（2019年）",
+    "海拔": "275 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "13世纪",
+      "event": "城镇始建。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛文尼亞比斯特里察"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯洛文尼亚比斯特里察",
+      "url": "https://zh.wikipedia.org/wiki/斯洛文尼亞比斯特里察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

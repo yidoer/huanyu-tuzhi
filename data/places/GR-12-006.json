@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-12-006",
+  "name": "季尔菲斯-迈萨皮亚",
+  "alias": "Dirfys-Messapia",
+  "level": "city",
+  "parent": "GR-12",
+  "center": [
+    23.7188,
+    38.6032
+  ],
+  "status": "草稿",
+  "summary": "季尔菲斯-迈萨皮亚（），是希腊中希腊大区埃维亚专区的市镇，行政中心为普萨赫纳镇。市镇面积为777.4平方公里，2021年人口数量为15,934人。",
+  "stats": {
+    "面积": "777.4 平方千米",
+    "人口": "15,934 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "季尔菲斯-迈萨皮亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AD%A3%E5%B0%94%E8%8F%B2%E6%96%AF-%E8%BF%88%E8%90%A8%E7%9A%AE%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

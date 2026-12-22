@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-LK-003",
+  "name": "利默里克",
+  "alias": "Limerick City",
+  "level": "city",
+  "parent": "IE-LK",
+  "center": [
+    -8.6146,
+    52.6467
+  ],
+  "status": "草稿",
+  "summary": "利默里克（，； ）是爱尔兰西部的一个城市，位于香农河河口。是利默里克郡郡治。2006年人口90,778人。",
+  "stats": {
+    "人口": "90,778 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利默里克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%A9%E9%BB%98%E9%87%8C%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

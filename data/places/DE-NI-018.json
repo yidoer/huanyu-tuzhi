@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-018",
+  "name": "本特海姆伯国县",
+  "alias": "Grafschaft Bentheim",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    7.0199,
+    52.4761
+  ],
+  "status": "草稿",
+  "summary": "本特海姆伯国县（）是德国下萨克森州西南部的一个县，得名于，首府诺德霍恩。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "本特海姆伯国县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9C%AC%E7%89%B9%E6%B5%B7%E5%A7%86%E4%BC%AF%E5%9B%BD%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

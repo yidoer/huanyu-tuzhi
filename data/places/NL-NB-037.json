@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NB-037",
+  "name": "尼嫩、海尔文和下韦滕",
+  "alias": "Nuenen, Gerwen en Nederwetten",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    5.5495,
+    51.4786
+  ],
+  "status": "草稿",
+  "summary": "尼嫩、海尔文和下韦滕（，）是荷兰北布拉班特省的一个市镇， 位于荷兰第五大城市艾恩德霍芬以东约，由一个较大的村镇（尼嫩）和两个较小的村镇（海尔文和下韦滕）组成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尼嫩、海尔文和下韦滕 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%AB%A9%E3%80%81%E6%B5%B7%E5%B0%94%E6%96%87%E5%92%8C%E4%B8%8B%E9%9F%A6%E6%BB%95",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

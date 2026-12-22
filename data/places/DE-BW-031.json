@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-BW-031",
+  "name": "普福尔茨海姆",
+  "alias": "Pforzheim, Stadtkreis",
+  "level": "city",
+  "parent": "DE-BW",
+  "center": [
+    8.7126,
+    48.8764
+  ],
+  "status": "草稿",
+  "summary": "普福尔茨海姆（，）是德国巴登-符腾堡州卡尔斯鲁厄行政区的城市县，也是恩茨县的县治，面积98.07平方千米，人口为人。普福尔茨海姆以历史悠久的首饰和钟表工业而闻名世界，也因此而得名“黄金之城”（Goldstadt）。",
+  "stats": {
+    "面积": "98.07 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普福尔茨海姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E7%A6%8F%E5%B0%94%E8%8C%A8%E6%B5%B7%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

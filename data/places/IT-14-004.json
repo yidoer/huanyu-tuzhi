@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-14-004",
+  "name": "萨萨里省",
+  "alias": "Sassari",
+  "level": "city",
+  "parent": "IT-14",
+  "center": [
+    8.9642,
+    40.7466
+  ],
+  "status": "草稿",
+  "summary": "萨萨里省（；；；；）是意大利撒丁大区曾经的一个省。面积7,692平方公里，2017年7月人口493,357人。首府萨萨里。",
+  "stats": {
+    "面积": "7,692 平方千米",
+    "人口": "493,357 人（2017年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨萨里省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E8%90%A8%E9%87%8C%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,71 @@
+{
+  "adcode": "SI-84",
+  "name": "库兹马",
+  "alias": "Kuzma",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.0948,
+    46.8405
+  ],
+  "status": "草稿",
+  "summary": "库兹马是斯洛文尼亚东北部普雷克穆列地区库兹马市镇的聚居地及行政中心，位于与奥地利和匈牙利的边界上。面积3.6平方公里，2012年人口429人，人口密度每平方公里118人。",
+  "stats": {
+    "面积": "3.6 平方公里",
+    "人口": "429（2012年）",
+    "人口密度": "118 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "库兹马早期又写作 Kuzdoblan，普雷克穆列斯洛文尼亚语作 Küzdobljan。",
+  "timeline": [
+    {
+      "period": "1863年",
+      "event": "当地的圣葛斯默和圣达弥盎教堂投入使用",
+      "source": "https://zh.wikipedia.org/wiki/库兹马"
+    },
+    {
+      "period": "1963年4月28日—12月1日",
+      "event": "按建筑师 Majda Nerima 的计划建造教堂中殿",
+      "source": "https://zh.wikipedia.org/wiki/库兹马"
+    },
+    {
+      "period": "1964年",
+      "event": "教堂成为堂区教堂，内部由画家 Lojze Perko 以涂鸦技法装饰",
+      "source": "https://zh.wikipedia.org/wiki/库兹马"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣葛斯默和圣达弥盎教堂",
+      "level": "宗教建筑",
+      "where": "库兹马",
+      "desc": "属天主教穆尔斯卡索博塔教区，自1964年起为堂区教堂；可追溯至19世纪上半叶，1863年启用，中殿于1963年按建筑师 Majda Nerima 的计划建造。",
+      "source": "https://zh.wikipedia.org/wiki/库兹马"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "库兹马",
+      "url": "https://zh.wikipedia.org/wiki/库兹马",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

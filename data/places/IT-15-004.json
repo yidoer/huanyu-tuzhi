@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-15-004",
+  "name": "恩纳省",
+  "alias": "Enna",
+  "level": "city",
+  "parent": "IT-15",
+  "center": [
+    14.4297,
+    37.5809
+  ],
+  "status": "草稿",
+  "summary": "恩纳省 （）是意大利西西里大区的一个省，位于西西里岛的中部，为西西里省份中唯一不靠海的省份。面积2,562平方公里，2006年年终人口176,959人。",
+  "stats": {
+    "面积": "2,562 平方千米",
+    "人口": "176,959 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "恩纳省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%81%A9%E7%BA%B3%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

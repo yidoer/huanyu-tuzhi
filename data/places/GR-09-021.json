@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-09-021",
+  "name": "斯法基亚",
+  "alias": "Sfakia",
+  "level": "city",
+  "parent": "GR-09",
+  "center": [
+    24.1023,
+    35.263
+  ],
+  "status": "草稿",
+  "summary": "斯法基亚（）是希腊克里特大区哈尼亚专区的一个市镇，位于克里特岛西南部。市镇面积为467.6平方公里，2011年人口数量为1,889人。",
+  "stats": {
+    "面积": "467.6 平方千米",
+    "人口": "1,889 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯法基亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%B3%95%E5%9F%BA%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

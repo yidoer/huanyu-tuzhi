@@ -1,0 +1,96 @@
+{
+  "adcode": "RO-39",
+  "name": "图尔恰县",
+  "alias": "Tulcea",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    28.8588,
+    45.0476
+  ],
+  "status": "草稿",
+  "summary": "图尔恰县位于罗马尼亚东南部，是全国最东部的县，濒临多瑙河与黑海，历史上属多布罗加地区，首府为图尔恰。全县总面积 8,499 平方公里，2002 年人口 265,349 人，人口密度每平方公里 31 人，为全国最低。",
+  "stats": {
+    "首府": "图尔恰",
+    "面积": "8,499 平方公里",
+    "人口": "265,349（2002 年）",
+    "人口密度": "31 人/平方公里",
+    "历史地区": "多布罗加"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在罗马尼亚历史上，图尔恰县属多布罗加地区。\n\n县东北部的多瑙河三角洲在 1991 年被联合国教科文组织列入《世界遗产名录》，同时也被列入生物圈保护区。",
+  "timeline": [
+    {
+      "period": "1991 年",
+      "event": "多瑙河三角洲被联合国教科文组织列入《世界遗产名录》，并列入生物圈保护区",
+      "source": "https://zh.wikipedia.org/wiki/图尔恰县"
+    },
+    {
+      "period": "1995 年 9 月 20 日",
+      "event": "与中国江苏省苏州市缔结友好关系",
+      "source": "https://zh.wikipedia.org/wiki/图尔恰县"
+    }
+  ],
+  "layout": "全县下设 1 市（首府图尔恰）、4 镇、46 个土地管理区；4 镇为巴巴达格、伊沙恰、莫钦、苏里纳。",
+  "customs": "多瑙河三角洲有俄罗斯人与立波瓦人的重要聚居地；县南部有土耳其人聚居区，那里曾一度是罗马尼亚的伊斯兰教中心。",
+  "sights": [
+    {
+      "name": "多瑙河三角洲",
+      "level": "世界遗产",
+      "where": "县东北部",
+      "desc": "欧洲最大的三角洲，也是欧洲现存最大的湿地，被誉为「欧洲最大的地质、生物实验室」；1991 年列入《世界遗产名录》，并列入生物圈保护区。",
+      "source": "https://zh.wikipedia.org/wiki/图尔恰县"
+    },
+    {
+      "name": "苏里纳镇",
+      "level": "城镇",
+      "where": "多瑙河三角洲",
+      "desc": "多瑙河下游最后一个镇，三角洲主要景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/图尔恰县"
+    },
+    {
+      "name": "圣乔治（Sfântu Gheorghe）",
+      "level": "城镇",
+      "where": "多瑙河三角洲",
+      "desc": "三角洲主要景点之一，与马哈茂迪亚、克里闪、加拉奥尔曼、齐里亚同属三角洲的景点区域。",
+      "source": "https://zh.wikipedia.org/wiki/图尔恰县"
+    },
+    {
+      "name": "马哈茂迪亚（Mahmudia）",
+      "level": "城镇",
+      "where": "多瑙河三角洲",
+      "desc": "三角洲主要景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/图尔恰县"
+    },
+    {
+      "name": "莫钦山脉（Munţii Măcin）",
+      "level": "山脉",
+      "where": "县中部",
+      "desc": "400 多万年前的史前山脉遗迹，主峰海拔约 400 米。",
+      "source": "https://zh.wikipedia.org/wiki/图尔恰县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "图尔恰县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/图尔恰县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

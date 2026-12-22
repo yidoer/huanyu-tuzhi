@@ -1,0 +1,48 @@
+{
+  "adcode": "SI-33",
+  "name": "多布尔纳",
+  "alias": "Dobrna",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.2236,
+    46.3563
+  ],
+  "status": "草稿",
+  "summary": "多布尔纳是斯洛文尼亚东北部多布尔纳市镇的聚居地及其行政中心，处于下施蒂利亚地区。面积1.8平方公里，海拔高度379米，2002年人口554人，人口密度每平方公里308人。",
+  "stats": {
+    "面积": "1.8 平方公里",
+    "人口": "554（2002年）",
+    "海拔": "379 米",
+    "人口密度": "308 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多布尔纳",
+      "url": "https://zh.wikipedia.org/wiki/多布尔纳",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

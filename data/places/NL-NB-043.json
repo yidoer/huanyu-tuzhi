@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-NB-043",
+  "name": "罗森达尔",
+  "alias": "Roosendaal",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    4.4245,
+    51.5132
+  ],
+  "status": "草稿",
+  "summary": "罗森达尔（，）是荷兰北布拉班特省的城市和市镇，位于该国南部，面积107.21平方公里，2007年人口77,487，人口密度为每平方公里728人。",
+  "stats": {
+    "面积": "107.21 平方千米",
+    "人口": "77,487 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗森达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-KE-001",
+  "name": "阿赛",
+  "alias": "Athy",
+  "level": "city",
+  "parent": "IE-KE",
+  "center": [
+    -6.8887,
+    53.0032
+  ],
+  "status": "草稿",
+  "summary": "阿赛（， ;）是爱尔兰基尔代尔郡西南部的城镇，距都柏林西南72公里。人口11,035人（2022年），是基尔代尔郡第六大城镇。",
+  "stats": {
+    "人口": "11,035 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿赛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%B5%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

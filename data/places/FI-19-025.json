@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-19-025",
+  "name": "新考蓬基",
+  "alias": "Uusikaupunki",
+  "level": "city",
+  "parent": "FI-19",
+  "center": [
+    21.4465,
+    60.8004
+  ],
+  "status": "草稿",
+  "summary": "新考蓬基（），也称尼斯塔德（，芬瑞名字的意义皆为“新城”），是芬兰西南芬兰区的一个使用“城市”称呼的市镇，约97%的居民使用芬兰语。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "新考蓬基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E8%80%83%E8%93%AC%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

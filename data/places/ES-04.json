@@ -1,0 +1,139 @@
+{
+  "adcode": "ES-04",
+  "name": "坎塔布里亚自治区",
+  "alias": "Cantabria",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -4.0295,
+    43.1973
+  ],
+  "status": "草稿",
+  "summary": "坎塔布里亚自治区位于西班牙北部，北邻坎塔布连海，南接卡斯蒂利亚-莱昂，西邻阿斯图里亚斯，东连巴斯克地区，首府桑坦德。面积5,321平方千米，2016年人口582,206，1982年2月1日成立自治区，全境多山，有“西班牙的瑞士”之誉。",
+  "stats": {
+    "首府": "桑坦德",
+    "面积": "5,321 平方千米（占西班牙领土的1.05%，第15位）",
+    "人口": "582,206（2016年，西班牙第16位）",
+    "自治区成立": "1982年2月1日",
+    "主要河流": "阿松河、贝萨亚河、德瓦河、帕斯河、萨哈河、埃布罗河等"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西班牙北部古时居住着伊比利亚人坎塔布里部落。他们英勇善战，直到罗马帝国皇帝奥古斯都在位时才被打败，逐渐被同化；这个部落的名称作为地名被流传下来——大海叫坎塔布里亚海，与海平行的山脉叫坎塔布里亚山，位于山海之间的自治区亦得名坎塔布里亚自治区。\n\n574年出现坎塔布里亚公国，739年归入阿斯图里亚斯王国，1778年设坎塔布里亚省，1833年改设桑坦德省，1982年2月1日成立坎塔布里亚自治区。",
+  "timeline": [
+    {
+      "period": "574年",
+      "event": "坎塔布里亚公国建立。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    },
+    {
+      "period": "739年",
+      "event": "坎塔布里亚归入阿斯图里亚斯王国。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    },
+    {
+      "period": "1778年",
+      "event": "设立坎塔布里亚省。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    },
+    {
+      "period": "1833年",
+      "event": "改设桑坦德省。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    },
+    {
+      "period": "1982年2月1日",
+      "event": "坎塔布里亚自治区成立。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    }
+  ],
+  "layout": "自治区北邻坎塔布连海、南接卡斯蒂利亚-莱昂、西邻阿斯图里亚斯、东连巴斯克地区，首府桑坦德是区内最大的城市和主要工业中心。全境地势多山，沿海地带丘陵起伏，高低不平，内陆更是群山耸立、峻峭崎岖；全区只有四分之一的土地海拔在200米以下，而几乎一半在600米以上，最高的山峰海拔超过2600米。沿海从东到西共有72处海滩，水碧沙细。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "阿尔塔米拉洞窟",
+      "level": "洞窟壁画",
+      "where": "坎塔布里亚",
+      "desc": "自治区内以洞窟壁画闻名的名胜古迹，与众多古迹一起支撑起当地兴盛的旅游业。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    },
+    {
+      "name": "桑坦德",
+      "level": "自治区首府",
+      "where": "桑坦德湾畔",
+      "desc": "自治区首府，区内最大的城市和主要工业中心。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    },
+    {
+      "name": "阿松河源头",
+      "level": "自然公园",
+      "where": "科隆德尔阿松自然公园",
+      "desc": "阿松河发源于科隆德尔阿松自然公园，全长39公里，最终注入桑托纳湾。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "弗朗西斯科·亨托",
+      "era": "20世纪",
+      "note": "前西班牙足球运动员。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    },
+    {
+      "name": "塞维·巴列斯特罗斯",
+      "era": "1957年—2011年",
+      "note": "前职业高尔夫球选手，连续50场欧洲巡回赛冠军。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    },
+    {
+      "name": "露丝·贝蒂亚",
+      "era": "21世纪",
+      "note": "女子跳高运动员，2016年里约奥运会女子跳高金牌得主。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    },
+    {
+      "name": "佩德罗·卡尔德隆·德·拉·巴尔卡",
+      "era": "1600年—1681年",
+      "note": "西班牙作家、诗人。",
+      "source": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "鲜奶与奶制品",
+      "note": "坎塔布里亚是西班牙重要的鲜奶产区，农作物主要种植玉米、马铃薯和豆类。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "ES-04-001",
+      "name": "坎塔布里亚自治区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坎塔布里亚自治区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/坎塔布里亚自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

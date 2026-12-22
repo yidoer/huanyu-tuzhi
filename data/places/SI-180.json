@@ -1,0 +1,68 @@
+{
+  "adcode": "SI-180",
+  "name": "斯洛文尼亚丘陵内圣三一",
+  "alias": "Sveta Trojica v Slovenskih goricah",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.8862,
+    46.5698
+  ],
+  "status": "草稿",
+  "summary": "斯洛文尼亚丘陵内圣三一是斯洛文尼亚东北部斯洛文尼亚丘陵内圣三一市镇内的聚居地及其行政中心，位于斯洛文尼亚戈里采丘陵。当地是下施蒂利亚传统地区的一部分，现在包含在波德拉夫统计区中。1952至1992年间称 Gradišče v Slovenskih Goricah。",
+  "stats": {
+    "面积": "2.49 平方公里",
+    "人口": "754（2019年）",
+    "海拔": "284.5 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1636—1643年",
+      "event": "圣三位一体教堂建成，1735年至1740年间扩建。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛文尼亚丘陵内圣三一"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣三位一体教堂",
+      "level": "宗教建筑",
+      "where": "斯洛文尼亚丘陵内圣三一",
+      "desc": "当地的地标，聚居地由此得名。献给圣三位一体（斯洛文尼亚语 sveta Trojica），属方济各会（OFM）的斯洛文尼亚省。这是一座大型巴洛克式教堂，拥有三座钟楼，也出现在区政府的徽章上。建于1636年至1643年间，并于1735年至1740年间扩建。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛文尼亚丘陵内圣三一"
+    },
+    {
+      "name": "方济各会修道院",
+      "level": "宗教建筑",
+      "where": "斯洛文尼亚丘陵内圣三一",
+      "desc": "村内除教堂外还设有一座方济各会修道院。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛文尼亚丘陵内圣三一"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯洛文尼亚丘陵内圣三一",
+      "url": "https://zh.wikipedia.org/wiki/斯洛文尼亚丘陵内圣三一",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

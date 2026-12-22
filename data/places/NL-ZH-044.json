@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-ZH-044",
+  "name": "福尔斯霍滕",
+  "alias": "Voorschoten",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.4386,
+    52.1248
+  ],
+  "status": "草稿",
+  "summary": "福尔斯霍滕（，）是荷兰南荷兰省的市镇。它是兰斯台德的一个较小的城镇，2004年人口22,505，位于海牙和莱顿之间。该市镇辖区11.59 km² (其中0.38 km²是水面)。",
+  "stats": {
+    "面积": "11.59 平方千米",
+    "人口": "22,505 人（2004年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "福尔斯霍滕 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B0%94%E6%96%AF%E9%9C%8D%E6%BB%95",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

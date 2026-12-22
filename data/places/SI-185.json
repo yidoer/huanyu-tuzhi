@@ -1,0 +1,52 @@
+{
+  "adcode": "SI-185",
+  "name": "塔博尔",
+  "alias": "Tabor",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.0092,
+    46.2205
+  ],
+  "status": "草稿",
+  "summary": "塔博尔市镇是斯洛文尼亚中部偏东北的一个市镇，行政中心为塔博尔。它位于下萨维尼亚河谷的西南部，主要是丘陵边缘。该市镇传统上属下施蒂利亚地区，现在包括在萨维尼亚统计区中。市镇面积34.8平方公里，2020年人口1669人。",
+  "stats": {
+    "面积": "34.8 平方公里",
+    "人口": "1669（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "17世纪",
+      "event": "从 Ojstrica 城堡开始爆发伟大农民起义，市镇今以4月24日为节庆日纪念此事。",
+      "source": "https://zh.wikipedia.org/wiki/塔博爾市鎮"
+    }
+  ],
+  "layout": "塔博尔市镇位于下萨维尼亚河谷的西南部，地貌以丘陵边缘为主。市镇下辖 Črni Vrh、Kapla、塔博尔、Loke、Miklavž pri Taboru、Ojstriška vas、Pondor 等聚居地。",
+  "customs": "塔博尔市镇的节庆日是4月24日，以纪念17世纪从 Ojstrica 城堡开始的伟大农民起义。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "塔博尔市镇",
+      "url": "https://zh.wikipedia.org/wiki/塔博爾市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

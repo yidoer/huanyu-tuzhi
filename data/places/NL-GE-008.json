@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-GE-008",
+  "name": "布龙克霍斯特",
+  "alias": "Bronckhorst",
+  "level": "city",
+  "parent": "NL-GE",
+  "center": [
+    6.3029,
+    52.0452
+  ],
+  "status": "草稿",
+  "summary": "布龙克霍斯特（Bronckhorst）是荷兰的一个市镇，在行政区划上属于海尔德兰省。布龙克霍斯特设立于2005年1月1日，是由五个市镇合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布龙克霍斯特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%BE%99%E5%85%8B%E9%9C%8D%E6%96%AF%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

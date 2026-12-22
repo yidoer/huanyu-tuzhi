@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-CT",
+  "name": "冈代米尔区",
+  "alias": "Cantemir",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.3344,
+    46.245
+  ],
+  "status": "草稿",
+  "summary": "坎泰米尔区是摩尔多瓦西南部的一个区，西邻罗马尼亚，面积 870 平方公里，首府坎泰米尔。2004 年人口 60,001 人，其中摩尔多瓦人占 88.3%，其次是保加利亚人 6.2%。区名来源于罗马尼亚历史人物迪米特里耶·坎泰米尔。",
+  "stats": {
+    "首府": "坎泰米尔",
+    "面积": "870 平方千米",
+    "人口": "60,001（2004 年）；信息框作 52,115（2014 年）",
+    "海拔": "301 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坎泰米尔区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/坎泰米爾區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

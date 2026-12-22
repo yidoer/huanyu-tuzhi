@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-18-030",
+  "name": "勒斯特",
+  "alias": "Røst",
+  "level": "city",
+  "parent": "NO-18",
+  "center": [
+    12.0641,
+    67.5112
+  ],
+  "status": "草稿",
+  "summary": "勒斯特（）是挪威北部诺尔兰郡的一个市镇，属于罗弗敦传统地区，行政中心为村。市镇面积为10.11平方公里，2024年人口数量为460人。",
+  "stats": {
+    "面积": "10.11 平方千米",
+    "人口": "460 人（2024年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "勒斯特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8B%92%E6%96%AF%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

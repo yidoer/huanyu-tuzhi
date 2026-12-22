@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-03-006",
+  "name": "圣季米特里奥斯",
+  "alias": "Agios Dimitrios",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.7348,
+    37.9327
+  ],
+  "status": "草稿",
+  "summary": "圣季米特里奥斯（）是希腊阿提卡大区南雅典专区的市镇，位于大雅典地区的南部，雅典市中心南边5公里处。市镇面积为4.949平方公里，2021年人口数量为71,664人。",
+  "stats": {
+    "面积": "4.949 平方千米",
+    "人口": "71,664 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "圣季米特里奥斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%AD%A3%E7%B1%B3%E7%89%B9%E9%87%8C%E5%A5%A5%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

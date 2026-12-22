@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-6-002",
+  "name": "达尔维屈比格兹",
+  "alias": "Dalvíkurbyggð",
+  "level": "city",
+  "parent": "IS-6",
+  "center": [
+    -18.6303,
+    65.864
+  ],
+  "status": "草稿",
+  "summary": "达尔维屈比格兹（）是冰岛东北区的市镇。市镇面积为598平方公里，人口数量为1,906人（2023年）。该市镇位于埃亚峡湾西岸。",
+  "stats": {
+    "面积": "598 平方千米",
+    "人口": "1,906 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "达尔维屈比格兹 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E5%B0%94%E7%BB%B4%E5%B1%88%E6%AF%94%E6%A0%BC%E5%85%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

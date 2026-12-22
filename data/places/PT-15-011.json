@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-15-011",
+  "name": "塞辛布拉",
+  "alias": "Sesimbra",
+  "level": "city",
+  "parent": "PT-15",
+  "center": [
+    -9.1146,
+    38.5054
+  ],
+  "status": "草稿",
+  "summary": "塞辛布拉（）是葡萄牙塞图巴尔区的一个的市镇，位于萨多河河口，是重要的渔业小镇，面积195平方公里，总人口37,567。塞辛布拉的主要经济收益来自旅游业，以海滩、餐厅和夜生活闻名。",
+  "stats": {
+    "面积": "195 平方千米",
+    "人口": "37,567 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "塞辛布拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E8%BE%9B%E5%B8%83%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

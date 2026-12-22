@@ -1,0 +1,46 @@
+{
+  "adcode": "MT-65",
+  "name": "Żebbuġ Gozo",
+  "alias": "",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.2443,
+    36.0674
+  ],
+  "status": "草稿",
+  "summary": "泽布季（Żebbuġ，马耳他语 Iż-Żebbuġ）是戈佐岛西北岸的市镇及村庄，面积7.6平方公里，2014年人口2,956人，为戈佐岛面积最大的市镇，人口则排名第五。市名意为“野橄榄树”，该地曾种植橄榄树，现今已不多见。",
+  "stats": {
+    "面积": "7.6 平方公里",
+    "人口": "2,956（2014 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "市镇名字意为“野橄榄树”，该地曾种植过橄榄树，但现今已不多见。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "泽布季 (戈佐岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泽布季_(戈佐岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

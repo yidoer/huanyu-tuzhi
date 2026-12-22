@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-4-009",
+  "name": "伊萨菲亚扎拜尔",
+  "alias": "Ísafjarðarbær",
+  "level": "city",
+  "parent": "IS-4",
+  "center": [
+    -23.0068,
+    66.0892
+  ],
+  "status": "草稿",
+  "summary": "伊萨菲亚扎拜尔（）是冰岛西峡湾区的市镇。市镇面积为2,379平方公里，人口数量为3,864人（2023年）。市镇内主要聚居地为伊萨菲厄泽。",
+  "stats": {
+    "面积": "2,379 平方千米",
+    "人口": "3,864 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊萨菲亚扎拜尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%90%A8%E8%8F%B2%E4%BA%9A%E6%89%8E%E6%8B%9C%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

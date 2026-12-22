@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-24-001",
+  "name": "博西莱格勒",
+  "alias": "Bosilegrad Municipality",
+  "level": "city",
+  "parent": "RS-24",
+  "center": [
+    22.3837,
+    42.4693
+  ],
+  "status": "草稿",
+  "summary": "博西莱格勒（；）是塞尔维亚普奇尼亚州的城镇，位于该国东南部，面积571平方公里，海拔高度696米，2022年人口4,075，其中七成以上居民是保加利亚人。",
+  "stats": {
+    "面积": "571 平方千米",
+    "人口": "4,075 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博西莱格勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E8%A5%BF%E8%8E%B1%E6%A0%BC%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BB-013",
+  "name": "波茨坦",
+  "alias": "Potsdam, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BB",
+  "center": [
+    13.0287,
+    52.4262
+  ],
+  "status": "草稿",
+  "summary": "波茨坦（，）是德国勃兰登堡州的州府和非县辖城市，其北部与柏林相邻（到柏林市中心约26公里）。波茨坦坐落于哈弗尔河边，是柏林/勃兰登堡大都市区的一部分，它是勃兰登堡州人口最多的城市，也是该州的一个中心。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波茨坦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8C%A8%E5%9D%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

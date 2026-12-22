@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-ZH-023",
+  "name": "兰辛厄兰",
+  "alias": "Lansingerland",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.5061,
+    52.004
+  ],
+  "status": "草稿",
+  "summary": "兰辛厄兰（），又译兰辛格兰，是荷兰南荷兰省的一个市镇，于2007年1月1日由市镇布莱斯韦克（Bleiswijk）、贝克尔与和罗登赖斯（Berkel en Rodenrijs）以及贝赫森胡克（Bergschenhoek）合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "兰辛厄兰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E8%BE%9B%E5%8E%84%E5%85%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

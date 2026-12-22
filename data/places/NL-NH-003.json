@@ -1,0 +1,45 @@
+{
+  "adcode": "NL-NH-003",
+  "name": "阿姆斯特尔芬",
+  "alias": "Amstelveen",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    4.8515,
+    52.2893
+  ],
+  "status": "草稿",
+  "summary": "阿姆斯特尔芬（）是荷兰北荷兰省的一座城市，人口79,019（2005年）。阿姆斯特尔芬是阿姆斯特丹都市圈的组成部分。在1964年以前，该市称为新阿姆斯特尔（Nieuwer-Amstel）。",
+  "stats": {
+    "人口": "79 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿姆斯特尔芬 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%A7%86%E6%96%AF%E7%89%B9%E5%B0%94%E8%8A%AC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

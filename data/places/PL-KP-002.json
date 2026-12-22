@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-KP-002",
+  "name": "格鲁琼兹",
+  "alias": "Grudziądz",
+  "level": "city",
+  "parent": "PL-KP",
+  "center": [
+    18.7734,
+    53.4722
+  ],
+  "status": "草稿",
+  "summary": "格鲁琼兹（，；，格劳登茨）是位于波兰北部，维斯瓦河流域的城市，人口约9万。在1975－1998年期间，曾属托伦省，1999年省分整并后属于库亚维-滨海省，是该省第四大城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格鲁琼兹 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E9%B2%81%E7%90%BC%E5%85%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

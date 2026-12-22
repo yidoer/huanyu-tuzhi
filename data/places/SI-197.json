@@ -1,0 +1,69 @@
+{
+  "adcode": "SI-197",
+  "name": "大波拉纳",
+  "alias": "Velika Polana",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.3536,
+    46.5788
+  ],
+  "status": "草稿",
+  "summary": "大波拉纳是斯洛文尼亚大波拉纳市镇的城镇及其行政中心。城镇面积为7.61平方公里，2019年人口数量为870人。传统上属普雷克穆列地区，今属波穆尔统计区。匈牙利语称 Nagypalina。",
+  "stats": {
+    "面积": "7.61 平方公里",
+    "人口": "870（2019年）",
+    "海拔": "166.6 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "该地已被指定为「鹳村」，即拥有10个或更多鹳巢的聚居地。",
+  "sights": [
+    {
+      "name": "耶稣圣心堂区教堂",
+      "level": "宗教建筑",
+      "where": "大波拉纳",
+      "desc": "当地的堂区教堂献给耶稣圣心，属天主教穆尔斯卡索博塔教区。它建于1924年。",
+      "source": "https://zh.wikipedia.org/wiki/大波拉纳"
+    },
+    {
+      "name": "米什科·克拉涅茨故居",
+      "level": "名人故居",
+      "where": "大波拉纳",
+      "desc": "斯洛文尼亚作家米什科·克拉涅茨出生时的房子可供参观，同时也是当地的旅游信息处。",
+      "source": "https://zh.wikipedia.org/wiki/大波拉纳"
+    }
+  ],
+  "people": [
+    {
+      "name": "米什科·克拉涅茨",
+      "era": "",
+      "note": "斯洛文尼亚作家，大波拉纳是他的故乡，其出生时的房子现为可参观的故居兼旅游信息处。",
+      "source": "https://zh.wikipedia.org/wiki/大波拉纳"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "大波拉纳",
+      "url": "https://zh.wikipedia.org/wiki/大波拉纳",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

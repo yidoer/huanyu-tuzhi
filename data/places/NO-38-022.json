@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-38-022",
+  "name": "托克",
+  "alias": "Tokke",
+  "level": "city",
+  "parent": "NO-38",
+  "center": [
+    7.9114,
+    59.462
+  ],
+  "status": "草稿",
+  "summary": "托克（）是挪威泰勒马克郡的市镇，行政中心为达伦村。市镇面积为984.58平方公里，2023年人口数量为2,198人，人口密度为2.4人/平方公里。",
+  "stats": {
+    "面积": "984.58 平方千米",
+    "人口": "2,198 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "托克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%89%98%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-TH-004",
+  "name": "爱尔福特",
+  "alias": "Erfurt, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-TH",
+  "center": [
+    11.0202,
+    50.9833
+  ],
+  "status": "草稿",
+  "summary": "埃尔福特（，）是德国中部的一个城市。它是图林根州的首府，并是一个有196,500人口的制造业中心。埃尔福特东北100公里是莱比锡，向西113公里是卡塞尔和向西北180公里是汉诺威。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "爱尔福特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E7%A6%8F%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

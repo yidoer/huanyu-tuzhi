@@ -1,0 +1,100 @@
+{
+  "adcode": "LU-GR",
+  "name": "Canton Grevenmacher",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    6.349,
+    49.6895
+  ],
+  "status": "草稿",
+  "summary": "格雷文马赫县是卢森堡东部的一个县，首府格雷文马赫，县名取自其主要城市，属东部区。面积 211.37 平方千米（全国第 8），2021 年人口 31,378 人（第 6）。全县由 8 个市镇组成；最低点海拔 132 米，列全国第 1 名。",
+  "stats": {
+    "首府": "格雷文马赫",
+    "面积": "211.37 平方千米（全国第 8 名）",
+    "人口": "31,378（2021 年，全国第 6 名）",
+    "选区": "东部区",
+    "市镇数": "8"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，格雷文马赫县曾属于格雷文马赫区。1979 年 1 月 1 日，旧市镇罗当堡（来自格雷文马赫县）并入市镇永林斯特，扩张永林斯特的法律于 1978 年 12 月 23 日获得通过。",
+  "timeline": [
+    {
+      "period": "1978 年 12 月 23 日",
+      "event": "扩张永林斯特的法律获得通过。",
+      "source": "https://zh.wikipedia.org/wiki/格雷文马赫县"
+    },
+    {
+      "period": "1979 年 1 月 1 日",
+      "event": "旧市镇罗当堡并入市镇永林斯特。",
+      "source": "https://zh.wikipedia.org/wiki/格雷文马赫县"
+    }
+  ],
+  "layout": "格雷文马赫县位于卢森堡东部，属东部区，首府为格雷文马赫。全县由 8 个市镇组成：贝茨多夫、比韦尔、弗拉克斯韦勒、格雷文马赫、永林斯特、曼特纳赫、梅尔泰特、沃梅尔当日。境内最高点海拔 411 米（第 10 名），最低点海拔 132 米（第 1 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-GR-001",
+      "name": "Betzdorf"
+    },
+    {
+      "adcode": "LU-GR-002",
+      "name": "比韦尔 (卢森堡)"
+    },
+    {
+      "adcode": "LU-GR-003",
+      "name": "Flaxweiler"
+    },
+    {
+      "adcode": "LU-GR-004",
+      "name": "Grevenmacher"
+    },
+    {
+      "adcode": "LU-GR-005",
+      "name": "Junglinster"
+    },
+    {
+      "adcode": "LU-GR-006",
+      "name": "曼特纳赫"
+    },
+    {
+      "adcode": "LU-GR-007",
+      "name": "Mertert"
+    },
+    {
+      "adcode": "LU-GR-008",
+      "name": "Wormeldange"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格雷文马赫县",
+      "url": "https://zh.wikipedia.org/wiki/格雷文马赫县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

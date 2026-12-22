@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-23-003",
+  "name": "博茹里什泰",
+  "alias": "Bozhurishte",
+  "level": "city",
+  "parent": "BG-23",
+  "center": [
+    23.0955,
+    42.7825
+  ],
+  "status": "草稿",
+  "summary": "博茹里什泰（）是保加利亚中西部索菲亚州博茹里什泰市镇的城镇及行政中心，距离首都索菲亚13公里，海拔高度573米，受大陆性气候影响，2004年人口4,814，居民主要信奉东正教。",
+  "stats": {
+    "人口": "4,814 人（2004年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "博茹里什泰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E8%8C%B9%E9%87%8C%E4%BB%80%E6%B3%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

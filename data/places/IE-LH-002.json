@@ -1,0 +1,43 @@
+{
+  "adcode": "IE-LH-002",
+  "name": "德罗赫达",
+  "alias": "Drogheda",
+  "level": "city",
+  "parent": "IE-LH",
+  "center": [
+    -6.3432,
+    53.7585
+  ],
+  "status": "草稿",
+  "summary": "德罗赫达（/；）是位于劳斯郡的港口城市，位于爱尔兰东岸，距离都柏林56公里（35英里），德罗赫达是博因河流入爱尔兰海最后一个流经的城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德罗赫达 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%BD%97%E8%B5%AB%E8%BE%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,55 @@
+{
+  "adcode": "RU-TUL",
+  "name": "图拉州",
+  "alias": "Tula Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    37.5753,
+    53.888
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦主体之一，位于俄罗斯首都莫斯科以南，属中央联邦管区。面积 25,700 平方公里，人口 1,675,758（2002 年），首府图拉，距莫斯科 193 公里，两地有高速公路联系。",
+  "stats": {
+    "首府": "图拉",
+    "面积": "25,700 平方公里",
+    "人口": "1,675,758（2002 年）",
+    "设州": "1937 年 9 月 26 日",
+    "距莫斯科": "193 公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "图拉州自石器时代起便有人类居住，这从发现的古墓冢（库尔干）和古代聚落中可以得到印证。到 8 世纪时，这片土地已被东斯拉夫部落的维亚季奇人占据，他们从事耕作、贸易和手工业，这一点得到了财产登记册中记载的证实，其中提到了位于乌帕河与图利察河交汇处的一个「古代聚落」。1146 年，《尼康编年史》中首次提及图拉城，内容涉及切尔尼戈夫大公斯维亚托斯拉夫·奥利戈维奇的远征。当时该地区隶属于梁赞大公国，斯维亚托斯拉夫大公在前往梁赞的途中途经了包括图拉在内的多个定居点。",
+  "timeline": [
+    {
+      "period": "1146年",
+      "event": "《尼康编年史》首次提及图拉城，内容涉及切尔尼戈夫大公斯维亚托斯拉夫·奥利戈维奇的远征。",
+      "source": "https://zh.wikipedia.org/wiki/图拉州"
+    }
+  ],
+  "layout": "州境位于俄罗斯首都莫斯科以南，属中央联邦管区，首府图拉距莫斯科 193 公里，两地有高速公路联系。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "图拉州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/图拉州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-032",
+  "name": "坎布里亚郡",
+  "alias": "Cumbria",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.8998,
+    54.5909
+  ],
+  "status": "草稿",
+  "summary": "坎布里亚郡（， ），英国英格兰西北部的名誉郡。以人口计算，卡莱尔市是第一大（亦是唯一一个）城市以及第一大市镇（Town），巴罗因弗内斯是第二大镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坎布里亞郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9D%8E%E5%B8%83%E9%87%8C%E4%BA%9E%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

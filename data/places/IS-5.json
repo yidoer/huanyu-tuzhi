@@ -1,0 +1,92 @@
+{
+  "adcode": "IS-5",
+  "name": "Northwestern Region",
+  "alias": "",
+  "level": "province",
+  "parent": "352",
+  "center": [
+    -19.7246,
+    65.3758
+  ],
+  "status": "草稿",
+  "summary": "西北区是冰岛八个地区之一，位于该国西北部，临格陵兰海，区府为瑟伊藻克罗屈尔。面积 12,737 平方公里，2021 年 1 月人口 7,400 人；2024 年时下辖 4 个市镇：胡纳比格兹、西胡纳辛、斯卡加菲厄泽与斯卡加斯特伦。",
+  "stats": {
+    "所属国家": "冰岛",
+    "区府": "瑟伊藻克罗屈尔",
+    "面积": "12,737 平方公里",
+    "人口": "7,400（2021 年 1 月）",
+    "市镇数": "4 个（2024 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "西北区位于冰岛西北部，临格陵兰海，区府为瑟伊藻克罗屈尔。2024 年时下辖 4 个市镇：胡纳比格兹、西胡纳辛、斯卡加菲厄泽与斯卡加斯特伦。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IS-5-001",
+      "name": "阿克拉区"
+    },
+    {
+      "adcode": "IS-5-002",
+      "name": "Blönduósbær"
+    },
+    {
+      "adcode": "IS-5-003",
+      "name": "胡纳湖区"
+    },
+    {
+      "adcode": "IS-5-004",
+      "name": "西胡纳辛"
+    },
+    {
+      "adcode": "IS-5-005",
+      "name": "斯卡加比格兹"
+    },
+    {
+      "adcode": "IS-5-006",
+      "name": "Sveitarfélagið Skagafjörðu"
+    },
+    {
+      "adcode": "IS-5-007",
+      "name": "Sveitarfélagið Skagaströnd"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西北区 (冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西北区 (冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "西北区_(冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西北区_(冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

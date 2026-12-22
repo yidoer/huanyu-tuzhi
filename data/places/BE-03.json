@@ -1,0 +1,135 @@
+{
+  "adcode": "BE-03",
+  "name": "Wallonne Gewest",
+  "alias": "",
+  "level": "province",
+  "parent": "056",
+  "center": [
+    5.0172,
+    50.3112
+  ],
+  "status": "草稿",
+  "summary": "比利时三个大区之一，位于该国南半部，常以对应地区“瓦隆尼亚”称之。面积 16,901 平方千米，占全国土地面积的 52%，2019 年 1 月 1 日人口 3,633,795，约占全国三分之一。首府那慕尔，人口最多城市为沙勒罗瓦，官方语言为法语。",
+  "stats": {
+    "首府": "那慕尔",
+    "面积": "16,901 平方千米",
+    "人口": "3,633,795（2019 年 1 月 1 日）",
+    "官方语言": "法语、德语",
+    "成立": "1980 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1970 年 12 月 24 日，“瓦隆大区”出现在《比利时宪法》中，该宪法规定比利时有三个大区：瓦隆大区、弗拉芒大区与布鲁塞尔大区。1980 年，《关于机构改革的特别法》颁布，瓦隆大区正式成为管理瓦隆尼亚的行政机构。\n\n2010 年，瓦隆政府决定推广使用“瓦隆尼亚”一称以取代“瓦隆大区”，不过今天《比利时宪法》中该大区的法定名称仍为“瓦隆大区”。“瓦隆尼亚”之名来自日耳曼语词 Walh，指与日耳曼人有接触的讲凯尔特语或罗曼语之族群。",
+  "timeline": [
+    {
+      "period": "1970年12月24日",
+      "event": "“瓦隆大区”出现在《比利时宪法》中，该宪法规定比利时有三个大区：瓦隆大区、弗拉芒大区与布鲁塞尔大区。",
+      "source": "https://zh.wikipedia.org/wiki/瓦隆大区"
+    },
+    {
+      "period": "1980年",
+      "event": "《关于机构改革的特别法》颁布，瓦隆大区正式成为管理瓦隆尼亚的行政机构。",
+      "source": "https://zh.wikipedia.org/wiki/瓦隆大区"
+    },
+    {
+      "period": "2010年",
+      "event": "瓦隆政府决定推广使用“瓦隆尼亚”一称以取代“瓦隆大区”，但宪法中的法定名称仍为“瓦隆大区”。",
+      "source": "https://zh.wikipedia.org/wiki/瓦隆大区"
+    }
+  ],
+  "layout": "面积 16,901 平方千米，分为 5 个省、20 个区与 262 个市镇。五省及其首府、2019 年 1 月 1 日人口为：埃诺（蒙斯，1,344,241）、列日（列日，1,106,992）、卢森堡（阿尔隆，284,638）、那慕尔（那慕尔，494,325）、瓦隆布拉班特（瓦夫尔，403,599）。首府为那慕尔，人口最多的城市为沙勒罗瓦。除约九成的法语人口外，东部列日省的东比利时地区还有少数使用德语的人口。",
+  "customs": "官方语言为法语，德语同时是其中德语社区的官方语言；地区语言有瓦隆语、皮卡第语、香槟语、洛林语与卢森堡语。瓦隆大区节日为 9 月的第 3 个星期日，区歌为《瓦隆人之歌》。",
+  "sights": [
+    {
+      "name": "那慕尔",
+      "level": "首府",
+      "where": "那慕尔省",
+      "desc": "瓦隆大区首府，也是那慕尔省首府。",
+      "source": "https://zh.wikipedia.org/wiki/瓦隆大区"
+    },
+    {
+      "name": "沙勒罗瓦",
+      "level": "城市",
+      "where": "大区内",
+      "desc": "瓦隆大区人口最多的城市。",
+      "source": "https://zh.wikipedia.org/wiki/瓦隆大区"
+    },
+    {
+      "name": "列日",
+      "level": "城市",
+      "where": "列日省",
+      "desc": "列日省首府，2019 年 1 月 1 日该省人口 1,106,992。",
+      "source": "https://zh.wikipedia.org/wiki/瓦隆大区"
+    },
+    {
+      "name": "蒙斯",
+      "level": "城市",
+      "where": "埃诺省",
+      "desc": "埃诺省首府，2019 年 1 月 1 日该省人口 1,344,241，为大区内人口最多的省。",
+      "source": "https://zh.wikipedia.org/wiki/瓦隆大区"
+    }
+  ],
+  "people": [
+    {
+      "name": "埃利奥·迪吕波",
+      "era": "2019 年",
+      "note": "社会党（PS）成员，2019 年任瓦隆政府首长。",
+      "source": "https://zh.wikipedia.org/wiki/瓦隆大区"
+    },
+    {
+      "name": "让·克洛德-马尔古",
+      "era": "2019 年",
+      "note": "社会党（PS）成员，2019 年任瓦隆尼亚议会议长。",
+      "source": "https://zh.wikipedia.org/wiki/瓦隆大区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BE-03-001",
+      "name": "埃诺省"
+    },
+    {
+      "adcode": "BE-03-002",
+      "name": "列日省"
+    },
+    {
+      "adcode": "BE-03-003",
+      "name": "卢森堡省"
+    },
+    {
+      "adcode": "BE-03-004",
+      "name": "那慕尔省"
+    },
+    {
+      "adcode": "BE-03-005",
+      "name": "瓦隆布拉班特省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BEL ADM1（Eurostat- European Commission，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BEL ADM2（Statistics Belgium，2015；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦隆大区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦隆大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

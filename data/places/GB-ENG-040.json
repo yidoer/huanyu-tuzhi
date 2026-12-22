@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-040",
+  "name": "伊灵",
+  "alias": "Ealing",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -0.3322,
+    51.522
+  ],
+  "status": "草稿",
+  "summary": "伊灵（ ）是英格兰伦敦伊灵区的中心地区。它在查令十字以西12.9公里，距伦敦市约19.3公里，是伦敦计划中定义的主要都市中心之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊灵 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E7%81%B5",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

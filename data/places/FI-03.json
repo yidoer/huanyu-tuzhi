@@ -1,0 +1,133 @@
+{
+  "adcode": "FI-03",
+  "name": "South Ostrobothnia",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    23.0562,
+    62.7369
+  ],
+  "status": "草稿",
+  "summary": "芬兰西部的行政区，面积 14,355.63 平方千米，2021 年 6 月人口 192,248 人。区府塞伊奈约基是该区的中心，同时也是目前最大的城市；全区下分十八个市镇，其中八个使用“城市”称呼。",
+  "stats": {
+    "区府": "塞伊奈约基",
+    "面积": "14,355.63 平方千米",
+    "人口": "192,248（2021 年 6 月）",
+    "市镇": "18 个",
+    "区鸟": "白腰杓鹬"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于芬兰西部，面积 14,356 平方公里，下分十八个市镇，其中八个使用“城市”称呼。塞伊奈约基既是区府，也是该区的中心和目前最大的城市。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "拉普阿主教座堂",
+      "level": "宗教建筑",
+      "where": "拉普阿",
+      "desc": "拉普阿的主教座堂，为该区条目的题图。",
+      "source": "https://zh.wikipedia.org/wiki/南波赫扬马区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-03-001",
+      "name": "阿拉耶尔维"
+    },
+    {
+      "adcode": "FI-03-002",
+      "name": "阿拉武斯"
+    },
+    {
+      "adcode": "FI-03-003",
+      "name": "埃维耶尔维"
+    },
+    {
+      "adcode": "FI-03-004",
+      "name": "伊尔马约基"
+    },
+    {
+      "adcode": "FI-03-005",
+      "name": "伊索约基"
+    },
+    {
+      "adcode": "FI-03-006",
+      "name": "卡里约基"
+    },
+    {
+      "adcode": "FI-03-007",
+      "name": "考哈约基"
+    },
+    {
+      "adcode": "FI-03-008",
+      "name": "考哈瓦"
+    },
+    {
+      "adcode": "FI-03-009",
+      "name": "库奥尔塔内"
+    },
+    {
+      "adcode": "FI-03-010",
+      "name": "库里卡"
+    },
+    {
+      "adcode": "FI-03-011",
+      "name": "拉帕耶尔维"
+    },
+    {
+      "adcode": "FI-03-012",
+      "name": "拉普阿"
+    },
+    {
+      "adcode": "FI-03-013",
+      "name": "塞伊奈约基"
+    },
+    {
+      "adcode": "FI-03-014",
+      "name": "索伊尼"
+    },
+    {
+      "adcode": "FI-03-015",
+      "name": "泰乌瓦"
+    },
+    {
+      "adcode": "FI-03-016",
+      "name": "温佩利"
+    },
+    {
+      "adcode": "FI-03-017",
+      "name": "艾赫泰里"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南波赫扬马区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南波赫扬马区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

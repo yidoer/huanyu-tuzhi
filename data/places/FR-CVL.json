@@ -1,0 +1,81 @@
+{
+  "adcode": "FR-CVL",
+  "name": "中央-卢瓦尔河谷大区",
+  "alias": "Centre-Val de Loire",
+  "level": "province",
+  "parent": "250",
+  "center": [
+    1.6844,
+    47.4848
+  ],
+  "status": "草稿",
+  "summary": "中央-卢瓦尔河谷大区是法国中部的一个大区，2015年1月17日之前名为“中央”，首府奥尔良，最大城市图尔。面积39,151平方千米，人口2,440,329人，下辖6个省；中部地区处在卢瓦尔河谷，长期为法国王室直辖地，与法兰西岛同为法语发源地。",
+  "stats": {
+    "首府": "奥尔良",
+    "最大城市": "图尔",
+    "面积": "39,151 平方千米",
+    "人口": "2,440,329（正文；信息框另作 2,538,000，2008年1月1日）",
+    "省份数": "6 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该大区在2015年1月17日之前名为“中央”（Centre）。中部地区处在风景秀丽的卢瓦尔河谷地区，很久以前便是法国王室的直辖地，和法兰西岛一样是法语的发源地，有人认为这一地区有着“最标准的法语”。",
+  "timeline": [],
+  "layout": "大区下辖6个省：谢尔省，省会布尔日；厄尔-卢瓦省，省会沙特尔；安德尔省，省会沙托鲁；安德尔-卢瓦尔省，省会图尔；卢瓦-谢尔省，省会布卢瓦；卢瓦雷省，省会奥尔良。主要城市中，图尔与奥尔良分别设有图尔大都会-卢瓦尔河谷与奥尔良两个大都会，2015年人口分别为292,268人与281,899人。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FR-CVL-001",
+      "name": "谢尔省"
+    },
+    {
+      "adcode": "FR-CVL-002",
+      "name": "厄尔-卢瓦省"
+    },
+    {
+      "adcode": "FR-CVL-003",
+      "name": "安德尔省"
+    },
+    {
+      "adcode": "FR-CVL-004",
+      "name": "安德尔-卢瓦尔省"
+    },
+    {
+      "adcode": "FR-CVL-005",
+      "name": "卢瓦-谢尔省"
+    },
+    {
+      "adcode": "FR-CVL-006",
+      "name": "卢瓦雷省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM1（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "中央-卢瓦尔河谷大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中央-盧瓦爾河谷大區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

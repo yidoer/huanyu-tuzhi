@@ -1,0 +1,102 @@
+{
+  "adcode": "CZ-41",
+  "name": "卡罗维发利州",
+  "alias": "Karlovarský kraj",
+  "level": "province",
+  "parent": "203",
+  "center": [
+    12.7531,
+    50.1741
+  ],
+  "status": "草稿",
+  "summary": "卡罗维发利州位于捷克最西部，与德国接壤，面积 3,314 平方千米，2019 年人口 294,896。州府卡罗维发利（德语称卡尔斯巴德），下分卡罗维发利、索科洛夫、海布 3 个县；该州历史上属苏台德地区，曾以德意志人为主体民族。",
+  "stats": {
+    "州府": "卡罗维发利（德语称卡尔斯巴德）",
+    "面积": "3,314 平方千米",
+    "人口": "294,896（2019 年）",
+    "下辖": "3 个县",
+    "最高点": "1,244 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该州属于曾经的苏台德地区，曾是一个以德意志人为主体民族的地区。公元 10 世纪以后，此地先后属于波希米亚公国和波希米亚王国，后被奥匈帝国的前身哈布斯堡君主国和奥地利帝国吞并。\n\n奥匈帝国时期，当地因为煤、铁和硫磺矿产丰富而成为波希米亚地区的工业中心，工业以军工产业和重工业为主。1918 年奥匈帝国在第一次世界大战战败后解体，该地区属于新独立的捷克斯洛伐克。\n\n1938 年，纳粹德国借口保护德国侨民，通过《慕尼黑协定》侵占苏台德地区，卡罗维发利州被德国划入本土。1945 年纳粹德国投降，苏联红军解放该地，并联合捷克斯洛伐克政府一起将当地的德国人驱逐。该地区目前以捷克人为主，德国人占比很低；经济仍以重工业闻名，但旅游业、服务业和新经济活动在迅速发展。",
+  "timeline": [
+    {
+      "period": "1918年",
+      "event": "奥匈帝国在第一次世界大战中战败解体，该地区归属新独立的捷克斯洛伐克。",
+      "source": "https://zh.wikipedia.org/wiki/卡罗维发利州"
+    },
+    {
+      "period": "1938年",
+      "event": "纳粹德国通过《慕尼黑协定》侵占苏台德地区，卡罗维发利州被划入德国本土。",
+      "source": "https://zh.wikipedia.org/wiki/卡罗维发利州"
+    },
+    {
+      "period": "1945年",
+      "event": "纳粹德国投降，苏联红军解放该地，当地德国人被驱逐。",
+      "source": "https://zh.wikipedia.org/wiki/卡罗维发利州"
+    },
+    {
+      "period": "1993年1月1日",
+      "event": "捷克共和国独立，初期实行七州一市。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2000年1月1日",
+      "event": "新的行政区划正式施行，卡罗维发利州设立。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    }
+  ],
+  "layout": "州府为卡罗维发利（德语称卡尔斯巴德），全州下分卡罗维发利县、索科洛夫县与海布县 3 个县。州域位于捷克最西部，与德国接壤。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CZ-41-001",
+      "name": "海布县"
+    },
+    {
+      "adcode": "CZ-41-002",
+      "name": "卡罗维发利县"
+    },
+    {
+      "adcode": "CZ-41-003",
+      "name": "索科洛夫县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM1（Czech Office for Surveying，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡罗维发利州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡罗维发利州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "捷克行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷克行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

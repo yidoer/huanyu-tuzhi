@@ -1,0 +1,164 @@
+{
+  "adcode": "PL-WN",
+  "name": "Warmian-Masurian Voivodeship",
+  "alias": "",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    20.8336,
+    53.8539
+  ],
+  "status": "草稿",
+  "summary": "瓦尔米亚-马祖里省位于波兰东北部，北邻俄罗斯加里宁格勒州，面积 24,192 平方千米，2006 年人口 1,432,505 人。省府奥尔什丁。1999 年由奥尔什丁、苏瓦乌基、埃尔布隆格三省（部）合并而成，其地原为东普鲁士的南部地区。",
+  "stats": {
+    "首府": "奥尔什丁",
+    "面积": "24,192 平方千米",
+    "人口": "1,432,505（2006 年）",
+    "下辖": "2 个县级市、19 个县",
+    "市镇": "116 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "瓦尔米亚-马祖里省于 1999 年由原奥尔什丁省和苏瓦乌基省、埃尔布隆格省的一部分合并而成。本区是原本东普鲁士的南部地区。\n\n这次合并属于 1998 年议会通过的一揽子行政区划改革，改革将 1975 至 1998 年间的 49 个小省改划为 16 个省，并重新设立县与市镇两级。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，确定 16 省、县、市镇三级区划。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年",
+      "event": "奥尔什丁省与苏瓦乌基省、埃尔布隆格省一部合并为瓦尔米亚-马祖里省。",
+      "source": "https://zh.wikipedia.org/wiki/瓦爾米亞-馬祖里省"
+    }
+  ],
+  "layout": "省府奥尔什丁；全省划分为 2 个县级市、19 个县与 116 个市镇，北面与俄罗斯加里宁格勒州接壤。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-WN-001",
+      "name": "埃尔布隆格"
+    },
+    {
+      "adcode": "PL-WN-002",
+      "name": "奥尔什丁"
+    },
+    {
+      "adcode": "PL-WN-003",
+      "name": "powiat bartoszycki"
+    },
+    {
+      "adcode": "PL-WN-004",
+      "name": "powiat braniewski"
+    },
+    {
+      "adcode": "PL-WN-005",
+      "name": "powiat działdowski"
+    },
+    {
+      "adcode": "PL-WN-006",
+      "name": "powiat elbląski"
+    },
+    {
+      "adcode": "PL-WN-007",
+      "name": "powiat ełcki"
+    },
+    {
+      "adcode": "PL-WN-008",
+      "name": "powiat giżycki"
+    },
+    {
+      "adcode": "PL-WN-009",
+      "name": "powiat gołdapski"
+    },
+    {
+      "adcode": "PL-WN-010",
+      "name": "powiat iławski"
+    },
+    {
+      "adcode": "PL-WN-011",
+      "name": "powiat kętrzyński"
+    },
+    {
+      "adcode": "PL-WN-012",
+      "name": "powiat lidzbarski"
+    },
+    {
+      "adcode": "PL-WN-013",
+      "name": "powiat mrągowski"
+    },
+    {
+      "adcode": "PL-WN-014",
+      "name": "powiat nidzicki"
+    },
+    {
+      "adcode": "PL-WN-015",
+      "name": "powiat nowomiejski"
+    },
+    {
+      "adcode": "PL-WN-016",
+      "name": "powiat olecki"
+    },
+    {
+      "adcode": "PL-WN-017",
+      "name": "powiat olsztyński"
+    },
+    {
+      "adcode": "PL-WN-018",
+      "name": "powiat ostródzki"
+    },
+    {
+      "adcode": "PL-WN-019",
+      "name": "powiat piski"
+    },
+    {
+      "adcode": "PL-WN-020",
+      "name": "powiat szczycieński"
+    },
+    {
+      "adcode": "PL-WN-021",
+      "name": "powiat węgorzewski"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦尔米亚-马祖里省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦爾米亞-馬祖里省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "IT-13-005",
+  "name": "莱切省",
+  "alias": "Lecce",
+  "level": "city",
+  "parent": "IT-13",
+  "center": [
+    18.1774,
+    40.1732
+  ],
+  "status": "草稿",
+  "summary": "莱切省（）是意大利普利亚大区的一个省。首府莱切被誉为“南方的佛罗伦萨”。莱切省本身也有“意大利的脚后跟”之称。该省土地包括了整个萨伦丁半岛，而且是阿普利亚大区人口第二的省份，全意大利人口排二十一位的省份。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱切省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E5%88%87%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

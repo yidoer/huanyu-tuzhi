@@ -1,0 +1,134 @@
+{
+  "adcode": "BY-MA",
+  "name": "莫吉廖夫",
+  "alias": "Mogilev",
+  "level": "province",
+  "parent": "112",
+  "center": [
+    30.4393,
+    53.6073
+  ],
+  "status": "草稿",
+  "summary": "莫吉廖夫州是白俄罗斯东部的一个州，面积 29,000 平方公里，2019 年人口 1,052,877 人。由于风向的关系，该州与戈梅利州同是切尔诺贝利核事故的重灾区。",
+  "stats": {
+    "面积": "29,000 平方千米",
+    "人口": "1,052,877（2019 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "由于风向的关系，莫吉廖夫州与戈梅利州同是切尔诺贝利核事故的重灾区。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BY-MA-001",
+      "name": "奥西波维奇"
+    },
+    {
+      "adcode": "BY-MA-002",
+      "name": "博布鲁伊斯克"
+    },
+    {
+      "adcode": "BY-MA-003",
+      "name": "别雷尼奇"
+    },
+    {
+      "adcode": "BY-MA-004",
+      "name": "贝霍夫"
+    },
+    {
+      "adcode": "BY-MA-005",
+      "name": "乔瑟"
+    },
+    {
+      "adcode": "BY-MA-006",
+      "name": "Cherykaw"
+    },
+    {
+      "adcode": "BY-MA-007",
+      "name": "格卢斯克"
+    },
+    {
+      "adcode": "BY-MA-008",
+      "name": "戈尔基"
+    },
+    {
+      "adcode": "BY-MA-009",
+      "name": "科斯久科维奇"
+    },
+    {
+      "adcode": "BY-MA-010",
+      "name": "霍季姆斯克"
+    },
+    {
+      "adcode": "BY-MA-011",
+      "name": "基洛夫斯克"
+    },
+    {
+      "adcode": "BY-MA-012",
+      "name": "克利切夫"
+    },
+    {
+      "adcode": "BY-MA-013",
+      "name": "克利莫维奇"
+    },
+    {
+      "adcode": "BY-MA-014",
+      "name": "Krasnapolle"
+    },
+    {
+      "adcode": "BY-MA-015",
+      "name": "Kruhlaye"
+    },
+    {
+      "adcode": "BY-MA-016",
+      "name": "克里切夫"
+    },
+    {
+      "adcode": "BY-MA-017",
+      "name": "莫吉廖夫"
+    },
+    {
+      "adcode": "BY-MA-018",
+      "name": "姆斯齐斯拉夫"
+    },
+    {
+      "adcode": "BY-MA-019",
+      "name": "Shklow"
+    },
+    {
+      "adcode": "BY-MA-020",
+      "name": "斯拉夫哥罗德"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM1（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "莫吉廖夫州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莫吉廖夫州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

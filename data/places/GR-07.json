@@ -1,0 +1,139 @@
+{
+  "adcode": "GR-07",
+  "name": "伊庇鲁斯大区",
+  "alias": "Ipeiroy",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    20.784,
+    39.6008
+  ],
+  "status": "草稿",
+  "summary": "希腊传统地理区域及现今大区之一，位于希腊西北部，北接阿尔巴尼亚，西临伊奥尼亚海。总面积9,203平方公里，2021年人口319,543，下分四个专区。",
+  "stats": {
+    "面积": "9,203 平方千米",
+    "人口": "319,543（2021 年）",
+    "专区": "4 个",
+    "设立": "1987 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "伊庇鲁斯大区是更为广阔的伊庇鲁斯历史地区的一部分，此历史地区横跨当今的阿尔巴尼亚和希腊两国，但大部分位于希腊境内。现今定义的伊庇鲁斯大区是在1987年行政改革中设立的，该大区下分为州份，每个州再下分为若干市镇；2011年的地方政府改革中地方政府精简化，原先的州份被新的专区取代。",
+  "timeline": [
+    {
+      "period": "1987年",
+      "event": "现今定义的伊庇鲁斯大区在行政改革中设立，下分为州份。",
+      "source": "https://zh.wikipedia.org/wiki/伊庇鲁斯大区"
+    },
+    {
+      "period": "2011年",
+      "event": "地方政府改革中地方政府精简化，原先的州份被新的专区取代，市镇与社区重组。",
+      "source": "https://zh.wikipedia.org/wiki/伊庇鲁斯大区"
+    }
+  ],
+  "layout": "大区位于希腊西北部，北边与阿尔巴尼亚接壤，东边与西马其顿大区和色萨利大区比邻，南边与西希腊大区接壤，西部临伊奥尼亚海。现时伊庇鲁斯大区划分为四个专区：阿尔塔专区、约阿尼纳专区、普雷韦扎专区和塞斯普罗蒂亚专区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-07-001",
+      "name": "Arta"
+    },
+    {
+      "adcode": "GR-07-002",
+      "name": "中楚迈尔卡"
+    },
+    {
+      "adcode": "GR-07-003",
+      "name": "多多尼"
+    },
+    {
+      "adcode": "GR-07-004",
+      "name": "菲利阿泰斯"
+    },
+    {
+      "adcode": "GR-07-005",
+      "name": "乔治斯·卡赖斯卡基斯"
+    },
+    {
+      "adcode": "GR-07-006",
+      "name": "伊古迈尼察"
+    },
+    {
+      "adcode": "GR-07-007",
+      "name": "约阿尼纳"
+    },
+    {
+      "adcode": "GR-07-008",
+      "name": "科尼察"
+    },
+    {
+      "adcode": "GR-07-009",
+      "name": "迈措沃"
+    },
+    {
+      "adcode": "GR-07-010",
+      "name": "尼古劳斯·斯库法斯"
+    },
+    {
+      "adcode": "GR-07-011",
+      "name": "北楚迈尔卡"
+    },
+    {
+      "adcode": "GR-07-012",
+      "name": "帕尔加"
+    },
+    {
+      "adcode": "GR-07-013",
+      "name": "波戈尼"
+    },
+    {
+      "adcode": "GR-07-014",
+      "name": "普雷韦扎"
+    },
+    {
+      "adcode": "GR-07-015",
+      "name": "苏利"
+    },
+    {
+      "adcode": "GR-07-016",
+      "name": "扎戈里"
+    },
+    {
+      "adcode": "GR-07-017",
+      "name": "Ziros"
+    },
+    {
+      "adcode": "GR-07-018",
+      "name": "济察"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伊庇鲁斯大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伊庇鲁斯大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

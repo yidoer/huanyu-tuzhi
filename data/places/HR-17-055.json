@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-17-055",
+  "name": "绍尔塔岛",
+  "alias": "Općina Šolta",
+  "level": "city",
+  "parent": "HR-17",
+  "center": [
+    16.2942,
+    43.378
+  ],
+  "status": "草稿",
+  "summary": "绍尔塔岛（）是克罗地亚南部斯普利特-达尔马提亚县的岛屿，位于布拉奇岛以西的亚得里亚海。岛长19公里、宽4.9公里，面积58.17平方公里，海拔高度79.45公里，最高点海拔高度238米，2011年人口1,675。",
+  "stats": {
+    "面积": "58.17 平方千米",
+    "人口": "1,675 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "绍尔塔岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BB%8D%E5%B0%94%E5%A1%94%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

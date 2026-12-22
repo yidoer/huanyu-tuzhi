@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NB-023",
+  "name": "海默特-巴克尔",
+  "alias": "Gemert-Bakel",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    5.7543,
+    51.5408
+  ],
+  "status": "草稿",
+  "summary": "海默特-巴克尔（）是荷兰的一个市镇，位于荷兰南部，属于北布拉班特省。当地有城堡等景点。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海默特-巴克尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E9%BB%98%E7%89%B9-%E5%B7%B4%E5%85%8B%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

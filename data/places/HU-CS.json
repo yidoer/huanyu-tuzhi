@@ -1,0 +1,90 @@
+{
+  "adcode": "HU-CS",
+  "name": "Csongrád-Csanád",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    20.2272,
+    46.4191
+  ],
+  "status": "草稿",
+  "summary": "琼格拉德-乔纳德州位于匈牙利南部，与罗马尼亚、塞尔维亚接壤，首府塞格德。全州面积 4,263 平方公里，人口 406,205（2015 年）。2020 年 6 月 4 日以前该州叫琼格拉德州。",
+  "stats": {
+    "首府": "塞格德",
+    "面积": "4,263 平方公里",
+    "人口": "406,205（2015 年）",
+    "区份": "7 个区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2020 年 6 月 4 日以前，该州的名字是琼格拉德州，此后改称琼格拉德-乔纳德州。",
+  "timeline": [
+    {
+      "period": "2020 年 6 月 4 日",
+      "event": "该州由琼格拉德州改名为琼格拉德-乔纳德州。",
+      "source": "https://zh.wikipedia.org/wiki/琼格拉德-乔纳德州"
+    }
+  ],
+  "layout": "全州分为 7 个区：琼格拉德区、霍德迈泽瓦沙尔海伊区、小泰莱克区、毛科区、莫劳豪洛姆区、塞格德区、森特什区。市镇上下设 2 个州级市、8 个城镇、7 个大村和 43 个村庄。首府塞格德。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-CS-001",
+      "name": "琼格拉迪区"
+    },
+    {
+      "adcode": "HU-CS-002",
+      "name": "霍德迈泽瓦沙尔海伊区"
+    },
+    {
+      "adcode": "HU-CS-003",
+      "name": "基什泰莱基区"
+    },
+    {
+      "adcode": "HU-CS-004",
+      "name": "毛科伊区"
+    },
+    {
+      "adcode": "HU-CS-005",
+      "name": "莫劳豪洛姆"
+    },
+    {
+      "adcode": "HU-CS-006",
+      "name": "塞格德区"
+    },
+    {
+      "adcode": "HU-CS-007",
+      "name": "森泰希区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "琼格拉德-乔纳德州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/琼格拉德-乔纳德州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

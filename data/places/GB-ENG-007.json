@@ -1,0 +1,46 @@
+{
+  "adcode": "GB-ENG-007",
+  "name": "贝克斯利",
+  "alias": "Bexley",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    0.1403,
+    51.4582
+  ],
+  "status": "草稿",
+  "summary": "贝克斯利区（，）是英国英格兰大伦敦外伦敦的自治市，人口221,600，面积60.56km²。贝克斯利区位于伦敦东部外围、泰晤士河南岸。",
+  "stats": {
+    "面积": "60.56 平方千米",
+    "人口": "221,600 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "貝克斯利區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B2%9D%E5%85%8B%E6%96%AF%E5%88%A9%E5%8D%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,73 @@
+{
+  "adcode": "BG-07",
+  "name": "加布罗沃州",
+  "alias": "Gabrovo",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    25.2096,
+    42.9394
+  ],
+  "status": "草稿",
+  "summary": "加布罗沃州位于保加利亚中部，州府为加布罗沃。全州面积 2,023 平方公里，2022 年人口 95,957 人，下分 4 个市镇。该州居民主要信奉东正教。",
+  "stats": {
+    "首府": "加布罗沃",
+    "面积": "2,023 平方公里",
+    "人口": "95,957（2022 年）；信息框另载 137,461 人",
+    "市镇": "4 个",
+    "车牌省码": "EB"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚中部，面积 2,023 平方公里，全州划分为 4 个市镇，条目表格所列 2009 年人口（括号内为行政中心人口）为：德里亚诺沃市镇 10,502 人（8,043 人）、加布罗沃市镇 67,501 人（60,281 人）、塞夫利耶沃市镇 39,537 人（24,065 人）、特里亚夫纳市镇 12,461 人（9,831 人）。州府为加布罗沃，车牌省码为 EB。",
+  "customs": "该州居民主要信奉东正教。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-07-001",
+      "name": "德里亚诺沃"
+    },
+    {
+      "adcode": "BG-07-002",
+      "name": "加布罗沃"
+    },
+    {
+      "adcode": "BG-07-003",
+      "name": "塞夫利耶沃"
+    },
+    {
+      "adcode": "BG-07-004",
+      "name": "特里亚夫纳"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "加布罗沃州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/加布罗沃州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-022",
+  "name": "克瓦姆",
+  "alias": "Kvam",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    6.1224,
+    60.3866
+  ],
+  "status": "草稿",
+  "summary": "克瓦姆（）是挪威的一个市镇，位于韦斯特兰郡，行政中心为努尔黑姆松村。市镇面积为617平方公里，人口数量为8,457人（2020年），人口密度为每平方公里14.6人。",
+  "stats": {
+    "面积": "617 平方千米",
+    "人口": "8,457 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克瓦姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E7%93%A6%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

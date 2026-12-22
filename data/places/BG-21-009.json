@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-21-009",
+  "name": "斯莫梁",
+  "alias": "Smolyan",
+  "level": "city",
+  "parent": "BG-21",
+  "center": [
+    24.6852,
+    41.5904
+  ],
+  "status": "草稿",
+  "summary": "斯莫梁（保加利亚语：）位于保加利亚南部，是斯莫梁州的首府，人口32,813人（2005年）。",
+  "stats": {
+    "人口": "32,813 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯莫梁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E8%8E%AB%E6%A2%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

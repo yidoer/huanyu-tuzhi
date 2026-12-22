@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-035",
+  "name": "德比郡",
+  "alias": "Derbyshire",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.6111,
+    53.1358
+  ],
+  "status": "草稿",
+  "summary": "德比郡（， ）是英格兰东米德兰兹的郡，行政总部位于马特洛克（Matlock）。以人口计算，德比是最大城市，切斯特菲尔德是第一大镇（Town）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德比郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%AF%94%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

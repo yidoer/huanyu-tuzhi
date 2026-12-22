@@ -1,0 +1,151 @@
+{
+  "adcode": "IT-04",
+  "name": "坎帕尼亚",
+  "alias": "Campania",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    14.8402,
+    40.8598
+  ],
+  "status": "草稿",
+  "summary": "坎帕尼亚位于意大利南部，西临第勒尼安海，西北接拉齐奥，北界莫利塞，东北邻普利亚，东接巴斯利卡塔。面积 13,590 平方千米，人口约 576 万（2011 年），首府那不勒斯。区内分阿韦利诺、贝内文托、卡塞塔、那不勒斯广域市与萨莱诺五个省份，古时是希腊人在南意大利的殖民地「大希腊」的一部分。",
+  "stats": {
+    "首府": "那不勒斯",
+    "面积": "13,590 平方千米",
+    "人口": "约 576 万（2011 年 9 月 30 日）",
+    "下辖省份": "阿韦利诺、贝内文托、卡塞塔、那不勒斯广域市、萨莱诺 5 个",
+    "历史地位": "古「大希腊」的一部分，意大利统一前属两西西里王国"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "坎帕尼亚以前是希腊人在南意大利的殖民地「大希腊」的一部分；第一个希腊人建立的殖民地是库迈，于公元前 8 世纪建立，位于现时那不勒斯以北。伊特鲁利亚人及萨姆奈特人则给带领罗马共和国走上扩张的道路。\n\n公元前 217 年汉尼拔进入坎帕尼亚并焚烧该区丰盛的农作物，希望以此激怒罗马执政官费边。虽然汉尼拔失败了，但坎帕尼亚居民的叛乱已足够令他降低了罗马军队的威望。当汉尼拔在坎帕尼亚尝试在牧牛的角上烙上烙印、把牛群当作自己的粮食时，费边接着进行反击，盼将守卫重要关口的腓尼基军队逐出坎帕尼亚，但行动以失败收场。公元前 216 年汉尼拔在坎尼会战取胜后，坎帕尼亚地区的第一城市卡普亚开始对罗马产生反叛之心，首先要求取得与罗马均等的地位，包括要求其中一名罗马执政官必须由卡普亚选出；罗马拒绝后，他们开始与汉尼拔谈判。但卡普亚的背叛得不到坎帕尼亚其它城邦的支持，因而受到孤立，罗马军队终于在缺少汉尼拔的情况下围困卡普亚，卡普亚最终在公元前 211 年因饥饿频生而被迫投降。\n\n直到罗马获得埃及更丰盛的粮食之前，坎帕尼亚都是罗马的产粮地区，这次改变令坎帕尼亚的小农场转变成典型的大庄园，存在于帝国内直至近代。哥特人和拜占庭帝国于 5 及 6 世纪争夺坎帕尼亚的控制权，之后的伦巴底人建立了贝内文托公国。诺曼人（罗拔·古斯格）于 11 及 12 世纪征服及重新统一坎帕尼亚，将南意大利割出拜占庭帝国，组成了西西里王国。在霍亨斯陶芬王朝对抗教宗之后，西西里王国转交予安茹的查理，他在失去了西西里岛之后（1282 年）仍能保留主要的领地，组成了那不勒斯王国；西西里岛与那不勒斯最后由阿方索五世（1442 年）重新统一，并自称「两西西里国王」，直至西班牙统治两个王国时（1504 年至 1713 年）仍然使用。波旁王室于 1713 年承继了王国：在意大利统一之前，坎帕尼亚是两西西里王国的一部分。",
+  "timeline": [
+    {
+      "period": "公元前 8 世纪",
+      "event": "希腊人在那不勒斯以北建立库迈，这是希腊人在南意大利建立的第一个殖民地。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "period": "公元前 217 年",
+      "event": "汉尼拔进入坎帕尼亚并焚烧该区丰盛的农作物，试图激怒罗马执政官费边。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "period": "公元前 216 年",
+      "event": "汉尼拔在坎尼会战取胜，卡普亚随后开始对罗马产生反叛之心。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "period": "公元前 211 年",
+      "event": "卡普亚因饥饿频生被迫向罗马投降。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "period": "1282 年",
+      "event": "安茹的查理失去西西里岛，仍保留主要领地并组成那不勒斯王国。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "period": "1442 年",
+      "event": "阿方索五世重新统一西西里岛与那不勒斯，自称「两西西里国王」。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    }
+  ],
+  "layout": "大区面积 13,590 平方千米，西临第勒尼安海，西北临拉齐奥大区，北界莫利塞大区，东北临普利亚大区，东界临巴西利卡塔大区，首府为那不勒斯。全区分阿韦利诺省、贝内文托省、卡塞塔省、那不勒斯广域市与萨莱诺省五个省份。区内沿海与内陆平原是传统的产粮区，自罗马时代起小农场逐渐转变成典型的大庄园；库迈位于现时那不勒斯以北，卡普亚则是坎帕尼亚地区古代的第一城市。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "那不勒斯",
+      "level": "首府城市",
+      "where": "第勒尼安海沿岸",
+      "desc": "大区首府，那不勒斯广域市的中心。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "name": "库迈",
+      "level": "考古遗址",
+      "where": "那不勒斯以北",
+      "desc": "公元前 8 世纪由希腊人建立，是希腊人在南意大利的第一个殖民地。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "name": "卡普亚",
+      "level": "古城",
+      "where": "大区内陆",
+      "desc": "坎帕尼亚地区古代的第一城市，公元前 211 年因围城饥荒向罗马投降。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "name": "坎尼",
+      "level": "古战场",
+      "where": "大区境内",
+      "desc": "公元前 216 年汉尼拔在此取得坎尼会战的胜利。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "name": "贝内文托",
+      "level": "城市",
+      "where": "大区内陆",
+      "desc": "贝内文托省省会，伦巴底人曾在此建立贝内文托公国。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    },
+    {
+      "name": "萨莱诺",
+      "level": "城市",
+      "where": "大区南部海岸",
+      "desc": "萨莱诺省省会，大区五省之一。",
+      "source": "https://zh.wikipedia.org/wiki/坎帕尼亚大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-04-001",
+      "name": "阿韦利诺省"
+    },
+    {
+      "adcode": "IT-04-002",
+      "name": "贝内文托省"
+    },
+    {
+      "adcode": "IT-04-003",
+      "name": "卡塞塔省"
+    },
+    {
+      "adcode": "IT-04-004",
+      "name": "那不勒斯省"
+    },
+    {
+      "adcode": "IT-04-005",
+      "name": "萨莱诺省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坎帕尼亚大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/坎帕尼亚大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

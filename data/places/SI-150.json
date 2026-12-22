@@ -1,0 +1,75 @@
+{
+  "adcode": "SI-150",
+  "name": "德拉瓦河畔拉德列",
+  "alias": "Radlje ob Dravi",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.2436,
+    46.6037
+  ],
+  "status": "草稿",
+  "summary": "德拉瓦河畔拉德列是斯洛文尼亚东北部德拉瓦河畔拉德列市镇的城镇及行政中心，聚居地位于德拉瓦河左岸的一个河阶台地上。1952年以前称 Marenberg。",
+  "stats": {
+    "人口": "4462（2002年）",
+    "海拔": "371 米",
+    "邮编": "2360"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1251年",
+      "event": "道明会修道院成立，成为该地区重要的地主。",
+      "source": "https://zh.wikipedia.org/wiki/德拉瓦河畔拉德列"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣迈克尔堂区教堂",
+      "level": "宗教建筑",
+      "where": "德拉瓦河畔拉德列",
+      "desc": "当地堂区教堂献给圣迈克尔，属天主教马里博尔总教区。这是一座15世纪的哥特式教堂，在18世纪初以巴洛克风格重新装修。",
+      "source": "https://zh.wikipedia.org/wiki/德拉瓦河畔拉德列"
+    },
+    {
+      "name": "道明会修道院旧址",
+      "level": "历史建筑",
+      "where": "聚居地西部边缘",
+      "desc": "一座大型巴洛克式建筑，曾为道明会修道院，成立于1251年，是该地区重要的地主。在约瑟夫二世皇帝征用修道院后，献给圣母玛利亚报喜的修道院教堂被拆除。",
+      "source": "https://zh.wikipedia.org/wiki/德拉瓦河畔拉德列"
+    }
+  ],
+  "people": [
+    {
+      "name": "罗伯特·科伦",
+      "era": "1980年－",
+      "note": "足球运动员。",
+      "source": "https://zh.wikipedia.org/wiki/德拉瓦河畔拉德列"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "德拉瓦河畔拉德列",
+      "url": "https://zh.wikipedia.org/wiki/德拉瓦河畔拉德列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

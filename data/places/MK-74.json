@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-74",
+  "name": "瓦兰多沃",
+  "alias": "Valandovo",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.5198,
+    41.3483
+  ],
+  "status": "草稿",
+  "summary": "瓦兰多沃市镇是北马其顿共和国的一个市镇，属东南统计区，行政中心为瓦兰多沃。市镇总面积 331.4 平方公里，2018 年人口 10,690 人，东侧与希腊接壤。",
+  "stats": {
+    "统计区": "东南统计区",
+    "行政中心": "瓦兰多沃",
+    "面积": "331.4 平方公里",
+    "人口": "10,690（2018 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东南部，东临希腊，行政中心设在瓦兰多沃。条目所列相邻单位为：西北面是代米尔卡皮亚市镇，北临孔切市镇，东北面是斯特鲁米察市镇，东临希腊，南毗多伊兰市镇和波格丹齐市镇，西南面是盖夫盖利亚市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦兰多沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦蘭多沃市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

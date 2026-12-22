@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-HI",
+  "name": "Hincesti",
+  "alias": "",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.4065,
+    46.8381
+  ],
+  "status": "草稿",
+  "summary": "亨切什蒂区是摩尔多瓦西部的一个区，西邻罗马尼亚，面积 1,483.4 平方公里，首府亨切什蒂。2004 年人口 119,762 人，其中摩尔多瓦人占 90.3%，其次是乌克兰人 5.2%、罗马尼亚人 2.5% 和俄罗斯人 1.2%。",
+  "stats": {
+    "首府": "亨切什蒂",
+    "面积": "1,483.4 平方千米（信息框作 1,484）",
+    "人口": "119,762（2004 年）；信息框作 103,784（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "亨切什蒂区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/亨切什蒂區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

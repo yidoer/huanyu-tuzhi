@@ -1,0 +1,54 @@
+{
+  "adcode": "SI-156",
+  "name": "里布尼察",
+  "alias": "Ribnica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.718,
+    45.7327
+  ],
+  "status": "草稿",
+  "summary": "里布尼察市镇是斯洛文尼亚南部的一个市镇，行政中心为里布尼察。海拔高度492米，受大陆性气候影响，该地区自青铜时代后期就有人类居住，2002年人口3480。",
+  "stats": {
+    "海拔": "492 米",
+    "人口": "3480（2002年）"
+  },
+  "climate": {
+    "气候类型": "受大陆性气候影响"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "青铜时代后期",
+      "event": "该地区开始有人类居住。",
+      "source": "https://zh.wikipedia.org/wiki/里布尼察市鎮"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "里布尼察市镇",
+      "url": "https://zh.wikipedia.org/wiki/里布尼察市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

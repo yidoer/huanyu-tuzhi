@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-15-002",
+  "name": "切尔文布里亚格",
+  "alias": "Cherven Bryag",
+  "level": "city",
+  "parent": "BG-15",
+  "center": [
+    24.1231,
+    43.3173
+  ],
+  "status": "草稿",
+  "summary": "切尔文布里亚格（）是保加利亚的城镇，位于该国北部伊斯克尔河右岸，距离首府普列文53公里，由普列文州负责管辖，海拔高度187米，2009年人口13,856。",
+  "stats": {
+    "人口": "13,856 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "切尔文布里亚格 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%87%E5%B0%94%E6%96%87%E5%B8%83%E9%87%8C%E4%BA%9A%E6%A0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

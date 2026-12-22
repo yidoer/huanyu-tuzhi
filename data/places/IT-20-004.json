@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-20-004",
+  "name": "特雷维索省",
+  "alias": "Treviso",
+  "level": "city",
+  "parent": "IT-20",
+  "center": [
+    12.2178,
+    45.7946
+  ],
+  "status": "草稿",
+  "summary": "特雷维索省（）是意大利威尼托大区的一个省。面积2,479.83平方公里，2020年人口885,616人。首府特雷维索。下分94市镇。",
+  "stats": {
+    "面积": "2,480 平方千米",
+    "人口": "885,616 人（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特雷维索省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%9B%B7%E7%BB%B4%E7%B4%A2%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

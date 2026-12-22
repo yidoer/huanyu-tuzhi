@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-JN-008",
+  "name": "蒂萨菲赖德区",
+  "alias": "Tiszafüred",
+  "level": "city",
+  "parent": "HU-JN",
+  "center": [
+    20.8104,
+    47.5424
+  ],
+  "status": "草稿",
+  "summary": "蒂萨菲赖德区（），是匈牙利亚斯-瑙吉孔-索尔诺克州的一个区，总面积417.05平方公里，总人口19,559人（2011年），人口密度47人/平方公里。",
+  "stats": {
+    "面积": "417.05 平方千米",
+    "人口": "19,559 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂萨菲赖德区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E8%90%A8%E8%8F%B2%E8%B5%96%E5%BE%B7%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

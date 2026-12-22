@@ -1,0 +1,43 @@
+{
+  "adcode": "LU-ME-005",
+  "name": "黑尔珀克纳普",
+  "alias": "Helperknapp",
+  "level": "city",
+  "parent": "LU-ME",
+  "center": [
+    6.0253,
+    49.7335
+  ],
+  "status": "草稿",
+  "summary": "黑尔珀克纳普（德语、法语、卢森堡语：Helperknapp）是卢森堡中部梅尔施县的一个市镇。黑尔珀克纳普于2018年1月1日由原市镇阿泰尔特河畔伯旺日和坦唐日合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "黑尔珀克纳普 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E5%B0%94%E7%8F%80%E5%85%8B%E7%BA%B3%E6%99%AE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

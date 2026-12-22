@@ -1,0 +1,43 @@
+{
+  "adcode": "DK-84-011",
+  "name": "腓特烈松市镇",
+  "alias": "Frederikssund",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    12.0131,
+    55.8191
+  ],
+  "status": "草稿",
+  "summary": "腓特烈松市镇（）是丹麦的一个市镇，位于西兰岛东北部罗斯基勒湾东岸，以及位于罗斯基勒湾和伊瑟湾之间的霍恩斯海勒半岛，属首都大区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "腓特烈松市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%85%93%E7%89%B9%E7%83%88%E6%9D%BE%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

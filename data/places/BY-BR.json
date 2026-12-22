@@ -1,0 +1,134 @@
+{
+  "adcode": "BY-BR",
+  "name": "Brest",
+  "alias": "",
+  "level": "province",
+  "parent": "112",
+  "center": [
+    25.4843,
+    52.3764
+  ],
+  "status": "草稿",
+  "summary": "布列斯特州位于白俄罗斯西南部，西邻波兰，南接乌克兰，首府布列斯特，1939 年建立。信息框记面积 32,790.68 平方公里、2019 年人口 1,380,391 人。该州常被称为通往白俄罗斯的西方门户，地理上属波列西亚地区。",
+  "stats": {
+    "首府": "布列斯特",
+    "面积": "32,790.68 平方千米（信息框；正文首段另作约 23,300，地理章作 32,800）",
+    "人口": "1,380,391（2019 年）",
+    "建立": "1939 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1921 年至 1939 年，该地区是波兰第二共和国的一部分，主要位于波莱谢省，东北部隶属新格鲁代克省。波兰战役后，布列斯特州加入白俄罗斯苏维埃社会主义共和国。",
+  "timeline": [
+    {
+      "period": "1939年",
+      "event": "布列斯特州建立；此前该地区自 1921 年起属波兰第二共和国，波兰战役后并入白俄罗斯苏维埃社会主义共和国。",
+      "source": "https://zh.wikipedia.org/wiki/布列斯特州"
+    }
+  ],
+  "layout": "州境西与波兰的波德拉谢省和卢布林省接壤，南接乌克兰的沃伦州和罗夫诺州，北接格罗德诺州和明斯克州，东接戈梅利州。别洛韦日国家公园覆盖全州 2.7% 的领土，另有 9.8% 的领土被野生动物保护区覆盖。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "别洛韦日国家公园",
+      "level": "国家公园",
+      "where": "布列斯特州",
+      "desc": "覆盖全州 2.7% 的领土，是州内面积最大的受保护自然区域。",
+      "source": "https://zh.wikipedia.org/wiki/布列斯特州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BY-BR-001",
+      "name": "Baranovichy"
+    },
+    {
+      "adcode": "BY-BR-002",
+      "name": "Brest"
+    },
+    {
+      "adcode": "BY-BR-003",
+      "name": "别廖扎"
+    },
+    {
+      "adcode": "BY-BR-004",
+      "name": "德罗吉钦"
+    },
+    {
+      "adcode": "BY-BR-005",
+      "name": "甘采维奇"
+    },
+    {
+      "adcode": "BY-BR-006",
+      "name": "伊万诺沃"
+    },
+    {
+      "adcode": "BY-BR-007",
+      "name": "伊瓦采维奇"
+    },
+    {
+      "adcode": "BY-BR-008",
+      "name": "卡缅涅茨"
+    },
+    {
+      "adcode": "BY-BR-009",
+      "name": "科布林"
+    },
+    {
+      "adcode": "BY-BR-010",
+      "name": "Luninets"
+    },
+    {
+      "adcode": "BY-BR-011",
+      "name": "利亚哈维奇"
+    },
+    {
+      "adcode": "BY-BR-012",
+      "name": "马洛里塔"
+    },
+    {
+      "adcode": "BY-BR-013",
+      "name": "平斯克"
+    },
+    {
+      "adcode": "BY-BR-014",
+      "name": "普鲁扎内"
+    },
+    {
+      "adcode": "BY-BR-015",
+      "name": "斯托林"
+    },
+    {
+      "adcode": "BY-BR-016",
+      "name": "扎宾卡"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM1（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布列斯特州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布列斯特州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-01-009",
+  "name": "拉兹洛格",
+  "alias": "Razlog",
+  "level": "city",
+  "parent": "BG-01",
+  "center": [
+    23.4401,
+    41.9239
+  ],
+  "status": "草稿",
+  "summary": "拉兹洛格（，）是保加利亚的城镇，位于该国西南部，距离首都索菲亚145公里，由布拉戈耶夫格勒州负责管辖，海拔高度812米，2009年人口13,448，居民主要信奉东正教。",
+  "stats": {
+    "人口": "13,448 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "拉兹洛格 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%85%B9%E6%B4%9B%E6%A0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

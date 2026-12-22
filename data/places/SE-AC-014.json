@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-AC-014",
+  "name": "文奈斯市镇",
+  "alias": "Vännäs",
+  "level": "city",
+  "parent": "SE-AC",
+  "center": [
+    19.6933,
+    63.9623
+  ],
+  "status": "草稿",
+  "summary": "文奈斯市镇（）是瑞典北部西博滕省的一个市镇。其治所位于，约有4,000名居民。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "文奈斯市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%A5%88%E6%96%AF%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

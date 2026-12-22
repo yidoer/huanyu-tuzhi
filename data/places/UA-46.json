@@ -1,0 +1,68 @@
+{
+  "adcode": "UA-46",
+  "name": "利沃夫州",
+  "alias": "Lviv Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    23.9169,
+    49.7173
+  ],
+  "status": "草稿",
+  "summary": "利沃夫州位于乌克兰西部，西接波兰，面积 21,833 平方公里，2006 年人口 2,555,834 人，首府利沃夫。该州先后受大摩拉维亚、基辅罗斯、波兰立陶宛联邦、奥匈帝国和波兰第二共和国统治，1939 年划归苏联。",
+  "stats": {
+    "州府": "利沃夫",
+    "面积": "21,833 平方公里（第 17 位）",
+    "人口": "2,534,174（2016 年，第 17 位）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "利沃夫州先后受大摩拉维亚、基辅罗斯、波兰立陶宛联邦、奥匈帝国和波兰第二共和国统治。1939 年苏联入侵波兰后，根据《苏德互不侵犯条约》划归苏联；后来于 1991 年苏联解体，利沃夫州也跟随乌克兰一起脱离苏联中央政府管治，成为乌克兰的其中一个州。\n\n2014 年 2 月 19 日，在乌克兰危机中，由亲欧盟势力把持的利沃夫州议会曾宣布该州脱离当时仍为乌克兰总统的亚努科维奇政府，由利沃夫州议会执行委员会接管。\n\n2022 年俄乌战争期间，乌克兰由于首都基辅受到俄罗斯及白俄罗斯重大威胁，将大部分政府机关迁至利沃夫，不少欧美国家之领事机构亦有随其迁馆，成为事实上的陪都。",
+  "timeline": [
+    {
+      "period": "1939年",
+      "event": "苏联入侵波兰后，根据《苏德互不侵犯条约》该地区划归苏联。",
+      "source": "https://zh.wikipedia.org/wiki/利沃夫州"
+    },
+    {
+      "period": "1991年",
+      "event": "苏联解体，利沃夫州跟随乌克兰脱离苏联中央政府管治，成为乌克兰的一个州。",
+      "source": "https://zh.wikipedia.org/wiki/利沃夫州"
+    },
+    {
+      "period": "2014年2月19日",
+      "event": "乌克兰危机中，利沃夫州议会宣布脱离亚努科维奇政府，由州议会执行委员会接管。",
+      "source": "https://zh.wikipedia.org/wiki/利沃夫州"
+    },
+    {
+      "period": "2022年",
+      "event": "俄乌战争期间，乌克兰将大部分政府机关迁至利沃夫，该市成为事实上的陪都。",
+      "source": "https://zh.wikipedia.org/wiki/利沃夫州"
+    }
+  ],
+  "layout": "在 2020 年乌克兰行政区划改革后，利沃夫州划分为 7 个区：德罗霍贝奇区、佐洛奇夫区、利沃夫区、桑比尔区、斯特雷区、舍普季茨基区、亚沃里夫区，每个区再下分为若干市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利沃夫州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/利沃夫州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

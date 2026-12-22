@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-FE-005",
+  "name": "毛尔通瓦沙尔区",
+  "alias": "Martonvásár",
+  "level": "city",
+  "parent": "HU-FE",
+  "center": [
+    18.7802,
+    47.2996
+  ],
+  "status": "草稿",
+  "summary": "毛尔通瓦沙尔区（），是匈牙利费耶尔州的一个区，总面积277.13平方公里，总人口28,040人（2011年），人口密度101人/平方公里。",
+  "stats": {
+    "面积": "277.13 平方千米",
+    "人口": "28,040 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "毛尔通瓦沙尔区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E5%B0%94%E9%80%9A%E7%93%A6%E6%B2%99%E5%B0%94%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

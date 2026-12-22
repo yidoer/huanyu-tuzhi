@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-KE-004",
+  "name": "俄罗斯拉妮区",
+  "alias": "Oroszlány",
+  "level": "city",
+  "parent": "HU-KE",
+  "center": [
+    18.2612,
+    47.4984
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯拉妮区（），是匈牙利科马罗姆-埃斯泰尔戈姆州的一个区，总面积199.39平方公里，总人口26,163人（2011年），人口密度131人/平方公里。",
+  "stats": {
+    "面积": "199.39 平方千米",
+    "人口": "26,163 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "俄罗斯拉妮区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%8B%89%E5%A6%AE%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

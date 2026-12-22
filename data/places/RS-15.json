@@ -1,0 +1,80 @@
+{
+  "adcode": "RS-15",
+  "name": "Zajecar District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    22.1496,
+    43.746
+  ],
+  "status": "草稿",
+  "summary": "扎耶查尔区是塞尔维亚东部的行政区，行政中心为扎耶查尔。该区东邻保加利亚，行政区面积为3,623平方公里，2022年人口数量为96,715人，人口密度为每平方公里26.7人。全区包括一个城市和三个市镇，共173个聚居地。",
+  "stats": {
+    "行政中心": "扎耶查尔",
+    "面积": "3,623 平方公里",
+    "人口": "96,715（2022 年）",
+    "人口密度": "26.7 人/平方公里",
+    "下辖": "1 个城市、3 个市镇，173 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "扎耶查尔区的范围包括一个城市和三个市镇：扎耶查尔（城市）、博列瓦茨、克尼亚热瓦茨、索科矿泉村。全区共有173个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-15-001",
+      "name": "博列瓦茨"
+    },
+    {
+      "adcode": "RS-15-002",
+      "name": "Knjazevac Municipality"
+    },
+    {
+      "adcode": "RS-15-003",
+      "name": "索科巴尼亚"
+    },
+    {
+      "adcode": "RS-15-004",
+      "name": "Zajecar City"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "扎耶查尔区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/扎耶查爾區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

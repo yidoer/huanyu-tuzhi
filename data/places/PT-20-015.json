@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-20-015",
+  "name": "圣克鲁什-达什弗洛里什",
+  "alias": "Santa Cruz das Flores",
+  "level": "city",
+  "parent": "PT-20",
+  "center": [
+    -31.2072,
+    39.4731
+  ],
+  "status": "草稿",
+  "summary": "圣克鲁什-达什弗洛里什（，）是葡萄牙亚速尔自治区的市镇，位于亚速尔群岛的弗洛雷斯岛北半部。市镇面积为70.91平方公里，2011年人口数量为2,020人。",
+  "stats": {
+    "面积": "70.91 平方千米",
+    "人口": "2,020 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "圣克鲁什-达什弗洛里什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%85%8B%E9%B2%81%E4%BB%80-%E8%BE%BE%E4%BB%80%E5%BC%97%E6%B4%9B%E9%87%8C%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

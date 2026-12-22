@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-034",
+  "name": "上贝格县",
+  "alias": "Oberbergischer Kreis",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    7.5166,
+    51.0127
+  ],
+  "status": "草稿",
+  "summary": "上贝格县（；得名于贝格）是德国北莱茵-威斯特法伦州南部的一个县，隶属于科隆行政区，首府古默斯巴赫。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "上贝格县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E8%B4%9D%E6%A0%BC%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

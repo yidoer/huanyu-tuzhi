@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-82-015",
+  "name": "斯坎讷堡市镇",
+  "alias": "Skanderborg",
+  "level": "city",
+  "parent": "DK-82",
+  "center": [
+    9.8752,
+    56.0869
+  ],
+  "status": "草稿",
+  "summary": "斯坎讷堡市镇（）是丹麦的一个市镇，位于日德兰半岛东部，属中日德兰大区。面积436.1平方公里，2009年人口56,636人。",
+  "stats": {
+    "面积": "436.1 平方千米",
+    "人口": "56,636 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯坎讷堡市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%9D%8E%E8%AE%B7%E5%A0%A1%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

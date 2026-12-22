@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-04-007",
+  "name": "米兰德拉",
+  "alias": "Mirandela",
+  "level": "city",
+  "parent": "PT-04",
+  "center": [
+    -7.2041,
+    41.5144
+  ],
+  "status": "草稿",
+  "summary": "米兰德拉（），是葡萄牙的城镇，位于该国东北部，由布拉干萨区负责管辖，面积658.96平方公里，海拔高度301米，2011年人口23,850，人口密度每平方公里36人。",
+  "stats": {
+    "面积": "658.96 平方千米",
+    "人口": "23,850 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "米兰德拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%85%B0%E5%BE%B7%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

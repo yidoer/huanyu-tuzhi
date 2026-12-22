@@ -1,0 +1,46 @@
+{
+  "adcode": "PL-SL-019",
+  "name": "塔尔诺夫斯凯古雷县",
+  "alias": "Tarnowskie Góry County",
+  "level": "city",
+  "parent": "PL-SL",
+  "center": [
+    18.8241,
+    50.4845
+  ],
+  "status": "草稿",
+  "summary": "塔尔诺夫斯凯古雷县（），是波兰的县份，位于该国南部，由西里西亚省负责管辖，首府设于塔尔诺夫斯凯古雷，面积643平方公里，2006年人口137,979，人口密度每平方公里210人。",
+  "stats": {
+    "面积": "643 平方千米",
+    "人口": "137,979 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "塔尔诺夫斯凯古雷县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%B0%94%E8%AF%BA%E5%A4%AB%E6%96%AF%E5%87%AF%E5%8F%A4%E9%9B%B7%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

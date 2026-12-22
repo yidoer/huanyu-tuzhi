@@ -1,0 +1,53 @@
+{
+  "adcode": "SI-40",
+  "name": "德拉沃格勒",
+  "alias": "Dravograd",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.0339,
+    46.5975
+  ],
+  "status": "草稿",
+  "summary": "德拉沃格勒是斯洛文尼亚北部德拉沃格勒市镇的城镇及其行政中心，位于德拉瓦河畔，毗邻与奥地利接壤的边境。海拔高度390.4米，2020年人口数量为3088人。",
+  "stats": {
+    "人口": "3088（2020年）",
+    "海拔": "390.4 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "德拉沃格勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%8B%89%E6%B2%83%E6%A0%BC%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "德拉沃格勒",
+      "url": "https://zh.wikipedia.org/wiki/德拉沃格勒",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

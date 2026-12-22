@@ -1,0 +1,69 @@
+{
+  "adcode": "IE-LM",
+  "name": "利特里姆郡",
+  "alias": "Leitrim",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -8.0227,
+    54.14
+  ],
+  "status": "草稿",
+  "summary": "利特里姆郡位于爱尔兰岛北部，历史上属康诺特省，郡名在爱尔兰语中意为「灰色的山岭」。面积 1,588 平方公里，2011 年人口 31,798 人，是爱尔兰人口最少的郡。境域为艾伦湖与香农河分为南北两半，郡治为香农河畔卡里克。",
+  "stats": {
+    "郡治": "香农河畔卡里克",
+    "面积": "1,588 平方千米",
+    "人口": "31,798（2011 年）",
+    "省份": "康诺特",
+    "车辆牌照": "LM"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上属康诺特省。郡名「利特里姆」（Leitrim）的意思是「灰色的山岭」。",
+  "timeline": [],
+  "layout": "位于爱尔兰岛北部，海岸线仅 3 公里长；全郡为艾伦湖和香农河划分为南北两半。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-LM-001",
+      "name": "Ballinamore"
+    },
+    {
+      "adcode": "IE-LM-002",
+      "name": "香农河畔卡里克"
+    },
+    {
+      "adcode": "IE-LM-003",
+      "name": "马诺汉密尔顿"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利特里姆郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/利特里姆郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

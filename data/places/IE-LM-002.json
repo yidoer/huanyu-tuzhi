@@ -1,0 +1,43 @@
+{
+  "adcode": "IE-LM-002",
+  "name": "香农河畔卡里克",
+  "alias": "Carrick-on-Shannon",
+  "level": "city",
+  "parent": "IE-LM",
+  "center": [
+    -7.9328,
+    53.9248
+  ],
+  "status": "草稿",
+  "summary": "香农河畔卡里克（英语：Carrick-on-Shannon；爱尔兰语：Cara Droma Rúisc），是爱尔兰利特里姆郡的一个城镇，位于香农河畔。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "香农河畔卡里克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A6%99%E5%86%9C%E6%B2%B3%E7%95%94%E5%8D%A1%E9%87%8C%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

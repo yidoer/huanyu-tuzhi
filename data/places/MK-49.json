@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-49",
+  "name": "内戈蒂诺",
+  "alias": "Negotino",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.1127,
+    41.528
+  ],
+  "status": "草稿",
+  "summary": "内戈蒂诺市镇是北马其顿共和国的一个市镇，属瓦尔达尔统计区，行政中心为内戈蒂诺。市镇总面积 132.9 平方公里，2002 年人口 19,212 人，北接什蒂普市镇，南毗卡瓦达尔齐市镇。",
+  "stats": {
+    "统计区": "瓦尔达尔统计区",
+    "行政中心": "内戈蒂诺",
+    "面积": "132.9 平方公里",
+    "人口": "19,212（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇行政中心设在内戈蒂诺。条目所列相邻单位为：北接什蒂普市镇，东邻孔切市镇和代米尔卡皮亚市镇，西临格拉德斯科市镇和罗索曼市镇，南毗卡瓦达尔齐市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "内戈蒂诺市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/內戈蒂諾市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

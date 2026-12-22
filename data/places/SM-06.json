@@ -1,0 +1,92 @@
+{
+  "adcode": "SM-06",
+  "name": "博尔戈马焦雷",
+  "alias": "Borgo Maggiore",
+  "level": "province",
+  "parent": "674",
+  "center": [
+    12.4565,
+    43.9429
+  ],
+  "status": "草稿",
+  "summary": "圣马力诺九个市镇（堡）之一，位于该国中部、蒂塔诺山山下。面积 9.01 平方公里，2018 年 5 月人口 6,871，是圣马力诺人口第二多的聚居地，仅次于多加纳。旧称 Mercatale（“市集”），至今仍是最重要的集镇之一。",
+  "stats": {
+    "面积": "9.01 平方公里",
+    "人口": "6,871（2018 年 5 月）",
+    "海拔": "525 米",
+    "下辖村": "6 个"
+  },
+  "climate": {
+    "气候类型": "温带海洋性气候（柯本 Cfb）"
+  },
+  "admin": "",
+  "history": "该地区之前被称为「市集」，至今仍然是圣马力诺最重要的集镇之一。发达的集市及其与圣马力诺城的连接，使它成为像城市一样的购物中心。",
+  "timeline": [],
+  "layout": "该地区旧称 Mercatale，意为“市集”。有缆车从蒂塔诺山山脚延伸到圣马力诺市镇，境内拥有圣马力诺国内唯一的直升飞机场与唯一的麦当劳；发达的市场与通往圣马力诺城的连接，使它成为像城市一样的购物中心。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "古代祷教堂",
+      "level": "教堂",
+      "where": "博尔戈马焦雷",
+      "desc": "供奉圣安蒂莫（Sant'Antimo）的教堂。",
+      "source": "https://zh.wikipedia.org/wiki/博尔戈马焦雷"
+    },
+    {
+      "name": "圣母神慰圣殿",
+      "level": "宗座圣殿",
+      "where": "博尔戈马焦雷",
+      "desc": "Santuario della Beata Vergine della Consolazione。",
+      "source": "https://zh.wikipedia.org/wiki/博尔戈马焦雷"
+    },
+    {
+      "name": "瓦尔德拉贡内圣母无玷圣心圣殿",
+      "level": "圣殿",
+      "where": "瓦尔德拉贡内",
+      "desc": "Santuario del Cuore Immacolato di Maria a Valdragone。",
+      "source": "https://zh.wikipedia.org/wiki/博尔戈马焦雷"
+    },
+    {
+      "name": "钟楼",
+      "level": "钟楼",
+      "where": "博尔戈马焦雷",
+      "desc": "由 19 世纪建筑师弗朗切斯科·阿祖里建造。",
+      "source": "https://zh.wikipedia.org/wiki/博尔戈马焦雷"
+    }
+  ],
+  "people": [
+    {
+      "name": "亚历山德拉·佩里利",
+      "era": "1988 年生",
+      "note": "圣马力诺射击运动员。",
+      "source": "https://zh.wikipedia.org/wiki/博尔戈马焦雷"
+    },
+    {
+      "name": "曼努埃尔·波杰蒂",
+      "era": "1983 年生",
+      "note": "圣马力诺摩托车赛车手。",
+      "source": "https://zh.wikipedia.org/wiki/博尔戈马焦雷"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SMR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SMR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博尔戈马焦雷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/博尔戈马焦雷",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

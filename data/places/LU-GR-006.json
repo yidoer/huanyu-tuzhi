@@ -1,0 +1,43 @@
+{
+  "adcode": "LU-GR-006",
+  "name": "曼特纳赫",
+  "alias": "Manternach",
+  "level": "city",
+  "parent": "LU-GR",
+  "center": [
+    6.4123,
+    49.7204
+  ],
+  "status": "草稿",
+  "summary": "曼特纳赫（德语、法语、卢森堡语：Manternach）是卢森堡东部的一个市镇和小镇，属于格雷文马赫县。曼特纳赫火车站可以直达卢森堡城的卢森堡车站与瓦瑟比利希。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "曼特纳赫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E7%89%B9%E7%BA%B3%E8%B5%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

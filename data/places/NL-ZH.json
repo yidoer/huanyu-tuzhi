@@ -1,0 +1,346 @@
+{
+  "adcode": "NL-ZH",
+  "name": "南荷兰省",
+  "alias": "Zuid-Holland",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    4.4429,
+    51.9393
+  ],
+  "status": "草稿",
+  "summary": "南荷兰省位于荷兰西部，西临北海，省会海牙。毗邻北荷兰省、西兰省、乌特勒支省、北布拉班特省和海尔德兰省。该省是荷兰人口最稠密和工业化程度最高的地区，陆地面积 2,818 平方千米，2016 年人口 3,600,784 人，人口密度居全国第一。",
+  "stats": {
+    "省会": "海牙",
+    "面积": "陆地 2,818 平方千米、水域 585 平方千米（全国第 5 位）",
+    "人口": "3,600,784（2016 年），密度 1,278 人/平方千米（全国第 1 位）",
+    "宗教": "新教徒 24%、天主教徒 17%（1999 年）",
+    "省歌": "《Lied van Zuid-Holland》"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "今日南荷兰在古代长期都属于荷兰地区。9 世纪到 16 世纪之间，荷兰隶属于神圣罗马帝国并由其设置的荷兰县管辖，县治的范围因荷兰地区的实力而可以统治其他地区，之后这块地区被哈布斯堡王朝统治到荷兰革命为止。16 世纪到 1795 年一直是七省联盟和荷兰共和国的重要省份，作为国内最富有以及最有实力的省份，荷兰有效的主宰联盟；在这段期间荷兰已经出现南北之分，北方称作 Noorderkwartier，而南方称作 Zuiderkwartier，这块地区已经粗略形成现代省份划分的雏形。\n\n南荷兰省最早的雏形在 1795 年至 1813 年法国统治时期出现，这段期也是荷兰省份大幅变更的时代。1795 年巴达维亚共和国成立，1798 年 4 月 23 日宪法生效，旧有疆界遭到变更，新的共和国依据人口平均设置八个法式省份，荷兰地区设五个省：泰瑟尔、阿姆斯特尔、代尔夫、斯海尔德-马斯以及莱茵。1801 年荷兰旧的疆界重新区划，这次昙花一现的重组使荷兰一向凌驾其他地区的状况不再。1807 年再次重组，荷兰全境被统合成马斯兰省（约为今日南荷兰省地区）与阿姆斯特兰省（约为今日北荷兰省地区）；1810 年荷兰全部省份被划入法兰西第一帝国，马斯兰省改名为马斯河口省，阿姆斯特兰以及乌特勒支合并为须德海省。1813 年法国战败，这些建置在一年内回复原状，马斯河口省以及须德海省合并为荷兰省。\n\n1840 年荷兰修宪决议再次分割荷兰，从此荷兰分成南、北荷兰省。南荷兰省于 1840 年设立，当时的荷兰省被划分为北荷兰省和南荷兰省，而现在的南荷兰省就是当时的荷兰省南部；以阿姆斯特丹为主的北荷兰省在 1838 年依旧存有不满，向荷兰最高法院控诉南荷兰省分离之举。之后南荷兰省的三个市镇奥德瓦特（1970 年）、武尔登（1989 年）和菲亚嫩（2002 年）又先后被划归乌得勒支省管辖。2011 年兰斯台德地区有合并建省的计划，位于南荷兰省的兰斯台德地区也有意加入此新的省份建置。",
+  "timeline": [
+    {
+      "period": "9 世纪到 16 世纪",
+      "event": "荷兰隶属于神圣罗马帝国并由其设置的荷兰县管辖，之后被哈布斯堡王朝统治到荷兰革命为止。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "period": "16 世纪到 1795 年",
+      "event": "该地一直是七省联盟和荷兰共和国的重要省份，并出现 Noorderkwartier 与 Zuiderkwartier 的南北之分。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "period": "1798 年 4 月 23 日",
+      "event": "巴达维亚共和国新宪法生效，旧有疆界被变更，荷兰地区被划为泰瑟尔、阿姆斯特尔、代尔夫、斯海尔德-马斯与莱茵五个省。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "period": "1807 年",
+      "event": "荷兰全境被统合成马斯兰省（约今南荷兰省）与阿姆斯特兰省（约今北荷兰省）。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "period": "1840 年",
+      "event": "荷兰修宪决议再次分割荷兰，南荷兰省于同年设立，由原荷兰省南部构成。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "period": "1970 年、1989 年、2002 年",
+      "event": "奥德瓦特、武尔登和菲亚嫩先后从南荷兰省划归乌得勒支省管辖。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    }
+  ],
+  "layout": "南荷兰省位于荷兰西部，西临北海，与之毗邻的省份有北荷兰省、西兰省、乌特勒支省、北布拉班特省和海尔德兰省。主要城市有海牙（荷兰政府和国际法庭的所在地皆位于该市）与鹿特丹；莱顿、代尔夫特、豪达的市中心拥有许多 17 世纪时的建筑物，卡特韦克的市中心位于海边，鹿特丹港是全世界最大的港口之一，新兴城市祖特尔梅尔是 1970 年以后才发展起来的，艾瑟尔河畔卡佩勒、赫勒富茨劳斯、斯派克尼瑟等新兴城镇均座落于鹿特丹附近。省内岛屿自北向南包括罗曾堡（Rozenburg）、艾瑟尔蒙德（IJsselmonde）、福尔讷-皮滕（Voorne-Putten）、胡克斯瓦尔德（Hoeksche Waard）、多德雷赫特岛、戈雷-奥弗弗拉基（Goeree-Overflakkee）与蒂恩赫梅滕（Tiengemeten）等。2004 年至 2010 年间又有多轮市镇重组，如 2004 年 1 月 1 日德利尔、斯赫拉芬赞德、蒙斯特、诺德韦克以及瓦特灵恩合并为韦斯特兰，马斯兰和斯希普勒伊登另组中代尔夫兰；2010 年 3 月 18 日罗曾堡被并入鹿特丹。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "海牙",
+      "level": "省会",
+      "where": "省境西部",
+      "desc": "南荷兰省省会，荷兰政府和国际法庭的所在地皆位于该市。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "name": "鹿特丹港",
+      "level": "港口",
+      "where": "鹿特丹",
+      "desc": "全世界最大的港口之一。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "name": "莱顿",
+      "level": "城市",
+      "where": "省境北部",
+      "desc": "市中心拥有许多 17 世纪时的建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "name": "代尔夫特",
+      "level": "城市",
+      "where": "省境西部",
+      "desc": "市中心拥有许多 17 世纪时的建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "name": "豪达",
+      "level": "城市",
+      "where": "省境东部",
+      "desc": "市中心拥有许多 17 世纪时的建筑物。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    },
+    {
+      "name": "祖特尔梅尔",
+      "level": "新兴城市",
+      "where": "省境西部",
+      "desc": "1970 年以后才发展起来的新兴城市。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jaap Smit",
+      "era": "现任",
+      "note": "南荷兰省国王专员。",
+      "source": "https://zh.wikipedia.org/wiki/南荷兰省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-ZH-001",
+      "name": "'s-Gravenhage"
+    },
+    {
+      "adcode": "NL-ZH-002",
+      "name": "阿尔布拉瑟丹"
+    },
+    {
+      "adcode": "NL-ZH-003",
+      "name": "阿尔布兰茨瓦尔德"
+    },
+    {
+      "adcode": "NL-ZH-004",
+      "name": "Alphen aan den Rijn"
+    },
+    {
+      "adcode": "NL-ZH-005",
+      "name": "巴伦德雷赫特"
+    },
+    {
+      "adcode": "NL-ZH-006",
+      "name": "博德赫拉芬－雷韦克"
+    },
+    {
+      "adcode": "NL-ZH-007",
+      "name": "布里勒"
+    },
+    {
+      "adcode": "NL-ZH-008",
+      "name": "艾瑟尔河畔卡佩勒"
+    },
+    {
+      "adcode": "NL-ZH-009",
+      "name": "代尔夫特"
+    },
+    {
+      "adcode": "NL-ZH-010",
+      "name": "多德雷赫特"
+    },
+    {
+      "adcode": "NL-ZH-011",
+      "name": "胡雷-上弗拉凯"
+    },
+    {
+      "adcode": "NL-ZH-012",
+      "name": "霍尔克姆"
+    },
+    {
+      "adcode": "NL-ZH-013",
+      "name": "豪达"
+    },
+    {
+      "adcode": "NL-ZH-014",
+      "name": "哈尔丁斯费尔德－希森丹"
+    },
+    {
+      "adcode": "NL-ZH-015",
+      "name": "Hellevoetsluis"
+    },
+    {
+      "adcode": "NL-ZH-016",
+      "name": "亨德里克-伊多-安巴赫特"
+    },
+    {
+      "adcode": "NL-ZH-017",
+      "name": "希勒霍姆"
+    },
+    {
+      "adcode": "NL-ZH-018",
+      "name": "Hoeksche Waard"
+    },
+    {
+      "adcode": "NL-ZH-019",
+      "name": "卡赫和布拉瑟姆"
+    },
+    {
+      "adcode": "NL-ZH-020",
+      "name": "Katwijk"
+    },
+    {
+      "adcode": "NL-ZH-021",
+      "name": "艾瑟尔河畔克林彭"
+    },
+    {
+      "adcode": "NL-ZH-022",
+      "name": "Krimpenerwaard"
+    },
+    {
+      "adcode": "NL-ZH-023",
+      "name": "兰辛厄兰"
+    },
+    {
+      "adcode": "NL-ZH-024",
+      "name": "莱顿"
+    },
+    {
+      "adcode": "NL-ZH-025",
+      "name": "莱德多普"
+    },
+    {
+      "adcode": "NL-ZH-026",
+      "name": "莱岑丹-福尔堡"
+    },
+    {
+      "adcode": "NL-ZH-027",
+      "name": "利瑟"
+    },
+    {
+      "adcode": "NL-ZH-028",
+      "name": "马斯勒伊斯"
+    },
+    {
+      "adcode": "NL-ZH-029",
+      "name": "中代尔夫兰"
+    },
+    {
+      "adcode": "NL-ZH-030",
+      "name": "莫伦兰登"
+    },
+    {
+      "adcode": "NL-ZH-031",
+      "name": "新科普"
+    },
+    {
+      "adcode": "NL-ZH-032",
+      "name": "尼瑟瓦尔德"
+    },
+    {
+      "adcode": "NL-ZH-033",
+      "name": "Noordwijk"
+    },
+    {
+      "adcode": "NL-ZH-034",
+      "name": "乌赫斯特海斯特"
+    },
+    {
+      "adcode": "NL-ZH-035",
+      "name": "帕彭德雷赫特"
+    },
+    {
+      "adcode": "NL-ZH-036",
+      "name": "派恩阿克-诺特多普"
+    },
+    {
+      "adcode": "NL-ZH-037",
+      "name": "里德凯尔克"
+    },
+    {
+      "adcode": "NL-ZH-038",
+      "name": "Rijswijk"
+    },
+    {
+      "adcode": "NL-ZH-039",
+      "name": "鹿特丹"
+    },
+    {
+      "adcode": "NL-ZH-040",
+      "name": "斯希丹"
+    },
+    {
+      "adcode": "NL-ZH-041",
+      "name": "斯利德雷赫特"
+    },
+    {
+      "adcode": "NL-ZH-042",
+      "name": "Teylingen"
+    },
+    {
+      "adcode": "NL-ZH-043",
+      "name": "弗拉尔丁恩"
+    },
+    {
+      "adcode": "NL-ZH-044",
+      "name": "福尔斯霍滕"
+    },
+    {
+      "adcode": "NL-ZH-045",
+      "name": "瓦丁斯芬"
+    },
+    {
+      "adcode": "NL-ZH-046",
+      "name": "Wassenaar"
+    },
+    {
+      "adcode": "NL-ZH-047",
+      "name": "Westland"
+    },
+    {
+      "adcode": "NL-ZH-048",
+      "name": "西福尔讷"
+    },
+    {
+      "adcode": "NL-ZH-049",
+      "name": "祖特梅尔"
+    },
+    {
+      "adcode": "NL-ZH-050",
+      "name": "祖特尔乌德"
+    },
+    {
+      "adcode": "NL-ZH-051",
+      "name": "Zuidplas"
+    },
+    {
+      "adcode": "NL-ZH-052",
+      "name": "兹韦恩德雷赫特"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南荷兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南荷兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

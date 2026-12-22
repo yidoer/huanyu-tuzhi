@@ -1,0 +1,47 @@
+{
+  "adcode": "RO-41",
+  "name": "瓦斯卢伊县",
+  "alias": "Vaslui",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    27.7679,
+    46.5269
+  ],
+  "status": "草稿",
+  "summary": "瓦斯卢伊县位于罗马尼亚东北部，东与摩尔多瓦隔普鲁特河相望，首府为瓦斯卢伊。面积 5,318 平方公里，2002 年人口 455,049 人。",
+  "stats": {
+    "首府": "瓦斯卢伊",
+    "面积": "5,318 平方公里",
+    "人口": "455,049（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 3 市、8 镇、52 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦斯盧伊縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦斯盧伊縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

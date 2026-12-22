@@ -1,0 +1,172 @@
+{
+  "adcode": "PL-MA",
+  "name": "小波兰省",
+  "alias": "Lesser Poland Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    20.2693,
+    49.8589
+  ],
+  "status": "草稿",
+  "summary": "小波兰省位于波兰东南部，南与斯洛伐克接壤，首府克拉科夫，面积 15,184 平方千米，2024 年人口 3,429,685 人。省名来自历史地区小波兰，境内有多处世界遗产，如世界历史最长的盐矿维利奇卡盐矿；下分 3 个县级市、19 个县。",
+  "stats": {
+    "首府": "克拉科夫",
+    "面积": "15,184 平方千米",
+    "人口": "3,429,685（2024 年）",
+    "下辖": "3 个县级市、19 个县",
+    "市镇": "182 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "小波兰省位于波兰南部，南部与斯洛伐克接壤，其名称来自波兰的历史地区小波兰。1998 年议会立法后，全国改划为 16 个省，小波兰省为其中之一，新制于 1999 年 1 月 1 日生效。\n\n现行省界与历史上的小波兰地区并不重合：希隆斯克省约一半的领土属于小波兰历史省份，可见 1999 年划定的省界并不总是依照历史边界。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，设立 16 个更大的省并重新引入县的区划。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年1月1日",
+      "event": "新省制生效，小波兰省为现行 16 省之一。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    }
+  ],
+  "layout": "小波兰省位于波兰南部，南部与斯洛伐克接壤，西邻西里西亚省，北邻圣十字省，东邻喀尔巴阡山省。省域大部位于维斯瓦河上游流域；南部地势较高，涵盖喀尔巴阡山脉中的塔特拉山脉、皮耶尼内山脉和贝斯基德山脉，西部则延伸至克拉科夫-琴斯托霍瓦高地。省会克拉科夫设有雅盖隆大学、AGH 克拉科夫大学等知名高校，全省划分为 3 个县级市、19 个县与 182 个市镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "维利奇卡盐矿",
+      "level": "世界遗产",
+      "where": "小波兰省",
+      "desc": "世界历史最长的盐矿，为该省境内数处世界遗产之一。",
+      "source": "https://zh.wikipedia.org/wiki/小波蘭省"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-MA-001",
+      "name": "Krakow"
+    },
+    {
+      "adcode": "PL-MA-002",
+      "name": "新松奇"
+    },
+    {
+      "adcode": "PL-MA-003",
+      "name": "塔尔努夫"
+    },
+    {
+      "adcode": "PL-MA-004",
+      "name": "powiat bocheński"
+    },
+    {
+      "adcode": "PL-MA-006",
+      "name": "powiat chrzanowski"
+    },
+    {
+      "adcode": "PL-MA-007",
+      "name": "powiat dąbrowski"
+    },
+    {
+      "adcode": "PL-MA-008",
+      "name": "powiat gorlicki"
+    },
+    {
+      "adcode": "PL-MA-009",
+      "name": "powiat krakowski"
+    },
+    {
+      "adcode": "PL-MA-010",
+      "name": "powiat limanowski"
+    },
+    {
+      "adcode": "PL-MA-011",
+      "name": "powiat miechowski"
+    },
+    {
+      "adcode": "PL-MA-012",
+      "name": "powiat myślenicki"
+    },
+    {
+      "adcode": "PL-MA-013",
+      "name": "powiat nowosądecki"
+    },
+    {
+      "adcode": "PL-MA-014",
+      "name": "powiat nowotarski"
+    },
+    {
+      "adcode": "PL-MA-015",
+      "name": "powiat olkuski"
+    },
+    {
+      "adcode": "PL-MA-016",
+      "name": "powiat oświęcimski"
+    },
+    {
+      "adcode": "PL-MA-017",
+      "name": "powiat proszowicki"
+    },
+    {
+      "adcode": "PL-MA-018",
+      "name": "powiat suski"
+    },
+    {
+      "adcode": "PL-MA-019",
+      "name": "powiat tarnowski"
+    },
+    {
+      "adcode": "PL-MA-020",
+      "name": "powiat tatrzański"
+    },
+    {
+      "adcode": "PL-MA-021",
+      "name": "powiat wadowicki"
+    },
+    {
+      "adcode": "PL-MA-022",
+      "name": "powiat wielicki"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "小波兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/小波蘭省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BB-018",
+  "name": "乌克马克县",
+  "alias": "Uckermark",
+  "level": "city",
+  "parent": "DE-BB",
+  "center": [
+    13.8613,
+    53.2059
+  ],
+  "status": "草稿",
+  "summary": "乌克马克县（）是德国勃兰登堡州的一个县，得名于乌克马克地区，首府普伦茨劳。乌克马克县是德国面积最大的县。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌克马克县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%85%8B%E9%A9%AC%E5%85%8B%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

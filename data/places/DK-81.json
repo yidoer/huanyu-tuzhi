@@ -1,0 +1,107 @@
+{
+  "adcode": "DK-81",
+  "name": "北日德兰大区",
+  "alias": "Nordjylland",
+  "level": "province",
+  "parent": "208",
+  "center": [
+    9.6772,
+    57.0324
+  ],
+  "status": "草稿",
+  "summary": "北日德兰大区是丹麦五大区之一，2007 年 1 月 1 日由原北日德兰郡、维堡郡一部分与奥胡斯郡玛丽艾厄市镇西部合并而成，下分 11 个市镇。面积 8,020 平方千米，2008 年人口 57.88 万，行政中心奥尔堡。",
+  "stats": {
+    "行政中心": "奥尔堡",
+    "面积": "8,020 平方千米",
+    "人口": "578,839（2008 年）",
+    "市镇数": "11 个",
+    "建立时间": "2007 年 1 月 1 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "北日德兰大区成立于 2007 年 1 月 1 日，由原来的北日德兰郡、维堡郡的一部分，以及奥胡斯郡玛丽艾厄市镇的西部合并而成。",
+  "timeline": [
+    {
+      "period": "2007 年 1 月 1 日",
+      "event": "北日德兰郡、维堡郡一部分与奥胡斯郡玛丽艾厄市镇西部合并，设立北日德兰大区。",
+      "source": "https://zh.wikipedia.org/wiki/北日德兰大区"
+    }
+  ],
+  "layout": "大区下分 11 个市镇，行政中心设于奥尔堡。辖域由原北日德兰郡、维堡郡的一部分以及奥胡斯郡玛丽艾厄市镇的西部组成。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DK-81-001",
+      "name": "奥尔堡市镇"
+    },
+    {
+      "adcode": "DK-81-002",
+      "name": "布伦讷斯莱乌市镇"
+    },
+    {
+      "adcode": "DK-81-003",
+      "name": "腓特烈港市镇"
+    },
+    {
+      "adcode": "DK-81-004",
+      "name": "约灵市镇"
+    },
+    {
+      "adcode": "DK-81-005",
+      "name": "亚默湾市镇"
+    },
+    {
+      "adcode": "DK-81-006",
+      "name": "Læsø"
+    },
+    {
+      "adcode": "DK-81-007",
+      "name": "玛丽艾厄湾市镇"
+    },
+    {
+      "adcode": "DK-81-008",
+      "name": "莫斯市镇"
+    },
+    {
+      "adcode": "DK-81-009",
+      "name": "雷比尔市镇"
+    },
+    {
+      "adcode": "DK-81-010",
+      "name": "齐斯泰兹市镇"
+    },
+    {
+      "adcode": "DK-81-011",
+      "name": "Vesthimmerland"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM1（geoBoundaries, Web Vectors Map，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北日德兰大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北日德兰大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

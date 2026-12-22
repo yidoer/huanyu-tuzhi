@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-13-003",
+  "name": "阿洛尼索斯岛",
+  "alias": "Alonnisos",
+  "level": "city",
+  "parent": "GR-13",
+  "center": [
+    23.9689,
+    39.2576
+  ],
+  "status": "草稿",
+  "summary": "阿洛尼索斯岛（）是希腊爱琴海北斯波拉泽斯群岛的岛屿，距离斯科派洛斯岛3公里。岛屿面积为64.5平方公里，海拔为475米，2021年人口数量为3,105人。",
+  "stats": {
+    "面积": "64.5 平方千米",
+    "人口": "3,105 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿洛尼索斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B4%9B%E5%B0%BC%E7%B4%A2%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

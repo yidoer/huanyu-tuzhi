@@ -1,0 +1,109 @@
+{
+  "adcode": "PT-17",
+  "name": "雷阿尔城区",
+  "alias": "VILA REAL",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -7.6317,
+    41.555
+  ],
+  "status": "草稿",
+  "summary": "雷阿尔城区位于葡萄牙北部，属北部大区，历史省份为山后-上杜罗省。首府雷阿尔城，面积4,328平方千米，2001年人口223,731人，下分14个市镇、268个堂区。",
+  "stats": {
+    "首府": "雷阿尔城",
+    "面积": "4,328 平方千米",
+    "人口": "223,731（2001年）",
+    "市镇数": "14",
+    "堂区数": "268"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙北部，属北部大区，历史省份为山后-上杜罗省；首府设于雷阿尔城，下辖14个市镇、268个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-17-001",
+      "name": "Alijo"
+    },
+    {
+      "adcode": "PT-17-002",
+      "name": "博蒂卡什"
+    },
+    {
+      "adcode": "PT-17-003",
+      "name": "查韦斯"
+    },
+    {
+      "adcode": "PT-17-004",
+      "name": "蒙丁-迪巴什图"
+    },
+    {
+      "adcode": "PT-17-005",
+      "name": "蒙塔莱格里"
+    },
+    {
+      "adcode": "PT-17-006",
+      "name": "Murca"
+    },
+    {
+      "adcode": "PT-17-007",
+      "name": "Peso da Regua"
+    },
+    {
+      "adcode": "PT-17-008",
+      "name": "里贝拉-迪佩纳"
+    },
+    {
+      "adcode": "PT-17-009",
+      "name": "萨布罗萨"
+    },
+    {
+      "adcode": "PT-17-010",
+      "name": "Santa Marta de Penaguiao"
+    },
+    {
+      "adcode": "PT-17-011",
+      "name": "Valpacos"
+    },
+    {
+      "adcode": "PT-17-012",
+      "name": "阿吉亚尔小镇"
+    },
+    {
+      "adcode": "PT-17-013",
+      "name": "雷阿尔城"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "雷阿尔城区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/雷阿尔城区",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

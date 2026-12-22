@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-16-001",
+  "name": "阿尔库什-迪瓦尔德维什",
+  "alias": "Arcos de Valdevez",
+  "level": "city",
+  "parent": "PT-16",
+  "center": [
+    -8.3751,
+    41.9096
+  ],
+  "status": "草稿",
+  "summary": "阿尔库什迪瓦尔德维什（），是葡萄牙的城镇，位于该国北部，由维亚纳堡区负责管辖，始建于1515年，面积447.6平方公里，2011年人口22,847，人口密度每平方公里51.04人。",
+  "stats": {
+    "面积": "447.6 平方千米",
+    "人口": "22,847 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔库什-迪瓦尔德维什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E5%BA%93%E4%BB%80-%E8%BF%AA%E7%93%A6%E5%B0%94%E5%BE%B7%E7%BB%B4%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-PE-005",
+  "name": "多瑙凯西区",
+  "alias": "Dunakeszi",
+  "level": "city",
+  "parent": "HU-PE",
+  "center": [
+    19.1681,
+    47.6387
+  ],
+  "status": "草稿",
+  "summary": "多瑙凯西区（），是匈牙利佩斯州的一个区，位于该国北部，区府设于多瑙凯西，面积103平方公里，2011年人口78,634，人口密度每平方公里763人。",
+  "stats": {
+    "面积": "103 平方千米",
+    "人口": "78,634 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多瑙凱西區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%91%99%E5%87%B1%E8%A5%BF%E5%8D%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

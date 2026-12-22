@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-K-002",
+  "name": "卡尔斯克鲁纳市镇",
+  "alias": "Karlskrona",
+  "level": "city",
+  "parent": "SE-K",
+  "center": [
+    15.6987,
+    56.3101
+  ],
+  "status": "草稿",
+  "summary": "卡尔斯克鲁纳市镇（）是瑞典南部布莱金厄省的一个市镇。它与埃马布达市镇、图绍斯市镇和龙讷比市镇接壤。卡尔斯克鲁纳城为该市镇的治所，也是瑞典海军最大基地——卡尔斯克鲁纳海军基地的所在地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡尔斯克鲁纳市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%94%E6%96%AF%E5%85%8B%E9%B2%81%E7%BA%B3%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

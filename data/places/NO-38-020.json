@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-38-020",
+  "name": "希恩",
+  "alias": "Skien",
+  "level": "city",
+  "parent": "NO-38",
+  "center": [
+    9.4853,
+    59.2551
+  ],
+  "status": "草稿",
+  "summary": "希恩（，），是挪威泰勒马克郡的市镇。市镇面积为779.19平方公里，2023年人口数量为55,924人。",
+  "stats": {
+    "面积": "779.19 平方千米",
+    "人口": "55,924 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "希恩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E6%81%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

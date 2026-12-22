@@ -1,0 +1,48 @@
+{
+  "adcode": "MT-16",
+  "name": "阿斯里",
+  "alias": "Ghasri",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.2231,
+    36.0662
+  ],
+  "status": "草稿",
+  "summary": "阿斯里（L-Għasri）是马耳他的市镇及村庄，位于戈佐岛西北岸。市镇面积5平方公里，2014年人口525人，2019年为424人，是戈佐岛人口第二少的市镇；地名源自阿拉伯语，意为“傍晚”。",
+  "stats": {
+    "面积": "5 平方公里",
+    "人口": "424（2019 年）",
+    "邮政编码": "GSR"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "市镇名字源自阿拉伯语，意为“傍晚”。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿斯里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿斯里",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Ghasri"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-10-024",
+  "name": "帕罗斯岛",
+  "alias": "Paros",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    25.184,
+    37.061
+  ],
+  "status": "草稿",
+  "summary": "帕罗斯岛（），是在爱琴海中部基克拉泽斯群岛的一个希腊岛屿。它位于纳克索斯岛的西部，两岛只相隔八公里宽的海峡。帕罗斯岛离比雷埃夫斯港东南部约185公里（100海里）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "帕罗斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E7%BD%97%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

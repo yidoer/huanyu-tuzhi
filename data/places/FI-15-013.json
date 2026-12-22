@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-15-013",
+  "name": "松卡耶尔维",
+  "alias": "Sonkajärvi",
+  "level": "city",
+  "parent": "FI-15",
+  "center": [
+    27.6635,
+    63.7379
+  ],
+  "status": "草稿",
+  "summary": "松卡耶尔维（）是芬兰的城镇，位于该国中部，由北萨沃尼亚区负责管辖，始建于1922年，面积1,577平方公里，2013年人口4,596，人口密度为每平方公里3.14人。",
+  "stats": {
+    "面积": "1,577 平方千米",
+    "人口": "4,596 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "松卡耶尔维 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%8D%A1%E8%80%B6%E5%B0%94%E7%BB%B4",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

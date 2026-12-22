@@ -1,0 +1,43 @@
+{
+  "adcode": "IT-17-002",
+  "name": "特伦托",
+  "alias": "Trento",
+  "level": "city",
+  "parent": "IT-17",
+  "center": [
+    11.1207,
+    46.1348
+  ],
+  "status": "草稿",
+  "summary": "特伦托（），又译为天特，特里恩特或特伦特（德语：Trient；），是意大利特伦蒂诺-上阿迪杰大区西南部特伦托省的市镇及其首府。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特伦托 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E4%BC%A6%E6%89%98",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "NL-ZH-052",
+  "name": "兹韦恩德雷赫特",
+  "alias": "Zwijndrecht",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.6058,
+    51.8218
+  ],
+  "status": "草稿",
+  "summary": "兹韦恩德雷赫特（，）位于荷兰艾瑟尔蒙德岛，是南荷兰省的一个市镇，人口44,445（2011年）。",
+  "stats": {
+    "人口": "44 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "兹韦恩德雷赫特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%B9%E9%9F%A6%E6%81%A9%E5%BE%B7%E9%9B%B7%E8%B5%AB%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

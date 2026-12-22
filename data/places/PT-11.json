@@ -1,0 +1,125 @@
+{
+  "adcode": "PT-11",
+  "name": "LISBOA",
+  "alias": "",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -9.1635,
+    38.9967
+  ],
+  "status": "草稿",
+  "summary": "里斯本区位于葡萄牙中南部，南界特茹河，西临大西洋，属里斯本大区，另有部分位于阿连特茹大区。首府里斯本同时是葡萄牙首都，人口2,135,992人（2001年），下分16个市镇、134个堂区。",
+  "stats": {
+    "首府": "里斯本（兼国家首都）",
+    "面积": "2,761 平方千米（正文）／2,800 平方千米（信息框）",
+    "人口": "2,135,992（2001年）",
+    "市镇数": "16",
+    "堂区数": "134"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "里斯本区位于葡萄牙中南部，南界特茹河，西临大西洋，属里斯本大区，另有部分位于阿连特茹大区；历史省份为埃斯特雷马杜拉省，另有部分位于里巴特茹省。\n\n首府里斯本也是葡萄牙的国家首都，下分16个市镇、134个堂区。",
+  "timeline": [],
+  "layout": "全区位于葡萄牙中南部，南以特茹河为界，西临大西洋；首府设于里斯本，该市同时是葡萄牙首都。下辖16个市镇、134个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-11-001",
+      "name": "Alenquer"
+    },
+    {
+      "adcode": "PT-11-002",
+      "name": "阿马多拉"
+    },
+    {
+      "adcode": "PT-11-003",
+      "name": "阿鲁达-杜什维纽什"
+    },
+    {
+      "adcode": "PT-11-004",
+      "name": "阿赞布雅"
+    },
+    {
+      "adcode": "PT-11-005",
+      "name": "Cadaval"
+    },
+    {
+      "adcode": "PT-11-006",
+      "name": "卡尔塔舒"
+    },
+    {
+      "adcode": "PT-11-007",
+      "name": "卡斯凯什"
+    },
+    {
+      "adcode": "PT-11-008",
+      "name": "Lisboa"
+    },
+    {
+      "adcode": "PT-11-009",
+      "name": "洛里什"
+    },
+    {
+      "adcode": "PT-11-010",
+      "name": "Lourinha"
+    },
+    {
+      "adcode": "PT-11-011",
+      "name": "Mafra"
+    },
+    {
+      "adcode": "PT-11-012",
+      "name": "奥迪韦拉什"
+    },
+    {
+      "adcode": "PT-11-013",
+      "name": "Oeiras"
+    },
+    {
+      "adcode": "PT-11-014",
+      "name": "辛特拉"
+    },
+    {
+      "adcode": "PT-11-015",
+      "name": "Sobral de Monte Agraco"
+    },
+    {
+      "adcode": "PT-11-016",
+      "name": "托里什韦德拉什"
+    },
+    {
+      "adcode": "PT-11-017",
+      "name": "希拉自由镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "里斯本區（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/里斯本區",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-26-007",
+  "name": "米内拉尔尼巴尼",
+  "alias": "Mineralni Bani",
+  "level": "city",
+  "parent": "BG-26",
+  "center": [
+    25.3208,
+    41.9082
+  ],
+  "status": "草稿",
+  "summary": "米内拉尔尼巴尼（），是保加利亚的城镇，位于该国南部，处于罗多彼山脉北面山脚，由哈斯科沃州负责管辖，是米内拉尔尼巴尼市的首府，海拔高度270米，2008年人口1,326。",
+  "stats": {
+    "人口": "1,326 人（2008年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "米内拉尔尼巴尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%86%85%E6%8B%89%E5%B0%94%E5%B0%BC%E5%B7%B4%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

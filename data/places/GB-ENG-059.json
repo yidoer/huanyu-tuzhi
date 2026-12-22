@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-059",
+  "name": "豪恩斯洛",
+  "alias": "Hounslow",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -0.3668,
+    51.4681
+  ],
+  "status": "草稿",
+  "summary": "豪恩斯洛（）是位于英国伦敦西部的一个地区，在行政区划上属于豪恩斯洛伦敦自治市。沃尔瑟姆斯托位于查令十字西南",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "豪恩斯洛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B1%AA%E6%81%A9%E6%96%AF%E6%B4%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

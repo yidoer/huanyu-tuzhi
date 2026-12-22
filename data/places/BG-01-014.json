@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-01-014",
+  "name": "亚科鲁达",
+  "alias": "Yakoruda",
+  "level": "city",
+  "parent": "BG-01",
+  "center": [
+    23.6988,
+    42.0726
+  ],
+  "status": "草稿",
+  "summary": "亚科鲁达（）是保加利亚的一座城市。位于保加利亚的西南部地区。也是同名行政区的行政中心都市。在1964年设市。市区的大部分人口是保加利亚穆斯林人（波马克人），其他的大部分市民则信仰东正教。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "亚科鲁达 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%A7%91%E9%B2%81%E8%BE%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

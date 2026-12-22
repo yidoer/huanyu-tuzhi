@@ -1,0 +1,155 @@
+{
+  "adcode": "ES-17",
+  "name": "巴斯克地区自治区",
+  "alias": "País Vasco/Euskadi",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -2.6212,
+    43.0322
+  ],
+  "status": "草稿",
+  "summary": "巴斯克地区自治区位于西班牙中北部，北临比斯开湾，东北隔比利牛斯山脉与法国相邻，下辖阿拉瓦、吉普斯夸与比斯开三省，首府维多利亚-加斯泰斯。面积 7234 平方千米，2016 年人口 218.95 万，官方语言为巴斯克语和西班牙语。",
+  "stats": {
+    "首府": "维多利亚-加斯泰斯",
+    "最大城市": "毕尔巴鄂",
+    "面积": "7,234 平方千米（第 14 位）",
+    "人口": "2,189,534（2016 年，第 7 位）",
+    "成立": "1979 年 10 月 25 日"
+  },
+  "climate": {
+    "概况": "多山的地区，气候湿润，年降水量 1200 毫米左右",
+    "气温": "毕尔巴鄂机场 1981—2010 年平均气温 14.7 °C，1 月平均 9.3 °C，8 月平均 20.9 °C",
+    "降水": "毕尔巴鄂机场年降水量 1134 毫米，年日照 1610 小时"
+  },
+  "admin": "",
+  "history": "位于相对孤立的山区里，巴斯克人长期自治并多次成功抵御强敌（包括罗马人、西哥特人与摩尔人）入侵。巴斯克至今仍是西班牙独立意识较强的地区之一，多次要求提高自治；佛朗哥时期出现的地下反抗组织「埃塔」（ETA）为争取巴斯克地区的彻底独立，不惜采取武装斗争，该组织于 2017 年 4 月 8 日正式停止武装活动，并于 2018 年 5 月 2 日正式解散。\n\n巴斯克地区于 1979 年 10 月成立，并在之后的两个月得到西班牙参众两院承认。巴斯克人拥有独特的语言——巴斯克语，与西班牙语以及周边拉丁语族的语言毫无关联，甚至不属印欧语系；然而由于西班牙语外来移民的增加，巴斯克语在巴斯克地区已逐渐不是占多数的语言。据西班牙国家统计局 2017 年数据，巴斯克地区的外籍人数占 6.5%，低于西班牙平均水平。",
+  "timeline": [
+    {
+      "period": "1857 年",
+      "event": "巴斯克地区人口为 413,470 人，占西班牙全国的 2.67%。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "period": "1979 年 10 月 25 日",
+      "event": "巴斯克地区自治区成立，随后两个月获参众两院承认。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "period": "2012 年",
+      "event": "维多利亚-加斯泰斯被欧盟评为欧洲绿色首都。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "period": "2017 年 4 月 8 日",
+      "event": "「埃塔」组织正式停止武装活动。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "period": "2018 年 5 月 2 日",
+      "event": "「埃塔」组织正式解散。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    }
+  ],
+  "layout": "自治区位于西班牙中北部，北临比斯开湾，东北隔比利牛斯山脉与法国相邻，西部与坎塔布里亚自治区和卡斯蒂利亚-莱昂自治区相邻，东部是纳瓦拉自治区；包括阿拉瓦省、吉普斯夸省与比斯开省三省，首府为维多利亚-加斯泰斯，最大城市为毕尔巴鄂。地形主要是山地，主要山脉有巴斯克山脉和坎塔布里亚山脉，最高点为巴斯克山脉分支艾斯科里山脉的 Aitxuri 峰，海拔 1551 公尺。区内只有毕尔巴鄂和圣塞瓦斯蒂安两座城市拥有地铁，维多利亚-加斯泰斯和毕尔巴鄂通有城市电车；机场有毕尔巴鄂机场、维多利亚机场和圣塞瓦斯蒂安机场。",
+  "customs": "区内致力于传统文化传播及与国际文化的接轨：维多利亚每年 7 月举办国际爵士节，毕尔巴鄂拥有国际知名的古根汉美术馆，圣塞瓦斯蒂安每年九月举行国际电影节。体育方面，BASKONIA 篮球队曾在 1995 年及 1996 年获得欧洲杯冠军；足球方面，毕尔巴鄂竞技获得 24 次西班牙国王杯。",
+  "sights": [
+    {
+      "name": "毕尔巴鄂古根汉美术馆",
+      "level": "博物馆",
+      "where": "毕尔巴鄂",
+      "desc": "国际知名的美术馆，位于自治区最大城市毕尔巴鄂。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "name": "比斯开桥",
+      "level": "世界文化遗产",
+      "where": "比斯开省",
+      "desc": "条目图注标明的世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "name": "圣马梅斯球场",
+      "level": "体育场",
+      "where": "毕尔巴鄂",
+      "desc": "毕尔巴鄂的球场，条目图集收有其夜景照片。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "name": "Aitxuri 峰",
+      "level": "山峰",
+      "where": "艾斯科里山脉",
+      "desc": "海拔 1551 公尺，为巴斯克地区自治区的最高点。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "name": "维多利亚-加斯泰斯",
+      "level": "首府城市",
+      "where": "阿拉瓦省",
+      "desc": "自治区首府与阿拉瓦省首府，2016 年人口 244,634；每年 7 月举办国际爵士节，2012 年被欧盟评为欧洲绿色首都。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "name": "圣塞瓦斯蒂安",
+      "level": "城市",
+      "where": "吉普斯夸省",
+      "desc": "吉普斯夸省首府，2016 年人口 186,064；每年九月举行国际电影节。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "皮奥·巴罗哈",
+      "era": "",
+      "note": "巴斯克文学作家，出生于圣塞瓦斯蒂安。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    },
+    {
+      "name": "伊尼戈·乌尔库留",
+      "era": "",
+      "note": "巴斯克民族主义党（EAJ/PNV）人，条目列其为巴斯克自治区政府主席。",
+      "source": "https://zh.wikipedia.org/wiki/巴斯克地区自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-17-001",
+      "name": "Alava"
+    },
+    {
+      "adcode": "ES-17-002",
+      "name": "Bizkaia"
+    },
+    {
+      "adcode": "ES-17-003",
+      "name": "Gipuzkoa"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴斯克地区自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴斯克地区自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

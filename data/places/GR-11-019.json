@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-11-019",
+  "name": "南基努里亚",
+  "alias": "South Kynouria",
+  "level": "city",
+  "parent": "GR-11",
+  "center": [
+    22.8044,
+    37.1344
+  ],
+  "status": "草稿",
+  "summary": "南基努里亚（）是希腊伯罗奔尼撒大区阿卡迪亚专区的市镇，行政中心为镇。市镇面积为592.4平方公里，2021年人口数量为7,245人。",
+  "stats": {
+    "面积": "592.4 平方千米",
+    "人口": "7,245 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "南基努里亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%9F%BA%E5%8A%AA%E9%87%8C%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

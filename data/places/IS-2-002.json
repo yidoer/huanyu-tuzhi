@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-2-002",
+  "name": "雷恰内斯拜尔",
+  "alias": "Reykjanesbær",
+  "level": "city",
+  "parent": "IS-2",
+  "center": [
+    -22.5938,
+    63.9207
+  ],
+  "status": "草稿",
+  "summary": "雷恰内斯拜尔（）冰岛南半岛区内的市镇，位于雷恰角半岛。市镇面积为145平方公里，2021年时人口数量为19,676人。人口居冰岛第5位。",
+  "stats": {
+    "面积": "145 平方千米",
+    "人口": "19,676 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雷恰内斯拜尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9B%B7%E6%81%B0%E5%86%85%E6%96%AF%E6%8B%9C%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,67 @@
+{
+  "adcode": "SE-I",
+  "name": "哥得兰省",
+  "alias": "Gotlands län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    18.5355,
+    57.5043
+  ],
+  "status": "草稿",
+  "summary": "哥得兰省位于波罗的海，范围即瑞典最大岛屿哥特兰岛全岛及其附属岛屿，隔海与卡尔马省相望。面积 3140 平方千米，2006 年人口 5.73 万，为全国人口最少的省份。首府维斯比有约 2.2 万居民。",
+  "stats": {
+    "首府": "维斯比",
+    "面积": "3140 平方千米（全国第 20 位）",
+    "人口": "57,297（2006 年 12 月 31 日，全国第 21 位）",
+    "建立时间": "1658 年",
+    "市镇数": "1 个（哥得兰市镇）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1658 年",
+      "event": "哥得兰省设立。",
+      "source": "https://zh.wikipedia.org/wiki/哥得兰省"
+    }
+  ],
+  "layout": "哥得兰省全省只有一个市镇，即哥得兰市镇；维斯比是省内最大的城市，有约 2.2 万居民。省域为哥特兰岛全岛及其附属岛屿，隔海与卡尔马省相望。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-I-001",
+      "name": "哥得兰岛"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哥得兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/哥得兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

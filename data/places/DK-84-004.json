@@ -1,0 +1,43 @@
+{
+  "adcode": "DK-84-004",
+  "name": "博恩霍尔姆岛",
+  "alias": "Bornholm",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    14.907,
+    55.1205
+  ],
+  "status": "草稿",
+  "summary": "博恩霍尔姆岛（）是波罗的海西南部的一个岛屿，北望瑞典，南望波兰，历史上曾由丹麦和瑞典交替统治，现属丹麦管辖，并且是丹麦领土地理上的极东点。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博恩霍爾姆島 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E6%81%A9%E9%9C%8D%E7%88%BE%E5%A7%86%E5%B3%B6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

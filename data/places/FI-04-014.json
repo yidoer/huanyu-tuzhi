@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-04-014",
+  "name": "苏尔卡瓦",
+  "alias": "Sulkava",
+  "level": "city",
+  "parent": "FI-04",
+  "center": [
+    28.4245,
+    61.7456
+  ],
+  "status": "草稿",
+  "summary": "苏尔卡瓦（）是位于芬兰南萨沃尼亚区的市镇，位于该国东南部，始建于1630年，面积769.20平方公里，2017年8月底人口2,608，人口密度为每平方公里4.46人。",
+  "stats": {
+    "面积": "769.2 平方千米",
+    "人口": "2,608 人（2017年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "苏尔卡瓦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E5%B0%94%E5%8D%A1%E7%93%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

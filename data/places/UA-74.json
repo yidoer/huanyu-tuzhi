@@ -1,0 +1,54 @@
+{
+  "adcode": "UA-74",
+  "name": "切尔尼希夫州",
+  "alias": "Chernihiv Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    32.0038,
+    51.355
+  ],
+  "status": "草稿",
+  "summary": "切尔尼戈夫州又按乌克兰语名译为切尔尼希夫州，位于乌克兰北部，北邻俄罗斯及白俄罗斯。面积 31,865 平方公里（第 3 位），2021 年人口 976,701 人，州府为切尔尼戈夫。",
+  "stats": {
+    "行政中心": "切尔尼戈夫",
+    "面积": "31,865 平方公里（第 3 位）",
+    "人口": "976,701（2021 年）",
+    "建立": "1932 年 10 月 15 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1932年10月15日",
+      "event": "切尔尼戈夫州建立。",
+      "source": "https://zh.wikipedia.org/wiki/切尔尼希夫州"
+    }
+  ],
+  "layout": "2020 年 7 月 18 日乌克兰行政区划改革后，切尔尼希夫州划分为 5 个区：切尔尼希夫区、科留基夫卡区、尼任区、诺夫霍罗德-锡韦尔斯基区、普里卢基区，每个区再划分为若干市镇。2020 年 7 月前，切尔尼戈夫州划分为 22 个区和 4 个州辖市。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "切尔尼希夫州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/切尔尼希夫州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

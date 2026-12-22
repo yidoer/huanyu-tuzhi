@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-062",
+  "name": "马鲁佩市镇",
+  "alias": "Mārupes novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    23.823,
+    56.8974
+  ],
+  "status": "草稿",
+  "summary": "马鲁佩市镇是拉脱维亚的市镇，行政中心为马鲁佩。市镇面积 347.3 平方公里，2021 年人口 32,824 人。市镇设立于 2009 年，2021 年 7 月 1 日巴比泰市镇并入；里加国际机场位于市镇境内。",
+  "stats": {
+    "行政中心": "马鲁佩",
+    "面积": "347.3 平方千米",
+    "人口": "32,824（2021 年）",
+    "设立": "2009 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "马鲁佩市镇设立于 2009 年。2021 年 7 月 1 日，巴比泰市镇合并至马鲁佩市镇。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "马鲁佩市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/马鲁佩市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "巴比泰市镇合并至马鲁佩市镇。",
+      "source": "https://zh.wikipedia.org/wiki/马鲁佩市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "里加国际机场",
+      "level": "机场",
+      "where": "马鲁佩市镇境内",
+      "desc": "条目载明里加国际机场位于马鲁佩市镇内。",
+      "source": "https://zh.wikipedia.org/wiki/马鲁佩市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马鲁佩市镇",
+      "url": "https://zh.wikipedia.org/wiki/马鲁佩市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

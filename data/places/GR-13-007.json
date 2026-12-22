@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-13-007",
+  "name": "法尔萨拉",
+  "alias": "Farsala",
+  "level": "city",
+  "parent": "GR-13",
+  "center": [
+    22.3953,
+    39.2842
+  ],
+  "status": "草稿",
+  "summary": "法尔萨拉（），古称法萨卢斯（），是希腊色萨利大区拉里萨专区的市镇。市镇面积为739.7平方公里，2021年人口数量为16,341人。",
+  "stats": {
+    "面积": "739.7 平方千米",
+    "人口": "16,341 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "法尔萨拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%B0%94%E8%90%A8%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

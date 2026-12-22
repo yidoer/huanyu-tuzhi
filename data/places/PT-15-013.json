@@ -1,0 +1,43 @@
+{
+  "adcode": "PT-15-013",
+  "name": "锡尼什",
+  "alias": "Sines",
+  "level": "city",
+  "parent": "PT-15",
+  "center": [
+    -8.77,
+    37.9267
+  ],
+  "status": "草稿",
+  "summary": "锡尼什（，）是葡萄牙塞图巴尔区的一座港口城市。当地有一个炼油厂。锡尼什曾被西哥德人占领，后来又被摩尔人洗劫。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "锡尼什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%94%A1%E5%B0%BC%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

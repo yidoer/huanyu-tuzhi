@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-83",
+  "name": "Zhelino",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.1264,
+    41.9307
+  ],
+  "status": "草稿",
+  "summary": "热利诺市镇是北马其顿共和国的一个市镇，属波洛格统计区，行政中心为热利诺村。市镇总面积 201.04 平方公里，2002 年人口 24,390 人，东接首都斯科普里，北临耶古诺夫采市镇。",
+  "stats": {
+    "统计区": "波洛格统计区",
+    "行政中心": "热利诺村",
+    "面积": "201.04 平方公里",
+    "人口": "24,390（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇行政中心设在热利诺村。条目所列相邻单位为：北临耶古诺夫采市镇，东接斯科普里，西北面是泰托沃市镇，西邻布尔韦尼察市镇，东南面是索皮什泰市镇，南毗马其顿布罗德市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "热利诺市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/熱利諾市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-ZH-019",
+  "name": "卡赫和布拉瑟姆",
+  "alias": "Kaag en Braassem",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.6292,
+    52.1926
+  ],
+  "status": "草稿",
+  "summary": "卡赫和布拉瑟姆（，）是荷兰南荷兰省的一个市镇，于2009年1月1日成立，由阿尔克马德（Alkemade）和雅各布斯沃德（Jacobswoude）合并而来。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡赫和布拉瑟姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%B5%AB%E5%92%8C%E5%B8%83%E6%8B%89%E7%91%9F%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

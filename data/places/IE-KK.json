@@ -1,0 +1,80 @@
+{
+  "adcode": "IE-KK",
+  "name": "基尔肯尼郡",
+  "alias": "Kilkenny",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -7.2333,
+    52.5742
+  ],
+  "status": "草稿",
+  "summary": "基尔肯尼郡位于爱尔兰岛南部，历史上属伦斯特省，南界为舒尔河，东界为巴罗河，诺尔河在中部流过。面积 2,072 平方千米，2011 年人口 95,419 人（正文另作 2006 年 87,394 人），首府基尔肯尼。",
+  "stats": {
+    "郡治": "基尔肯尼",
+    "面积": "2,072 平方千米（传统 32 郡中第 16 位）；正文另作 2,061 平方千米",
+    "人口": "95,419（2011 年）；正文另作 2006 年 87,394 人",
+    "历史省份": "伦斯特省"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "基尔肯尼郡南界为舒尔河，东界为巴罗河，而诺尔河在中部流过。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "丹漠洞",
+      "level": "洞穴",
+      "where": "基尔肯尼郡",
+      "desc": "基尔肯尼的其中一个旅游景点。",
+      "source": "https://zh.wikipedia.org/wiki/基尔肯尼郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-KK-001",
+      "name": "Callan—Thomastown"
+    },
+    {
+      "adcode": "IE-KK-002",
+      "name": "Castlecomer"
+    },
+    {
+      "adcode": "IE-KK-003",
+      "name": "基尔肯尼市"
+    },
+    {
+      "adcode": "IE-KK-004",
+      "name": "Piltown"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基尔肯尼郡",
+      "url": "https://zh.wikipedia.org/wiki/基尔肯尼郡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

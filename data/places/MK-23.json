@@ -1,0 +1,59 @@
+{
+  "adcode": "MK-23",
+  "name": "德鲁戈沃市镇",
+  "alias": "Drugovo",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    20.907,
+    41.447
+  ],
+  "status": "草稿",
+  "summary": "德鲁戈沃市镇是北马其顿共和国的一个旧市镇，设立于 1996 年领土区划，废置于 2013 年行政区划改革，之后并入基切沃市镇。合并前行政中心为德鲁戈沃村，属西南统计区，面积 385 平方公里。",
+  "stats": {
+    "统计区": "西南统计区",
+    "行政中心": "德鲁戈沃村",
+    "面积": "385 平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "德鲁戈沃市镇设立于 1996 年的领土区划，废置于 2013 年的行政区划改革，之后并入基切沃市镇。合并前该市镇的行政中心为德鲁戈沃村，属于西南统计区，面积为 385 平方公里。",
+  "timeline": [
+    {
+      "period": "1996 年",
+      "event": "德鲁戈沃市镇在领土区划中设立",
+      "source": "https://zh.wikipedia.org/wiki/德魯戈沃市鎮"
+    },
+    {
+      "period": "2013 年",
+      "event": "行政区划改革中废置，并入基切沃市镇",
+      "source": "https://zh.wikipedia.org/wiki/德魯戈沃市鎮"
+    }
+  ],
+  "layout": "撤销前该市镇位于北马其顿西部，行政中心设在德鲁戈沃村。条目所列相邻单位众多：西临德巴尔市镇，西北面是马夫罗沃和罗斯图沙市镇，东北面是扎亚斯市镇，东邻基切沃市镇、弗拉内什蒂察市镇、普拉斯尼察市镇和克鲁舍沃市镇，东南面是代米尔希萨尔市镇，西南面是德巴尔察市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德鲁戈沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德魯戈沃市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Drugovo"
+}

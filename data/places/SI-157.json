@@ -1,0 +1,52 @@
+{
+  "adcode": "SI-157",
+  "name": "波霍列山区里布尼察",
+  "alias": "Ribnica na Pohorju",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.2599,
+    46.5241
+  ],
+  "status": "草稿",
+  "summary": "波霍列山区里布尼察市镇是斯洛文尼亚东北部的一个市镇，行政中心为波霍列山区里布尼察。市镇面积为59.3平方公里，2018年人口数量为1138人。该市镇设立于1998年。",
+  "stats": {
+    "面积": "59.3 平方公里",
+    "人口": "1138（2018年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1998年",
+      "event": "波霍列山区里布尼察市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/波霍列山區里布尼察市鎮"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波霍列山区里布尼察市镇",
+      "url": "https://zh.wikipedia.org/wiki/波霍列山區里布尼察市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

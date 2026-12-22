@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-HE-017",
+  "name": "美因河畔奥芬巴赫",
+  "alias": "Offenbach am Main, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-HE",
+  "center": [
+    8.7808,
+    50.0911
+  ],
+  "status": "草稿",
+  "summary": "美因河畔奥芬巴赫（，）是德国黑森州达姆施塔特行政区的非县辖城市，曾是奥芬巴赫县的县治，位于美因河左岸，与美因河畔法兰克福隔河相望，面积44.88平方千米，人口为人，是黑森州第五大城市。",
+  "stats": {
+    "面积": "44.88 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "美因河畔奥芬巴赫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%A0%E6%B2%B3%E7%95%94%E5%A5%A5%E8%8A%AC%E5%B7%B4%E8%B5%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

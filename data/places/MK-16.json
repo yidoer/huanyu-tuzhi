@@ -1,0 +1,55 @@
+{
+  "adcode": "MK-16",
+  "name": "德巴尔",
+  "alias": "Debar",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    20.5808,
+    41.5253
+  ],
+  "status": "草稿",
+  "summary": "德巴尔市镇是北马其顿西部的一个市镇，属西南统计区，行政中心为德巴尔。市镇总面积 145.67 平方公里，总人口 19,542 人，西侧与阿尔巴尼亚接壤。",
+  "stats": {
+    "统计区": "西南统计区",
+    "行政中心": "德巴尔",
+    "面积": "145.67 平方公里",
+    "人口": "19,542"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿西部，西界阿尔巴尼亚，行政中心设在德巴尔。条目所列相邻单位为：西临阿尔巴尼亚，北邻马夫罗沃和罗斯图沙市镇，东南邻基切沃市镇，南邻中茹帕市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德巴尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%B4%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "德巴尔市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德巴尔市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

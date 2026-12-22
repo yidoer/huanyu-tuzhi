@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-106",
+  "name": "马尔科夫齐",
+  "alias": "Markovci",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.9488,
+    46.3906
+  ],
+  "status": "草稿",
+  "summary": "马尔科夫齐是斯洛文尼亚东北部马尔科夫齐市镇的聚居地及行政中心，位于普图伊东南，毗邻德拉瓦河上的普图伊湖水库。当地属下施蒂里亚传统地区，今属波德拉夫统计区。面积2.43平方公里，2019年人口495人，海拔221.8米。",
+  "stats": {
+    "面积": "2.43 平方公里",
+    "人口": "495（2019年）",
+    "海拔": "221.8 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣马可堂区教堂",
+      "level": "宗教建筑",
+      "where": "马尔科夫齐",
+      "desc": "奉献给圣马可，属天主教马里博尔总教区；建于1871年，位于一座16世纪建筑的遗址上。",
+      "source": "https://zh.wikipedia.org/wiki/马尔科夫齐"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "马尔科夫齐",
+      "url": "https://zh.wikipedia.org/wiki/马尔科夫齐",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

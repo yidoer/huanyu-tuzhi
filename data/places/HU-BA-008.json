@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-BA-008",
+  "name": "圣勒林茨区",
+  "alias": "Szentlőrinc",
+  "level": "city",
+  "parent": "HU-BA",
+  "center": [
+    18.0052,
+    46.0503
+  ],
+  "status": "草稿",
+  "summary": "圣勒林茨区（），是匈牙利巴兰尼亚州的一个区，总面积282.43平方公里，总人口14,998人（2011年），人口密度53人/平方公里。",
+  "stats": {
+    "面积": "282.43 平方千米",
+    "人口": "14,998 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "圣勒林茨区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%8B%92%E6%9E%97%E8%8C%A8%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "MT-54",
+  "name": "圣韦内拉",
+  "alias": "Santa Venera",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4777,
+    35.89
+  ],
+  "status": "草稿",
+  "summary": "圣韦内拉是马耳他岛中部的市镇，位于首都瓦莱塔以西，面积0.9平方公里，2019年人口7,590人。马耳他骑士团于17世纪在该镇兴建水道（高架水渠）。",
+  "stats": {
+    "面积": "0.9 平方公里",
+    "人口": "7,590（2019 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "马耳他骑士团于17世纪在该镇兴建水道，其高架水渠至今仍是镇上的标志性构筑物。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "圣韦内拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/圣韦内拉",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

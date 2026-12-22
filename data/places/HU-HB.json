@@ -1,0 +1,96 @@
+{
+  "adcode": "HU-HB",
+  "name": "Hajdú-Bihar",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    21.3986,
+    47.4617
+  ],
+  "status": "草稿",
+  "summary": "豪伊杜-比豪尔州位于匈牙利东部，与罗马尼亚接壤，首府德布勒森。全州面积 6,211 平方公里，人口 537,268（2015 年）。下辖 10 个区，市镇方面设 1 个州级市、20 个城镇、10 个大村和 51 个村庄。",
+  "stats": {
+    "首府": "德布勒森",
+    "面积": "6,211 平方公里",
+    "人口": "537,268（2015 年）",
+    "区份": "10 个区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全州划分为 10 个区：包尔毛兹新城区、拜赖焦新村区、德布勒森区、代赖奇凯区、豪伊杜伯瑟尔梅尼区、豪伊杜豪德哈兹区、豪伊杜纳纳什区、豪伊杜索博斯洛区、尼劳多尼区、皮什珀克洛达尼区。市镇上下设 1 个州级市、20 个城镇、10 个大村和 51 个村庄。首府德布勒森。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-HB-001",
+      "name": "包尔毛兹新城区"
+    },
+    {
+      "adcode": "HU-HB-002",
+      "name": "拜赖焦新村区"
+    },
+    {
+      "adcode": "HU-HB-003",
+      "name": "德布勒森区"
+    },
+    {
+      "adcode": "HU-HB-004",
+      "name": "代赖奇凯区"
+    },
+    {
+      "adcode": "HU-HB-005",
+      "name": "豪伊杜伯瑟尔梅尼区"
+    },
+    {
+      "adcode": "HU-HB-006",
+      "name": "豪伊杜豪德哈兹区"
+    },
+    {
+      "adcode": "HU-HB-007",
+      "name": "豪伊杜纳纳什区"
+    },
+    {
+      "adcode": "HU-HB-008",
+      "name": "豪伊杜索博斯洛区"
+    },
+    {
+      "adcode": "HU-HB-009",
+      "name": "尼劳多尼区"
+    },
+    {
+      "adcode": "HU-HB-010",
+      "name": "皮什珀克洛达尼区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "豪伊杜-比豪尔州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/豪伊杜-比豪尔州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

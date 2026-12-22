@@ -1,0 +1,66 @@
+{
+  "adcode": "SM-09",
+  "name": "Serravalle",
+  "alias": "",
+  "level": "province",
+  "parent": "674",
+  "center": [
+    12.4872,
+    43.9725
+  ],
+  "status": "草稿",
+  "summary": "圣马力诺九个市镇（堡）之一，位于该国北部，与博尔戈马焦雷、多马尼亚诺相邻。面积 10.53 平方公里，2018 年人口 10,878，是圣马力诺人口最多的市镇，下含 9 个村（curazie）。",
+  "stats": {
+    "面积": "10.53 平方公里",
+    "人口": "10,878（2018 年）",
+    "海拔": "148 米",
+    "下辖村": "9 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "塞拉瓦莱首次见于文献是在 962 年；1463 年并入圣马力诺。",
+  "timeline": [
+    {
+      "period": "962 年",
+      "event": "塞拉瓦莱首次见于文献记载。",
+      "source": "https://zh.wikipedia.org/wiki/塞拉瓦莱"
+    },
+    {
+      "period": "1463 年",
+      "event": "塞拉瓦莱并入圣马力诺。",
+      "source": "https://zh.wikipedia.org/wiki/塞拉瓦莱"
+    }
+  ],
+  "layout": "位于圣马力诺北部，与博尔戈马焦雷、多马尼亚诺相邻，市镇包含 9 个村（curazie）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SMR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SMR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "塞拉瓦莱 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%8B%89%E7%93%A6%E8%8E%B1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞拉瓦莱 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞拉瓦莱",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

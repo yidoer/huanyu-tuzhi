@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-NO-004",
+  "name": "雷特沙格区",
+  "alias": "Rétság",
+  "level": "city",
+  "parent": "HU-NO",
+  "center": [
+    19.1571,
+    47.92
+  ],
+  "status": "草稿",
+  "summary": "雷特沙格区（），是匈牙利诺格拉德州的一个区，总面积435.03平方公里，总人口24,395人（2011年），人口密度56人/平方公里。",
+  "stats": {
+    "面积": "435.03 平方千米",
+    "人口": "24,395 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "雷特沙格区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9B%B7%E7%89%B9%E6%B2%99%E6%A0%BC%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

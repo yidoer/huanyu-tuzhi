@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-BA",
+  "name": "伯尔齐",
+  "alias": "Balti",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    27.9312,
+    47.774
+  ],
+  "status": "草稿",
+  "summary": "伯尔齐是摩尔多瓦按人口计算的第三大城市（仅次于首都基希讷乌及蒂拉斯波尔），经济重要性与面积居全国第二，拥有市镇地位。该市位于基希讷乌以北 127 公里、鲁特河畔，被誉为摩尔多瓦的「北方首都」，是北部的工业、文化、商业中心及交通枢纽。",
+  "stats": {
+    "地位": "市镇（municipiu），全国第三大城市",
+    "位置": "基希讷乌以北 127 公里，鲁特河畔",
+    "别称": "摩尔多瓦的「北方首都」"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伯尔齐 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伯爾齊",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Balti"
+}

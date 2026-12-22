@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-VA-003",
+  "name": "克塞格区",
+  "alias": "Kőszeg",
+  "level": "city",
+  "parent": "HU-VA",
+  "center": [
+    16.6207,
+    47.3723
+  ],
+  "status": "草稿",
+  "summary": "克塞格区（），是匈牙利沃什州的一个区，总面积286.45平方公里，总人口25,090人（2011年），人口密度88人/平方公里。",
+  "stats": {
+    "面积": "286.45 平方千米",
+    "人口": "25,090 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "克塞格区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A1%9E%E6%A0%BC%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

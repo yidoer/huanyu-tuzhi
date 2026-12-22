@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-08-037",
+  "name": "韦里亚",
+  "alias": "Veria",
+  "level": "city",
+  "parent": "GR-08",
+  "center": [
+    22.1734,
+    40.4564
+  ],
+  "status": "草稿",
+  "summary": "韦里亚（）是希腊中马其顿大区伊马夏专区的市镇，及该专区的首府，在以东的山脚下，位于塞萨洛尼基西-西南方73公里，首都雅典北-西北方511公里。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "韦里亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9F%A6%E9%87%8C%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

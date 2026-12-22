@@ -1,0 +1,45 @@
+{
+  "adcode": "CH-BE-009",
+  "name": "弗劳布伦嫩",
+  "alias": "Fraubrunnen",
+  "level": "city",
+  "parent": "CH-BE",
+  "center": [
+    7.5075,
+    47.0789
+  ],
+  "status": "草稿",
+  "summary": "弗劳布伦嫩（）是瑞士伯恩州的一个市镇。该市镇总面积为31.91平方千米，截至总人口为人。2014年1月1日，市镇比伦楚姆霍夫、埃策尔科芬、格拉芬里德、林帕赫、米尔希、沙卢嫩和曹根里德并入弗劳布伦嫩。",
+  "stats": {
+    "面积": "31.91 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗劳布伦嫩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E5%8A%B3%E5%B8%83%E4%BC%A6%E5%AB%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

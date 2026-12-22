@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-18-023",
+  "name": "拉尼什切",
+  "alias": "Općina Lanišće",
+  "level": "city",
+  "parent": "HR-18",
+  "center": [
+    14.0756,
+    45.4381
+  ],
+  "status": "草稿",
+  "summary": "拉尼什切（，）是克罗地亚西部伊斯特拉县的市镇。市镇面积为143.7平方公里，2021年人口数量为268人。该市镇包括14个聚居地。",
+  "stats": {
+    "面积": "143.7 平方千米",
+    "人口": "268 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉尼什切 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%B0%BC%E4%BB%80%E5%88%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

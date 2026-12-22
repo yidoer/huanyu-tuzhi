@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-FR-018",
+  "name": "西斯泰灵韦夫",
+  "alias": "Weststellingwerf",
+  "level": "city",
+  "parent": "NL-FR",
+  "center": [
+    6.0178,
+    52.8757
+  ],
+  "status": "草稿",
+  "summary": "西斯泰灵韦夫（，）是荷兰弗里斯兰省的一个市镇，位于荷兰北部。这里是不使用西菲士兰语的弗里斯兰市镇之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西斯泰灵韦夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%96%AF%E6%B3%B0%E7%81%B5%E9%9F%A6%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

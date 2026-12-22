@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-HDF-003",
+  "name": "瓦兹省",
+  "alias": "Oise",
+  "level": "city",
+  "parent": "FR-HDF",
+  "center": [
+    2.4251,
+    49.4099
+  ],
+  "status": "草稿",
+  "summary": "瓦兹省（，；）是法国上法兰西大区所辖的省份。该省编号为60。得名于瓦兹河。法国大革命时，1790年3月4日由行省法兰西岛和皮卡第中的各一部分组成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦兹省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%85%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

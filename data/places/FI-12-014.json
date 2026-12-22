@@ -1,0 +1,45 @@
+{
+  "adcode": "FI-12-014",
+  "name": "瓦萨",
+  "alias": "Vaasa",
+  "level": "city",
+  "parent": "FI-12",
+  "center": [
+    21.8897,
+    63.0515
+  ],
+  "status": "草稿",
+  "summary": "瓦萨（；）位于芬兰西部波的尼亚湾沿岸，是博滕区的首府，人口67,725人（2016年），其中69.7%的人使用芬兰语、22.7%的人使用瑞典语。",
+  "stats": {
+    "人口": "67,725 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦萨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E8%90%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

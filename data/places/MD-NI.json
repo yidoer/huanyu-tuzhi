@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-NI",
+  "name": "尼斯波雷尼区",
+  "alias": "Nisporeni",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.1339,
+    47.0879
+  ],
+  "status": "草稿",
+  "summary": "尼斯波雷尼区是摩尔多瓦西部的一个区，西南隔普鲁特河与罗马尼亚相望。面积 826 平方公里（信息框作 630），2004 年人口 64,924 人，首府尼斯波雷尼。",
+  "stats": {
+    "首府": "尼斯波雷尼",
+    "面积": "630 平方千米（信息框；正文作 826）",
+    "人口": "64,924（2004 年）；信息框作 53,154（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尼斯波雷尼区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/尼斯波雷尼區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

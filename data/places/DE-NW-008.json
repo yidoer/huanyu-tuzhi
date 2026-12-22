@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-008",
+  "name": "杜伊斯堡",
+  "alias": "Duisburg, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    6.7347,
+    51.4396
+  ],
+  "status": "草稿",
+  "summary": "杜伊斯堡（，，发音同“Dühsburg”；，）位于鲁尔区西部的下莱茵。它是杜塞尔多夫行政区里的一个非县辖城市，同时也是北莱茵-威斯特法伦州第五大的城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "杜伊斯堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

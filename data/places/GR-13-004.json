@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-13-004",
+  "name": "阿尔伊塞亚",
+  "alias": "Argithea",
+  "level": "city",
+  "parent": "GR-13",
+  "center": [
+    21.4621,
+    39.2819
+  ],
+  "status": "草稿",
+  "summary": "阿尔伊塞亚（）是希腊色萨利大区卡尔季察专区的市镇，行政中心为安西罗村。市镇面积为372.9平方公里，2021年人口数量为3,496人。",
+  "stats": {
+    "面积": "372.9 平方千米",
+    "人口": "3,496 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔伊塞亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%8A%E5%A1%9E%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "NO-46-035",
+  "name": "南峡湾区",
+  "alias": "Sunnfjord",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    6.1134,
+    61.4699
+  ],
+  "status": "草稿",
+  "summary": "南峡湾区（，对比北峡湾区），音译孙菲尤尔，是西挪威松恩-菲尤拉讷郡的一个传统区域。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南峡湾区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%B3%A1%E6%B9%BE%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

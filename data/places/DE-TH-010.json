@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-TH-010",
+  "name": "耶拿",
+  "alias": "Jena, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-TH",
+  "center": [
+    11.587,
+    50.9242
+  ],
+  "status": "草稿",
+  "summary": "耶拿（，）是德国中部萨勒河畔的城市，人口约十万余，是德国图林根州仅次于州首府埃尔福特的第二大城市。耶拿以光学工业闻名，有卡尔·蔡司厂和肖特玻璃厂。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "耶拿 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%B6%E6%8B%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

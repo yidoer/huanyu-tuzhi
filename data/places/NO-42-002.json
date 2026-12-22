@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-002",
+  "name": "比尔克内斯",
+  "alias": "Birkenes",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    8.1958,
+    58.447
+  ],
+  "status": "草稿",
+  "summary": "比尔克内斯（）是挪威阿格德尔郡的一个市镇，行政中心为比尔克兰村。市镇面积为637平方公里，人口数量为5,226人（2020年），人口密度为每平方公里8.8人。",
+  "stats": {
+    "面积": "637 平方千米",
+    "人口": "5,226 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "比尔克内斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E5%B0%94%E5%85%8B%E5%86%85%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

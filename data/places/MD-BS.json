@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-BS",
+  "name": "巴萨拉贝亚斯卡区",
+  "alias": "Basarabeasca",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.8954,
+    46.3848
+  ],
+  "status": "草稿",
+  "summary": "巴萨拉贝亚斯卡区是摩尔多瓦东南部的一个区，东邻乌克兰，面积 294.5 平方公里，首府巴萨拉贝亚斯卡。2004 年人口 28,978 人，其中摩尔多瓦人占 69.8%，其次是俄罗斯人 8.9%、加告兹人 7.7%、乌克兰人 6.7%。",
+  "stats": {
+    "首府": "巴萨拉贝亚斯卡",
+    "面积": "294.5 平方千米（信息框作 295）",
+    "人口": "28,978（2004 年）；信息框作 23,012（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴萨拉贝亚斯卡区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴薩拉貝亞斯卡區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

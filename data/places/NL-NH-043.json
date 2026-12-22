@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NH-043",
+  "name": "赞斯塔德",
+  "alias": "Zaanstad",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    4.773,
+    52.4629
+  ],
+  "status": "草稿",
+  "summary": "赞斯塔德（）是荷兰北荷兰省的一个市镇，人口约14万（2007年）。主要的镇为赞丹（Zaandam）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "赞斯塔德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B5%9E%E6%96%AF%E5%A1%94%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-HO-010",
+  "name": "洛耶夫",
+  "alias": "Loyew",
+  "level": "city",
+  "parent": "BY-HO",
+  "center": [
+    30.6473,
+    51.971
+  ],
+  "status": "草稿",
+  "summary": "洛耶夫是白俄罗斯的城市，位于首府戈梅利以南92公里，第聂伯河右岸，由戈梅利州负责管辖，2009年人口7,022。第二次世界大战期间，纳粹德国在1941年8月26日至1943年10月17日占领该市。",
+  "stats": {
+    "人口": "7,022 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "洛耶夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E8%80%B6%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

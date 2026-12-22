@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-BFC-001",
+  "name": "科多尔省",
+  "alias": "Côte-d'Or",
+  "level": "city",
+  "parent": "FR-BFC",
+  "center": [
+    4.7716,
+    47.4256
+  ],
+  "status": "草稿",
+  "summary": "科多尔省（，意为“金丘”）是法国勃艮第-弗朗什-孔泰大区所辖的省份。该省编号为21。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科多尔省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%A4%9A%E5%B0%94%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

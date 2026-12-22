@@ -1,0 +1,73 @@
+{
+  "adcode": "SI-144",
+  "name": "普雷瓦列",
+  "alias": "Prevalje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.8949,
+    46.5524
+  ],
+  "status": "草稿",
+  "summary": "普雷瓦列是斯洛文尼亚北部普雷瓦列市镇的城镇及行政中心，属传统的斯洛文尼亚卡林西亚地区。普雷瓦列位于一个山谷中，梅扎河从狭窄的峡谷中流淌而出，谷中充满冰川沉积物。德语旧称 Prävali。",
+  "stats": {
+    "面积": "3.30 平方公里",
+    "人口": "4601（2019年）",
+    "海拔": "415.7 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1335年",
+      "event": "堂区教堂最早见于书面文件，当时为晚期罗马式建筑。",
+      "source": "https://zh.wikipedia.org/wiki/普雷瓦列"
+    },
+    {
+      "period": "18世纪初",
+      "event": "第一批工业公司在 Leše 溪与梅扎河交汇处成立，奠定当地经济发展基础。",
+      "source": "https://zh.wikipedia.org/wiki/普雷瓦列"
+    }
+  ],
+  "layout": "普雷瓦列的历史中心位于梅扎河左岸，即山谷北边 Na Fari 小村庄的堂区教堂一带；第二个历史中心位于 Leše 溪（Leški potok）与梅扎河的交汇处，18世纪初第一批工业公司在此成立，为该地区经济的快速发展奠定了基础。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣母升天堂区教堂",
+      "level": "宗教建筑",
+      "where": "梅扎河左岸 Na Fari",
+      "desc": "献给圣母升天，当地人称为「湖上的玛丽」（Marija na jezeru）。最初是一座晚期罗马式建筑，最早见于1335年的书面文件，但现在的教堂可追溯到1890年。",
+      "source": "https://zh.wikipedia.org/wiki/普雷瓦列"
+    },
+    {
+      "name": "普雷瓦列体育场",
+      "level": "体育设施",
+      "where": "普雷瓦列",
+      "desc": "多功能体育场，主要用于足球比赛，是 DNŠ Korotan 的主场地。建于1942年，可容纳500名观众。",
+      "source": "https://zh.wikipedia.org/wiki/普雷瓦列"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普雷瓦列",
+      "url": "https://zh.wikipedia.org/wiki/普雷瓦列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

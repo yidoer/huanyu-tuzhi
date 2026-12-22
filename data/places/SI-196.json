@@ -1,0 +1,70 @@
+{
+  "adcode": "SI-196",
+  "name": "韦莱涅",
+  "alias": "Velenje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.133,
+    46.3692
+  ],
+  "status": "草稿",
+  "summary": "韦莱涅是斯洛文尼亚北部韦莱涅城市市镇内的城市及其行政中心，2019年人口24327人。其第一次在文献中被提到可追溯至1264年。欧洲家电制造商戈莱涅（Gorenje）的总部设在韦莱涅。德语旧称 Wöllan，1981至1990年间称 Titovo Velenje。",
+  "stats": {
+    "面积": "12.59 平方公里",
+    "人口": "24327（2019年）",
+    "海拔": "396 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1264年",
+      "event": "韦莱涅第一次在文献中被提及。",
+      "source": "https://zh.wikipedia.org/wiki/韋萊涅"
+    },
+    {
+      "period": "1889年",
+      "event": "当地形成定居点。",
+      "source": "https://zh.wikipedia.org/wiki/韋萊涅"
+    },
+    {
+      "period": "1951年",
+      "event": "韦莱涅获得城镇特权。",
+      "source": "https://zh.wikipedia.org/wiki/韋萊涅"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "约兰达·切普拉克",
+      "era": "",
+      "note": "雅典奥运会铜牌得主，韦莱涅是她的家乡。",
+      "source": "https://zh.wikipedia.org/wiki/韋萊涅"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "韦莱涅",
+      "url": "https://zh.wikipedia.org/wiki/韋萊涅",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

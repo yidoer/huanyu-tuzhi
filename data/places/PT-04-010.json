@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-04-010",
+  "name": "弗洛尔镇",
+  "alias": "Vila Flor",
+  "level": "city",
+  "parent": "PT-04",
+  "center": [
+    -7.1773,
+    41.3269
+  ],
+  "status": "草稿",
+  "summary": "弗洛尔镇（Vila Flor）是葡萄牙布拉干萨区的一个市镇，位于该区偏南。总面积265.52平方公里，总人口6697人（2011年），人口密度25人/平方公里。",
+  "stats": {
+    "面积": "265.52 平方千米",
+    "人口": "6,697 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "弗洛尔镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%B4%9B%E5%B0%94%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

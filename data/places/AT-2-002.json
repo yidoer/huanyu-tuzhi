@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-2-002",
+  "name": "黑马戈尔县",
+  "alias": "Hermagor",
+  "level": "city",
+  "parent": "AT-2",
+  "center": [
+    13.1213,
+    46.6474
+  ],
+  "status": "草稿",
+  "summary": "黑马戈尔县（）是奥地利克恩顿州的一个县，位于该州的西南部。面积808.0平方公里。2001年人口19,757人。县治黑马戈尔-普雷塞格塞。",
+  "stats": {
+    "面积": "808 平方千米",
+    "人口": "19,757 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "黑马戈尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E9%A9%AC%E6%88%88%E5%B0%94%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

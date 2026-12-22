@@ -1,0 +1,63 @@
+{
+  "adcode": "SI-17",
+  "name": "采列",
+  "alias": "Celje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.2661,
+    46.2486
+  ],
+  "status": "草稿",
+  "summary": "采列是斯洛文尼亚的第四大城市，下施蒂利亚传统地区的中心，也是采列城市市镇的行政中心。采列是一座典型的中欧城市，位于萨维尼亚河、洛日尼察河和沃格拉伊纳河的汇流点，昵称「王子镇」（knežje mesto）。德语称 Cilli，匈牙利语称 Cille。",
+  "stats": {
+    "面积": "22.7 平方公里",
+    "人口": "37872（2020年）",
+    "全区人口": "50039",
+    "海拔": "238 米",
+    "邮编": "3000"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1451年4月11日",
+      "event": "采列获授予城镇特权。",
+      "source": "https://zh.wikipedia.org/wiki/采列"
+    }
+  ],
+  "layout": "城镇位于萨维尼亚河、洛日尼察河与沃格拉伊纳河三河汇流处，是一座典型的中欧城市。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "采列城堡",
+      "level": "城堡遗址",
+      "where": "采列",
+      "desc": "曾是斯洛文尼亚最大的防御工事，从城堡可眺望全城。",
+      "source": "https://zh.wikipedia.org/wiki/采列"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "采列",
+      "url": "https://zh.wikipedia.org/wiki/采列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

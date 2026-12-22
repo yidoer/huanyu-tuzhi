@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-03-011",
+  "name": "瓦尔纳",
+  "alias": "Varna",
+  "level": "city",
+  "parent": "BG-03",
+  "center": [
+    27.8937,
+    43.208
+  ],
+  "status": "草稿",
+  "summary": "瓦尔纳（）位于黑海西岸，是保加利亚第三大城市，由瓦尔纳州负责管辖，人口351,552（2006年）。瓦尔纳是保加利亚重要的商业、交通、教育、旅游、娱乐和医疗中心。",
+  "stats": {
+    "人口": "351 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦爾納 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E7%88%BE%E7%B4%8D",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

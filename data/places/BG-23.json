@@ -1,0 +1,146 @@
+{
+  "adcode": "BG-23",
+  "name": "索菲亚州",
+  "alias": "Sofia",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    23.6047,
+    42.7114
+  ],
+  "status": "草稿",
+  "summary": "索菲亚州位于保加利亚西部，西北与塞尔维亚接壤。全州面积 7,059 平方公里，2006 年人口 262,032 人，人口密度每平方公里 36 人。首府设于隔邻的首都索菲亚市内，下分 22 个市镇，车牌省码为 CO。",
+  "stats": {
+    "首府": "索菲亚（设于隔邻的首都市内）",
+    "面积": "7,059 平方公里",
+    "人口": "262,032（2006 年）",
+    "人口密度": "36 人/平方公里",
+    "市镇": "22 个",
+    "车牌省码": "CO"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚西部，西北与塞尔维亚接壤。全州面积 7,059 平方公里，人口密度每平方公里 36 人，下分 22 个市镇。首府设于隔邻的首都索菲亚市内，而非州境之内。条目所载时区为欧洲东部时间（UTC+2，夏令时 UTC+3），车牌省码为 CO。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-23-001",
+      "name": "Anton"
+    },
+    {
+      "adcode": "BG-23-002",
+      "name": "博泰夫格勒"
+    },
+    {
+      "adcode": "BG-23-003",
+      "name": "博茹里什泰"
+    },
+    {
+      "adcode": "BG-23-004",
+      "name": "Chavdar"
+    },
+    {
+      "adcode": "BG-23-005",
+      "name": "切洛佩奇"
+    },
+    {
+      "adcode": "BG-23-006",
+      "name": "下巴尼亚"
+    },
+    {
+      "adcode": "BG-23-007",
+      "name": "Dragoman"
+    },
+    {
+      "adcode": "BG-23-008",
+      "name": "埃林·彼林"
+    },
+    {
+      "adcode": "BG-23-009",
+      "name": "埃特罗波莱"
+    },
+    {
+      "adcode": "BG-23-010",
+      "name": "戈代奇"
+    },
+    {
+      "adcode": "BG-23-011",
+      "name": "上马利纳"
+    },
+    {
+      "adcode": "BG-23-012",
+      "name": "伊赫蒂曼"
+    },
+    {
+      "adcode": "BG-23-013",
+      "name": "科普里夫什蒂察"
+    },
+    {
+      "adcode": "BG-23-014",
+      "name": "科斯泰内茨"
+    },
+    {
+      "adcode": "BG-23-015",
+      "name": "科斯廷布罗德"
+    },
+    {
+      "adcode": "BG-23-016",
+      "name": "米尔科沃"
+    },
+    {
+      "adcode": "BG-23-017",
+      "name": "皮尔多普"
+    },
+    {
+      "adcode": "BG-23-018",
+      "name": "普拉韦茨"
+    },
+    {
+      "adcode": "BG-23-019",
+      "name": "萨莫科夫"
+    },
+    {
+      "adcode": "BG-23-020",
+      "name": "斯利夫尼察"
+    },
+    {
+      "adcode": "BG-23-021",
+      "name": "斯沃盖"
+    },
+    {
+      "adcode": "BG-23-023",
+      "name": "兹拉蒂察"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "索菲亞州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/索菲亞州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

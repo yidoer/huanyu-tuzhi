@@ -1,0 +1,55 @@
+{
+  "adcode": "SM-02",
+  "name": "Chiesanuova",
+  "alias": "",
+  "level": "province",
+  "parent": "674",
+  "center": [
+    12.4211,
+    43.9146
+  ],
+  "status": "草稿",
+  "summary": "圣马力诺九个市镇（堡）之一，与圣马力诺市、菲奥伦蒂诺以及意大利的韦鲁基奥相邻。面积 5.46 平方公里，2018 年 5 月人口 1,143，海拔 450 米，下分 7 个村（curazie）。",
+  "stats": {
+    "面积": "5.46 平方公里",
+    "人口": "1,143（2018 年 5 月）",
+    "海拔": "450 米",
+    "下辖村": "7 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "与圣马力诺市、菲奥伦蒂诺以及意大利的韦鲁基奥相邻，市镇分为 7 个村（curazie）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SMR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SMR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基耶萨诺瓦 (圣马力诺) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E8%80%B6%E8%90%A8%E8%AF%BA%E7%93%A6_%28%E5%9C%A3%E9%A9%AC%E5%8A%9B%E8%AF%BA%29",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "基耶萨诺瓦 (圣马力诺) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/基耶萨诺瓦_(圣马力诺)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

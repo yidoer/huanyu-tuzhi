@@ -1,0 +1,45 @@
+{
+  "adcode": "SE-W-011",
+  "name": "赖特维克",
+  "alias": "Rättvik",
+  "level": "city",
+  "parent": "SE-W",
+  "center": [
+    15.3243,
+    61.1355
+  ],
+  "status": "草稿",
+  "summary": "赖特维克（）是瑞典达拉纳省赖特维克市镇的城区。据2010年统计，赖特维克有人口4,686人。赖特维克当地的棒球队曾经获得一次瑞典杯冠军，两次获得瑞典锦标赛冠军。",
+  "stats": {
+    "人口": "4,686 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "赖特维克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B5%96%E7%89%B9%E7%BB%B4%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

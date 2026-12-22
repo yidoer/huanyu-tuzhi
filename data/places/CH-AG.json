@@ -1,0 +1,144 @@
+{
+  "adcode": "CH-AG",
+  "name": "Aargau",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    8.1569,
+    47.4099
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士北部、阿勒河下游，北面与德国接壤，面积 1403.81 平方千米，2017 年人口 670,988，首府阿劳。1803 年由海尔维第共和国的阿尔高州与巴登州合并而成，是瑞士最肥沃的农业区之一，也是重要的能源供应地。",
+  "stats": {
+    "首府": "阿劳",
+    "面积": "1403.81 平方千米",
+    "人口": "670,988（2017 年 12 月 31 日）",
+    "加入联邦": "1803 年",
+    "官方语言": "德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "阿尔高在 1254 年之前由霍亨斯陶芬王朝统治，1254 年至 1415 年间由哈布斯堡王朝统治。1415 年被瑞士联邦夺取，伯尔尼城邦保留了西南部分。\n\n1798 年，伯尔尼所属的部分成为海尔维第共和国的阿尔高州，而其余部分则成为巴登州。1803 年，这两部分合并，成立了今日的阿尔高州。",
+  "timeline": [
+    {
+      "period": "1254年",
+      "event": "阿尔高此前由霍亨斯陶芬王朝统治，此后转入哈布斯堡王朝治下，直至 1415 年。",
+      "source": "https://zh.wikipedia.org/wiki/阿尔高州"
+    },
+    {
+      "period": "1415年",
+      "event": "瑞士联邦夺取阿尔高，伯尔尼城邦保留其西南部分。",
+      "source": "https://zh.wikipedia.org/wiki/阿尔高州"
+    },
+    {
+      "period": "1798年",
+      "event": "伯尔尼所属部分成为海尔维第共和国的阿尔高州，其余部分成为巴登州。",
+      "source": "https://zh.wikipedia.org/wiki/阿尔高州"
+    },
+    {
+      "period": "1803年",
+      "event": "阿尔高州与巴登州合并，成立今日的阿尔高州。",
+      "source": "https://zh.wikipedia.org/wiki/阿尔高州"
+    }
+  ],
+  "layout": "州境位于阿勒河下游，北为德国，西为巴塞尔乡村半州和索洛图恩州，南为卢塞恩州，东为苏黎世州和楚格州。这里是瑞士最肥沃的地区之一，农业以乳业、水果和谷物种植为主，秸秆编织业在历史上也是重要产业；工业主要有机械和电气工业、食品加工业、电子和精密仪器制造业以及水泥工业，州内还拥有多座核能设施，是瑞士重要的能源供应地。",
+  "customs": "该州居民大多讲德语。历史上天主教和新教势力在此平等，现今略占多数的是天主教徒。",
+  "sights": [
+    {
+      "name": "巴登",
+      "level": "温泉城镇",
+      "where": "州境北部利马特河谷",
+      "desc": "州内城市之一，拥有许多博物馆和温泉。",
+      "source": "https://zh.wikipedia.org/wiki/阿尔高州"
+    },
+    {
+      "name": "楚尔察赫",
+      "level": "温泉城镇",
+      "where": "州境北部",
+      "desc": "州内以博物馆和温泉著称的城市。",
+      "source": "https://zh.wikipedia.org/wiki/阿尔高州"
+    },
+    {
+      "name": "欣茨纳赫巴德",
+      "level": "温泉城镇",
+      "where": "州境北部",
+      "desc": "州内拥有博物馆和温泉的城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/阿尔高州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-AG-001",
+      "name": "阿劳"
+    },
+    {
+      "adcode": "CH-AG-002",
+      "name": "巴登"
+    },
+    {
+      "adcode": "CH-AG-003",
+      "name": "Bremgarten"
+    },
+    {
+      "adcode": "CH-AG-004",
+      "name": "布鲁格"
+    },
+    {
+      "adcode": "CH-AG-005",
+      "name": "库尔姆 (消歧义)"
+    },
+    {
+      "adcode": "CH-AG-006",
+      "name": "劳芬布尔格"
+    },
+    {
+      "adcode": "CH-AG-007",
+      "name": "伦茨堡"
+    },
+    {
+      "adcode": "CH-AG-008",
+      "name": "Muri"
+    },
+    {
+      "adcode": "CH-AG-009",
+      "name": "Rheinfelden"
+    },
+    {
+      "adcode": "CH-AG-010",
+      "name": "祖芬根"
+    },
+    {
+      "adcode": "CH-AG-011",
+      "name": "楚尔察赫"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔高州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿尔高州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

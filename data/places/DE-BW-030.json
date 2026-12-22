@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BW-030",
+  "name": "奥斯特阿尔布县",
+  "alias": "Ostalbkreis",
+  "level": "city",
+  "parent": "DE-BW",
+  "center": [
+    10.0902,
+    48.8775
+  ],
+  "status": "草稿",
+  "summary": "奥斯特阿尔布县（，，意为“东山县”）是德国巴登-符腾堡州的一个县，隶属于斯图加特行政区，首府阿伦。奥斯特阿尔布县是巴登-符腾堡州面积第三大的县，仅次于奥尔特瑙县和拉芬斯堡县。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥斯特阿尔布县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E7%89%B9%E9%98%BF%E5%B0%94%E5%B8%83%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

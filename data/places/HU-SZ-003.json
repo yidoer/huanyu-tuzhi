@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-SZ-003",
+  "name": "费黑尔焦尔毛特区",
+  "alias": "Fehérgyarmat",
+  "level": "city",
+  "parent": "HU-SZ",
+  "center": [
+    22.6551,
+    48.0018
+  ],
+  "status": "草稿",
+  "summary": "费黑尔焦尔毛特区（）是匈牙利索博尔奇-索特马尔-贝拉格州的一个区，总面积707.37平方公里，总人口37,259人（2011年），人口密度53人/平方公里。",
+  "stats": {
+    "面积": "707.37 平方千米",
+    "人口": "37,259 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "费黑尔焦尔毛特区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%BB%91%E5%B0%94%E7%84%A6%E5%B0%94%E6%AF%9B%E7%89%B9%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

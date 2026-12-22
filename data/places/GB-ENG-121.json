@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-ENG-121",
+  "name": "斯塔福德郡",
+  "alias": "Staffordshire",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.0369,
+    52.8575
+  ],
+  "status": "草稿",
+  "summary": "斯塔福德郡（），英文简称：，又译士达福郡），英国英格兰西米德兰兹的郡。（峰区）国家公园横跨郡的东北部。斯塔福德郡拥有城市地位的共有两个：特伦特河畔斯托克，人口258,366人，以及利奇菲，人口34,738人。",
+  "stats": {
+    "人口": "258,366 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯塔福德郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A1%94%E7%A6%8F%E5%BE%B7%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

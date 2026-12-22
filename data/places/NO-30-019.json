@@ -1,0 +1,45 @@
+{
+  "adcode": "NO-30-019",
+  "name": "霍勒",
+  "alias": "Hole",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    10.2947,
+    60.0449
+  ],
+  "status": "草稿",
+  "summary": "霍勒（）是挪威布斯克吕郡的市镇，是灵厄里克地区的一部分。行政中心维克村，总面积为198平方公里，2004年人口总计为5,199人，人口密度为39人/平方公里。",
+  "stats": {
+    "面积": "198 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "霍勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

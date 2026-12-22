@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-LU-003",
+  "name": "卢布林",
+  "alias": "Lublin",
+  "level": "city",
+  "parent": "PL-LU",
+  "center": [
+    22.5566,
+    51.2258
+  ],
+  "status": "草稿",
+  "summary": "卢布林（）是波兰东部的城市，卢布林省的省会，约有33万名居民卢布林以其绿色空间和较高的生活水平而闻名，该市也被选为2023年。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢布林 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E5%B8%83%E6%9E%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

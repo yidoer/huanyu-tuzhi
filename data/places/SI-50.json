@@ -1,0 +1,65 @@
+{
+  "adcode": "SI-50",
+  "name": "格罗苏普列",
+  "alias": "Grosuplje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.6694,
+    45.9395
+  ],
+  "status": "草稿",
+  "summary": "格罗苏普列是斯洛文尼亚中部格罗苏普列市镇的城镇及行政中心。面积5.3平方公里，镇上建于1468年的城堡在第二次世界大战的火灾中被摧毁，2022年人口数量为7501人。",
+  "stats": {
+    "面积": "5.3 平方公里",
+    "人口": "7501（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1468年",
+      "event": "格罗苏普列城堡建成",
+      "source": "https://zh.wikipedia.org/wiki/格罗苏普列"
+    },
+    {
+      "period": "第二次世界大战期间",
+      "event": "城堡毁于火灾",
+      "source": "https://zh.wikipedia.org/wiki/格罗苏普列"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "格罗苏普列城堡遗址",
+      "level": "历史建筑",
+      "where": "格罗苏普列镇上",
+      "desc": "城堡建于1468年，在第二次世界大战的火灾中被摧毁，今已不存。",
+      "source": "https://zh.wikipedia.org/wiki/格罗苏普列"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "格罗苏普列",
+      "url": "https://zh.wikipedia.org/wiki/格罗苏普列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

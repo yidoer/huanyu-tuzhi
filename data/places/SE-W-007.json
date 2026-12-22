@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-W-007",
+  "name": "卢德维卡市镇",
+  "alias": "Ludvika",
+  "level": "city",
+  "parent": "SE-W",
+  "center": [
+    14.7908,
+    60.2004
+  ],
+  "status": "草稿",
+  "summary": "卢德维卡市镇（）是瑞典中部达拉纳省的一个市镇。其治所位于卢德维卡。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢德维卡市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E5%BE%B7%E7%BB%B4%E5%8D%A1%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-BY-081",
+  "name": "施瓦巴赫",
+  "alias": "Schwabach, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    11.0236,
+    49.3356
+  ],
+  "status": "草稿",
+  "summary": "施瓦巴赫（，）是德国巴伐利亚州中弗兰肯行政区的非县辖城市，也是该州最小的非县辖城市，面积40.8平方千米，人口人。",
+  "stats": {
+    "面积": "40.8 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "施瓦巴赫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%BD%E7%93%A6%E5%B7%B4%E8%B5%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

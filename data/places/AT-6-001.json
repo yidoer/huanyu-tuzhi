@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-6-001",
+  "name": "布鲁克-米尔茨楚施拉格县",
+  "alias": "Bruck-Mürzzuschlag",
+  "level": "city",
+  "parent": "AT-6",
+  "center": [
+    15.3801,
+    47.5774
+  ],
+  "status": "草稿",
+  "summary": "布鲁克-米尔茨楚施拉格县（）是奥地利施泰尔马克州所辖的一个县。总面积2157平方公里，总人口98054，人口密度45人/平方公里（2021年），县府穆尔河畔布鲁克。",
+  "stats": {
+    "面积": "2,157 平方千米",
+    "人口": "98,054 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布鲁克-米尔茨楚施拉格县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%B2%81%E5%85%8B-%E7%B1%B3%E5%B0%94%E8%8C%A8%E6%A5%9A%E6%96%BD%E6%8B%89%E6%A0%BC%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

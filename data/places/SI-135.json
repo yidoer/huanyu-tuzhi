@@ -1,0 +1,61 @@
+{
+  "adcode": "SI-135",
+  "name": "皮夫卡",
+  "alias": "Pivka",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.2356,
+    45.6817
+  ],
+  "status": "草稿",
+  "summary": "皮夫卡是斯洛文尼亚喀斯特地区皮夫卡盆地的一个小镇，为皮夫卡市镇的行政中心，属内卡尼奥拉传统地区。1952年以前名为 Šent Peter na Krasu，德语称 St. Peter in Krain，意大利语称 San Pietro del Carso。",
+  "stats": {
+    "人口": "2059（2002年）",
+    "海拔": "554 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "皮夫卡堂区教堂",
+      "level": "宗教建筑",
+      "where": "皮夫卡",
+      "desc": "当地堂区教堂献给圣彼得，属天主教科佩尔教区；该镇 Radohova Vas 街区的第二座教堂属同一堂区，献给圣劳伦斯。",
+      "source": "https://zh.wikipedia.org/wiki/皮夫卡"
+    },
+    {
+      "name": "皮夫卡军事历史公园",
+      "level": "博物馆",
+      "where": "皮夫卡",
+      "desc": "一座军事主题博物馆，藏有重型武器、军用车辆、训练机与战斗机、一架直升机，以及一艘南斯拉夫 Una 级突击队潜艇。",
+      "source": "https://zh.wikipedia.org/wiki/皮夫卡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "皮夫卡",
+      "url": "https://zh.wikipedia.org/wiki/皮夫卡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

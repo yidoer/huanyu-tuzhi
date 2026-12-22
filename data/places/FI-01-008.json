@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-01-008",
+  "name": "库姆灵厄",
+  "alias": "Kumlinge",
+  "level": "city",
+  "parent": "FI-01",
+  "center": [
+    20.7767,
+    60.2865
+  ],
+  "status": "草稿",
+  "summary": "库姆灵厄（）是芬兰的城镇，由奥兰群岛负责管辖，面积860.38平方公里，镇上的教堂建于十六世纪初期，2013年人口343，人口密度为每平方公里3.46人。",
+  "stats": {
+    "面积": "860.38 平方千米",
+    "人口": "343 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库姆灵厄 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%93%E5%A7%86%E7%81%B5%E5%8E%84",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

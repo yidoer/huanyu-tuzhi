@@ -1,0 +1,152 @@
+{
+  "adcode": "BY-MI",
+  "name": "明斯克州",
+  "alias": "Minsk",
+  "level": "province",
+  "parent": "112",
+  "center": [
+    27.6835,
+    53.7645
+  ],
+  "status": "草稿",
+  "summary": "明斯克州是白俄罗斯中部的州，包围着首都明斯克（其同时也是州的首府），面积 40,800 平方公里，2022 年 1 月 1 日人口 1,465,755 人。该州是白俄罗斯唯一不与邻国接壤的州。",
+  "stats": {
+    "首府": "明斯克",
+    "面积": "40,800 平方千米（地理章另作 39,900，占国土 19.44%）",
+    "人口": "1,465,755（2022 年 1 月 1 日）",
+    "下辖": "22 个区、222 个村委员会、18 个市级镇及一个地方直辖市"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境涵盖面积 39,900 平方公里，占国土面积的 19.44%。白俄罗斯境内最大的湖泊纳拉奇湖坐落于该州北部；州内另有四座湖泊，分别是斯维尔胡（全国第八大湖）、米亚德尔胡（第 11 大）、希亚利亚娃（第 14 大）和迈阿斯特罗湖（第 15 大）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "纳拉奇湖",
+      "level": "湖泊",
+      "where": "明斯克州北部",
+      "desc": "白俄罗斯境内最大的湖泊；州内另有斯维尔胡、米亚德尔胡、希亚利亚娃和迈阿斯特罗四座湖泊。",
+      "source": "https://zh.wikipedia.org/wiki/明斯克州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BY-MI-001",
+      "name": "鲍里索夫"
+    },
+    {
+      "adcode": "BY-MI-002",
+      "name": "别列津诺"
+    },
+    {
+      "adcode": "BY-MI-003",
+      "name": "切尔文"
+    },
+    {
+      "adcode": "BY-MI-004",
+      "name": "捷尔任斯克"
+    },
+    {
+      "adcode": "BY-MI-005",
+      "name": "科佩尔"
+    },
+    {
+      "adcode": "BY-MI-006",
+      "name": "Kletsk"
+    },
+    {
+      "adcode": "BY-MI-007",
+      "name": "克鲁普基"
+    },
+    {
+      "adcode": "BY-MI-008",
+      "name": "洛戈伊斯克"
+    },
+    {
+      "adcode": "BY-MI-009",
+      "name": "柳班"
+    },
+    {
+      "adcode": "BY-MI-010",
+      "name": "莫洛杰奇诺"
+    },
+    {
+      "adcode": "BY-MI-011",
+      "name": "明斯克"
+    },
+    {
+      "adcode": "BY-MI-012",
+      "name": "米亚德利"
+    },
+    {
+      "adcode": "BY-MI-013",
+      "name": "涅斯维日"
+    },
+    {
+      "adcode": "BY-MI-014",
+      "name": "Puchavičy"
+    },
+    {
+      "adcode": "BY-MI-015",
+      "name": "索利戈尔斯克"
+    },
+    {
+      "adcode": "BY-MI-016",
+      "name": "斯卢茨克"
+    },
+    {
+      "adcode": "BY-MI-017",
+      "name": "斯莫列维奇"
+    },
+    {
+      "adcode": "BY-MI-018",
+      "name": "施塔理耶达尔罗依"
+    },
+    {
+      "adcode": "BY-MI-019",
+      "name": "斯托尔布齐"
+    },
+    {
+      "adcode": "BY-MI-020",
+      "name": "乌兹达"
+    },
+    {
+      "adcode": "BY-MI-021",
+      "name": "瓦洛任"
+    },
+    {
+      "adcode": "BY-MI-022",
+      "name": "维列伊卡"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM1（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "明斯克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/明斯克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

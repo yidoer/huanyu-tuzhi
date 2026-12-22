@@ -1,0 +1,84 @@
+{
+  "adcode": "BG-19",
+  "name": "锡利斯特拉州",
+  "alias": "Silistra",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    27.0428,
+    43.9414
+  ],
+  "status": "草稿",
+  "summary": "锡利斯特拉州位于保加利亚东北部，北界罗马尼亚，西北以多瑙河相望。全州面积 2,846 平方公里，2006 年人口 142,000 人，州府为锡利斯特拉，下分 7 个市镇。",
+  "stats": {
+    "首府": "锡利斯特拉",
+    "面积": "2,846 平方公里",
+    "人口": "142,000（2006 年）",
+    "市镇": "7 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚东北部，北界罗马尼亚，其中西北以多瑙河相望。全州面积 2,846 平方公里，下分 7 个市镇，各市镇的行政中心分别为州府锡利斯特拉，以及阿尔法塔、杜格沃、格拉维尼察、凯纳尔贾、锡托沃及图特拉坎。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-19-001",
+      "name": "阿尔法塔"
+    },
+    {
+      "adcode": "BG-19-002",
+      "name": "杜洛沃"
+    },
+    {
+      "adcode": "BG-19-003",
+      "name": "格拉维尼察"
+    },
+    {
+      "adcode": "BG-19-004",
+      "name": "凯纳尔贾"
+    },
+    {
+      "adcode": "BG-19-005",
+      "name": "锡利斯特拉"
+    },
+    {
+      "adcode": "BG-19-006",
+      "name": "Sitovo"
+    },
+    {
+      "adcode": "BG-19-007",
+      "name": "图特拉坎"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "锡利斯特拉州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/锡利斯特拉州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "SK-KI-001",
+  "name": "盖尔尼察",
+  "alias": "District of Gelnica",
+  "level": "city",
+  "parent": "SK-KI",
+  "center": [
+    20.8038,
+    48.8159
+  ],
+  "status": "草稿",
+  "summary": "盖尔尼察（）是斯洛伐克的城镇，位于该国东部，由科希策州负责管辖，面积57.65平方公里，海拔高度372米，2005年人口6,171，其中七成居民信奉罗马天主教。",
+  "stats": {
+    "面积": "57.65 平方千米",
+    "人口": "6,171 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "盖尔尼察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%96%E5%B0%94%E5%B0%BC%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-03-031",
+  "name": "科里达洛斯",
+  "alias": "Korydallos",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.6456,
+    37.9871
+  ],
+  "status": "草稿",
+  "summary": "科里达洛斯（）是希腊阿提卡大区比雷埃夫斯专区的市镇，位于雅典都会区的西南部，距离雅典市中心西边7公里、比雷埃夫斯市中心北边4.5公里处。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科里达洛斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E9%87%8C%E8%BE%BE%E6%B4%9B%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

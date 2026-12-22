@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-14-001",
+  "name": "阿布兰特什",
+  "alias": "Abrantes",
+  "level": "city",
+  "parent": "PT-14",
+  "center": [
+    -8.1786,
+    39.4718
+  ],
+  "status": "草稿",
+  "summary": "阿布兰特什（）是葡萄牙中部大区圣塔伦区的一座城市，位于特茹河畔，面积714.7平方公里，人口39,325人（2011年）。",
+  "stats": {
+    "面积": "714.7 平方千米",
+    "人口": "39,325 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿布兰特什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B8%83%E5%85%B0%E7%89%B9%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

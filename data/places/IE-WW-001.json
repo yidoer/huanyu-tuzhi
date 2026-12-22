@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-WW-001",
+  "name": "阿克洛",
+  "alias": "Arklow",
+  "level": "city",
+  "parent": "IE-WW",
+  "center": [
+    -6.2707,
+    52.8848
+  ],
+  "status": "草稿",
+  "summary": "阿克洛（，）是位于爱尔兰共和国东海岸的一座城市，在行政区划上属于威克洛郡。阿克洛的历史可以追溯自九世纪，由维京人创建。2011年人口普查时，阿克洛有人口13,009人，是威克洛郡的第三大城市。",
+  "stats": {
+    "人口": "13,009 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿克洛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%85%8B%E6%B4%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

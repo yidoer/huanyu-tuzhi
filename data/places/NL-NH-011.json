@@ -1,0 +1,45 @@
+{
+  "adcode": "NL-NH-011",
+  "name": "迪门",
+  "alias": "Diemen",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    4.9905,
+    52.3373
+  ],
+  "status": "草稿",
+  "summary": "迪门（），是荷兰北荷兰省的一个市镇，名字来自于迪姆河（Diem），位于首都阿姆斯特丹的东南面，人口26148。",
+  "stats": {
+    "人口": "26,148 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "迪门 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%AA%E9%97%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

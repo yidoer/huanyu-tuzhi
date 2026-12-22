@@ -1,0 +1,69 @@
+{
+  "adcode": "IE-CN",
+  "name": "卡文郡",
+  "alias": "Cavan",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -7.3524,
+    53.9949
+  ],
+  "status": "草稿",
+  "summary": "卡文郡位于爱尔兰岛东北部，历史上属阿尔斯特省。面积 1,931 平方千米，2011 年人口 73,183 人，郡治卡文。郡徽铭言为「Feardhacht is Fírinne」（男子气概与真理）。",
+  "stats": {
+    "郡治": "卡文",
+    "面积": "1,931 平方千米（传统 32 郡中第 19 位）",
+    "人口": "73,183（2011 年）；正文另作 2006 年 63,961 人",
+    "历史省份": "阿尔斯特省",
+    "铭言": "Feardhacht is Fírinne（男子气概与真理）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-CN-001",
+      "name": "Bailieborough—Cootehill"
+    },
+    {
+      "adcode": "IE-CN-002",
+      "name": "Ballyjamesduff"
+    },
+    {
+      "adcode": "IE-CN-003",
+      "name": "Cavan-Belturbet"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡文郡",
+      "url": "https://zh.wikipedia.org/wiki/卡文郡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

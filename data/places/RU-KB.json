@@ -1,0 +1,57 @@
+{
+  "adcode": "RU-KB",
+  "name": "卡巴尔达-巴尔卡尔共和国",
+  "alias": "Kabardino-Balkaria",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    43.4085,
+    43.4944
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦主体之一，也是俄罗斯的自治共和国，属北高加索联邦管区，位于大高加索北麓，南面与格鲁吉亚接壤。面积 12,500 平方公里，人口 901,494（2002 年），首府纳尔奇克，欧洲最高峰厄尔布鲁士峰位于本共和国。",
+  "stats": {
+    "首府": "纳尔奇克",
+    "面积": "12,500 平方公里",
+    "人口": "901,494（2002 年）",
+    "成立": "1936 年 1 月 5 日",
+    "首脑": "卡兹别克·科科夫"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "卡巴尔达-巴尔卡尔共和国是俄罗斯联邦主体之一，也是俄罗斯的自治共和国，属北高加索联邦管区，位于大高加索北麓，南面与格鲁吉亚接壤。共和国的前身是卡巴尔达-巴尔卡尔自治州及之后设立的卡巴尔达-巴尔卡尔苏维埃社会主义自治共和国。",
+  "timeline": [],
+  "layout": "共和国位于大高加索北麓，南面与格鲁吉亚接壤，面积 12,500 平方公里，首府纳尔奇克。欧洲最高峰厄尔布鲁士峰位于本共和国境内。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "厄尔布鲁士峰",
+      "level": "山峰",
+      "where": "共和国境内",
+      "desc": "欧洲最高峰。",
+      "source": "https://zh.wikipedia.org/wiki/卡巴爾達-巴爾卡爾共和國"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡巴尔达-巴尔卡尔共和国 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡巴爾達-巴爾卡爾共和國",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

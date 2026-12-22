@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-MA-001",
+  "name": "奥西波维奇",
+  "alias": "Asipovichy",
+  "level": "city",
+  "parent": "BY-MA",
+  "center": [
+    28.6637,
+    53.3402
+  ],
+  "status": "草稿",
+  "summary": "阿西波维奇（），又按俄语名译为奥西波维奇（），是白俄罗斯莫吉廖夫州阿西波维奇区内的城市及该区的行政中心，该市位于州府莫吉廖夫东南136公里的第聂伯河流域，海拔高度126米，始建于1872年11月17日，2025年人口28,745。",
+  "stats": {
+    "人口": "28,745 人（2025年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "奥西波维奇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E8%A5%BF%E6%B3%A2%E7%BB%B4%E5%A5%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

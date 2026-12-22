@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-12",
+  "name": "Calarasi",
+  "alias": "",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    27.0192,
+    44.3132
+  ],
+  "status": "草稿",
+  "summary": "克勒拉希县位于罗马尼亚南部，南以多瑙河与保加利亚相望，属大瓦拉几亚历史地区与南部发展地区，首府为克勒拉希。面积 5,088 平方公里，2011 年人口 285,050 人，人口密度约每平方公里 56.02 人。",
+  "stats": {
+    "首府": "克勒拉希",
+    "面积": "5,088 平方公里",
+    "人口": "285,050（2011 年）",
+    "人口密度": "56.02 人/平方公里",
+    "历史地区": "大瓦拉几亚"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 2 市、3 镇、50 乡。",
+  "customs": "该县的语言使用情况特殊：除罗马尼亚语外，罗姆语在布代什蒂（Budești）为官方语言使用地区。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克勒拉希縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/克勒拉希縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

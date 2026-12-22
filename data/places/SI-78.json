@@ -1,0 +1,80 @@
+{
+  "adcode": "SI-78",
+  "name": "科济耶",
+  "alias": "Kozje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.5495,
+    46.0719
+  ],
+  "status": "草稿",
+  "summary": "科济耶是斯洛文尼亚东部科济耶市镇的小镇及行政中心，距采列约36公里，是科济耶地区的主要聚居地。当地属下施蒂里亚传统地区，现属萨维尼亚统计区。面积5.98平方公里，2019年人口634人，海拔275.8米。",
+  "stats": {
+    "面积": "5.98 平方公里",
+    "人口": "634（2019年）",
+    "海拔": "275.8 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "科济耶是该地区最古老的聚居地之一，最早在1016年的书面文件中被提及，并在1384年之前被授予市场权。",
+  "timeline": [
+    {
+      "period": "1016年",
+      "event": "科济耶首次见于书面文件",
+      "source": "https://zh.wikipedia.org/wiki/科济耶"
+    },
+    {
+      "period": "1384年之前",
+      "event": "科济耶被授予市场权",
+      "source": "https://zh.wikipedia.org/wiki/科济耶"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣母升天堂区教堂",
+      "level": "宗教建筑",
+      "where": "科济耶",
+      "desc": "属天主教采列教区，建于15世纪早期建筑的遗址上，17世纪进行重大改建。",
+      "source": "https://zh.wikipedia.org/wiki/科济耶"
+    },
+    {
+      "name": "圣赫玛教堂",
+      "level": "宗教建筑",
+      "where": "科济耶",
+      "desc": "约建于1466年，经过16世纪的修改，1861年扩建了中殿。",
+      "source": "https://zh.wikipedia.org/wiki/科济耶"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科济耶 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%B5%8E%E8%80%B6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "科济耶",
+      "url": "https://zh.wikipedia.org/wiki/科济耶",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

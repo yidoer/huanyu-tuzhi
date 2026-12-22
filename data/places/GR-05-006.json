@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-05-006",
+  "name": "卡斯托里亚",
+  "alias": "Kastoria",
+  "level": "city",
+  "parent": "GR-05",
+  "center": [
+    21.2409,
+    40.5434
+  ],
+  "status": "草稿",
+  "summary": "卡斯托里亚（）是希腊西马其顿大区卡斯托里亚专区的市镇。市镇面积为763.3平方公里，2021年人口数量为33,095人。",
+  "stats": {
+    "面积": "763.3 平方千米",
+    "人口": "33,095 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡斯托里亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E6%89%98%E9%87%8C%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

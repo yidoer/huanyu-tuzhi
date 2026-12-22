@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-052",
+  "name": "基耶卡瓦市镇",
+  "alias": "Ķekavas novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    24.2989,
+    56.7726
+  ],
+  "status": "草稿",
+  "summary": "基耶卡瓦市镇是拉脱维亚的市镇，行政中心为基耶卡瓦。市镇面积 454.5 平方公里，2018 年人口 27,391 人。市镇设立于 2009 年，2021 年 7 月 1 日与巴尔多内市镇合并成新的基耶卡瓦市镇。",
+  "stats": {
+    "行政中心": "基耶卡瓦",
+    "面积": "454.5 平方千米",
+    "人口": "27,391（2018 年）",
+    "设立": "2009 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "基耶卡瓦市镇设立于 2009 年。2021 年 7 月 1 日，基耶卡瓦市镇和巴尔多内市镇合并成新的基耶卡瓦市镇。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "基耶卡瓦市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/基耶卡瓦市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "基耶卡瓦市镇和巴尔多内市镇合并成新的基耶卡瓦市镇。",
+      "source": "https://zh.wikipedia.org/wiki/基耶卡瓦市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "基耶卡瓦路德宗教堂",
+      "level": "教堂",
+      "where": "基耶卡瓦",
+      "desc": "条目图集所配图片的说明为「基耶卡瓦路德宗教堂」。",
+      "source": "https://zh.wikipedia.org/wiki/基耶卡瓦市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基耶卡瓦市镇",
+      "url": "https://zh.wikipedia.org/wiki/基耶卡瓦市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

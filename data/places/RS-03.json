@@ -1,0 +1,88 @@
+{
+  "adcode": "RS-03",
+  "name": "北巴纳特区",
+  "alias": "North Banat District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    20.1922,
+    45.9054
+  ],
+  "status": "草稿",
+  "summary": "北巴纳特区是塞尔维亚伏伊伏丁那自治省东北部的行政区，行政中心为基金达。该区东邻罗马尼亚，北邻匈牙利，区境中被蒂萨河分为不平均的两半，面积为2,329平方公里，2020年人口数量为117,896人。全区包括一个城市和五个市镇，共50个聚居地。",
+  "stats": {
+    "行政中心": "基金达",
+    "面积": "2,329 平方公里",
+    "人口": "117,896（2020 年）",
+    "人口密度": "50.6 人/平方公里",
+    "下辖": "1 个城市、5 个市镇，50 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "北巴纳特区的范围包括一个城市和五个市镇：基金达（城市）、阿达、乔卡、卡尼扎、新克内热瓦茨、森塔。全区共有50个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-03-001",
+      "name": "艾达"
+    },
+    {
+      "adcode": "RS-03-002",
+      "name": "Coka Municipality"
+    },
+    {
+      "adcode": "RS-03-003",
+      "name": "Kanjiza Municipality"
+    },
+    {
+      "adcode": "RS-03-004",
+      "name": "基金达"
+    },
+    {
+      "adcode": "RS-03-005",
+      "name": "Novi Knezevac Municipality"
+    },
+    {
+      "adcode": "RS-03-006",
+      "name": "森塔"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北巴纳特区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北巴納特區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

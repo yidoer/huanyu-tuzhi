@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-08-005",
+  "name": "洛兹尼察",
+  "alias": "Loznica City",
+  "level": "city",
+  "parent": "RS-08",
+  "center": [
+    19.3451,
+    44.5465
+  ],
+  "status": "草稿",
+  "summary": "洛兹尼察（）是塞尔维亚马奇瓦区的城市，位于德里纳河畔，邻近波斯尼亚和黑塞哥维那边境。城市面积为612平方公里，2022年人口数量为72,062人，中心城区的人口数量则为19,515人。",
+  "stats": {
+    "面积": "612 平方千米",
+    "人口": "72,062 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "洛兹尼察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%85%B9%E5%B0%BC%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

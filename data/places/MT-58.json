@@ -1,0 +1,53 @@
+{
+  "adcode": "MT-58",
+  "name": "塔什比什",
+  "alias": "Ta' Xbiex",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4964,
+    35.8993
+  ],
+  "status": "草稿",
+  "summary": "塔什比什是马耳他岛东北部的市镇，面积0.8平方公里，2019年人口2,012人。市名据说源自其朝向太阳升起的地理位置，马耳他语意为“升阳”；市镇盾徽上绘有轮船方向盘。",
+  "stats": {
+    "面积": "0.8 平方公里",
+    "人口": "2,012（2019 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "据说该地名字源自其朝向太阳升起的地理位置，马耳他语单词意为“升阳”；也有人说该名来自意为“渔网”的单词，因为本地人能够从海岸自由航海及捕鱼。市镇盾徽上绘有轮船方向盘。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "塔什比什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E4%BB%80%E6%AF%94%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "塔什比什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塔什比什",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,116 @@
+{
+  "adcode": "SK-TC",
+  "name": "特伦钦州",
+  "alias": "Region of Trenčín",
+  "level": "province",
+  "parent": "703",
+  "center": [
+    18.2134,
+    48.8585
+  ],
+  "status": "草稿",
+  "summary": "特伦钦州位于斯洛伐克西部，北与捷克接壤，面积 4,502 平方千米，2011 年人口 594,328 人。州府特伦钦。全州划分为 9 个区，区下再划分 275 个市镇，其中 18 个为市，全州 58% 的居民居住在市里；州域海拔介于 195 米至 1,346 米之间。",
+  "stats": {
+    "州府": "特伦钦",
+    "面积": "4,502.08 平方千米",
+    "人口": "594,328（2011 年）",
+    "区份": "9 个区",
+    "市镇": "275 个（其中 18 个为市）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "斯洛伐克自 1949 年起（1990 至 1996 年除外）划分为多个州份，州的数量、边界和功能变化过几次。1996 年重新推出州份划分，自 1996 年 7 月 24 日起全国划分为 8 个州，每个州的名称与其首府相同。\n\n自 2002 年起，斯洛伐克划分为 8 个自治州（samosprávny kraj），在宪法上称为高级领土单位（vyšší územný celok，简称 VÚC）。自治州的领土及边界跟原先的州相同，主要不同点是自治州的机构由选举产生的州长和州议会自治，而原先州的机构由政府任命；州下分为区（okres），全国共有 79 个区。\n\n特伦钦州位于斯洛伐克西部，北与捷克接壤，划分为 9 个区。区下再划分为 275 个市镇，其中 18 个为市，全州 58% 的居民居住在市里；州域海拔介于 195 米至 1,346 米之间。",
+  "timeline": [
+    {
+      "period": "1949年",
+      "event": "斯洛伐克开始划分州份（1990 至 1996 年间中断）。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "1996年7月24日",
+      "event": "斯洛伐克重新划分州份，全国设 8 个州，特伦钦州为其中之一。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "2002年",
+      "event": "斯洛伐克设立 8 个自治州，州机构改由选举产生的州长和州议会自治。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    }
+  ],
+  "layout": "州府为特伦钦，全州划分为 9 个区：贝布拉瓦河畔巴诺夫采区、伊拉瓦区、米亚瓦区、瓦赫河畔新城区、帕蒂赞斯克区、瓦赫河畔比斯特里察区、普列维扎区、普霍夫区及特伦钦区。区下再划分为 275 个市镇，其中 18 个为市。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SK-TC-001",
+      "name": "District of Bonovce nad Bebra*"
+    },
+    {
+      "adcode": "SK-TC-002",
+      "name": "伊拉瓦"
+    },
+    {
+      "adcode": "SK-TC-003",
+      "name": "米亚瓦"
+    },
+    {
+      "adcode": "SK-TC-004",
+      "name": "District of Nova Mesto nad Va*"
+    },
+    {
+      "adcode": "SK-TC-005",
+      "name": "District of Partizonske"
+    },
+    {
+      "adcode": "SK-TC-006",
+      "name": "District of Povacskn Bystrica"
+    },
+    {
+      "adcode": "SK-TC-007",
+      "name": "District of Prchov"
+    },
+    {
+      "adcode": "SK-TC-008",
+      "name": "普列维扎"
+    },
+    {
+      "adcode": "SK-TC-009",
+      "name": "District of Trencon"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特伦钦州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/特倫欽州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "斯洛伐克州份 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯洛伐克州份",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

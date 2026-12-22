@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-72",
+  "name": "Teartse",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.0411,
+    42.1007
+  ],
+  "status": "草稿",
+  "summary": "泰阿尔采市镇是北马其顿的一个市镇，属波洛格统计区，行政中心为泰阿尔采村。市镇总面积 136.54 平方公里，2020 年人口 28,745 人，北临科索沃，西接泰托沃市镇。",
+  "stats": {
+    "统计区": "波洛格统计区",
+    "行政中心": "泰阿尔采村",
+    "面积": "136.54 平方公里",
+    "人口": "28,745（2020 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇北临科索沃，行政中心设在泰阿尔采村。条目所列相邻单位为：北临科索沃共和国，东面和南面是耶古诺夫采市镇，西接泰托沃市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "泰阿尔采市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泰阿尔采市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

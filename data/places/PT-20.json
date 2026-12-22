@@ -1,0 +1,196 @@
+{
+  "adcode": "PT-20",
+  "name": "亚速尔自治区",
+  "alias": "Região Autónoma dos Açores",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -25.8546,
+    37.8607
+  ],
+  "status": "草稿",
+  "summary": "亚速尔自治区是葡萄牙两个自治区之一，位于北大西洋中央，由九个主要岛屿组成，东距葡萄牙大陆约1,360公里。总面积2,322平方千米。",
+  "stats": {
+    "首府": "行政首府蓬塔德尔加达；立法首府奥尔塔；司法首府英雄港",
+    "总面积": "2,322 平方千米",
+    "人口": "241,718（2024年底估计）",
+    "岛屿数": "9 个主岛",
+    "市镇数": "19"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "亚速尔群岛位于北大西洋中央，由九个主要岛屿组成，东距葡萄牙大陆部分约1,360公里，距里斯本约1,643公里，距非洲海岸约1,925公里，距加拿大纽芬兰东南部约1,925公里。\n\n在科尔武岛、圣玛丽亚岛和特塞拉岛上发现地下墓穴，还有一些雕刻成岩石的土石结构，通常被认为是用作墓葬，葡萄牙考古学家努诺·里贝罗认为这些结构距今约有2000年，暗示着在葡萄牙人来到之前，这里就有人类活动。然而，这类建筑物也可能是谷仓，不过这种推测的证据不足。目前没有完全证据证明其为天然结构还是人工结构，也不能证明其为原住民所致还是15世纪葡萄牙殖民者所致，故当地原住民的存在还不是确凿的结论。\n\n14世纪时，亚速尔群岛就已经出现在加泰罗尼亚地图集上了，但是首先发现者已不可考证。通常认为，1427年，为恩里克供职的航海者贡萨洛·维利乌·卡布拉尔重新发现了亚速尔群岛。通常认为亚速尔群岛的名字来源于苍鹰（葡萄牙语 Açor），据说在发现亚速尔群岛时这种鸟类在岛上很常见；但如今没有发现苍鹰筑巢的痕迹，是误判了岛上其他猛禽为苍鹰所致。1444年，圣米格尔岛建成了殖民地。1522年10月20日，一场大地震发生在当时圣米格尔岛的首府坎普自由镇，地震及随后发生的山崩至少造成了5,000人丧生，之后首府便迁到了蓬塔德尔加达。",
+  "timeline": [
+    {
+      "period": "14世纪",
+      "event": "亚速尔群岛已经出现在加泰罗尼亚地图集上，但首先发现者已不可考证。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    },
+    {
+      "period": "1427年",
+      "event": "为恩里克供职的航海者贡萨洛·维利乌·卡布拉尔重新发现了亚速尔群岛。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    },
+    {
+      "period": "1432年8月15日",
+      "event": "群岛开始有人定居。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    },
+    {
+      "period": "1444年",
+      "event": "圣米格尔岛建成殖民地，移民大多来自埃斯特雷马杜拉省。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    },
+    {
+      "period": "1522年10月20日",
+      "event": "圣米格尔岛首府坎普自由镇发生大地震并引发山崩，至少5,000人丧生，首府随后迁往蓬塔德尔加达。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    },
+    {
+      "period": "1976年9月4日",
+      "event": "亚速尔自治区成立，废止三个行政区。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    }
+  ],
+  "layout": "群岛位于北大西洋中部，形态上呈链状，自西北向东南延伸，处于北纬36.5°—40°、西经24.5°—31.5度之间，长度约600公里。分为西群岛（弗洛雷斯岛、科尔武岛）、中群岛（法亚尔岛、皮库岛、圣若热岛、格拉西奥萨岛、特塞拉岛）、东群岛（圣米格尔岛、圣玛丽亚岛）三组，另有福尔米加斯岛礁群。群岛位于亚速尔三叉接合部位，是欧亚板块、北美洲板块和非洲板块的会接地区；所有岛屿都是火山岛，皮库岛上的皮库山海拔2351米，是葡萄牙境内的最高点。整个群岛划分为19个市镇，市镇再下分为若干民政堂区，科尔武镇因面积人口少而没有堂区。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "皮库山",
+      "level": "山峰",
+      "where": "皮库岛",
+      "desc": "海拔2351米，是葡萄牙境内的最高点。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    },
+    {
+      "name": "英雄港",
+      "level": "世界遗产",
+      "where": "特塞拉岛",
+      "desc": "亚速尔群岛上历史最悠久的城市，被联合国教科文组织列为世界遗产，也是自治区的司法首府。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    },
+    {
+      "name": "蓬塔德尔加达",
+      "level": "首府城市",
+      "where": "圣米格尔岛",
+      "desc": "自治区行政首府与最大城市，1546年获得城市地位。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    },
+    {
+      "name": "奥尔塔",
+      "level": "城市",
+      "where": "法亚尔岛",
+      "desc": "自治区的立法首府。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    },
+    {
+      "name": "拉日什空军基地",
+      "level": "空军基地",
+      "where": "特塞拉岛东北部台地",
+      "desc": "1945年建成，为美军和葡军共有，同时也是商用机场。",
+      "source": "https://zh.wikipedia.org/wiki/亚速尔群岛"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-20-001",
+      "name": "Angra do Heroismo"
+    },
+    {
+      "adcode": "PT-20-002",
+      "name": "Calheta"
+    },
+    {
+      "adcode": "PT-20-003",
+      "name": "Corvo"
+    },
+    {
+      "adcode": "PT-20-004",
+      "name": "Horta"
+    },
+    {
+      "adcode": "PT-20-006",
+      "name": "拉日什-达什弗洛里什"
+    },
+    {
+      "adcode": "PT-20-007",
+      "name": "拉日什-杜皮库"
+    },
+    {
+      "adcode": "PT-20-008",
+      "name": "Madalena"
+    },
+    {
+      "adcode": "PT-20-009",
+      "name": "Nordeste"
+    },
+    {
+      "adcode": "PT-20-010",
+      "name": "蓬塔德尔加达"
+    },
+    {
+      "adcode": "PT-20-011",
+      "name": "Povoacao"
+    },
+    {
+      "adcode": "PT-20-012",
+      "name": "Praia da Vitoria"
+    },
+    {
+      "adcode": "PT-20-013",
+      "name": "大里贝拉"
+    },
+    {
+      "adcode": "PT-20-014",
+      "name": "圣克鲁什-达格拉西奥萨"
+    },
+    {
+      "adcode": "PT-20-015",
+      "name": "圣克鲁什-达什弗洛里什"
+    },
+    {
+      "adcode": "PT-20-016",
+      "name": "Sao Roque do Pico"
+    },
+    {
+      "adcode": "PT-20-017",
+      "name": "Velas"
+    },
+    {
+      "adcode": "PT-20-018",
+      "name": "坎普自由镇"
+    },
+    {
+      "adcode": "PT-20-019",
+      "name": "波尔图镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "亚速尔群岛（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/亚速尔群岛",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

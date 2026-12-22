@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-11-006",
+  "name": "基赫尼厄",
+  "alias": "Kihniö",
+  "level": "city",
+  "parent": "FI-11",
+  "center": [
+    23.193,
+    62.2069
+  ],
+  "status": "草稿",
+  "summary": "基赫尼厄（）是芬兰西南部皮尔坎马区的市镇，距离首都赫尔辛基280公里。始建于1920年，市镇面积为390.5平方公里，2023年人口数量为1,751人，人口密度为每平方公里4.9人。",
+  "stats": {
+    "面积": "390.5 平方千米",
+    "人口": "1,751 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基赫尼厄 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E8%B5%AB%E5%B0%BC%E5%8E%84",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

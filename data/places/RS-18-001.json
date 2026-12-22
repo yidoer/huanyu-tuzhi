@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-18-001",
+  "name": "克拉列沃",
+  "alias": "Kraljevo City",
+  "level": "city",
+  "parent": "RS-18",
+  "center": [
+    20.6343,
+    43.6349
+  ],
+  "status": "草稿",
+  "summary": "克拉列沃（，）是塞尔维亚南部拉什卡区的城市及该区行政中心。城市面积为1,530平方公里，2022年人口数量为110,196人，中心城区的人口数量则为57,432人。",
+  "stats": {
+    "面积": "1,530 平方千米",
+    "人口": "110,196 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克拉列沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E5%88%97%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

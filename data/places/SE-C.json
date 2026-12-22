@@ -1,0 +1,100 @@
+{
+  "adcode": "SE-C",
+  "name": "乌普萨拉省",
+  "alias": "Uppsala län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    17.576,
+    60.056
+  ],
+  "status": "草稿",
+  "summary": "乌普萨拉省位于瑞典东海岸，东面是波罗的海，与斯德哥尔摩省、南曼兰省、西曼兰省和耶夫勒堡省相邻。面积 8209 平方千米，2006 年人口 31.99 万，人口密度每平方千米 39 人。首府乌普萨拉。",
+  "stats": {
+    "首府": "乌普萨拉",
+    "面积": "8209 平方千米（全国第 15 位）",
+    "人口": "319,925（2006 年 12 月 31 日，全国第 6 位）",
+    "人口密度": "每平方千米 39 人",
+    "建立时间": "1634 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1634 年",
+      "event": "乌普萨拉省设立。",
+      "source": "https://zh.wikipedia.org/wiki/乌普萨拉省"
+    },
+    {
+      "period": "2007 年 1 月 1 日",
+      "event": "海比市镇加入乌普萨拉省。",
+      "source": "https://zh.wikipedia.org/wiki/乌普萨拉省"
+    }
+  ],
+  "layout": "乌普萨拉省划分为 8 个市镇：艾尔夫卡勒比、蒂耶普、东哈马尔、乌普萨拉、恩雪平、霍布、克尼夫斯塔与海比，其中海比市镇于 2007 年 1 月 1 日加入本省。东面为波罗的海，并与斯德哥尔摩省、南曼兰省、西曼兰省和耶夫勒堡省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-C-001",
+      "name": "梅勒吕德"
+    },
+    {
+      "adcode": "SE-C-002",
+      "name": "海比市镇"
+    },
+    {
+      "adcode": "SE-C-003",
+      "name": "霍布市镇"
+    },
+    {
+      "adcode": "SE-C-004",
+      "name": "克尼夫斯塔市镇"
+    },
+    {
+      "adcode": "SE-C-005",
+      "name": "蒂耶普"
+    },
+    {
+      "adcode": "SE-C-006",
+      "name": "乌普萨拉市镇"
+    },
+    {
+      "adcode": "SE-C-007",
+      "name": "艾尔夫卡勒比市镇"
+    },
+    {
+      "adcode": "SE-C-008",
+      "name": "东哈尔马"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌普萨拉省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/乌普萨拉省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

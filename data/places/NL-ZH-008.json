@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-ZH-008",
+  "name": "艾瑟尔河畔卡佩勒",
+  "alias": "Capelle aan den IJssel",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.5801,
+    51.9349
+  ],
+  "status": "草稿",
+  "summary": "艾瑟尔河畔卡佩勒（，）是荷兰南荷兰省的一个市镇。该市镇2005年人口65,605，面积15.42平方公里，其中1.13平方公里为水域。",
+  "stats": {
+    "面积": "15.42 平方千米",
+    "人口": "65,605 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "艾瑟尔河畔卡佩勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%89%BE%E7%91%9F%E5%B0%94%E6%B2%B3%E7%95%94%E5%8D%A1%E4%BD%A9%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

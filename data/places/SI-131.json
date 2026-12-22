@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-131",
+  "name": "奥西尔尼察",
+  "alias": "Osilnica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.7321,
+    45.5472
+  ],
+  "status": "草稿",
+  "summary": "奥西尔尼察是斯洛文尼亚南部奥西尔尼察市镇的最大聚居地及行政中心，位于库帕河左岸，与克罗地亚接壤。它属下卡尼奥拉传统地区，现在被列入东南斯洛文尼亚统计区。旧称 Osivnica，德语称 Ossiunitz。",
+  "stats": {
+    "面积": "1.1 平方公里",
+    "人口": "90（2012年）",
+    "人口密度": "82 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "奥西尔尼察堂区教堂",
+      "level": "宗教建筑",
+      "where": "奥西尔尼察",
+      "desc": "献给圣彼得和圣保罗，属天主教新梅斯托教区。平面呈十字形，建于1876年，位于一座16世纪建筑的遗址上。",
+      "source": "https://zh.wikipedia.org/wiki/奧西爾尼察"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "奥西尔尼察",
+      "url": "https://zh.wikipedia.org/wiki/奧西爾尼察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,61 @@
+{
+  "adcode": "LV-DGV",
+  "name": "陶格夫匹尔斯",
+  "alias": "Daugavpils",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    26.5421,
+    55.8909
+  ],
+  "status": "草稿",
+  "summary": "拉脱维亚第二大城市，位于道加瓦河两岸，距首都里加东南约 230 公里，面积 72.37 平方公里，2021 年人口 80,627 人。该城 1275 年设立、1582 年获得城市权，是重要的铁路交叉点与工业中心。",
+  "stats": {
+    "面积": "72.37 平方公里",
+    "人口": "80,627（2021 年）",
+    "设立": "1275 年",
+    "城市权": "1582 年"
+  },
+  "climate": {
+    "气候类型": "温带大陆性湿润气候（柯本 Dfb）"
+  },
+  "admin": "",
+  "history": "陶格夫匹尔斯历史上是一个重要的驻军点，位于从里加到明斯克、以及从华沙到圣彼得堡的中间点。该城是一个主要的铁路交叉点及工业中心。\n\n城市最初设立于 1275 年，1582 年获得城市权。德语旧称迪纳堡（Dünaburg），拉特加尔语称 Daugpiļs。",
+  "timeline": [
+    {
+      "period": "1275年",
+      "event": "陶格夫匹尔斯设立。",
+      "source": "https://zh.wikipedia.org/wiki/陶格夫匹尔斯"
+    },
+    {
+      "period": "1582年",
+      "event": "陶格夫匹尔斯获得城市权。",
+      "source": "https://zh.wikipedia.org/wiki/陶格夫匹尔斯"
+    }
+  ],
+  "layout": "陶格夫匹尔斯位于道加瓦河两岸，距首都里加东南方约 230 公里。城市离白俄罗斯和立陶宛很近，到各自边境线的距离分别为 33 公里和 25 公里，离俄罗斯的边境线有 120 公里左右。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "陶格夫匹尔斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/陶格夫匹尔斯",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-4-018",
+  "name": "韦尔斯兰县",
+  "alias": "Wels-Land",
+  "level": "city",
+  "parent": "AT-4",
+  "center": [
+    13.9783,
+    48.1312
+  ],
+  "status": "草稿",
+  "summary": "韦尔斯乡村县（）是奥地利上奥地利州所辖的一个县。总面积457.7平方公里，总人口63004，人口密度138人/平方公里（2001年）。",
+  "stats": {
+    "面积": "457.7 平方千米",
+    "人口": "63,004 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "韦尔斯兰县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9F%A6%E5%B0%94%E6%96%AF%E5%85%B0%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

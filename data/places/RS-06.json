@@ -1,0 +1,112 @@
+{
+  "adcode": "RS-06",
+  "name": "South Backa District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    19.7359,
+    45.3991
+  ],
+  "status": "草稿",
+  "summary": "南巴奇卡区是塞尔维亚伏伊伏丁那自治省西部的行政区，行政中心为诺维萨德。该区西邻克罗地亚，行政区面积为4,016平方公里，2020年人口数量为607,178人，人口密度为每平方公里151.2人。全区包括一个城市和十一个市镇，共77个聚居地。",
+  "stats": {
+    "行政中心": "诺维萨德",
+    "面积": "4,016 平方公里",
+    "人口": "607,178（2020 年）",
+    "人口密度": "151.2 人/平方公里",
+    "下辖": "1 个城市、11 个市镇，77 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "南巴奇卡区的范围包括一个城市和十一个市镇：诺维萨德（城市）、巴奇、巴奇卡帕兰卡、巴奇基彼得罗瓦茨、贝切伊、贝奥钦、斯尔博布兰、斯雷姆斯基卡尔洛夫齐、泰梅林、蒂泰尔、弗尔巴斯、扎巴利。全区共有77个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-06-001",
+      "name": "Bac Municipality"
+    },
+    {
+      "adcode": "RS-06-002",
+      "name": "Backa Palanka Municipality"
+    },
+    {
+      "adcode": "RS-06-003",
+      "name": "Backi Petrovac Municipality"
+    },
+    {
+      "adcode": "RS-06-004",
+      "name": "Becej Municipality"
+    },
+    {
+      "adcode": "RS-06-005",
+      "name": "Beocin Municipality"
+    },
+    {
+      "adcode": "RS-06-006",
+      "name": "诺维萨德"
+    },
+    {
+      "adcode": "RS-06-007",
+      "name": "Srbobran Municipality"
+    },
+    {
+      "adcode": "RS-06-008",
+      "name": "斯雷姆斯基卡尔洛夫齐"
+    },
+    {
+      "adcode": "RS-06-009",
+      "name": "泰梅林"
+    },
+    {
+      "adcode": "RS-06-010",
+      "name": "蒂泰尔"
+    },
+    {
+      "adcode": "RS-06-011",
+      "name": "Vrbas Municipality"
+    },
+    {
+      "adcode": "RS-06-012",
+      "name": "Zabalj Municipality"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南巴奇卡区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南巴奇卡區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,80 @@
+{
+  "adcode": "RS-21",
+  "name": "托普利察区",
+  "alias": "Toplica District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    21.3819,
+    43.1627
+  ],
+  "status": "草稿",
+  "summary": "托普利察区是塞尔维亚南部的行政区，行政中心为普罗库普列。该区南邻科索沃，面积为2,231平方公里，2022年人口数量为77,341人，人口密度为每平方公里34.7人；州名来自同名的托普利察河。全区包括一个城市和三个市镇，共267个聚居地。",
+  "stats": {
+    "行政中心": "普罗库普列",
+    "面积": "2,231 平方公里",
+    "人口": "77,341（2022 年）",
+    "人口密度": "34.7 人/平方公里",
+    "下辖": "1 个城市、3 个市镇，267 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "托普利察区的范围包括一个城市和三个市镇：普罗库普列（城市）、布拉采、库尔舒姆利亚、日托拉贾。全区共有267个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-21-001",
+      "name": "布拉采"
+    },
+    {
+      "adcode": "RS-21-002",
+      "name": "Kursumlija Municipality"
+    },
+    {
+      "adcode": "RS-21-003",
+      "name": "普罗库普列"
+    },
+    {
+      "adcode": "RS-21-004",
+      "name": "Zitoradja Municipality"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "托普利察区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/托普利察区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

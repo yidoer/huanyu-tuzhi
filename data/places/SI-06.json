@@ -1,0 +1,60 @@
+{
+  "adcode": "SI-06",
+  "name": "索特拉河畔比斯特里察",
+  "alias": "Bistrica ob Sotli",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.6469,
+    46.0586
+  ],
+  "status": "草稿",
+  "summary": "索特拉河畔比斯特里察是斯洛文尼亚东部同名市镇内的聚居地及行政中心，位于索特拉河右岸上方的河阶台地上。当地传统上属下施蒂里亚地区，今属下萨瓦统计区（2014年1月前属萨维尼亚统计区）。面积2.1平方公里，2020年人口235人。",
+  "stats": {
+    "面积": "2.1 平方公里",
+    "人口": "235（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该聚居地在1645年和1646年曾被瘟疫摧毁，在其西北方与同市镇邻近聚居地之间的道路旁，立有一根带白色十字架的柱子以纪念此事。",
+  "timeline": [
+    {
+      "period": "1645—1646年",
+      "event": "聚居地连遭瘟疫摧毁，事后在村外道路旁立白色十字架柱纪念",
+      "source": "https://zh.wikipedia.org/wiki/索特拉河畔比斯特里察"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "白色十字架纪念柱",
+      "level": "纪念物",
+      "where": "聚居地西北方通往邻村的道路旁",
+      "desc": "为纪念1645、1646年瘟疫而立的带白色十字架的柱子。",
+      "source": "https://zh.wikipedia.org/wiki/索特拉河畔比斯特里察"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "索特拉河畔比斯特里察",
+      "url": "https://zh.wikipedia.org/wiki/索特拉河畔比斯特里察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

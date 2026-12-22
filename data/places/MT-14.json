@@ -1,0 +1,48 @@
+{
+  "adcode": "MT-14",
+  "name": "阿尔卜",
+  "alias": "Gharb",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.2021,
+    36.0673
+  ],
+  "status": "草稿",
+  "summary": "阿尔卜（L-Għarb）是马耳他的市镇，位于戈佐岛的最西端。市镇面积4.6平方公里，2019年人口数量为1,298人。",
+  "stats": {
+    "面积": "4.6 平方公里",
+    "人口": "1,298（2019 年）",
+    "邮政编码": "GRB"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔卜 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿尔卜",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Gharb"
+}

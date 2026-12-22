@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-ENG-102",
+  "name": "雷德卡-克利夫兰",
+  "alias": "Redcar and Cleveland",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.0203,
+    54.5518
+  ],
+  "status": "草稿",
+  "summary": "雷德卡-克利夫兰（）是英格兰名誉郡北约克郡的一个单一管理区。主要城市有雷德卡、萨尔泰本、吉斯伯勒。2001年人口为139,132。",
+  "stats": {
+    "人口": "139,132 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雷德卡-克利夫兰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9B%B7%E5%BE%B7%E5%8D%A1-%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

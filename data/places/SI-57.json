@@ -1,0 +1,66 @@
+{
+  "adcode": "SI-57",
+  "name": "伊德里亚",
+  "alias": "Idrija",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.0045,
+    45.9891
+  ],
+  "status": "草稿",
+  "summary": "伊德里亚是斯洛文尼亚西部伊德里亚市镇的城镇及行政中心。城镇面积为13.1平方公里，海拔高度334.5米，2022年人口数量为5878人。该镇在公元1497年发现汞矿，镇上的城堡建于1527年。",
+  "stats": {
+    "面积": "13.1 平方公里",
+    "人口": "5878（2022年）",
+    "海拔": "334.5 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "伊德里亚在公元1497年发现汞矿，镇上的城堡建于1527年。",
+  "timeline": [
+    {
+      "period": "1497年",
+      "event": "伊德里亚发现汞矿",
+      "source": "https://zh.wikipedia.org/wiki/伊德里亚"
+    },
+    {
+      "period": "1527年",
+      "event": "镇上的城堡建成",
+      "source": "https://zh.wikipedia.org/wiki/伊德里亚"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "伊德里亚城堡",
+      "level": "历史建筑",
+      "where": "伊德里亚镇上",
+      "desc": "建于1527年的城堡。",
+      "source": "https://zh.wikipedia.org/wiki/伊德里亚"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伊德里亚",
+      "url": "https://zh.wikipedia.org/wiki/伊德里亚",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-18-002",
+  "name": "埃斯波",
+  "alias": "Espoo",
+  "level": "city",
+  "parent": "FI-18",
+  "center": [
+    24.6683,
+    60.2409
+  ],
+  "status": "草稿",
+  "summary": "埃斯波（，；），芬兰城市，位于芬兰湾北岸，同赫尔辛基、万塔、考尼艾宁共同组成首都地区。双语城市芬兰语和瑞典语同为官方语言，埃斯波是人口数量仅次于赫尔辛基的芬兰第二大城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃斯波 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E6%96%AF%E6%B3%A2",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

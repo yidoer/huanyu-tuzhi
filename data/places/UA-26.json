@@ -1,0 +1,59 @@
+{
+  "adcode": "UA-26",
+  "name": "伊万诺-弗兰基夫斯克州",
+  "alias": "Ivano-Frankivsk Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    24.6194,
+    48.7011
+  ],
+  "status": "草稿",
+  "summary": "伊万诺-弗兰科夫斯克州位于乌克兰西部，州府为伊万诺-弗兰科夫斯克。面积 13,900 平方公里，2021 年人口 1,361,109 人，面积列第 22 位、人口第 13 位。此区域在 1920 至 1939 年间属于波兰的斯坦尼斯瓦乌夫省。",
+  "stats": {
+    "州府": "伊万诺-弗兰科夫斯克",
+    "面积": "13,900 平方公里（第 22 位）",
+    "人口": "1,361,109（2021 年，第 13 位）",
+    "成立": "1939 年 12 月 4 日（作为斯坦尼斯拉夫州）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "此区域在 1920 至 1939 年间属于波兰的斯坦尼斯瓦乌夫省。该州于 1939 年 12 月 4 日成立，当时称斯坦尼斯拉夫州。",
+  "timeline": [
+    {
+      "period": "1920—1939年",
+      "event": "此区域属于波兰的斯坦尼斯瓦乌夫省。",
+      "source": "https://zh.wikipedia.org/wiki/伊万诺-弗兰科夫斯克州"
+    },
+    {
+      "period": "1939年12月4日",
+      "event": "该州成立，当时称斯坦尼斯拉夫州。",
+      "source": "https://zh.wikipedia.org/wiki/伊万诺-弗兰科夫斯克州"
+    }
+  ],
+  "layout": "2020 年 7 月 18 日乌克兰行政区划改革后，伊万诺-弗兰科夫斯克州划分为 6 个区：伊万诺-弗兰科夫斯克区、卡卢什区、科洛梅亚区、科西夫区、纳德维尔纳区、韦尔霍维纳区，每个区再划分为若干市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊万诺-弗兰科夫斯克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伊万诺-弗兰科夫斯克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-025",
+  "name": "霍尔茨明登县",
+  "alias": "Holzminden",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    9.5514,
+    51.8806
+  ],
+  "status": "草稿",
+  "summary": "霍尔茨明登县（Landkreis Holzminden）是德国下萨克森州南部的一个县，首府霍尔茨明登。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "霍尔茨明登县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E5%B0%94%E8%8C%A8%E6%98%8E%E7%99%BB%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,54 @@
+{
+  "adcode": "SI-73",
+  "name": "科门",
+  "alias": "Komen",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.7543,
+    45.815
+  ],
+  "status": "草稿",
+  "summary": "科门是斯洛文尼亚西部的一个市镇，行政中心为科门，传统上属于斯洛文尼亚沿海地区。市镇面积为103平方公里，2021年人口数量为3631人。行政中心科门为聚居地，面积6.7平方公里，海拔273.1米，2013年人口642人。",
+  "stats": {
+    "面积": "103 平方公里（市镇）",
+    "人口": "3631（2021年）",
+    "行政中心人口": "642（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科门市镇",
+      "url": "https://zh.wikipedia.org/wiki/科门市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "科门 (斯洛文尼亚)",
+      "url": "https://zh.wikipedia.org/wiki/科门 (斯洛文尼亚)",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

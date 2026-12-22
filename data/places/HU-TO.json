@@ -1,0 +1,107 @@
+{
+  "adcode": "HU-TO",
+  "name": "Tolna",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    18.5643,
+    46.4778
+  ],
+  "status": "草稿",
+  "summary": "匈牙利南部的州，属南外多瑙统计区。面积 3,703 平方公里，人口 225,936（2015 年）。首府为塞克萨德，全州划分为 6 个区，下设 1 个州级市、10 个城镇、5 个大村和 93 个村庄。",
+  "stats": {
+    "首府": "塞克萨德",
+    "面积": "3,703 平方公里",
+    "人口": "225,936（2015 年）",
+    "区": "6 个",
+    "GDP": "5,920 亿匈牙利福林 / 19 亿欧元（2016 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "希蒙托尔尼奥",
+      "level": "城镇",
+      "where": "州内",
+      "desc": "条目图集题注以该镇的教堂与城堡远景作为州内首景。",
+      "source": "https://zh.wikipedia.org/wiki/托尔瑙州"
+    },
+    {
+      "name": "盖迈茨森林",
+      "level": "森林",
+      "where": "州内",
+      "desc": "条目图集题注列出的森林景观。",
+      "source": "https://zh.wikipedia.org/wiki/托尔瑙州"
+    },
+    {
+      "name": "塞克萨德市中心",
+      "level": "街区",
+      "where": "塞克萨德",
+      "desc": "条目图集题注列出的市容景观，即塞克萨德的加劳伊广场。",
+      "source": "https://zh.wikipedia.org/wiki/托尔瑙州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-TO-001",
+      "name": "博尼哈德区"
+    },
+    {
+      "adcode": "HU-TO-002",
+      "name": "栋博堡区"
+    },
+    {
+      "adcode": "HU-TO-003",
+      "name": "海吉哈特区"
+    },
+    {
+      "adcode": "HU-TO-004",
+      "name": "保克什区"
+    },
+    {
+      "adcode": "HU-TO-005",
+      "name": "塞克萨德区"
+    },
+    {
+      "adcode": "HU-TO-006",
+      "name": "陶马希区"
+    },
+    {
+      "adcode": "HU-TO-007",
+      "name": "托尔瑙区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "托尔瑙州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/托尔瑙州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

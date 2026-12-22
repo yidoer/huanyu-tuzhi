@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-HE-002",
+  "name": "达姆施塔特-迪堡县",
+  "alias": "Darmstadt-Dieburg",
+  "level": "city",
+  "parent": "DE-HE",
+  "center": [
+    8.7954,
+    49.8555
+  ],
+  "status": "草稿",
+  "summary": "达姆施塔特-迪堡县（）是德国黑森州达姆施塔特行政区的一个县，首府达姆施塔特。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "达姆施塔特-迪堡县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E5%A7%86%E6%96%BD%E5%A1%94%E7%89%B9-%E8%BF%AA%E5%A0%A1%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-SCT-004",
+  "name": "阿盖尔-比特",
+  "alias": "Argyll and Bute",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -5.4883,
+    56.1241
+  ],
+  "status": "草稿",
+  "summary": "阿盖尔和比特（，）是英国苏格兰地区的32个一级行政区之一。地处苏格兰西部，主要地域是苏格兰高地西南部以及苏格兰西海岸外的岛屿，面积上是苏格兰第二大的行政区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿盖尔-比特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E7%9B%96%E5%B0%94-%E6%AF%94%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

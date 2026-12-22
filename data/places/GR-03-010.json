@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-03-010",
+  "name": "雅典",
+  "alias": "Athens",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.7362,
+    37.9866
+  ],
+  "status": "草稿",
+  "summary": "雅典（，）是希腊首都，也是希腊最大的城市。雅典位于巴尔干半岛南端，三面环山，一面傍海，西南距爱琴海法利龙湾8公里，属温带地中海气候。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "雅典 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%85%B8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

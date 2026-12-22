@@ -1,0 +1,162 @@
+{
+  "adcode": "IT-01",
+  "name": "阿布鲁佐",
+  "alias": "Abruzzo",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    13.8548,
+    42.2275
+  ],
+  "status": "草稿",
+  "summary": "阿布鲁佐位于意大利中南部，东临亚得里亚海，北接马尔凯，西南邻拉齐奥，东南连莫利塞，1963 年从阿布鲁齐-莫利塞大区析置。面积约 1.08 万平方千米，人口约 131 万（2012 年），首府拉奎拉。全境三分之二为山地，亚平宁山脉贯穿其间，约三分之一面积为国家或区级公园。",
+  "stats": {
+    "首府": "拉奎拉",
+    "面积": "10,763 平方千米",
+    "人口": "约 130.8 万（2012 年 10 月）",
+    "下辖省份": "拉奎拉、泰拉莫、基耶蒂、佩斯卡拉 4 省",
+    "市镇数": "305 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "阿布鲁佐于 1963 年从原阿布鲁齐-莫利塞大区（Abruzzi e Molise）中划分出来，单独设为大区。「阿布鲁齐」一词则是指波旁王朝统治该地时，对近阿布鲁佐和远阿布鲁佐两地的合称。\n\n区内中世纪城镇和城堡资源丰富，特别是靠近拉奎拉的城镇享有「阿布鲁佐郡」之美称；大区风景优美、历史悠久，但大规模的旅游产业刚刚兴起。全区现分拉奎拉、泰拉莫、基耶蒂、佩斯卡拉四省，佩斯卡拉省是全区主要经济中心，也是全区最大的一个省，而基耶蒂省则是全区人口最多的省份。",
+  "timeline": [
+    {
+      "period": "波旁王朝时期",
+      "event": "「阿布鲁齐」成为对近阿布鲁佐和远阿布鲁佐两地的合称。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "period": "1963 年",
+      "event": "从阿布鲁齐-莫利塞大区中划分出来，单独设立阿布鲁佐大区。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "period": "2009 年",
+      "event": "佩斯卡拉主办地中海运动会，该项运动会由国际奥委会协办、每四年举行一次。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    }
+  ],
+  "layout": "全区总面积 10,794 平方千米，其中三分之二为山地，其余由缓坡和狭长平原组成，沿亚得里亚海岸线绵延 129 公里。亚平宁山脉贯穿阿布鲁佐，最高点为大萨索峰（海拔 2,914 米），主要河流有阿泰尔诺—佩斯卡拉河、桑戈罗河和特伦托河。全区有三分之一面积为国家级公园或区级公园，包括阿布鲁佐国家公园、桑戈罗国家公园等，被保护地区多棕熊、狼和羚羊等珍稀动植物。",
+  "customs": "大区以酿造葡萄酒著名，其中阿布鲁佐的蒙特普尔恰诺最为知名，同时也有机械、建材等工业生产。多山的地形使滑雪成为当地重要的运动传统，罗卡拉索、佩斯科-科斯坦佐和利维索多利三处滑雪场均曾举办阿尔卑斯滑雪赛和世界杯滑雪赛总决赛；大区亦拥有众多足球俱乐部，佩斯卡拉足球俱乐部现征战意大利乙级联赛，并曾有过参加甲级联赛的历史。",
+  "sights": [
+    {
+      "name": "阿布鲁佐国家公园",
+      "level": "国家公园",
+      "where": "亚平宁山脉阿布鲁佐段",
+      "desc": "大区境内的国家级公园，保护棕熊、狼和羚羊等珍稀动植物。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "name": "桑戈罗国家公园",
+      "level": "国家公园",
+      "where": "桑戈罗河流域",
+      "desc": "与阿布鲁佐国家公园并列的大区国家级公园。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "name": "大萨索峰",
+      "level": "山峰",
+      "where": "亚平宁山脉",
+      "desc": "海拔 2,914 米，为阿布鲁佐全区的最高点。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "name": "拉奎拉",
+      "level": "首府城市",
+      "where": "大区西部",
+      "desc": "大区首府，周边中世纪城镇与城堡集中，有「阿布鲁佐郡」之称。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "name": "罗卡拉索滑雪场",
+      "level": "滑雪场",
+      "where": "大区山地",
+      "desc": "世界级滑雪场之一，曾举办阿尔卑斯滑雪赛和世界杯滑雪赛总决赛。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "name": "佩斯卡拉",
+      "level": "城市",
+      "where": "亚得里亚海沿岸",
+      "desc": "佩斯卡拉省省会，全区主要经济中心，曾主办 2009 年地中海运动会。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    }
+  ],
+  "people": [
+    {
+      "name": "撒路斯提乌斯",
+      "era": "公元前 1 世纪",
+      "note": "古罗马历史学家，被列为阿布鲁佐的名人。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "name": "奥维德",
+      "era": "公元前 1 世纪至公元 1 世纪",
+      "note": "古罗马诗人，被列为阿布鲁佐的名人。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "name": "加布里埃尔·邓南遮",
+      "era": "19 至 20 世纪",
+      "note": "意大利作家，被列为阿布鲁佐的名人。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    },
+    {
+      "name": "贝奈戴托·克罗齐",
+      "era": "19 至 20 世纪",
+      "note": "意大利哲学家，被列为阿布鲁佐的名人。",
+      "source": "https://zh.wikipedia.org/wiki/阿布鲁佐大区"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "阿布鲁佐的蒙特普尔恰诺葡萄酒",
+      "note": "大区最知名的葡萄酒，酿造葡萄酒是当地著名产业。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "IT-01-001",
+      "name": "基耶蒂省"
+    },
+    {
+      "adcode": "IT-01-002",
+      "name": "拉奎拉"
+    },
+    {
+      "adcode": "IT-01-003",
+      "name": "佩斯卡拉省"
+    },
+    {
+      "adcode": "IT-01-004",
+      "name": "泰拉莫省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿布鲁佐大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿布鲁佐大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

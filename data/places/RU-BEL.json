@@ -1,0 +1,65 @@
+{
+  "adcode": "RU-BEL",
+  "name": "别尔哥罗德州",
+  "alias": "Belgorod Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    37.4907,
+    50.6708
+  ],
+  "status": "草稿",
+  "summary": "别尔哥罗德州位于俄罗斯西南部顿河—第聂伯河之间的丘陵，南部和西部与乌克兰接壤，属中央联邦管区。面积27,100平方公里，人口1,549,581（2016年），首府别尔哥罗德，距莫斯科695公里。",
+  "stats": {
+    "首府": "别尔哥罗德",
+    "面积": "27,100 平方公里",
+    "人口": "1,549,581（2016年）",
+    "距莫斯科": "695 公里",
+    "联邦管区": "中央联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "17世纪之交，该地区建成了一条坚实的军事设防线，延伸近800公里；因贵族压迫和税务负担而迁来的乌克兰哥萨克负责线路防御。在哥萨克酋长国（1659—1679）时期，更多哥萨克人在赫梅尔尼茨基起义（1648—1657）和相互间的战争中迁入该地区。别尔哥罗德由此成为军事和行政中心，其起源是俄罗斯南部边界的前哨。波尔塔瓦会战之后，彼得一世授予大别尔哥罗德的士兵团旗。\n\n2023年5月22日，俄罗斯入侵乌克兰期间，两支俄罗斯反对派武装组织自由俄罗斯军团和俄罗斯志愿军团进攻并占领州内少部分接近俄乌边境的领土，成立「别尔哥罗德人民共和国」，以戏仿俄罗斯在乌克兰境内成立的傀儡政权。5月23日俄罗斯政府声称已收复该地区，而自由俄罗斯军团的电报群帖子则显示其仍在当地继续活动。",
+  "timeline": [
+    {
+      "period": "17世纪之交",
+      "event": "当地建成延伸近800公里的军事设防线，别尔哥罗德成为军事和行政中心。",
+      "source": "https://zh.wikipedia.org/wiki/别尔哥罗德州"
+    },
+    {
+      "period": "1659—1679年",
+      "event": "哥萨克酋长国时期，更多哥萨克人在赫梅尔尼茨基起义及相互间战争中迁入该地区。",
+      "source": "https://zh.wikipedia.org/wiki/别尔哥罗德州"
+    },
+    {
+      "period": "2023年5月22日",
+      "event": "自由俄罗斯军团和俄罗斯志愿军团进攻并占领州内少部分接近俄乌边境的领土，成立「别尔哥罗德人民共和国」。",
+      "source": "https://zh.wikipedia.org/wiki/别尔哥罗德州"
+    }
+  ],
+  "layout": "州境位于俄罗斯西南部顿河—第聂伯河中间的丘陵，南部、西部与乌克兰接壤。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "别尔哥罗德州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/别尔哥罗德州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

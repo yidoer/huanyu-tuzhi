@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-54-008",
+  "name": "迪略",
+  "alias": "Dyrøy",
+  "level": "city",
+  "parent": "NO-54",
+  "center": [
+    17.6962,
+    69.0345
+  ],
+  "status": "草稿",
+  "summary": "迪略（，）是挪威特罗姆斯郡的市镇，行政中心为贝勒斯塔博滕村。市镇面积为288.64平方公里，2023年人口数量为1,056人，人口密度为3.8人/平方公里。",
+  "stats": {
+    "面积": "288.64 平方千米",
+    "人口": "1,056 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "迪略 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%AA%E7%95%A5",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

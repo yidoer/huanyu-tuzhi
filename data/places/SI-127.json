@@ -1,0 +1,65 @@
+{
+  "adcode": "SI-127",
+  "name": "新梅斯托",
+  "alias": "Novo mesto",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.1938,
+    45.7808
+  ],
+  "status": "草稿",
+  "summary": "新梅斯托是斯洛文尼亚南部新梅斯托城市市镇内的城市及其行政中心，与克罗地亚接壤，通常被视为下卡尼奥拉传统区域的经济与文化中心。面积33.286平方公里，2017年人口23,321人，海拔202米。",
+  "stats": {
+    "面积": "33.286 平方公里",
+    "人口": "23321（2017年）",
+    "海拔": "202 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "新梅斯托于1365年4月7日建立，创建者是哈布斯堡的奥地利大公鲁道夫四世，该镇的原名是「Rudolfswert」。在第一次世界大战及奥匈帝国分裂之后，该镇正式被称为「新梅斯托」，意为「新镇」。2006年4月7日，新梅斯托成为天主教新梅斯托教区的所在地，该教区是卢布尔雅那总教区的下属教区。",
+  "timeline": [
+    {
+      "period": "1365年",
+      "event": "奥地利大公鲁道夫四世建立该镇，原名 Rudolfswert",
+      "source": "https://zh.wikipedia.org/wiki/新梅斯托"
+    },
+    {
+      "period": "2006年",
+      "event": "新梅斯托成为天主教新梅斯托教区所在地",
+      "source": "https://zh.wikipedia.org/wiki/新梅斯托"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "梅拉尼娅·特朗普",
+      "era": "当代",
+      "note": "美国前第一夫人，1970年出生在新梅斯托。",
+      "source": "https://zh.wikipedia.org/wiki/新梅斯托"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "新梅斯托",
+      "url": "https://zh.wikipedia.org/wiki/新梅斯托",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

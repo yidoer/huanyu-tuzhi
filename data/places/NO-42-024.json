@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-024",
+  "name": "奥姆利",
+  "alias": "Åmli",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    8.339,
+    58.8039
+  ],
+  "status": "草稿",
+  "summary": "奥姆利（）是挪威阿格德尔郡的一个市镇，行政中心为奥姆利村。市镇面积为1,131平方公里，人口数量为1,836人（2020年），人口密度为每平方公里1.7人。",
+  "stats": {
+    "面积": "1,131 平方千米",
+    "人口": "1,836 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥姆利 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%A7%86%E5%88%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

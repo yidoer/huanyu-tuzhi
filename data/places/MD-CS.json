@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-CS",
+  "name": "克乌谢尼区",
+  "alias": "Causeni",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    29.3242,
+    46.649
+  ],
+  "status": "草稿",
+  "summary": "克乌谢尼区是摩尔多瓦东南部的一个区，东临德涅斯特河，南邻乌克兰。面积 821 平方公里，2004 年人口 90,612 人，首府克乌谢尼。现时东部有部分地区由德涅斯特河沿岸占领。",
+  "stats": {
+    "首府": "克乌谢尼",
+    "面积": "821 平方千米",
+    "人口": "90,612（2004 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克乌谢尼区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/克烏謝尼區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Causeni"
+}

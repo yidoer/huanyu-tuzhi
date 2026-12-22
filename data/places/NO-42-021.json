@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-021",
+  "name": "瓦勒",
+  "alias": "Valle",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    7.4321,
+    59.1647
+  ],
+  "status": "草稿",
+  "summary": "瓦勒（）是挪威阿格德尔郡的市镇，位于该国南部，面积1,264.74平方公里，镇上有水力发电站，2010年人口1,289，人口密度为每平方公里1.1人。",
+  "stats": {
+    "面积": "1,265 平方千米",
+    "人口": "1,289 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

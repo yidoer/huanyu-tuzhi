@@ -1,0 +1,199 @@
+{
+  "adcode": "HR-01",
+  "name": "萨格勒布县",
+  "alias": "Zagreb County",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    16.0626,
+    45.7607
+  ],
+  "status": "草稿",
+  "summary": "萨格勒布县环绕首都萨格勒布市，但该市为单独的领土单位，并不在县境之内，县治却设在萨格勒布市。面积 3,060 平方公里，2021 年人口 299,983 人，居民大多住在小型卫星城镇里。全国最大及最重要的萨格勒布国际机场位于县境。",
+  "stats": {
+    "县治": "萨格勒布（市本身不在县境内）",
+    "面积": "3,060 平方千米",
+    "人口": "299,983（2021 年）",
+    "下辖": "9 个城市、25 个市镇",
+    "HDI": "0.813（2017 年，各县第 7 位）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "萨格勒布县早先包括萨格勒布市，但在 1997 年萨格勒布市析出，并获得特别地位。尽管萨格勒布县在行政上及领土上与萨格勒布市分离，该县还是与萨格勒布市紧密联系。",
+  "timeline": [
+    {
+      "period": "1997年",
+      "event": "萨格勒布市自萨格勒布县析出，并获得特别地位。",
+      "source": "https://zh.wikipedia.org/wiki/薩格勒布縣"
+    }
+  ],
+  "layout": "县境环绕首都萨格勒布市：北接克拉皮纳-扎戈列县、萨格勒布市、瓦拉日丁县与科普里夫尼察-克里热夫齐县，东依别洛瓦尔-比洛戈拉县，南邻锡萨克-莫斯拉维纳县，西南为卡尔洛瓦茨县，西接斯洛文尼亚。全县下分 9 个城市和 25 个市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-01-001",
+      "name": "杜戈村"
+    },
+    {
+      "adcode": "HR-01-002",
+      "name": "Grad Ivanić Grad"
+    },
+    {
+      "adcode": "HR-01-003",
+      "name": "亚斯特雷巴斯科"
+    },
+    {
+      "adcode": "HR-01-004",
+      "name": "萨莫博尔"
+    },
+    {
+      "adcode": "HR-01-005",
+      "name": "Grad Sveta Nedelja"
+    },
+    {
+      "adcode": "HR-01-006",
+      "name": "圣伊万-泽利纳"
+    },
+    {
+      "adcode": "HR-01-007",
+      "name": "大戈里察"
+    },
+    {
+      "adcode": "HR-01-008",
+      "name": "弗尔博韦茨"
+    },
+    {
+      "adcode": "HR-01-009",
+      "name": "扎普雷希奇"
+    },
+    {
+      "adcode": "HR-01-010",
+      "name": "贝代尼察"
+    },
+    {
+      "adcode": "HR-01-011",
+      "name": "Općina Bistra"
+    },
+    {
+      "adcode": "HR-01-012",
+      "name": "布尔茨科夫利亚尼"
+    },
+    {
+      "adcode": "HR-01-013",
+      "name": "布尔多韦茨"
+    },
+    {
+      "adcode": "HR-01-014",
+      "name": "Općina Dubrava"
+    },
+    {
+      "adcode": "HR-01-015",
+      "name": "Općina Dubravica"
+    },
+    {
+      "adcode": "HR-01-016",
+      "name": "法尔卡舍瓦茨"
+    },
+    {
+      "adcode": "HR-01-017",
+      "name": "Općina Gradec"
+    },
+    {
+      "adcode": "HR-01-018",
+      "name": "亚科夫列"
+    },
+    {
+      "adcode": "HR-01-019",
+      "name": "克林查村"
+    },
+    {
+      "adcode": "HR-01-020",
+      "name": "克洛什塔尔-伊万尼奇"
+    },
+    {
+      "adcode": "HR-01-021",
+      "name": "克拉瓦尔斯科"
+    },
+    {
+      "adcode": "HR-01-022",
+      "name": "克拉希奇"
+    },
+    {
+      "adcode": "HR-01-023",
+      "name": "Općina Križ"
+    },
+    {
+      "adcode": "HR-01-024",
+      "name": "Općina Luka"
+    },
+    {
+      "adcode": "HR-01-025",
+      "name": "玛丽亚戈里察"
+    },
+    {
+      "adcode": "HR-01-026",
+      "name": "Općina Orle"
+    },
+    {
+      "adcode": "HR-01-027",
+      "name": "皮萨罗维纳"
+    },
+    {
+      "adcode": "HR-01-028",
+      "name": "波库普斯科"
+    },
+    {
+      "adcode": "HR-01-029",
+      "name": "Općina Preseka"
+    },
+    {
+      "adcode": "HR-01-030",
+      "name": "Općina Pušća"
+    },
+    {
+      "adcode": "HR-01-031",
+      "name": "Općina Rakovec"
+    },
+    {
+      "adcode": "HR-01-032",
+      "name": "鲁格维察"
+    },
+    {
+      "adcode": "HR-01-033",
+      "name": "斯图普尼克"
+    },
+    {
+      "adcode": "HR-01-034",
+      "name": "Općina Žumberak"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨格勒布县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/薩格勒布縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

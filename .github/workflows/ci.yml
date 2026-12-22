@@ -53,6 +53,16 @@ jobs:
       - name: 站点点名的资源必须都在（否则线上是静默 404）
         run: uv run python check_deployable.py
 
+      - name: 实物图引用无死链
+        # 图片转 WebP 后 images[].src 指向 .webp；这里断言每个站内图片引用都在磁盘上。
+        # 只做「引用存在」检查（--check 不依赖 pillow），不重新编码，CI 保持轻量。
+        run: uv run python optimize_images.py --check
+
+      - name: 只读 API 回归（外部程序拿到的口径）
+        # api.py 与页面渲染互不相干，但它是「网站 → 数据源」那一步的口径，
+        # 字段或路由改坏时页面不会报错，只能靠 check_api.py 拦住。
+        run: uv run python check_api.py
+
       - name: 抽检来源覆盖（报告性质）
         # qa_sources.py 用非零退出码报告发现的问题，但它是质量报告而非门禁，不阻断 CI。
         # tee 同时写进日志与文件，文件随后作为 artifact 上传。

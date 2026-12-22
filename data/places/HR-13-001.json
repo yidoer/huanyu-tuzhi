@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-13-001",
+  "name": "本科瓦茨",
+  "alias": "Grad Benkovac",
+  "level": "city",
+  "parent": "HR-13",
+  "center": [
+    15.6554,
+    44.0265
+  ],
+  "status": "草稿",
+  "summary": "本科瓦茨（）是克罗地亚南部扎达尔县的城市。该市距离县府扎达尔30公里，辖区面积为514.5平方公里，2021年人口数量为9,680人。",
+  "stats": {
+    "面积": "514.5 平方千米",
+    "人口": "9,680 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "本科瓦茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9C%AC%E7%A7%91%E7%93%A6%E8%8C%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

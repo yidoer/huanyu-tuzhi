@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-025",
+  "name": "克勒德斯赫拉",
+  "alias": "Krødsherad",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    9.6676,
+    60.198
+  ],
+  "status": "草稿",
+  "summary": "克勒德斯赫拉（）是挪威布斯克吕郡的市镇，行政中心为努勒松村。市镇面积为375平方公里，人口数量为2,201人（2004年），人口密度为每平方公里6人。",
+  "stats": {
+    "面积": "375 平方千米",
+    "人口": "2,201 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克勒德斯赫拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%8B%92%E5%BE%B7%E6%96%AF%E8%B5%AB%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,53 @@
+{
+  "adcode": "SI-35",
+  "name": "多布罗夫尼克",
+  "alias": "Dobrovnik",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.3469,
+    46.651
+  ],
+  "status": "草稿",
+  "summary": "多布罗夫尼克是斯洛文尼亚多布罗夫尼克市镇的村庄及其行政中心，位于普雷克穆列地区，临近匈牙利边境，当地有一个重要的匈牙利人族群。面积19.1平方公里，2002年人口933人，海拔172.3米。",
+  "stats": {
+    "面积": "19.1 平方公里",
+    "人口": "933（2002年）",
+    "海拔": "172.3 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "多布罗夫尼克在1322年的书面资料中拼写为“Dobronok”，另有“Dobronuk”（1322/35年）、Drobronak（1323年）和Dabronuk（1323年）等拼法。这个名字的早期斯拉夫语形式是“*Dǫbrovъnikъ”，源自“*dǫbrova”，意为橡树林、落叶树林。",
+  "timeline": [
+    {
+      "period": "1322年",
+      "event": "以“Dobronok”之名首次见于书面资料",
+      "source": "https://zh.wikipedia.org/wiki/多布罗夫尼克"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多布罗夫尼克",
+      "url": "https://zh.wikipedia.org/wiki/多布罗夫尼克",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

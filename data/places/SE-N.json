@@ -1,0 +1,87 @@
+{
+  "adcode": "SE-N",
+  "name": "哈兰省",
+  "alias": "Hallands län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    12.842,
+    56.9601
+  ],
+  "status": "草稿",
+  "summary": "哈兰省位于瑞典西海岸，西面是卡特加特海湾，与西约塔兰省、延雪平省、克鲁努贝里省和斯科讷省相邻。面积 5454 平方千米，2006 年人口 28.89 万，人口密度每平方千米 53 人。首府哈尔姆斯塔德。",
+  "stats": {
+    "首府": "哈尔姆斯塔德",
+    "面积": "5454 平方千米（全国第 19 位）",
+    "人口": "288,859（2006 年 12 月 31 日，全国第 7 位）",
+    "人口密度": "每平方千米 53 人",
+    "建立时间": "1719 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1719 年",
+      "event": "哈兰省设立。",
+      "source": "https://zh.wikipedia.org/wiki/哈兰省"
+    }
+  ],
+  "layout": "全省划分为 6 个市镇：孔斯巴卡、瓦尔贝里、法尔肯贝里、哈尔姆斯塔德、拉霍尔姆与许尔特。西面是卡特加特海湾，并与西约塔兰省、延雪平省、克鲁努贝里省和斯科讷省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-N-001",
+      "name": "法尔肯贝里"
+    },
+    {
+      "adcode": "SE-N-002",
+      "name": "哈尔姆斯塔德"
+    },
+    {
+      "adcode": "SE-N-003",
+      "name": "许尔特市镇"
+    },
+    {
+      "adcode": "SE-N-004",
+      "name": "孔斯巴卡市镇"
+    },
+    {
+      "adcode": "SE-N-005",
+      "name": "拉霍尔姆"
+    },
+    {
+      "adcode": "SE-N-006",
+      "name": "瓦尔贝里"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哈兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/哈兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

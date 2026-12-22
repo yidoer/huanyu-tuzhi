@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-HR-012",
+  "name": "斯洛尼姆",
+  "alias": "Slonim",
+  "level": "city",
+  "parent": "BY-HR",
+  "center": [
+    25.2645,
+    53.0715
+  ],
+  "status": "草稿",
+  "summary": "斯洛尼姆是白俄罗斯的城市，位于格罗德诺东南143公里，由格罗德诺州负责管辖，海拔高度156米，始建于1102年，是热门的旅游地点，2025年人口48,402。",
+  "stats": {
+    "人口": "48,402 人（2025年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯洛尼姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%B4%9B%E5%B0%BC%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

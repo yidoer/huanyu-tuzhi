@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-030",
+  "name": "考文垂",
+  "alias": "Coventry",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.5195,
+    52.4171
+  ],
+  "status": "草稿",
+  "summary": "考文垂（），或译科芬翠、-{zh-cn:科芬特里、高云地利;zh-hk:考文垂、科芬特里;zh-tw:考文垂、高云地利;}-，为英格兰西米德兰兹区域西米德兰郡的城市，根据2021年人口普查，该城及其都会区有345,324人，在英格兰各城市间位居第9，在英国各城市间位居第12。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "考文垂 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%83%E6%96%87%E5%9E%82",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

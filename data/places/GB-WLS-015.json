@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-WLS-015",
+  "name": "纽波特",
+  "alias": "Newport",
+  "level": "city",
+  "parent": "GB-WLS",
+  "center": [
+    -2.9656,
+    51.5797
+  ],
+  "status": "草稿",
+  "summary": "纽波特（；，）是威尔士的第三大城，仅次于卡迪夫和斯旺西，位于威尔士东南，靠近英格兰，阿斯克河（Usk）流经城市的市中心。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "纽波特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E6%B3%A2%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

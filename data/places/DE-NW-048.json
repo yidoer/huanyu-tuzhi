@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-048",
+  "name": "亚琛城市区",
+  "alias": "Städteregion Aachen",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    6.2168,
+    50.7283
+  ],
+  "status": "草稿",
+  "summary": "亚琛城市区（）是北莱茵-威斯特法伦州西部的一个县级，于2009年10月21日由亚琛县和亚琛市合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "亚琛城市区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%90%9B%E5%9F%8E%E5%B8%82%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,66 @@
+{
+  "adcode": "EE-86",
+  "name": "沃鲁县",
+  "alias": "Võru maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    26.9262,
+    57.7493
+  ],
+  "status": "草稿",
+  "summary": "沃鲁县是爱沙尼亚东南部的一个县，北邻珀尔瓦县和佩普西湖，西邻瓦尔加县，东邻俄罗斯，南邻拉脱维亚。面积 2,773.14 平方千米，为温带季节性气候；2021 年人口 35,317 人。首府沃鲁。",
+  "stats": {
+    "首府": "沃鲁",
+    "面积": "2,773.14 平方千米",
+    "人口": "35,317（2021 年）",
+    "位置": "东邻俄罗斯，南邻拉脱维亚，北邻珀尔瓦县和佩普西湖",
+    "市镇数": "5（1 个城市型、4 个乡村型）"
+  },
+  "climate": {
+    "气候类型": "温带季节性气候"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "沃鲁县位于爱沙尼亚东南部，北邻珀尔瓦县和佩普西湖，西邻瓦尔加县，东邻俄罗斯，南邻拉脱维亚，首府为沃鲁。全县划分为一个城市型市镇（沃鲁市，2018 年人口 12,242 人，面积 14 平方千米）和 4 个乡村型市镇：安茨拉（4,606 人，410 平方千米）、勒乌格（5,551 人，934 平方千米）、塞托马（3,556 人，461 平方千米）、沃鲁市镇（10,942 人，954 平方千米）。",
+  "customs": "条目在县名处并录沃罗语（võro）写法 Võro maakund。",
+  "sights": [
+    {
+      "name": "韦梅拉庄园",
+      "level": "庄园",
+      "where": "韦梅拉",
+      "desc": "条目信息框图所载韦梅拉庄园主楼的正面。",
+      "source": "https://zh.wikipedia.org/wiki/沃鲁县"
+    },
+    {
+      "name": "卢哈沼泽",
+      "level": "沼泽",
+      "where": "勒乌格市镇",
+      "desc": "条目所载沃鲁县勒乌格市镇里的卢哈沼泽。",
+      "source": "https://zh.wikipedia.org/wiki/沃鲁县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃鲁县",
+      "url": "https://zh.wikipedia.org/wiki/沃鲁县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

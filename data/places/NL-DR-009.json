@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-DR-009",
+  "name": "中德伦特",
+  "alias": "Midden-Drenthe",
+  "level": "city",
+  "parent": "NL-DR",
+  "center": [
+    6.5427,
+    52.8674
+  ],
+  "status": "草稿",
+  "summary": "中德伦特（，）是荷兰德伦特省的一个市镇，位于荷兰东北部。中德伦特设立于1998年，由原市镇拜伦（Beilen）、斯米尔德（Smilde）与韦斯特博克（Westerbork）合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "中德伦特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%BE%B7%E4%BC%A6%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

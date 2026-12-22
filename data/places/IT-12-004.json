@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-12-004",
+  "name": "库内奥省",
+  "alias": "Cuneo",
+  "level": "city",
+  "parent": "IT-12",
+  "center": [
+    7.5881,
+    44.477
+  ],
+  "status": "草稿",
+  "summary": "库内奥省（）是意大利皮埃蒙特大区的一个省。面积6,902平方公里，2016年时人口590,309人。首府库内奥。下分250个市镇。",
+  "stats": {
+    "面积": "6,902 平方千米",
+    "人口": "590,309 人（2016年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库内奥省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%93%E5%86%85%E5%A5%A5%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

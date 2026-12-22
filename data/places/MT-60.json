@@ -1,0 +1,107 @@
+{
+  "adcode": "MT-60",
+  "name": "瓦莱塔",
+  "alias": "Valletta",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.5136,
+    35.8982
+  ],
+  "status": "草稿",
+  "summary": "瓦莱塔是马耳他首都，位于马耳他岛东南部的半岛上，西临马尔萨姆谢特港、东临格兰德港。面积0.61平方公里，是欧盟面积最小的首都，欧洲最南端的首都之一。城市由医院骑士团于16世纪兴建，以骑士团大团长让·帕里索·德·瓦莱特命名，1980年列为世界遗产。",
+  "stats": {
+    "面积": "0.61 平方公里",
+    "人口": "6,966（2011 年 3 月）",
+    "海拔": "56 米"
+  },
+  "climate": {
+    "气候类型": "地中海气候",
+    "总体特征": "夏季炎热干燥，冬季温和潮湿，年平均气温略高于19°C；冬季气温受周边海水影响相当温和。"
+  },
+  "admin": "",
+  "history": "瓦莱塔所在的半岛在阿拉伯统治时期被称为Xagħret Mewwija或Ħal Newwija，意为避风港；拥有这块土地的家族叫做Sceberras，半岛也因此改称Sciberras。1565年马耳他大围攻获胜后，骑士团大团长让·德·瓦莱特着手在Sceberras半岛上建造新的要塞城市，1566年3月28日奠基，教皇庇护五世派建筑师参与设计，西班牙的腓力二世提供大量资金。拉帕雷利以矩形网格取代马耳他原有的中世纪风格，大街从城门中央延伸至圣埃尔莫要塞。1571年3月18日，瓦莱塔被确认为马耳他的首都。\n\n1798年拿破仑率法军入侵马耳他岛并驱逐骑士团，1800年9月法国驻军向英国投降。英国统治时期进行了一系列市政建设，1883年连接马耳他和姆迪纳的铁路开通，1931年铁路关闭。二战期间瓦莱塔遭遇德国和意大利空军多次空袭，破坏严重，城门附近的皇家歌剧院被炸成废墟。1980年瓦莱塔被联合国教科文组织列为世界遗产，2018年成为欧洲文化之都。",
+  "timeline": [
+    {
+      "period": "1566年3月28日",
+      "event": "瓦莱特团长为新城市奠基",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱塔"
+    },
+    {
+      "period": "1571年3月18日",
+      "event": "瓦莱塔被确认为马耳他的首都",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱塔"
+    },
+    {
+      "period": "1798年",
+      "event": "拿破仑率法军入侵马耳他岛，驱逐医院骑士团",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱塔"
+    },
+    {
+      "period": "1980年",
+      "event": "瓦莱塔被联合国教科文组织列为世界遗产",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱塔"
+    }
+  ],
+  "layout": "瓦莱塔建在伸入两港之间的半岛上，西面是马尔萨姆谢特港，东面是格兰德港。城内街道与广场自16世纪中叶的巴洛克式风格延伸至现代主义风格，最富历史意义的建筑是圣约翰教堂，大教长宫建于1571年至1574年。碉堡改设为公园，供游人观赏海港与马耳他岛景色；货物起卸区设在马尔萨，邮轮客运站则设于旧海堤沿线。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣若望副主教座堂",
+      "level": "主教座堂",
+      "where": "瓦莱塔城内",
+      "desc": "原为马耳他骑士团的修道院教堂，藏有卡拉瓦乔唯一签名作品及其最大画作。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱塔"
+    },
+    {
+      "name": "大教长宫",
+      "level": "宫殿",
+      "where": "瓦莱塔城内",
+      "desc": "建于1571年至1574年，原为骑士团大教长的居所，也曾作为马耳他国会所在地，现为总统办公室所在地。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱塔"
+    },
+    {
+      "name": "下巴拉卡花园",
+      "level": "花园",
+      "where": "瓦莱塔半岛东侧",
+      "desc": "位于城市临海一侧的巴洛克式花园，可俯瞰格兰德港。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱塔"
+    },
+    {
+      "name": "皇家歌剧院遗址",
+      "level": "战争遗址",
+      "where": "城市之门附近",
+      "desc": "二战空袭中被炸成废墟，是瓦莱塔战争创伤的著名见证。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱塔"
+    }
+  ],
+  "people": [
+    {
+      "name": "让·帕里索·德·瓦莱特",
+      "era": "16世纪",
+      "note": "医院骑士团大团长，1565年马耳他大围攻的指挥者，瓦莱塔城以其命名；1568年8月21日病逝，后葬于圣若望大教堂。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱塔"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦莱塔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦莱塔",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

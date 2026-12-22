@@ -1,0 +1,284 @@
+{
+  "adcode": "GB-SCT",
+  "name": "苏格兰",
+  "alias": "Scotland",
+  "level": "province",
+  "parent": "826",
+  "center": [
+    -4.1814,
+    56.8378
+  ],
+  "status": "草稿",
+  "summary": "苏格兰古称阿尔巴，是联合王国四个构成国之一，位于大不列颠岛北部、英格兰之北，北东西三面濒临大西洋、北海和爱尔兰海，由约 790 多个岛屿组成，以花呢格纹、风笛音乐、畜牧业与威士忌闻名。面积 80,231 平方千米，人口约 544 万（2022 年），首府爱丁堡，最大城市格拉斯哥。",
+  "stats": {
+    "首府": "爱丁堡",
+    "面积": "80,231 平方千米（陆地 77,901 平方千米）",
+    "人口": "5,439,842（2022 年普查）",
+    "官方语言": "英语、低地苏格兰语、苏格兰盖尔语、英国手语",
+    "最大城市": "格拉斯哥"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上，苏格兰的文字记载大多源自古罗马占据大不列颠岛时期的纪录。当时英格兰和威尔士是罗马帝国的一个省份，称为不列颠尼亚；不列颠尼亚之北（也就是现今苏格兰的部分）被称为加勒多尼亚，不被古罗马管辖，是皮克特人居住的地区。公元 5 世纪，爱尔兰北部的盖尔人（凯尔特人的一支）移居苏格兰，曾在阿盖尔-比特地区建立达尔里阿达王国，此后向东扩张到阿瑟尔森林和厄恩河谷，向北扩张到埃尔金地区。843 年达尔里阿达国王麦卡尔平兼任皮克特王国的国王，建立阿尔巴王国，王号为肯尼思一世。此后苏格兰王国历经亚尔宾王朝、邓凯尔德王朝、莫瑞王朝、斯韦尔王朝、巴里奥王朝、英格兰占领、布鲁斯王朝以及斯图亚特王朝统治，至 1707 年与英格兰王国合并成为大不列颠王国后不复存在。\n\n苏格兰与英格兰的结合起始于 1603 年，当时原本的苏格兰国王詹姆士六世继位成为英格兰国王，世称英格兰的詹姆士一世，并将原本属于他名下的苏格兰王国与英格兰合并成为共主邦联。1707 年 5 月 1 日联合法案通过，苏格兰正式与英格兰合并为一个国家，成为大不列颠王国，合并前原本的苏格兰国会于 3 月 26 日解散，与英格兰议会合并为单一的「大不列颠国会」。1998 年，时任首相布莱尔领导的工党政府根据 1997 年通过的公民投票决议公布了苏格兰法案，确定恢复消失了接近三百年的苏格兰议会，新议会拥有大部分地方事务的治理权，议会新址选在爱丁堡市区内的圣鲁德，新议会大楼由出身加泰罗尼亚的建筑师恩里克·米拉列斯设计，2004 年 9 月正式启用。\n\n2014 年 9 月 18 日，苏格兰就是否脱离大不列颠及北爱尔兰联合王国举行的公投被否决，投票结果为 55% 的选民反对、45% 的选民支持。但 2016 年 6 月 23 日英国去留欧盟公投结果决定脱离欧盟，严重冲击苏格兰的利益，独立声浪因而再起；2021 年 5 月的苏格兰议会选举中，苏格兰民族党在 129 个议席中取得 64 席，加上同样支持独立的绿党，独立派在苏格兰议会成为大多数。",
+  "timeline": [
+    {
+      "period": "843 年",
+      "event": "达尔里阿达国王麦卡尔平兼任皮克特王国国王，建立阿尔巴王国，王号肯尼思一世。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "period": "1603 年",
+      "event": "苏格兰国王詹姆士六世继位为英格兰国王，苏格兰与英格兰成为共主邦联。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "period": "1707 年 5 月 1 日",
+      "event": "联合法案通过，苏格兰与英格兰合并为大不列颠王国。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "period": "1998 年",
+      "event": "苏格兰法案公布，确定恢复消失了接近三百年的苏格兰议会。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "period": "2004 年 9 月",
+      "event": "由恩里克·米拉列斯设计的苏格兰议会大楼正式启用。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "period": "2014 年 9 月 18 日",
+      "event": "苏格兰独立公投以 45% 支持、55% 反对被否决。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    }
+  ],
+  "layout": "苏格兰位于大不列颠岛北部，南边为英格兰，北、东、西三面濒临大西洋、北海和爱尔兰海。西岸高峻曲折，多峡湾；东岸沿海分布有平原。周遭有设德兰、奥克尼、赫布里底三个群岛以及马尔岛、艾拉岛与阿伦岛等岛屿，海岸线总长 3,700 公里。全境多高地，尤其以北部为主，这块区域又称苏格兰高地，冰河切凿的地形崎岖严寒，是欧洲人口最少的地方，北部高地海拔在 600 至 1,000 米之间；格兰扁山脉的本尼维斯山海拔 1,343 米，为英国最高峰，山间多小型构造湖。南部高地面积极小，海拔一般不超过 600 米，河谷区有局部平原；南部的中央低地为一裂谷，形成克莱德河、泰河等河谷地，南北宽约 50 公里，土壤肥沃、煤铁丰富，为苏格兰大部分人口和城镇集中区。今日全境含周遭离岛共分为 32 个统一管理区，1996 年 4 月 1 日起使用；境内有格拉斯哥、爱丁堡、亚伯丁、邓迪、因弗内斯、斯特灵六个指定市。",
+  "customs": "苏格兰的气候温湿，1 月平均气温 4℃ 左右，7 月 14℃ 左右，东海岸年降水量约 600 毫米，西海岸可达 1,500 至 2,000 毫米，秋季常有暴风雨或暴风雪。语言上英语、低地苏格兰语、苏格兰盖尔语与英国手语同为官方语言，低地苏格兰语和苏格兰盖尔语均为欧洲区域或少数民族语言宪章体系下官方认可的地方语言。宗教方面，2022 年 51.1% 人口无宗教信仰，基督教占 38.8%（其中苏格兰教会 20.4%、罗马天主教 13.3%、其他 5.1%），伊斯兰教占 2.2%。货币上苏格兰使用英格兰银行发行的英镑，但苏格兰皇家银行、苏格兰银行及克莱兹代尔银行也发行各自的货币，这些纸币在英格兰部分地区尚可使用，海外绝大多数地区不接受换汇。",
+  "sights": [
+    {
+      "name": "本尼维斯山",
+      "level": "山峰",
+      "where": "格兰扁山脉",
+      "desc": "海拔 1,343 米，为英国最高峰。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "name": "苏格兰高地",
+      "level": "高地地区",
+      "where": "苏格兰北部",
+      "desc": "冰河切凿的地形崎岖严寒，是欧洲人口最少的地方，海拔在 600 至 1,000 米之间。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "name": "爱丁堡",
+      "level": "首府城市",
+      "where": "苏格兰东南部",
+      "desc": "首府与历史上的苏格兰王国首都、文化古都，18 世纪成为苏格兰启蒙运动的中心，也是欧洲较大的金融中心之一。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "name": "格拉斯哥",
+      "level": "城市",
+      "where": "苏格兰中西部",
+      "desc": "苏格兰第一大港与第一大商业中心，大格拉斯哥区域的中心城市。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "name": "亚伯丁",
+      "level": "港口城市",
+      "where": "苏格兰东北部北海海岸",
+      "desc": "北海原油开采的基地，有「欧洲的石油首都」之称。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "name": "斯特灵",
+      "level": "要塞古城",
+      "where": "苏格兰中部",
+      "desc": "位于苏格兰正中位置的古老要塞城市，曾经是苏格兰王国的首都。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    }
+  ],
+  "people": [
+    {
+      "name": "亚当·斯密",
+      "era": "18 世纪",
+      "note": "经济学家，被列为苏格兰名人。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "name": "詹姆斯·瓦特",
+      "era": "18 至 19 世纪",
+      "note": "发明家，被列为苏格兰名人。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "name": "詹姆斯·马克士威",
+      "era": "19 世纪",
+      "note": "物理学家，被列为苏格兰名人。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    },
+    {
+      "name": "罗伯特·伯恩斯",
+      "era": "18 世纪",
+      "note": "诗人，被列为苏格兰名人。",
+      "source": "https://zh.wikipedia.org/wiki/苏格兰"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GB-SCT-001",
+      "name": "Aberdeen City"
+    },
+    {
+      "adcode": "GB-SCT-002",
+      "name": "阿伯丁郡"
+    },
+    {
+      "adcode": "GB-SCT-003",
+      "name": "Angus"
+    },
+    {
+      "adcode": "GB-SCT-004",
+      "name": "阿盖尔-比特"
+    },
+    {
+      "adcode": "GB-SCT-005",
+      "name": "City of Edinburgh"
+    },
+    {
+      "adcode": "GB-SCT-006",
+      "name": "克拉克曼南郡"
+    },
+    {
+      "adcode": "GB-SCT-007",
+      "name": "邓弗里斯-加洛韦"
+    },
+    {
+      "adcode": "GB-SCT-008",
+      "name": "Dundee City"
+    },
+    {
+      "adcode": "GB-SCT-009",
+      "name": "东艾尔郡"
+    },
+    {
+      "adcode": "GB-SCT-010",
+      "name": "东邓巴顿郡"
+    },
+    {
+      "adcode": "GB-SCT-011",
+      "name": "东洛锡安"
+    },
+    {
+      "adcode": "GB-SCT-012",
+      "name": "东伦弗鲁郡"
+    },
+    {
+      "adcode": "GB-SCT-013",
+      "name": "福尔柯克"
+    },
+    {
+      "adcode": "GB-SCT-014",
+      "name": "法夫"
+    },
+    {
+      "adcode": "GB-SCT-015",
+      "name": "Glasgow City"
+    },
+    {
+      "adcode": "GB-SCT-016",
+      "name": "高地"
+    },
+    {
+      "adcode": "GB-SCT-017",
+      "name": "因弗克莱德"
+    },
+    {
+      "adcode": "GB-SCT-018",
+      "name": "中洛锡安"
+    },
+    {
+      "adcode": "GB-SCT-019",
+      "name": "马里"
+    },
+    {
+      "adcode": "GB-SCT-020",
+      "name": "Na h-Eileanan Siar"
+    },
+    {
+      "adcode": "GB-SCT-021",
+      "name": "北艾尔郡"
+    },
+    {
+      "adcode": "GB-SCT-022",
+      "name": "北拉纳克郡"
+    },
+    {
+      "adcode": "GB-SCT-023",
+      "name": "Orkney Islands"
+    },
+    {
+      "adcode": "GB-SCT-024",
+      "name": "珀斯-金罗斯"
+    },
+    {
+      "adcode": "GB-SCT-025",
+      "name": "伦弗鲁郡"
+    },
+    {
+      "adcode": "GB-SCT-026",
+      "name": "苏格兰边区"
+    },
+    {
+      "adcode": "GB-SCT-027",
+      "name": "Shetland Islands"
+    },
+    {
+      "adcode": "GB-SCT-028",
+      "name": "南艾尔郡"
+    },
+    {
+      "adcode": "GB-SCT-029",
+      "name": "南拉纳克郡"
+    },
+    {
+      "adcode": "GB-SCT-030",
+      "name": "斯特灵"
+    },
+    {
+      "adcode": "GB-SCT-031",
+      "name": "西邓巴顿郡"
+    },
+    {
+      "adcode": "GB-SCT-032",
+      "name": "西洛锡安"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM1（Eurostat- European Commission，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "苏格兰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/苏格兰",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

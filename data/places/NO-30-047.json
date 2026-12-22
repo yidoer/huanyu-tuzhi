@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-047",
+  "name": "希普特沃特",
+  "alias": "Skiptvet",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    11.1525,
+    59.4798
+  ],
+  "status": "草稿",
+  "summary": "希普特沃特（）是挪威东福尔郡的一个市镇，行政中心为。市镇面积为101平方公里，2004年人口数量为3,336人。希普特沃特于1838年1月1日成为市镇，境内有希普特沃特教堂。",
+  "stats": {
+    "面积": "101 平方千米",
+    "人口": "3,336 人（2004年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "希普特沃特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E6%99%AE%E7%89%B9%E6%B2%83%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

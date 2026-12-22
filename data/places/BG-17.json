@@ -1,0 +1,86 @@
+{
+  "adcode": "BG-17",
+  "name": "拉兹格勒州",
+  "alias": "Razgrad",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    26.567,
+    43.6444
+  ],
+  "status": "草稿",
+  "summary": "拉兹格勒州位于保加利亚东北部。全州面积 2,637 平方公里，2006 年人口 152,417 人，人口密度每平方公里 61.7 人。州府为拉兹格勒，下分 7 个市镇；该州过半数居民信奉伊斯兰教。",
+  "stats": {
+    "首府": "拉兹格勒",
+    "面积": "2,637 平方公里",
+    "人口": "152,417（2006 年）",
+    "人口密度": "61.7 人/平方公里",
+    "市镇": "7 个",
+    "车牌省码": "PP"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚东北部。全州面积 2,637 平方公里，人口密度每平方公里 61.7 人，下设 7 个市镇，州府为拉兹格勒。条目所载时区为欧洲东部时间（UTC+2，夏令时 UTC+3），车牌省码为 PP。",
+  "customs": "该州过半数居民信奉伊斯兰教。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-17-001",
+      "name": "伊斯佩里赫"
+    },
+    {
+      "adcode": "BG-17-002",
+      "name": "库勃拉特"
+    },
+    {
+      "adcode": "BG-17-003",
+      "name": "洛兹尼察"
+    },
+    {
+      "adcode": "BG-17-004",
+      "name": "拉兹格勒"
+    },
+    {
+      "adcode": "BG-17-005",
+      "name": "Samuil"
+    },
+    {
+      "adcode": "BG-17-006",
+      "name": "Tsar Kaloyan"
+    },
+    {
+      "adcode": "BG-17-007",
+      "name": "Zavet"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "拉兹格勒州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/拉兹格勒州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

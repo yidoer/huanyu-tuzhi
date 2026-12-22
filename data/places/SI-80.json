@@ -1,0 +1,69 @@
+{
+  "adcode": "SI-80",
+  "name": "克拉尼斯卡戈拉",
+  "alias": "Kranjska Gora",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.8462,
+    46.4605
+  ],
+  "status": "草稿",
+  "summary": "克拉尼斯卡戈拉是斯洛文尼亚西北部同名市镇的城镇及行政中心，位于上卡尼奥拉地区的萨瓦多林卡河上，靠近奥地利和意大利边界。城镇面积44.7平方公里，2012年人口1452人，海拔806.3米。",
+  "stats": {
+    "面积": "44.7 平方公里",
+    "人口": "1452（2012年）",
+    "海拔": "806.3 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "克拉尼斯卡戈拉每年举办高山滑雪世界杯系列赛，也称 Vitranc 杯，包括小回转和大回转项目；著名的跳台滑雪胜地位于附近的塔马山谷。",
+  "sights": [
+    {
+      "name": "圣母升天教堂",
+      "level": "宗教建筑",
+      "where": "克拉尼斯卡戈拉",
+      "desc": "晚期哥特式风格，拥有典型的卡林西亚肋拱顶，内有两件15世纪下半叶的雕塑和 Leopold Layer（1752—1828年）的画作。",
+      "source": "https://zh.wikipedia.org/wiki/克拉尼斯卡戈拉"
+    },
+    {
+      "name": "白色砾石上圣母教堂旧址",
+      "level": "宗教建筑",
+      "where": "Pišnica 河岸",
+      "desc": "14世纪由奥尔滕堡伯爵创建，后因河道改变而消失。",
+      "source": "https://zh.wikipedia.org/wiki/克拉尼斯卡戈拉"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "克拉尼斯卡戈拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E5%B0%BC%E6%96%AF%E5%8D%A1%E6%88%88%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "克拉尼斯卡戈拉",
+      "url": "https://zh.wikipedia.org/wiki/克拉尼斯卡戈拉",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

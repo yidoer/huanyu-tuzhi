@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-OCC-001",
+  "name": "阿列日省",
+  "alias": "Ariège",
+  "level": "city",
+  "parent": "FR-OCC",
+  "center": [
+    1.5036,
+    42.921
+  ],
+  "status": "草稿",
+  "summary": "阿列日省（，；，）是法国奥克西塔尼大区所辖的省份，得名于阿列日河。该省编号为09。阿列日省成立于1790年，主要由前富瓦伯国（406,455公顷）和几乎整个库斯朗（162,509公顷）组成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿列日省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%88%97%E6%97%A5%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

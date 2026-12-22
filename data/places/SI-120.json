@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-120",
+  "name": "莫济列",
+  "alias": "Mozirje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.9553,
+    46.3606
+  ],
+  "status": "草稿",
+  "summary": "莫济列是斯洛文尼亚北部莫济列市镇的小镇及行政中心，位于萨维尼亚河边。当地属下施蒂里亚传统地区，今包含在萨维尼亚统计区中。面积2.91平方公里，2019年人口2052人，海拔339.6米。",
+  "stats": {
+    "面积": "2.91 平方公里",
+    "人口": "2052（2019年）",
+    "海拔": "339.6 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣乔治堂区教堂",
+      "level": "宗教建筑",
+      "where": "莫济列",
+      "desc": "献给圣乔治，属天主教采列教区；首次在可追溯到1241年的书面文件中提及，现存建筑可追溯至1754年。",
+      "source": "https://zh.wikipedia.org/wiki/莫济列"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "莫济列",
+      "url": "https://zh.wikipedia.org/wiki/莫济列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

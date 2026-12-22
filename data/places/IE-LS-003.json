@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-LS-003",
+  "name": "莱伊什港",
+  "alias": "Portlaoise",
+  "level": "city",
+  "parent": "IE-LS",
+  "center": [
+    -7.3087,
+    52.9714
+  ],
+  "status": "草稿",
+  "summary": "莱伊什港（爱尔兰语及英语均称：Port Laoise），是爱尔兰莱伊什郡的一个城镇，位于该郡中部，也是莱伊什郡郡治。总人口20,145（2011年）。",
+  "stats": {
+    "人口": "20 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱伊什港 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E4%BC%8A%E4%BB%80%E6%B8%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

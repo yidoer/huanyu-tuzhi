@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-044",
+  "name": "锡根-维特根施泰因县",
+  "alias": "Siegen-Wittgenstein",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    8.1951,
+    50.9377
+  ],
+  "status": "草稿",
+  "summary": "锡根-维特根施泰因县（Kreis Siegen-Wittgenstein）是德国北莱茵-威斯特法伦州东南部的一个县，隶属于阿恩斯贝格行政区，首府锡根。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "锡根-维特根施泰因县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%94%A1%E6%A0%B9-%E7%BB%B4%E7%89%B9%E6%A0%B9%E6%96%BD%E6%B3%B0%E5%9B%A0%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,54 @@
+{
+  "adcode": "MT-28",
+  "name": "马尔萨什洛克",
+  "alias": "Marsaxlokk",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.55,
+    35.839
+  ],
+  "status": "草稿",
+  "summary": "马尔萨什洛克（Marsaxlokk）是马耳他的市镇，位于马耳他岛东南部。市镇面积4.7平方公里，2019年人口数量为3,660人。",
+  "stats": {
+    "面积": "4.7 平方公里",
+    "人口": "3,660（2019 年）",
+    "邮政编码": "MXK"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该地名源自阿拉伯语单词“marsa”（意为港口）及马耳他语单词“xlokk”（意为东南）。",
+  "timeline": [],
+  "layout": "",
+  "customs": "本地的足球俱乐部为马尔萨什洛克足球俱乐部，成立于1949年；另外还有一支成立于1952年的水球队。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马尔萨什洛克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%B0%94%E8%90%A8%E4%BB%80%E6%B4%9B%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "马尔萨什洛克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/马尔萨什洛克",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

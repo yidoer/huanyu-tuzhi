@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BY-016",
+  "name": "拜罗伊特县",
+  "alias": "Bayreuth, Landkreis",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    11.5566,
+    49.8865
+  ],
+  "status": "草稿",
+  "summary": "拜罗伊特县（Landkreis Bayreuth）是德国巴伐利亚州的一个县，隶属于上弗兰肯行政区，首府拜罗伊特。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拜罗伊特县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

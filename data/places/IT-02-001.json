@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-02-001",
+  "name": "马泰拉省",
+  "alias": "Matera",
+  "level": "city",
+  "parent": "IT-02",
+  "center": [
+    16.4458,
+    40.4691
+  ],
+  "status": "草稿",
+  "summary": "马泰拉省（）是意大利巴西利卡塔大区的一个省。面积3,447平方公里，2016年（7月31日）人口6,0347人。首府马泰拉。",
+  "stats": {
+    "面积": "3,447 平方千米",
+    "人口": "60,347 人（2016年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "馬泰拉省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%B3%B0%E6%8B%89%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

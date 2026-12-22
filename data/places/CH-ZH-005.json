@@ -1,0 +1,46 @@
+{
+  "adcode": "CH-ZH-005",
+  "name": "迪蒂孔",
+  "alias": "Dietikon",
+  "level": "city",
+  "parent": "CH-ZH",
+  "center": [
+    8.4303,
+    47.3902
+  ],
+  "status": "草稿",
+  "summary": "迪蒂孔（）是苏黎世州迪蒂孔区的市镇，也是迪蒂孔区的首府。该市镇面积为9.34平方公里，海拔高度388米，2018年12月31日人口为27,236人，其中四成居民信奉罗马天主教。",
+  "stats": {
+    "面积": "9.34 平方千米",
+    "人口": "27,236 人（2018年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "迪蒂孔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%AA%E8%92%82%E5%AD%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-AB-009",
+  "name": "北泰利耶市镇",
+  "alias": "Norrtälje",
+  "level": "city",
+  "parent": "SE-AB",
+  "center": [
+    18.6216,
+    59.8589
+  ],
+  "status": "草稿",
+  "summary": "北泰利耶市镇（），又纯音译作诺尔泰利耶市镇，是瑞典中东部斯德哥尔摩省的一个市镇。其治所位于北泰利耶。北泰利耶市镇是斯德哥尔摩省最大且最北方的市镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北泰利耶市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B3%B0%E5%88%A9%E8%80%B6%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

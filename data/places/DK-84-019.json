@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-84-019",
+  "name": "海莱乌市镇",
+  "alias": "Herlev",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    12.4286,
+    55.7311
+  ],
+  "status": "草稿",
+  "summary": "海莱乌市镇（）是丹麦的一个市镇，位于西兰岛东北部，位于哥本哈根西北，属首都大区。面积12.04平方公里，2009年人口26,635人。",
+  "stats": {
+    "面积": "12.04 平方千米",
+    "人口": "26,635 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海莱乌市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E8%8E%B1%E4%B9%8C%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

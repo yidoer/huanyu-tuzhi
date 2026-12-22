@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-13-020",
+  "name": "孔迪镇",
+  "alias": "Vila do Conde",
+  "level": "city",
+  "parent": "PT-13",
+  "center": [
+    -8.6913,
+    41.3596
+  ],
+  "status": "草稿",
+  "summary": "孔迪镇（葡萄牙语：Vila do Conde），是葡萄牙西北部的一个城市。总面积149.03平方公里，总人口79,390人(2011年)，人口密度496.92人/平方公里。",
+  "stats": {
+    "面积": "149.03 平方千米",
+    "人口": "79,390 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "孔迪镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AD%94%E8%BF%AA%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-O-027",
+  "name": "默恩达尔",
+  "alias": "Mölndal",
+  "level": "city",
+  "parent": "SE-O",
+  "center": [
+    12.1227,
+    57.6232
+  ],
+  "status": "草稿",
+  "summary": "默恩达尔（）是瑞典西海岸大哥德堡的一部分，是默恩达尔市的行政中心。默恩达尔的名称由来可追溯于中世纪时期，于急流处曾经存在的磨坊。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "默恩达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%98%E6%81%A9%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

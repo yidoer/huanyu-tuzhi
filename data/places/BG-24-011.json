@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-24-011",
+  "name": "旧扎戈拉",
+  "alias": "Stara Zagora",
+  "level": "city",
+  "parent": "BG-24",
+  "center": [
+    25.6082,
+    42.409
+  ],
+  "status": "草稿",
+  "summary": "旧扎戈拉（）是位于保加利亚中部的一个城市，为保加利亚第六大城市。旧扎戈拉是欧洲最古老的城市之一，拥有8000年左右的历史。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "旧扎戈拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%97%A7%E6%89%8E%E6%88%88%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

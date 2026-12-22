@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-S-005",
+  "name": "格鲁姆斯市镇",
+  "alias": "Grums",
+  "level": "city",
+  "parent": "SE-S",
+  "center": [
+    13.0503,
+    59.4036
+  ],
+  "status": "草稿",
+  "summary": "格鲁姆斯市镇（）是瑞典中西部韦姆兰省的一个市镇。其治所位于，约有5,200名居民。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格鲁姆斯市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E9%B2%81%E5%A7%86%E6%96%AF%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

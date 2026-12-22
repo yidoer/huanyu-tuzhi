@@ -499,13 +499,6 @@
       "where": "未央区",
       "desc": "「丝绸之路：长安—天山廊道路网」遗产点之一，大明宫国家考古遗址公园通过宫殿基址、城门展示汉唐都城规模。",
       "source": "https://zh.wikipedia.org/wiki/西安市"
-    },
-    {
-      "name": "西安钟楼",
-      "level": "全国重点文物保护单位",
-      "where": "新城区",
-      "desc": "明代城市建筑，城市地理中心（西安市中心即以钟楼为坐标）。",
-      "source": "https://zh.wikipedia.org/wiki/西安市"
     }
   ],
   "people": [
@@ -661,7 +654,7 @@
   ],
   "images": [
     {
-      "src": "assets/img/610100-1.jpg",
+      "src": "assets/img/610100-1.webp",
       "caption": "西安城墙5.JPG",
       "credit": "Fyw321",
       "license": "CC BY-SA 3.0",
@@ -669,7 +662,7 @@
       "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%995.JPG/1280px-%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%995.JPG"
     },
     {
-      "src": "assets/img/610100-3.jpg",
+      "src": "assets/img/610100-3.webp",
       "caption": "City wall of Xi'an 51550-Xian (27959363326).jpg",
       "credit": "xiquinhosilva",
       "license": "CC BY 2.0",
@@ -691,13 +684,6 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
-    },
-    {
-      "title": "西安市条目内 {Weather box}（西安市長安區氣候數據） — 维基百科模板",
-      "url": "https://zh.wikipedia.org/wiki/西安市条目内_{Weather_box}（西安市長安區氣候數據）",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-14",
-      "tier": "S2"
     },
     {
       "title": "陕西省境内的全国重点文物保护单位列表 — 维基百科",

@@ -1,0 +1,71 @@
+{
+  "adcode": "EE-57",
+  "name": "莱内县",
+  "alias": "Lääne maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    23.7673,
+    58.8945
+  ],
+  "status": "草稿",
+  "summary": "莱内县是爱沙尼亚西部的一个县，北临波罗的海，名称字面意思是「西部国土」。面积 1,815.57 平方千米，2021 年人口 20,561 人。首府哈普萨卢。全县分为 1 个城市型市镇和 2 个乡村型市镇。",
+  "stats": {
+    "首府": "哈普萨卢",
+    "面积": "1,815.57 平方千米",
+    "人口": "20,561（2021 年）",
+    "县长": "Innar Mäesalu",
+    "市镇数": "3（1 个城市型、2 个乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "莱内县位于爱沙尼亚西部，北临波罗的海，首府为哈普萨卢。爱沙尼亚的县份下分成市镇，莱内县分为一个城市型市镇哈普萨卢（2018 年人口 13,516 人，面积 264 平方千米）和两个乡村型市镇莱内-尼古拉（7,239 人，1,451 平方千米）与沃尔姆西（419 人，93 平方千米）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "科卢韦雷城堡",
+      "level": "城堡",
+      "where": "科卢韦雷",
+      "desc": "条目信息框图所载的科卢韦雷城堡。",
+      "source": "https://zh.wikipedia.org/wiki/萊內縣"
+    },
+    {
+      "name": "哈普萨卢",
+      "level": "首府",
+      "where": "莱内县",
+      "desc": "莱内县首府，也是县内城市型市镇。",
+      "source": "https://zh.wikipedia.org/wiki/萊內縣"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱内县",
+      "url": "https://zh.wikipedia.org/wiki/莱内县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "萊內縣",
+      "url": "https://zh.wikipedia.org/wiki/萊內縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

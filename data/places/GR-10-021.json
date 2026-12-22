@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-10-021",
+  "name": "米洛斯岛",
+  "alias": "Milos",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    24.4266,
+    36.7047
+  ],
+  "status": "草稿",
+  "summary": "米洛斯岛（）是爱琴海上的一个火山岛，位于基克拉泽斯群岛最西南端。由于位处希腊大陆和克里特岛之间，该岛在爱琴文明时期是重要的位置。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "米洛斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E6%B4%9B%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

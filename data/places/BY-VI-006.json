@@ -1,0 +1,46 @@
+{
+  "adcode": "BY-VI-006",
+  "name": "戈罗多克",
+  "alias": "Haradok",
+  "level": "city",
+  "parent": "BY-VI",
+  "center": [
+    30.0979,
+    55.6178
+  ],
+  "status": "草稿",
+  "summary": "戈罗多克（，；）是白俄罗斯维捷布斯克州戈罗多克区内的城市及该区的行政中心。该市距离州府维捷布斯克33公里，面积约3,000平方公里，2011年人口12,904。",
+  "stats": {
+    "面积": "3,000 平方千米",
+    "人口": "12,904 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "戈罗多克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%88%88%E7%BD%97%E5%A4%9A%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

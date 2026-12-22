@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-12-008",
+  "name": "韦尔切利省",
+  "alias": "Vercelli",
+  "level": "city",
+  "parent": "IT-12",
+  "center": [
+    8.2443,
+    45.4933
+  ],
+  "status": "草稿",
+  "summary": "韦尔切利省 （）是意大利皮埃蒙特大区的一个省。面积2,088平方公里，2006年年中人口176,909人。首府韦尔切利。",
+  "stats": {
+    "面积": "2,088 平方千米",
+    "人口": "176,909 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "韦尔切利省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9F%A6%E5%B0%94%E5%88%87%E5%88%A9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-09-008",
+  "name": "加夫佐斯岛",
+  "alias": "Gavdos",
+  "level": "city",
+  "parent": "GR-09",
+  "center": [
+    24.092,
+    34.8525
+  ],
+  "status": "草稿",
+  "summary": "加夫佐斯岛（），又译为加夫多斯岛，是希腊最南端岛屿，位于克里特岛以南，隶属克里特大区哈尼亚专区。加夫佐斯岛也是欧洲陆地的最南端。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "加夫佐斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%A4%AB%E4%BD%90%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-FE-008",
+  "name": "塞克什白堡区",
+  "alias": "Székesfehérvár",
+  "level": "city",
+  "parent": "HU-FE",
+  "center": [
+    18.4459,
+    47.169
+  ],
+  "status": "草稿",
+  "summary": "塞克什白堡区（），是匈牙利费耶尔州的一个区，总面积1,032.05平方公里，总人口156,935人（2011年），人口密度152人/平方公里。",
+  "stats": {
+    "面积": "1,032 平方千米",
+    "人口": "156,935 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "塞克什白堡区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E5%85%8B%E4%BB%80%E7%99%BD%E5%A0%A1%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

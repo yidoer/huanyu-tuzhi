@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-02-005",
+  "name": "兹雷尼亚宁",
+  "alias": "Zrenjanin City",
+  "level": "city",
+  "parent": "RS-02",
+  "center": [
+    20.4217,
+    45.3454
+  ],
+  "status": "草稿",
+  "summary": "兹雷尼亚宁（，）是塞尔维亚伏伊伏丁那自治省中巴纳特区的城市。城市面积为1,325.88平方公里，2022年人口数量为105,722人。",
+  "stats": {
+    "面积": "1,326 平方千米",
+    "人口": "105,722 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "兹雷尼亚宁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%B9%E9%9B%B7%E5%B0%BC%E4%BA%9A%E5%AE%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

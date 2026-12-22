@@ -1,0 +1,133 @@
+{
+  "adcode": "IT-19",
+  "name": "瓦莱达奥斯塔",
+  "alias": "Valle d'Aosta",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    7.3873,
+    45.7302
+  ],
+  "status": "草稿",
+  "summary": "瓦莱达奥斯塔是意大利西北部的一个特殊地位大区，西临法国奥弗涅-罗讷-阿尔卑斯大区，北与瑞士瓦莱州接壤，东南邻皮埃蒙特大区。面积 3,263 平方千米，人口约 12.7 万（2012 年），为意大利面积最小、人口最少、人口密度最低的大区。首府奥斯塔，官方语言为意大利语和法语。",
+  "stats": {
+    "首府": "奥斯塔",
+    "面积": "3,263 平方千米",
+    "人口": "约 12.69 万（2012 年 10 月 30 日；正文另记 119,548）",
+    "地位": "意大利面积最小、人口最少、人口密度最低的大区，特殊地位大区",
+    "官方语言": "意大利语、法语（法兰克-普罗旺斯语亦受官方认可）"
+  },
+  "climate": {
+    "气候类型": "典型的阿尔卑斯山区气候",
+    "总体特征": "冬天干燥寒冷，夏季凉爽宜人，只有在位于多拉巴尔泰亚河的山谷中部气候相对湿润。整个冬季降雪充沛，其余季节降水量小。"
+  },
+  "admin": "",
+  "history": "在意大利语和法语中，大区名称直译是「奥斯塔之谷」，奥斯塔即该大区首府，也是该大区唯一的城市，该城由罗马帝国皇帝奥古斯都建立（Augusta Praetoria Salassorum）。自公元前 5 世纪起，高卢人的一支萨拉西人就在这里定居；公元前 25 年被罗马人征服，奥古斯都建城并命名为 Augusta Praetoria Salassorum，即奥斯塔。\n\n由于该地区处在大圣伯纳德山口的要塞区域，在整个中世纪周边许多势力都曾征服占领这个地区。当地通行阿尔卑坦语并以法语为第二语言，除了奥斯塔之外，该地区的地名是以法式发音而不是意大利式。\n\n该大区是意大利首个取消省级行政区的大区，于 1945 年撤销，此后省级行政职能由大区政府提供；弗留利-威尼斯朱利亚大区后来于 2017 年取消省级行政区划，之后又重新设立。",
+  "timeline": [
+    {
+      "period": "公元前 5 世纪起",
+      "event": "高卢人的一支萨拉西人在此定居。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    },
+    {
+      "period": "公元前 25 年",
+      "event": "萨拉西人被罗马人征服，奥古斯都建城并命名为 Augusta Praetoria Salassorum，即奥斯塔。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    },
+    {
+      "period": "中世纪",
+      "event": "因处在大圣伯纳德山口的要塞区域，周边许多势力都曾征服占领该地区。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    },
+    {
+      "period": "1922 年",
+      "event": "大区南部建立大帕拉迪索国家公园，旨在保护阿尔卑斯山区的珍稀特有植被和物种。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    },
+    {
+      "period": "1945 年",
+      "event": "撤销省级行政区，成为意大利首个取消省级行政区的大区。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    }
+  ],
+  "layout": "大区面积 3,263 平方千米，位于意大利西北部，为阿尔卑斯山所环绕，海拔 4,808.75 米的欧洲第一高峰勃朗峰位于该大区与法国上萨瓦省的交界处。大帕拉迪索国家公园位于大区南部，建于 1922 年，旨在保护阿尔卑斯山区的珍稀特有植被和物种；冰川也是瓦莱达奥斯塔的特色地貌之一，由于气候变暖，如今的冰川只存在海拔较高处。大区分为 74 个市镇，首府奥斯塔是大区内唯一的城市。由于地处山区，全区大约 35% 面积的土地不适于农耕，大片山地被开发作林业种植和畜牧养殖。",
+  "customs": "大区官方语言为意大利语和法语，法兰克-普罗旺斯语也受官方认可：77.29% 的人口以意大利语为母语，17.91% 以奥斯塔谷方言为母语，1.25% 以法语为母语；据报道 2009 年当地 50.53% 的人口会说全部三门语言。当地通行阿尔卑坦语并以法语为第二语言，除奥斯塔外地名均以法式发音。旅游业是大区的经济支柱产业，除大帕拉迪索国家公园外，登山和滑雪是游客的必选项目，山谷中遍布为游客提供食宿和休息的山小屋。",
+  "sights": [
+    {
+      "name": "勃朗峰",
+      "level": "山峰",
+      "where": "大区与法国上萨瓦省交界",
+      "desc": "海拔 4,808.75 米，为欧洲第一高峰。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    },
+    {
+      "name": "大帕拉迪索国家公园",
+      "level": "国家公园",
+      "where": "大区南部",
+      "desc": "建于 1922 年，旨在保护阿尔卑斯山区的珍稀特有植被和物种。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    },
+    {
+      "name": "奥斯塔",
+      "level": "首府城市",
+      "where": "多拉巴尔泰亚河谷",
+      "desc": "由罗马帝国皇帝奥古斯都建立，是大区内唯一的城市。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    },
+    {
+      "name": "大圣伯纳德山口",
+      "level": "山口",
+      "where": "大区北部",
+      "desc": "中世纪时该地区因处于这一要塞区域而屡遭周边势力征服占领。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    },
+    {
+      "name": "布勒伊-切尔维尼亚",
+      "level": "滑雪场",
+      "where": "大区境内",
+      "desc": "区内著名滑雪处之一，与库马约尔、科涅等地并列为滑雪目的地。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    },
+    {
+      "name": "库马约尔",
+      "level": "滑雪场",
+      "where": "勃朗峰南麓",
+      "desc": "区内著名滑雪处之一。",
+      "source": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-19-001",
+      "name": "Aosta"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦莱达奥斯塔大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦莱达奥斯塔大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,129 @@
+{
+  "adcode": "PT-01",
+  "name": "阿威罗区",
+  "alias": "AVEIRO",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -8.4684,
+    40.7237
+  ],
+  "status": "草稿",
+  "summary": "阿威罗区位于葡萄牙中北部沿海，区府设于阿威罗，面积2,808平方千米，2001年人口713,578人，下分19个市镇、208个堂区，市镇分属拜苏沃加、波尔图都会区与塔梅加三个次区域。",
+  "stats": {
+    "区府": "阿威罗",
+    "面积": "2,808 平方千米",
+    "人口": "713,578（2001年）",
+    "市镇数": "19",
+    "堂区数": "208"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全境位于葡萄牙中北部沿海，区府设于阿威罗，下辖19个市镇、208个堂区。19个市镇分属三个次区域：阿格达、旧阿尔贝加里亚、阿纳迪亚、阿威罗、埃斯塔雷雅、伊利亚武、梅阿利亚达、穆尔托萨、奥利韦拉-迪拜鲁、奥瓦尔、沃加河畔塞维尔、瓦古什等属拜苏沃加；阿罗卡、埃斯皮纽、奥利韦拉-迪阿泽梅什、圣玛丽亚-达费拉、圣若昂-达马德拉、瓦莱-迪坎布拉属波尔图都会区；派瓦堡属塔梅加。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-01-001",
+      "name": "Agueda"
+    },
+    {
+      "adcode": "PT-01-002",
+      "name": "旧阿尔贝加里亚"
+    },
+    {
+      "adcode": "PT-01-003",
+      "name": "Anadia"
+    },
+    {
+      "adcode": "PT-01-004",
+      "name": "Arouca"
+    },
+    {
+      "adcode": "PT-01-005",
+      "name": "阿威罗"
+    },
+    {
+      "adcode": "PT-01-006",
+      "name": "派瓦堡"
+    },
+    {
+      "adcode": "PT-01-007",
+      "name": "埃斯塔雷雅"
+    },
+    {
+      "adcode": "PT-01-009",
+      "name": "Ilhavo"
+    },
+    {
+      "adcode": "PT-01-010",
+      "name": "梅阿利亚达"
+    },
+    {
+      "adcode": "PT-01-011",
+      "name": "穆尔托萨"
+    },
+    {
+      "adcode": "PT-01-012",
+      "name": "Oliveira de Azemeis"
+    },
+    {
+      "adcode": "PT-01-013",
+      "name": "奥利韦拉-迪拜鲁"
+    },
+    {
+      "adcode": "PT-01-014",
+      "name": "奥瓦尔"
+    },
+    {
+      "adcode": "PT-01-015",
+      "name": "圣玛丽亚-达费拉"
+    },
+    {
+      "adcode": "PT-01-016",
+      "name": "Sao Joao da Madeira"
+    },
+    {
+      "adcode": "PT-01-017",
+      "name": "Server do Vouga"
+    },
+    {
+      "adcode": "PT-01-018",
+      "name": "瓦古什"
+    },
+    {
+      "adcode": "PT-01-019",
+      "name": "瓦莱-迪坎布拉"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿威罗区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/阿威罗区",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

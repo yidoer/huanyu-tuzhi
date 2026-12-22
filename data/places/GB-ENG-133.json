@@ -1,0 +1,46 @@
+{
+  "adcode": "GB-ENG-133",
+  "name": "托贝",
+  "alias": "Torbay",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -3.5533,
+    50.441
+  ],
+  "status": "草稿",
+  "summary": "托贝（），位在英国英格兰西南区域德文郡，面积62.88平方公里，人口131,000。托贝是英格兰的单一管理区，东滨英吉利海峡，大约在德文郡郡治艾希特和普利茅斯的中间点。",
+  "stats": {
+    "面积": "62.88 平方千米",
+    "人口": "131,000 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "托贝 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%89%98%E8%B4%9D",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

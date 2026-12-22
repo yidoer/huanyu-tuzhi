@@ -1,0 +1,103 @@
+{
+  "adcode": "SE-U",
+  "name": "西曼兰省",
+  "alias": "Västmanlands län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    16.1724,
+    59.7459
+  ],
+  "status": "草稿",
+  "summary": "西曼兰省位于瑞典中部，濒梅拉伦湖，与南曼兰省、厄勒布鲁省、达拉纳省和乌普萨拉省相邻。面积 5146 平方千米，2006 年人口 24.85 万，人口密度每平方千米 48 人。首府韦斯特罗斯。",
+  "stats": {
+    "首府": "韦斯特罗斯",
+    "面积": "5146 平方千米（全国第 17 位）",
+    "人口": "248,489（2006 年 12 月 31 日，全国第 15 位）",
+    "人口密度": "每平方千米 48 人",
+    "建立时间": "1634 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1634 年",
+      "event": "西曼兰省设立。",
+      "source": "https://zh.wikipedia.org/wiki/西曼兰省"
+    }
+  ],
+  "layout": "全省划分为 10 个市镇：阿尔博加、法格什塔、哈尔斯塔哈马、孔瑟尔、雪平、努尔贝里、萨拉、欣斯卡特贝里、叙拉哈马尔与韦斯特罗斯。省境濒梅拉伦湖，并与南曼兰省、厄勒布鲁省、达拉纳省和乌普萨拉省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-U-001",
+      "name": "阿尔博加市镇"
+    },
+    {
+      "adcode": "SE-U-002",
+      "name": "法格什塔市镇"
+    },
+    {
+      "adcode": "SE-U-003",
+      "name": "哈尔斯塔哈马"
+    },
+    {
+      "adcode": "SE-U-004",
+      "name": "孔瑟尔"
+    },
+    {
+      "adcode": "SE-U-005",
+      "name": "雪平"
+    },
+    {
+      "adcode": "SE-U-006",
+      "name": "努尔贝里"
+    },
+    {
+      "adcode": "SE-U-007",
+      "name": "萨拉市镇"
+    },
+    {
+      "adcode": "SE-U-008",
+      "name": "欣斯卡特贝里"
+    },
+    {
+      "adcode": "SE-U-009",
+      "name": "叙拉哈马尔"
+    },
+    {
+      "adcode": "SE-U-010",
+      "name": "韦斯特罗斯市镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西曼兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西曼兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

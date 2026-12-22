@@ -1,0 +1,80 @@
+{
+  "adcode": "RS-22",
+  "name": "皮罗特区",
+  "alias": "Pirot District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    22.5588,
+    43.1444
+  ],
+  "status": "草稿",
+  "summary": "皮罗特区是塞尔维亚东南部的行政区，行政中心为皮罗特。该区东邻保加利亚，面积为2,761平方公里，2022年人口数量为76,700人，人口密度为每平方公里27.8人。全区包括一个城市和三个市镇，共214个聚居地。",
+  "stats": {
+    "行政中心": "皮罗特",
+    "面积": "2,761 平方公里",
+    "人口": "76,700（2022 年）",
+    "人口密度": "27.8 人/平方公里",
+    "下辖": "1 个城市、3 个市镇，214 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "皮罗特区的范围包括一个城市和三个市镇：皮罗特（城市）、巴布什尼察、贝拉帕兰卡、季米特洛夫格勒。全区共有214个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-22-001",
+      "name": "Babusnica Municipality"
+    },
+    {
+      "adcode": "RS-22-002",
+      "name": "贝拉帕兰卡"
+    },
+    {
+      "adcode": "RS-22-003",
+      "name": "Dimitrovgrad Municipality"
+    },
+    {
+      "adcode": "RS-22-004",
+      "name": "皮罗特"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "皮罗特区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/皮羅特區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

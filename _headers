@@ -1,0 +1,13 @@
+# Cloudflare Pages 静态资源响应头。
+# 只对静态资产生效；本仓库的「鉴权」由 Cloudflare Access 在边缘层前置，
+# 不依赖这些头。这里只补安全基线：地图与条目页面都不该被嵌进第三方 iframe。
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/assets/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/geo/*
+  Cache-Control: public, max-age=86400

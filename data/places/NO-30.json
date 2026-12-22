@@ -1,0 +1,308 @@
+{
+  "adcode": "NO-30",
+  "name": "维肯",
+  "alias": "Viken",
+  "level": "province",
+  "parent": "578",
+  "center": [
+    9.91,
+    60.0831
+  ],
+  "status": "草稿",
+  "summary": "维肯是挪威东部短暂存在过的郡，2020 年 1 月 1 日由原阿克什胡斯、布斯克吕、东福尔三郡及另三个市镇强行合并而成，首府奥斯陆，下辖 51 个市镇。2022 年 2 月郡议会决议自 2024 年 1 月 1 日恢复原三郡体制。",
+  "stats": {
+    "行政中心": "奥斯陆",
+    "设立时间": "2020 年 1 月 1 日",
+    "撤销时间": "2024 年 1 月 1 日（恢复原阿克什胡斯、布斯克吕、东福尔三郡）",
+    "下辖市镇": "51 个",
+    "范围": "全部位于历史上的阿克什胡斯境内，包括东挪威的大部分区域"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "维肯郡成立于 2020 年 1 月 1 日，是挪威行政区划改革的结果，由原阿克什胡斯郡、布斯克吕郡、东福尔郡及其他三个市镇强行合并而成，首府设在奥斯陆——该城自中世纪以来一直是原阿克什胡斯郡的首府。维肯郡的全部区域都位于历史上的阿克什胡斯境内，该地区包括东挪威的大部分区域。\n\n与特罗姆斯-芬马克郡及西福尔-泰勒马克郡的情况相同，行政命令下的强制合并得不到当地人士的欢迎。2021 年挪威国会选举后，当地人重新提出恢复旧制度的诉求；在首相约纳斯·加尔·斯特勒表示将会接纳维肯郡的请求后，2022 年 2 月 22 日郡议会通过议案，宣布 2024 年 1 月 1 日起恢复原来三郡体制，这意味着维肯郡只维持一届便告解散。",
+  "timeline": [
+    {
+      "period": "2020 年 1 月 1 日",
+      "event": "维肯郡成立，由原阿克什胡斯郡、布斯克吕郡、东福尔郡及其他三个市镇合并而成，首府设在奥斯陆。",
+      "source": "https://zh.wikipedia.org/wiki/维肯郡"
+    },
+    {
+      "period": "2021 年",
+      "event": "挪威国会选举后，当地人士重新要求恢复旧三郡制度。",
+      "source": "https://zh.wikipedia.org/wiki/维肯郡"
+    },
+    {
+      "period": "2022 年 2 月 22 日",
+      "event": "维肯郡郡议会通过议案，宣布 2024 年 1 月 1 日起恢复原来的三郡体制。",
+      "source": "https://zh.wikipedia.org/wiki/维肯郡"
+    },
+    {
+      "period": "2024 年 1 月 1 日",
+      "event": "维肯郡解散，恢复原阿克什胡斯、布斯克吕、东福尔三郡。",
+      "source": "https://zh.wikipedia.org/wiki/维肯郡"
+    }
+  ],
+  "layout": "维肯郡下辖 51 个市镇，首府设在奥斯陆——该城自中世纪以来就是原阿克什胡斯郡的首府。市镇由原三郡的旧市镇重组而来，另有原属奥普兰的耶夫纳克尔与伦内尔并入本郡。原属东福尔一侧包括哈尔登、莫斯（并入原 Rygge）、萨尔普斯堡、腓特烈斯塔、瓦勒尔、阿勒马克、马克尔、内东福尔（由 Trøgstad、Spydeberg、Askim、Eidsberg、Hobøl 合并）、希普特沃特、拉克斯塔、罗德、沃勒；原属布斯克吕一侧包括德拉门（并入原属西福尔的 Svelvik）、孔斯贝格、灵厄里克、霍勒、弗洛、内斯比恩、古尔、海姆瑟达尔、奥尔、霍尔、锡格达尔、克勒德斯赫拉、莫迪姆、上埃伊克尔、利耶尔、弗莱斯贝格、罗拉格、诺勒-于夫达尔；原属阿克什胡斯一侧包括韦斯特比、北福洛（由 Ski 与 Oppegård 合并）、奥斯、弗龙、内索登、贝鲁姆、阿斯克尔（并入原属布斯克吕的 Røyken、Hurum）、艾于什库格-赫兰（并入原属东福尔的 Rømskog）、雷灵恩、埃内巴克、勒伦斯科格、利勒斯特伦（由 Sørum、Fet、Skedsmo 合并）、尼特达尔、耶尔吕姆、于伦萨克尔、内斯、埃兹沃尔、楠内斯塔、许达尔。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "奥斯陆",
+      "level": "首都（郡首府）",
+      "where": "维肯郡境内",
+      "desc": "维肯郡首府，自中世纪以来一直是原阿克什胡斯郡的首府。",
+      "source": "https://zh.wikipedia.org/wiki/维肯郡"
+    },
+    {
+      "name": "利勒斯特伦",
+      "level": "市镇",
+      "where": "维肯郡",
+      "desc": "2020 年 1 月 1 日由原 0226 Sørum、0227 Fet、0231 Skedsmo 三个市镇合并而成，市镇编号 3030。",
+      "source": "https://zh.wikipedia.org/wiki/维肯郡"
+    },
+    {
+      "name": "阿斯克尔",
+      "level": "市镇",
+      "where": "维肯郡",
+      "desc": "2020 年 1 月 1 日由原 0220 Asker 与原属布斯克吕的 0627 Røyken、0628 Hurum 合并而成，市镇编号 3025。",
+      "source": "https://zh.wikipedia.org/wiki/维肯郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NO-30-001",
+      "name": "阿勒马克"
+    },
+    {
+      "adcode": "NO-30-002",
+      "name": "阿斯克尔"
+    },
+    {
+      "adcode": "NO-30-003",
+      "name": "艾于什库格-赫兰"
+    },
+    {
+      "adcode": "NO-30-004",
+      "name": "拜鲁姆"
+    },
+    {
+      "adcode": "NO-30-005",
+      "name": "德拉门"
+    },
+    {
+      "adcode": "NO-30-006",
+      "name": "埃兹沃尔"
+    },
+    {
+      "adcode": "NO-30-007",
+      "name": "埃内巴克"
+    },
+    {
+      "adcode": "NO-30-008",
+      "name": "弗莱斯贝格"
+    },
+    {
+      "adcode": "NO-30-009",
+      "name": "弗洛"
+    },
+    {
+      "adcode": "NO-30-010",
+      "name": "腓特烈斯塔"
+    },
+    {
+      "adcode": "NO-30-012",
+      "name": "弗龙"
+    },
+    {
+      "adcode": "NO-30-013",
+      "name": "费德尔"
+    },
+    {
+      "adcode": "NO-30-014",
+      "name": "耶尔吕姆"
+    },
+    {
+      "adcode": "NO-30-015",
+      "name": "古尔"
+    },
+    {
+      "adcode": "NO-30-016",
+      "name": "哈尔登"
+    },
+    {
+      "adcode": "NO-30-017",
+      "name": "海姆瑟达尔"
+    },
+    {
+      "adcode": "NO-30-018",
+      "name": "Hol"
+    },
+    {
+      "adcode": "NO-30-019",
+      "name": "霍勒"
+    },
+    {
+      "adcode": "NO-30-020",
+      "name": "许达尔"
+    },
+    {
+      "adcode": "NO-30-021",
+      "name": "鲸下目"
+    },
+    {
+      "adcode": "NO-30-022",
+      "name": "内东福尔"
+    },
+    {
+      "adcode": "NO-30-023",
+      "name": "耶夫纳克尔"
+    },
+    {
+      "adcode": "NO-30-024",
+      "name": "孔斯贝格"
+    },
+    {
+      "adcode": "NO-30-025",
+      "name": "克勒德斯赫拉"
+    },
+    {
+      "adcode": "NO-30-026",
+      "name": "利耶尔"
+    },
+    {
+      "adcode": "NO-30-027",
+      "name": "利勒斯特伦"
+    },
+    {
+      "adcode": "NO-30-028",
+      "name": "伦内尔"
+    },
+    {
+      "adcode": "NO-30-029",
+      "name": "勒伦斯科格"
+    },
+    {
+      "adcode": "NO-30-030",
+      "name": "马克尔"
+    },
+    {
+      "adcode": "NO-30-031",
+      "name": "莫迪姆"
+    },
+    {
+      "adcode": "NO-30-032",
+      "name": "莫斯"
+    },
+    {
+      "adcode": "NO-30-033",
+      "name": "楠内斯塔"
+    },
+    {
+      "adcode": "NO-30-034",
+      "name": "Nes (tidligere Nes i Akershus)"
+    },
+    {
+      "adcode": "NO-30-035",
+      "name": "Nesbyen (tidligere Nes i Buskerud)"
+    },
+    {
+      "adcode": "NO-30-036",
+      "name": "内索登"
+    },
+    {
+      "adcode": "NO-30-037",
+      "name": "尼特达尔"
+    },
+    {
+      "adcode": "NO-30-038",
+      "name": "北福洛"
+    },
+    {
+      "adcode": "NO-30-039",
+      "name": "诺勒-于夫达尔"
+    },
+    {
+      "adcode": "NO-30-040",
+      "name": "拉克斯塔"
+    },
+    {
+      "adcode": "NO-30-041",
+      "name": "灵厄里克"
+    },
+    {
+      "adcode": "NO-30-042",
+      "name": "罗拉格"
+    },
+    {
+      "adcode": "NO-30-043",
+      "name": "罗德"
+    },
+    {
+      "adcode": "NO-30-044",
+      "name": "雷灵恩"
+    },
+    {
+      "adcode": "NO-30-045",
+      "name": "萨尔普斯堡"
+    },
+    {
+      "adcode": "NO-30-046",
+      "name": "锡格达尔"
+    },
+    {
+      "adcode": "NO-30-047",
+      "name": "希普特沃特"
+    },
+    {
+      "adcode": "NO-30-048",
+      "name": "于伦萨克尔"
+    },
+    {
+      "adcode": "NO-30-049",
+      "name": "韦斯特比"
+    },
+    {
+      "adcode": "NO-30-050",
+      "name": "Våler i Viken"
+    },
+    {
+      "adcode": "NO-30-051",
+      "name": "奥尔"
+    },
+    {
+      "adcode": "NO-30-052",
+      "name": "丘"
+    },
+    {
+      "adcode": "NO-30-053",
+      "name": "上埃伊克尔"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM1（Kartverket，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "维肯郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/维肯郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-SN-007",
+  "name": "莱比锡",
+  "alias": "Leipzig, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-SN",
+  "center": [
+    12.3748,
+    51.3422
+  ],
+  "status": "草稿",
+  "summary": "莱比锡（，；：Leibzsch；）是德国萨克森州第一大城市，前德意志民主共和国（东德）第一大城市。位于萨克森州中心。它的古称是Lipsia或Lipzk，来源于斯拉夫语Липа，意思是“酸橙树”或“椴树”。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱比锡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E6%AF%94%E9%94%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,63 @@
+{
+  "adcode": "EE-39",
+  "name": "希乌县",
+  "alias": "Hiiu maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    22.6349,
+    58.8884
+  ],
+  "status": "草稿",
+  "summary": "希乌县是爱沙尼亚西北部的一个县，主要由爱沙尼亚第二大岛希乌马岛和附近小岛组成。面积 1,032.44 平方千米，2021 年人口 9,514 人，面积与人口皆为全国之末。首府凯尔德拉，南接萨雷县，东邻莱内县。",
+  "stats": {
+    "首府": "凯尔德拉",
+    "面积": "1,032.44 平方千米（全国最小）",
+    "人口": "9,514（2021 年，全国最少）",
+    "县长": "里霍·拉霍亚（2012 年 3 月起）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "希乌县由爱沙尼亚第二大岛希乌马岛和附近小岛组成，面积与人口均为全国各县之末。县政府由县长带头管理，县长由爱沙尼亚政府任命，任期为五年；自 2012 年 3 月起，县长职位由里霍·拉霍亚（Riho Rahuoja）担任。",
+  "timeline": [],
+  "layout": "希乌县位于爱沙尼亚西北部，主要由希乌马岛和附近小岛组成，南接萨雷县，东邻莱内县。自 2017 年行政改革后，希乌县只包含一个市镇——乡村型的希乌马，岛上唯一的城镇聚居区凯尔德拉自 2017 年起成为希乌马市镇的一部分；在 2013 至 2017 年间，希乌县划分为四个市镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "希乌马岛",
+      "level": "岛屿",
+      "where": "希乌县",
+      "desc": "爱沙尼亚第二大岛，构成希乌县的主体。",
+      "source": "https://zh.wikipedia.org/wiki/希乌县"
+    },
+    {
+      "name": "凯尔德拉",
+      "level": "首府",
+      "where": "希乌马岛",
+      "desc": "希乌县首府，岛上唯一的城镇聚居区，2017 年起成为希乌马市镇的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/希乌县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "希乌县",
+      "url": "https://zh.wikipedia.org/wiki/希乌县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

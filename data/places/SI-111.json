@@ -1,0 +1,46 @@
+{
+  "adcode": "SI-111",
+  "name": "Miklavl na Dravskem polju",
+  "alias": "",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.7073,
+    46.4887
+  ],
+  "status": "草稿",
+  "summary": "德拉夫什卡波卢地区米克拉夫兹市镇是斯洛文尼亚东北部的一个市镇，行政中心为德拉夫什卡波卢地区米克拉夫兹。市镇面积12.5平方公里，2002年人口5,915人。",
+  "stats": {
+    "面积": "12.5 平方公里",
+    "人口": "5915（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "德拉夫什卡波卢地区米克拉夫兹市镇",
+      "url": "https://zh.wikipedia.org/wiki/德拉夫什卡波卢地区米克拉夫兹市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

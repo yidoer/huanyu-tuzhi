@@ -1,0 +1,46 @@
+{
+  "adcode": "MT-55",
+  "name": "锡杰维",
+  "alias": "Siġġiewi",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4293,
+    35.8493
+  ],
+  "status": "草稿",
+  "summary": "锡杰维是马耳他岛南部的市镇，距首都瓦莱塔10公里，面积19.9平方公里，2021年人口9,318人。马耳他语称 Is-Siġġiewi。",
+  "stats": {
+    "面积": "19.9 平方公里",
+    "人口": "9,318（2021 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "锡杰维 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/锡杰维",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

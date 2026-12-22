@@ -1,0 +1,115 @@
+{
+  "adcode": "SE-E",
+  "name": "东约特兰省",
+  "alias": "Östergötlands län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    15.6581,
+    58.3681
+  ],
+  "status": "草稿",
+  "summary": "东约特兰省位于瑞典东海岸，濒波罗的海，与卡尔马省、延雪平省、厄勒布鲁省和南曼兰省相邻。面积 10562 平方千米，2006 年人口 41.80 万，为全国人口第四多的省份。首府林雪平。",
+  "stats": {
+    "首府": "林雪平",
+    "面积": "10562 平方千米（全国第 11 位）",
+    "人口": "417,966（2006 年 12 月 31 日，全国第 4 位）",
+    "人口密度": "每平方千米 39 人",
+    "建立时间": "1634 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1634 年",
+      "event": "东约特兰省设立。",
+      "source": "https://zh.wikipedia.org/wiki/东约特兰省"
+    }
+  ],
+  "layout": "全省划分为 13 个市镇，除首府林雪平外，北雪平、穆塔拉、米约尔比、芬斯蓬、瓦斯泰纳、南雪平与瓦尔德马什维克等也在其列。省境濒波罗的海，并与卡尔马省、延雪平省、厄勒布鲁省和南曼兰省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-E-001",
+      "name": "博克斯霍尔姆"
+    },
+    {
+      "adcode": "SE-E-002",
+      "name": "芬斯蓬"
+    },
+    {
+      "adcode": "SE-E-003",
+      "name": "欣达市镇"
+    },
+    {
+      "adcode": "SE-E-004",
+      "name": "林雪平"
+    },
+    {
+      "adcode": "SE-E-005",
+      "name": "米约尔比市镇"
+    },
+    {
+      "adcode": "SE-E-006",
+      "name": "穆塔拉市镇"
+    },
+    {
+      "adcode": "SE-E-007",
+      "name": "北雪平"
+    },
+    {
+      "adcode": "SE-E-008",
+      "name": "南雪平"
+    },
+    {
+      "adcode": "SE-E-009",
+      "name": "瓦斯泰纳市镇"
+    },
+    {
+      "adcode": "SE-E-010",
+      "name": "瓦尔德马什维克"
+    },
+    {
+      "adcode": "SE-E-011",
+      "name": "于德勒市镇"
+    },
+    {
+      "adcode": "SE-E-012",
+      "name": "奥特维达贝里"
+    },
+    {
+      "adcode": "SE-E-013",
+      "name": "厄德斯赫格"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "东约特兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东约特兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

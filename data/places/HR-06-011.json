@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-06-011",
+  "name": "克洛什塔尔-波德拉夫斯基",
+  "alias": "Općina Kloštar Podravski",
+  "level": "city",
+  "parent": "HR-06",
+  "center": [
+    17.1388,
+    45.957
+  ],
+  "status": "草稿",
+  "summary": "克洛什塔尔-波德拉夫斯基（）是克罗地亚北部科普里夫尼察-克里热夫齐县的市镇。市镇面积为51.3平方公里，2021年人口数量为2,749人。",
+  "stats": {
+    "面积": "51.3 平方千米",
+    "人口": "2,749 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克洛什塔尔-波德拉夫斯基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%B4%9B%E4%BB%80%E5%A1%94%E5%B0%94-%E6%B3%A2%E5%BE%B7%E6%8B%89%E5%A4%AB%E6%96%AF%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

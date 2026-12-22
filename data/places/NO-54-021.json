@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-54-021",
+  "name": "洛帕",
+  "alias": "Loppa",
+  "level": "city",
+  "parent": "NO-54",
+  "center": [
+    21.9503,
+    70.2136
+  ],
+  "status": "草稿",
+  "summary": "洛帕（）是挪威芬马克郡的市镇，行政中心为厄克斯菲尤尔村。市镇面积为688.87平方公里，人口数量为862人（2024年），人口密度为每平方公里1.3人。",
+  "stats": {
+    "面积": "688.87 平方千米",
+    "人口": "862 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "洛帕 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%B8%95",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

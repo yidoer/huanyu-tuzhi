@@ -1,0 +1,63 @@
+{
+  "adcode": "RU-ULY",
+  "name": "乌里扬诺夫斯克州",
+  "alias": "Ulyanovsk Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    47.9471,
+    53.8895
+  ],
+  "status": "草稿",
+  "summary": "乌里扬诺夫斯克州位于东欧大草原北部边缘，伏尔加河自中部流过，属伏尔加联邦管区。面积 37,300 平方公里，2010 年人口 1,292,799，首府乌里扬诺夫斯克，1943 年 1 月 19 日设州。",
+  "stats": {
+    "行政中心": "乌里扬诺夫斯克",
+    "面积": "37,300 平方公里",
+    "人口": "1,292,799（2010 年人口普查）；1,382,811（2002 年）",
+    "成立": "1943 年 1 月 19 日",
+    "联邦管区": "伏尔加联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "乌里扬诺夫斯克州成立于 1943 年 1 月 19 日，是港口型经济特区之一。",
+  "timeline": [
+    {
+      "period": "1943年1月19日",
+      "event": "乌里扬诺夫斯克州成立，成为俄罗斯苏维埃联邦社会主义共和国的联邦主体。",
+      "source": "https://zh.wikipedia.org/wiki/乌里扬诺夫斯克州"
+    }
+  ],
+  "layout": "州境位于东欧大草原北部边缘，伏尔加河在中部流过，首府乌里扬诺夫斯克位于伏尔加河岸。工业中心为乌里扬诺夫斯克和季米特洛夫格勒，农业以畜牧业为主、种植业次之。居民 55% 居住在乌里扬诺夫斯克与季米特洛夫格勒这两个人口在 25,000 以上的城市；民族构成为俄罗斯人 72%、鞑靼人 12%、楚瓦什人 8%、莫尔多瓦人 4%。该州是港口型经济特区之一。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "伏尔加河（乌里扬诺夫斯克段）",
+      "level": "河流",
+      "where": "州境中部",
+      "desc": "伏尔加河自州境中部流过，首府乌里扬诺夫斯克位于伏尔加河岸。",
+      "source": "https://zh.wikipedia.org/wiki/乌里扬诺夫斯克州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌里扬诺夫斯克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/乌里扬诺夫斯克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

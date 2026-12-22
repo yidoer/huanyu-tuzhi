@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-18-015",
+  "name": "格拉唐恩",
+  "alias": "Gratangen",
+  "level": "city",
+  "parent": "NO-18",
+  "center": [
+    17.519,
+    68.6923
+  ],
+  "status": "草稿",
+  "summary": "格拉唐恩（，）是挪威特罗姆斯郡的市镇，为中霍洛加兰传统地区的一部分，行政中心为奥尔斯泰因村。该市镇面积为313平方公里，2023年时人口数量为1,079人。",
+  "stats": {
+    "面积": "313 平方千米",
+    "人口": "1,079 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格拉唐恩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E5%94%90%E6%81%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

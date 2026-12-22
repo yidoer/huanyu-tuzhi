@@ -1,0 +1,80 @@
+{
+  "adcode": "RU-VGG",
+  "name": "伏尔加格勒州",
+  "alias": "Volgograd Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    44.1518,
+    49.6156
+  ],
+  "status": "草稿",
+  "summary": "伏尔加格勒州位于俄罗斯南部，属南部联邦管区，面积 113,900 平方公里，2010 年人口 2,610,161，首府伏尔加格勒。1936 年 12 月 5 日由斯大林格勒边疆区改建为州，1961 年改称今名。",
+  "stats": {
+    "首府": "伏尔加格勒",
+    "面积": "113,900 平方公里",
+    "人口": "2,610,161（2010 年人口普查）；2,699,223（2002 年）",
+    "成立": "1936 年 12 月 5 日",
+    "联邦管区": "南部联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1918 年 9 月 7 日，北高加索军区军事委员会建立察里津省；1934 年 1 月 10 日建立斯大林格勒边疆区，以苏联领导人约瑟夫·斯大林的名字命名；1936 年 12 月 5 日，斯大林格勒边疆区改建为斯大林格勒州；1961 年 12 月 16 日，为了去斯大林化，斯大林格勒州改名为伏尔加格勒州并沿用至今。",
+  "timeline": [
+    {
+      "period": "1918年9月7日",
+      "event": "北高加索军区军事委员会建立察里津省。",
+      "source": "https://zh.wikipedia.org/wiki/伏尔加格勒州"
+    },
+    {
+      "period": "1936年12月5日",
+      "event": "斯大林格勒边疆区改建为斯大林格勒州。",
+      "source": "https://zh.wikipedia.org/wiki/伏尔加格勒州"
+    },
+    {
+      "period": "1961年12月16日",
+      "event": "为去斯大林化，斯大林格勒州改名为伏尔加格勒州并沿用至今。",
+      "source": "https://zh.wikipedia.org/wiki/伏尔加格勒州"
+    }
+  ],
+  "layout": "州境属南部联邦管区，境内拥有 200 多条河流，主要包括伏尔加河、顿河、梅德韦季察河与霍皮奥尔河；首府为伏尔加格勒。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "伏尔加河（伏尔加格勒州段）",
+      "level": "河流",
+      "where": "州境",
+      "desc": "条目记该州拥有 200 多条河流，伏尔加河为其中主要河流之一，另有顿河、梅德韦季察河与霍皮奥尔河。",
+      "source": "https://zh.wikipedia.org/wiki/伏尔加格勒州"
+    }
+  ],
+  "people": [
+    {
+      "name": "约瑟夫·斯大林",
+      "era": "苏联时期",
+      "note": "1934 年建立的斯大林格勒边疆区以他的名字命名，1936 年该边疆区改建为斯大林格勒州；1961 年去斯大林化时改名伏尔加格勒州。",
+      "source": "https://zh.wikipedia.org/wiki/伏尔加格勒州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伏尔加格勒州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伏尔加格勒州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

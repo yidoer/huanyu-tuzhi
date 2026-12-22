@@ -1,0 +1,80 @@
+{
+  "adcode": "SI-207",
+  "name": "沃伊尼克",
+  "alias": "Vojnik",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.3082,
+    46.3184
+  ],
+  "status": "草稿",
+  "summary": "沃伊尼克是斯洛文尼亚东部沃伊尼克市镇最大的聚居地及行政中心，位于采列以北的胡迪尼亚河畔，传统上属下施蒂里亚地区，现属萨维尼亚统计区。面积5.0平方公里，2012年人口2290人。当地人以农业为生，也有许多小企业。",
+  "stats": {
+    "面积": "5.0 平方公里",
+    "人口": "2290（2012年）",
+    "海拔": "286.1 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "沃伊尼克在1306年首次见于文献记载。该镇曾多次发生火灾，1839年甚至被夷为平地。",
+  "timeline": [
+    {
+      "period": "1306年",
+      "event": "沃伊尼克首次见于文献记载",
+      "source": "https://zh.wikipedia.org/wiki/沃伊尼克"
+    },
+    {
+      "period": "1839年",
+      "event": "火灾将全镇夷为平地",
+      "source": "https://zh.wikipedia.org/wiki/沃伊尼克"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣巴托洛缪堂区教堂",
+      "level": "宗教建筑",
+      "where": "沃伊尼克",
+      "desc": "建于1899年的新罗曼式建筑，属天主教采列教区。",
+      "source": "https://zh.wikipedia.org/wiki/沃伊尼克"
+    },
+    {
+      "name": "圣弗洛里安教堂",
+      "level": "宗教建筑",
+      "where": "沃伊尼克",
+      "desc": "历史可追溯至15世纪中叶，有哥特式圣殿和17世纪的中殿。",
+      "source": "https://zh.wikipedia.org/wiki/沃伊尼克"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "沃伊尼克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E4%BC%8A%E5%B0%BC%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "沃伊尼克",
+      "url": "https://zh.wikipedia.org/wiki/沃伊尼克",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-HE-024",
+  "name": "韦特劳县",
+  "alias": "Wetteraukreis",
+  "level": "city",
+  "parent": "DE-HE",
+  "center": [
+    8.9077,
+    50.3548
+  ],
+  "status": "草稿",
+  "summary": "韦特劳县（）是德国黑森州达姆施塔特行政区的一个县，得名于地区，首府弗里德贝格。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "韦特劳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9F%A6%E7%89%B9%E5%8A%B3%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

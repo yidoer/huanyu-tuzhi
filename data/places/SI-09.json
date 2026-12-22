@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-09",
+  "name": "博希尼",
+  "alias": "Bohinj",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.9159,
+    46.2941
+  ],
+  "status": "草稿",
+  "summary": "博希尼市镇是斯洛文尼亚西北部的一个市镇，行政中心为博希尼斯卡比斯特里察。面积333.7平方公里，2002年人口5,222人，人口密度约15.6人/平方公里。境内博希尼湖是斯洛文尼亚面积最大的永久性湖泊。",
+  "stats": {
+    "面积": "333.7 平方公里",
+    "人口": "5222（2002年）",
+    "人口密度": "约 15.6 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "博希尼湖",
+      "level": "自然景观",
+      "where": "博希尼市镇境内",
+      "desc": "斯洛文尼亚面积最大的永久性湖泊。",
+      "source": "https://zh.wikipedia.org/wiki/博希尼市鎮"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "博希尼市鎮",
+      "url": "https://zh.wikipedia.org/wiki/博希尼市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

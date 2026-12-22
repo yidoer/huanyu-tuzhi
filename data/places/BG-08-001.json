@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-08-001",
+  "name": "巴尔奇克",
+  "alias": "Balchik",
+  "level": "city",
+  "parent": "BG-08",
+  "center": [
+    28.1094,
+    43.4919
+  ],
+  "status": "草稿",
+  "summary": "巴尔奇克 （）是位于保加利亚东北部的城市。地处多布里奇州，黑海沿岸。巴尔奇克是海滨度假胜地。位于瓦尔纳东北42公里处。市区建在黑海沿岸的多布罗加台地上方。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "巴尔奇克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B0%94%E5%A5%87%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

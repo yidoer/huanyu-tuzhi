@@ -1,0 +1,43 @@
+{
+  "adcode": "RS-12-004",
+  "name": "克拉古耶瓦茨",
+  "alias": "Kragujevac City",
+  "level": "city",
+  "parent": "RS-12",
+  "center": [
+    20.8587,
+    44.0361
+  ],
+  "status": "草稿",
+  "summary": "克拉古耶瓦茨（，）是塞尔维亚舒马迪亚区的城市，为该区的行政中心及最大城市，也是全国第四大城市（继贝尔格莱德、新沙德和尼什之后）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克拉古耶瓦茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E5%8F%A4%E8%80%B6%E7%93%A6%E8%8C%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

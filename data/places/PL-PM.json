@@ -1,0 +1,171 @@
+{
+  "adcode": "PL-PM",
+  "name": "滨海省",
+  "alias": "Pomeranian Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    17.9749,
+    54.1525
+  ],
+  "status": "草稿",
+  "summary": "滨海省位于波兰北部，滨临波罗的海，首府格但斯克，面积 18,293 平方千米，2019 年人口 2,337,769 人。1999 年成立，领土包括原先的格但斯克、埃尔布隆格和斯武普斯克三省。格但斯克、索波特和格丁尼亚组成波兰三联市，位于省中部。",
+  "stats": {
+    "首府": "格但斯克",
+    "面积": "18,293 平方千米",
+    "人口": "2,337,769（2019 年）",
+    "下辖": "4 个县级市、16 个县",
+    "市镇": "123 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "根据 1998 年地方政府架构重整方案，现今的滨海省于 1999 年 1 月 1 日成立，领土包括原先的格但斯克省、埃尔布隆格省和斯武普斯克省，名字取自传统地名波美拉尼亚。\n\n省界与历史地区并不重合：滨海省只包括波美拉尼亚历史地区的最东部，因为该历史地区的西部在现今德国境内，而东部边界则多次移动过。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过地方政府架构重整方案，确定 16 省制。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年1月1日",
+      "event": "滨海省成立，领土包括原先的格但斯克省、埃尔布隆格省和斯武普斯克省。",
+      "source": "https://zh.wikipedia.org/wiki/濱海省_(波蘭)"
+    }
+  ],
+  "layout": "省域滨临波罗的海，西面是西滨海省。格但斯克、索波特和格丁尼亚组成波兰三联市，位于省中部；格但斯克湾旁有赫尔半岛。著名旅游景点还有普茨克、克里尼查谟尔斯卡、乌斯特卡、亚斯塔尔尼亚、罗泽维耶和库舒尼察，省内也有很多渔港和灯塔。全省划分为 4 个县级市、16 个县与 123 个市镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "波兰三联市",
+      "level": "城市群",
+      "where": "省中部",
+      "desc": "由格但斯克、索波特和格丁尼亚三市组成，位于该省中部。",
+      "source": "https://zh.wikipedia.org/wiki/濱海省_(波蘭)"
+    },
+    {
+      "name": "赫尔半岛",
+      "level": "半岛",
+      "where": "格但斯克湾旁",
+      "desc": "格但斯克湾旁的半岛，为省内著名旅游地之一。",
+      "source": "https://zh.wikipedia.org/wiki/濱海省_(波蘭)"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-PM-001",
+      "name": "格但斯克"
+    },
+    {
+      "adcode": "PL-PM-002",
+      "name": "格丁尼亚"
+    },
+    {
+      "adcode": "PL-PM-003",
+      "name": "索波特"
+    },
+    {
+      "adcode": "PL-PM-004",
+      "name": "斯武普斯克"
+    },
+    {
+      "adcode": "PL-PM-005",
+      "name": "powiat bytowski"
+    },
+    {
+      "adcode": "PL-PM-006",
+      "name": "powiat chojnicki"
+    },
+    {
+      "adcode": "PL-PM-007",
+      "name": "powiat człuchowski"
+    },
+    {
+      "adcode": "PL-PM-008",
+      "name": "powiat gdański"
+    },
+    {
+      "adcode": "PL-PM-009",
+      "name": "powiat kartuski"
+    },
+    {
+      "adcode": "PL-PM-010",
+      "name": "powiat kościerski"
+    },
+    {
+      "adcode": "PL-PM-011",
+      "name": "powiat kwidzyński"
+    },
+    {
+      "adcode": "PL-PM-012",
+      "name": "powiat lęborski"
+    },
+    {
+      "adcode": "PL-PM-013",
+      "name": "powiat malborski"
+    },
+    {
+      "adcode": "PL-PM-015",
+      "name": "powiat pucki"
+    },
+    {
+      "adcode": "PL-PM-016",
+      "name": "powiat starogardzki"
+    },
+    {
+      "adcode": "PL-PM-017",
+      "name": "powiat sztumski"
+    },
+    {
+      "adcode": "PL-PM-018",
+      "name": "powiat słupski"
+    },
+    {
+      "adcode": "PL-PM-019",
+      "name": "powiat tczewski"
+    },
+    {
+      "adcode": "PL-PM-020",
+      "name": "powiat wejherowski"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "滨海省 (波兰) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/濱海省_(波蘭)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-10-025",
+  "name": "帕特莫斯岛",
+  "alias": "Patmos",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    26.5848,
+    37.3442
+  ],
+  "status": "草稿",
+  "summary": "帕特莫斯岛。市镇的行政中心为霍拉（Chorá），唯一的商业港口是斯卡拉（Skala）。新约《启示录》的作者使徒约翰就在此岛居住并在岛上看到异象，因此，帕特莫斯岛闻名基督教世界，成为基督徒的朝圣之地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "帕特莫斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E7%89%B9%E8%8E%AB%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

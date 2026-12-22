@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-PDL-001",
+  "name": "大西洋卢瓦尔省",
+  "alias": "Loire-Atlantique",
+  "level": "city",
+  "parent": "FR-PDL",
+  "center": [
+    -1.6789,
+    47.3631
+  ],
+  "status": "草稿",
+  "summary": "大西洋卢瓦尔省（，；），又称大西洋岸卢瓦尔省，是法国西部的一个省份，以卢瓦尔河和大西洋命名，属于卢瓦尔河地区大区，省会为南特，副省会为圣纳泽尔和沙托布里扬。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "大西洋卢瓦尔省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%A5%BF%E6%B4%8B%E5%8D%A2%E7%93%A6%E5%B0%94%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

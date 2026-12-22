@@ -1,0 +1,46 @@
+{
+  "adcode": "CH-TI-006",
+  "name": "门德里西奥",
+  "alias": "Mendrisio",
+  "level": "city",
+  "parent": "CH-TI",
+  "center": [
+    8.9961,
+    45.8801
+  ],
+  "status": "草稿",
+  "summary": "门德里西奥（）是瑞士提契诺州门德里西奥区的市镇，面积为32.01平方公里，海拔高度354米，2018年12月31日人口为14,942，其中八成居民信奉罗马天主教。",
+  "stats": {
+    "面积": "32.01 平方千米",
+    "人口": "14,942 人（2018年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "门德里西奥 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%BE%B7%E9%87%8C%E8%A5%BF%E5%A5%A5",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,47 @@
+{
+  "adcode": "MT-18",
+  "name": "哈姆伦",
+  "alias": "Ħamrun",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4879,
+    35.8847
+  ],
+  "status": "草稿",
+  "summary": "哈姆伦（Il-Ħamrun）是马耳他的市镇，位于马耳他岛东南部。市镇面积1.1平方公里，2019年人口数量为9,743人。",
+  "stats": {
+    "面积": "1.1 平方公里",
+    "人口": "9,743（2019 年）",
+    "邮政编码": "HMR"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哈姆伦 (马耳他) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/哈姆倫_(馬耳他)",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

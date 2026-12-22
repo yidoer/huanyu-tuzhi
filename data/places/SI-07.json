@@ -1,0 +1,89 @@
+{
+  "adcode": "SI-07",
+  "name": "布莱德",
+  "alias": "Bled",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.0787,
+    46.3457
+  ],
+  "status": "草稿",
+  "summary": "布莱德是斯洛文尼亚西北部上卡尼奥拉地区布莱德市镇内的城镇及行政中心，位于朱利安阿尔卑斯山山区，是热门的度假胜地。城镇面积13.6平方公里，2020年人口4,969人。",
+  "stats": {
+    "面积": "13.6 平方公里",
+    "人口": "4969（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "布莱德于1004年4月10日首次见于文献记载，神圣罗马帝国皇帝亨利二世将它给予布雷萨诺内主教。1278年鲁道夫一世击败普热米斯尔·奥托卡二世，获得卡尼奥拉地区。从1364年直到1919年，布莱德（德语称 Veldes）是卡尼奥拉公国的一部分，其间仅1809年至1816年属拿破仑帝国的伊利里亚省。\n1918年奥匈帝国解散后，布莱德归属南斯拉夫王国，成为王室的夏季住所，铁托总统延续了这一传统，并于1947年在此建造住所。2000年，布莱德成为IEDC布莱德管理学院的所在地。",
+  "timeline": [
+    {
+      "period": "1004年",
+      "event": "布莱德首次见于文献记载，神圣罗马帝国皇帝亨利二世将其赠予布雷萨诺内主教",
+      "source": "https://zh.wikipedia.org/wiki/布莱德"
+    },
+    {
+      "period": "1364—1919年",
+      "event": "布莱德隶属卡尼奥拉公国，仅1809—1816年一度属拿破仑帝国的伊利里亚省",
+      "source": "https://zh.wikipedia.org/wiki/布莱德"
+    },
+    {
+      "period": "1947年",
+      "event": "铁托在布莱德建造住所，延续王室夏季驻地传统",
+      "source": "https://zh.wikipedia.org/wiki/布莱德"
+    }
+  ],
+  "layout": "",
+  "customs": "当地婚礼有一项传统：丈夫背着新娘登上湖心岛的99级台阶，其间新娘必须保持沉默。游客也常到岛上教堂敲钟祈福。",
+  "sights": [
+    {
+      "name": "布莱德湖",
+      "level": "自然景观",
+      "where": "布莱德",
+      "desc": "著名的冰蚀湖，是布莱德成为主要旅游景点的原因。",
+      "source": "https://zh.wikipedia.org/wiki/布莱德"
+    },
+    {
+      "name": "布莱德城堡",
+      "level": "历史建筑",
+      "where": "湖岸山岩上",
+      "desc": "标志性城堡，耸立在临湖的山岩之上，俯瞰湖面。",
+      "source": "https://zh.wikipedia.org/wiki/布莱德"
+    },
+    {
+      "name": "湖心岛圣母升天朝圣教堂",
+      "level": "宗教建筑",
+      "where": "布莱德湖湖心小岛",
+      "desc": "岛上有99级台阶通往教堂；此教堂兴建之前，岛上曾有供奉斯拉夫爱与生育女神金娃（Živa）的庙宇。",
+      "source": "https://zh.wikipedia.org/wiki/布莱德"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "kremna rezina（香草奶油蛋糕）",
+      "note": "布莱德在斯洛文尼亚以这种蛋糕著称。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布莱德",
+      "url": "https://zh.wikipedia.org/wiki/布莱德",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

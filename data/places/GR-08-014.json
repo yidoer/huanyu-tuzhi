@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-08-014",
+  "name": "卡泰里尼",
+  "alias": "Katerini",
+  "level": "city",
+  "parent": "GR-08",
+  "center": [
+    22.3524,
+    40.2595
+  ],
+  "status": "草稿",
+  "summary": "卡泰里尼（）是希腊中马其顿大区皮埃里亚专区的市镇，及该专区的首府。位于奥林匹斯山与塞尔迈湾之间的皮埃里亚平原上。旅游业兴盛。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡泰里尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%B3%B0%E9%87%8C%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

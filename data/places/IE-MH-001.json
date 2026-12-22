@@ -1,0 +1,43 @@
+{
+  "adcode": "IE-MH-001",
+  "name": "阿什伯恩",
+  "alias": "Ashbourne",
+  "level": "city",
+  "parent": "IE-MH",
+  "center": [
+    -6.4648,
+    53.5846
+  ],
+  "status": "草稿",
+  "summary": "阿什伯恩（，）是爱尔兰共和国的一座城市，在行政区划上属米斯郡。阿什伯恩位于都柏林市中心以北20公里处。阿什伯恩本来只是一座小村庄，1970年时只有人口约400人。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿什伯恩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BB%80%E4%BC%AF%E6%81%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

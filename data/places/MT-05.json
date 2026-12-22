@@ -1,0 +1,54 @@
+{
+  "adcode": "MT-05",
+  "name": "比尔泽布贾",
+  "alias": "Birżebbuġa",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.5234,
+    35.8211
+  ],
+  "status": "草稿",
+  "summary": "比尔泽布贾（Birżebbuġa）是马耳他的市镇，位于马耳他岛东南端。市镇面积9.2平方公里，2019年人口数量为12,915人。",
+  "stats": {
+    "面积": "9.2 平方公里",
+    "人口": "12,915（2019 年）",
+    "邮政编码": "BBG"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该市最为有名的是科学家曾经在其附近的一个洞穴中发现过冰河时期的化石。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "比尔泽布贾 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E5%B0%94%E6%B3%BD%E5%B8%83%E8%B4%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "比尔泽布贾 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/比尔泽布贾",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

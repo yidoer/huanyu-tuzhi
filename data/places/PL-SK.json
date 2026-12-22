@@ -1,0 +1,136 @@
+{
+  "adcode": "PL-SK",
+  "name": "圣十字省",
+  "alias": "Świętokrzyskie Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    20.7691,
+    50.7634
+  ],
+  "status": "草稿",
+  "summary": "圣十字省位于波兰中部，首府凯尔采，面积 11,672 平方千米，2016 年人口 1,254,505 人。波兰语省名意为“圣十字”，得自圣十字山。本省由前凯尔采省及半个塔尔诺布热格省组成，1999 年 1 月 1 日创立，下分 1 个县级市、13 个县。",
+  "stats": {
+    "首府": "凯尔采",
+    "面积": "11,672 平方千米",
+    "人口": "1,254,505（2016 年）",
+    "下辖": "1 个县级市、13 个县",
+    "市镇": "102 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "圣十字省由前凯尔采省及半个塔尔诺布热格省组成，按照 1998 年地方政府改组法案于 1999 年 1 月 1 日创立。波兰语中 Święty Krzyż 意为“圣十字”，省名得自圣十字山（Góry Świętokrzyskie）。\n\n这轮改革把波兰自 1975 年以来的 49 个小省改划为 16 个省，并重新引入县与市镇两级建制。首府凯尔采 2005 年人口 210,000。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过地方政府改组法案，确定 16 省制。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年1月1日",
+      "event": "圣十字省依 1998 年法案创立，由前凯尔采省及半个塔尔诺布热格省组成。",
+      "source": "https://zh.wikipedia.org/wiki/聖十字省"
+    }
+  ],
+  "layout": "首府凯尔采 2005 年人口 210,000。主要城市还有圣十字地区奥斯特罗维茨（74,211 人）、斯塔拉霍维采（53,337 人）、斯卡日斯科-卡缅纳（49,416 人）和桑多梅日（25,160 人）。全省划分为 1 个县级市、13 个县与 102 个市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-SK-001",
+      "name": "凯尔采"
+    },
+    {
+      "adcode": "PL-SK-002",
+      "name": "powiat buski"
+    },
+    {
+      "adcode": "PL-SK-003",
+      "name": "powiat jędrzejowski"
+    },
+    {
+      "adcode": "PL-SK-004",
+      "name": "powiat kazimierski"
+    },
+    {
+      "adcode": "PL-SK-005",
+      "name": "powiat kielecki"
+    },
+    {
+      "adcode": "PL-SK-006",
+      "name": "powiat konecki"
+    },
+    {
+      "adcode": "PL-SK-007",
+      "name": "powiat opatowski"
+    },
+    {
+      "adcode": "PL-SK-008",
+      "name": "powiat ostrowiecki"
+    },
+    {
+      "adcode": "PL-SK-009",
+      "name": "powiat pińczowski"
+    },
+    {
+      "adcode": "PL-SK-010",
+      "name": "powiat sandomierski"
+    },
+    {
+      "adcode": "PL-SK-011",
+      "name": "powiat skarżyski"
+    },
+    {
+      "adcode": "PL-SK-012",
+      "name": "powiat starachowicki"
+    },
+    {
+      "adcode": "PL-SK-013",
+      "name": "powiat staszowski"
+    },
+    {
+      "adcode": "PL-SK-014",
+      "name": "powiat włoszczowski"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "圣十字省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/聖十字省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

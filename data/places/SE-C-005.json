@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-C-005",
+  "name": "蒂耶普",
+  "alias": "Tierp",
+  "level": "city",
+  "parent": "SE-C",
+  "center": [
+    17.6354,
+    60.3935
+  ],
+  "status": "草稿",
+  "summary": "蒂耶普市镇（）是瑞典中东部乌普萨拉省的一个市镇。其治所位于。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂耶普 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E8%80%B6%E6%99%AE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,92 @@
+{
+  "adcode": "EE-82",
+  "name": "瓦尔加县",
+  "alias": "Valga maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    26.1784,
+    57.9264
+  ],
+  "status": "草稿",
+  "summary": "瓦尔加县是爱沙尼亚 15 个县之一，位于接壤拉脱维亚的边境，首府瓦尔加。该县位于爱沙尼亚南部，东面为珀尔瓦县和沃鲁县，北面为维尔扬迪县和塔尔图县，西面和南面是拉脱维亚。面积 1,917.19 平方千米，2021 年人口 27,983 人。",
+  "stats": {
+    "首府": "瓦尔加",
+    "面积": "1,917.19 平方千米",
+    "人口": "27,983（2021 年）",
+    "位置": "西面与南面接壤拉脱维亚",
+    "市镇数": "3（均为乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "瓦尔加县位于爱沙尼亚南部，西面与南面是拉脱维亚，东面为珀尔瓦县和沃鲁县，北面为维尔扬迪县和塔尔图县，首府为瓦尔加。全县划分为 3 个乡村型市镇：奥泰佩（2021 年人口 6,493 人，面积 520 平方千米）、特尔瓦（6,054 人，647 平方千米）、瓦尔加（15,436 人，750 平方千米）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "瓦尔加火车站",
+      "level": "车站",
+      "where": "瓦尔加",
+      "desc": "条目信息框图所载的瓦尔加火车站。",
+      "source": "https://zh.wikipedia.org/wiki/瓦爾加縣"
+    },
+    {
+      "name": "塔格佩拉庄园",
+      "level": "庄园",
+      "where": "塔格佩拉",
+      "desc": "条目图集所载的塔格佩拉庄园主楼及其教堂。",
+      "source": "https://zh.wikipedia.org/wiki/瓦爾加縣"
+    },
+    {
+      "name": "霍尔德雷庄园",
+      "level": "庄园",
+      "where": "霍尔德雷",
+      "desc": "条目图集所载的霍尔德雷庄园主楼。",
+      "source": "https://zh.wikipedia.org/wiki/瓦爾加縣"
+    },
+    {
+      "name": "桑加斯特庄园",
+      "level": "庄园",
+      "where": "桑加斯特",
+      "desc": "条目图集所载的桑加斯特庄园主楼。",
+      "source": "https://zh.wikipedia.org/wiki/瓦爾加縣"
+    },
+    {
+      "name": "胡穆利庄园",
+      "level": "庄园",
+      "where": "胡穆利",
+      "desc": "条目图集所载的胡穆利庄园主楼。",
+      "source": "https://zh.wikipedia.org/wiki/瓦爾加縣"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦尔加县",
+      "url": "https://zh.wikipedia.org/wiki/瓦尔加县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "瓦爾加縣",
+      "url": "https://zh.wikipedia.org/wiki/瓦爾加縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

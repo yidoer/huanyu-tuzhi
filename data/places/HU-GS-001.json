@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-GS-001",
+  "name": "乔尔瑙区",
+  "alias": "Csorna",
+  "level": "city",
+  "parent": "HU-GS",
+  "center": [
+    17.2547,
+    47.5793
+  ],
+  "status": "草稿",
+  "summary": "乔尔瑙区（），是匈牙利杰尔-莫雄-肖普朗州的一个区，总面积579.77平方公里，总人口32,970人（2011年），人口密度57人/平方公里。",
+  "stats": {
+    "面积": "579.77 平方千米",
+    "人口": "32,970 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "乔尔瑙区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%94%E5%B0%94%E7%91%99%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-13",
+  "name": "Chashka",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.5913,
+    41.6026
+  ],
+  "status": "草稿",
+  "summary": "查什卡市镇是北马其顿中部的一个市镇，属瓦尔达尔统计区，行政中心为查什卡村。市镇总面积 819.45 平方公里，总人口 7,673 人，是北马其顿面积较大的乡村市镇。",
+  "stats": {
+    "统计区": "瓦尔达尔统计区",
+    "行政中心": "查什卡村",
+    "面积": "819.45 平方公里",
+    "人口": "7,673（2018 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿中部，行政中心设在查什卡村。条目所列相邻单位自西向东为：西临马其顿布罗德市镇、多尔内尼市镇，北邻斯图代尼查尼市镇、泽莱尼科沃市镇，东邻罗索曼市镇、格拉德斯科市镇，南邻卡瓦达尔齐市镇、普里莱普市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "查什卡市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/查什卡市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

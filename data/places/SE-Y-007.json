@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-Y-007",
+  "name": "恩舍尔兹维克",
+  "alias": "Örnsköldsvik",
+  "level": "city",
+  "parent": "SE-Y",
+  "center": [
+    18.2413,
+    63.557
+  ],
+  "status": "草稿",
+  "summary": "恩舍尔兹维克（，；）是瑞典西诺尔兰省的一个城镇，濒临波的尼亚湾，人口约33,348。恩舍尔兹维克于1894年建立，也是第一届冬残奥会的举办地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "恩舍尔兹维克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%81%A9%E8%88%8D%E5%B0%94%E5%85%B9%E7%BB%B4%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

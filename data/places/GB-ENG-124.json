@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-ENG-124",
+  "name": "特伦特河畔斯托克",
+  "alias": "Stoke-on-Trent",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.1644,
+    53.0188
+  ],
+  "status": "草稿",
+  "summary": "特伦特河畔斯托克（），常被简称为斯托克（），英格兰西米德兰兹区域的二级行政区（区级），拥有城市、单一管理区、自治市镇地位，2021年人口为258,400人，占地92.74平方公里，行政总部位于斯托克市政中心。",
+  "stats": {
+    "人口": "258,400 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特伦特河畔斯托克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E4%BC%A6%E7%89%B9%E6%B2%B3%E7%95%94%E6%96%AF%E6%89%98%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

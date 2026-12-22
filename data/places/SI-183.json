@@ -1,0 +1,53 @@
+{
+  "adcode": "SI-183",
+  "name": "斯洛文尼亚丘陵内圣尤里市镇",
+  "alias": "Sveti Jurij v Slovenskih goricah",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.7882,
+    46.6128
+  ],
+  "status": "草稿",
+  "summary": "斯洛文尼亚丘陵内圣尤里市镇是斯洛文尼亚东北部下施蒂利亚地区的一个市镇，行政中心为尤罗夫斯基多尔。该市镇设立于2006年，从当时的莱纳尔特市镇析出而成，属于波德拉夫统计区。市镇面积为34平方公里，2019年人口数量为2096人。市镇名字源自本地堂区教堂，该教堂奉献给圣乔治（sveti Jurij）。",
+  "stats": {
+    "面积": "34 平方公里",
+    "人口": "2096（2019年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2006年",
+      "event": "斯洛文尼亚丘陵内圣尤里市镇设立，自莱纳尔特市镇析出。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛文尼亚丘陵内圣尤里市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯洛文尼亚丘陵内圣尤里市镇",
+      "url": "https://zh.wikipedia.org/wiki/斯洛文尼亚丘陵内圣尤里市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Sveti Jurij v Slovenskih goricah"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "NL-UT-001",
+  "name": "阿默斯福特",
+  "alias": "Amersfoort",
+  "level": "city",
+  "parent": "NL-UT",
+  "center": [
+    5.3847,
+    52.1737
+  ],
+  "status": "草稿",
+  "summary": "阿默斯福特（，）位于荷兰中部，是乌得勒支省的第二大城市，人口139,017（2007年）。该市成长快速，中世纪的市中心也保存良好。",
+  "stats": {
+    "人口": "139 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿默斯福特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%BB%98%E6%96%AF%E7%A6%8F%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NH-032",
+  "name": "旧阿姆斯特尔",
+  "alias": "Ouder-Amstel",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    4.9135,
+    52.2894
+  ],
+  "status": "草稿",
+  "summary": "旧阿姆斯特尔（荷兰语：Ouder-Amstel）是荷兰的一个市镇，在行政区划上属于北荷兰省。旧阿姆斯特尔下辖有三个村庄。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "旧阿姆斯特尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%97%A7%E9%98%BF%E5%A7%86%E6%96%AF%E7%89%B9%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

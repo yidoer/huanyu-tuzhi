@@ -1,0 +1,172 @@
+{
+  "adcode": "PL-KP",
+  "name": "Kuyavian-Pomeranian Voivodeship",
+  "alias": "",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    18.4882,
+    53.0727
+  ],
+  "status": "草稿",
+  "summary": "库亚维-滨海省位于波兰北部，首府为比得哥什与托伦。面积 17,969 平方千米，2006 年人口 2,068,000 人。1999 年由比得哥什、托伦、弗沃茨瓦韦克三省合并而成，地处库亚维与波美拉尼亚边缘，省名由此而来；下分 4 个县级市、19 个县。",
+  "stats": {
+    "首府": "比得哥什（行政）、托伦（立法）",
+    "面积": "17,969 平方千米",
+    "人口": "2,068,000（2006 年）",
+    "下辖": "4 个县级市、19 个县",
+    "市镇": "144 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "库亚维-滨海省于 1999 年由原比得哥什省、托伦省和弗沃茨瓦韦克省合并而成，位于库亚维与波美拉尼亚（意为“滨海”）两块历史地区的边缘地带，省名即由此得来。\n\n这次合并属于 1998 年波兰议会通过的一揽子行政区划改革：改革把 1975 至 1998 年间的 49 个小省改划为 16 个省，并重新引入县与市镇两级建制。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，确定 16 省、县、市镇三级区划，1999 年 1 月 1 日生效。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年",
+      "event": "比得哥什省、托伦省与弗沃茨瓦韦克省合并为库亚维-滨海省。",
+      "source": "https://zh.wikipedia.org/wiki/庫亞維濱海省"
+    }
+  ],
+  "layout": "首府由比得哥什（行政）与托伦（立法）分任，省域跨越库亚维与波美拉尼亚两块历史地区。全省划分为 4 个县级市、19 个县与 144 个市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-KP-001",
+      "name": "比得哥什"
+    },
+    {
+      "adcode": "PL-KP-002",
+      "name": "格鲁琼兹"
+    },
+    {
+      "adcode": "PL-KP-003",
+      "name": "利普诺县"
+    },
+    {
+      "adcode": "PL-KP-004",
+      "name": "托伦"
+    },
+    {
+      "adcode": "PL-KP-005",
+      "name": "弗沃茨瓦韦克"
+    },
+    {
+      "adcode": "PL-KP-006",
+      "name": "powiat aleksandrowski"
+    },
+    {
+      "adcode": "PL-KP-007",
+      "name": "powiat brodnicki"
+    },
+    {
+      "adcode": "PL-KP-008",
+      "name": "powiat bydgoski"
+    },
+    {
+      "adcode": "PL-KP-009",
+      "name": "powiat chełmiński"
+    },
+    {
+      "adcode": "PL-KP-010",
+      "name": "powiat golubsko-dobrzyński"
+    },
+    {
+      "adcode": "PL-KP-011",
+      "name": "powiat grudziądzki"
+    },
+    {
+      "adcode": "PL-KP-012",
+      "name": "powiat inowrocławski"
+    },
+    {
+      "adcode": "PL-KP-013",
+      "name": "powiat mogileński"
+    },
+    {
+      "adcode": "PL-KP-014",
+      "name": "powiat nakielski"
+    },
+    {
+      "adcode": "PL-KP-015",
+      "name": "powiat radziejowski"
+    },
+    {
+      "adcode": "PL-KP-016",
+      "name": "powiat rypiński"
+    },
+    {
+      "adcode": "PL-KP-017",
+      "name": "powiat sępoleński"
+    },
+    {
+      "adcode": "PL-KP-018",
+      "name": "powiat toruński"
+    },
+    {
+      "adcode": "PL-KP-019",
+      "name": "powiat tucholski"
+    },
+    {
+      "adcode": "PL-KP-020",
+      "name": "powiat wąbrzeski"
+    },
+    {
+      "adcode": "PL-KP-021",
+      "name": "powiat włocławski"
+    },
+    {
+      "adcode": "PL-KP-022",
+      "name": "powiat świecki"
+    },
+    {
+      "adcode": "PL-KP-023",
+      "name": "powiat żniński"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库亚维滨海省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/庫亞維濱海省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

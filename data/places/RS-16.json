@@ -1,0 +1,104 @@
+{
+  "adcode": "RS-16",
+  "name": "兹拉蒂博尔区",
+  "alias": "Zlatibor District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    19.7839,
+    43.6137
+  ],
+  "status": "草稿",
+  "summary": "兹拉蒂博尔区是塞尔维亚西部的行政区，行政中心为乌日采。该区西邻波黑和黑山，面积为6,140平方公里，2022年人口数量为254,659人，在各行政区中面积最大；区名来自兹拉蒂博尔山。全区包括一个城市和九个市镇，共438个聚居地。",
+  "stats": {
+    "行政中心": "乌日采",
+    "面积": "6,140 平方公里",
+    "人口": "254,659（2022 年）",
+    "人口密度": "41.5 人/平方公里",
+    "下辖": "1 个城市、9 个市镇，438 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "兹拉蒂博尔区的范围包括一个城市和九个市镇：乌日采（城市）、阿里列、巴伊纳巴什塔、查耶蒂纳、科谢里奇、新瓦罗什、波热加、普里博伊、普里耶波列、谢尼察。全区共有438个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-16-001",
+      "name": "阿里列"
+    },
+    {
+      "adcode": "RS-16-002",
+      "name": "Bajina Basta Municipality"
+    },
+    {
+      "adcode": "RS-16-003",
+      "name": "Cajetina Municipality"
+    },
+    {
+      "adcode": "RS-16-004",
+      "name": "Kosjeric Municipality"
+    },
+    {
+      "adcode": "RS-16-005",
+      "name": "Nova Varos Municipality"
+    },
+    {
+      "adcode": "RS-16-006",
+      "name": "Pozega Municipality"
+    },
+    {
+      "adcode": "RS-16-007",
+      "name": "普里博伊"
+    },
+    {
+      "adcode": "RS-16-008",
+      "name": "普里耶波列"
+    },
+    {
+      "adcode": "RS-16-009",
+      "name": "谢尼察"
+    },
+    {
+      "adcode": "RS-16-010",
+      "name": "Uzice City"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "兹拉蒂博尔区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/茲拉蒂博爾區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

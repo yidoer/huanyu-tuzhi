@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-10-005",
+  "name": "凯明马",
+  "alias": "Keminmaa",
+  "level": "city",
+  "parent": "FI-10",
+  "center": [
+    24.7856,
+    65.875
+  ],
+  "status": "草稿",
+  "summary": "凯明马（）是芬兰拉普兰区的一个市镇，位于波的尼亚湾畔，邻近瑞典边境，面积647.24平方公里，人口7576人（2025年），人口密度为11.7人/平方公里。",
+  "stats": {
+    "面积": "647.24 平方千米",
+    "人口": "7,576 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "凯明马 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%87%AF%E6%98%8E%E9%A9%AC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-SCT-032",
+  "name": "西洛锡安",
+  "alias": "West Lothian",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -3.5746,
+    55.8848
+  ],
+  "status": "草稿",
+  "summary": "西洛锡安郡（；；），英国苏格兰的32个一级行政区之一，是个具有浓厚历史背景的县城，位于首府爱丁堡西郊，面积约，根据2024年统计，人口为186,440。",
+  "stats": {
+    "人口": "186,440 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西洛锡安 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B4%9B%E9%94%A1%E5%AE%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,226 @@
+{
+  "adcode": "FI-18",
+  "name": "Uusimaa",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    24.7686,
+    60.3658
+  ],
+  "status": "草稿",
+  "summary": "芬兰南部的行政区，与芬兰本部区、坎塔海梅区、派耶特海梅区、屈米河谷区接壤。面积 9,568.85 平方千米，2026 年 4 月人口 1,801,698 人，区府赫尔辛基。芬兰首都及大赫尔辛基地区均位于此，故为芬兰人口最多的行政区。",
+  "stats": {
+    "区府": "赫尔辛基",
+    "面积": "9,568.85 平方千米",
+    "人口": "1,801,698（2026 年 4 月）",
+    "市镇": "26 个（分属四个次区）",
+    "区鸟": "乌鸫"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "自俄国沙皇亚历山大一世在 1812 年下令把芬兰大公国的首都从图尔库搬迁至赫尔辛基后，芬兰语人口的数量开始增长，并吸引人们从芬兰其他地区迁徙至新地，芬兰语赫尔辛基方言开始在 19 世纪后期形成。\n\n2011 年 1 月 1 日，东新地区合并至新地区。由于 2019 冠状病毒病疫情在新地区严重爆发，芬兰政府决定自 2020 年 3 月 28 日起对出入新地区做出限制，非必要的旅行将不允许出入新地区；限令在 2020 年 4 月 15 日解除。",
+  "timeline": [
+    {
+      "period": "1812 年",
+      "event": "俄国沙皇亚历山大一世下令把芬兰大公国的首都从图尔库搬迁至赫尔辛基，此后芬兰语人口开始增长。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    },
+    {
+      "period": "2011 年 1 月 1 日",
+      "event": "东新地区合并至新地区。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    },
+    {
+      "period": "2020 年 3 月 28 日",
+      "event": "因 2019 冠状病毒病疫情严重爆发，芬兰政府限制非必要旅行出入新地区；限令于同年 4 月 15 日解除。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    }
+  ],
+  "layout": "位于芬兰南部，与芬兰本部区、坎塔海梅区、派耶特海梅区、屈米河谷区接壤，面积 9,568.85 平方公里。划分为赫尔辛基、拉塞博里、波尔沃、洛维萨四个次区，共 26 个市镇，其中 13 个使用“城市”称呼，15 个市镇的官方语言为双语（芬兰语和瑞典语）。新地为双语区域，沿海区域更倾向于通行瑞典语。\n\n新地的国内生产总值在 2018 年时为 912 亿欧元，占芬兰经济产出的 38.9%；购买力平价后的人均国内生产总值为 43500 欧元，为同年欧盟 27 国平均值的 144%。芬兰最大的机场赫尔辛基-万塔机场亦位于本区。",
+  "customs": "汉科是芬兰最南端的市镇；因戈的法格维克庄园一带有很多类似的庄园；菲斯卡斯村庄是同名公司最早设立打铁工房的地方。",
+  "sights": [
+    {
+      "name": "赫尔辛基主教座堂",
+      "level": "宗教建筑",
+      "where": "赫尔辛基",
+      "desc": "赫尔辛基的主教座堂，是首都的中心地标之一。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    },
+    {
+      "name": "波尔沃旧城区",
+      "level": "历史街区",
+      "where": "波尔沃",
+      "desc": "波尔沃的老城与桥一带的旧城区。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    },
+    {
+      "name": "芬兰堡",
+      "level": "要塞",
+      "where": "赫尔辛基外海",
+      "desc": "从海上眺望的芬兰堡，背景为赫尔辛基市中心。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    },
+    {
+      "name": "努克西奥国家公园",
+      "level": "国家公园",
+      "where": "埃斯波",
+      "desc": "埃斯波的努克西奥国家公园内的风景。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    },
+    {
+      "name": "拉塞博里城堡",
+      "level": "城堡遗址",
+      "where": "拉塞博里",
+      "desc": "部分已成废墟的拉塞博里城堡。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    }
+  ],
+  "people": [
+    {
+      "name": "阿莱克西斯·基维",
+      "era": "19 世纪",
+      "note": "其逝世的小屋坐落于图苏拉，该屋也是该地区 19 世纪晚期住房的典型。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    },
+    {
+      "name": "让·西贝柳斯",
+      "era": "19—20 世纪",
+      "note": "位于耶尔文佩的爱诺拉是他的故居。",
+      "source": "https://zh.wikipedia.org/wiki/新地区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-18-001",
+      "name": "阿斯科拉"
+    },
+    {
+      "adcode": "FI-18-002",
+      "name": "埃斯波"
+    },
+    {
+      "adcode": "FI-18-003",
+      "name": "汉科"
+    },
+    {
+      "adcode": "FI-18-004",
+      "name": "赫尔辛基"
+    },
+    {
+      "adcode": "FI-18-005",
+      "name": "许温凯"
+    },
+    {
+      "adcode": "FI-18-006",
+      "name": "Ingå"
+    },
+    {
+      "adcode": "FI-18-007",
+      "name": "耶尔文佩"
+    },
+    {
+      "adcode": "FI-18-008",
+      "name": "卡尔基拉"
+    },
+    {
+      "adcode": "FI-18-009",
+      "name": "考尼艾宁"
+    },
+    {
+      "adcode": "FI-18-010",
+      "name": "凯拉瓦"
+    },
+    {
+      "adcode": "FI-18-011",
+      "name": "基尔科努米"
+    },
+    {
+      "adcode": "FI-18-012",
+      "name": "拉平耶尔维"
+    },
+    {
+      "adcode": "FI-18-013",
+      "name": "洛赫亚"
+    },
+    {
+      "adcode": "FI-18-014",
+      "name": "洛维萨"
+    },
+    {
+      "adcode": "FI-18-015",
+      "name": "米尔斯屈莱"
+    },
+    {
+      "adcode": "FI-18-016",
+      "name": "曼采莱"
+    },
+    {
+      "adcode": "FI-18-017",
+      "name": "努尔米耶尔维"
+    },
+    {
+      "adcode": "FI-18-018",
+      "name": "波尔奈宁"
+    },
+    {
+      "adcode": "FI-18-019",
+      "name": "波尔沃"
+    },
+    {
+      "adcode": "FI-18-020",
+      "name": "普基拉"
+    },
+    {
+      "adcode": "FI-18-021",
+      "name": "Raseborg"
+    },
+    {
+      "adcode": "FI-18-022",
+      "name": "锡博"
+    },
+    {
+      "adcode": "FI-18-023",
+      "name": "锡温蒂奥"
+    },
+    {
+      "adcode": "FI-18-024",
+      "name": "图苏拉"
+    },
+    {
+      "adcode": "FI-18-025",
+      "name": "万塔"
+    },
+    {
+      "adcode": "FI-18-026",
+      "name": "维赫蒂"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "新地区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新地区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

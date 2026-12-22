@@ -1,0 +1,54 @@
+{
+  "adcode": "MT-08",
+  "name": "弗古拉",
+  "alias": "Fgura",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.5204,
+    35.8719
+  ],
+  "status": "草稿",
+  "summary": "弗古拉（Il-Fgura）是马耳他的市镇，位于马耳他岛东部。市镇面积1.1平方公里，2021年人口数量为13,066人。",
+  "stats": {
+    "面积": "1.1 平方公里",
+    "人口": "13,066（2021 年）",
+    "邮政编码": "FGR"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该地名字源自“Ficura”这一家族姓氏。当该地还是一个乡间村庄时，这个家族拥有这片土地并居住在此。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗古拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E5%8F%A4%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "弗古拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗古拉",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

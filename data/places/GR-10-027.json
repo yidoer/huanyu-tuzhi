@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-10-027",
+  "name": "圣托里尼",
+  "alias": "Santorini",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    25.4222,
+    36.4012
+  ],
+  "status": "草稿",
+  "summary": "圣托里尼（，）是在希腊大陆东南200公里的爱琴海上由一群火山组成的岛环，位于北纬 36.40° —东经 25.40°。圣托里尼岛环上最大的一个岛也叫圣托里尼岛，别名锡拉岛（）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "圣托里尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E6%89%98%E9%87%8C%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

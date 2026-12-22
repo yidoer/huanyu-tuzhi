@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-01-007",
+  "name": "埃斯塔雷雅",
+  "alias": "Estarreja",
+  "level": "city",
+  "parent": "PT-01",
+  "center": [
+    -8.5985,
+    40.7857
+  ],
+  "status": "草稿",
+  "summary": "埃斯塔雷雅（）是葡萄牙的一座城市。面积108.4平方公里。有人口28,236人。市区本身人口约有7,000人。",
+  "stats": {
+    "面积": "108.4 平方千米",
+    "人口": "28,236 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "埃斯塔雷雅 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E6%96%AF%E5%A1%94%E9%9B%B7%E9%9B%85",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

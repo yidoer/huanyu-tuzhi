@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-080",
+  "name": "罗帕日市镇",
+  "alias": "Ropažu novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    24.507,
+    56.9822
+  ],
+  "status": "草稿",
+  "summary": "罗帕日市镇是拉脱维亚的市镇，位于该国中部，行政中心为乌尔布罗卡。市镇面积 536 平方公里，2021 年人口 31,697 人。市镇设立于 2005 年，2021 年 7 月 1 日与加尔卡尔内、斯托皮尼等市镇合并。",
+  "stats": {
+    "行政中心": "乌尔布罗卡",
+    "面积": "536 平方千米",
+    "人口": "31,697（2021 年）",
+    "设立": "2005 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "罗帕日市镇设立于 2005 年。2021 年 7 月 1 日，罗帕日市镇、加尔卡尔内市镇、斯托皮尼市镇及印楚卡伦斯市镇的万加日市合并成新的罗帕日市镇。",
+  "timeline": [
+    {
+      "period": "2005 年",
+      "event": "罗帕日市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/罗帕日市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "罗帕日市镇、加尔卡尔内市镇、斯托皮尼市镇及印楚卡伦斯市镇的万加日市合并成新的罗帕日市镇。",
+      "source": "https://zh.wikipedia.org/wiki/罗帕日市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "罗帕日城堡遗址",
+      "level": "遗址",
+      "where": "罗帕日",
+      "desc": "条目图集所配图片的说明为「罗帕日城堡遗址」。",
+      "source": "https://zh.wikipedia.org/wiki/罗帕日市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗帕日市镇",
+      "url": "https://zh.wikipedia.org/wiki/罗帕日市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

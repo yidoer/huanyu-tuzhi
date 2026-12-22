@@ -1,0 +1,62 @@
+{
+  "adcode": "SI-124",
+  "name": "纳扎列",
+  "alias": "Nazarje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.9131,
+    46.2828
+  ],
+  "status": "草稿",
+  "summary": "纳扎列是斯洛文尼亚北部萨维尼亚河与德雷塔河交汇处的一个城镇，为纳扎列市镇最大的城镇及行政中心。传统上属下施蒂里亚地区，今包括在萨维尼亚统计区中。面积0.9平方公里，2012年人口880人，海拔386.6米。",
+  "stats": {
+    "面积": "0.9 平方公里",
+    "人口": "880（2012年）",
+    "海拔": "386.6 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "方济会修道院",
+      "level": "宗教建筑",
+      "where": "纳扎列",
+      "desc": "17世纪的方济会修道院，紧邻名字来源的、献给拿撒勒的玛利亚的修道院教堂。",
+      "source": "https://zh.wikipedia.org/wiki/纳扎列"
+    },
+    {
+      "name": "Vrbovec 城堡",
+      "level": "历史建筑",
+      "where": "纳扎列附近",
+      "desc": "原为12世纪建筑，16世纪改建；二战中被大火严重损坏，1988年至1992年间由当地林业协会修复，现为林业和木工博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/纳扎列"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "纳扎列",
+      "url": "https://zh.wikipedia.org/wiki/纳扎列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

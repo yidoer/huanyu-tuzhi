@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-15-001",
+  "name": "艾于克拉",
+  "alias": "Aukra",
+  "level": "city",
+  "parent": "NO-15",
+  "center": [
+    6.8858,
+    62.8119
+  ],
+  "status": "草稿",
+  "summary": "艾于克拉（）是挪威默勒-鲁姆斯达尔郡的一个市镇，行政中心为法尔克许塔村。市镇面积为60.65平方公里，人口数量为3,654人（2023年），人口密度为每平方公里60.3人。",
+  "stats": {
+    "面积": "60.65 平方千米",
+    "人口": "3,654 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "艾于克拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%89%BE%E4%BA%8E%E5%85%8B%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

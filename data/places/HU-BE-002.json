@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-BE-002",
+  "name": "贝凯什乔包区",
+  "alias": "Békéscsaba",
+  "level": "city",
+  "parent": "HU-BE",
+  "center": [
+    21.0001,
+    46.657
+  ],
+  "status": "草稿",
+  "summary": "贝凯什乔包区（），是匈牙利贝凯什州的一个区，总面积636.16平方公里，总人口83,541人（2011年），人口密度131人/平方公里。",
+  "stats": {
+    "面积": "636.16 平方千米",
+    "人口": "83,541 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贝凯什乔包区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%87%AF%E4%BB%80%E4%B9%94%E5%8C%85%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "SE-W-002",
+  "name": "博伦厄市镇",
+  "alias": "Borlänge",
+  "level": "city",
+  "parent": "SE-W",
+  "center": [
+    15.3811,
+    60.4697
+  ],
+  "status": "草稿",
+  "summary": "博伦厄市镇（）是瑞典中部达拉纳省的一个市镇，面积约为586.74平方千米。截至2020年12月31日，该市镇共有居民52394人。",
+  "stats": {
+    "面积": "586.74 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博伦厄市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E4%BC%A6%E5%8E%84%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

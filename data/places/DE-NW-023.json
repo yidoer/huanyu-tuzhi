@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-023",
+  "name": "克莱沃县",
+  "alias": "Kleve",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    6.2588,
+    51.6524
+  ],
+  "status": "草稿",
+  "summary": "克莱沃县（法语：Canton de Clervaux；德语：Kanton Clerf；卢森堡语：Kanton Klierf）是卢森堡北部的一个县，首府克莱沃。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克莱沃县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E8%8E%B1%E6%B2%83%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

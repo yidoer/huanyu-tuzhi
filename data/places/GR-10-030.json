@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-10-030",
+  "name": "锡基诺斯岛",
+  "alias": "Sikinos",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    25.109,
+    36.678
+  ],
+  "status": "草稿",
+  "summary": "锡基诺斯岛是希腊的岛屿，位于爱琴海南部，距离圣托里尼31公里，由南爱琴大区负责管辖，长14公里、宽4.7公里，面积42.507平方公里，2001年人口238。",
+  "stats": {
+    "面积": "42.507 平方千米",
+    "人口": "238 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "锡基诺斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%94%A1%E5%9F%BA%E8%AF%BA%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

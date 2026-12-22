@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-WW-005",
+  "name": "威克洛",
+  "alias": "Wicklow",
+  "level": "city",
+  "parent": "IE-WW",
+  "center": [
+    -6.2171,
+    53.0344
+  ],
+  "status": "草稿",
+  "summary": "威克洛（；），是爱尔兰威克洛郡的一个城镇，位于该郡东部海岸。总人口10,584（2016年）。该城镇为威克洛郡郡治。",
+  "stats": {
+    "人口": "10 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "威克洛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%85%8B%E6%B4%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

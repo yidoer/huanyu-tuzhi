@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BW-043",
+  "name": "蒂宾根县",
+  "alias": "Tübingen, Landkreis",
+  "level": "city",
+  "parent": "DE-BW",
+  "center": [
+    8.9877,
+    48.4818
+  ],
+  "status": "草稿",
+  "summary": "蒂宾根县（）是德国巴登-符腾堡州中部的一个县，隶属于蒂宾根行政区，首府蒂宾根。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂宾根县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E5%AE%BE%E6%A0%B9%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

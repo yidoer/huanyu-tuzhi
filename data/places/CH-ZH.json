@@ -1,0 +1,160 @@
+{
+  "adcode": "CH-ZH",
+  "name": "苏黎世",
+  "alias": "Zürich",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    8.6551,
+    47.4129
+  ],
+  "status": "草稿",
+  "summary": "瑞士东北部的一个州，首府苏黎世，官方语言德语。州府苏黎世是瑞士第一大城市与全国经济中心，拥有全国唯一的国际证券交易所。全州分为 12 区，至 2014 年 12 月共 169 个市镇；最高点施内伯尔峰海拔 1,292 米，最低点为魏阿赫处莱茵河的 332 米。",
+  "stats": {
+    "首府": "苏黎世",
+    "官方语言": "德语",
+    "加入瑞士": "1351 年",
+    "区划": "12 区、169 市镇（至 2014 年 12 月）",
+    "最高点": "施内伯尔峰，1,292 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1789 年，位于今天苏黎世州的旧政权在底层人士要求平等自由的声浪中倒台。建立州政权的努力在之后短短几个星期里因法国军队的占领而无果而终，这片土地由此附属于海尔维第共和国，成为一个没有自主权的、下分 15 个区域的行政区。\n\n海尔维第共和国内持续不停的讨论迫使拿破仑在 1802 年召开海尔维第大会，并于 1803 年 3 月最终通过调停法案，结束了海尔维第共和国，成立海尔维第同盟国，拥有自主权的苏黎世州也由此建立。\n\n调停法案由于法国军队在莱比锡战役中的失败在 1813 年底被取消。新的修复法案在 1814 年通过维也纳会议得以实施，贵族阶级的影响重新得到支持，行政管理系统也得到修改：明确了 11 位区行政长官的制度，其划分方法直到今天仍完整保留了下来。",
+  "timeline": [
+    {
+      "period": "1789年",
+      "event": "位于今天苏黎世州的旧政权在底层人士要求平等自由的声浪中倒台。",
+      "source": "https://zh.wikipedia.org/wiki/苏黎世州"
+    },
+    {
+      "period": "1802年",
+      "event": "拿破仑召开海尔维第大会；1803 年 3 月通过调停法案，拥有自主权的苏黎世州由此建立。",
+      "source": "https://zh.wikipedia.org/wiki/苏黎世州"
+    },
+    {
+      "period": "1814年",
+      "event": "维也纳会议通过新的修复法案，明确 11 位区行政长官的制度，其划分方法保留至今。",
+      "source": "https://zh.wikipedia.org/wiki/苏黎世州"
+    },
+    {
+      "period": "2014年1月1日",
+      "event": "阿蒂孔附近贝奇孔并入维森丹根。",
+      "source": "https://zh.wikipedia.org/wiki/苏黎世州"
+    },
+    {
+      "period": "2015年1月1日",
+      "event": "施泰嫩贝格并入包马。",
+      "source": "https://zh.wikipedia.org/wiki/苏黎世州"
+    }
+  ],
+  "layout": "位于瑞士东北部，北起 A4 国立高速公路与沙夫豪森州的分界，南至梅特门施泰滕，西起与阿尔高州的分界，东至与图尔高州的分界，北面与德国接壤。全州分为 12 个区，至 2014 年 12 月止共 169 个市镇，各区首府位于该区同名之市。行政机关为 7 名议员的政府议会，立法机关为 180 名议员的州议会。最低点位于魏阿赫处的莱茵河，海拔 332 米。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "苏黎世",
+      "level": "州府",
+      "where": "州境内",
+      "desc": "瑞士第一大城市、全国经济中心，拥有全国唯一的国际证券交易所——瑞士证券交易所。",
+      "source": "https://zh.wikipedia.org/wiki/苏黎世州"
+    },
+    {
+      "name": "苏黎世湖",
+      "level": "湖泊",
+      "where": "州境内",
+      "desc": "条目以其湖景作为题图。",
+      "source": "https://zh.wikipedia.org/wiki/苏黎世州"
+    },
+    {
+      "name": "施内伯尔峰",
+      "level": "山峰",
+      "where": "州境内",
+      "desc": "州内最高点，海拔 1,292 米。",
+      "source": "https://zh.wikipedia.org/wiki/苏黎世州"
+    },
+    {
+      "name": "魏阿赫",
+      "level": "河段",
+      "where": "莱茵河畔",
+      "desc": "莱茵河在魏阿赫处为州内最低点，海拔 332 米。",
+      "source": "https://zh.wikipedia.org/wiki/苏黎世州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-ZH-001",
+      "name": "Affoltern"
+    },
+    {
+      "adcode": "CH-ZH-002",
+      "name": "Andelfingen"
+    },
+    {
+      "adcode": "CH-ZH-003",
+      "name": "比拉赫"
+    },
+    {
+      "adcode": "CH-ZH-004",
+      "name": "Dielsdorf"
+    },
+    {
+      "adcode": "CH-ZH-005",
+      "name": "迪蒂孔"
+    },
+    {
+      "adcode": "CH-ZH-006",
+      "name": "欣维尔"
+    },
+    {
+      "adcode": "CH-ZH-007",
+      "name": "霍尔根"
+    },
+    {
+      "adcode": "CH-ZH-008",
+      "name": "迈伦"
+    },
+    {
+      "adcode": "CH-ZH-009",
+      "name": "Pfäffikon"
+    },
+    {
+      "adcode": "CH-ZH-010",
+      "name": "乌斯特"
+    },
+    {
+      "adcode": "CH-ZH-011",
+      "name": "温特图尔"
+    },
+    {
+      "adcode": "CH-ZH-012",
+      "name": "苏黎世"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "苏黎世州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/苏黎世州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

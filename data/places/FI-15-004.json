@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-15-004",
+  "name": "东北萨沃次区",
+  "alias": "Koillis-Savon seutukunta",
+  "level": "city",
+  "parent": "FI-15",
+  "center": [
+    28.7407,
+    62.972
+  ],
+  "status": "草稿",
+  "summary": "东北萨沃次区（；），简称东北萨沃（；），是芬兰北萨沃区的一个次区，在欧盟一级统计区（LAU 1，即旧的 NUTS 4）中的代码为113，在GeoNames中的代码则为9610648。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "东北萨沃次区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E8%90%A8%E6%B2%83%E6%AC%A1%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

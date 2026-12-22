@@ -1,0 +1,96 @@
+{
+  "adcode": "RS-08",
+  "name": "Macva District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    19.5082,
+    44.5598
+  ],
+  "status": "草稿",
+  "summary": "马奇瓦区是塞尔维亚西部的行政区，行政中心为沙巴茨。该区西邻波黑，北临多瑙河与伏伊伏丁那自治省相望，面积为3,268平方公里，2020年人口数量为265,377人。全区包括两个城市和六个市镇，共228个聚居地。",
+  "stats": {
+    "行政中心": "沙巴茨",
+    "面积": "3,268 平方公里",
+    "人口": "265,377（2020 年）",
+    "人口密度": "81.2 人/平方公里",
+    "下辖": "2 个城市、6 个市镇，228 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "马奇瓦区的范围包括两个城市和六个市镇：沙巴茨（城市）、洛兹尼察（城市）、博加蒂奇、弗拉迪米尔齐、科采列瓦、克鲁帕尼、柳博维亚、小兹沃尔尼克。全区共有228个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-08-001",
+      "name": "Bogatic Municipality"
+    },
+    {
+      "adcode": "RS-08-002",
+      "name": "科采列瓦"
+    },
+    {
+      "adcode": "RS-08-003",
+      "name": "克鲁帕尼"
+    },
+    {
+      "adcode": "RS-08-004",
+      "name": "柳博维亚"
+    },
+    {
+      "adcode": "RS-08-005",
+      "name": "洛兹尼察"
+    },
+    {
+      "adcode": "RS-08-006",
+      "name": "小兹沃尔尼克"
+    },
+    {
+      "adcode": "RS-08-007",
+      "name": "Sabac City"
+    },
+    {
+      "adcode": "RS-08-008",
+      "name": "弗拉迪米尔齐"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马奇瓦区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/马奇瓦区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

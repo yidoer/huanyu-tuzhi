@@ -1,0 +1,137 @@
+{
+  "adcode": "PT-13",
+  "name": "波尔图区",
+  "alias": "PORTO",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -8.3527,
+    41.2248
+  ],
+  "status": "草稿",
+  "summary": "波尔图区位于葡萄牙西北沿海，属北部大区，历史省份为滨海杜罗省。首府波尔图，面积2,395平方千米，2011年人口1,817,172人，下分18个市镇、383个堂区。",
+  "stats": {
+    "首府": "波尔图",
+    "面积": "2,395 平方千米",
+    "人口": "1,817,172（2011年）",
+    "市镇数": "18",
+    "堂区数": "383"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙西北部沿海，属北部大区，历史省份为滨海杜罗省；首府设于波尔图，下辖18个市镇、383个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-13-001",
+      "name": "阿马兰蒂"
+    },
+    {
+      "adcode": "PT-13-002",
+      "name": "Baiao"
+    },
+    {
+      "adcode": "PT-13-003",
+      "name": "Espinho"
+    },
+    {
+      "adcode": "PT-13-004",
+      "name": "费尔盖拉什"
+    },
+    {
+      "adcode": "PT-13-005",
+      "name": "Gondomar"
+    },
+    {
+      "adcode": "PT-13-006",
+      "name": "洛萨达"
+    },
+    {
+      "adcode": "PT-13-007",
+      "name": "迈亚"
+    },
+    {
+      "adcode": "PT-13-008",
+      "name": "马库-迪卡纳韦济什"
+    },
+    {
+      "adcode": "PT-13-009",
+      "name": "马托西纽什"
+    },
+    {
+      "adcode": "PT-13-010",
+      "name": "Mesao Frio"
+    },
+    {
+      "adcode": "PT-13-011",
+      "name": "Pacos de Ferreira"
+    },
+    {
+      "adcode": "PT-13-012",
+      "name": "Paredes"
+    },
+    {
+      "adcode": "PT-13-013",
+      "name": "佩纳菲耶尔"
+    },
+    {
+      "adcode": "PT-13-014",
+      "name": "波尔图"
+    },
+    {
+      "adcode": "PT-13-015",
+      "name": "Povoa de Varzim"
+    },
+    {
+      "adcode": "PT-13-016",
+      "name": "圣蒂尔苏"
+    },
+    {
+      "adcode": "PT-13-017",
+      "name": "特罗法"
+    },
+    {
+      "adcode": "PT-13-018",
+      "name": "瓦隆古"
+    },
+    {
+      "adcode": "PT-13-019",
+      "name": "加亚新城"
+    },
+    {
+      "adcode": "PT-13-020",
+      "name": "孔迪镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波尔图区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/波尔图区",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

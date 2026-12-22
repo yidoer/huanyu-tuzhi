@@ -1,0 +1,54 @@
+{
+  "adcode": "MK-09",
+  "name": "布泰尔市镇",
+  "alias": "Butel",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.4615,
+    42.0924
+  ],
+  "status": "草稿",
+  "summary": "布泰尔市镇是北马其顿共和国首都斯科普里的十个市镇之一，位于斯科普里市域北部。市镇总面积 60.79 平方公里，总人口 37,371 人，属斯科普里市的城区组成部分。",
+  "stats": {
+    "面积": "60.79 平方公里",
+    "人口": "37,371"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇为构成首都斯科普里的 10 个市镇之一，位于斯科普里城区北部。条目所列四邻为：西临卡尔波什市镇，北临舒托奥里扎里市镇、丘切尔桑代沃市镇、利普科沃市镇，南邻加齐巴巴市镇、查伊尔市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布泰尔市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%B3%B0%E5%B0%94%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "布泰尔市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布泰尔市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Butel"
+}

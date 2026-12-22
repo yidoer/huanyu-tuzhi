@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-8-004",
+  "name": "赫吕纳曼纳区",
+  "alias": "Hrunamannahreppur",
+  "level": "city",
+  "parent": "IS-8",
+  "center": [
+    -19.6689,
+    64.4503
+  ],
+  "status": "草稿",
+  "summary": "赫吕纳曼纳区（）是冰岛南部区的市镇。市镇面积为1,375平方公里，人口数量为874人（2023年）。",
+  "stats": {
+    "面积": "1,375 平方千米",
+    "人口": "874 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "赫吕纳曼纳区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B5%AB%E5%90%95%E7%BA%B3%E6%9B%BC%E7%BA%B3%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

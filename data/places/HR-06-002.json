@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-06-002",
+  "name": "克里热夫齐",
+  "alias": "Grad Križevci",
+  "level": "city",
+  "parent": "HR-06",
+  "center": [
+    16.5671,
+    46.0576
+  ],
+  "status": "草稿",
+  "summary": "克里热夫齐（ ）是克罗地亚北部科普里夫尼察-克里热夫齐县的城市。距离县府科普里夫尼察31公里，面积263.72平方公里，2011年人口21,122人。",
+  "stats": {
+    "面积": "263.72 平方千米",
+    "人口": "21,122 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克里热夫齐 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%87%8C%E7%83%AD%E5%A4%AB%E9%BD%90",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,103 @@
+{
+  "adcode": "ES-09",
+  "name": "梅利利亚",
+  "alias": "Ciudad Autónoma de Melilla",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -2.9386,
+    35.2863
+  ],
+  "status": "草稿",
+  "summary": "梅利利亚是西班牙的两个自治市之一，位于北非地中海沿岸、马格里布的最北部，与摩洛哥接壤。面积12.3平方千米，2022年人口85,159，1995年3月14日取得自治地位。",
+  "stats": {
+    "面积": "12.3 平方千米",
+    "人口": "85,159（2022年，占西班牙的0.16%）",
+    "自治市建立": "1995年3月14日",
+    "人口密度": "7256.33 人/平方千米",
+    "主要产业": "渔业"
+  },
+  "climate": {
+    "气候类型": "地中海气候",
+    "特征": "靠近海洋，相比非洲内陆地区夏天更凉爽，降雨量也偏多",
+    "气温": "1981—2010年年平均气温18.9℃"
+  },
+  "admin": "",
+  "history": "1995年3月14日自治法出台，梅利利亚成为西班牙的自治市；在西班牙加入欧盟之前，该城原是一个自由港。该城最主要的产业是渔业，其他的收入来源有跨国界商业贸易（合法或走私的）、西班牙和欧盟赠予的基金。据1994年统计，人口有63,670人，由基督徒、穆斯林、犹太人和少部分印度教徒组成。\n\n在从法国和西班牙的统治下独立之后，摩洛哥曾多次宣布对梅利利亚、休达和许多属西班牙的位于非洲海岸的小岛的主权；西班牙政府则声明休达和梅利利亚是西班牙的重要组成部分。由于地理位置特殊，梅利利亚可以作为非洲难民逃往欧洲的跳板，但边境被六米高的栅栏及瞭望台重重封锁，西班牙警方以铁丝网、催泪气体喷射装置、雷达及二十四小时闭路监视系统加强边防保安。2005年10月，有超过700名西撒哈拉移民试图从边境的摩洛哥一侧进入到西班牙领地。",
+  "timeline": [
+    {
+      "period": "1994年",
+      "event": "统计人口为63,670人，居民由基督徒、穆斯林、犹太人和少部分印度教徒组成。",
+      "source": "https://zh.wikipedia.org/wiki/梅利利亚"
+    },
+    {
+      "period": "1995年3月14日",
+      "event": "自治法出台，梅利利亚成为西班牙的自治市。",
+      "source": "https://zh.wikipedia.org/wiki/梅利利亚"
+    },
+    {
+      "period": "2005年10月",
+      "event": "有超过700名西撒哈拉移民试图从边境的摩洛哥一侧进入到西班牙领地。",
+      "source": "https://zh.wikipedia.org/wiki/梅利利亚"
+    }
+  ],
+  "layout": "梅利利亚位于北非地中海沿岸、马格里布的最北部，面积12.3平方千米，与摩洛哥接壤。边境界被六米高的栅栏及瞭望台重重封锁，西班牙警方以铁丝网、催泪气体喷射装置、雷达及二十四小时闭路监视系统加强边防保安。由于靠近海洋，当地夏天比非洲内陆地区凉爽，降雨量也偏多，气候同欧洲大陆的西班牙南部海岸地区有很大相同点。",
+  "customs": "梅利利亚的人口由基督徒、穆斯林、犹太人和少部分印度教徒组成。在西班牙加入欧盟前该城是一个自由港，渔业是当地最主要的产业，其他收入来源包括跨国界商业贸易以及西班牙和欧盟赠予的基金。",
+  "sights": [
+    {
+      "name": "梅利利亚老城",
+      "level": "历史城区",
+      "where": "梅利利亚",
+      "desc": "梅利利亚老城（Melilla la Vieja），从城内可以眺望港口与市区。",
+      "source": "https://zh.wikipedia.org/wiki/梅利利亚"
+    },
+    {
+      "name": "梅利利亚港",
+      "level": "港口",
+      "where": "梅利利亚",
+      "desc": "梅利利亚港口，是这座地中海沿岸城市面向海洋的出入口。",
+      "source": "https://zh.wikipedia.org/wiki/梅利利亚"
+    },
+    {
+      "name": "梅利利亚边境界",
+      "level": "边境设施",
+      "where": "梅利利亚与摩洛哥边界",
+      "desc": "被六米高的栅栏及瞭望台重重封锁的边界；2005年10月曾有超过700名西撒哈拉移民试图越境。",
+      "source": "https://zh.wikipedia.org/wiki/梅利利亚"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-09-001",
+      "name": "梅利利亚"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅利利亚 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梅利利亚",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

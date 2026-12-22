@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-AN",
+  "name": "新阿内尼区",
+  "alias": "Anenii Noi",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    29.2278,
+    46.9084
+  ],
+  "status": "草稿",
+  "summary": "新阿内尼区是摩尔多瓦中部的一个区，面积 892 平方公里，首府新阿内尼。2004 年人口 81,710 人，其中摩尔多瓦人占 84.2%，其次是乌克兰人 8.0%、俄罗斯人 5.1%。",
+  "stats": {
+    "首府": "新阿内尼",
+    "面积": "892 平方千米",
+    "人口": "81,710（2004 年）；信息框作 78,996（2014 年）",
+    "设立": "2003 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "新阿内尼区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新阿內尼區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

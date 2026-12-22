@@ -1,0 +1,62 @@
+{
+  "adcode": "SI-151",
+  "name": "拉多夫利察",
+  "alias": "Radovljica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.2023,
+    46.3379
+  ],
+  "status": "草稿",
+  "summary": "拉多夫利察是斯洛文尼亚北部上卡尼奥拉地区拉多夫利察市镇的城镇及行政中心。城镇坐落于卡拉万克斯山脉的南坡，距布莱德湖约6公里，位于萨瓦多林卡河和萨瓦博希尼卡河的交汇处，两者都是萨瓦河的源流。德语旧称 Radmannsdorf。",
+  "stats": {
+    "面积": "4.9 平方公里",
+    "人口": "5981（2017年）",
+    "海拔": "491.2 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "该镇地处拉多夫利察平原（Radovljiška ravnina，也称 Dežela）的南端。拉多夫利察车站是塔尔维西奥—卢布尔雅那铁路线上的一个站点。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "养蜂博物馆",
+      "level": "博物馆",
+      "where": "拉多夫利察镇中心",
+      "desc": "斯洛文尼亚语称 Čebelarski muzej，致力于展示斯洛文尼亚养蜂业的历史，座落在镇中心的一座巴洛克式豪宅内。成立于1959年，后来并入拉多夫利察区博物馆。展览包括传统蜂箱和养蜂工具、当地养蜂人的生活与工作，以及作为斯洛文尼亚民间艺术独特例子的装饰性彩绘蜂箱板；斯洛文尼亚养蜂人安东·杨沙（1734—1773年）的半身像和所著书籍副本也一并展出。",
+      "source": "https://zh.wikipedia.org/wiki/拉多夫利察"
+    }
+  ],
+  "people": [
+    {
+      "name": "安东·杨沙",
+      "era": "1734—1773",
+      "note": "斯洛文尼亚养蜂人，其半身像与著作副本陈列于拉多夫利察养蜂博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/拉多夫利察"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "拉多夫利察",
+      "url": "https://zh.wikipedia.org/wiki/拉多夫利察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

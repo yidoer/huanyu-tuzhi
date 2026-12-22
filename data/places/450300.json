@@ -9,7 +9,7 @@
     25.274215
   ],
   "status": "草稿",
-  "summary": "桂林市，简称「桂」，是中华人民共和国广西壮族自治区下辖的地级市，位于广西东北部，市境西界柳州市，南临来宾市、梧州市、贺州市，东接湖南省永州市，北邻湖南省邵阳市、怀化市。地处南岭山脉西南部桂东北山地区、湘桂走廊南端，北部为越城岭，东部为海洋山、都庞岭，西部为天平山，主要为丘陵地貌，中部为典型的岩溶峰林区；漓江、湘江为境内两大河流，中间有灵渠相连。全市常住人口 4,931,137 人（2020 年第七次全国人口普查）。桂林是首批国家历史文化名城、中国优秀旅游城市，素有「桂林山水甲天下」之誉，市人民政府驻临桂区西城中路 69 号。",
+  "summary": "桂林市，简称“桂”，是中华人民共和国广西壮族自治区下辖的地级市，位于广西东北部，市境西界柳州市，南临来宾市、梧州市、贺州市，东接湖南省永州市，北邻湖南省邵阳市、怀化市。地处南岭山脉西南部桂东北山地区、湘桂走廊南端，北部为越城岭，东部为海洋山、都庞岭，西部为天平山，主要为丘陵地貌，中部为典型的岩溶峰林区；漓江、湘江为境内两大河流，中间有灵渠相连。全市常住人口 4,931,137 人（2020 年第七次全国人口普查）。桂林是首批国家历史文化名城、中国优秀旅游城市，素有“桂林山水甲天下”之誉，市人民政府驻临桂区西城中路 69 号。",
   "stats": {
     "人口": "4,931,137 人（2020 年第七次全国人口普查常住人口；较 2010 年第六次全国人口普查的 4,747,963 人增加 183,174 人，增长 3.86%）",
     "邻接": "西界柳州市，西南邻来宾市，南邻梧州市，东南邻贺州市，西北邻湖南省怀化市，北邻湖南省邵阳市，东邻湖南省永州市",
@@ -412,7 +412,7 @@
   ],
   "images": [
     {
-      "src": "assets/img/450300-1.jpg",
+      "src": "assets/img/450300-1.webp",
       "caption": "Guilin Office of the Eighth Route Army 01.jpg",
       "credit": "桂段",
       "license": "CC BY-SA 3.0",
@@ -420,7 +420,7 @@
       "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Guilin_Office_of_the_Eighth_Route_Army_01.jpg/1280px-Guilin_Office_of_the_Eighth_Route_Army_01.jpg"
     },
     {
-      "src": "assets/img/450300-2.jpg",
+      "src": "assets/img/450300-2.webp",
       "caption": "Guilin Office of the Eighth Route Army 02.jpg",
       "credit": "桂段",
       "license": "CC BY-SA 3.0",
@@ -428,7 +428,7 @@
       "origin": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Guilin_Office_of_the_Eighth_Route_Army_02.jpg/1280px-Guilin_Office_of_the_Eighth_Route_Army_02.jpg"
     },
     {
-      "src": "assets/img/450300-3.jpg",
+      "src": "assets/img/450300-3.webp",
       "caption": "Guilin Office of the Eighth Route Army 03.jpg",
       "credit": "桂段",
       "license": "CC BY-SA 3.0",
@@ -450,13 +450,6 @@
       "publisher": "阿里云 DataV",
       "accessed": "2026-10-14",
       "tier": "S0"
-    },
-    {
-      "title": "桂林市条目内 {Weather box}（桂林(平均數據1991–2020 極端數據1951至今)） — 维基百科模板",
-      "url": "https://zh.wikipedia.org/wiki/桂林市条目内_{Weather_box}（桂林(平均數據1991–2020_極端數據1951至今)）",
-      "publisher": "维基百科（中文）",
-      "accessed": "2026-10-14",
-      "tier": "S2"
     },
     {
       "title": "广西壮族自治区境内的全国重点文物保护单位列表 — 维基百科",

@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-01-018",
+  "name": "瓦古什",
+  "alias": "Vagos",
+  "level": "city",
+  "parent": "PT-01",
+  "center": [
+    -8.7125,
+    40.5333
+  ],
+  "status": "草稿",
+  "summary": "瓦古什（）是葡萄牙中北部的市镇，由阿威罗区负责管辖，始建于1514年8月12日，面积164.92平方公里，2011年人口22,851，人口密度每平方公里138.56人。",
+  "stats": {
+    "面积": "164.92 平方千米",
+    "人口": "22,851 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦古什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%8F%A4%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,96 @@
+{
+  "adcode": "LU-EC",
+  "name": "Canton Echternach",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    6.3755,
+    49.7869
+  ],
+  "status": "草稿",
+  "summary": "埃希特纳赫县是卢森堡东部的一个县，首府埃希特纳赫，属东部区。面积 185.54 平方千米（全国第 10），2018 年人口 18,899 人（第 8）。全县由 7 个市镇组成，海拔介于 141 米至 414 米之间。",
+  "stats": {
+    "首府": "埃希特纳赫",
+    "面积": "185.54 平方千米（全国第 10 名）",
+    "人口": "18,899（2018 年，全国第 8 名）",
+    "选区": "东部区",
+    "市镇数": "7"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，埃希特纳赫县曾属于格雷文马赫区。2018 年 1 月 1 日，旧市镇罗斯波特与蒙帕赫合并为新市镇罗斯波特-蒙帕赫，成立罗斯波特-蒙帕赫的法律于 2011 年 5 月 24 日获得通过。",
+  "timeline": [
+    {
+      "period": "2011 年 5 月 24 日",
+      "event": "成立罗斯波特-蒙帕赫的法律获得通过。",
+      "source": "https://zh.wikipedia.org/wiki/埃希特纳赫县"
+    },
+    {
+      "period": "2018 年 1 月 1 日",
+      "event": "旧市镇罗斯波特与蒙帕赫合并为新市镇罗斯波特-蒙帕赫。",
+      "source": "https://zh.wikipedia.org/wiki/埃希特纳赫县"
+    }
+  ],
+  "layout": "埃希特纳赫县位于卢森堡东部，属东部区，首府为埃希特纳赫。全县由 7 个市镇组成：博福尔、贝什、贝尔多夫、孔斯多夫、埃希特纳赫、罗斯波特-蒙帕赫、瓦尔德比利希。境内最高点海拔 414 米（第 9 名），最低点海拔 141 米（第 3 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-EC-001",
+      "name": "博福尔 (伊泽尔省)"
+    },
+    {
+      "adcode": "LU-EC-002",
+      "name": "贝什"
+    },
+    {
+      "adcode": "LU-EC-003",
+      "name": "Berdorf"
+    },
+    {
+      "adcode": "LU-EC-004",
+      "name": "Consdorf"
+    },
+    {
+      "adcode": "LU-EC-005",
+      "name": "Echternach"
+    },
+    {
+      "adcode": "LU-EC-006",
+      "name": "Rosport-Mompach"
+    },
+    {
+      "adcode": "LU-EC-007",
+      "name": "Waldbillig"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃希特纳赫县",
+      "url": "https://zh.wikipedia.org/wiki/埃希特纳赫县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

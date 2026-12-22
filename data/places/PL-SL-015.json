@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-SL-015",
+  "name": "鲁达希隆斯卡",
+  "alias": "Ruda Śląska",
+  "level": "city",
+  "parent": "PL-SL",
+  "center": [
+    18.8691,
+    50.2663
+  ],
+  "status": "草稿",
+  "summary": "鲁达希隆斯卡（；）是波兰西里西亚省的一座城市，约有13万名居民，于1959年由与合并而成立。该城位于，与卡托维策、扎布热、比托姆、霍茹夫以及圣赫沃维采相邻。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "鲁达希隆斯卡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%B2%81%E8%BE%BE%E5%B8%8C%E9%9A%86%E6%96%AF%E5%8D%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-08-019",
+  "name": "新普罗蓬迪扎",
+  "alias": "Nea Propontida",
+  "level": "city",
+  "parent": "GR-08",
+  "center": [
+    23.2058,
+    40.3111
+  ],
+  "status": "草稿",
+  "summary": "新普罗蓬迪扎（）是希腊中马其顿大区哈尔基季基专区的市镇，行政中心为新穆扎尼亚镇。市镇面积为372.3平方公里，2021年人口数量为34,829人。",
+  "stats": {
+    "面积": "372.3 平方千米",
+    "人口": "34,829 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "新普罗蓬迪扎 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%99%AE%E7%BD%97%E8%93%AC%E8%BF%AA%E6%89%8E",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

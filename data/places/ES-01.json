@@ -1,0 +1,164 @@
+{
+  "adcode": "ES-01",
+  "name": "安达卢西亚",
+  "alias": "Andalucía",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -4.5757,
+    37.4633
+  ],
+  "status": "草稿",
+  "summary": "安达卢西亚自治区位于伊比利亚半岛南部沿海，北接埃斯特雷马杜拉与卡斯蒂利亚-拉曼查，南临地中海与直布罗陀，西邻葡萄牙，下辖八省，首府塞维利亚。面积87,268平方千米，2016年人口8,388,107，是西班牙人口最多、面积第二大的自治区。",
+  "stats": {
+    "首府": "塞维利亚",
+    "面积": "87,268 平方千米（西班牙面积第二大自治区）",
+    "人口": "8,388,107（2016年，西班牙人口最多的自治区）",
+    "下辖省份": "阿尔梅里亚、加的斯、科尔多瓦、格拉纳达、韦尔瓦、哈恩、马拉加、塞维利亚 8 省",
+    "自治章程": "1981年12月30日（2002年第一次修正、2007年第二次修正）"
+  },
+  "climate": {
+    "夏季": "有全西班牙最炎热和干旱的夏季",
+    "冬季": "西部地区受从大西洋延伸过来的洋流影响，冬天相对其他地方更潮湿",
+    "降水": "全年平均降雨量较西班牙其他地区更高"
+  },
+  "admin": "",
+  "history": "摩尔人曾统治此地并命名作“安达卢斯”，留下大量摩尔式建筑，包括最具代表性的格拉纳达史迹阿尔罕布拉宫。“安达卢西亚”一词通常被认为衍生自该地于穆斯林统治时期的阿拉伯语名称“安达卢斯”，但此说法存在争议，而在过去几个世纪内，该名所指的区域范围也出现了大幅变化。\n\n地名“Andalucía”在13世纪中以“el Andalucía”的形式传入西班牙语，用于指代那些仍然被摩尔人所统治的地区；它由阿拉伯语“al-Andalus”的形容词形式“Al-Andalusiya”卡斯蒂利亚语化转写而来。1981年12月30日自治区依自治章程成立，2002年第一次修正，2007年第二次修正。首府塞维利亚是自治区最大城市，也是西班牙南部的艺术、文化与金融中心；马拉加是西班牙第二大港口，哈恩则有“橄榄油之都”之称。",
+  "timeline": [
+    {
+      "period": "711—1492年",
+      "event": "穆斯林统治伊比利亚半岛，这一地区被称为安达卢斯，摩尔人在此留下大量摩尔式建筑。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    },
+    {
+      "period": "13世纪",
+      "event": "地名“Andalucía”以“el Andalucía”的形式传入西班牙语，指代仍被摩尔人统治的地区。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    },
+    {
+      "period": "1522年",
+      "event": "阿尔梅里亚因地震毁于一旦，后来通过种植蔬菜重振经济。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    },
+    {
+      "period": "1981年12月30日",
+      "event": "安达卢西亚自治区依自治章程成立。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    },
+    {
+      "period": "2007年",
+      "event": "自治区自治章程第二次修正。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    }
+  ],
+  "layout": "自治区位于伊比利亚半岛南部沿海，东临地中海，西靠大西洋，北部的莫雷纳山脉构成与中部高原之间的分界线，南部有英属领地直布罗陀，与摩洛哥隔直布罗陀海峡相望。全境分为阿尔梅里亚、加的斯、科尔多瓦、格拉纳达、韦尔瓦、哈恩、马拉加、塞维利亚八省，首府塞维利亚同时是自治区与塞维利亚省的首府；马拉加位于地中海阳光海岸，是西班牙第二大港口；韦尔瓦位于加的斯湾沿岸，哈恩是自治区的工业中心。",
+  "customs": "赫雷斯-德拉弗龙特拉以雪利酒、马术和弗拉明戈舞著称，是加的斯省的第一大城市；塞维利亚与同城俱乐部皇家贝蒂斯之间的比赛被称为塞维利亚德比，是当地重要的体育传统。",
+  "sights": [
+    {
+      "name": "阿尔罕布拉宫",
+      "level": "摩尔人皇宫",
+      "where": "格拉纳达",
+      "desc": "摩尔人统治时期留存的最具代表性的摩尔式建筑，位于格拉纳达。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    },
+    {
+      "name": "科尔多瓦主教座堂",
+      "level": "宗教建筑",
+      "where": "科尔多瓦",
+      "desc": "老城区中的科尔多瓦清真寺，为科尔多瓦作为哈里发首都时所建，是科尔多瓦最重要的地标。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    },
+    {
+      "name": "马拉加阳光海岸",
+      "level": "海滨旅游城市",
+      "where": "马拉加省",
+      "desc": "地中海阳光海岸上的城市，西班牙第二大港口与南部旅游胜地。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    },
+    {
+      "name": "赫雷斯-德拉弗龙特拉",
+      "level": "城市",
+      "where": "加的斯省",
+      "desc": "加的斯省的第一大城市，以雪利酒、马术和弗拉明戈舞著称。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    },
+    {
+      "name": "加的斯",
+      "level": "海滨城市",
+      "where": "加的斯省",
+      "desc": "位于大区西南部一个伸入加的斯湾的半岛上；哥伦布第二次和第四次航海由此出发。",
+      "source": "https://zh.wikipedia.org/wiki/安達魯西亞自治區"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "雪利酒",
+      "note": "赫雷斯-德拉弗龙特拉以雪利酒著称。"
+    },
+    {
+      "name": "橄榄油",
+      "note": "哈恩有“橄榄油之都”之称。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "ES-01-001",
+      "name": "Almeria"
+    },
+    {
+      "adcode": "ES-01-002",
+      "name": "Cadiz"
+    },
+    {
+      "adcode": "ES-01-003",
+      "name": "Cordoba"
+    },
+    {
+      "adcode": "ES-01-004",
+      "name": "格拉纳达省"
+    },
+    {
+      "adcode": "ES-01-005",
+      "name": "韦尔瓦省"
+    },
+    {
+      "adcode": "ES-01-006",
+      "name": "Jaen"
+    },
+    {
+      "adcode": "ES-01-007",
+      "name": "Malaga"
+    },
+    {
+      "adcode": "ES-01-008",
+      "name": "塞维利亚省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "安达卢西亚自治区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/安達魯西亞自治區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

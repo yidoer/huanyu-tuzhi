@@ -1,0 +1,109 @@
+{
+  "adcode": "AT-8",
+  "name": "福拉尔贝格州",
+  "alias": "Vorarlberg",
+  "level": "province",
+  "parent": "040",
+  "center": [
+    9.8962,
+    47.2403
+  ],
+  "status": "草稿",
+  "summary": "奥地利最西面的州，西部处于博登湖和莱茵河之间，东南临拉尔山，面积 2601.48 平方千米，2020 年人口 397,094，首府布雷根茨。四邻分别为德国、瑞士、列支敦士登与蒂罗尔州；州内主要通行接近瑞士德语的阿勒曼尼语。",
+  "stats": {
+    "首府": "布雷根茨",
+    "面积": "2601.48 平方千米",
+    "人口": "397,094（2020 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "第一次世界大战结束之际，奥匈帝国解体，福拉尔贝格州谋求独立。1919 年 5 月 11 日，该州举行公民投票决定是否加入瑞士联邦，超过 80% 的公民表示支持。\n\n但因奥地利政府、协约国和瑞士非德语区居民反对，这次加入瑞士联邦的努力最终作罢。",
+  "timeline": [
+    {
+      "period": "1918年",
+      "event": "第一次世界大战结束之际奥匈帝国解体，福拉尔贝格州谋求独立。",
+      "source": "https://zh.wikipedia.org/wiki/福拉尔贝格州"
+    },
+    {
+      "period": "1919年5月11日",
+      "event": "举行公民投票决定是否加入瑞士联邦，超过 80% 的公民表示支持，但因奥地利政府、协约国和瑞士非德语区居民反对而作罢。",
+      "source": "https://zh.wikipedia.org/wiki/福拉尔贝格州"
+    },
+    {
+      "period": "2003年",
+      "event": "该州成为欧洲第一个所生产环保电力超过自身需求的地区，多余电力出口到德国和瑞士。",
+      "source": "https://zh.wikipedia.org/wiki/福拉尔贝格州"
+    }
+  ],
+  "layout": "州境位于奥地利最西端，西部处于博登湖和莱茵河之间，东南临拉尔山，四邻分别为德国、瑞士、列支敦士登和奥地利蒂罗尔州。该州是奥地利最早开始工业化的地区之一，传统的造纸工业已不再拥有昔日的地位，精密机械和电子工业以及旅游业是目前经济的支柱，同时该州也是奥地利进入瑞士和列支敦士登的门户。州内水力资源极为丰富，电力绝大部分来自水力发电。",
+  "customs": "州内主要讲一种和瑞士德语接近的阿勒曼尼语，而非奥地利通用的奥地利-巴伐利亚语。",
+  "sights": [
+    {
+      "name": "布雷根茨",
+      "level": "首府城市",
+      "where": "州境西部博登湖与莱茵河之间",
+      "desc": "福拉尔贝格州首府，位于州境西部博登湖和莱茵河之间的地带。",
+      "source": "https://zh.wikipedia.org/wiki/福拉尔贝格州"
+    },
+    {
+      "name": "博登湖",
+      "level": "湖泊",
+      "where": "州境西部",
+      "desc": "州境西部处于博登湖和莱茵河之间，博登湖是奥地利最西端的水域边界。",
+      "source": "https://zh.wikipedia.org/wiki/福拉尔贝格州"
+    },
+    {
+      "name": "拉尔山",
+      "level": "山脉",
+      "where": "州境东南",
+      "desc": "州境东南临拉尔山，与博登湖、莱茵河一同构成该州的地理框架。",
+      "source": "https://zh.wikipedia.org/wiki/福拉尔贝格州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "AT-8-001",
+      "name": "布卢登茨县"
+    },
+    {
+      "adcode": "AT-8-002",
+      "name": "布雷根茨县"
+    },
+    {
+      "adcode": "AT-8-003",
+      "name": "多恩比恩县"
+    },
+    {
+      "adcode": "AT-8-004",
+      "name": "费尔德基希县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM1（geoBoundaries, Federal Office for Metrology and Survey, Austria，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "福拉尔贝格州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/福拉尔贝格州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-BE-006",
+  "name": "奥罗什哈佐",
+  "alias": "Orosháza",
+  "level": "city",
+  "parent": "HU-BE",
+  "center": [
+    20.7002,
+    46.5432
+  ],
+  "status": "草稿",
+  "summary": "奥罗什哈佐（）是匈牙利贝凯什州的城市，位于该国东南部，面积202.22平方公里，2009年人口32,032，其中约四分之一居民是天主教。",
+  "stats": {
+    "面积": "202.22 平方千米",
+    "人口": "32,032 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "奥罗什哈佐 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E7%BD%97%E4%BB%80%E5%93%88%E4%BD%90",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

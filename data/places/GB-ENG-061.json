@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-061",
+  "name": "锡利群岛",
+  "alias": "Isles of Scilly",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -6.3138,
+    49.9275
+  ],
+  "status": "草稿",
+  "summary": "锡利群岛（， ；）位于英国西南部，距康瓦尔半岛西南端兰兹角45公里，主要由5座有人居住岛屿和许多无人定居的小岛组成。在行政上属于一个单一管理区，但是许多公共服务都与临近的康瓦尔郡相联系。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "锡利群岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%94%A1%E5%88%A9%E7%BE%A4%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "IT-05-001",
+  "name": "博洛尼亚省",
+  "alias": "Bologna",
+  "level": "city",
+  "parent": "IT-05",
+  "center": [
+    11.3478,
+    44.4309
+  ],
+  "status": "草稿",
+  "summary": "博洛尼亚省（）是意大利艾米利亚-罗马涅大区的曾经一个省。首府为博洛尼亚，截至2012年，该市拥有386,181名居民。博洛尼亚省的面积为，截至2015年人口总数为1,004,323人，人口密度为每平方公里271.27人。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博洛尼亚省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E6%B4%9B%E5%B0%BC%E4%BA%9A%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

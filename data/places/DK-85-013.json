@@ -1,0 +1,43 @@
+{
+  "adcode": "DK-85-013",
+  "name": "斯劳厄尔瑟市镇",
+  "alias": "Slagelse",
+  "level": "city",
+  "parent": "DK-85",
+  "center": [
+    11.3361,
+    55.34
+  ],
+  "status": "草稿",
+  "summary": "斯劳厄尔瑟市镇（）是丹麦的一个市镇，位于西兰岛西部。西隔大贝尔特海峡与菲英岛、朗厄兰岛相望，南临斯莫兰海，并包括艾厄斯岛、奥姆岛等岛屿。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯劳厄尔瑟市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%8A%B3%E5%8E%84%E5%B0%94%E7%91%9F%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

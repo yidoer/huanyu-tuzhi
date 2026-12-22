@@ -1,0 +1,80 @@
+{
+  "adcode": "RS-17",
+  "name": "摩拉维察区",
+  "alias": "Moravica District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    20.3036,
+    43.7751
+  ],
+  "status": "草稿",
+  "summary": "摩拉维察区是塞尔维亚中西部的行政区，行政中心为查查克。行政区面积为3,016平方公里，2020年人口数量为189,281人，人口密度为每平方公里62.8人。全区包括一个城市和三个市镇，共206个聚居地。",
+  "stats": {
+    "行政中心": "查查克",
+    "面积": "3,016 平方公里",
+    "人口": "189,281（2020 年）",
+    "人口密度": "62.8 人/平方公里",
+    "下辖": "1 个城市、3 个市镇，206 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "摩拉维察区的范围包括一个城市和三个市镇：查查克（城市）、上米拉诺瓦茨、伊万尼察、卢查尼。全区共有206个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-17-001",
+      "name": "Cacak City"
+    },
+    {
+      "adcode": "RS-17-002",
+      "name": "上米拉诺瓦茨"
+    },
+    {
+      "adcode": "RS-17-003",
+      "name": "伊万尼察"
+    },
+    {
+      "adcode": "RS-17-004",
+      "name": "Lucani Municipality"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "摩拉维察区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/摩拉维察区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

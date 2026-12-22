@@ -1,0 +1,45 @@
+{
+  "adcode": "HU-HE-002",
+  "name": "埃格尔",
+  "alias": "Eger",
+  "level": "city",
+  "parent": "HU-HE",
+  "center": [
+    20.3418,
+    47.908
+  ],
+  "status": "草稿",
+  "summary": "埃格尔（，；，埃尔劳）是匈牙利东北部的一个城市、赫维什州首府。2005年人口56,317人。埃格尔是匈牙利的餐酒产区，出产一种名为埃格尔公牛血的红餐酒。",
+  "stats": {
+    "人口": "56,317 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "埃格爾 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E6%A0%BC%E7%88%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

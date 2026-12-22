@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-T-012",
+  "name": "厄勒布鲁市镇",
+  "alias": "Örebro",
+  "level": "city",
+  "parent": "SE-T",
+  "center": [
+    15.351,
+    59.2882
+  ],
+  "status": "草稿",
+  "summary": "厄勒布鲁市镇（）是瑞典中部厄勒布鲁省的一个市镇。其治所位于厄勒布鲁。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "厄勒布鲁市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8E%84%E5%8B%92%E5%B8%83%E9%B2%81%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

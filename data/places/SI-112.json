@@ -1,0 +1,48 @@
+{
+  "adcode": "SI-112",
+  "name": "米伦-科斯塔涅维察市镇",
+  "alias": "Miren-Kostanjevica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.6381,
+    45.8522
+  ],
+  "status": "草稿",
+  "summary": "米伦-科斯塔涅维察市镇是斯洛文尼亚西部的一个市镇，行政中心为米伦。市镇面积62.8平方公里，2002年人口4741人，人口密度约75人/平方公里。",
+  "stats": {
+    "面积": "62.8 平方公里",
+    "人口": "4741（2002年）",
+    "人口密度": "约 75 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "米伦-科斯塔涅维察市镇",
+      "url": "https://zh.wikipedia.org/wiki/米伦-科斯塔涅维察市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Miren-Kostanjevica"
+}

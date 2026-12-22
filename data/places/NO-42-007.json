@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-007",
+  "name": "弗莱克菲尤尔",
+  "alias": "Flekkefjord",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    6.6945,
+    58.3735
+  ],
+  "status": "草稿",
+  "summary": "弗莱克菲尤尔（）是挪威阿格德尔郡的市镇，位于该国南部，面积543平方公里，该地区自维京时期有人类居住，2012年人口9,046。",
+  "stats": {
+    "面积": "543 平方千米",
+    "人口": "9,046 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗莱克菲尤尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E8%8E%B1%E5%85%8B%E8%8F%B2%E5%B0%A4%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

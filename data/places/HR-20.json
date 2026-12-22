@@ -1,0 +1,172 @@
+{
+  "adcode": "HR-20",
+  "name": "梅吉穆列县",
+  "alias": "Međimurje",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    16.5102,
+    46.4085
+  ],
+  "status": "草稿",
+  "summary": "梅吉穆列县是克罗地亚最北部的一个县，西邻斯洛文尼亚，东邻匈牙利，地理上属阿尔卑斯山脉和潘诺尼亚平原的过渡地带。面积 729 平方公里，正文记 2001 年人口 118,426 人，首府察科韦茨；下分三市、二十二镇。",
+  "stats": {
+    "首府": "察科韦茨",
+    "面积": "729 平方千米",
+    "人口": "118,426（2001 年）；信息框作 113,804（2011 年）",
+    "下辖": "三市、二十二镇",
+    "县议会": "41 席"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于克罗地亚最北部，西邻斯洛文尼亚、东邻匈牙利，地处阿尔卑斯山脉与潘诺尼亚平原的过渡地带。全县下分三市、二十二镇，县议会有 41 席。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "查科韦茨城堡",
+      "level": "城堡",
+      "where": "查科韦茨",
+      "desc": "条目信息框图集所列景观之一（Čakovec Castle），与什特里戈瓦、克罗地亚最北点、德拉瓦河及热莱兹纳戈拉附近葡萄园同列。",
+      "source": "https://zh.wikipedia.org/wiki/梅吉穆列县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-20-001",
+      "name": "穆尔斯科斯雷迪什切"
+    },
+    {
+      "adcode": "HR-20-002",
+      "name": "Grad Prelog"
+    },
+    {
+      "adcode": "HR-20-003",
+      "name": "查科韦茨"
+    },
+    {
+      "adcode": "HR-20-004",
+      "name": "Općina Belica"
+    },
+    {
+      "adcode": "HR-20-005",
+      "name": "Općina Dekanovec"
+    },
+    {
+      "adcode": "HR-20-006",
+      "name": "Općina Domašinec"
+    },
+    {
+      "adcode": "HR-20-007",
+      "name": "Općina Donja Dubrava"
+    },
+    {
+      "adcode": "HR-20-008",
+      "name": "Općina Donji Kraljevec"
+    },
+    {
+      "adcode": "HR-20-009",
+      "name": "Općina Donji Vidovec"
+    },
+    {
+      "adcode": "HR-20-010",
+      "name": "戈里钱"
+    },
+    {
+      "adcode": "HR-20-011",
+      "name": "Općina Gornji Mihaljevec"
+    },
+    {
+      "adcode": "HR-20-012",
+      "name": "Općina Kotoriba"
+    },
+    {
+      "adcode": "HR-20-013",
+      "name": "Općina Mala Subotica"
+    },
+    {
+      "adcode": "HR-20-014",
+      "name": "Općina Nedelišće"
+    },
+    {
+      "adcode": "HR-20-015",
+      "name": "Općina Orehovica"
+    },
+    {
+      "adcode": "HR-20-016",
+      "name": "Općina Podturen"
+    },
+    {
+      "adcode": "HR-20-017",
+      "name": "Općina Pribislavec"
+    },
+    {
+      "adcode": "HR-20-018",
+      "name": "Općina Selnica"
+    },
+    {
+      "adcode": "HR-20-019",
+      "name": "Općina Strahoninec"
+    },
+    {
+      "adcode": "HR-20-020",
+      "name": "Općina Sveta Marija"
+    },
+    {
+      "adcode": "HR-20-021",
+      "name": "Općina Sveti Juraj na Bregu"
+    },
+    {
+      "adcode": "HR-20-022",
+      "name": "Općina Sveti Martin na Muri"
+    },
+    {
+      "adcode": "HR-20-023",
+      "name": "Općina Vratišinec"
+    },
+    {
+      "adcode": "HR-20-024",
+      "name": "申科维克"
+    },
+    {
+      "adcode": "HR-20-025",
+      "name": "Općina Štrigova"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅吉穆列县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梅吉穆列县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "梅吉穆列县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梅吉穆列縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

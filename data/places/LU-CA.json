@@ -1,0 +1,109 @@
+{
+  "adcode": "LU-CA",
+  "name": "卡佩伦县",
+  "alias": "Canton Capellen",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    5.9634,
+    49.6404
+  ],
+  "status": "草稿",
+  "summary": "卡佩伦县是卢森堡西南部的一个县，首府卡佩伦，属南部区。面积 199.21 平方千米，为全国第 9 大县；2018 年人口 48,187 人，居全国第 3。全县由 9 个市镇组成，2012 年与 2018 年两度通过合并减少市镇数目。",
+  "stats": {
+    "首府": "卡佩伦",
+    "面积": "199.21 平方千米（全国第 9 名）",
+    "人口": "48,187（2018 年，全国第 3 名）",
+    "选区": "南部区",
+    "市镇数": "9"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，卡佩伦县曾属于卢森堡区。此后县内市镇经历两次合并：2012 年 1 月 1 日，旧市镇巴沙拉日与克莱芒西（均来自卡佩伦县）合并为新市镇凯尔任，成立凯尔任的法律于 2011 年 5 月 24 日获得通过；2018 年 1 月 1 日，旧市镇霍布沙伊德与塞特方丹（均来自卡佩伦县）合并为新市镇哈布施特，成立哈布施特的法律于 2017 年 12 月 24 日获得通过。",
+  "timeline": [
+    {
+      "period": "2015 年",
+      "event": "卢森堡废除区一级建制；在此之前卡佩伦县曾属于卢森堡区。",
+      "source": "https://zh.wikipedia.org/wiki/卡佩伦县"
+    },
+    {
+      "period": "2012 年 1 月 1 日",
+      "event": "旧市镇巴沙拉日与克莱芒西合并为新市镇凯尔任；成立凯尔任的法律于 2011 年 5 月 24 日获得通过。",
+      "source": "https://zh.wikipedia.org/wiki/卡佩伦县"
+    },
+    {
+      "period": "2018 年 1 月 1 日",
+      "event": "旧市镇霍布沙伊德与塞特方丹合并为新市镇哈布施特；成立哈布施特的法律于 2017 年 12 月 24 日获得通过。",
+      "source": "https://zh.wikipedia.org/wiki/卡佩伦县"
+    }
+  ],
+  "layout": "卡佩伦县位于卢森堡西南部，属南部区，首府为卡佩伦。全县由 9 个市镇组成：迪帕赫、加尼希、哈布施特、凯尔任、凯伦、克里希、科普斯塔尔、马默、施泰因福特。境内最高点海拔 398 米（全国各县第 11 名），最低点海拔 242 米（第 12 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-CA-001",
+      "name": "Dippach"
+    },
+    {
+      "adcode": "LU-CA-002",
+      "name": "Garnich"
+    },
+    {
+      "adcode": "LU-CA-003",
+      "name": "哈布施特"
+    },
+    {
+      "adcode": "LU-CA-004",
+      "name": "Kehlen"
+    },
+    {
+      "adcode": "LU-CA-005",
+      "name": "Koerich"
+    },
+    {
+      "adcode": "LU-CA-006",
+      "name": "Kopstal"
+    },
+    {
+      "adcode": "LU-CA-007",
+      "name": "凯尔任"
+    },
+    {
+      "adcode": "LU-CA-008",
+      "name": "马默"
+    },
+    {
+      "adcode": "LU-CA-009",
+      "name": "Steinfort"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡佩伦县",
+      "url": "https://zh.wikipedia.org/wiki/卡佩伦县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

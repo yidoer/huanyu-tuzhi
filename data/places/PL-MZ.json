@@ -1,0 +1,248 @@
+{
+  "adcode": "PL-MZ",
+  "name": "马佐夫舍省",
+  "alias": "Masovian Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    21.0964,
+    52.3457
+  ],
+  "status": "草稿",
+  "summary": "马佐夫舍省位于波兰中部偏东，以历史上的马佐夫舍地区命名，面积 35,579 平方千米、2017 年人口 5,384,617 人，均居全国第一。首府华沙也是波兰首都。1999 年由华沙等六省合并而成，下辖 5 个县级市、37 个县与 314 个市镇。",
+  "stats": {
+    "首府": "华沙",
+    "面积": "35,579 平方千米",
+    "人口": "5,384,617（2017 年）",
+    "下辖": "5 个县级市、37 个县",
+    "市镇": "314 个（其中 85 个为城镇型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "马佐夫舍省于 1999 年由原华沙省、普沃茨克省、切哈努夫省、奥斯特罗文卡省、拉多姆省和谢德尔采省合并而成，省名取自波兰历史上的马佐夫舍（马佐维亚）地区，首府华沙同时是波兰首都。\n\n现行省界与历史地区并不一致：曾经属于小波兰的拉多姆周边区域，现在位于马佐夫舍省内。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，确定 16 省、县、市镇三级区划，1999 年 1 月 1 日生效。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年",
+      "event": "华沙省等六省合并为马佐夫舍省。",
+      "source": "https://zh.wikipedia.org/wiki/馬佐夫舍省"
+    }
+  ],
+  "layout": "省会华沙为省内最大城市，2019 年人口 1,783,321 人、面积 517 平方千米；其他县级市为拉多姆（212,230 人）、普沃茨克（119,709 人）、谢德尔采（77,990 人）与奥斯特罗文卡（52,071 人）。全省 37 个县与 5 个县级市下分 314 个市镇，其中 85 个为城镇型市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-MZ-001",
+      "name": "Grodzisk Mazowiecki County"
+    },
+    {
+      "adcode": "PL-MZ-002",
+      "name": "奥斯特罗文卡"
+    },
+    {
+      "adcode": "PL-MZ-003",
+      "name": "普沃茨克"
+    },
+    {
+      "adcode": "PL-MZ-004",
+      "name": "拉多姆"
+    },
+    {
+      "adcode": "PL-MZ-005",
+      "name": "谢德尔采"
+    },
+    {
+      "adcode": "PL-MZ-006",
+      "name": "谢德尔采县"
+    },
+    {
+      "adcode": "PL-MZ-007",
+      "name": "Warszawa"
+    },
+    {
+      "adcode": "PL-MZ-008",
+      "name": "powiat białobrzeski"
+    },
+    {
+      "adcode": "PL-MZ-009",
+      "name": "powiat ciechanowski"
+    },
+    {
+      "adcode": "PL-MZ-010",
+      "name": "powiat garwoliński"
+    },
+    {
+      "adcode": "PL-MZ-011",
+      "name": "powiat gostyniński"
+    },
+    {
+      "adcode": "PL-MZ-012",
+      "name": "powiat grójecki"
+    },
+    {
+      "adcode": "PL-MZ-013",
+      "name": "powiat kozienicki"
+    },
+    {
+      "adcode": "PL-MZ-014",
+      "name": "powiat legionowski"
+    },
+    {
+      "adcode": "PL-MZ-015",
+      "name": "powiat lipski"
+    },
+    {
+      "adcode": "PL-MZ-016",
+      "name": "powiat makowski"
+    },
+    {
+      "adcode": "PL-MZ-017",
+      "name": "powiat miński"
+    },
+    {
+      "adcode": "PL-MZ-018",
+      "name": "powiat mławski"
+    },
+    {
+      "adcode": "PL-MZ-019",
+      "name": "powiat nowodworski"
+    },
+    {
+      "adcode": "PL-MZ-020",
+      "name": "powiat ostrowski"
+    },
+    {
+      "adcode": "PL-MZ-021",
+      "name": "powiat ostrołęcki"
+    },
+    {
+      "adcode": "PL-MZ-022",
+      "name": "powiat otwocki"
+    },
+    {
+      "adcode": "PL-MZ-023",
+      "name": "powiat piaseczyński"
+    },
+    {
+      "adcode": "PL-MZ-024",
+      "name": "powiat pruszkowski"
+    },
+    {
+      "adcode": "PL-MZ-025",
+      "name": "powiat przasnyski"
+    },
+    {
+      "adcode": "PL-MZ-026",
+      "name": "powiat przysuski"
+    },
+    {
+      "adcode": "PL-MZ-027",
+      "name": "powiat pułtuski"
+    },
+    {
+      "adcode": "PL-MZ-028",
+      "name": "powiat płocki"
+    },
+    {
+      "adcode": "PL-MZ-029",
+      "name": "powiat płoński"
+    },
+    {
+      "adcode": "PL-MZ-030",
+      "name": "powiat radomski"
+    },
+    {
+      "adcode": "PL-MZ-031",
+      "name": "powiat sierpecki"
+    },
+    {
+      "adcode": "PL-MZ-032",
+      "name": "powiat sochaczewski"
+    },
+    {
+      "adcode": "PL-MZ-033",
+      "name": "powiat sokołowski"
+    },
+    {
+      "adcode": "PL-MZ-034",
+      "name": "powiat szydłowiecki"
+    },
+    {
+      "adcode": "PL-MZ-035",
+      "name": "powiat warszawski zachodni"
+    },
+    {
+      "adcode": "PL-MZ-036",
+      "name": "powiat wołomiński"
+    },
+    {
+      "adcode": "PL-MZ-037",
+      "name": "powiat wyszkowski"
+    },
+    {
+      "adcode": "PL-MZ-038",
+      "name": "powiat węgrowski"
+    },
+    {
+      "adcode": "PL-MZ-039",
+      "name": "powiat zwoleński"
+    },
+    {
+      "adcode": "PL-MZ-040",
+      "name": "powiat łosicki"
+    },
+    {
+      "adcode": "PL-MZ-041",
+      "name": "powiat żuromiński"
+    },
+    {
+      "adcode": "PL-MZ-042",
+      "name": "日拉尔杜夫县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马佐夫舍省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/馬佐夫舍省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

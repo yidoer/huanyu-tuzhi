@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-7-004",
+  "name": "菲亚扎比格兹",
+  "alias": "Fjarðabyggð",
+  "level": "city",
+  "parent": "IS-7",
+  "center": [
+    -13.9727,
+    65.0543
+  ],
+  "status": "草稿",
+  "summary": "菲亚扎比格兹（，）是冰岛东部区的市镇。面积为1,164平方公里，2023年时人口数量为5,262人。2018年又有一个城镇并入菲亚扎比格兹。",
+  "stats": {
+    "面积": "1,164 平方千米",
+    "人口": "5,262 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "菲亚扎比格兹 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E4%BA%9A%E6%89%8E%E6%AF%94%E6%A0%BC%E5%85%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

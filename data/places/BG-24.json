@@ -1,0 +1,101 @@
+{
+  "adcode": "BG-24",
+  "name": "旧扎戈拉州",
+  "alias": "Stara Zagora",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    25.5269,
+    42.4261
+  ],
+  "status": "草稿",
+  "summary": "旧扎戈拉州位于保加利亚中南部。全州面积 5,151.1 平方公里，2006 年人口 388,556 人，州府为旧扎戈拉，下分 11 个市镇。该州居民大多信奉东正教，车牌省码为 CT。",
+  "stats": {
+    "首府": "旧扎戈拉",
+    "面积": "5,151.1 平方公里",
+    "人口": "388,556（2006 年）",
+    "市镇": "11 个",
+    "车牌省码": "CT"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚中南部。全州面积 5,151.1 平方公里，下设 11 个市镇，州府为旧扎戈拉。条目所载时区为欧洲东部时间（UTC+2，夏令时 UTC+3），车牌省码为 CT。",
+  "customs": "该州居民大多信奉东正教。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-24-001",
+      "name": "达斯卡洛夫兄弟村"
+    },
+    {
+      "adcode": "BG-24-002",
+      "name": "奇尔潘"
+    },
+    {
+      "adcode": "BG-24-003",
+      "name": "格勒博沃"
+    },
+    {
+      "adcode": "BG-24-004",
+      "name": "古尔科沃"
+    },
+    {
+      "adcode": "BG-24-005",
+      "name": "卡赞勒克"
+    },
+    {
+      "adcode": "BG-24-006",
+      "name": "默格利日"
+    },
+    {
+      "adcode": "BG-24-007",
+      "name": "尼古拉耶沃"
+    },
+    {
+      "adcode": "BG-24-008",
+      "name": "奥潘"
+    },
+    {
+      "adcode": "BG-24-009",
+      "name": "帕维尔巴尼亚"
+    },
+    {
+      "adcode": "BG-24-010",
+      "name": "拉德内沃"
+    },
+    {
+      "adcode": "BG-24-011",
+      "name": "旧扎戈拉"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "舊扎戈拉州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/舊扎戈拉州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

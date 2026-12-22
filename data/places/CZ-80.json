@@ -1,0 +1,109 @@
+{
+  "adcode": "CZ-80",
+  "name": "摩拉维亚-西里西亚州",
+  "alias": "Moravskoslezský kraj",
+  "level": "province",
+  "parent": "203",
+  "center": [
+    17.9794,
+    49.8207
+  ],
+  "status": "草稿",
+  "summary": "摩拉维亚-西里西亚州位于捷克东北部，含摩拉维亚东北部与捷克西里西亚大部，与波兰、斯洛伐克接壤，面积 5,445 平方千米，2011 年人口 1,260,503。州府俄斯特拉发，2001 年 5 月前称俄斯特拉发州，下分 6 个县。",
+  "stats": {
+    "州府": "俄斯特拉发",
+    "面积": "5,445 平方千米",
+    "人口": "1,260,503（2011 年）",
+    "下辖": "6 个县",
+    "最高点": "1,491 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "摩拉维亚-西里西亚州包括摩拉维亚东北部和捷克西里西亚大部份地区，与斯洛伐克及波兰接壤，2001 年 5 月前称为俄斯特拉发州。捷克共和国 1993 年 1 月 1 日独立后初期实行七州一市，波希米亚地区分为东西南北中五州，摩拉维亚地区分为南北两州，首都布拉格为直辖市。\n\n2000 年 1 月 1 日起正式施行新的行政区划，全国依照波希米亚、摩拉维亚和西里西亚三个传统地区分为 13 州和布拉格直辖市，共 14 个一级行政区，摩拉维亚-西里西亚州为其中之一，州府设在俄斯特拉发，全州下分 6 个县。",
+  "timeline": [
+    {
+      "period": "1993年1月1日",
+      "event": "捷克共和国独立，初期实行七州一市。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "1999年",
+      "event": "行政改革后县的重要性降低，其主要行政功能转移至某些指定的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2000年1月1日",
+      "event": "新的行政区划正式施行，全国分为 13 州和布拉格直辖市。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2001年5月前",
+      "event": "该州称为俄斯特拉发州，此后改称摩拉维亚-西里西亚州。",
+      "source": "https://zh.wikipedia.org/wiki/摩拉維亞-西里西亞州"
+    }
+  ],
+  "layout": "州府为俄斯特拉发。全州下分 6 个县。州域包括摩拉维亚东北部和捷克西里西亚大部份地区，与斯洛伐克及波兰接壤，最高点海拔 1,491 米。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CZ-80-001",
+      "name": "布伦塔尔县"
+    },
+    {
+      "adcode": "CZ-80-002",
+      "name": "弗里代克-米斯泰克县"
+    },
+    {
+      "adcode": "CZ-80-003",
+      "name": "卡尔维纳县"
+    },
+    {
+      "adcode": "CZ-80-004",
+      "name": "新伊钦县"
+    },
+    {
+      "adcode": "CZ-80-005",
+      "name": "奥帕瓦县"
+    },
+    {
+      "adcode": "CZ-80-006",
+      "name": "Ostrava-City"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM1（Czech Office for Surveying，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "摩拉维亚-西里西亚州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/摩拉維亞-西里西亞州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "捷克行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷克行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

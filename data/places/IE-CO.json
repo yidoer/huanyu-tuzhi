@@ -1,0 +1,93 @@
+{
+  "adcode": "IE-CO",
+  "name": "科克郡",
+  "alias": "Cork",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -8.8352,
+    51.9168
+  ],
+  "status": "草稿",
+  "summary": "科克郡位于爱尔兰岛最南部，历史上属芒斯特省，俗称「叛军之郡」（The Rebel County）。面积 7,499 平方千米，为全国第一大郡；2011 年人口 519,032 人（含首府科克，不含则为 399,802 人）。郡治科克。",
+  "stats": {
+    "郡治": "科克",
+    "面积": "7,499 平方千米（全国第 1；正文另作 7,457 平方千米）",
+    "人口": "519,032（2011 年，含首府科克；不含科克为 399,802 人）",
+    "历史省份": "芒斯特省",
+    "别称": "叛军之郡（The Rebel County）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-CO-001",
+      "name": "Bandon—Kinsale"
+    },
+    {
+      "adcode": "IE-CO-002",
+      "name": "卡里格莱恩"
+    },
+    {
+      "adcode": "IE-CO-003",
+      "name": "科芙"
+    },
+    {
+      "adcode": "IE-CO-004",
+      "name": "科克"
+    },
+    {
+      "adcode": "IE-CO-005",
+      "name": "East Cork"
+    },
+    {
+      "adcode": "IE-CO-006",
+      "name": "佛摩伊"
+    },
+    {
+      "adcode": "IE-CO-007",
+      "name": "Kanturk—Mallow"
+    },
+    {
+      "adcode": "IE-CO-008",
+      "name": "马克隆"
+    },
+    {
+      "adcode": "IE-CO-009",
+      "name": "West Cork"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科克郡",
+      "url": "https://zh.wikipedia.org/wiki/科克郡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-TA",
+  "name": "塔拉克利亚区",
+  "alias": "Taraclia",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.6447,
+    45.9495
+  ],
+  "status": "草稿",
+  "summary": "塔拉克利亚区是摩尔多瓦南部的一个区，东邻乌克兰，北邻加告兹，面积 1,022 平方公里（信息框作 674）。2004 年人口 43,151 人，其中 66% 为保加利亚人，首府塔拉克利亚。",
+  "stats": {
+    "首府": "塔拉克利亚",
+    "面积": "674 平方千米（信息框；正文作 1,022）",
+    "人口": "43,151（2004 年）；信息框作 37,357（2014 年）",
+    "民族": "保加利亚人占 66%（2004 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "塔拉克利亚区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塔拉克利亞區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

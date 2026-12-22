@@ -1,0 +1,49 @@
+{
+  "adcode": "MT-24",
+  "name": "利亚",
+  "alias": "Lija",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4397,
+    35.9031
+  ],
+  "status": "草稿",
+  "summary": "利亚（Ħal Lija）是马耳他的市镇及村落，位于马耳他岛东北部。市镇面积1.1平方公里，海拔高度79米，2019年人口数量为3,202人。",
+  "stats": {
+    "面积": "1.1 平方公里",
+    "人口": "3,202（2019 年）",
+    "海拔": "79 米",
+    "邮政编码": "LJA"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利亚 (马耳他) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/利亚_(马耳他)",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Lija"
+}

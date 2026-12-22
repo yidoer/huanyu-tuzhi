@@ -1,0 +1,189 @@
+{
+  "adcode": "NL-ZE",
+  "name": "泽兰省",
+  "alias": "Zeeland",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    3.8152,
+    51.4781
+  ],
+  "status": "草稿",
+  "summary": "泽兰省位于荷兰西南部，主要由岛屿组成，北有南荷兰省，东连北布拉班特省，西面靠海，南与比利时接壤，省会米德尔堡。省域面积约 2930 平方公里，其中约 1140 平方公里为水域，人口约 380,000。旅游业是该省的支柱产业。",
+  "stats": {
+    "省会": "米德尔堡",
+    "面积": "约 2930 平方公里，其中水域约 1140 平方公里（陆地 1,788 平方千米，全国第 10 位）",
+    "人口": "约 380,000；380,186（2006 年），密度 213 人/平方千米",
+    "宗教": "新教徒 35%、天主教徒 23%（1999 年）",
+    "省歌": "《Zeeuws volkslied》"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1299 年以前，泽兰一直是荷兰伯爵与佛兰德所争夺的地区，最后荷兰获得了在泽兰的伯爵的支配权。至此，泽兰走上一条荷兰之路。1432 年它成为低地国家勃艮第公爵菲利普三世的领地；1477 年哈布斯堡皇室通过联姻使十七省为其所有。\n\n在八十年战争中，泽兰支持乌得勒支联盟，成了联合省之一。现在的泽兰-佛兰德并不属于泽兰，却是佛兰德伯国的一部分，但被联合省所征服，因此称作佛兰德州。\n\n1815 年荷兰王国建立后，现在的泽兰省基本形成。1953 年北海大洪水中，超过 1,800 名泽兰省居民不幸身亡，促使了保护三角洲工程的产生。",
+  "timeline": [
+    {
+      "period": "1299 年以前",
+      "event": "泽兰一直是荷兰伯爵与佛兰德所争夺的地区，最后荷兰获得在泽兰的伯爵的支配权。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "period": "1432 年",
+      "event": "泽兰成为低地国家勃艮第公爵菲利普三世的领地。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "period": "1477 年",
+      "event": "哈布斯堡皇室通过联姻使十七省为其所有。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "period": "八十年战争期间",
+      "event": "泽兰支持乌得勒支联盟，成为联合省之一；泽兰-佛兰德被联合省征服，因此称作佛兰德州。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "period": "1815 年",
+      "event": "荷兰王国建立后，现在的泽兰省基本形成。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "period": "1953 年",
+      "event": "北海大洪水造成超过 1,800 名泽兰省居民身亡，促使保护三角洲工程产生。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    }
+  ],
+  "layout": "泽兰省位于荷兰西南部，主要由岛屿组成，北有南荷兰省，东连北布拉班特省，西面靠海，南与比利时接壤。该省实际上是一个大三角洲，地处多条河流的河口，人为的改造使全省大部分地区低于海平面；经潮涨潮落反复冲刷形成泥泞地形，待人造的小山干了之后，当地人建立河堤把那些小山连接起来，全省都用同样的方法，形成了现在的形状。由南到北分别由斯豪文-德伊弗兰、托伦、北贝弗兰、瓦尔赫伦岛与南贝弗兰以及泽兰-法兰德斯组成。桥梁、隧道、大坝等基础设施已成为全省交通的重要组成部分，代替了传统的渡轮；西海尔德隧道于 2003 年开通，首次使西斯海尔德河两岸直接相通，结束了大海阻隔泽兰半岛和岛屿的时代。",
+  "customs": "该省大部分地区在水平面以下，阳光充足的沙滩使这里成了人们度假的好去处，游客主要来自德国，一些地区在旅游旺季时人口达到了平时的四倍。泽兰的英文发音音近「西兰」，新西兰以及世界各地分布着源于泽兰的地名：1642 年荷兰水手阿贝尔·塔斯曼成为第一个发现新西兰的欧洲人，荷兰的航海大省荷兰省和泽兰省把大洋洲的两块大陆分别命名为新荷兰和新西兰。",
+  "sights": [
+    {
+      "name": "米德尔堡",
+      "level": "省会",
+      "where": "瓦尔赫伦岛",
+      "desc": "泽兰省省会。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "name": "斯豪文-德伊弗兰",
+      "level": "岛屿",
+      "where": "省境北部",
+      "desc": "泽兰省由南到北组成的地区之一。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "name": "瓦尔赫伦岛",
+      "level": "岛屿",
+      "where": "省境中部",
+      "desc": "泽兰省由南到北组成的地区之一，与南贝弗兰并列。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "name": "泽兰-法兰德斯",
+      "level": "区域",
+      "where": "省境南部",
+      "desc": "泽兰省最南的部分，原属佛兰德伯国，被联合省征服后称作佛兰德州。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "name": "西海尔德隧道",
+      "level": "隧道",
+      "where": "西斯海尔德河",
+      "desc": "2003 年开通，首次使西斯海尔德河两岸直接相通，结束了大海阻隔泽兰半岛和岛屿的时代。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    }
+  ],
+  "people": [
+    {
+      "name": "Han Polman",
+      "era": "现任",
+      "note": "泽兰省国王专员。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    },
+    {
+      "name": "阿贝尔·塔斯曼",
+      "era": "1642 年",
+      "note": "荷兰水手，1642 年成为第一个发现新西兰的欧洲人。",
+      "source": "https://zh.wikipedia.org/wiki/泽兰省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-ZE-001",
+      "name": "Borsele"
+    },
+    {
+      "adcode": "NL-ZE-002",
+      "name": "胡斯"
+    },
+    {
+      "adcode": "NL-ZE-003",
+      "name": "Hulst"
+    },
+    {
+      "adcode": "NL-ZE-004",
+      "name": "Kapelle"
+    },
+    {
+      "adcode": "NL-ZE-005",
+      "name": "米德尔堡"
+    },
+    {
+      "adcode": "NL-ZE-006",
+      "name": "北贝弗兰"
+    },
+    {
+      "adcode": "NL-ZE-007",
+      "name": "Reimerswaal"
+    },
+    {
+      "adcode": "NL-ZE-008",
+      "name": "斯豪文-德伊弗兰"
+    },
+    {
+      "adcode": "NL-ZE-009",
+      "name": "Sluis"
+    },
+    {
+      "adcode": "NL-ZE-010",
+      "name": "Terneuzen"
+    },
+    {
+      "adcode": "NL-ZE-011",
+      "name": "Tholen"
+    },
+    {
+      "adcode": "NL-ZE-012",
+      "name": "Veere"
+    },
+    {
+      "adcode": "NL-ZE-013",
+      "name": "弗利辛恩"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "泽兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/泽兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

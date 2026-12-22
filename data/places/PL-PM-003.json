@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-PM-003",
+  "name": "索波特",
+  "alias": "Sopot",
+  "level": "city",
+  "parent": "PL-PM",
+  "center": [
+    18.5446,
+    54.4394
+  ],
+  "status": "草稿",
+  "summary": "索波特（，）是波兰北部滨海省的一个海滨城市，位于波罗的海南岸、格但斯克湾西侧，大约有3.2万名居民。该市和格但斯克、格丁尼亚组成的波兰三联市名列波兰第四大都会区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "索波特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E6%B3%A2%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

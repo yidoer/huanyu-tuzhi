@@ -1,0 +1,127 @@
+{
+  "adcode": "FR-GES",
+  "name": "大东部大区",
+  "alias": "Grand Est",
+  "level": "province",
+  "parent": "250",
+  "center": [
+    5.6131,
+    48.689
+  ],
+  "status": "草稿",
+  "summary": "大东部是法国的大区之一，由阿尔萨斯、香槟-阿登、洛林三个大区合并而成，2016年1月1日正式成立，同年9月28日改用现名。首府斯特拉斯堡，面积57,433平方千米，2017年人口5,549,586人，下辖10个省；境内自西向东为平原浅丘、孚日山区与洛林高原、莱茵河冲积平原。",
+  "stats": {
+    "首府": "斯特拉斯堡",
+    "面积": "57,433 平方千米",
+    "人口": "5,549,586（2017年）",
+    "省份数": "10 个",
+    "组成": "阿尔萨斯、香槟-阿登、洛林三个大区合并"
+  },
+  "climate": {
+    "气候类型": "除孚日山区外，总体属温带海洋性气候",
+    "总体特征": "海洋性特征由西向东逐渐减弱；孚日山以东地区因远离海岸线，且冬季易受来自东北地区的大陆性气流影响，呈现出较强的大陆性特征。",
+    "植被": "境内森林主要分布在孚日山区、阿登高原及兰斯山等地。"
+  },
+  "admin": "",
+  "history": "18世纪时，今大东部大区的范围分属香槟行省、洛林公国、阿尔萨斯、巴尔公国、三主教区、萨尔韦登伯国、萨尔姆-萨尔姆伯国、勃艮第公国、列日主教区与卢森堡公国等。\n\n2014年，法国政府开始谋划行政区划改革方案，最终确定合并阿尔萨斯、香槟-阿登和洛林三个大区。2016年1月1日，新的大区成立，并启用临时名称“阿尔萨斯-香槟-阿登-洛林”；2016年7月1日由地方议会决定改为“大东部”，同年9月28日“大东部”一名正式通过法国最高行政法院批准。",
+  "timeline": [
+    {
+      "period": "2014年",
+      "event": "法国政府确定行政区划改革方案，合并阿尔萨斯、香槟-阿登和洛林三个大区。",
+      "source": "https://zh.wikipedia.org/wiki/大东部大区"
+    },
+    {
+      "period": "2016年1月1日",
+      "event": "新的大区成立，启用临时名称“阿尔萨斯-香槟-阿登-洛林”。",
+      "source": "https://zh.wikipedia.org/wiki/大东部大区"
+    },
+    {
+      "period": "2016年7月1日",
+      "event": "地方议会决定将大区改名为“大东部”。",
+      "source": "https://zh.wikipedia.org/wiki/大东部大区"
+    },
+    {
+      "period": "2016年9月28日",
+      "event": "“大东部”一名正式通过法国最高行政法院批准。",
+      "source": "https://zh.wikipedia.org/wiki/大东部大区"
+    }
+  ],
+  "layout": "大东部境内地形多样，大致可分为三个区域：西侧以平原和浅丘为主，地势起伏较缓；中部为孚日山区及洛林高原，海拔相对较高，最高点为1424米的大圆顶峰；东侧为莱茵河冲积平原，地势平坦、人口密集；西北部还可分出阿登高原。境内包括三大流域：西侧为塞纳河流域，主要包括塞纳河、马恩河等；中部为默兹河流域，支流相对较少；东侧为莱茵河流域，主要包括莱茵河、摩泽尔河、默尔特河等。主要城市有斯特拉斯堡、兰斯、梅斯、南锡、米卢斯、特鲁瓦、科尔马与香槟沙隆，斯特拉斯堡设有欧洲议会、欧洲委员会等多个欧盟机构，被称为“欧洲第二首都”。",
+  "customs": "大东部境内包括香槟和阿尔萨斯两个法国重要的葡萄酒产区，洛林高原西侧也有少量酒庄分布。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "香槟",
+      "note": "大东部境内的香槟产区是法国重要的葡萄酒产区之一。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "FR-GES-001",
+      "name": "阿登省"
+    },
+    {
+      "adcode": "FR-GES-002",
+      "name": "奥布省"
+    },
+    {
+      "adcode": "FR-GES-003",
+      "name": "下莱茵省"
+    },
+    {
+      "adcode": "FR-GES-004",
+      "name": "上莱茵省"
+    },
+    {
+      "adcode": "FR-GES-005",
+      "name": "上马恩省"
+    },
+    {
+      "adcode": "FR-GES-006",
+      "name": "马恩省"
+    },
+    {
+      "adcode": "FR-GES-007",
+      "name": "默尔特-摩泽尔省"
+    },
+    {
+      "adcode": "FR-GES-008",
+      "name": "默兹省"
+    },
+    {
+      "adcode": "FR-GES-009",
+      "name": "摩泽尔省"
+    },
+    {
+      "adcode": "FR-GES-010",
+      "name": "孚日省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM1（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "大东部大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大东部大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

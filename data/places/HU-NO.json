@@ -1,0 +1,81 @@
+{
+  "adcode": "HU-NO",
+  "name": "Nógrád",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    19.5119,
+    47.9881
+  ],
+  "status": "草稿",
+  "summary": "匈牙利北部的州，北邻斯洛伐克。面积 2,545.48 平方公里，2015 年人口 195,923。首府为绍尔戈陶尔扬，全州划分为 6 个区；市镇层下设一个州级市、5 个城镇和 125 个村庄。",
+  "stats": {
+    "首府": "绍尔戈陶尔扬",
+    "面积": "2,545.48 平方公里",
+    "人口": "195,923（2015 年）",
+    "区": "6 个",
+    "市镇": "1 个州级市、5 个城镇、125 个村庄"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-NO-001",
+      "name": "包洛绍焦尔毛特区"
+    },
+    {
+      "adcode": "HU-NO-002",
+      "name": "巴托尼泰赖涅区"
+    },
+    {
+      "adcode": "HU-NO-003",
+      "name": "帕斯托区"
+    },
+    {
+      "adcode": "HU-NO-004",
+      "name": "雷特沙格区"
+    },
+    {
+      "adcode": "HU-NO-005",
+      "name": "绍尔戈陶尔扬区"
+    },
+    {
+      "adcode": "HU-NO-006",
+      "name": "塞切尼区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "诺格拉德州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/诺格拉德州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

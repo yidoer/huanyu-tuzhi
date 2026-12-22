@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-08-002",
+  "name": "多布里奇",
+  "alias": "Dobrich",
+  "level": "city",
+  "parent": "BG-08",
+  "center": [
+    27.79,
+    43.5762
+  ],
+  "status": "草稿",
+  "summary": "多布里奇（；）是位于保加利亚东北部的一个城市，位于黑海海岸以西30公里处。多布里奇是保加利亚人口第9多的城市，也是南多布罗加地区的中心城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多布里奇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%B8%83%E9%87%8C%E5%A5%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

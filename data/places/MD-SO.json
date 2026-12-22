@@ -1,0 +1,47 @@
+{
+  "adcode": "MD-SO",
+  "name": "索罗卡区",
+  "alias": "Soroca",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.1946,
+    48.1386
+  ],
+  "status": "草稿",
+  "summary": "索罗卡区是摩尔多瓦东北部的一个区，东隔德涅斯特河与乌克兰相望。面积 865 平方公里，2004 年人口 94,986 人，首府索罗卡。",
+  "stats": {
+    "首府": "索罗卡",
+    "面积": "865 平方千米",
+    "人口": "94,986（2004 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "索罗卡区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/索羅卡區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

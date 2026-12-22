@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-043",
+  "name": "奥斯内斯",
+  "alias": "Åsnes",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    12.1676,
+    60.6503
+  ],
+  "status": "草稿",
+  "summary": "奥斯内斯（）是挪威的一个市镇，位于内陆郡，行政中心为弗利萨村。市镇面积为1,041平方公里，人口数量为7,581人（2004年），人口密度为每平方公里8人。",
+  "stats": {
+    "面积": "1,041 平方千米",
+    "人口": "7,581 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥斯内斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E5%86%85%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

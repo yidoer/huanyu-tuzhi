@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-06-010",
+  "name": "弗拉察",
+  "alias": "Vratsa",
+  "level": "city",
+  "parent": "BG-06",
+  "center": [
+    23.5875,
+    43.2881
+  ],
+  "status": "草稿",
+  "summary": "弗拉察（保加利亚语：）位于保加利亚西北部巴尔干山脉脚下，是弗拉察州的首府，人口71,356人（2005年）。",
+  "stats": {
+    "人口": "71,356 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "弗拉察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

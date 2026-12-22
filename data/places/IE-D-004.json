@@ -1,0 +1,43 @@
+{
+  "adcode": "IE-D-004",
+  "name": "南都柏林郡",
+  "alias": "South Dublin",
+  "level": "city",
+  "parent": "IE-D",
+  "center": [
+    -6.4041,
+    53.2806
+  ],
+  "status": "草稿",
+  "summary": "南都柏林郡 （County of South Dublin，爱尔兰语：Contae Átha Cliath Theas），是爱尔兰的一郡，历史上属伦斯特省都柏林郡，1994年成立。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南都柏林郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%83%BD%E6%9F%8F%E6%9E%97%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

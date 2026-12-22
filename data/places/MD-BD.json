@@ -1,0 +1,60 @@
+{
+  "adcode": "MD-BD",
+  "name": "宾杰里",
+  "alias": "Bender",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    29.4543,
+    46.8274
+  ],
+  "status": "草稿",
+  "summary": "宾杰里又称本德尔，旧称蒂吉纳，是位于摩尔多瓦东部的一座城市，现被不获国际承认的德涅斯特河沿岸共和国实际控制。城市位于德涅斯特河右岸，始建于 1408 年，面积 97.29 平方公里，2010 年人口 93,751 人。",
+  "stats": {
+    "面积": "97.29 平方千米",
+    "人口": "93,751（2010 年）",
+    "始建": "1408 年",
+    "现状": "由德涅斯特河沿岸共和国实际控制"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1710 年 4 月 5 日，乌克兰扎波罗结哥萨克的《皮利普·奥尔利克宪法》在此签订，这部宪法在孟德斯鸠的三权分立学说诞生以前，就包含了行政、立法、司法权力互相制衡的思想。",
+  "timeline": [
+    {
+      "period": "1408年",
+      "event": "宾杰里始建。",
+      "source": "https://zh.wikipedia.org/wiki/賓傑里"
+    },
+    {
+      "period": "1710年",
+      "event": "4 月 5 日，乌克兰扎波罗结哥萨克的《皮利普·奥尔利克宪法》在此签订，其中已包含行政、立法、司法互相制衡的思想。",
+      "source": "https://zh.wikipedia.org/wiki/賓傑里"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "宾杰里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/賓傑里",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Bender"
+}

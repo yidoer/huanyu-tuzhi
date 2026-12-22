@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-11-003",
+  "name": "埃伊格尔松",
+  "alias": "Eigersund",
+  "level": "city",
+  "parent": "NO-11",
+  "center": [
+    6.1398,
+    58.5013
+  ],
+  "status": "草稿",
+  "summary": "埃伊格尔松（）是挪威罗加兰郡的一个市镇，行政中心为埃格尔松。市镇面积为432.49平方公里，2023年人口数量为15,011人。",
+  "stats": {
+    "面积": "432.49 平方千米",
+    "人口": "15,011 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃伊格尔松 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E4%BC%8A%E6%A0%BC%E5%B0%94%E6%9D%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

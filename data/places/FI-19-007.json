@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-19-007",
+  "name": "列托",
+  "alias": "Lieto",
+  "level": "city",
+  "parent": "FI-19",
+  "center": [
+    22.575,
+    60.5526
+  ],
+  "status": "草稿",
+  "summary": "列托（）是芬兰西南芬兰区的市镇，位于该国南部，始建于1331年，面积200平方公里，镇上的中世纪教堂在1500年左右建成，2013年人口16,717，人口密度为每平方公里84.2人。",
+  "stats": {
+    "面积": "200 平方千米",
+    "人口": "16,717 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "列托 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%89%98",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

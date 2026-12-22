@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-GES-008",
+  "name": "默兹省",
+  "alias": "Meuse",
+  "level": "city",
+  "parent": "FR-GES",
+  "center": [
+    5.3814,
+    48.9914
+  ],
+  "status": "草稿",
+  "summary": "默兹省（，）是法国大东部大区所辖的省份，北邻比利时。该省编号为55。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "默兹省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%98%E5%85%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

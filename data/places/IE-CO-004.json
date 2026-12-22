@@ -1,0 +1,43 @@
+{
+  "adcode": "IE-CO-004",
+  "name": "科克",
+  "alias": "Cork City",
+  "level": "city",
+  "parent": "IE-CO",
+  "center": [
+    -8.4914,
+    51.8998
+  ],
+  "status": "草稿",
+  "summary": "科克（，发音 [korkɪɟ]，意思是“沼泽”；）是爱尔兰共和国的第二大城市和爱尔兰岛的第三大城市（位于都柏林和贝尔法斯特之后）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

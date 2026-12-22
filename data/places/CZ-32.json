@@ -1,0 +1,108 @@
+{
+  "adcode": "CZ-32",
+  "name": "比尔森州",
+  "alias": "Plzeňský kraj",
+  "level": "province",
+  "parent": "203",
+  "center": [
+    13.228,
+    49.5982
+  ],
+  "status": "草稿",
+  "summary": "比尔森州位于捷克西部，历史上属波希米亚，面积 7,561 平方千米，2019 年人口 589,899。州府为比尔森，下分 7 个县：多马日利采、克拉托维、比尔森城县、南比尔森县、北比尔森县、罗基察尼与塔霍夫。",
+  "stats": {
+    "州府": "比尔森",
+    "面积": "7,561 平方千米",
+    "人口": "589,899（2019 年）",
+    "下辖": "7 个县",
+    "最高点": "1,370 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "比尔森州位于捷克西部，历史上属于波希米亚，德语称 Region Pilsen，州府为比尔森。捷克共和国 1993 年 1 月 1 日独立后初期实行七州一市，波希米亚地区分为东西南北中五州，摩拉维亚地区分为南北两州，首都布拉格为直辖市。\n\n2000 年 1 月 1 日起正式施行新的行政区划，全国依照波希米亚、摩拉维亚和西里西亚三个传统地区分为 13 州和布拉格直辖市，共 14 个一级行政区，比尔森州为其中之一。",
+  "timeline": [
+    {
+      "period": "1993年1月1日",
+      "event": "捷克共和国独立，初期实行七州一市。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "1999年",
+      "event": "行政改革后县的重要性降低，其主要行政功能转移至某些指定的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2000年1月1日",
+      "event": "新的行政区划正式施行，比尔森州设立，州府为比尔森。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    }
+  ],
+  "layout": "州府为比尔森。全州下分 7 个县：多马日利采县、克拉托维县、比尔森城县、南比尔森县、北比尔森县、罗基察尼县与塔霍夫县。州域位于捷克西部，历史上属于波希米亚。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CZ-32-001",
+      "name": "多马日利采县"
+    },
+    {
+      "adcode": "CZ-32-002",
+      "name": "克拉托维县"
+    },
+    {
+      "adcode": "CZ-32-003",
+      "name": "Plzeň-City"
+    },
+    {
+      "adcode": "CZ-32-004",
+      "name": "Plzeň-North"
+    },
+    {
+      "adcode": "CZ-32-005",
+      "name": "Plzeň-South"
+    },
+    {
+      "adcode": "CZ-32-006",
+      "name": "罗基察尼县"
+    },
+    {
+      "adcode": "CZ-32-007",
+      "name": "塔霍夫县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM1（Czech Office for Surveying，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "比尔森州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/比尔森州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "捷克行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷克行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

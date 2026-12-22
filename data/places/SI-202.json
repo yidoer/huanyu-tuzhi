@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-202",
+  "name": "维帕瓦",
+  "alias": "Vipava",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.9848,
+    45.8219
+  ],
+  "status": "草稿",
+  "summary": "维帕瓦是斯洛文尼亚西部维帕瓦市镇的城镇及行政中心。城镇面积为6.6平方公里，海拔高度102米，2012年人口数量为1953人。",
+  "stats": {
+    "面积": "6.6 平方公里",
+    "人口": "1953（2012年）",
+    "海拔": "102 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "维帕瓦",
+      "url": "https://zh.wikipedia.org/wiki/维帕瓦",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

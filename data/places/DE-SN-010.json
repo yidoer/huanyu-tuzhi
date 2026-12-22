@@ -1,0 +1,46 @@
+{
+  "adcode": "DE-SN-010",
+  "name": "北萨克森县",
+  "alias": "Nordsachsen",
+  "level": "city",
+  "parent": "DE-SN",
+  "center": [
+    12.7794,
+    51.4729
+  ],
+  "status": "草稿",
+  "summary": "北萨克森县（）是德国萨克森州中北部的一个县，首府为托尔高，2008年由托尔高-奥沙茨县和代利奇县合并而成。总面积为2028.56平方千米，截至2020年总人口为197,741人。",
+  "stats": {
+    "面积": "2,029 平方千米",
+    "人口": "197,741 人（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北萨克森县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E8%90%A8%E5%85%8B%E6%A3%AE%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

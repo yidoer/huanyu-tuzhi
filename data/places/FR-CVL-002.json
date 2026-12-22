@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-CVL-002",
+  "name": "厄尔-卢瓦省",
+  "alias": "Eure-et-Loir",
+  "level": "city",
+  "parent": "FR-CVL",
+  "center": [
+    1.37,
+    48.388
+  ],
+  "status": "草稿",
+  "summary": "厄尔-卢瓦省（）是法国中央-卢瓦尔河谷大区所辖的省份。该省编号为28，省会为沙特尔。厄尔-卢瓦省的名称来源于其境内的厄尔河和卢瓦河。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "厄尔-卢瓦省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8E%84%E5%B0%94-%E5%8D%A2%E7%93%A6%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

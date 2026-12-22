@@ -1,0 +1,97 @@
+{
+  "adcode": "BG-04",
+  "name": "大特尔诺沃州",
+  "alias": "Veliko Tarnovo",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    25.6181,
+    43.1814
+  ],
+  "status": "草稿",
+  "summary": "大特尔诺沃州位于保加利亚中北部，隔多瑙河与罗马尼亚相望。全州面积 4,662 平方公里，2006 年人口 293,172 人，州府为大特尔诺沃，下分 10 个市镇。",
+  "stats": {
+    "首府": "大特尔诺沃",
+    "面积": "4,662 平方公里",
+    "人口": "293,172（2006 年）",
+    "市镇": "10 个",
+    "车牌省码": "BT"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚中北部，北以多瑙河与罗马尼亚为界。全州面积 4,662 平方公里，下分 10 个市镇，州府为大特尔诺沃。条目所载时区为欧洲东部时间（UTC+2，夏令时 UTC+3），车牌省码为 BT。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-04-001",
+      "name": "Elena"
+    },
+    {
+      "adcode": "BG-04-002",
+      "name": "上奥里亚霍维察"
+    },
+    {
+      "adcode": "BG-04-003",
+      "name": "利亚斯科韦茨"
+    },
+    {
+      "adcode": "BG-04-004",
+      "name": "帕夫利凯尼"
+    },
+    {
+      "adcode": "BG-04-005",
+      "name": "波尔斯基特伦贝什"
+    },
+    {
+      "adcode": "BG-04-006",
+      "name": "斯特拉日察"
+    },
+    {
+      "adcode": "BG-04-007",
+      "name": "苏欣多尔"
+    },
+    {
+      "adcode": "BG-04-008",
+      "name": "斯维什托夫"
+    },
+    {
+      "adcode": "BG-04-009",
+      "name": "大特尔诺沃"
+    },
+    {
+      "adcode": "BG-04-010",
+      "name": "兹拉塔里察"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "大特尔诺沃州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大特尔诺沃州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

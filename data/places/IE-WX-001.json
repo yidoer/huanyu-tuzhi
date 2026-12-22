@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-WX-001",
+  "name": "恩尼斯科西",
+  "alias": "Enniscorthy",
+  "level": "city",
+  "parent": "IE-WX",
+  "center": [
+    -6.6184,
+    52.5585
+  ],
+  "status": "草稿",
+  "summary": "恩尼斯科西（，）是爱尔兰共和国的一座城市，位于韦克斯福德郡，是韦克斯福德郡的第二大城市。据2011年人口普查，恩尼斯科西有人口10,838人。",
+  "stats": {
+    "人口": "10,838 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "恩尼斯科西 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%81%A9%E5%B0%BC%E6%96%AF%E7%A7%91%E8%A5%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

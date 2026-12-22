@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-ZH-031",
+  "name": "新科普",
+  "alias": "Nieuwkoop",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.7795,
+    52.1708
+  ],
+  "status": "草稿",
+  "summary": "尼乌科普（，，意为“新垦地”）是荷兰南荷兰省的一个市镇，建立于2007年1月1日，由利梅尔（Liemeer）和泰尔阿尔（Ter Aar）合并而来。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "新科普 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%A7%91%E6%99%AE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

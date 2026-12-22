@@ -1,0 +1,43 @@
+{
+  "adcode": "DK-85-005",
+  "name": "凯隆堡市镇",
+  "alias": "Kalundborg",
+  "level": "city",
+  "parent": "DK-85",
+  "center": [
+    11.2208,
+    55.6335
+  ],
+  "status": "草稿",
+  "summary": "凯隆堡市镇（）是丹麦的一个市镇，位于西兰岛西北部，西北隔萨姆斯岛海峡与萨姆斯岛相望，西临大贝尔特海峡，南临亚默兰湾，属西兰大区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "凯隆堡市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%87%AF%E9%9A%86%E5%A0%A1%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

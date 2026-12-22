@@ -1,0 +1,88 @@
+{
+  "adcode": "CH-ZG",
+  "name": "Zug",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    8.5373,
+    47.1573
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士中部，是瑞士面积第三小的州，仅大于巴塞尔城市州与内阿彭策尔州。首府楚格，面积 239 平方千米，2018 年人口 126,837，官方语言德语。州税率为全国最低，吸引不少企业到首府楚格市设立总部。",
+  "stats": {
+    "首府": "楚格",
+    "面积": "239 平方千米",
+    "人口": "126,837（2018 年）",
+    "加入联邦": "1352 年",
+    "官方语言": "德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "楚格州于 1352 年加入瑞士联邦。1814 年以前该州属于康斯坦茨教区，此后被编入巴塞尔教区。",
+  "timeline": [],
+  "layout": "西邻阿尔高州及琉森州，北接苏黎世州，南面与东面与施维茨州接壤。州境位于丘陵起伏的高原上，最高点为维尔德峰（海拔 1,580 米）；主要湖泊有楚格湖与埃格里湖，主要河流是洛尔策河，它把楚格湖和埃格里湖连接起来，然后流向西北方与罗伊斯河汇合。因面积太小，州下不设区，市镇级行政区共 11 个。主要工业有金属品制造业、纺织业、机械制造业、电子业及酿造基尔什（Kirsch）这种含酒精饮品；州税率为全国最低，因此吸引不少企业到首府楚格市成立总部。铁路连接琉森及苏黎世，两段于 Arth-Goldau 汇合，该站是贯通德国、瑞士、意大利的圣哥达铁路的一站。",
+  "customs": "州民主要信奉罗马天主教，主要语言是瑞士德语的瑞士中部方言。",
+  "sights": [
+    {
+      "name": "楚格湖",
+      "level": "湖泊",
+      "where": "州境内",
+      "desc": "州内主要湖泊之一，洛尔策河把楚格湖与埃格里湖连接起来。",
+      "source": "https://zh.wikipedia.org/wiki/楚格州"
+    },
+    {
+      "name": "埃格里湖",
+      "level": "湖泊",
+      "where": "州境内",
+      "desc": "州内主要湖泊之一，经洛尔策河与楚格湖相通。",
+      "source": "https://zh.wikipedia.org/wiki/楚格州"
+    },
+    {
+      "name": "维尔德峰",
+      "level": "山峰",
+      "where": "州境内",
+      "desc": "州内最高点，海拔 1,580 米。",
+      "source": "https://zh.wikipedia.org/wiki/楚格州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "基尔什（Kirsch）",
+      "note": "州内主要工业之一即酿造这种含酒精饮品。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "CH-ZG-001",
+      "name": "Zug"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "楚格州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/楚格州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

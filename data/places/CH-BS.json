@@ -1,0 +1,107 @@
+{
+  "adcode": "CH-BS",
+  "name": "Basel-Stadt",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    7.6153,
+    47.5649
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士西北部，面积仅 37 平方千米、2007 年人口 199,950，是瑞士面积最小、人口密度最大的州，由巴塞尔市、里恩镇和贝廷根镇组成。地处莱茵河由西流转为北流的「莱茵河之膝」，医药、化学工业、贸易与金融业发达。",
+  "stats": {
+    "首府": "巴塞尔",
+    "面积": "37 平方千米",
+    "人口": "199,950（2007 年）",
+    "加入联邦": "1501 年",
+    "官方语言": "德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "巴塞尔城市半州如今的州界形成于 1833 年，巴塞尔乡村半州从当时的巴塞尔州中分离了出去。\n\n巴塞尔城市半州长久以来都不承认此次分裂，并将该州的重新统一写入了州宪法中，直到 2006 年修宪时才予以放弃。",
+  "timeline": [
+    {
+      "period": "1501年",
+      "event": "加入瑞士联邦。",
+      "source": "https://zh.wikipedia.org/wiki/巴塞尔城市州"
+    },
+    {
+      "period": "1833年",
+      "event": "巴塞尔乡村半州从巴塞尔州分离，巴塞尔城市半州的州界由此形成。",
+      "source": "https://zh.wikipedia.org/wiki/巴塞尔城市州"
+    },
+    {
+      "period": "2006年",
+      "event": "修宪，放弃把两半州重新统一写入州宪法的条款。",
+      "source": "https://zh.wikipedia.org/wiki/巴塞尔城市州"
+    }
+  ],
+  "layout": "巴塞尔城市半州位于瑞士西北部，包括巴塞尔市和莱茵河以北相邻的两个镇，即里恩镇和贝廷根镇。巴塞尔坐落在所谓的「莱茵河之膝」（Rheinknie）上，比尔西希河在此汇入莱茵河，莱茵河的流向由向西变成向北，「莱茵河的膝盖」构成了上莱茵河平原的最南端。",
+  "customs": "州内除瑞士人（71.9%）以外，还居住有外国人约 55,000 人，占该州总人口数的约 30%，其中包括原南斯拉夫人（5.9%）、意大利人（5.3%）、土耳其人（4.4%）、德国人（3.4%）、西班牙人（2.1%）、葡萄牙人（0.8%）、法国人（0.5%）及来自其他国家的人（5.7%）。",
+  "sights": [
+    {
+      "name": "巴塞尔大教堂",
+      "level": "教堂",
+      "where": "巴塞尔市",
+      "desc": "巴塞尔市的大教堂，被列为州内主要旅游景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/巴塞尔城市州"
+    },
+    {
+      "name": "巴塞尔狂欢节",
+      "level": "民俗节庆",
+      "where": "巴塞尔市",
+      "desc": "当地著名的狂欢节（Basler Fasnacht），是州内代表性的民俗活动。",
+      "source": "https://zh.wikipedia.org/wiki/巴塞尔城市州"
+    },
+    {
+      "name": "德国-法国-瑞士三国角",
+      "level": "地标",
+      "where": "巴塞尔附近的莱茵河畔",
+      "desc": "瑞士、德国、法国三国交界处的地标（Dreiländereck）。",
+      "source": "https://zh.wikipedia.org/wiki/巴塞尔城市州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-BS-001",
+      "name": "巴塞尔"
+    },
+    {
+      "adcode": "CH-BS-002",
+      "name": "Bettingen"
+    },
+    {
+      "adcode": "CH-BS-003",
+      "name": "里恩"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴塞尔城市州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴塞尔城市州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,224 @@
+{
+  "adcode": "DE-RP",
+  "name": "莱茵兰-普法尔茨州",
+  "alias": "Rheinland-Pfalz",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    7.4491,
+    49.9137
+  ],
+  "status": "草稿",
+  "summary": "莱茵兰-普法尔茨州位于德国西南部莱茵河中游，与卢森堡、法国接壤，面积 19,853.36 平方公里，人口约 400 万（2010 年），首府美因茨。全境由 19 世纪黑森大公国的莱茵领地与巴伐利亚王国的普法尔茨领地共同组成。",
+  "stats": {
+    "首府": "美因茨",
+    "面积": "19,853.36 平方公里",
+    "人口": "4,000,000（2010 年 9 月 30 日）",
+    "地区生产总值": "1,076.3 亿欧元（2010 年）",
+    "行政区": "12 个非县辖城市、24 个县"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "全境由 19 世纪的黑森大公国莱茵领地及巴伐利亚王国普法尔茨领地共同组成，位于德国西南部莱茵河中游，与卢森堡、法国接壤，首府为美因茨。",
+  "timeline": [
+    {
+      "period": "19世纪",
+      "event": "全境由黑森大公国的莱茵领地及巴伐利亚王国的普法尔茨领地共同组成。",
+      "source": "https://zh.wikipedia.org/wiki/莱茵兰-普法尔茨"
+    },
+    {
+      "period": "2006年",
+      "event": "3 月的州议会选举中，自由民主党获得 10 个议席。",
+      "source": "https://zh.wikipedia.org/wiki/莱茵兰-普法尔茨"
+    },
+    {
+      "period": "2011年",
+      "event": "州议会选举中社民党获 42 席、基民盟 41 席、绿党 18 席，自民党丢失全部议席，社会民主党和绿党建立联合政府，社民党前任主席库特·贝克出任州长。",
+      "source": "https://zh.wikipedia.org/wiki/莱茵兰-普法尔茨"
+    }
+  ],
+  "layout": "州境位于德国西南部莱茵河中游，与卢森堡、法国接壤，首府美因茨。全州划分为 12 个非县辖城市与 24 个县：非县辖城市为弗兰肯塔尔、凯撒斯劳滕、科布伦茨、兰道、路德维希港、美因茨、葡萄酒之路旁诺伊施塔特、皮尔马森斯、施派尔、特里尔、沃尔姆斯与茨韦布吕肯；24 个县为阿尔韦勒、阿尔滕基兴、阿尔蔡-沃尔姆斯、巴特迪克海姆、巴特克罗伊茨纳赫、贝恩卡斯特尔-维特利希、比肯费尔德、科赫姆-采尔、唐纳山、比特堡-普吕姆-艾费尔山、盖默斯海姆、凯撒斯劳滕、库瑟尔、美因茨-宾根、迈恩-科布伦茨、新维德、莱茵-洪斯吕克、莱茵-兰、莱茵-普法尔茨、南魏恩施特拉瑟、西南普法尔茨、特里尔-萨尔堡、艾费尔火山与韦斯特林山。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "库特·贝克",
+      "era": "当代",
+      "note": "社民党前任主席，2011 年州议会选举后出任州长。",
+      "source": "https://zh.wikipedia.org/wiki/莱茵兰-普法尔茨"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DE-RP-001",
+      "name": "阿尔魏勒县"
+    },
+    {
+      "adcode": "DE-RP-002",
+      "name": "阿尔滕基兴县"
+    },
+    {
+      "adcode": "DE-RP-003",
+      "name": "阿尔蔡-沃尔姆斯县"
+    },
+    {
+      "adcode": "DE-RP-004",
+      "name": "巴特迪克海姆县"
+    },
+    {
+      "adcode": "DE-RP-005",
+      "name": "巴特克罗伊茨纳赫县"
+    },
+    {
+      "adcode": "DE-RP-006",
+      "name": "贝恩卡斯特尔-维特利希县"
+    },
+    {
+      "adcode": "DE-RP-007",
+      "name": "比肯费尔德县"
+    },
+    {
+      "adcode": "DE-RP-008",
+      "name": "科赫姆-采尔县"
+    },
+    {
+      "adcode": "DE-RP-009",
+      "name": "唐纳山县"
+    },
+    {
+      "adcode": "DE-RP-010",
+      "name": "比特堡-普吕姆艾费尔山县"
+    },
+    {
+      "adcode": "DE-RP-011",
+      "name": "弗兰肯塔尔"
+    },
+    {
+      "adcode": "DE-RP-012",
+      "name": "盖默斯海姆县"
+    },
+    {
+      "adcode": "DE-RP-013",
+      "name": "凯撒斯劳滕"
+    },
+    {
+      "adcode": "DE-RP-014",
+      "name": "凯撒斯劳滕县"
+    },
+    {
+      "adcode": "DE-RP-015",
+      "name": "科布伦茨"
+    },
+    {
+      "adcode": "DE-RP-016",
+      "name": "库塞尔县"
+    },
+    {
+      "adcode": "DE-RP-017",
+      "name": "兰道"
+    },
+    {
+      "adcode": "DE-RP-018",
+      "name": "路德维希港"
+    },
+    {
+      "adcode": "DE-RP-019",
+      "name": "美因茨"
+    },
+    {
+      "adcode": "DE-RP-020",
+      "name": "美因茨-宾根县"
+    },
+    {
+      "adcode": "DE-RP-021",
+      "name": "迈恩-科布伦茨县"
+    },
+    {
+      "adcode": "DE-RP-022",
+      "name": "葡萄酒之路上的诺伊施塔特"
+    },
+    {
+      "adcode": "DE-RP-023",
+      "name": "新维德县"
+    },
+    {
+      "adcode": "DE-RP-024",
+      "name": "皮尔马森斯"
+    },
+    {
+      "adcode": "DE-RP-025",
+      "name": "莱茵-洪斯吕克县"
+    },
+    {
+      "adcode": "DE-RP-026",
+      "name": "莱茵-拉恩县"
+    },
+    {
+      "adcode": "DE-RP-027",
+      "name": "莱茵-普法尔茨县"
+    },
+    {
+      "adcode": "DE-RP-028",
+      "name": "施派尔"
+    },
+    {
+      "adcode": "DE-RP-029",
+      "name": "南魏恩斯特拉瑟县"
+    },
+    {
+      "adcode": "DE-RP-030",
+      "name": "西南普法尔茨县"
+    },
+    {
+      "adcode": "DE-RP-031",
+      "name": "特里尔"
+    },
+    {
+      "adcode": "DE-RP-032",
+      "name": "特里尔-萨尔堡县"
+    },
+    {
+      "adcode": "DE-RP-033",
+      "name": "埃菲尔火山县"
+    },
+    {
+      "adcode": "DE-RP-034",
+      "name": "韦斯特瓦尔德县"
+    },
+    {
+      "adcode": "DE-RP-035",
+      "name": "沃尔姆斯"
+    },
+    {
+      "adcode": "DE-RP-036",
+      "name": "茨韦布吕肯"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱茵兰-普法尔茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/莱茵兰-普法尔茨",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

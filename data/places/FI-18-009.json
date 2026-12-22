@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-18-009",
+  "name": "考尼艾宁",
+  "alias": "Kauniainen",
+  "level": "city",
+  "parent": "FI-18",
+  "center": [
+    24.7137,
+    60.2146
+  ],
+  "status": "草稿",
+  "summary": "考尼艾宁（，），瑞典语名译为格兰库拉，是芬兰南部新地区的市镇，位距离首都赫尔辛基15公里，面积6.00平方公里，2022年人口10,285。",
+  "stats": {
+    "面积": "6 平方千米",
+    "人口": "10,285 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "考尼艾宁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%83%E5%B0%BC%E8%89%BE%E5%AE%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

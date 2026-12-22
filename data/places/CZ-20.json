@@ -1,0 +1,160 @@
+{
+  "adcode": "CZ-20",
+  "name": "中捷克州",
+  "alias": "Středočeský kraj",
+  "level": "province",
+  "parent": "203",
+  "center": [
+    14.5495,
+    50.0036
+  ],
+  "status": "草稿",
+  "summary": "中捷克州位于波希米亚中部，面积 11,015 平方千米，2019 年人口 1,369,332。州府为布拉格，但布拉格作为直辖市被该州环绕而不在辖区之内。全州下分 12 个县，境内有卡尔施泰因城堡、科科林城堡、克里沃克拉城堡与拉尼等城堡。",
+  "stats": {
+    "州府": "布拉格（不在州境内）",
+    "面积": "11,015 平方千米",
+    "人口": "1,369,332（2019 年）",
+    "下辖": "12 个县",
+    "最高点": "865 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "中捷克州地处波希米亚中部，历史上属波希米亚。捷克共和国 1993 年 1 月 1 日独立后初期实行七州一市，其中波希米亚地区分为东西南北中五州，摩拉维亚地区分为南北两州，首都布拉格为直辖市。\n\n2000 年 1 月 1 日起正式施行新的行政区划，全国依照波希米亚、摩拉维亚和西里西亚三个传统地区分为 13 州和布拉格直辖市，共 14 个一级行政区，中捷克州为其中之一。州府设在布拉格；布拉格作为直辖市被该州环绕，但并不在州的辖区之内。",
+  "timeline": [
+    {
+      "period": "1993年1月1日",
+      "event": "捷克共和国独立，初期实行七州一市，波希米亚分为东西南北中五州。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "1999年",
+      "event": "行政改革后县的重要性降低，其主要行政功能转移至某些指定的市镇。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    },
+    {
+      "period": "2000年1月1日",
+      "event": "新的行政区划正式施行，全国分为 13 州和布拉格直辖市，中捷克州设立。",
+      "source": "https://zh.wikipedia.org/wiki/捷克行政区划"
+    }
+  ],
+  "layout": "州府布拉格位于州域中央而不属本州。全州下分 12 个县：贝内绍夫、贝龙、克拉德诺、科林、库特纳霍拉、梅尔尼克、姆拉达-博莱斯拉夫、宁布尔克、东布拉格、西布拉格、普日布拉姆与拉科夫尼克。主要城镇有贝内绍夫、贝龙、克拉德诺、科林、库特纳霍拉、梅尔尼克、姆拉达-博莱斯拉夫、宁布尔克、波杰布拉迪、普日布拉姆、拉科夫尼克等。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "卡尔施泰因城堡",
+      "level": "城堡",
+      "where": "中捷克州",
+      "desc": "州内城堡之一。",
+      "source": "https://zh.wikipedia.org/wiki/中捷克州"
+    },
+    {
+      "name": "科科林城堡",
+      "level": "城堡",
+      "where": "中捷克州",
+      "desc": "州内城堡之一。",
+      "source": "https://zh.wikipedia.org/wiki/中捷克州"
+    },
+    {
+      "name": "克里沃克拉城堡",
+      "level": "城堡",
+      "where": "中捷克州",
+      "desc": "州内城堡之一。",
+      "source": "https://zh.wikipedia.org/wiki/中捷克州"
+    },
+    {
+      "name": "拉尼",
+      "level": "城堡",
+      "where": "中捷克州",
+      "desc": "州内城堡之一。",
+      "source": "https://zh.wikipedia.org/wiki/中捷克州"
+    },
+    {
+      "name": "库特纳霍拉",
+      "level": "城镇",
+      "where": "中捷克州",
+      "desc": "州内主要城镇之一。",
+      "source": "https://zh.wikipedia.org/wiki/中捷克州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CZ-20-001",
+      "name": "贝内绍夫县"
+    },
+    {
+      "adcode": "CZ-20-002",
+      "name": "贝龙县"
+    },
+    {
+      "adcode": "CZ-20-003",
+      "name": "克拉德诺区"
+    },
+    {
+      "adcode": "CZ-20-004",
+      "name": "科林县"
+    },
+    {
+      "adcode": "CZ-20-005",
+      "name": "库特纳霍拉县"
+    },
+    {
+      "adcode": "CZ-20-006",
+      "name": "姆拉达-博莱斯拉夫县"
+    },
+    {
+      "adcode": "CZ-20-007",
+      "name": "梅尔尼克县"
+    },
+    {
+      "adcode": "CZ-20-008",
+      "name": "宁布尔克县"
+    },
+    {
+      "adcode": "CZ-20-009",
+      "name": "Prague-East"
+    },
+    {
+      "adcode": "CZ-20-010",
+      "name": "普日布拉姆县"
+    },
+    {
+      "adcode": "CZ-20-011",
+      "name": "Rakovnik"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM1（Czech Office for Surveying，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "中捷克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中捷克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "捷克行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷克行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

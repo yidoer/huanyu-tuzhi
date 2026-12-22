@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-RP-035",
+  "name": "沃尔姆斯",
+  "alias": "Worms, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-RP",
+  "center": [
+    8.3245,
+    49.6494
+  ],
+  "status": "草稿",
+  "summary": "沃尔姆斯（，）是德国莱茵兰-普法尔茨州东南部的一座非县辖城市，位于莱茵河的西岸。凯尔特人所建立的沃尔姆斯，与科隆和特里尔同是德国历史最悠久的城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃尔姆斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E5%B0%94%E5%A7%86%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

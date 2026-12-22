@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-SCT-011",
+  "name": "东洛锡安",
+  "alias": "East Lothian",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -2.7216,
+    55.9399
+  ],
+  "status": "草稿",
+  "summary": "东洛锡安郡（，），是英国苏格兰的32个一级行政区之一。地处首府爱丁堡东郊，是苏格兰古代历史上较出名的地区。13世纪的苏格兰国王亚历山大二世出生在此。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "东洛锡安 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%B4%9B%E9%94%A1%E5%AE%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

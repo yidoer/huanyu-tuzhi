@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-038",
+  "name": "北福洛",
+  "alias": "Nordre Follo",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    10.8795,
+    59.7413
+  ],
+  "status": "草稿",
+  "summary": "北福洛（）是挪威阿克什胡斯郡的一个市镇。市镇面积为203平方公里，2023年人口数量为62,245人。该市镇成立于2020年1月1日，由希和奥珀戈尔两市镇合并而成。",
+  "stats": {
+    "面积": "203 平方千米",
+    "人口": "62,245 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北福洛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%A6%8F%E6%B4%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

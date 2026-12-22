@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-08-020",
+  "name": "新济赫尼",
+  "alias": "Nea Zichni",
+  "level": "city",
+  "parent": "GR-08",
+  "center": [
+    23.8579,
+    41.0161
+  ],
+  "status": "草稿",
+  "summary": "新济赫尼（）是希腊中马其顿大区塞雷专区的市镇，行政中心为新济赫尼镇。市镇面积为404.3平方公里，2021年人口数量为8,267人。",
+  "stats": {
+    "面积": "404.3 平方千米",
+    "人口": "8,267 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "新济赫尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%B5%8E%E8%B5%AB%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

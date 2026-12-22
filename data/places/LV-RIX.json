@@ -1,0 +1,109 @@
+{
+  "adcode": "LV-RIX",
+  "name": "里加",
+  "alias": "Rīga",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    24.1224,
+    56.9781
+  ],
+  "status": "草稿",
+  "summary": "拉脱维亚首都，位于波罗的海东岸、道加瓦河出海口，面积 304 平方公里，2024 年人口 605,273 人。该城 1201 年建立，是波罗的海国家中最大、最繁忙的城市，历史中心 1997 年列入世界遗产，以新艺术运动建筑著称。",
+  "stats": {
+    "面积": "304 平方公里",
+    "人口": "605,273（2024 年）",
+    "建立": "1201 年",
+    "城镇地位": "1225 年"
+  },
+  "climate": {
+    "气候类型": "温带大陆性湿润气候（Dfb）",
+    "气温": "一、二月最冷，月均温约 -2 ℃，最冷时可达 -20 至 -25 ℃；夏季温暖潮湿，月均温约 18 ℃，最高温常超过 30 ℃"
+  },
+  "admin": "",
+  "history": "里加是波罗的海国家主要的政治、经济、文化、教育和工商业中心，也是历史上汉萨同盟的主要商业城市。其历史中心被列入世界遗产名录，联合国教科文组织特别认为里加丰富的新艺术运动建筑是世界上独一无二的。\n\n1201 年，亚伯特主教将利沃尼亚教区宗座从于克斯屈尔迁至里加；1221 年市民取得自治权并采纳城市宪章；1282 年里加加入汉萨同盟。1710 年在大北方战争影响下里加被彼得大帝的军队攻占，此后依《尼斯塔德条约》成为俄罗斯帝国领土。1918 年 11 月 18 日拉脱维亚宣布独立，里加成为首都。",
+  "timeline": [
+    {
+      "period": "1201年",
+      "event": "亚伯特主教将利沃尼亚教区宗座从于克斯屈尔迁至里加，里加自此建立。",
+      "source": "https://zh.wikipedia.org/wiki/里加"
+    },
+    {
+      "period": "1282年",
+      "event": "里加加入汉萨同盟，政治与经济地位更趋稳定。",
+      "source": "https://zh.wikipedia.org/wiki/里加"
+    },
+    {
+      "period": "1997年",
+      "event": "里加历史中心被列入世界遗产名录，其新艺术运动建筑获联合国教科文组织特别推崇。",
+      "source": "https://zh.wikipedia.org/wiki/里加"
+    }
+  ],
+  "layout": "里加老城是首都里加的历史中心，位于道加瓦河东岸，以里加主教座堂和圣彼得教堂等古老教堂著称，新旧城区由自由大道相连，街区总面积为 0.944 平方公里。阿尔伯特街等街道拥有世界一流的新艺术运动风格建筑。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "里加老城",
+      "level": "历史中心",
+      "where": "道加瓦河东岸",
+      "desc": "里加的历史中心，以古老的教堂著称，街区总面积 0.944 平方公里，1997 年作为「里加历史中心」列入世界遗产名录。",
+      "source": "https://zh.wikipedia.org/wiki/里加"
+    },
+    {
+      "name": "里加主教座堂",
+      "level": "教堂",
+      "where": "里加老城",
+      "desc": "新教的主教座堂，可能是波罗的海国家中最大的教堂，建于 13 世纪，历史上曾数次改建，拥有一台 1844 年的华丽管风琴。",
+      "source": "https://zh.wikipedia.org/wiki/里加"
+    },
+    {
+      "name": "圣彼得教堂",
+      "level": "教堂",
+      "where": "里加老城",
+      "desc": "拥有 123 公尺高塔楼的教堂，与里加主教座堂同为老城的标志性建筑。",
+      "source": "https://zh.wikipedia.org/wiki/里加"
+    },
+    {
+      "name": "自由纪念碑",
+      "level": "纪念碑",
+      "where": "自由大道",
+      "desc": "1935 年揭幕，为纪念在拉脱维亚独立战争（1918—1920 年）期间阵亡的军人而兴建，是拉脱维亚自由、独立和主权的重要象征。",
+      "source": "https://zh.wikipedia.org/wiki/里加"
+    }
+  ],
+  "people": [
+    {
+      "name": "以赛亚·伯林",
+      "era": "20世纪",
+      "note": "著名哲学家及观念史学家。",
+      "source": "https://zh.wikipedia.org/wiki/里加"
+    },
+    {
+      "name": "威廉·奥斯特瓦尔德",
+      "era": "19世纪末至20世纪初",
+      "note": "1909 年诺贝尔化学奖得主。",
+      "source": "https://zh.wikipedia.org/wiki/里加"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "里加 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/里加",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

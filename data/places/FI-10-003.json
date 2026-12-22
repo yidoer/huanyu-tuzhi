@@ -1,0 +1,45 @@
+{
+  "adcode": "FI-10-003",
+  "name": "凯米",
+  "alias": "Kemi",
+  "level": "city",
+  "parent": "FI-10",
+  "center": [
+    24.6052,
+    65.7272
+  ],
+  "status": "草稿",
+  "summary": "凯米（）是芬兰拉普兰区的一座城市，位于波的尼亚湾畔，凯米河入海口。居民数量为21,256人（2017年底），面积为747.28平方公里（2017年初），其中陆地面积为95.37平方公里，淡水面积7.38平方公里，剩余的644.53平方公里为海面。",
+  "stats": {
+    "面积": "747.28 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "凯米 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%B1%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-30-003",
+  "name": "丰沙尔",
+  "alias": "Funchal",
+  "level": "city",
+  "parent": "PT-30",
+  "center": [
+    -16.9127,
+    32.6886
+  ],
+  "status": "草稿",
+  "summary": "丰沙尔（），是葡萄牙属地马德拉群岛的首府和最大城市，城区面积75.7平方公里，人口111,892人，是葡萄牙第六大城市。",
+  "stats": {
+    "面积": "75.7 平方千米",
+    "人口": "111,892 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "丰沙尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%B0%E6%B2%99%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

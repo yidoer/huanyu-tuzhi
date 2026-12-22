@@ -1,0 +1,45 @@
+{
+  "adcode": "FI-03-011",
+  "name": "拉帕耶尔维",
+  "alias": "Lappajärvi",
+  "level": "city",
+  "parent": "FI-03",
+  "center": [
+    23.5981,
+    63.1933
+  ],
+  "status": "草稿",
+  "summary": "拉帕耶尔维（）是芬兰的城镇，位于该国西部，由南博滕区负责管辖，始建于1865年，面积524方公里，该镇取名自拉帕湖，2013年人口3,394，人口密度为每平方公里8.06人。",
+  "stats": {
+    "人口": "3,394 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉帕耶尔维 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E5%B8%95%E8%80%B6%E5%B0%94%E7%BB%B4",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

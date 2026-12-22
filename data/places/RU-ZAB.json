@@ -1,0 +1,68 @@
+{
+  "adcode": "RU-ZAB",
+  "name": "外贝加尔边疆区",
+  "alias": "Zabaykalsky Krai",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    116.2002,
+    52.8471
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯的一个联邦主体，由原赤塔州和阿加布里亚特区合并而成，合并由 2007 年 3 月 11 日公民投票决定，2008 年 3 月 1 日生效。面积 431,500 平方公里，人口 1,107,107（2010 年），首府赤塔。",
+  "stats": {
+    "首府": "赤塔",
+    "面积": "431,500 平方公里",
+    "人口": "1,107,107（2010 年）",
+    "成立": "2008 年 3 月 1 日",
+    "行政长官": "亚历山大·奥西波夫"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "外贝加尔边疆区由原赤塔州和阿加布里亚特区合并而成。合并由 2007 年 3 月 11 日公民投票决定，2008 年 3 月 1 日生效。《尼布楚条约》的签署地尼布楚（涅尔琴斯克）就位于此区划内。",
+  "timeline": [
+    {
+      "period": "2007年3月11日",
+      "event": "公民投票决定将赤塔州与阿加布里亚特区合并。",
+      "source": "https://zh.wikipedia.org/wiki/外貝加爾邊疆區"
+    },
+    {
+      "period": "2008年3月1日",
+      "event": "合并生效，外贝加尔边疆区成立。",
+      "source": "https://zh.wikipedia.org/wiki/外貝加爾邊疆區"
+    }
+  ],
+  "layout": "边疆区由原赤塔州和阿加布里亚特区合并而成，首府为赤塔；《尼布楚条约》的签署地尼布楚（涅尔琴斯克）位于此区划内。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "涅尔琴斯克（尼布楚）",
+      "level": "历史城镇",
+      "where": "边疆区东部",
+      "desc": "《尼布楚条约》的签署地。",
+      "source": "https://zh.wikipedia.org/wiki/外貝加爾邊疆區"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "外貝加爾邊疆區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/外貝加爾邊疆區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

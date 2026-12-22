@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-12-005",
+  "name": "克里斯蒂娜城",
+  "alias": "Kristiinankaupunki",
+  "level": "city",
+  "parent": "FI-12",
+  "center": [
+    21.5063,
+    62.1839
+  ],
+  "status": "草稿",
+  "summary": "克里斯蒂娜城（）是芬兰西部波赫扬马区使用“城市”为称号的市镇，位于博滕海沿岸。市镇面积为1,678.98平方公里，2012年人口7,086，其中约57%居民的母语是瑞典语。",
+  "stats": {
+    "面积": "1,679 平方千米",
+    "人口": "7,086 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克里斯蒂娜城 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%87%8C%E6%96%AF%E8%92%82%E5%A8%9C%E5%9F%8E",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-143",
+  "name": "普雷德沃尔",
+  "alias": "Preddvor",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.4649,
+    46.3241
+  ],
+  "status": "草稿",
+  "summary": "普雷德沃尔是斯洛文尼亚普雷德沃尔市镇的聚居地及行政中心，属上卡尼奥拉传统地区，今属上克拉尼斯卡统计区。德语旧称 Höflein。",
+  "stats": {
+    "面积": "6.43 平方公里",
+    "人口": "835（2012年）",
+    "海拔": "494.4 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "普雷德沃尔圣彼得教堂",
+      "level": "宗教建筑",
+      "where": "普雷德沃尔",
+      "desc": "当地教堂献给圣彼得，历史可追溯至18世纪中叶。堂内藏有 Janez Wolf（1825—1884年）的《最后的晚餐》画作和 Matija Bradaška（1852—1915年）的壁画；教堂前的小教堂有 Leopold Layer（1752—1828年）的画作。",
+      "source": "https://zh.wikipedia.org/wiki/普雷德沃爾"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普雷德沃尔",
+      "url": "https://zh.wikipedia.org/wiki/普雷德沃爾",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

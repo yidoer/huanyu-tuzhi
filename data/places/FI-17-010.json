@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-17-010",
+  "name": "卢维亚",
+  "alias": "Luvia",
+  "level": "city",
+  "parent": "FI-17",
+  "center": [
+    21.6264,
+    61.362
+  ],
+  "status": "草稿",
+  "summary": "卢维亚（）曾经是芬兰的一个市镇，位于该国西南部，在萨塔昆塔区内，始建于1870年，面积861平方公里，2013年人口3,359，人口密度为每平方公里19.87人。",
+  "stats": {
+    "面积": "861 平方千米",
+    "人口": "3,359 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢维亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E7%BB%B4%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

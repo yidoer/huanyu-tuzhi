@@ -1,0 +1,115 @@
+{
+  "adcode": "FR-IDF",
+  "name": "法兰西岛大区",
+  "alias": "Île-de-France",
+  "level": "province",
+  "parent": "250",
+  "center": [
+    2.5034,
+    48.7093
+  ],
+  "status": "草稿",
+  "summary": "法兰西岛大区是法国本土13个大区之一，也是首都巴黎的首都圈，以巴黎为中心，下辖巴黎省及周边7个省、共1276个市镇，别称“巴黎大区”。面积12,012平方千米，2019年1月人口12,213,364人，人口数居法国各大区之首。",
+  "stats": {
+    "首府": "巴黎",
+    "面积": "12,012 平方千米",
+    "人口": "12,213,364（2019年1月，INSEE）",
+    "省份数": "8 个",
+    "市镇数": "1,276 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "法兰西岛出现于10世纪的卡佩王朝时期，其名字的由来同样神秘，象征着整个瓦兹河、马恩河和塞纳河地区的语言；另一种可能的解释是《Liddle Franke》，也就是法兰克语中“小法兰西”的意思，这一地区是日耳曼人的一支法兰克人征服高卢人后的故土。直到旧体制结束以前，法兰西岛省在北方和东北方包括了Soissonnais地区和拉昂地区（今埃纳省），以及博韦区和瓦卢瓦地区（今皮卡第大区瓦兹省），东方包括了香槟地区的香槟布里地区；南边与今天的加蒂奈地区接壤，西边与诺曼底接壤。在18世纪，大量居民迁徙到新法兰西（魁北克），其中还包括一些知名的法兰西公主。\n\n在法国大革命中，法兰西省被分成5个省：塞纳省、塞纳-瓦兹省、塞纳-马恩省、瓦兹省和埃纳省。1940年至1944年间，该地区被纳粹德国军事占领，由维希法国管理。1965年，巴黎及其周边省重划成现在的8个省；1976年，巴黎地区的8个省组成了法兰西岛大区。",
+  "timeline": [
+    {
+      "period": "10世纪",
+      "event": "法兰西岛出现于卡佩王朝时期。",
+      "source": "https://zh.wikipedia.org/wiki/法兰西岛大区"
+    },
+    {
+      "period": "法国大革命期间",
+      "event": "法兰西省被分成塞纳省、塞纳-瓦兹省、塞纳-马恩省、瓦兹省和埃纳省5个省。",
+      "source": "https://zh.wikipedia.org/wiki/法兰西岛大区"
+    },
+    {
+      "period": "1940—1944年",
+      "event": "该地区被纳粹德国军事占领，由维希法国管理。",
+      "source": "https://zh.wikipedia.org/wiki/法兰西岛大区"
+    },
+    {
+      "period": "1965年",
+      "event": "巴黎及其周边省重划成现在的8个省。",
+      "source": "https://zh.wikipedia.org/wiki/法兰西岛大区"
+    },
+    {
+      "period": "1976年",
+      "event": "巴黎地区的8个省组成法兰西岛大区。",
+      "source": "https://zh.wikipedia.org/wiki/法兰西岛大区"
+    }
+  ],
+  "layout": "大区以巴黎为中心，下辖8个省：巴黎省，省会巴黎；塞纳-马恩省，省会默伦；伊夫林省，省会凡尔赛；埃松省，省会埃夫里；上塞纳省，省会楠泰尔；塞纳-圣但尼省，省会博比尼；马恩河谷省，省会克雷泰伊；瓦兹河谷省，省会塞尔吉，共计1276个市镇。区内以塞纳河、马恩河、瓦兹河等河流为脉络，大区议会设于塞纳河畔圣旺。主要城市与都会区包括大巴黎（跨巴黎省、上塞纳省、塞纳-圣但尼省、马恩河谷省，131个市镇，2015年人口7,020,210人）、巴黎-萨克雷、塞尔吉-蓬图瓦兹、圣日耳曼-塞纳河环、凡尔赛-大公园与圣康坦-伊夫林等。2011年巴黎市人口2,249,975人，面积105平方千米，人口密度21,428人每平方千米。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FR-IDF-001",
+      "name": "埃松省"
+    },
+    {
+      "adcode": "FR-IDF-002",
+      "name": "上塞纳省"
+    },
+    {
+      "adcode": "FR-IDF-003",
+      "name": "Paris"
+    },
+    {
+      "adcode": "FR-IDF-004",
+      "name": "塞纳-圣但尼省"
+    },
+    {
+      "adcode": "FR-IDF-005",
+      "name": "塞纳-马恩省"
+    },
+    {
+      "adcode": "FR-IDF-006",
+      "name": "瓦兹河谷省"
+    },
+    {
+      "adcode": "FR-IDF-007",
+      "name": "马恩河谷省"
+    },
+    {
+      "adcode": "FR-IDF-008",
+      "name": "伊夫林省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM1（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "法兰西岛大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/法兰西岛大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

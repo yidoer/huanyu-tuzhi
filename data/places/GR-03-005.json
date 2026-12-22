@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-03-005",
+  "name": "圣阿纳伊里-卡马泰罗",
+  "alias": "Agioi Anargyroi-Kamatero",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.7146,
+    38.0429
+  ],
+  "status": "草稿",
+  "summary": "圣阿纳伊里-卡马泰罗（）是希腊阿提卡大区西雅典专区的市镇，位于大雅典地区的西部。行政中心为圣阿纳伊里镇。市镇面积为9.15平方公里，2021年人口数量为61,462人。",
+  "stats": {
+    "面积": "9.15 平方千米",
+    "人口": "61,462 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "圣阿纳伊里-卡马泰罗 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E9%98%BF%E7%BA%B3%E4%BC%8A%E9%87%8C-%E5%8D%A1%E9%A9%AC%E6%B3%B0%E7%BD%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

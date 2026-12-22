@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BY-006",
+  "name": "安斯巴赫县",
+  "alias": "Ansbach, Landkreis",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    10.4727,
+    49.2503
+  ],
+  "status": "草稿",
+  "summary": "安斯巴赫县（Landkreis Ansbach）是德国巴伐利亚州面积最大的一个县，隶属于中弗兰肯行政区，首府安斯巴赫。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "安斯巴赫县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%96%AF%E5%B7%B4%E8%B5%AB%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

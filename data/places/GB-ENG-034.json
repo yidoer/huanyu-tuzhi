@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-034",
+  "name": "德比",
+  "alias": "Derby",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.4675,
+    52.9122
+  ],
+  "status": "草稿",
+  "summary": "德比（ ），-{zh-hans:港译打比; zh-tw:港译打比; zh-hk:大陆同台湾译德比}-，是英国英格兰德比郡德文特河畔的一座城市和单一管理区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德比 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%AF%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

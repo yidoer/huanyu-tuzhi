@@ -1,0 +1,46 @@
+{
+  "adcode": "CZ-63-005",
+  "name": "萨扎瓦河畔日贾尔县",
+  "alias": "Žďár nad Sázavou",
+  "level": "city",
+  "parent": "CZ-63",
+  "center": [
+    16.0784,
+    49.4969
+  ],
+  "status": "草稿",
+  "summary": "萨扎瓦河畔日贾尔县（）是捷克的县份，位于该国中部，由维索基纳州负责管辖，首府设于萨扎瓦河畔日贾尔，面积1,579平方公里，2012年人口118,875，人口密度每平方公里75人。",
+  "stats": {
+    "面积": "1,579 平方千米",
+    "人口": "118,875 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "萨扎瓦河畔日贾尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E6%89%8E%E7%93%A6%E6%B2%B3%E7%95%94%E6%97%A5%E8%B4%BE%E5%B0%94%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

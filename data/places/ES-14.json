@@ -1,0 +1,156 @@
+{
+  "adcode": "ES-14",
+  "name": "加利西亚自治区",
+  "alias": "Galicia",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -7.9107,
+    42.7569
+  ],
+  "status": "草稿",
+  "summary": "加利西亚自治区位于西班牙西北部，南接葡萄牙，东邻阿斯图里亚斯和卡斯蒂利亚-莱昂，下辖卢戈、奥伦塞、拉科鲁尼亚和蓬特韦德拉四省，首府圣地亚哥-德孔波斯特拉。面积 29574 平方千米，人口约 278.3 万，加利西亚语与西班牙语同为官方语言。",
+  "stats": {
+    "首府": "圣地亚哥-德孔波斯特拉",
+    "面积": "29,574 平方千米（第 7 位）",
+    "人口": "2,783,100（第 5 位；条目未注统计年份）",
+    "人口密度": "每平方千米 94.11 人",
+    "建立": "1981 年 4 月 28 日"
+  },
+  "climate": {
+    "降水": "多雨，大部分地方年降水量超过 1000 毫米",
+    "特点": "西班牙气候最为湿润的地区"
+  },
+  "admin": "",
+  "history": "加利西亚人是古代伊比利亚人与凯尔特人混合的后裔，与爱尔兰人、苏格兰人和威尔士人、布立吞人有血缘关系。公元前 137 年，罗马人进入这一地区，他们称当地人为「Gallaeci」，凯尔特语意为「水边居民」，由此最先在希腊产生了 Kallaikói 这个地名，随后演变为加利西亚。对罗马人来说这是一块极西的遥远地方，所以也称之为「Finisterre」，意为「天涯海角」，至今加利西亚最西端的一个面向大海的岬角仍叫这个名字。\n\n阿拉伯人统治西班牙的时期，加利西亚除了偶尔受到摩尔人的袭击外，几乎没有受到伊斯兰教的任何影响；由于重山阻隔、偏居一隅，本地自行发展出独特的文化。此地归于西班牙王国统治后，加利西亚人仍保留着自己的语言和传统。加利西亚人自 19 世纪起便开展民族运动，一直为获得平等权利而斗争；根据 1978 年宪法，本地实现了地方自治。\n\n语言与文学方面，加利西亚语与西班牙语同属拉丁语族，与葡萄牙语更接近；现存 13 世纪（1228 年 4 月）的加利西亚语文献，发现于加利西亚文化委员会的阿尔巴。罗莎莉亚·卡斯特罗是用加利西亚语写作的著名女作家，其诗作《加利西亚之歌》为西班牙文学中的瑰宝，她在帕德龙的故居已辟为纪念馆；1916 年出生于帕德龙附近的小说家塞拉用西班牙语创作，是内战后的第一个小说创新者，1989 年荣获诺贝尔文学奖。",
+  "timeline": [
+    {
+      "period": "公元前 137 年",
+      "event": "罗马人进入这一地区，称当地人为「Gallaeci」。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "period": "1228 年 4 月",
+      "event": "现存 13 世纪加利西亚语文献的年代，文献发现于加利西亚文化委员会的阿尔巴。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "period": "19 世纪起",
+      "event": "加利西亚人开展民族运动，为获得平等权利而斗争。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "period": "1978 年",
+      "event": "根据当年宪法，本地实现地方自治。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "period": "1981 年 4 月 28 日",
+      "event": "加利西亚自治区建立。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "period": "1989 年",
+      "event": "出生于帕德龙附近的小说家塞拉荣获诺贝尔文学奖。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    }
+  ],
+  "layout": "自治区位于西班牙西北部，南部与葡萄牙接壤，东接阿斯图里亚斯和卡斯蒂利亚-莱昂，下辖卢戈、奥伦塞、拉科鲁尼亚和蓬特韦德拉四省，首府圣地亚哥-德孔波斯特拉。境内多丘陵，并有崎岖起伏的山峦（海拔最高超过 2000 米）和绵长深邃的峡谷，众多河流从陡峭的山涧奔腾而下，水力资源十分丰富；沿海河口由于地表沉降，多处形成漏斗状的峡湾。马德里至加利西亚的高铁由马德里查马丁站出发，最快约 2 小时 15 分可达奥伦塞。",
+  "customs": "加利西亚人喜欢吹风笛，与苏格兰人类似，都源自凯尔特传统；本地归于西班牙王国统治后，加利西亚人仍保留着自己的语言和传统。当地雨量丰沛，田园被切成一块块狭小分割的家族农场，称为「迷你田产」，很难采用机械化耕作；长期以来加利西亚山区属于西班牙收入最低的地区之一，大批加利西亚人移民拉丁美洲各国，以致拉美当地土生居民不管西裔移民来自西班牙何处，都称他们为加利西亚人。",
+  "sights": [
+    {
+      "name": "圣地亚哥-德孔波斯特拉古城",
+      "level": "世界文化遗产",
+      "where": "圣地亚哥-德孔波斯特拉",
+      "desc": "自治区首府，世界上有名的天主教朝圣圣地之一，古城于 1985 年被列为世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "name": "卢戈古罗马城墙",
+      "level": "城墙",
+      "where": "卢戈",
+      "desc": "卢戈古城有世界上保存最完整的古罗马城墙（Muralla Romana de Lugo）。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "name": "奥伦塞",
+      "level": "城市",
+      "where": "奥伦塞省",
+      "desc": "奥伦塞省首府，采矿业发达，也是西班牙西北部重要的铁路交通枢纽和编组大站。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "name": "拉科鲁尼亚",
+      "level": "城市",
+      "where": "拉科鲁尼亚省",
+      "desc": "濒临大西洋的港口城市，也是自治区的第二大城市。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "name": "维戈",
+      "level": "城市",
+      "where": "蓬特韦德拉省",
+      "desc": "自治区最大城市，重要的经济中心之一，也是西班牙人口最多的非省会城市。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "罗莎莉亚·卡斯特罗",
+      "era": "",
+      "note": "用加利西亚语写作的著名女作家，《加利西亚之歌》的作者，帕德龙故居已辟为纪念馆。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    },
+    {
+      "name": "卡米洛·何塞·塞拉",
+      "era": "20 世纪",
+      "note": "1916 年出生于帕德龙附近，用西班牙语创作，1989 年获诺贝尔文学奖。",
+      "source": "https://zh.wikipedia.org/wiki/加利西亚自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-14-001",
+      "name": "Coruna"
+    },
+    {
+      "adcode": "ES-14-002",
+      "name": "卢戈省"
+    },
+    {
+      "adcode": "ES-14-003",
+      "name": "Ourense"
+    },
+    {
+      "adcode": "ES-14-004",
+      "name": "蓬特韦德拉省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "加利西亚自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/加利西亚自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

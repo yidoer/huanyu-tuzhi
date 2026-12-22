@@ -1,0 +1,62 @@
+{
+  "adcode": "SI-22",
+  "name": "采尔克韦尼亚克",
+  "alias": "Cerkvenjak",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.9425,
+    46.561
+  ],
+  "status": "草稿",
+  "summary": "采尔克韦尼亚克是斯洛文尼亚东北部采尔克韦尼亚克市镇的聚居地及其行政中心，位于斯洛文尼亚戈里采丘陵地带中的普尔莱基亚次区域。当地属下施蒂里亚传统地区，现包括在波德拉夫统计区。面积0.7平方公里，2020年人口163人，海拔339.8米。",
+  "stats": {
+    "面积": "0.7 平方公里",
+    "人口": "163（2020年）",
+    "海拔": "339.8 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "采尔克韦尼亚克堂区教堂",
+      "level": "宗教建筑",
+      "where": "采尔克韦尼亚克",
+      "desc": "属天主教马里博尔总教区，建于1546年，位于较早建筑的遗址上。",
+      "source": "https://zh.wikipedia.org/wiki/采尔克韦尼亚克"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "采尔克韦尼亚克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%87%87%E5%B0%94%E5%85%8B%E9%9F%A6%E5%B0%BC%E4%BA%9A%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "采尔克韦尼亚克",
+      "url": "https://zh.wikipedia.org/wiki/采尔克韦尼亚克",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

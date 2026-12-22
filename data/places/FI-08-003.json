@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-08-003",
+  "name": "于韦斯屈莱",
+  "alias": "Jyväskylä",
+  "level": "city",
+  "parent": "FI-08",
+  "center": [
+    25.7047,
+    62.142
+  ],
+  "status": "草稿",
+  "summary": "于韦斯屈莱（）是芬兰中芬兰区的一座城市，为中芬兰区及芬兰湖区最大的城市。芬兰民族史诗《卡勒瓦拉》的编纂者埃利亚斯·伦罗特称该市为“芬兰的雅典”，这个昵称的源自于韦斯屈莱作为芬兰教育中心的地位。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "于韦斯屈莱 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%8E%E9%9F%A6%E6%96%AF%E5%B1%88%E8%8E%B1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

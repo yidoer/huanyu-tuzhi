@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-059",
+  "name": "马多纳市镇",
+  "alias": "Madonas novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    26.2449,
+    56.8591
+  ],
+  "status": "草稿",
+  "summary": "马多纳市镇是拉脱维亚的市镇，位于该国东部，行政中心为马多纳。市镇面积 3,354.8 平方公里，2021 年人口 28,692 人。市镇设立于 2009 年，2021 年 7 月 1 日与采斯瓦伊内、埃尔格利、卢巴纳三个市镇合并。",
+  "stats": {
+    "行政中心": "马多纳",
+    "面积": "3,354.8 平方千米",
+    "人口": "28,692（2021 年）",
+    "设立": "2009 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "马多纳市镇设立于 2009 年。2021 年 7 月 1 日，马多纳市镇与采斯瓦伊内市镇、埃尔格利市镇及卢巴纳市镇合并为新的马多纳市镇。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "马多纳市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/马多纳市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "马多纳市镇与采斯瓦伊内市镇、埃尔格利市镇及卢巴纳市镇合并为新的马多纳市镇。",
+      "source": "https://zh.wikipedia.org/wiki/马多纳市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "马多纳的路德宗教堂",
+      "level": "教堂",
+      "where": "马多纳",
+      "desc": "条目图集所配图片的说明为「马多纳的路德宗教堂」。",
+      "source": "https://zh.wikipedia.org/wiki/马多纳市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马多纳市镇",
+      "url": "https://zh.wikipedia.org/wiki/马多纳市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

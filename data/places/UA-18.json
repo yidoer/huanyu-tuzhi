@@ -1,0 +1,47 @@
+{
+  "adcode": "UA-18",
+  "name": "日托米尔州",
+  "alias": "Zhytomyr Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    28.4761,
+    50.6402
+  ],
+  "status": "草稿",
+  "summary": "日托米尔州位于乌克兰北部，首府日托米尔，总面积 29,832 平方公里，2021 年人口 1,195,495 人。该州是波兰裔乌克兰人最主要的聚集地，北部地区受切尔诺贝利核事故影响较大。",
+  "stats": {
+    "行政中心": "日托米尔",
+    "面积": "29,832 平方公里",
+    "人口": "1,195,495（2021 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "2020 年乌克兰行政区划改革后，日托米尔州划分为 4 个区：别尔季切夫区、科罗斯滕区、兹维亚赫尔区、日托米尔区，每个区再下分为若干市镇。当地经济以花岗岩矿业、其他建筑用石、林业、农业、机械加工业为主，北部地区受切尔诺贝利核事故影响较大。日托米尔州是波兰裔乌克兰人最主要的聚集地，人口约 4.9 万人；由于原本就隶属于苏联，该州的波兰裔没有受到 1944—1946 年波兰人口迁徙的波及。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "日托米尔州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/日托米尔州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

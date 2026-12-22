@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-SZ-011",
+  "name": "蒂萨铁堡区",
+  "alias": "Tiszavasvári",
+  "level": "city",
+  "parent": "HU-SZ",
+  "center": [
+    21.3328,
+    47.9883
+  ],
+  "status": "草稿",
+  "summary": "蒂萨铁堡区（），是匈牙利索博尔奇-索特马尔-拜赖格州的一个区，总面积381.61平方公里，总人口27,684人（2011年），人口密度73人/平方公里。",
+  "stats": {
+    "面积": "381.61 平方千米",
+    "人口": "27,684 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂萨铁堡区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E8%90%A8%E9%93%81%E5%A0%A1%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

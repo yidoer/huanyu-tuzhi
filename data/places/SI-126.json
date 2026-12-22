@@ -1,0 +1,53 @@
+{
+  "adcode": "SI-126",
+  "name": "新戈里察",
+  "alias": "Nova Gorica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.7406,
+    45.9805
+  ],
+  "status": "草稿",
+  "summary": "新戈里察是斯洛文尼亚西部新戈里察城市市镇内的城市及行政中心，与意大利的戈里齐亚相望。1948年因南斯拉夫与意大利签署和平条约、戈里齐亚划归意大利而建立。面积3.49平方公里，2020年人口13,031人，海拔93.4米。",
+  "stats": {
+    "面积": "3.49 平方公里",
+    "人口": "13031（2020年）",
+    "海拔": "93.4 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1948年",
+      "event": "因南斯拉夫与意大利签署和平条约、戈里齐亚划归意大利，新戈里察建立",
+      "source": "https://zh.wikipedia.org/wiki/新戈里察"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "新戈里察",
+      "url": "https://zh.wikipedia.org/wiki/新戈里察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

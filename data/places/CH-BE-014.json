@@ -1,0 +1,45 @@
+{
+  "adcode": "CH-BE-014",
+  "name": "劳彭",
+  "alias": "Laupen",
+  "level": "city",
+  "parent": "CH-BE",
+  "center": [
+    7.2668,
+    46.9369
+  ],
+  "status": "草稿",
+  "summary": "劳彭（）是瑞士的城镇，位于该国西部，由伯恩州负责管辖，2010年人口2,813，其中六成居民信奉基督教。",
+  "stats": {
+    "人口": "2,813 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "劳彭 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8A%B3%E5%BD%AD",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

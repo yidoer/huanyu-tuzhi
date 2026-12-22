@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-004",
+  "name": "比克勒",
+  "alias": "Bykle",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    7.2038,
+    59.4376
+  ],
+  "status": "草稿",
+  "summary": "比克勒（）是挪威阿格德尔郡的一个市镇，行政中心为比克勒村。市镇面积为1,467平方公里，人口数量为965人（2020年），人口密度为每平方公里0.8人。",
+  "stats": {
+    "面积": "1,467 平方千米",
+    "人口": "965 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "比克勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E5%85%8B%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

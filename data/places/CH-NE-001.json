@@ -1,0 +1,46 @@
+{
+  "adcode": "CH-NE-001",
+  "name": "布德里",
+  "alias": "Boudry",
+  "level": "city",
+  "parent": "CH-NE",
+  "center": [
+    6.8128,
+    46.9382
+  ],
+  "status": "草稿",
+  "summary": "布德里（）是瑞士联邦的城镇，位于该国西部，由纳沙泰尔州负责管辖，面积为16.78平方公里，海拔高度460米，2017年12月31日人口为6,124人，其中四成居民信奉基督教。",
+  "stats": {
+    "面积": "16.78 平方千米",
+    "人口": "6,124 人（2017年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布德里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%BE%B7%E9%87%8C",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

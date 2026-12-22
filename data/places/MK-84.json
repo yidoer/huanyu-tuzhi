@@ -1,0 +1,47 @@
+{
+  "adcode": "MK-84",
+  "name": "Zrnovtsi",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.4318,
+    41.8396
+  ],
+  "status": "草稿",
+  "summary": "兹尔诺夫齐市镇是北马其顿共和国的一个市镇，行政中心为兹尔诺夫齐村。市镇总面积 55.82 平方公里，总人口 3,264 人，西临切希诺沃-奥布莱舍沃市镇，东邻维尼察市镇，南邻卡尔宾齐市镇。",
+  "stats": {
+    "行政中心": "兹尔诺夫齐村",
+    "面积": "55.82 平方公里",
+    "人口": "3,264"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇行政中心设在兹尔诺夫齐村。条目所列相邻单位为：西临切希诺沃-奥布莱舍沃市镇，北邻科查尼市镇，东邻维尼察市镇，南邻卡尔宾齐市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "兹尔诺夫齐市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/兹尔诺夫齐市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

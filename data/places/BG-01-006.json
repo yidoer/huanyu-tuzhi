@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-01-006",
+  "name": "哈吉迪莫沃",
+  "alias": "Hadzhidimovo",
+  "level": "city",
+  "parent": "BG-01",
+  "center": [
+    23.8135,
+    41.4789
+  ],
+  "status": "草稿",
+  "summary": "哈吉迪莫沃（）是保加利亚西南部布拉戈耶夫格勒州哈吉迪莫沃市镇的城镇及行政中心，面积22.67平方公里，海拔高度485米，2010年人口2,804，居民主要信奉东正教。",
+  "stats": {
+    "面积": "22.67 平方千米",
+    "人口": "2,804 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "哈吉迪莫沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%90%89%E8%BF%AA%E8%8E%AB%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

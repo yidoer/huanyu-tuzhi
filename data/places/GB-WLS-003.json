@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-WLS-003",
+  "name": "卡菲利",
+  "alias": "Caerphilly",
+  "level": "city",
+  "parent": "GB-WLS",
+  "center": [
+    -3.2045,
+    51.6531
+  ],
+  "status": "草稿",
+  "summary": "卡菲利（；）是英国威尔士的一座城镇，位于威尔士南部。在2001年人口普查时，卡菲利有人口30,388人。卡菲利是卡迪夫和纽波特的住宅城市，但拥有其历史可以追溯至75年。",
+  "stats": {
+    "人口": "30,388 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡菲利 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%8F%B2%E5%88%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,92 @@
+{
+  "adcode": "RS-24",
+  "name": "Pcinja District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    22.0724,
+    42.5327
+  ],
+  "status": "草稿",
+  "summary": "普奇尼亚区是塞尔维亚的行政区，位于中塞尔维亚最南部，行政中心为弗拉涅。该区东邻保加利亚，南邻北马其顿，西为科索沃，面积为3,520平方公里，2022年人口193,802人。区名取自普奇尼亚河，全区包括一个城市和六个市镇，共363个聚居地。",
+  "stats": {
+    "行政中心": "弗拉涅",
+    "面积": "3,520 平方公里",
+    "人口": "193,802（2022 年）",
+    "人口密度": "55.1 人/平方公里",
+    "下辖": "1 个城市、6 个市镇，363 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "普奇尼亚区的范围包括一个城市和六个市镇：弗拉涅（城市）、博西莱格勒、布亚诺瓦茨、普雷舍沃、苏尔杜利察、特尔戈维什泰、弗拉迪钦汉。全区共有363个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-24-001",
+      "name": "博西莱格勒"
+    },
+    {
+      "adcode": "RS-24-002",
+      "name": "布亚诺瓦茨"
+    },
+    {
+      "adcode": "RS-24-003",
+      "name": "Presevo Municipality"
+    },
+    {
+      "adcode": "RS-24-004",
+      "name": "苏尔杜利察"
+    },
+    {
+      "adcode": "RS-24-005",
+      "name": "Trgoviste Municipality"
+    },
+    {
+      "adcode": "RS-24-006",
+      "name": "Vladicin Han Municipality"
+    },
+    {
+      "adcode": "RS-24-007",
+      "name": "弗拉涅"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普奇尼亚区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/普奇尼亞區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

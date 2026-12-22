@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-47",
+  "name": "Mavrovo and Rostusha",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    20.688,
+    41.6591
+  ],
+  "status": "草稿",
+  "summary": "马夫罗沃和罗斯图沙市镇是北马其顿共和国西部的一个市镇，属波洛格统计区，行政中心为罗斯图沙村。市镇总面积 663.19 平方公里，2002 年人口 8,618 人，西侧与阿尔巴尼亚接壤。",
+  "stats": {
+    "统计区": "波洛格统计区",
+    "行政中心": "罗斯图沙村",
+    "面积": "663.19 平方公里",
+    "人口": "8,618（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿西部，西邻阿尔巴尼亚。条目所列相邻单位为：北接戈斯蒂瓦尔市镇，东临基切沃市镇，南接德巴尔市镇，西邻阿尔巴尼亚。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马夫罗沃和罗斯图沙市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/馬夫羅沃和羅斯圖沙市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

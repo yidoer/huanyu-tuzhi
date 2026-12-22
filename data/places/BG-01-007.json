@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-01-007",
+  "name": "克雷斯纳",
+  "alias": "Kresna",
+  "level": "city",
+  "parent": "BG-01",
+  "center": [
+    23.2128,
+    41.7492
+  ],
+  "status": "草稿",
+  "summary": "克雷斯纳是保加利亚的城镇，位于该国西南部，距离首府布拉戈耶夫格勒40公里，由布拉戈耶夫格勒州负责管辖，面积56.47米，海拔高度169米，2007年人口3,640，居民主要信奉东正教。",
+  "stats": {
+    "人口": "3,640 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "克雷斯纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%9B%B7%E6%96%AF%E7%BA%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

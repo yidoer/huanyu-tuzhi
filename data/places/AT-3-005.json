@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-3-005",
+  "name": "根瑟恩多夫县",
+  "alias": "Gänserndorf",
+  "level": "city",
+  "parent": "AT-3",
+  "center": [
+    16.7521,
+    48.3516
+  ],
+  "status": "草稿",
+  "summary": "根瑟恩多夫县（）是奥地利下奥地利州所辖的一个县。总面积1271.3平方公里，总人口88475，人口密度70人/平方公里（2012年）。",
+  "stats": {
+    "面积": "1,271 平方千米",
+    "人口": "88,475 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "根瑟恩多夫县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%B9%E7%91%9F%E6%81%A9%E5%A4%9A%E5%A4%AB%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,145 @@
+{
+  "adcode": "FI-11",
+  "name": "Pirkanmaa",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    23.674,
+    61.6935
+  ],
+  "status": "草稿",
+  "summary": "芬兰中南部的行政区，面积 15,549.56 平方千米，2023 年 12 月人口 539,339 人，区府坦佩雷。全区下分二十三个市镇，其中十二个使用“城市”称呼；区鸟为白鹡鸰，区花为稠李。",
+  "stats": {
+    "区府": "坦佩雷",
+    "面积": "15,549.56 平方千米",
+    "人口": "539,339（2023 年 12 月）",
+    "市镇": "23 个",
+    "区鸟": "白鹡鸰"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于芬兰中南部，面积 15,550 平方公里，下分二十三个市镇，其中十二个使用“城市”称呼，区府为坦佩雷。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-11-001",
+      "name": "阿卡"
+    },
+    {
+      "adcode": "FI-11-002",
+      "name": "海门屈勒"
+    },
+    {
+      "adcode": "FI-11-003",
+      "name": "伊卡利宁"
+    },
+    {
+      "adcode": "FI-11-004",
+      "name": "尤帕约基"
+    },
+    {
+      "adcode": "FI-11-005",
+      "name": "康阿斯阿拉"
+    },
+    {
+      "adcode": "FI-11-006",
+      "name": "基赫尼厄"
+    },
+    {
+      "adcode": "FI-11-007",
+      "name": "伦派莱"
+    },
+    {
+      "adcode": "FI-11-008",
+      "name": "曼泰-维尔普拉"
+    },
+    {
+      "adcode": "FI-11-009",
+      "name": "Nokia"
+    },
+    {
+      "adcode": "FI-11-010",
+      "name": "奥里韦西"
+    },
+    {
+      "adcode": "FI-11-011",
+      "name": "帕尔卡诺"
+    },
+    {
+      "adcode": "FI-11-012",
+      "name": "皮尔卡拉"
+    },
+    {
+      "adcode": "FI-11-013",
+      "name": "蓬卡莱敦"
+    },
+    {
+      "adcode": "FI-11-014",
+      "name": "派尔凯内"
+    },
+    {
+      "adcode": "FI-11-015",
+      "name": "鲁奥韦西"
+    },
+    {
+      "adcode": "FI-11-016",
+      "name": "萨斯塔马拉"
+    },
+    {
+      "adcode": "FI-11-017",
+      "name": "坦佩雷"
+    },
+    {
+      "adcode": "FI-11-018",
+      "name": "乌尔亚拉"
+    },
+    {
+      "adcode": "FI-11-019",
+      "name": "瓦尔凯阿科斯基"
+    },
+    {
+      "adcode": "FI-11-020",
+      "name": "韦西拉赫蒂"
+    },
+    {
+      "adcode": "FI-11-021",
+      "name": "维拉特"
+    },
+    {
+      "adcode": "FI-11-022",
+      "name": "于勒耶尔维"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "皮尔坎马区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/皮尔坎马区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

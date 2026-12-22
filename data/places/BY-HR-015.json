@@ -1,0 +1,46 @@
+{
+  "adcode": "BY-HR-015",
+  "name": "瓦夫卡维斯克",
+  "alias": "Vawkavysk",
+  "level": "city",
+  "parent": "BY-HR",
+  "center": [
+    24.384,
+    53.1872
+  ],
+  "status": "草稿",
+  "summary": "沃尔科维斯克（；）是白俄罗斯格罗德诺州沃尔科维斯克区内的城市及该区的行政中心，位于州府格罗德诺东南72公里，毗邻与波兰接壤的边境，面积约79平方公里，2023年人口数量为41,991人。",
+  "stats": {
+    "面积": "79 平方千米",
+    "人口": "41,991 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "沃爾科維斯克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E7%88%BE%E7%A7%91%E7%B6%AD%E6%96%AF%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

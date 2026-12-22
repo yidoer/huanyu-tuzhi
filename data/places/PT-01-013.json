@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-01-013",
+  "name": "奥利韦拉-迪拜鲁",
+  "alias": "Oliveira do Bairro",
+  "level": "city",
+  "parent": "PT-01",
+  "center": [
+    -8.5762,
+    40.539
+  ],
+  "status": "草稿",
+  "summary": "奥利韦拉-迪拜鲁（，）是葡萄牙中北部的市镇，由阿威罗区负责管辖，始建于1514年，面积87.32平方公里，2011年人口23,028，人口密度每平方公里263.72人。",
+  "stats": {
+    "面积": "87.32 平方千米",
+    "人口": "23,028 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "奥利韦拉-迪拜鲁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%88%A9%E9%9F%A6%E6%8B%89-%E8%BF%AA%E6%8B%9C%E9%B2%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

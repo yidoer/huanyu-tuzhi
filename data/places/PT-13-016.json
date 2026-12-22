@@ -1,0 +1,45 @@
+{
+  "adcode": "PT-13-016",
+  "name": "圣蒂尔苏",
+  "alias": "Santo Tirso",
+  "level": "city",
+  "parent": "PT-13",
+  "center": [
+    -8.4671,
+    41.3409
+  ],
+  "status": "草稿",
+  "summary": "圣蒂尔苏（葡萄牙语：Santo Tirso）是葡萄牙波尔图区的一个城市。市镇总面积136.60平方公里，市镇总人口71 530（2011年）。",
+  "stats": {
+    "面积": "136.6 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "圣蒂尔苏 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E8%92%82%E5%B0%94%E8%8B%8F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

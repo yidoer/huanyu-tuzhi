@@ -1,0 +1,43 @@
+{
+  "adcode": "PT-08-001",
+  "name": "阿尔布费拉",
+  "alias": "Albufeira",
+  "level": "city",
+  "parent": "PT-08",
+  "center": [
+    -8.2241,
+    37.1558
+  ],
+  "status": "草稿",
+  "summary": "阿尔布费拉（，，当地发音：）是葡萄牙法鲁区的市镇，位于地中海沿岸。阿尔布费拉是著名的旅游城市。阿尔布费拉的名字来自阿拉伯语“al-Buħayra”，意为“潟湖”。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔布费拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E5%B8%83%E8%B4%B9%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

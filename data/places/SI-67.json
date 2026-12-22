@@ -1,0 +1,60 @@
+{
+  "adcode": "SI-67",
+  "name": "卡姆尼克",
+  "alias": "Kamnik",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.6769,
+    46.2571
+  ],
+  "status": "草稿",
+  "summary": "卡姆尼克是斯洛文尼亚北部卡姆尼克市镇的城镇及行政中心，距首都卢布尔雅那约24公里。城镇面积为9.1平方公里，海拔高度380.5米，2016年人口数量为13768人。该镇在中世纪时期是重要的贸易枢纽。",
+  "stats": {
+    "面积": "9.1 平方公里",
+    "人口": "13768（2016年）",
+    "海拔": "380.5 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "卡姆尼克在中世纪时期是重要的贸易枢纽。",
+  "timeline": [
+    {
+      "period": "中世纪",
+      "event": "卡姆尼克成为重要的贸易枢纽",
+      "source": "https://zh.wikipedia.org/wiki/卡姆尼克"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡姆尼克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%A7%86%E5%B0%BC%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "卡姆尼克",
+      "url": "https://zh.wikipedia.org/wiki/卡姆尼克",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-15-026",
+  "name": "厄什塔",
+  "alias": "Ørsta",
+  "level": "city",
+  "parent": "NO-15",
+  "center": [
+    6.341,
+    62.2274
+  ],
+  "status": "草稿",
+  "summary": "厄什塔（）是挪威西南部默勒-鲁姆斯达尔郡的市镇，行政中心为厄什塔村。市镇面积为661.61平方公里，海拔高度600米，2023年人口10,929，人口密度为每平方公里16.8人。",
+  "stats": {
+    "面积": "661.61 平方千米",
+    "人口": "10,929 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "厄什塔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8E%84%E4%BB%80%E5%A1%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

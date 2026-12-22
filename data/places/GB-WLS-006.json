@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-WLS-006",
+  "name": "锡尔迪金",
+  "alias": "Ceredigion",
+  "level": "city",
+  "parent": "GB-WLS",
+  "center": [
+    -4.0726,
+    52.2541
+  ],
+  "status": "草稿",
+  "summary": "开雷迪吉昂（）是英国威尔士的一个郡，濒临卡迪根湾，面积为，于爱德华一世征服威尔士后所设，人口共75,900人，52％的居民使用威尔士语，境内拥有阿伯里斯特威斯大学和威尔士国家图书馆。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "锡尔迪金 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%94%A1%E5%B0%94%E8%BF%AA%E9%87%91",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

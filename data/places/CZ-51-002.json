@@ -1,0 +1,46 @@
+{
+  "adcode": "CZ-51-002",
+  "name": "利贝雷茨县",
+  "alias": "Liberec",
+  "level": "city",
+  "parent": "CZ-51",
+  "center": [
+    15.0253,
+    50.8056
+  ],
+  "status": "草稿",
+  "summary": "利贝雷茨县（），是捷克的县份，位于该国北部，由利贝雷茨州负责管辖，首府设于利贝雷茨，面积988.9平方公里，2007年人口163,456，人口密度每平方公里165人。",
+  "stats": {
+    "面积": "988.9 平方千米",
+    "人口": "163,456 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "利贝雷茨县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%A9%E8%B4%9D%E9%9B%B7%E8%8C%A8%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

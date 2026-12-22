@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-HR-002",
+  "name": "奥斯特罗韦茨",
+  "alias": "Astravyets",
+  "level": "city",
+  "parent": "BY-HR",
+  "center": [
+    26.0478,
+    54.7535
+  ],
+  "status": "草稿",
+  "summary": "奥斯特罗韦茨是白俄罗斯的城市，位于该国西北部，由格罗德诺州负责管辖，2006年人口8,300。2011年10月11日，白俄罗斯政府和俄罗斯公司签署协议，计划在该城附近兴建全国首座核电站，一号发电站将在2017年竣工。",
+  "stats": {
+    "人口": "8,300 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "奥斯特罗韦茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E7%89%B9%E7%BD%97%E9%9F%A6%E8%8C%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

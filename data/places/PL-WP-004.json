@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-WP-004",
+  "name": "波兹南",
+  "alias": "Poznań",
+  "level": "city",
+  "parent": "PL-WP",
+  "center": [
+    16.9232,
+    52.4063
+  ],
+  "status": "草稿",
+  "summary": "波兹南（；）是波兰中西部的城市，位于大波兰地区瓦尔塔河沿岸，人口约54万它也是波兰营商环境最好的城市之一，治安和医疗水平也名列前茅。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波兹南 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%85%B9%E5%8D%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

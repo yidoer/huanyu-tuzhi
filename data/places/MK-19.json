@@ -1,0 +1,49 @@
+{
+  "adcode": "MK-19",
+  "name": "代米尔希萨尔市镇",
+  "alias": "Demir Hisar",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.1331,
+    41.268
+  ],
+  "status": "草稿",
+  "summary": "代米尔希萨尔市镇是北马其顿西南部的一个市镇，属佩拉戈尼亚统计区，行政中心为代米尔希萨尔。市镇总面积 480.13 平方公里，总人口 9,497 人。市镇名称源自土耳其语，意为「钢铁堡垒」。",
+  "stats": {
+    "统计区": "佩拉戈尼亚统计区",
+    "行政中心": "代米尔希萨尔",
+    "面积": "480.13 平方公里",
+    "人口": "9,497"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿西南部，行政中心设在代米尔希萨尔。条目所列相邻单位较多：西临雷森市镇、奥赫里德市镇、德巴尔察市镇，北邻德鲁戈沃市镇，东邻克鲁舍沃市镇、莫吉拉市镇，南邻比托拉市镇。",
+  "customs": "市镇名称「代米尔希萨尔」来源自土耳其语，意为「钢铁堡垒」。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "代米尔希萨尔市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/代米尔希萨尔市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Demir Hisar"
+}

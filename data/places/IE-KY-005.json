@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-KY-005",
+  "name": "特拉利",
+  "alias": "Tralee",
+  "level": "city",
+  "parent": "IE-KY",
+  "center": [
+    -9.7471,
+    52.2842
+  ],
+  "status": "草稿",
+  "summary": "特拉利（英语：Tralee；爱尔兰语：Trá Lí），是爱尔兰凯里郡的一个城镇，位于丁格尔半岛北岸，为凯里郡郡治。总人口23,693(2011年），为凯里郡第一大城镇。",
+  "stats": {
+    "人口": "23 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特拉利 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E6%8B%89%E5%88%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

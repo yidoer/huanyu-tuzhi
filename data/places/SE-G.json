@@ -1,0 +1,95 @@
+{
+  "adcode": "SE-G",
+  "name": "克鲁努贝里省",
+  "alias": "Kronobergs län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    14.5753,
+    56.8018
+  ],
+  "status": "草稿",
+  "summary": "克鲁努贝里省位于瑞典南部，与斯科讷省、哈兰省、延雪平省、卡尔马省和布莱金厄省相邻。面积 8458 平方千米，2006 年人口 17.96 万，人口密度每平方千米 21 人。首府韦克舍。",
+  "stats": {
+    "首府": "韦克舍",
+    "面积": "8458 平方千米（全国第 14 位）",
+    "人口": "179,635（2006 年 12 月 31 日，全国第 18 位）",
+    "人口密度": "每平方千米 21 人",
+    "建立时间": "1674 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1674 年",
+      "event": "克鲁努贝里省设立。",
+      "source": "https://zh.wikipedia.org/wiki/克鲁努贝里省"
+    }
+  ],
+  "layout": "全省划分为 8 个市镇：阿尔沃斯塔、莱瑟布、永比、马卡吕德、廷斯吕德、乌普韦丁厄、韦克舍与艾尔姆胡尔特。省境与斯科讷省、哈兰省、延雪平省、卡尔马省和布莱金厄省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-G-001",
+      "name": "阿尔沃斯塔市镇"
+    },
+    {
+      "adcode": "SE-G-002",
+      "name": "莱瑟布市镇"
+    },
+    {
+      "adcode": "SE-G-003",
+      "name": "永比市镇"
+    },
+    {
+      "adcode": "SE-G-004",
+      "name": "马卡吕德"
+    },
+    {
+      "adcode": "SE-G-005",
+      "name": "廷斯吕德"
+    },
+    {
+      "adcode": "SE-G-006",
+      "name": "乌普韦丁厄市镇"
+    },
+    {
+      "adcode": "SE-G-007",
+      "name": "韦克舍市镇"
+    },
+    {
+      "adcode": "SE-G-008",
+      "name": "艾尔姆胡尔特"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克鲁努贝里省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/克鲁努贝里省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

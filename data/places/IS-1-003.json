@@ -1,0 +1,43 @@
+{
+  "adcode": "IS-1-003",
+  "name": "乔萨尔区",
+  "alias": "Kjósarhreppur",
+  "level": "city",
+  "parent": "IS-1",
+  "center": [
+    -21.4906,
+    64.3101
+  ],
+  "status": "草稿",
+  "summary": "乔萨尔区（，），又称乔斯（），是冰岛首都区最北部的市镇。由于处于雷克雅维克旁边，乔萨尔区有时被称为是“城市里的乡间”。乔萨尔区的主要经济活动是农业。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乔萨尔区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%94%E8%90%A8%E5%B0%94%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

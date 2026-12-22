@@ -1,0 +1,254 @@
+{
+  "adcode": "CH-BE",
+  "name": "伯尔尼",
+  "alias": "Bern",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    7.6244,
+    46.8227
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士西部，面积 5,959 平方千米，2023 年人口 1,063,533，首府伯尔尼，是瑞士面积第二大的州。官方语言为德语和法语，州域从汝拉山延伸至阿尔卑斯山，伯尔尼高地与伯尔尼老城区分别以世界自然遗产和世界文化遗产著称。",
+  "stats": {
+    "首府": "伯尔尼",
+    "面积": "5,959 平方千米",
+    "人口": "1,063,533（2023 年 12 月 31 日）",
+    "加入联邦": "1353 年",
+    "官方语言": "德语、法语",
+    "最高点": "芬斯特拉峰 4,274 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "伯尔尼于 1353 年与乌里、施维茨和下瓦尔登建立永久联盟，这个日期通常被认为是伯尔尼加入瑞士联邦的时间。此后数百年间，伯尔尼以购买、典当和军事手段持续扩张，到 1400 年已控制整个伯尔尼高地。\n\n1798 年，随着海尔维第共和国的成立，伯尔尼州被分割，以图恩为首都的高地州和以洛桑为首都的莱芒州从伯尔尼州的剩余地区分离出来。1801 年《马尔梅松宪法》提议将高地州与伯尔尼州重新统一，但直到两年后《调解法案》废除了海尔维第共和国，这两个州才重新统一。1803 年至 1814 年间，伯尔尼是拿破仑瑞士联邦的六个行政区之一。\n\n1815 年拿破仑失败后的复辟中，伯尔尼州从巴塞尔主教区获得了伯尔尼汝拉和比尔，而莱芒州成为沃州，继续对伯尔尼州保持独立。从 1815 年到 1979 年，伯尔尼仍然是联邦中面积最大的州，之后伯尔尼汝拉的部分地区脱离，形成了汝拉州；1994 年，作为外飞地的劳芬区被划归巴塞尔乡村州。",
+  "timeline": [
+    {
+      "period": "1353年",
+      "event": "与乌里、施维茨和下瓦尔登建立永久联盟，通常被视为伯尔尼加入瑞士联邦的年份。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "period": "1536年",
+      "event": "伯尔尼出兵占领沃州地区，到这一年该地区被完全吞并。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "period": "1798年",
+      "event": "海尔维第共和国成立，伯尔尼州被分割为以图恩为首都的高地州和以洛桑为首都的莱芒州。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "period": "1803年",
+      "event": "《调解法案》废除海尔维第共和国，高地州与伯尔尼州重新统一；至 1814 年伯尔尼是拿破仑瑞士联邦的六个行政区之一。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "period": "1815年",
+      "event": "拿破仑失败后的复辟中，伯尔尼州从巴塞尔主教区获得伯尔尼汝拉和比尔。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "period": "1979年",
+      "event": "伯尔尼汝拉的部分地区脱离伯尔尼州，形成汝拉州。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    }
+  ],
+  "layout": "伯尔尼州主要由阿勒河及其支流排水，面积通常分为六个地区。人口最多的是阿尔卑斯山以北高原上的伯尔尼中部地区，首府为伯尔尼；该州最北端是伯尔尼汝拉，与汝拉州接壤；伯尔尼高地是位于该州南部的山区。全州面积 5,959 平方千米，其中 6.9% 被房屋、商业或道路占用，42.6% 为农业用地，31.3% 为森林，不到 19.2% 被认为是非生产性的，包括冰川、悬崖和湖泊。伯尔尼高地以陡峭的悬崖、众多冰川和无数瀑布著称，旅游业是当地主要收入来源之一，少女峰山坳是欧洲最高的火车站。",
+  "customs": "伯尔尼州的官方语言是德语和法语，适用领土原则：在伯尔尼汝拉区域通用法语，在湖地行政区和比尔行政区两者都是官方语言，其他区域以德语为官方语言。人口的主要语言是 86% 的德语、11% 的法语、3% 的意大利语和 3% 的英语，讲德语的人通常讲伯尔尼德语。伯尔尼州是一个传统的新教州，截至 2018 年 12 月 31 日，1,034,977 名居民中有 541,148 人（52.3%）是新教成员，164,866 人（15.9%）是罗马天主教会的成员。",
+  "sights": [
+    {
+      "name": "伯尔尼老城区",
+      "level": "世界文化遗产",
+      "where": "州首府伯尔尼",
+      "desc": "被列为联合国教科文组织世界遗产的古城核心区，是伯尔尼州最重要的旅游目的地之一。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "name": "少女峰",
+      "level": "世界自然遗产（少女峰—阿莱奇冰川—比奇峰）",
+      "where": "伯尔尼高地",
+      "desc": "海拔 4,158 米，是伯尔尼阿尔卑斯山脉最著名的山峰之一，周边徒步与滑雪胜地集中于因特拉肯一带。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "name": "芬斯特拉峰",
+      "level": "山峰",
+      "where": "伯尔尼高地",
+      "desc": "海拔 4,274 米，是伯尔尼阿尔卑斯山脉的最高峰，也是伯尔尼州的最高点。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "name": "因特拉肯",
+      "level": "旅游城市",
+      "where": "伯尔尼高地东部",
+      "desc": "伯尔尼高地东部著名的徒步旅行和滑雪胜地的中心。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "name": "格林德瓦尔德",
+      "level": "度假地",
+      "where": "伯尔尼高地东部",
+      "desc": "位于少女峰周边的著名徒步与滑雪度假地，从格林德瓦尔德到门利兴山有世界上最长的缆车索道。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "name": "莱辛巴赫瀑布",
+      "level": "瀑布",
+      "where": "上哈斯利，迈林根附近",
+      "desc": "因夏洛克·福尔摩斯在莫里亚蒂教授手中「死亡」的决定性场景而闻名。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    }
+  ],
+  "people": [
+    {
+      "name": "亚伯拉罕·达维尔",
+      "era": "18世纪",
+      "note": "少校，1723 年领导了一场反对伯尔尼的起义，抗议德语伯尔尼人剥夺法语沃州人的政治权利，随后被斩首。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    },
+    {
+      "name": "弗雷德里克-塞萨尔·德·拉阿尔普",
+      "era": "18世纪",
+      "note": "沃州民族主义者，呼吁法国干预解放该地区。",
+      "source": "https://zh.wikipedia.org/wiki/伯恩州"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "埃曼塔尔干酪",
+      "note": "经典的瑞士带孔奶酪，来自伯尔尼中部地区埃默河谷一带的森林和牧场。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "CH-BE-001",
+      "name": "阿尔贝格"
+    },
+    {
+      "adcode": "CH-BE-002",
+      "name": "阿万根"
+    },
+    {
+      "adcode": "CH-BE-003",
+      "name": "伯尔尼"
+    },
+    {
+      "adcode": "CH-BE-004",
+      "name": "Biel"
+    },
+    {
+      "adcode": "CH-BE-005",
+      "name": "布格多夫"
+    },
+    {
+      "adcode": "CH-BE-006",
+      "name": "比伦"
+    },
+    {
+      "adcode": "CH-BE-007",
+      "name": "库特拉里"
+    },
+    {
+      "adcode": "CH-BE-008",
+      "name": "Erlach"
+    },
+    {
+      "adcode": "CH-BE-009",
+      "name": "弗劳布伦嫩"
+    },
+    {
+      "adcode": "CH-BE-010",
+      "name": "弗鲁蒂根"
+    },
+    {
+      "adcode": "CH-BE-011",
+      "name": "因特拉肯"
+    },
+    {
+      "adcode": "CH-BE-012",
+      "name": "科诺尔芬根"
+    },
+    {
+      "adcode": "CH-BE-013",
+      "name": "拉讷沃维尔"
+    },
+    {
+      "adcode": "CH-BE-014",
+      "name": "劳彭"
+    },
+    {
+      "adcode": "CH-BE-015",
+      "name": "穆捷"
+    },
+    {
+      "adcode": "CH-BE-016",
+      "name": "尼道"
+    },
+    {
+      "adcode": "CH-BE-017",
+      "name": "Niedersimmental"
+    },
+    {
+      "adcode": "CH-BE-018",
+      "name": "Oberhasli"
+    },
+    {
+      "adcode": "CH-BE-019",
+      "name": "Obersimmental"
+    },
+    {
+      "adcode": "CH-BE-020",
+      "name": "萨嫩"
+    },
+    {
+      "adcode": "CH-BE-021",
+      "name": "Schwarzenburg"
+    },
+    {
+      "adcode": "CH-BE-022",
+      "name": "塞夫蒂根"
+    },
+    {
+      "adcode": "CH-BE-023",
+      "name": "锡格瑙"
+    },
+    {
+      "adcode": "CH-BE-024",
+      "name": "图恩"
+    },
+    {
+      "adcode": "CH-BE-025",
+      "name": "特拉赫塞尔瓦尔德"
+    },
+    {
+      "adcode": "CH-BE-026",
+      "name": "万根"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伯恩州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伯恩州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

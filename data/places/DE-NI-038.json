@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-038",
+  "name": "汉诺威地区",
+  "alias": "Region Hannover",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    9.7198,
+    52.4219
+  ],
+  "status": "草稿",
+  "summary": "汉诺威地区（）位于德国下萨克森州中南部的一个县级，于2001年11月1日由和汉诺威市合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "汉诺威地区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E8%AF%BA%E5%A8%81%E5%9C%B0%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

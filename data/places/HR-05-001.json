@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-05-001",
+  "name": "伊万内茨",
+  "alias": "Grad Ivanec",
+  "level": "city",
+  "parent": "HR-05",
+  "center": [
+    16.1623,
+    46.2229
+  ],
+  "status": "草稿",
+  "summary": "伊万内茨是克罗地亚的城镇，位于该国北部，由瓦拉日丁县负责管辖，面积95.81平方公里，海拔高度227米，镇上的城堡遗址在1959年被清理，2001年人口14,434。",
+  "stats": {
+    "面积": "95.81 平方千米",
+    "人口": "14,434 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊万内茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E4%B8%87%E5%86%85%E8%8C%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

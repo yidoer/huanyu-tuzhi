@@ -1,0 +1,46 @@
+{
+  "adcode": "GB-ENG-117",
+  "name": "南安普敦",
+  "alias": "Southampton",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.3982,
+    50.9203
+  ],
+  "status": "草稿",
+  "summary": "修咸顿（，），-{zh-cn:粤语译修咸顿;zh-hk:国语译南安普敦;zh-tw:粤语译修咸顿;}-，英国英格兰东南区域汉普郡的港口城市，南、西南临索伦特海峡，拥有城市地位，英格兰的单一管理区，人口228,600，面积51.47平方公里。",
+  "stats": {
+    "面积": "51.47 平方千米",
+    "人口": "228,600 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南安普敦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%89%E6%99%AE%E6%95%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

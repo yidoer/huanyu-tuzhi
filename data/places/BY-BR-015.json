@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-BR-015",
+  "name": "斯托林",
+  "alias": "Stolin",
+  "level": "city",
+  "parent": "BY-BR",
+  "center": [
+    27.0581,
+    51.9258
+  ],
+  "status": "草稿",
+  "summary": "斯托林（）是白俄罗斯布列斯特州的城镇，为斯托林区首府，位于布列斯特州首府布列斯特以东245公里，与乌克兰边境接壤，2006年人口12,500人。",
+  "stats": {
+    "人口": "12,500 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯托林 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%89%98%E6%9E%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

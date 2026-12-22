@@ -1,0 +1,113 @@
+{
+  "adcode": "BG-01",
+  "name": "布拉戈耶夫格勒州",
+  "alias": "Blagoevgrad",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    23.4495,
+    41.7245
+  ],
+  "status": "草稿",
+  "summary": "布拉戈耶夫格勒州位于保加利亚西南部，西临北马其顿，南邻希腊。全州面积 6,449.5 平方公里，2006 年人口 364,076 人，州府为布拉戈耶夫格勒，下分 14 个市镇。",
+  "stats": {
+    "首府": "布拉戈耶夫格勒",
+    "面积": "6,449.5 平方公里",
+    "人口": "364,076（2006 年）",
+    "市镇": "14 个",
+    "车牌省码": "E"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚西南部，西与北马其顿接壤，南与希腊接壤。全州下设 14 个市镇，州府为布拉戈耶夫格勒。条目所载时区为欧洲东部时间（UTC+2，夏令时 UTC+3），车牌省码为 E。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-01-001",
+      "name": "班斯科"
+    },
+    {
+      "adcode": "BG-01-002",
+      "name": "贝利察"
+    },
+    {
+      "adcode": "BG-01-003",
+      "name": "布拉戈耶夫格勒"
+    },
+    {
+      "adcode": "BG-01-004",
+      "name": "garmen"
+    },
+    {
+      "adcode": "BG-01-005",
+      "name": "戈采·代尔切夫"
+    },
+    {
+      "adcode": "BG-01-006",
+      "name": "哈吉迪莫沃"
+    },
+    {
+      "adcode": "BG-01-007",
+      "name": "克雷斯纳"
+    },
+    {
+      "adcode": "BG-01-008",
+      "name": "彼得里奇"
+    },
+    {
+      "adcode": "BG-01-009",
+      "name": "拉兹洛格"
+    },
+    {
+      "adcode": "BG-01-010",
+      "name": "桑丹斯基"
+    },
+    {
+      "adcode": "BG-01-011",
+      "name": "萨托夫恰"
+    },
+    {
+      "adcode": "BG-01-012",
+      "name": "锡米特利"
+    },
+    {
+      "adcode": "BG-01-013",
+      "name": "Strumyarni"
+    },
+    {
+      "adcode": "BG-01-014",
+      "name": "亚科鲁达"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布拉戈耶夫格勒州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布拉戈耶夫格勒州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

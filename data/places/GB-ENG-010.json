@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-010",
+  "name": "布莱克浦",
+  "alias": "Blackpool",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -3.0271,
+    53.817
+  ],
+  "status": "草稿",
+  "summary": "黑潭（中国大陆译为布莱-{}-克浦；香港译为黑-{}-池；台湾译为黑-{}-潭，，读音：) ，英国英格兰西北区域的单一管理区，属于名誉的兰开夏郡一部分，有142,700人口，占地34.92平方公里，行政总部位于布莱克本。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "黑潭 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E6%BD%AD",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

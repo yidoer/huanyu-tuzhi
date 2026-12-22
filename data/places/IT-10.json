@@ -1,0 +1,136 @@
+{
+  "adcode": "IT-10",
+  "name": "马尔凯",
+  "alias": "Marche",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    13.142,
+    43.3452
+  ],
+  "status": "草稿",
+  "summary": "马尔凯位于意大利中部，北界艾米利亚-罗马涅，西北为托斯卡纳，西邻翁布里亚，南接阿布鲁佐与拉齐奥，东面濒临亚得里亚海。面积 9,366 平方千米，人口约 154 万（2012 年），首府安科纳，下分五个省。区内除河谷和海岸狭长地带外其余部分都是山区，这一地形也造就了与其他大区不同的省分历史。",
+  "stats": {
+    "首府": "安科纳",
+    "面积": "9,366 平方千米",
+    "人口": "约 154.17 万（2012 年 10 月）",
+    "下辖省份": "安科纳、阿斯科利皮切诺、费尔莫、马切拉塔、佩萨罗和乌尔比诺 5 省",
+    "地形占比": "除河谷与沿海狭长地带外，其余均为山区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "马尔凯的省分历史与其它意大利的省分历史不同，主要是因为大区的地形：区内除了有一些河谷和海岸的狭长地带之外，其余部分都是山区。大区现分成安科纳省、阿斯科利皮切诺省、费尔莫省、马切拉塔省及佩萨罗和乌尔比诺省五个省；2004 年，马尔凯的第五个省费尔莫省投票决定于 2009 年加入马尔凯。\n\n在 19 世纪，一条由博洛尼亚到布林迪西的铁路连接了整个马尔凯的海岸线；而在内陆，多山的环境令直至今日内陆由南到北的联系除了一些关隘上的崎岖山路之外都很少接触。在传统的「mezzadria」制度下，农地的农夫与地主会平均地各自收取一半收成，颇缺乏生产力的土地和难以栽种的地域也广泛被种植。安科纳的海港是区内唯一的良港，其它小港湾只供渔船队使用；马尔凯大区供应一大批分遣队予意大利海军。",
+  "timeline": [
+    {
+      "period": "19 世纪",
+      "event": "一条由博洛尼亚到布林迪西的铁路连接了整个马尔凯的海岸线。",
+      "source": "https://zh.wikipedia.org/wiki/马尔凯大区"
+    },
+    {
+      "period": "2004 年",
+      "event": "马尔凯的第五个省费尔莫省投票决定于 2009 年加入马尔凯。",
+      "source": "https://zh.wikipedia.org/wiki/马尔凯大区"
+    },
+    {
+      "period": "2009 年",
+      "event": "费尔莫省依 2004 年的投票结果加入马尔凯，成为大区的第五个省。",
+      "source": "https://zh.wikipedia.org/wiki/马尔凯大区"
+    }
+  ],
+  "layout": "大区面积 9,366 平方千米，北界艾米利亚-罗马涅大区，西北为托斯卡纳大区，西邻翁布里亚大区，南邻阿布鲁佐大区和拉齐奥大区，东面为亚得里亚海。区内除有一些河谷和海岸的狭长地带之外，其余部分都是山区，内陆南北之间除关隘上的崎岖山路外很少往来；马尔凯的海岸线在 19 世纪由博洛尼亚至布林迪西的铁路贯通。首府为安科纳，其海港是区内唯一的良港，其它小港湾只供渔船队使用。",
+  "customs": "传统的「mezzadria」分成制是当地农业社会的重要习俗，农地的农夫与地主平均各自收取一半收成，连颇缺乏生产力和难以栽种的土地也广泛被种植。沿海小港湾多为渔船队使用，大区并向意大利海军供应一大批分遣队。如今该地区持续吸引越来越多的游客，他们被这里丰富且分布广泛的历史遗迹和古迹以及传统海滨度假胜地所吸引，区内许多风景如画的小村庄中有 31 个被「意大利最美的村庄」（I Borghi più belli d'Italia）评选出来。",
+  "sights": [
+    {
+      "name": "安科纳",
+      "level": "首府城市",
+      "where": "亚得里亚海沿岸",
+      "desc": "大区首府，其海港是区内唯一的良港。",
+      "source": "https://zh.wikipedia.org/wiki/马尔凯大区"
+    },
+    {
+      "name": "意大利最美的村庄（马尔凯入选村落）",
+      "level": "历史村落群",
+      "where": "大区各山地与丘陵",
+      "desc": "区内 31 个风景如画的小村庄入选「意大利最美的村庄」，该协会由具浓厚历史和艺术价值的意大利小镇组成。",
+      "source": "https://zh.wikipedia.org/wiki/马尔凯大区"
+    },
+    {
+      "name": "阿斯科利皮切诺",
+      "level": "城市",
+      "where": "大区南部",
+      "desc": "阿斯科利皮切诺省省会，大区五省之一。",
+      "source": "https://zh.wikipedia.org/wiki/马尔凯大区"
+    },
+    {
+      "name": "费尔莫",
+      "level": "城市",
+      "where": "大区东南部",
+      "desc": "2004 年投票决定于 2009 年加入马尔凯的第五个省。",
+      "source": "https://zh.wikipedia.org/wiki/马尔凯大区"
+    },
+    {
+      "name": "马切拉塔",
+      "level": "城市",
+      "where": "大区中部",
+      "desc": "马切拉塔省省会，大区五省之一。",
+      "source": "https://zh.wikipedia.org/wiki/马尔凯大区"
+    },
+    {
+      "name": "佩萨罗和乌尔比诺",
+      "level": "城市",
+      "where": "大区北部",
+      "desc": "由佩萨罗与乌尔比诺组成的省份，为大区五省之一。",
+      "source": "https://zh.wikipedia.org/wiki/马尔凯大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-10-001",
+      "name": "安科纳省"
+    },
+    {
+      "adcode": "IT-10-002",
+      "name": "阿斯科利皮切诺省"
+    },
+    {
+      "adcode": "IT-10-003",
+      "name": "费尔莫省"
+    },
+    {
+      "adcode": "IT-10-004",
+      "name": "马切拉塔省"
+    },
+    {
+      "adcode": "IT-10-005",
+      "name": "佩萨罗-乌尔比诺省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马尔凯大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/马尔凯大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

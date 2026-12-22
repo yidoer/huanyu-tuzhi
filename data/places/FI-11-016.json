@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-11-016",
+  "name": "萨斯塔马拉",
+  "alias": "Sastamala",
+  "level": "city",
+  "parent": "FI-11",
+  "center": [
+    22.8863,
+    61.4161
+  ],
+  "status": "草稿",
+  "summary": "萨斯塔马拉（）是芬兰皮尔坎马区使用“城市”称呼的市镇。该市镇是在2009年1月1日由万玛拉、和三个市镇合并而成的。2013年初基科伊宁市镇也合并至该市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨斯塔马拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E6%96%AF%E5%A1%94%E9%A9%AC%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

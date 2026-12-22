@@ -1,0 +1,54 @@
+{
+  "adcode": "MT-06",
+  "name": "科斯皮夸",
+  "alias": "Bormla",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.5211,
+    35.8806
+  ],
+  "status": "草稿",
+  "summary": "科斯皮夸（Cospicua，马耳他语作Bormla）是马耳他的市镇，位于马耳他岛东北部，处于比尔古和森格莱阿之间。市镇面积0.9平方公里，2019年人口数量为5,170人。",
+  "stats": {
+    "面积": "0.9 平方公里",
+    "人口": "5,170（2019 年）",
+    "邮政编码": "BML"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科斯皮夸 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%96%AF%E7%9A%AE%E5%A4%B8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "科斯皮夸 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/科斯皮夸",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

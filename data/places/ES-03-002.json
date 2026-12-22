@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-03-002",
+  "name": "圣克鲁斯-德特内里费省",
+  "alias": "Santa Cruz de Tenerife",
+  "level": "city",
+  "parent": "ES-03",
+  "center": [
+    -16.9259,
+    28.3419
+  ],
+  "status": "草稿",
+  "summary": "圣克鲁斯-德特内里费省（）为西班牙加那利群岛自治区西部的一个省份。它大约占有整个群岛的一半面积，包括有特内里费岛、戈梅拉岛、耶罗岛、以及拉帕尔马岛。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "聖克魯斯-德特內里費省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%85%8B%E9%AD%AF%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%85%A7%E9%87%8C%E8%B2%BB%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

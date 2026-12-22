@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-16-001",
+  "name": "阿雷佐省",
+  "alias": "Arezzo",
+  "level": "city",
+  "parent": "IT-16",
+  "center": [
+    11.8567,
+    43.5337
+  ],
+  "status": "草稿",
+  "summary": "阿雷佐省（）是意大利托斯卡纳大区的一个省。面积3,232平方公里，2004年人口323,288人。首府阿雷佐。下分36市镇。",
+  "stats": {
+    "面积": "3,232 平方千米",
+    "人口": "323,288 人（2004年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿雷佐省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%9B%B7%E4%BD%90%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

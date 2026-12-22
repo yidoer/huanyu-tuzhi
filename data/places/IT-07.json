@@ -1,0 +1,125 @@
+{
+  "adcode": "IT-07",
+  "name": "拉齐奥大区",
+  "alias": "Lazio",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    12.7668,
+    41.98
+  ],
+  "status": "草稿",
+  "summary": "拉齐奥位于意大利中部，是意大利的一个大区，政府所在地为罗马。面积 17,236 平方千米，人口约 555 万（2012 年）。大区名称来自「拉丁姆」，即「拉丁人之地」，是古罗马发源的地方；由于罗马城位于境内，这里曾是罗马帝国的文化和政治中心，也是巴洛克风格的发源地。",
+  "stats": {
+    "首府": "罗马",
+    "面积": "17,236 平方千米",
+    "人口": "约 555.05 万（2012 年 10 月 30 日）",
+    "名称由来": "「拉丁姆」，即「拉丁人之地」",
+    "下辖省份": "含列蒂省等（1927 年自翁布里亚划入）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "拉齐奥的名称来自于「拉丁姆」，即「拉丁人之地」，是古罗马发源的地方。东哥特人征服意大利后，拉齐奥成为东哥特王国的一部分；554 年成为拜占庭帝国控制下的罗马公国的一部分，728 年教宗获得这一地区。从教宗依诺增爵三世开始的历代教宗逐渐加强了教会在拉齐奥的权力，直到 16 世纪中期拉齐奥并入教宗国；1870 年攻占罗马后，意大利王国控制了拉齐奥。\n\n1927 年，原属于翁布里亚的列蒂省加入了拉齐奥。由于是罗马城的所在地，拉齐奥曾经是罗马帝国的文化和政治中心，在历史上发挥了重要作用：这里的古代居民使用的拉丁语是现代意大利语、法语、西班牙语、葡萄牙语、罗马尼亚语等罗曼语的祖先，古罗马人使用的拉丁字母更是被绝大多数西方国家沿用至今；继承了古希腊文化的拉丁姆地区，是巴洛克风格等著名艺术和建筑作品的发源地。",
+  "timeline": [
+    {
+      "period": "554 年",
+      "event": "拉齐奥成为拜占庭帝国控制下的罗马公国的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/拉齐奥大区"
+    },
+    {
+      "period": "728 年",
+      "event": "教宗获得拉齐奥地区。",
+      "source": "https://zh.wikipedia.org/wiki/拉齐奥大区"
+    },
+    {
+      "period": "16 世纪中期",
+      "event": "历代教宗加强教会在拉齐奥的权力后，拉齐奥并入教宗国。",
+      "source": "https://zh.wikipedia.org/wiki/拉齐奥大区"
+    },
+    {
+      "period": "1870 年",
+      "event": "意大利王国攻占罗马，控制了拉齐奥。",
+      "source": "https://zh.wikipedia.org/wiki/拉齐奥大区"
+    },
+    {
+      "period": "1927 年",
+      "event": "原属于翁布里亚的列蒂省加入拉齐奥。",
+      "source": "https://zh.wikipedia.org/wiki/拉齐奥大区"
+    }
+  ],
+  "layout": "大区面积 17,236 平方千米，政府所在地为罗马，罗马城也是大区人口与文化的核心。1927 年原属翁布里亚的列蒂省划入，此后列蒂省成为大区辖下的省份之一。区内继承了古希腊文化的拉丁姆地区，是拉丁语与拉丁字母的发源地，也是巴洛克风格艺术和建筑的发源地。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "罗马",
+      "level": "首府城市",
+      "where": "大区中部",
+      "desc": "大区首府与政府所在地，古罗马帝国的文化与政治中心。",
+      "source": "https://zh.wikipedia.org/wiki/拉齐奥大区"
+    },
+    {
+      "name": "拉丁姆",
+      "level": "历史地区",
+      "where": "大区境内",
+      "desc": "「拉齐奥」名称的来源，意为「拉丁人之地」，是古罗马的发源地。",
+      "source": "https://zh.wikipedia.org/wiki/拉齐奥大区"
+    },
+    {
+      "name": "列蒂",
+      "level": "城市",
+      "where": "大区东北部",
+      "desc": "列蒂省省会，1927 年随该省自翁布里亚划入拉齐奥。",
+      "source": "https://zh.wikipedia.org/wiki/拉齐奥大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-07-001",
+      "name": "弗罗西诺内省"
+    },
+    {
+      "adcode": "IT-07-002",
+      "name": "拉蒂纳省"
+    },
+    {
+      "adcode": "IT-07-003",
+      "name": "列蒂省"
+    },
+    {
+      "adcode": "IT-07-004",
+      "name": "罗马省"
+    },
+    {
+      "adcode": "IT-07-005",
+      "name": "维泰博省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉齐奥大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/拉齐奥大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

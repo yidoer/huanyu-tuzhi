@@ -1,0 +1,133 @@
+{
+  "adcode": "HR-03",
+  "name": "锡萨克-莫斯拉维纳县",
+  "alias": "Sisak-Moslavina",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    16.4348,
+    45.3618
+  ],
+  "status": "草稿",
+  "summary": "锡萨克-莫斯拉维纳县是克罗地亚中部的一个县，南邻波黑，首府锡萨克。正文记面积 4,463 平方公里、2001 年人口 183,730 人；信息框记 2021 年人口 139,603 人。下分六市、十三镇，县议会 49 席。",
+  "stats": {
+    "首府": "锡萨克",
+    "面积": "4,463 平方千米（信息框作 4,468）",
+    "人口": "183,730（2001 年）；信息框作 139,603（2021 年）",
+    "下辖": "六市、十三镇",
+    "县议会": "49 席"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于克罗地亚中部，南邻波黑。全县下分六市、十三镇，县议会有 49 席。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-03-001",
+      "name": "Grad Glina"
+    },
+    {
+      "adcode": "HR-03-002",
+      "name": "科斯塔伊尼察"
+    },
+    {
+      "adcode": "HR-03-003",
+      "name": "库蒂纳"
+    },
+    {
+      "adcode": "HR-03-004",
+      "name": "诺夫斯卡"
+    },
+    {
+      "adcode": "HR-03-005",
+      "name": "彼得里尼亚"
+    },
+    {
+      "adcode": "HR-03-006",
+      "name": "波波瓦查"
+    },
+    {
+      "adcode": "HR-03-007",
+      "name": "锡萨克"
+    },
+    {
+      "adcode": "HR-03-008",
+      "name": "Općina Donji Kukuzari"
+    },
+    {
+      "adcode": "HR-03-009",
+      "name": "Općina Dvor"
+    },
+    {
+      "adcode": "HR-03-010",
+      "name": "格佛兹德"
+    },
+    {
+      "adcode": "HR-03-011",
+      "name": "Općina Hvratska Dubica"
+    },
+    {
+      "adcode": "HR-03-012",
+      "name": "Općina Jasenovac"
+    },
+    {
+      "adcode": "HR-03-013",
+      "name": "Općina Lekenik"
+    },
+    {
+      "adcode": "HR-03-014",
+      "name": "Općina Lipovljani"
+    },
+    {
+      "adcode": "HR-03-015",
+      "name": "Općina Majur"
+    },
+    {
+      "adcode": "HR-03-016",
+      "name": "Općina Martinska Ves"
+    },
+    {
+      "adcode": "HR-03-017",
+      "name": "Općina Sunja"
+    },
+    {
+      "adcode": "HR-03-018",
+      "name": "托普斯科"
+    },
+    {
+      "adcode": "HR-03-019",
+      "name": "Općina Velika Ludina"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "锡萨克-莫斯拉维纳县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/錫薩克-莫斯拉維納縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

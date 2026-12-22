@@ -59,6 +59,30 @@
 - 上游：https://www.npmjs.com/package/world-atlas
   与 https://www.naturalearthdata.com/
 
+### 欧洲各国一级、二级政区边界：geoBoundaries gbOpen
+
+- 使用位置：`geo/{adcode}.json` 中的欧洲国家及其下辖政区（由 `tools/build_europe.py` 生成）
+- 源地址：https://www.geoboundaries.org/api/current/gbOpen/{ISO3}/ADM{n}/
+  （`tools/build_europe.py` 的 `gb_meta` / `gb_geojson`）
+- 数据集：geoBoundaries gbOpen，由 William & Mary geoLab 维护，逐国收录各国官方
+  测绘或统计机构发布的行政边界。
+- **许可逐国不同，没有一份统一许可**。gbOpen 的元数据里 `boundaryLicense` 字段给出
+  该国数据集的许可，本站按国别照录，写进每个政区条目的 `sources`（含许可名、发布机构、
+  数据年份与 API 地址）。实测出现的许可有：
+  - 公有领域（`PublicDomain`）：如阿尔巴尼亚、波黑、保加利亚、马耳他
+  - CC0 1.0（`CC0 1.0 Universal`）：如匈牙利、荷兰、挪威、葡萄牙、瑞典
+  - CC BY 4.0 / 3.0：如奥地利、克罗地亚（二级）、捷克、芬兰（一级）、冰岛（二级）
+  - ODbL 1.0（`Open Data Commons ODbL`）：如比利时（二级）、爱沙尼亚、芬兰（二级）、
+    立陶宛、波兰、塞尔维亚、斯洛伐克、俄罗斯、乌克兰（一级）
+  - 各国政府开放许可：德国 DL-DE-BY 2.0（© GeoBasis-DE / BKG）、法国 Etalab 2.0、
+    英国 OGL、瑞士 FSO、西班牙 IGN/CNIG
+- **ODbL 部分**：以 ODbL 发布的国别，其派生的 `geo/` 边界文件同样按 ODbL 1.0 提供
+  （署名 + 相同方式共享），**不适用**本站的 `LICENSE-CONTENT`；条目页与 `sources`
+  已写明署名与数据集地址。其余国别的边界按各自许可使用，同样不并入本站许可。
+- 说明：本站对原始边界做了抽稀（Douglas-Peucker）与坐标降精度，并只保留
+  `adcode` / `name` / `center` 三个属性；这是**派生数据**，不是原始发布形态。
+  边界用于示意与下钻定位，未取得审图号，不是标准地图。
+
 ### 台湾县市边界：内政部界线 + taiwan-atlas
 
 - 使用位置：`geo/710000.json`（由 `tools/build_taiwan.py` 生成）

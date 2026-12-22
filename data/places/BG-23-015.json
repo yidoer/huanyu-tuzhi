@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-23-015",
+  "name": "科斯廷布罗德",
+  "alias": "Kostinbrod",
+  "level": "city",
+  "parent": "BG-23",
+  "center": [
+    23.1769,
+    42.8931
+  ],
+  "status": "草稿",
+  "summary": "科斯廷布罗德（）是保加利亚西部索菲亚州科斯廷布罗德市镇的城镇及行政中心，距离首都索菲亚15公里，海拔高度548米，2007年人口15,069，居民主要信奉东正教。",
+  "stats": {
+    "人口": "15,069 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科斯廷布罗德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%96%AF%E5%BB%B7%E5%B8%83%E7%BD%97%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

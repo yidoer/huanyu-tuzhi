@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-ZP-002",
+  "name": "科沙林",
+  "alias": "Koszalin",
+  "level": "city",
+  "parent": "PL-ZP",
+  "center": [
+    16.2059,
+    54.202
+  ],
+  "status": "草稿",
+  "summary": "科沙林（；，克斯林）是位于波兰北部西滨海省的一座城市，距离波罗的海约15公里，位于杰日任钦卡河河畔。科沙林的人口约10万，是该省的第二大城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科沙林 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%B2%99%E6%9E%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

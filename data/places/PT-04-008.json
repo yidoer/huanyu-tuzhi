@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-04-008",
+  "name": "莫加多鲁",
+  "alias": "Mogadouro",
+  "level": "city",
+  "parent": "PT-04",
+  "center": [
+    -6.6813,
+    41.3309
+  ],
+  "status": "草稿",
+  "summary": "莫加多鲁（），是葡萄牙的城镇，位于该国东北部，由布拉干萨区负责管辖，面积760.65平方公里，海拔高度790米，2011年人口9,542，人口密度每平方公里13人。",
+  "stats": {
+    "面积": "760.65 平方千米",
+    "人口": "9,542 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "莫加多鲁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E9%B2%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

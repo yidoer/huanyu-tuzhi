@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-RP-015",
+  "name": "科布伦茨",
+  "alias": "Koblenz, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-RP",
+  "center": [
+    7.5795,
+    50.3485
+  ],
+  "status": "草稿",
+  "summary": "科布伦茨（，；摩泽尔法兰克语：Kowelenz）是德国莱茵兰-普法尔茨州的非县辖城市，也是迈恩-科布伦茨县的县治，面积105.25平方千米，人口为人，是该州人口第三多的城市，仅次于美因茨和路德维希港，并与特里尔和凯撒斯劳滕共同构成该邦五大中心城市。",
+  "stats": {
+    "面积": "105.25 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科布伦茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

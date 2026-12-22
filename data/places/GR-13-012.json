@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-13-012",
+  "name": "迈泰奥拉",
+  "alias": "Meteora",
+  "level": "city",
+  "parent": "GR-13",
+  "center": [
+    21.4895,
+    39.717
+  ],
+  "status": "草稿",
+  "summary": "迈泰奥拉（，转写为，意为“悬浮的石头”、“悬浮在空中”或“在天空之上”），是希腊西北部色萨利大区特里卡拉专区的一个岩石构造。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "迈泰奥拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%88%E6%B3%B0%E5%A5%A5%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

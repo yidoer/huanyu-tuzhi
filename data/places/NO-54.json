@@ -1,0 +1,260 @@
+{
+  "adcode": "NO-54",
+  "name": "特罗姆斯-芬马克郡",
+  "alias": "Troms og Finnmark",
+  "level": "province",
+  "parent": "578",
+  "center": [
+    23.6795,
+    69.721
+  ],
+  "status": "草稿",
+  "summary": "特罗姆斯-芬马克是挪威北部曾经存在的郡，2020 年 1 月 1 日由特罗姆斯郡、芬马克郡及原属诺尔兰郡的切尔松市镇合并而成，行政中心特罗姆瑟城，下辖 39 个市镇。2024 年 1 月 1 日撤销，恢复原两郡。",
+  "stats": {
+    "行政中心": "特罗姆瑟城（郡长办公室设在瓦德瑟城）",
+    "设立时间": "2020 年 1 月 1 日",
+    "撤销时间": "2024 年 1 月 1 日（恢复原特罗姆斯郡与芬马克郡）",
+    "下辖市镇": "39 个",
+    "组成": "原特罗姆斯郡、芬马克郡，及原属诺尔兰郡的切尔松市镇"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "特罗姆斯-芬马克郡成立于 2020 年 1 月 1 日，是挪威北部曾经存在的一个郡，为挪威行政区划改革的结果：由之前的特罗姆斯郡和芬马克郡及之前属于诺尔兰郡的切尔松市镇合并而成。新郡的行政中心为特罗姆瑟城（原特罗姆斯郡的首府），而郡长办公室则设在瓦德瑟城（原芬马克郡的首府）。\n\n然而合并一事一直在地区上引来很大的反响，尤以地方领袖的反对声音甚大，原芬马克郡就有 87％选民反对合并，不过挪威议会最终仍然采纳政府建议，以行政方式强行将两郡合并。当新郡制度成立后不久，原属联合政府内的进步党退出联合政府之后，社会主义左翼党便在挪威议会提出动议，容许被强行合并的郡可以提出要求撤回合并安排。2020 年 6 月，地方政党代表随即向挪威地方及区域发展部提出撤回合并申请。\n\n2021 年 10 月 29 日，时任部长格拉姆决定批准请求；特罗姆斯-芬马克郡议会亦于 2022 年 2 月 25 日进行了特别会议，以 39:18 通过恢复原有两郡体制，随后在当月的另一次会议中议决把切尔松市镇拨入特罗姆斯郡内。有关安排最终于 2024 年 1 月 1 日实施。",
+  "timeline": [
+    {
+      "period": "2020 年 1 月 1 日",
+      "event": "特罗姆斯-芬马克郡成立，由特罗姆斯郡、芬马克郡及原属诺尔兰郡的切尔松市镇合并而成；原芬马克郡有 87％选民反对合并。",
+      "source": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡"
+    },
+    {
+      "period": "2020 年 6 月",
+      "event": "地方政党代表向挪威地方及区域发展部提出撤回合并申请。",
+      "source": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡"
+    },
+    {
+      "period": "2021 年 10 月 29 日",
+      "event": "时任部长格拉姆决定批准撤回合并的请求。",
+      "source": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡"
+    },
+    {
+      "period": "2022 年 2 月 25 日",
+      "event": "郡议会特别会议以 39:18 通过恢复原有两郡体制，并议决把切尔松市镇拨入特罗姆斯郡。",
+      "source": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡"
+    },
+    {
+      "period": "2024 年 1 月 1 日",
+      "event": "郡撤销、恢复原特罗姆斯郡与芬马克郡的安排正式实施。",
+      "source": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡"
+    }
+  ],
+  "layout": "特罗姆斯-芬马克郡下辖 39 个市镇，全部于 2020 年 1 月 1 日取得新编号。原属特罗姆斯郡的市镇包括特罗姆瑟（5401）、哈尔斯塔（5402）、克韦菲尤尔（5411）、切尔松（5412，并入原属诺尔兰郡的 Tjeldsund 与原 Skånland）、伊伯斯塔（5413）、格拉唐恩（5414）、拉旺恩（5415）、巴尔迪（5416）、沙兰根（5417）、莫尔塞尔夫（5418）、南雷萨（5419）、迪略（5420）、塞尼亚（5421）、巴尔斯菲尤尔（5422）、卡尔绥（5423）、灵恩（5424）、斯托尔菲尤尔（5425）、科菲尤尔（5426）、谢尔沃于（5427）、北雷萨（5428）、克韦南恩（5429）；原属芬马克郡的市镇包括阿尔塔（5403）、瓦尔德（5404）、瓦德瑟（5405）、亨墨菲斯（5406，并入原 Kvalsund）、凯于图凯努（5430）、洛帕（5432）、哈斯维克（5433）、莫瑟于（5434）、北角（5435）、波尚厄尔（5436）、卡拉绍克（5437）、莱伯斯比（5438）、加姆维克（5439）、贝勒沃格（5440）、塔纳（5441）、内瑟比（5442）、博茨菲尤尔（5443）、南瓦朗厄尔（5444）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "特罗姆瑟",
+      "level": "城市（行政中心）",
+      "where": "特罗姆斯-芬马克郡",
+      "desc": "郡行政中心，原特罗姆斯郡的首府，位于地图左侧的岛屿上；市镇编号 5401。",
+      "source": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡"
+    },
+    {
+      "name": "瓦德瑟",
+      "level": "城市",
+      "where": "特罗姆斯-芬马克郡",
+      "desc": "郡长办公室所在地，原芬马克郡的首府，位于塔纳河河口；市镇编号 5405。",
+      "source": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡"
+    },
+    {
+      "name": "塔纳河",
+      "level": "河流",
+      "where": "特罗姆斯-芬马克郡中部偏右",
+      "desc": "条目地图说明中提到的该郡大河，瓦德瑟位于该河河口。",
+      "source": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡"
+    },
+    {
+      "name": "北角",
+      "level": "市镇",
+      "where": "特罗姆斯-芬马克郡",
+      "desc": "原属芬马克郡，2020 年 1 月 1 日取得新市镇编号 5435，原名 Nordkapp。",
+      "source": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NO-54-001",
+      "name": "阿尔塔"
+    },
+    {
+      "adcode": "NO-54-002",
+      "name": "巴尔斯菲尤尔"
+    },
+    {
+      "adcode": "NO-54-003",
+      "name": "巴尔迪"
+    },
+    {
+      "adcode": "NO-54-004",
+      "name": "贝勒沃格"
+    },
+    {
+      "adcode": "NO-54-005",
+      "name": "博茨菲尤尔"
+    },
+    {
+      "adcode": "NO-54-006",
+      "name": "Deatnu – Tana"
+    },
+    {
+      "adcode": "NO-54-007",
+      "name": "Dielddanuorri – Tjeldsund"
+    },
+    {
+      "adcode": "NO-54-008",
+      "name": "迪略"
+    },
+    {
+      "adcode": "NO-54-009",
+      "name": "加姆维克"
+    },
+    {
+      "adcode": "NO-54-010",
+      "name": "Guovdageaidnu – Kautokeino"
+    },
+    {
+      "adcode": "NO-54-011",
+      "name": "Gáivuotna – Kåfjord – Kaivuono"
+    },
+    {
+      "adcode": "NO-54-012",
+      "name": "Hammerfest – Hámmerfeasta"
+    },
+    {
+      "adcode": "NO-54-013",
+      "name": "Harstad – Hárstták"
+    },
+    {
+      "adcode": "NO-54-014",
+      "name": "哈斯维克"
+    },
+    {
+      "adcode": "NO-54-015",
+      "name": "卡尔绥"
+    },
+    {
+      "adcode": "NO-54-016",
+      "name": "克韦菲尤尔"
+    },
+    {
+      "adcode": "NO-54-017",
+      "name": "克韦南恩"
+    },
+    {
+      "adcode": "NO-54-018",
+      "name": "Kárášjohka – Karasjok"
+    },
+    {
+      "adcode": "NO-54-019",
+      "name": "莱伯斯比"
+    },
+    {
+      "adcode": "NO-54-020",
+      "name": "Loabák – Lavangen"
+    },
+    {
+      "adcode": "NO-54-021",
+      "name": "洛帕"
+    },
+    {
+      "adcode": "NO-54-022",
+      "name": "灵恩"
+    },
+    {
+      "adcode": "NO-54-023",
+      "name": "莫尔塞尔夫"
+    },
+    {
+      "adcode": "NO-54-024",
+      "name": "莫瑟于"
+    },
+    {
+      "adcode": "NO-54-025",
+      "name": "北角"
+    },
+    {
+      "adcode": "NO-54-026",
+      "name": "Nordreisa – Ráisa – Raisi"
+    },
+    {
+      "adcode": "NO-54-027",
+      "name": "Porsanger – Porsáŋgu – Porsanki"
+    },
+    {
+      "adcode": "NO-54-028",
+      "name": "萨朗恩"
+    },
+    {
+      "adcode": "NO-54-029",
+      "name": "塞尼亚岛"
+    },
+    {
+      "adcode": "NO-54-030",
+      "name": "斯尔沃于"
+    },
+    {
+      "adcode": "NO-54-031",
+      "name": "Storfjord – Omasvuotna – Omasvuono"
+    },
+    {
+      "adcode": "NO-54-032",
+      "name": "南瓦朗厄尔"
+    },
+    {
+      "adcode": "NO-54-033",
+      "name": "南雷萨"
+    },
+    {
+      "adcode": "NO-54-034",
+      "name": "特罗姆瑟"
+    },
+    {
+      "adcode": "NO-54-035",
+      "name": "Unjárga – Nesseby"
+    },
+    {
+      "adcode": "NO-54-036",
+      "name": "瓦德瑟"
+    },
+    {
+      "adcode": "NO-54-037",
+      "name": "瓦尔德"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM1（Kartverket，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特罗姆斯-芬马克郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/特罗姆斯-芬马克郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

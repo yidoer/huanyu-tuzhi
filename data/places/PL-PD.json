@@ -1,0 +1,148 @@
+{
+  "adcode": "PL-PD",
+  "name": "波德拉谢省",
+  "alias": "Podlaskie Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    22.9293,
+    53.2645
+  ],
+  "status": "草稿",
+  "summary": "波德拉谢省位于波兰东北部，东邻立陶宛和白俄罗斯，面积 20,180 平方千米，2006 年人口 1,221,000 人。首府比亚韦斯托克。1999 年由原比亚韦斯托克省、沃姆札省和苏瓦乌基省一部合并而成，下分 3 个县级市、14 个县，共 118 个市镇。",
+  "stats": {
+    "首府": "比亚韦斯托克",
+    "面积": "20,180 平方千米",
+    "人口": "1,221,000（2006 年）",
+    "人口密度": "每平方千米 59.1 人（2014 年 6 月 30 日）",
+    "下辖": "3 个县级市、14 个县，共 118 个市镇"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "波德拉谢省于 1999 年由原比亚韦斯托克省、沃姆札省和苏瓦乌基省的一部份合并而成，位于波兰东北部，东面与立陶宛、白俄罗斯相邻。\n\n这一合并属于 1998 年议会通过的一揽子改革：波兰由 49 个小省改划为 16 个省，并重新设立县与市镇两级建制。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，确定 16 省、县、市镇三级区划。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年",
+      "event": "比亚韦斯托克省、沃姆札省与苏瓦乌基省一部合并为波德拉谢省。",
+      "source": "https://zh.wikipedia.org/wiki/波德拉謝省"
+    }
+  ],
+  "layout": "首府比亚韦斯托克；全省划分为 3 个县级市、14 个县与 118 个市镇，东面与立陶宛、白俄罗斯接壤。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-PD-001",
+      "name": "比亚韦斯托克"
+    },
+    {
+      "adcode": "PL-PD-002",
+      "name": "苏瓦乌基"
+    },
+    {
+      "adcode": "PL-PD-003",
+      "name": "powiat augustowski"
+    },
+    {
+      "adcode": "PL-PD-004",
+      "name": "powiat białostocki"
+    },
+    {
+      "adcode": "PL-PD-005",
+      "name": "powiat bielski"
+    },
+    {
+      "adcode": "PL-PD-006",
+      "name": "powiat grajewski"
+    },
+    {
+      "adcode": "PL-PD-007",
+      "name": "powiat hajnowski"
+    },
+    {
+      "adcode": "PL-PD-008",
+      "name": "powiat kolneński"
+    },
+    {
+      "adcode": "PL-PD-009",
+      "name": "powiat moniecki"
+    },
+    {
+      "adcode": "PL-PD-010",
+      "name": "powiat sejneński"
+    },
+    {
+      "adcode": "PL-PD-011",
+      "name": "powiat siemiatycki"
+    },
+    {
+      "adcode": "PL-PD-012",
+      "name": "powiat sokólski"
+    },
+    {
+      "adcode": "PL-PD-013",
+      "name": "powiat suwalski"
+    },
+    {
+      "adcode": "PL-PD-014",
+      "name": "powiat wysokomazowiecki"
+    },
+    {
+      "adcode": "PL-PD-015",
+      "name": "powiat zambrowski"
+    },
+    {
+      "adcode": "PL-PD-016",
+      "name": "powiat łomżyński"
+    },
+    {
+      "adcode": "PL-PD-017",
+      "name": "沃姆扎"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波德拉谢省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波德拉謝省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

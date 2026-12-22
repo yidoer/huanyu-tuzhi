@@ -1,0 +1,46 @@
+{
+  "adcode": "DE-SN-005",
+  "name": "格尔利茨县",
+  "alias": "Görlitz",
+  "level": "city",
+  "parent": "DE-SN",
+  "center": [
+    14.7508,
+    51.2256
+  ],
+  "status": "草稿",
+  "summary": "格尔利茨县（）是德国萨克森自由州的一个县，与包岑县、勃兰登堡州、波兰和捷克接壤，县治格尔利茨，总面积为2111.44平方千米，2023年12月31日总人口为245,867人。",
+  "stats": {
+    "面积": "2,111 平方千米",
+    "人口": "245,867 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格尔利茨县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E5%B0%94%E5%88%A9%E8%8C%A8%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

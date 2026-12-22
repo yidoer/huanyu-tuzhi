@@ -1,0 +1,110 @@
+{
+  "adcode": "SI-90",
+  "name": "卢布尔雅那",
+  "alias": "Ljubljana",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.563,
+    46.0543
+  ],
+  "status": "草稿",
+  "summary": "卢布尔雅那是斯洛文尼亚的首都及最大城市，也是卢布尔雅那城市市镇的行政中心，为该国的政治、经济和文化中心，中央政府各部、国会和总统均驻于此。城市地处阿尔卑斯山山麓的河谷盆地。面积163.8平方公里，2020年人口295504人。",
+  "stats": {
+    "面积": "163.8 平方公里",
+    "人口": "295504（2020年）",
+    "人口密度": "1712 人/平方公里",
+    "海拔": "295 米"
+  },
+  "climate": {
+    "类型": "海洋性气候（柯本气候分类法），与副热带湿润气候接壤",
+    "气温与降水": "7月和8月最暖，日最高气温通常25—30°C；1月最冷，气温多在0°C左右；年降水量约1400毫米，是欧洲最潮湿的首都之一"
+  },
+  "admin": "",
+  "history": "卢布尔雅那地区已知最早的居民点是青铜时代建于水上的木屋。公元15年，罗马帝国在此建立艾摩那殖民地（Colonia Iulia Aemona），452年艾摩那被阿提拉的匈人帝国洗劫并摧毁；6世纪时斯拉夫人的一支斯洛文尼亚人抵达此地。关于该城最早的文献记载可追溯到1144年（德语 Laibach）和1146年（拉丁语 Luwigana），1220年获得城市特权，1335年起归哈布斯堡王朝统治直至1918年，其间为卡尼奥拉公国首府，1461年成为教区中心。1809至1813年，卢布尔雅那成为法国伊利里亚省省会；1816至1849年为伊利里亚王国首府；1821年在此举办莱巴赫会议。1895年4月14日，该市发生6.1级地震，约10%的建筑物被摧毁或大规模损坏，重建使城市大为扩展并形成新艺术运动建筑风貌。1918年奥匈帝国崩溃后，卢布尔雅那成为斯洛文尼亚的非正式首都。",
+  "timeline": [
+    {
+      "period": "公元15年",
+      "event": "罗马帝国在此建立艾摩那殖民地（Colonia Iulia Aemona）",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那"
+    },
+    {
+      "period": "1220年",
+      "event": "卢布尔雅那获得城市特权，1335年起归哈布斯堡王朝统治",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那"
+    },
+    {
+      "period": "1895年4月14日",
+      "event": "发生6.1级地震，约10%建筑物被毁或严重损坏，此后重建为新艺术运动风貌",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那"
+    }
+  ],
+  "layout": "市中心沿河分布，遍布文艺复兴、巴洛克、新古典主义和新艺术运动风格的古老建筑与桥梁，高地上始建于中世纪的城堡俯瞰整个古城。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "卢布尔雅那城堡",
+      "level": "历史建筑",
+      "where": "市中心高地",
+      "desc": "始建于中世纪，位于高地上，俯瞰整个古城。",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那"
+    },
+    {
+      "name": "国家美术馆",
+      "level": "博物馆",
+      "where": "卢布尔雅那市中心",
+      "desc": "展示斯洛文尼亚最伟大的艺术品。",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那"
+    },
+    {
+      "name": "现代美术馆",
+      "level": "博物馆",
+      "where": "卢布尔雅那市中心",
+      "desc": "展示斯洛文尼亚最伟大的艺术品。",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那"
+    },
+    {
+      "name": "梅特尔科娃",
+      "level": "文化街区",
+      "where": "卢布尔雅那",
+      "desc": "设在前南斯拉夫军营内的大规模非主流文化中心，举办电影、演说和以另类摇滚为主的音乐会。",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那"
+    }
+  ],
+  "people": [
+    {
+      "name": "斯拉沃热·齐泽克",
+      "era": "20世纪—21世纪",
+      "note": "哲学家、理论家，1980年代新斯洛文尼亚艺术（NSK）运动的代表人物之一。",
+      "source": "https://zh.wikipedia.org/wiki/卢布尔雅那"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卢布尔雅那 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E5%B8%83%E5%B0%94%E9%9B%85%E9%82%A3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "卢布尔雅那",
+      "url": "https://zh.wikipedia.org/wiki/卢布尔雅那",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

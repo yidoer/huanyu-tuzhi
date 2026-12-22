@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-010",
+  "name": "杜塞尔多夫",
+  "alias": "Düsseldorf, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    6.8101,
+    51.2355
+  ],
+  "status": "草稿",
+  "summary": "杜塞尔多夫（，），是德国北莱茵-威斯特法伦州首府，位于莱茵河畔。杜塞尔多夫市区人口约62万人，是德国广告、服装和通讯业的重要城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "杜塞尔多夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E5%A1%9E%E5%B0%94%E5%A4%9A%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

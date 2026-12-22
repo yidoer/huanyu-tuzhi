@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-GE-014",
+  "name": "德鲁登",
+  "alias": "Druten",
+  "level": "city",
+  "parent": "NL-GE",
+  "center": [
+    5.6121,
+    51.875
+  ],
+  "status": "草稿",
+  "summary": "德吕滕（Druten）是荷兰的一个市镇，位于荷兰东部。在行政区划上，德吕滕属于海尔德兰省。教堂是当地地标之一，设计者是Pierre Cuypers。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德吕滕 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%90%95%E6%BB%95",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

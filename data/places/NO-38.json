@@ -1,0 +1,181 @@
+{
+  "adcode": "NO-38",
+  "name": "西福尔-泰勒马克郡",
+  "alias": "Vestfold og Telemark",
+  "level": "province",
+  "parent": "578",
+  "center": [
+    8.7159,
+    59.4938
+  ],
+  "status": "草稿",
+  "summary": "西福尔-泰勒马克是挪威已废除的郡，2020 年 1 月 1 日由原泰勒马克郡和西福尔郡的大部分合并而成，首府希恩，郡长办公室设在滕斯贝格，下辖 23 个市镇。2022 年 2 月郡议会以 42:19 议决恢复原两郡。",
+  "stats": {
+    "行政中心": "希恩（郡长办公室设在滕斯贝格）",
+    "设立时间": "2020 年 1 月 1 日",
+    "撤销时间": "2024 年 1 月 1 日（恢复原西福尔郡与泰勒马克郡）",
+    "下辖市镇": "23 个",
+    "组成": "原泰勒马克郡与西福尔郡的大部分"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西福尔-泰勒马克郡成立于 2020 年 1 月 1 日，是挪威行政区划改革的结果，由之前的泰勒马克郡和西福尔郡的大部分合并而成，首府为郡内最大城市希恩，郡长办公室则设在滕斯贝格。泰勒马克郡投票反对合并，认为该两个地区没有相同之处，并未形成一个在自然地理、文化、社会或政治上的实体；然而挪威议会在 2018 年 1 月 7 日投票通过强行合并的决议，合并在 2020 年 1 月 1 日生效。\n\n合并后的郡政府始终未能完全发挥应有的行政能力，议会中原两郡的议员也感到行政命令下的强行合并令他们无法完全投入新郡议会的工作，以及与另一个郡的议员充分合作。结果在 2022 年 2 月 15 日的郡议会会议中，议员以 42:19 议决通过恢复原有两郡的安排，当中位于原西福尔郡的议员全投赞成票；换言之，当下一届郡议员于 2023 年产生后，最快于 2024 年 1 月 1 日重新恢复为原有两郡安排。",
+  "timeline": [
+    {
+      "period": "2018 年 1 月 7 日",
+      "event": "挪威议会投票通过强行合并泰勒马克郡与西福尔郡的决议。",
+      "source": "https://zh.wikipedia.org/wiki/西福尔-泰勒马克郡"
+    },
+    {
+      "period": "2020 年 1 月 1 日",
+      "event": "西福尔-泰勒马克郡成立，首府为希恩，郡长办公室设在滕斯贝格。",
+      "source": "https://zh.wikipedia.org/wiki/西福尔-泰勒马克郡"
+    },
+    {
+      "period": "2022 年 2 月 15 日",
+      "event": "郡议会议员以 42:19 议决通过恢复原有西福尔、泰勒马克两郡的安排。",
+      "source": "https://zh.wikipedia.org/wiki/西福尔-泰勒马克郡"
+    },
+    {
+      "period": "2024 年 1 月 1 日",
+      "event": "恢复原有两郡安排的最早实施日期。",
+      "source": "https://zh.wikipedia.org/wiki/西福尔-泰勒马克郡"
+    }
+  ],
+  "layout": "西福尔-泰勒马克郡下辖 23 个市镇，全部于 2020 年 1 月 1 日取得新编号。原属西福尔郡的有霍滕（3801）、霍尔默斯特兰（3802）、滕斯贝格（3803，并入原 0716 Re）、桑讷菲尤尔（3804）、拉尔维克（3805）与费德尔（3811）；原属泰勒马克郡的有波什格伦（3806）、希恩（3807）、诺托登（3808）、锡利扬（3812）、班布勒（3813）、克拉格勒（3814）、德朗厄达尔（3815）、诺默（3816）、中泰勒马克（3817，由 Bø 与 Sauherad 合并）、蒂恩（3818）、亚尔特达尔（3819）、赛尔尤尔（3820）、克维特塞德（3821）、尼瑟达尔（3822）、菲勒斯达尔（3823）、托克（3824）与维尼耶（3825）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "希恩",
+      "level": "城市（首府）",
+      "where": "西福尔-泰勒马克郡",
+      "desc": "郡首府，也是郡内最大的城市，市镇编号 3807。",
+      "source": "https://zh.wikipedia.org/wiki/西福尔-泰勒马克郡"
+    },
+    {
+      "name": "滕斯贝格",
+      "level": "城市",
+      "where": "西福尔-泰勒马克郡",
+      "desc": "郡长办公室所在地，市镇编号 3803，2020 年 1 月 1 日由原 0704 Tønsberg 与 0716 Re 合并而成。",
+      "source": "https://zh.wikipedia.org/wiki/西福尔-泰勒马克郡"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NO-38-001",
+      "name": "班布勒"
+    },
+    {
+      "adcode": "NO-38-002",
+      "name": "德朗厄达尔"
+    },
+    {
+      "adcode": "NO-38-003",
+      "name": "菲勒斯达尔"
+    },
+    {
+      "adcode": "NO-38-004",
+      "name": "亚尔特达尔"
+    },
+    {
+      "adcode": "NO-38-005",
+      "name": "霍尔默斯特兰"
+    },
+    {
+      "adcode": "NO-38-006",
+      "name": "霍滕"
+    },
+    {
+      "adcode": "NO-38-007",
+      "name": "克拉格勒"
+    },
+    {
+      "adcode": "NO-38-008",
+      "name": "克维特塞德"
+    },
+    {
+      "adcode": "NO-38-009",
+      "name": "拉尔维克"
+    },
+    {
+      "adcode": "NO-38-010",
+      "name": "Midt-Telemark"
+    },
+    {
+      "adcode": "NO-38-011",
+      "name": "尼瑟达尔"
+    },
+    {
+      "adcode": "NO-38-013",
+      "name": "诺默"
+    },
+    {
+      "adcode": "NO-38-014",
+      "name": "诺托登"
+    },
+    {
+      "adcode": "NO-38-015",
+      "name": "波什格伦"
+    },
+    {
+      "adcode": "NO-38-017",
+      "name": "桑讷菲尤尔"
+    },
+    {
+      "adcode": "NO-38-018",
+      "name": "赛尔尤尔"
+    },
+    {
+      "adcode": "NO-38-019",
+      "name": "锡利扬"
+    },
+    {
+      "adcode": "NO-38-020",
+      "name": "希恩"
+    },
+    {
+      "adcode": "NO-38-021",
+      "name": "Tinn"
+    },
+    {
+      "adcode": "NO-38-022",
+      "name": "托克"
+    },
+    {
+      "adcode": "NO-38-024",
+      "name": "滕斯贝格"
+    },
+    {
+      "adcode": "NO-38-025",
+      "name": "维尼耶"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM1（Kartverket，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西福尔-泰勒马克郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西福尔-泰勒马克郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

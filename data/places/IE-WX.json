@@ -1,0 +1,77 @@
+{
+  "adcode": "IE-WX",
+  "name": "韦克斯福德郡",
+  "alias": "Wexford",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -6.5716,
+    52.4603
+  ],
+  "status": "草稿",
+  "summary": "韦克斯福德郡位于爱尔兰岛东南部，历史上属伦斯特省。面积 2,353 平方公里，2011 年人口 145,320 人，郡治为韦克斯福德。斯拉尼河在本郡斜流入海，郡格言为拉丁语「爱尔兰的榜样」。",
+  "stats": {
+    "郡治": "韦克斯福德",
+    "面积": "2,353 平方千米（正文作 2,352）",
+    "人口": "145,320（2011 年）",
+    "省份": "伦斯特",
+    "车辆牌照": "WX"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上属伦斯特省。郡格言为拉丁语「Exemplar Hiberniae」，意为「爱尔兰的榜样」。",
+  "timeline": [],
+  "layout": "位于爱尔兰岛东南部：北接威克洛郡，西界基尔肯尼郡，西北为卡洛郡，西南邻沃特福德郡，东临爱尔兰海，南面是凯尔特海。斯拉尼河在本郡斜流入海。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-WX-001",
+      "name": "恩尼斯科西"
+    },
+    {
+      "adcode": "IE-WX-002",
+      "name": "Gorey—Kilmuckridge"
+    },
+    {
+      "adcode": "IE-WX-003",
+      "name": "新罗斯"
+    },
+    {
+      "adcode": "IE-WX-004",
+      "name": "罗斯莱尔"
+    },
+    {
+      "adcode": "IE-WX-005",
+      "name": "韦克斯福德"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "韦克斯福德郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/韋克斯福德郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-06-011",
+  "name": "于派耶",
+  "alias": "Ypäjä",
+  "level": "city",
+  "parent": "FI-06",
+  "center": [
+    23.2675,
+    60.8044
+  ],
+  "status": "草稿",
+  "summary": "于派耶（）是芬兰的市镇，位于该国南部，由坎塔海梅区负责管辖，始建于1876年，距离福尔萨23公里，面积183平方公里，2013年人口2,541，人口密度为每平方公里13.9人。",
+  "stats": {
+    "面积": "183 平方千米",
+    "人口": "2,541 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "于派耶 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%8E%E6%B4%BE%E8%80%B6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

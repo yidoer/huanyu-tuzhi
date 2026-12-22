@@ -1,0 +1,50 @@
+{
+  "adcode": "SI-169",
+  "name": "斯洛文尼格拉代茨",
+  "alias": "Slovenj Gradec",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.0787,
+    46.4894
+  ],
+  "status": "草稿",
+  "summary": "斯洛文尼格拉代茨是斯洛文尼亚北部斯洛文尼格拉代茨城市市镇内的城市及其行政中心，面积5.60平方公里，2020年人口7249人。当地属下施蒂利亚传统地区，今属科罗统计区。德语旧称 Windischgrätz。",
+  "stats": {
+    "面积": "5.60 平方公里",
+    "人口": "7249（2020年）",
+    "海拔": "413 米",
+    "邮编": "2380"
+  },
+  "climate": {
+    "柯本气候分类": "Cfb（温带海洋性气候）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯洛文尼格拉代茨",
+      "url": "https://zh.wikipedia.org/wiki/斯洛文尼格拉代茨",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

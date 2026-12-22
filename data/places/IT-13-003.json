@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-13-003",
+  "name": "布林迪西省",
+  "alias": "Brindisi",
+  "level": "city",
+  "parent": "IT-13",
+  "center": [
+    17.691,
+    40.6093
+  ],
+  "status": "草稿",
+  "summary": "布林迪西省（）是意大利普利亚大区的一个省。面积1,839平方公里，2013年人口401,652人。首府布林迪西。下分20市镇。",
+  "stats": {
+    "面积": "1,839 平方千米",
+    "人口": "401,652 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布林迪西省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%9E%97%E8%BF%AA%E8%A5%BF%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

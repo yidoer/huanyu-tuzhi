@@ -1,0 +1,43 @@
+{
+  "adcode": "CH-NE-003",
+  "name": "勒洛克勒",
+  "alias": "Le Locle",
+  "level": "city",
+  "parent": "CH-NE",
+  "center": [
+    6.6814,
+    47.007
+  ],
+  "status": "草稿",
+  "summary": "勒洛克勒（，），又译力洛克，是瑞士西部纳沙泰尔州的一座小城，位于汝拉山脉中，人口1万多人（2009年）。力洛克是瑞士一个手表工业制作中心，许多名表品牌如天梭、真利时、雅典手表等都源自于此地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "勒洛克勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8B%92%E6%B4%9B%E5%85%8B%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

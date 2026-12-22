@@ -1,0 +1,45 @@
+{
+  "adcode": "FI-14-004",
+  "name": "海卢奥托",
+  "alias": "Hailuoto",
+  "level": "city",
+  "parent": "FI-14",
+  "center": [
+    24.7597,
+    65.025
+  ],
+  "status": "草稿",
+  "summary": "海卢奥托（，）是芬兰北博滕区的一个岛屿及市镇。面积202.53平方公里（不包括海域面积），其中1.70平方公里为内陆水面。",
+  "stats": {
+    "面积": "202.53 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海盧奧托 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%9B%A7%E5%A5%A7%E6%89%98",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

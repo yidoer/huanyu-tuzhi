@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-04-009",
+  "name": "大特尔诺沃",
+  "alias": "Veliko Tarnovo",
+  "level": "city",
+  "parent": "BG-04",
+  "center": [
+    25.5723,
+    43.0419
+  ],
+  "status": "草稿",
+  "summary": "大特尔诺沃（）是保加利亚中北部的一座城市，大特尔诺沃州首府，2007年人口约10万。该城位于扬特拉河畔，曾作为保加利亚第二帝国的首都，今天其独特的建筑吸引大量的游客。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "大特尔诺沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%89%B9%E5%B0%94%E8%AF%BA%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

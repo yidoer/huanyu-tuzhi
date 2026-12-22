@@ -1,0 +1,61 @@
+{
+  "adcode": "MT-19",
+  "name": "伊克林",
+  "alias": "Iklin",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4551,
+    35.9094
+  ],
+  "status": "草稿",
+  "summary": "伊克林（L-Iklin）是马耳他的市镇及村庄，位于马耳他岛中北部。市镇面积1.7平方公里，2019年人口数量为3,422人。",
+  "stats": {
+    "面积": "1.7 平方公里",
+    "人口": "3,422（2019 年）",
+    "邮政编码": "IKL"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "伊克林设立于20世纪中叶，但一些考古遗址及一座中世纪的小教堂证明该地很早就有人居住。该地之前作为利亚的一部分，伊克林为“马耳他三村”的一部分；但自从利亚析出之后，伊克林不再是三村的组成部分。",
+  "timeline": [
+    {
+      "period": "1954年",
+      "event": "伊克林设立为市镇",
+      "source": "https://zh.wikipedia.org/wiki/伊克林"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊克林 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E5%85%8B%E6%9E%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "伊克林 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伊克林",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Iklin"
+}

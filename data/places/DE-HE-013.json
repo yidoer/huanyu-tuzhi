@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-HE-013",
+  "name": "美因-金齐希县",
+  "alias": "Main-Kinzig-Kreis",
+  "level": "city",
+  "parent": "DE-HE",
+  "center": [
+    9.2862,
+    50.2438
+  ],
+  "status": "草稿",
+  "summary": "美因-金齐希县（）是德国黑森州人口最多的一个县，得名于美因河和金齐希河，首府盖尔恩豪森，县内最大的城市是哈瑙。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "美因-金齐希县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%A0-%E9%87%91%E9%BD%90%E5%B8%8C%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

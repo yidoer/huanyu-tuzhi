@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-13-008",
+  "name": "努尔梅斯",
+  "alias": "Nurmes",
+  "level": "city",
+  "parent": "FI-13",
+  "center": [
+    29.2427,
+    63.6081
+  ],
+  "status": "草稿",
+  "summary": "努尔梅斯（）是芬兰的市镇，位于该国东部北卡累利阿区内，面积1,854.79平方公里，2012年人口8,358，其中约99%居民的母语是芬兰语。",
+  "stats": {
+    "面积": "1,855 平方千米",
+    "人口": "8,358 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "努尔梅斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8A%AA%E5%B0%94%E6%A2%85%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

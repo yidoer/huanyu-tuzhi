@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-MI-013",
+  "name": "涅斯维日",
+  "alias": "Nyasvizh",
+  "level": "city",
+  "parent": "BY-MI",
+  "center": [
+    26.6069,
+    53.2313
+  ],
+  "status": "草稿",
+  "summary": "涅斯维日（，；）是白俄罗斯明斯克州涅斯维日区内的城市及该区的行政中心，位于巴拉诺维奇以东50公里的乌沙河畔，距离首都明斯克112公里，市内有历史博物馆，2025年人口数量为15,909人。",
+  "stats": {
+    "人口": "15,909 人（2025年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "涅斯维日 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B6%85%E6%96%AF%E7%BB%B4%E6%97%A5",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-12-003",
+  "name": "布鲁萨尔齐",
+  "alias": "Brusartsi",
+  "level": "city",
+  "parent": "BG-12",
+  "center": [
+    23.0338,
+    43.666
+  ],
+  "status": "草稿",
+  "summary": "布鲁萨尔齐是保加利亚的城镇，位于该国西北部，距离首府蒙塔纳40公里，由蒙塔纳州负责管辖，面积20.84平方公里，海拔高度108米，2010年人口1,308，居民主要信奉东正教。",
+  "stats": {
+    "面积": "20.84 平方千米",
+    "人口": "1,308 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布鲁萨尔齐 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%B2%81%E8%90%A8%E5%B0%94%E9%BD%90",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

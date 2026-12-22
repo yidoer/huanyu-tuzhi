@@ -1,0 +1,48 @@
+{
+  "adcode": "MT-04",
+  "name": "比尔基卡拉",
+  "alias": "Birkirkara",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4657,
+    35.8967
+  ],
+  "status": "草稿",
+  "summary": "比尔基卡拉（Birkirkara）是马耳他的市镇，位于马耳他岛中部。市镇面积2.7平方公里，海拔高度40米，2019年人口数量为24,356人，居民主要信奉罗马天主教。",
+  "stats": {
+    "面积": "2.7 平方公里",
+    "人口": "24,356（2019 年）",
+    "海拔": "40 米",
+    "邮政编码": "BKR"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "比尔基卡拉位于山谷之中，其名字很可能与此有关：单词“Birkirkara”意为“冷水”或“流水”。该地在暴雨时会涨水。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "比尔基卡拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/比尔基卡拉",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-017",
+  "name": "勒滕",
+  "alias": "Løten",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    11.3902,
+    60.8494
+  ],
+  "status": "草稿",
+  "summary": "勒滕（）是挪威的一个市镇，位于内陆郡，行政中心为勒滕村。市镇面积为369平方公里，人口数量为7,282人（2004年），人口密度为每平方公里20人。",
+  "stats": {
+    "面积": "369 平方千米",
+    "人口": "7,282 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "勒滕 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8B%92%E6%BB%95",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

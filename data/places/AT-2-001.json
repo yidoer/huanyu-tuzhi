@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-2-001",
+  "name": "费尔德基兴县",
+  "alias": "Feldkirchen",
+  "level": "city",
+  "parent": "AT-2",
+  "center": [
+    14.007,
+    46.7889
+  ],
+  "status": "草稿",
+  "summary": "费尔德基兴县（）是奥地利克恩顿州的一个县，位于该州的北部。面积558.6平方公里。2001年人口30,273人。县治费尔德基兴。",
+  "stats": {
+    "面积": "558.6 平方千米",
+    "人口": "30,273 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "费尔德基兴县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E5%B0%94%E5%BE%B7%E5%9F%BA%E5%85%B4%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

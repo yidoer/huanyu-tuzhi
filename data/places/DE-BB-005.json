@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BB-005",
+  "name": "易北-埃尔斯特县",
+  "alias": "Elbe-Elster",
+  "level": "city",
+  "parent": "DE-BB",
+  "center": [
+    13.4596,
+    51.6123
+  ],
+  "status": "草稿",
+  "summary": "易北-埃尔斯特县（）是德国勃兰登堡州南部的一个县，首府埃尔斯特河畔黑尔茨贝格。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "易北-埃尔斯特县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%98%93%E5%8C%97-%E5%9F%83%E5%B0%94%E6%96%AF%E7%89%B9%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

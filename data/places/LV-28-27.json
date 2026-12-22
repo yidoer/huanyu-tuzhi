@@ -1,0 +1,59 @@
+{
+  "adcode": "LV-28-27",
+  "name": "雷泽克内市镇",
+  "alias": "Rēzeknes novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    27.215,
+    56.507
+  ],
+  "status": "草稿",
+  "summary": "拉脱维亚东南部的市镇，行政中心为雷泽克内，面积 2,809 平方公里，2021 年人口 32,588 人。2009 年设立，2021 年 7 月 1 日与维利亚尼市镇合并，辖区范围与 2009 年之前的雷泽克内区相同。",
+  "stats": {
+    "行政中心": "雷泽克内",
+    "面积": "2,809 平方公里",
+    "人口": "32,588（2021 年）",
+    "设立": "2009 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "雷泽克内市镇设立于 2009 年。2021 年 7 月 1 日，雷泽克内市镇和维利亚尼市镇合并成新的雷泽克内市镇，新市镇的辖区范围与 2009 年之前的雷泽克内区的范围相同。\n\n市镇的行政中心为雷泽克内市，该市为单独的国家级城市，不在本市镇辖区内。",
+  "timeline": [
+    {
+      "period": "2009年",
+      "event": "雷泽克内市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/雷澤克內市鎮"
+    },
+    {
+      "period": "2021年7月1日",
+      "event": "雷泽克内市镇和维利亚尼市镇合并成新的雷泽克内市镇，范围与 2009 年前的雷泽克内区相同。",
+      "source": "https://zh.wikipedia.org/wiki/雷澤克內市鎮"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雷澤克內市鎮 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/雷澤克內市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

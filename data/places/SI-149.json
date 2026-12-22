@@ -1,0 +1,65 @@
+{
+  "adcode": "SI-149",
+  "name": "拉登齐",
+  "alias": "Radenci",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.0443,
+    46.62
+  ],
+  "status": "草稿",
+  "summary": "拉登齐是斯洛文尼亚东北部波穆尔统计区穆拉河右岸的一个城镇，是著名的温泉小镇，最早可追溯到1436年的书面文件。1833年发现新的矿泉水源后，它逐渐发展成为受欢迎的度假胜地。自1994年以来，它是拉登齐市镇的行政中心和最大聚居地。德语称 Bad Radein。",
+  "stats": {
+    "面积": "3.0 平方公里",
+    "人口": "2142（2012年）",
+    "人口密度": "711 人/平方公里"
+  },
+  "climate": {
+    "柯本气候分类": "Cfb（温带海洋性气候）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1436年",
+      "event": "该地最早见于书面文件。",
+      "source": "https://zh.wikipedia.org/wiki/拉登齊"
+    },
+    {
+      "period": "1833年",
+      "event": "发现新的矿泉水源，此后逐渐发展为受欢迎的温泉度假胜地。",
+      "source": "https://zh.wikipedia.org/wiki/拉登齊"
+    },
+    {
+      "period": "1994年",
+      "event": "成为拉登齐市镇的行政中心和最大聚居地。",
+      "source": "https://zh.wikipedia.org/wiki/拉登齊"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "拉登齐",
+      "url": "https://zh.wikipedia.org/wiki/拉登齊",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

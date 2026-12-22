@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-16-005",
+  "name": "卢卡省",
+  "alias": "Lucca",
+  "level": "city",
+  "parent": "IT-16",
+  "center": [
+    10.4366,
+    44.0052
+  ],
+  "status": "草稿",
+  "summary": "卢卡省 （）是意大利托斯卡纳大区的一个省。面积1,773平方公里，2004年人口372,244人。首府卢卡。下分33市镇。",
+  "stats": {
+    "面积": "1,773 平方千米",
+    "人口": "372,244 人（2004年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢卡省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E5%8D%A1%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

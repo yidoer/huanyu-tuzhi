@@ -1,0 +1,135 @@
+{
+  "adcode": "IT-02",
+  "name": "巴斯利卡塔",
+  "alias": "Basilicata",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    16.0817,
+    40.4998
+  ],
+  "status": "草稿",
+  "summary": "巴西利卡塔亦称卢卡尼亚，位于意大利南部，东西分别与坎帕尼亚、普利亚相邻，南接卡拉布里亚，海岸线分别连接第勒尼安海与塔兰托湾一带的伊奥尼亚海。面积 9,995 平方千米，人口约 57.6 万（2012 年），首府波坦察，下分波坦察与马泰拉两省。境内多山，山地约占全区面积的 47%。",
+  "stats": {
+    "首府": "波坦察",
+    "面积": "9,995 平方千米",
+    "人口": "约 57.59 万（2012 年 10 月）",
+    "下辖省份": "波坦察、马泰拉 2 省",
+    "别称": "卢卡尼亚（Lucania）"
+  },
+  "climate": {
+    "气候类型": "沿海地中海式气候与亚平宁山脉一带的大陆式气候",
+    "总体特征": "全区气候分为两类：沿海地带属地中海式气候，沿亚平宁山脉一带属大陆式气候。境内多山，山地约占全区面积的 47%，平原仅占 1.8%，最大的平原位于辖区南部的伊奥尼亚海沿岸；因所覆土壤多为黏土，加之侵蚀作用，山体滑坡和泥石流时有发生。"
+  },
+  "admin": "",
+  "history": "该区在古罗马时期被称为卢卡尼亚，与位于其北面的布鲁蒂姆地区作为同一政区管理。「卢卡尼亚」一词来源于对生活在该地区的卢卡尼人的称呼，他们大约于公元前 5 世纪来到此地，迫使当地原住民迁入深山，后定居于此，该地区随后作为希腊殖民地而成为大希腊的一部分。此后卢卡尼人卷入与希腊殖民者的对抗，公元前 326 年希腊人请来伊庇鲁斯国王亚历山大协助管理，伊庇鲁斯人由此开始干涉希腊的政务。\n\n据蒂托·李维记载，公元前 298 年卢卡尼人与罗马结盟，罗马势力因此扩展到希腊所辖的殖民地范围，包括维努西亚（公元前 291 年）、帕埃斯图姆（公元前 273 年重建）及他林敦（公元前 272 年重建）。此后卢卡尼人多次站在战败一方，时而与罗马结盟，更多时候在萨姆奈特战争中与罗马交战；公元前 281 年皮洛士登陆意大利时他们第一个宣布支持，皮洛士突然撤离后，经十年战争被迫于公元前 272 年成为罗马附庸。他们的怨恨继续加深，于第二次布匿战争（公元前 216 年）期间支持汉尼拔，卢卡尼亚在几场战役中受到严重破坏，自此未能复苏；同盟者战争（公元前 90 年至前 88 年）中与萨谟奈人合作对抗罗马，成为对卢卡尼人的最后打击。",
+  "timeline": [
+    {
+      "period": "约公元前 5 世纪",
+      "event": "卢卡尼人来到此地，迫使当地原住民迁入深山并定居。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    },
+    {
+      "period": "公元前 326 年",
+      "event": "希腊人请伊庇鲁斯国王亚历山大协助管理，伊庇鲁斯人开始干涉希腊政务。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    },
+    {
+      "period": "公元前 298 年",
+      "event": "据蒂托·李维记载，卢卡尼人与罗马结盟，罗马势力扩展至希腊殖民地范围。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    },
+    {
+      "period": "公元前 281 年",
+      "event": "皮洛士登陆意大利，卢卡尼人成为第一个宣布支持他的部落。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    },
+    {
+      "period": "公元前 272 年",
+      "event": "皮洛士撤离后，卢卡尼人经十年战争被迫成为罗马附庸。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    },
+    {
+      "period": "公元前 216 年",
+      "event": "第二次布匿战争期间卢卡尼人支持汉尼拔，地区在交战中受到严重破坏。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    }
+  ],
+  "layout": "全区面积 9,995 平方千米，人口密度约 60 人/平方千米。区内多山，山地约占 47%，多由亚平宁山脉南段的山系分支构成，主要山峰有多尔切多梅峰（2,267 米）、波里诺峰（2,248 米）、帕帕峰（2,000 米）和塞拉内塔峰（1,472 米），西北角另有一座死火山乌尔图雷峰（海拔 1,836 米）。平原仅占全区面积的 1.8%，最大的平原位于南部伊奥尼亚海沿岸。大区首府为波坦察，区内分波坦察和马泰拉两省。农业以栽种小麦、马铃薯为主，兼有养牛；因山地阻隔，对外联系长期落后，自千禧年以来陆续发展出工业园区，有汽车、石油和机械生产。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "多尔切多梅峰",
+      "level": "山峰",
+      "where": "亚平宁山脉南段",
+      "desc": "海拔 2,267 米，为巴西利卡塔全区的最高峰。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    },
+    {
+      "name": "波里诺峰",
+      "level": "山峰",
+      "where": "波里诺山",
+      "desc": "海拔 2,248 米，区内第二高峰。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    },
+    {
+      "name": "乌尔图雷峰",
+      "level": "死火山",
+      "where": "大区西北角",
+      "desc": "海拔 1,836 米的死火山，位于大区西北角。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    },
+    {
+      "name": "波坦察",
+      "level": "首府城市",
+      "where": "大区中部",
+      "desc": "大区首府，波坦察省省会。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    },
+    {
+      "name": "马泰拉",
+      "level": "城市",
+      "where": "大区东部",
+      "desc": "马泰拉省省会，与大区首府波坦察并列为区内两省之一。",
+      "source": "https://zh.wikipedia.org/wiki/巴西利卡塔大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-02-001",
+      "name": "马泰拉省"
+    },
+    {
+      "adcode": "IT-02-002",
+      "name": "波坦察省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴西利卡塔大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴西利卡塔大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

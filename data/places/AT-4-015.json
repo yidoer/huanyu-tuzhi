@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-4-015",
+  "name": "乌尔法尔城郊县",
+  "alias": "Urfahr-Umgebung",
+  "level": "city",
+  "parent": "AT-4",
+  "center": [
+    14.2713,
+    48.4202
+  ],
+  "status": "草稿",
+  "summary": "乌尔法尔城郊县（）是奥地利上奥地利州所辖的一个县。总面积649.3平方公里，总人口77742，人口密度120人/平方公里（2001年）。",
+  "stats": {
+    "面积": "649.3 平方千米",
+    "人口": "77,742 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌尔法尔城郊县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%B0%94%E6%B3%95%E5%B0%94%E5%9F%8E%E9%83%8A%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

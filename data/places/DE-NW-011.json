@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-011",
+  "name": "恩讷珀-鲁尔县",
+  "alias": "Ennepe-Ruhr-Kreis",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    7.324,
+    51.3468
+  ],
+  "status": "草稿",
+  "summary": "恩讷珀-鲁尔县（Ennepe-Ruhr-Kreis；得名于恩讷珀河和鲁尔河）是德国北莱茵-威斯特法伦州中部的一个县，隶属于阿恩斯贝格行政区，首府施韦尔姆。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "恩讷珀-鲁尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%81%A9%E8%AE%B7%E7%8F%80-%E9%B2%81%E5%B0%94%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

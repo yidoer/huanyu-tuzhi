@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-8-011",
+  "name": "阿堡",
+  "alias": "Sveitarfélagið Árborg",
+  "level": "city",
+  "parent": "IS-8",
+  "center": [
+    -21.0643,
+    63.8911
+  ],
+  "status": "草稿",
+  "summary": "阿堡（，）是冰岛南部区的市镇。市镇面积为158平方公里，人口数量为11,239人（2023年）。该市镇成立于1998年，为冰岛南部最大的市镇。",
+  "stats": {
+    "面积": "158 平方千米",
+    "人口": "11,239 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

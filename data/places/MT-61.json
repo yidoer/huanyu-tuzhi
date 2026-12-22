@@ -1,0 +1,60 @@
+{
+  "adcode": "MT-61",
+  "name": "沙拉",
+  "alias": "Xagħra",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.5478,
+    35.8854
+  ],
+  "status": "草稿",
+  "summary": "沙拉（Xagħra）是戈佐岛中北部的市镇，位于首府维多利亚东北，面积7.6平方公里，2014年人口4,886人，为戈佐岛人口第二多的市镇。该地是戈佐岛最早有人定居的地方之一，境内有建于公元前3600年的季甘蒂亚神庙。",
+  "stats": {
+    "面积": "7.6 平方公里",
+    "人口": "4,886（2014 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "沙拉为戈佐岛上最早有人定居的地方之一，是建于公元前3600年的季甘蒂亚神庙所在地。",
+  "timeline": [
+    {
+      "period": "约公元前3600年",
+      "event": "季甘蒂亚神庙建成，该地成为戈佐岛最早有人定居的地方之一",
+      "source": "https://zh.wikipedia.org/wiki/沙拉 (马耳他)"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "季甘蒂亚神庙",
+      "level": "史前神庙",
+      "where": "沙拉境内",
+      "desc": "建于公元前3600年的巨石神庙，是戈佐岛最早有人定居的证据之一。",
+      "source": "https://zh.wikipedia.org/wiki/沙拉 (马耳他)"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沙拉 (马耳他) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沙拉_(马耳他)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

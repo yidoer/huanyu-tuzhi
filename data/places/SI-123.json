@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-123",
+  "name": "纳克洛",
+  "alias": "Naklo",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.2964,
+    46.2916
+  ],
+  "status": "草稿",
+  "summary": "纳克洛是斯洛文尼亚西北部纳克洛市镇的最大城镇及行政中心，毗邻克拉尼。城镇面积3.9平方公里，海拔407米，2002年人口1,717人。主要经济活动是农业和旅游业。",
+  "stats": {
+    "面积": "3.9 平方公里",
+    "人口": "1717（2002年）",
+    "海拔": "407 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "纳克洛",
+      "url": "https://zh.wikipedia.org/wiki/纳克洛",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

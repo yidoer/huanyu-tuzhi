@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-MA-002",
+  "name": "新松奇",
+  "alias": "Nowy Sącz",
+  "level": "city",
+  "parent": "PL-MA",
+  "center": [
+    20.7047,
+    49.6075
+  ],
+  "status": "草稿",
+  "summary": "新松奇（，；；；）是波兰小波兰省的一个城市，约有8万名居民，是该省第三大城。在第一次瓜分波兰至1918年间，新松奇被哈布斯堡君主国底下的加利西亚王国统治，德语名为“新桑德茨”（）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "新松奇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%9D%BE%E5%A5%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

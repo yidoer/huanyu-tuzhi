@@ -1,0 +1,59 @@
+{
+  "adcode": "LV-041",
+  "name": "叶尔加瓦市镇",
+  "alias": "Jelgavas novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    23.704,
+    56.5935
+  ],
+  "status": "草稿",
+  "summary": "叶尔加瓦市镇是拉脱维亚的市镇，位于该国中部，行政中心为叶尔加瓦。市镇面积 1,604.1 平方公里，2021 年人口 31,696 人。市镇设立于 2009 年，2021 年 7 月 1 日奥佐尔涅基市镇并入。",
+  "stats": {
+    "行政中心": "叶尔加瓦（独立的国家级城市，不在市镇管辖范围内）",
+    "面积": "1,604.1 平方千米",
+    "人口": "31,696（2021 年）",
+    "设立": "2009 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "叶尔加瓦市镇设立于 2009 年。2021 年 7 月 1 日，奥佐尔涅基市镇合并至叶尔加瓦市镇；合并后的叶尔加瓦市镇与 2009 年之前的叶尔加瓦区范围一致。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "叶尔加瓦市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/叶尔加瓦市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "奥佐尔涅基市镇合并至叶尔加瓦市镇，合并后的范围与 2009 年之前的叶尔加瓦区一致。",
+      "source": "https://zh.wikipedia.org/wiki/叶尔加瓦市镇"
+    }
+  ],
+  "layout": "叶尔加瓦市镇位于拉脱维亚中部，行政中心为叶尔加瓦；叶尔加瓦是独立的国家级城市，不在本市镇的管辖范围之内。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "叶尔加瓦市镇",
+      "url": "https://zh.wikipedia.org/wiki/叶尔加瓦市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

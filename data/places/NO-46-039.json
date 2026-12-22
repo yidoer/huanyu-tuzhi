@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-039",
+  "name": "于尔维克",
+  "alias": "Ulvik",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    7.1818,
+    60.6096
+  ],
+  "status": "草稿",
+  "summary": "于尔维克（）是挪威的一个市镇，位于韦斯特兰郡，行政中心为于尔维克村。市镇面积为722平方公里，人口数量为1,080人（2020年），人口密度为每平方公里1.6人。",
+  "stats": {
+    "面积": "722 平方千米",
+    "人口": "1,080 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "于尔维克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%8E%E5%B0%94%E7%BB%B4%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

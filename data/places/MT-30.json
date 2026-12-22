@@ -1,0 +1,54 @@
+{
+  "adcode": "MT-30",
+  "name": "梅利哈",
+  "alias": "Mellieħa",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.3562,
+    35.9621
+  ],
+  "status": "草稿",
+  "summary": "梅利哈（il-Mellieħa）是马耳他的市镇，位于马耳他岛西北端。市镇面积22.6平方公里，2019年人口数量为11,389人，主要经济活动有旅游业。",
+  "stats": {
+    "面积": "22.6 平方公里",
+    "人口": "11,389（2019 年）",
+    "邮政编码": "MLH"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅利哈 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E5%88%A9%E5%93%88",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "梅利哈 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梅利哈",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,47 @@
+{
+  "adcode": "RO-26",
+  "name": "伊尔福夫县",
+  "alias": "Ilfov",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    26.1388,
+    44.5108
+  ],
+  "status": "草稿",
+  "summary": "伊尔福夫县环绕罗马尼亚首都布加勒斯特，首府即设在布加勒斯特。面积 1,583 平方公里，人口 542,704 人（2021 年）。",
+  "stats": {
+    "首府": "布加勒斯特",
+    "面积": "1,583 平方公里",
+    "人口": "542,704（2021 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县不设市，下辖 8 镇、31 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊爾福夫縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伊爾福夫縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

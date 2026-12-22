@@ -1,0 +1,43 @@
+{
+  "adcode": "CH-BL-004",
+  "name": "利斯塔尔",
+  "alias": "Liestal",
+  "level": "city",
+  "parent": "CH-BL",
+  "center": [
+    7.726,
+    47.4861
+  ],
+  "status": "草稿",
+  "summary": "利斯塔尔（，；旧作；，），瑞士西北部城市，巴塞尔乡村州的首府，位于巴塞尔东南15公里处，是巴塞尔城市群的一部分。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利斯塔尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%A9%E6%96%AF%E5%A1%94%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

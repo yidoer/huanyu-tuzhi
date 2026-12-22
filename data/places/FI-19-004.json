@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-19-004",
+  "name": "科斯基",
+  "alias": "Koski Tl",
+  "level": "city",
+  "parent": "FI-19",
+  "center": [
+    23.1271,
+    60.6616
+  ],
+  "status": "草稿",
+  "summary": "科斯基（）是芬兰西南部芬兰本部区的市镇，始建于1869年，面积192.41平方公里，2013年人口2,447，人口密度为每平方公里12.78人。",
+  "stats": {
+    "面积": "192.41 平方千米",
+    "人口": "2,447 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科斯基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%96%AF%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

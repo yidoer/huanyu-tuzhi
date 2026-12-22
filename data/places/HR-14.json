@@ -1,0 +1,233 @@
+{
+  "adcode": "HR-14",
+  "name": "奥西耶克-巴拉尼亚县",
+  "alias": "Osijek-Baranja",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    18.4495,
+    45.5579
+  ],
+  "status": "草稿",
+  "summary": "奥西耶克-巴拉尼亚县是克罗地亚东北部的一个县，北邻匈牙利，南为塞尔维亚，首府奥西耶克，属巴兰尼亚地区的一部分。正文记面积 4,155 平方公里、2001 年人口 330,506 人；下分七市、三十五镇。",
+  "stats": {
+    "首府": "奥西耶克",
+    "面积": "4,155 平方千米",
+    "人口": "330,506（2001 年）；信息框作 305,032（2011 年）",
+    "下辖": "七市、三十五镇",
+    "县议会": "51 席"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于克罗地亚东北部，北邻匈牙利、南为塞尔维亚，是巴兰尼亚地区的一部分。全县下分七市、三十五镇，县议会有 51 席。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "纳希采城堡",
+      "level": "城堡",
+      "where": "纳希采",
+      "desc": "条目信息框的县景照片即纳希采城堡（Našice dvorac），图片说明作「纳希采城堡」。",
+      "source": "https://zh.wikipedia.org/wiki/奧西耶克-巴拉尼亞縣"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-14-001",
+      "name": "贝利马纳斯蒂尔"
+    },
+    {
+      "adcode": "HR-14-002",
+      "name": "贝利什切"
+    },
+    {
+      "adcode": "HR-14-003",
+      "name": "下米霍利亚茨"
+    },
+    {
+      "adcode": "HR-14-004",
+      "name": "纳希采"
+    },
+    {
+      "adcode": "HR-14-005",
+      "name": "奥西耶克"
+    },
+    {
+      "adcode": "HR-14-006",
+      "name": "瓦尔波沃"
+    },
+    {
+      "adcode": "HR-14-007",
+      "name": "贾科沃"
+    },
+    {
+      "adcode": "HR-14-008",
+      "name": "Općina Antunovac"
+    },
+    {
+      "adcode": "HR-14-009",
+      "name": "Općina Bilje"
+    },
+    {
+      "adcode": "HR-14-010",
+      "name": "Općina Bizovac"
+    },
+    {
+      "adcode": "HR-14-011",
+      "name": "Općina Darda"
+    },
+    {
+      "adcode": "HR-14-012",
+      "name": "Općina Donja Motičina"
+    },
+    {
+      "adcode": "HR-14-013",
+      "name": "Općina Draž"
+    },
+    {
+      "adcode": "HR-14-014",
+      "name": "Općina Drenje"
+    },
+    {
+      "adcode": "HR-14-015",
+      "name": "Općina Erdut"
+    },
+    {
+      "adcode": "HR-14-016",
+      "name": "Općina Ernestinovo"
+    },
+    {
+      "adcode": "HR-14-017",
+      "name": "Općina Feričanci"
+    },
+    {
+      "adcode": "HR-14-018",
+      "name": "Općina Gorjani"
+    },
+    {
+      "adcode": "HR-14-019",
+      "name": "Općina Jagodnjak"
+    },
+    {
+      "adcode": "HR-14-020",
+      "name": "Općina Kneževi Vinogradi"
+    },
+    {
+      "adcode": "HR-14-021",
+      "name": "Općina Koška"
+    },
+    {
+      "adcode": "HR-14-022",
+      "name": "Općina Levanjska Varoš"
+    },
+    {
+      "adcode": "HR-14-023",
+      "name": "Općina Magdenovac"
+    },
+    {
+      "adcode": "HR-14-024",
+      "name": "Općina Marijanci"
+    },
+    {
+      "adcode": "HR-14-025",
+      "name": "Općina Petlovac"
+    },
+    {
+      "adcode": "HR-14-026",
+      "name": "Općina Petrijevci"
+    },
+    {
+      "adcode": "HR-14-027",
+      "name": "Općina Podgorač"
+    },
+    {
+      "adcode": "HR-14-028",
+      "name": "Općina Podravska Moslavina"
+    },
+    {
+      "adcode": "HR-14-029",
+      "name": "Općina Popovac"
+    },
+    {
+      "adcode": "HR-14-030",
+      "name": "Općina Punitovci"
+    },
+    {
+      "adcode": "HR-14-031",
+      "name": "Općina Satnica Đakovačka"
+    },
+    {
+      "adcode": "HR-14-032",
+      "name": "Općina Semeljci"
+    },
+    {
+      "adcode": "HR-14-033",
+      "name": "Općina Strizivojna"
+    },
+    {
+      "adcode": "HR-14-034",
+      "name": "特尔纳瓦"
+    },
+    {
+      "adcode": "HR-14-035",
+      "name": "Općina Viljevo"
+    },
+    {
+      "adcode": "HR-14-036",
+      "name": "Općina Viškovci"
+    },
+    {
+      "adcode": "HR-14-037",
+      "name": "Općina Vladislavci"
+    },
+    {
+      "adcode": "HR-14-038",
+      "name": "Općina Vuka"
+    },
+    {
+      "adcode": "HR-14-039",
+      "name": "切米纳克"
+    },
+    {
+      "adcode": "HR-14-040",
+      "name": "Općina Čepin"
+    },
+    {
+      "adcode": "HR-14-041",
+      "name": "Općina Đurđenovac"
+    },
+    {
+      "adcode": "HR-14-042",
+      "name": "Općina Šodolovci"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥西耶克-巴拉尼亚县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奧西耶克-巴拉尼亞縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

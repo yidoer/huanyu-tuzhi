@@ -1,0 +1,54 @@
+{
+  "adcode": "UA-05",
+  "name": "文尼察州",
+  "alias": "Vinnytsia Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    28.6855,
+    48.9206
+  ],
+  "status": "草稿",
+  "summary": "文尼察州位于乌克兰西部，州府为文尼察，南边与摩尔多瓦接壤。全州面积 26,513 平方公里，2022 年人口 1,509,515 人，面积在乌克兰各州中列第 12 位。该州设立于 1932 年 2 月 27 日。",
+  "stats": {
+    "州府": "文尼察",
+    "面积": "26,513 平方公里",
+    "人口": "1,509,515（2022 年）",
+    "设立": "1932 年 2 月 27 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "文尼察州设立于 1932 年 2 月 27 日。",
+  "timeline": [
+    {
+      "period": "1932年2月27日",
+      "event": "文尼察州设立。",
+      "source": "https://zh.wikipedia.org/wiki/文尼察州"
+    }
+  ],
+  "layout": "2020 年 7 月 18 日乌克兰行政区划改革后，文尼察州划分为 6 个区：海辛区、赫米利尼克区、莫希利夫-波迪利斯基区、图利钦区、文尼察区、日梅林卡区，每个区再划分为若干市镇。2020 年 7 月以前，全州划分为 27 个区和 6 个州辖市。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "文尼察州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/文尼察州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

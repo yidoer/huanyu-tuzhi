@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-38-015",
+  "name": "波什格伦",
+  "alias": "Porsgrunn",
+  "level": "city",
+  "parent": "NO-38",
+  "center": [
+    9.7594,
+    59.1183
+  ],
+  "status": "草稿",
+  "summary": "波什格伦（）是挪威泰勒马克郡的市镇，行政中心为波什格伦市。市镇面积为164.45平方公里，人口数量为37,056人（2023年），人口密度为每平方公里230.5人。",
+  "stats": {
+    "面积": "164.45 平方千米",
+    "人口": "37,056 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波什格伦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E4%BB%80%E6%A0%BC%E4%BC%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

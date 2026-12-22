@@ -1,0 +1,56 @@
+{
+  "adcode": "SI-118",
+  "name": "摩拉夫切市镇",
+  "alias": "Moravce",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.7576,
+    46.1345
+  ],
+  "status": "草稿",
+  "summary": "摩拉夫切市镇是斯洛文尼亚中部的一个市镇，行政中心为摩拉夫切。市镇面积61.4平方公里，海拔165米，受大陆性气候影响，2018年人口5,354人。该市镇设立于1994年。",
+  "stats": {
+    "面积": "61.4 平方公里",
+    "人口": "5354（2018年）",
+    "海拔": "165 米"
+  },
+  "climate": {
+    "类型": "大陆性气候"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1994年",
+      "event": "摩拉夫切市镇设立",
+      "source": "https://zh.wikipedia.org/wiki/摩拉夫切市鎮"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "摩拉夫切市鎮",
+      "url": "https://zh.wikipedia.org/wiki/摩拉夫切市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Moravce"
+}

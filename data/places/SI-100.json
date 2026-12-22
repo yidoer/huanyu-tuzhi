@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-100",
+  "name": "卢切市镇",
+  "alias": "Luce",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.7278,
+    46.3557
+  ],
+  "status": "草稿",
+  "summary": "卢切市镇是斯洛文尼亚北部的一个市镇，行政中心为卢切。市镇面积109.5平方公里，2002年人口1609人。",
+  "stats": {
+    "面积": "109.5 平方公里",
+    "人口": "1609（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卢切市镇",
+      "url": "https://zh.wikipedia.org/wiki/卢切市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Luce"
+}

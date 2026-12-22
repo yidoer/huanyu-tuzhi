@@ -1,0 +1,78 @@
+{
+  "adcode": "EE-44",
+  "name": "东维鲁县",
+  "alias": "Ida-Viru maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    27.3482,
+    59.2177
+  ],
+  "status": "草稿",
+  "summary": "东维鲁县是爱沙尼亚东北部的一个县，东接俄罗斯，南傍佩普西湖，北临芬兰湾。面积 2,971.55 平方千米，2021 年人口 133,888 人。首府约赫维。全县划分为 7 个市镇，其中 4 个为城市型、3 个为乡村型。",
+  "stats": {
+    "首府": "约赫维",
+    "面积": "2,971.55 平方千米",
+    "人口": "133,888（2021 年）",
+    "位置": "东接俄罗斯，南傍佩普西湖，北临芬兰湾",
+    "市镇数": "7（4 个城市型、3 个乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "东维鲁县位于爱沙尼亚东北部，东接俄罗斯，南傍佩普西湖，北临芬兰湾，首府为约赫维。全县划分为 7 个市镇，其中 4 个为城市型（科赫特拉-耶尔韦、纳尔瓦、纳尔瓦约埃苏、锡拉迈埃），3 个为乡村型（阿卢塔古塞、约赫维、吕加努塞）。2018 年纳尔瓦市镇人口 58,610 人，为县内人口最多的市镇；科赫特拉-耶尔韦人口 35,395 人，密度达每平方千米 907.6 人。2025 年 11 月 28 日，原托伊拉市镇并入约赫维市镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "赫尔曼城堡",
+      "level": "城堡",
+      "where": "纳尔瓦",
+      "desc": "条目地标图集收录的纳尔瓦城堡。",
+      "source": "https://zh.wikipedia.org/wiki/东维鲁县"
+    },
+    {
+      "name": "乌利亚斯泰湖",
+      "level": "湖泊",
+      "where": "东维鲁县",
+      "desc": "条目地标图集收录的湖泊。",
+      "source": "https://zh.wikipedia.org/wiki/东维鲁县"
+    },
+    {
+      "name": "梅埃塔古塞庄园",
+      "level": "庄园",
+      "where": "梅埃塔古塞",
+      "desc": "条目地标图集收录的庄园主楼。",
+      "source": "https://zh.wikipedia.org/wiki/东维鲁县"
+    },
+    {
+      "name": "锡拉迈埃市政厅",
+      "level": "市政建筑",
+      "where": "锡拉迈埃",
+      "desc": "条目地标图集收录的市政厅。",
+      "source": "https://zh.wikipedia.org/wiki/东维鲁县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "东维鲁县",
+      "url": "https://zh.wikipedia.org/wiki/东维鲁县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

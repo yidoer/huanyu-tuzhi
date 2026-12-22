@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-84-016",
+  "name": "格里布斯考市镇",
+  "alias": "Gribskov",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    12.2368,
+    56.0493
+  ],
+  "status": "草稿",
+  "summary": "格里布斯考市镇（）是丹麦的一个市镇，位于西兰岛东北部，北隔卡特加特海峡与瑞典相望。属首都大区。面积280平方公里，2009年人口40,627人。",
+  "stats": {
+    "面积": "280 平方千米",
+    "人口": "40,627 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格里布斯考市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E9%87%8C%E5%B8%83%E6%96%AF%E8%80%83%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

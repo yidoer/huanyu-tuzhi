@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-07-003",
+  "name": "多多尼",
+  "alias": "Dodoni",
+  "level": "city",
+  "parent": "GR-07",
+  "center": [
+    20.7655,
+    39.4662
+  ],
+  "status": "草稿",
+  "summary": "多多尼（）是希腊伊庇鲁斯大区约阿尼纳专区的市镇及同名村庄，行政中心为圣基里亚基村。市镇面积为657.5平方公里，2021年人口数量为7,199人。",
+  "stats": {
+    "面积": "657.5 平方千米",
+    "人口": "7,199 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多多尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%A4%9A%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "GB-WLS-016",
+  "name": "彭布罗克郡",
+  "alias": "Pembrokeshire",
+  "level": "city",
+  "parent": "GB-WLS",
+  "center": [
+    -4.8859,
+    51.8536
+  ],
+  "status": "草稿",
+  "summary": "彭布罗克郡（；）是英国威尔士西南部的一个郡，东面与卡马森郡接壤，东北与开雷迪吉昂接壤，北面为爱尔兰海，南面为凯尔特海，首府为哈弗福韦斯特，面积共1,590平方公里，人口为122,400人。",
+  "stats": {
+    "面积": "1,590 平方千米",
+    "人口": "122,400 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "彭布罗克郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BD%AD%E5%B8%83%E7%BD%97%E5%85%8B%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

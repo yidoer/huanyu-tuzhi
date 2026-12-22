@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-HB-008",
+  "name": "豪伊杜索博斯洛区",
+  "alias": "Hajdúszoboszló",
+  "level": "city",
+  "parent": "HU-HB",
+  "center": [
+    21.298,
+    47.4617
+  ],
+  "status": "草稿",
+  "summary": "豪伊杜索博斯洛区（），是匈牙利豪伊杜-比豪尔州的一个区，总面积732.65平方公里，总人口43,061人（2011年），人口密度59人/平方公里。",
+  "stats": {
+    "面积": "732.65 平方千米",
+    "人口": "43,061 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "豪伊杜索博斯洛区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B1%AA%E4%BC%8A%E6%9D%9C%E7%B4%A2%E5%8D%9A%E6%96%AF%E6%B4%9B%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

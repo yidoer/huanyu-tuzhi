@@ -1,0 +1,63 @@
+{
+  "adcode": "UA-35",
+  "name": "基洛沃赫拉德州",
+  "alias": "Kirovohrad Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    32.0819,
+    48.4723
+  ],
+  "status": "草稿",
+  "summary": "基洛夫格勒州位于乌克兰地理中心，又译基洛沃赫拉德州。面积 24,588 平方公里，2021 年人口 920,128 人，面积列第 15 位、人口第 25 位。州府为克罗皮夫尼茨基（1934 年至 2016 年称基洛夫格勒）。",
+  "stats": {
+    "州府": "克罗皮夫尼茨基（1934—2016 年称基洛夫格勒）",
+    "面积": "24,588 平方公里（第 15 位）",
+    "人口": "920,128（2021 年，第 25 位）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "根据 1756 年的乌克兰哥萨克名册，在克里米亚汗国频繁袭扰引发的激烈冲突背景下，当时约有 3,000 名哥萨克家庭成员居住在这一现代区域的领土上。19 世纪时，赫尔松省的数个县位于此地；该现代行政区划设立于 1939 年。\n\n2019 年，作为去共产主义化政策的一部分，乌克兰宪法法院同意将基洛夫格勒州改名成克罗皮夫尼茨基州（Кропивницька область），但至今仍未落实。",
+  "timeline": [
+    {
+      "period": "19世纪",
+      "event": "赫尔松省的数个县位于此地。",
+      "source": "https://zh.wikipedia.org/wiki/基洛夫格勒州"
+    },
+    {
+      "period": "1939年",
+      "event": "该现代行政区划设立。",
+      "source": "https://zh.wikipedia.org/wiki/基洛夫格勒州"
+    },
+    {
+      "period": "2019年",
+      "event": "作为去共产主义化政策的一部分，乌克兰宪法法院同意将州名改为克罗皮夫尼茨基州，但至今仍未落实。",
+      "source": "https://zh.wikipedia.org/wiki/基洛夫格勒州"
+    }
+  ],
+  "layout": "2020 年 7 月 18 日乌克兰行政区划改革后，基洛夫格勒州划分为 4 个区：霍洛瓦尼夫斯克区、克罗皮夫尼茨基区、新乌克兰卡区、亚历山德里亚区，每个区再划分为若干市镇。2020 年 7 月以前，全州划分为 21 个区和 4 个州辖市。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基洛夫格勒州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/基洛夫格勒州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

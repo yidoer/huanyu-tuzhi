@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-05-004",
+  "name": "摩德纳省",
+  "alias": "Modena",
+  "level": "city",
+  "parent": "IT-05",
+  "center": [
+    10.8926,
+    44.5367
+  ],
+  "status": "草稿",
+  "summary": "摩德纳省（）是意大利艾米利亚-罗马涅大区的一个省。面积2,688平方公里，2005年人口659,925人。首府摩德纳。下分48市镇。",
+  "stats": {
+    "面积": "2,688 平方千米",
+    "人口": "659,925 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "摩德纳省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%91%A9%E5%BE%B7%E7%BA%B3%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

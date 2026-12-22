@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-4-009",
+  "name": "佩尔格县",
+  "alias": "Perg",
+  "level": "city",
+  "parent": "AT-4",
+  "center": [
+    14.7391,
+    48.2757
+  ],
+  "status": "草稿",
+  "summary": "佩尔格县（）是奥地利上奥地利州所辖的一个县。总面积611.9平方公里，总人口63955，人口密度105人/平方公里（2001年）。",
+  "stats": {
+    "面积": "611.9 平方千米",
+    "人口": "63,955 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "佩尔格县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%B0%94%E6%A0%BC%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

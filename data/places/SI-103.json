@@ -1,0 +1,61 @@
+{
+  "adcode": "SI-103",
+  "name": "马科莱",
+  "alias": "Makole",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.6748,
+    46.3158
+  ],
+  "status": "草稿",
+  "summary": "马科莱是斯洛文尼亚东北部马科莱市镇的聚居地及行政中心，位于德拉维尼亚河谷地，属下施蒂里亚传统地区。面积1.02平方公里，2019年人口221人，海拔250米。",
+  "stats": {
+    "面积": "1.02 平方公里",
+    "人口": "221（2019年）",
+    "海拔": "250 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "马科莱在可追溯到1375年的书面文件中首次被提及，并被授予市场权利。",
+  "timeline": [
+    {
+      "period": "1375年",
+      "event": "马科莱首次见于书面文件，并获授市场权利",
+      "source": "https://zh.wikipedia.org/wiki/马科莱"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣安德鲁堂区教堂",
+      "level": "宗教建筑",
+      "where": "马科莱",
+      "desc": "献给圣安德鲁，属天主教马里博尔总教区；哥特式建筑，最早于1441年被提及，18世纪重新设计为巴洛克风格。",
+      "source": "https://zh.wikipedia.org/wiki/马科莱"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "马科莱",
+      "url": "https://zh.wikipedia.org/wiki/马科莱",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

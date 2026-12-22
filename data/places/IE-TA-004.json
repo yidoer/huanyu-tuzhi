@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-TA-004",
+  "name": "瑟勒斯",
+  "alias": "Thurles",
+  "level": "city",
+  "parent": "IE-TA",
+  "center": [
+    -7.8305,
+    52.7543
+  ],
+  "status": "草稿",
+  "summary": "瑟勒斯（；）是位于爱尔兰共和国蒂珀雷里郡的一座小镇。瑟勒斯有着悠久的历史，在古代时这里就有人生活。2011年时，瑟勒斯都市区有人口7,933人。",
+  "stats": {
+    "人口": "7,933 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瑟勒斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%91%9F%E5%8B%92%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

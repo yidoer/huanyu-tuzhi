@@ -1,0 +1,56 @@
+{
+  "adcode": "MK-75",
+  "name": "瓦西莱沃市镇",
+  "alias": "Vasilevo",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.6438,
+    41.5452
+  ],
+  "status": "草稿",
+  "summary": "瓦西莱沃市镇是北马其顿的一个市镇，属东南统计区，行政中心为瓦西莱沃村。市镇总面积 230.4 平方公里，2019 年人口 14,256 人，西北为拉多维什市镇，南毗斯特鲁米察市镇。",
+  "stats": {
+    "面积": "230.4 平方公里",
+    "人口": "14,256（2019 年）",
+    "统计区": "东南统计区",
+    "行政中心": "瓦西莱沃村"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇行政中心设在瓦西莱沃村。条目所列相邻单位为：西北面是拉多维什市镇，东北面是贝罗沃市镇，东南面是博西洛沃市镇，南毗斯特鲁米察市镇，西接孔切市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦西莱沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E8%A5%BF%E8%8E%B1%E6%B2%83%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "瓦西莱沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦西莱沃市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Vasilevo"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-13-022",
+  "name": "特里卡拉",
+  "alias": "Trikala",
+  "level": "city",
+  "parent": "GR-13",
+  "center": [
+    21.7313,
+    39.5893
+  ],
+  "status": "草稿",
+  "summary": "特里卡拉（）是希腊色萨利大区特里卡拉专区的市镇，为该专区的首府。市镇面积为607.59平方公里，2021年人口数量为78,605人。",
+  "stats": {
+    "面积": "607.59 平方千米",
+    "人口": "78,605 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "特里卡拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E5%8D%A1%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

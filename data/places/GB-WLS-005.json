@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-WLS-005",
+  "name": "卡马森郡",
+  "alias": "Carmarthenshire",
+  "level": "city",
+  "parent": "GB-WLS",
+  "center": [
+    -4.1579,
+    51.9058
+  ],
+  "status": "草稿",
+  "summary": "卡马森郡（，），是英国威尔士西南的一个单一管理区。卡马森郡为威尔士历史上的13个郡之一。3个主要城镇为卡马森、拉内利、亚曼福特。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡马森郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E9%A9%AC%E6%A3%AE%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

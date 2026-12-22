@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-LI-016",
+  "name": "马斯特里赫特",
+  "alias": "Maastricht",
+  "level": "city",
+  "parent": "NL-LI",
+  "center": [
+    5.6995,
+    50.853
+  ],
+  "status": "草稿",
+  "summary": "马斯特里赫特（，；，）是位于荷兰东南部林堡省的一座城市和市镇，也是该省的首府，人口约12万人。城市位于在默兹河（荷兰语为马斯河） 在荷兰的东南部比利时列日和德国阿亨之间。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马斯特里赫特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%96%AF%E7%89%B9%E9%87%8C%E8%B5%AB%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

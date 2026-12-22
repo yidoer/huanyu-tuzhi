@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-03-010",
+  "name": "沃尔奇多尔",
+  "alias": "Valchi Dol",
+  "level": "city",
+  "parent": "BG-03",
+  "center": [
+    27.4893,
+    43.471
+  ],
+  "status": "草稿",
+  "summary": "沃尔奇多尔（）是保加利亚东北部瓦尔纳州沃尔奇多尔市镇的城镇及行政中心，距离州府瓦尔纳55公里，海拔高度270米，受大陆性气候影响，2009年人口3,460，居民主要信奉东正教。",
+  "stats": {
+    "人口": "3,460 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "沃尔奇多尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E5%B0%94%E5%A5%87%E5%A4%9A%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

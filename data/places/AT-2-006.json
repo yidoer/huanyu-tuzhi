@@ -1,0 +1,45 @@
+{
+  "adcode": "AT-2-006",
+  "name": "斯皮特安德劳县",
+  "alias": "Spittal an der Drau",
+  "level": "city",
+  "parent": "AT-2",
+  "center": [
+    13.2722,
+    46.8991
+  ],
+  "status": "草稿",
+  "summary": "德劳河畔施皮塔尔县（）是奥地利克恩顿州的一个县，位于该州的西北部。面积2,763.99平方公里，是奥地利面积第二大的县。",
+  "stats": {
+    "面积": "2,764 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德劳河畔施皮塔尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%8A%B3%E6%B2%B3%E7%95%94%E6%96%BD%E7%9A%AE%E5%A1%94%E5%B0%94%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

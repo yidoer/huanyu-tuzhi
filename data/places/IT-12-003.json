@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-12-003",
+  "name": "比耶拉省",
+  "alias": "Biella",
+  "level": "city",
+  "parent": "IT-12",
+  "center": [
+    8.0948,
+    45.5823
+  ],
+  "status": "草稿",
+  "summary": "比耶拉省（）是意大利皮埃蒙特大区的一个省。面积913平方公里，2017年年中人口178,551人。首府比耶拉。下分74市镇。",
+  "stats": {
+    "面积": "913 平方千米",
+    "人口": "178,551 人（2017年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "比耶拉省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E8%80%B6%E6%8B%89%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-11-002",
+  "name": "伊塞尔尼亚省",
+  "alias": "Isernia",
+  "level": "city",
+  "parent": "IT-11",
+  "center": [
+    14.2496,
+    41.6494
+  ],
+  "status": "草稿",
+  "summary": "伊塞尔尼亚省（）是意大利莫利塞大区的一个省。面积1,529平方公里，2005年人口89,775人。首府伊塞尔尼亚。下分52市镇。",
+  "stats": {
+    "面积": "1,529 平方千米",
+    "人口": "89,775 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊塞尔尼亚省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E5%A1%9E%E5%B0%94%E5%B0%BC%E4%BA%9A%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

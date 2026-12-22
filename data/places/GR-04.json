@@ -1,0 +1,152 @@
+{
+  "adcode": "GR-04",
+  "name": "西希腊大区",
+  "alias": "Dytikis Elladas",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    21.545,
+    38.158
+  ],
+  "status": "草稿",
+  "summary": "希腊13个大区之一，位于中希腊传统地区西部与伯罗奔尼撒半岛西北部。面积11,350平方公里，2021年人口648,220，首府帕特雷为希腊第三大城市，人口约28万。",
+  "stats": {
+    "首府": "帕特雷",
+    "面积": "11,350 平方千米",
+    "人口": "648,220（2021 年）",
+    "专区": "3 个",
+    "市镇": "19 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西希腊大区设立于1987年的行政改革中。在2010年卡利克拉提斯改革方案中，大区的权力和职责完全重新定义并扩大；与伯罗奔尼撒大区及伊奥尼亚群岛大区一道，西希腊大区受到驻地在帕特雷的伯罗奔尼撒-西希腊-伊奥尼亚群岛权力下放管理局的监督。",
+  "timeline": [
+    {
+      "period": "1987年",
+      "event": "西希腊大区在行政改革中设立。",
+      "source": "https://zh.wikipedia.org/wiki/西希腊大区"
+    },
+    {
+      "period": "2010年",
+      "event": "卡利克拉提斯改革方案重新定义并扩大大区的权力和职责。",
+      "source": "https://zh.wikipedia.org/wiki/西希腊大区"
+    }
+  ],
+  "layout": "大区位于中希腊传统地区的西部和伯罗奔尼撒半岛的西北部，划分为3个专区（对应改革前的州份）：阿哈伊亚专区、埃托洛阿卡纳尼亚专区和伊利亚专区，这些专区再下分为19个市镇。首府帕特雷为希腊第三大城市，人口数量约为280,000人。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "帕特雷",
+      "level": "首府城市",
+      "where": "大区首府",
+      "desc": "希腊第三大城市，人口数量约为280,000人，也是伯罗奔尼撒-西希腊-伊奥尼亚群岛权力下放管理局驻地。",
+      "source": "https://zh.wikipedia.org/wiki/西希腊大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-04-001",
+      "name": "阿格里尼翁"
+    },
+    {
+      "adcode": "GR-04-002",
+      "name": "艾伊亚利亚"
+    },
+    {
+      "adcode": "GR-04-003",
+      "name": "亚克兴-沃尼察"
+    },
+    {
+      "adcode": "GR-04-004",
+      "name": "阿姆菲洛希亚"
+    },
+    {
+      "adcode": "GR-04-005",
+      "name": "安兹拉维扎-基利尼"
+    },
+    {
+      "adcode": "GR-04-006",
+      "name": "安兹里采纳-克雷斯泰纳"
+    },
+    {
+      "adcode": "GR-04-007",
+      "name": "Erymanthos"
+    },
+    {
+      "adcode": "GR-04-008",
+      "name": "Ilida"
+    },
+    {
+      "adcode": "GR-04-009",
+      "name": "卡拉夫里塔"
+    },
+    {
+      "adcode": "GR-04-010",
+      "name": "迈加尼西翁岛"
+    },
+    {
+      "adcode": "GR-04-011",
+      "name": "迈索隆吉翁"
+    },
+    {
+      "adcode": "GR-04-012",
+      "name": "纳夫帕克蒂亚"
+    },
+    {
+      "adcode": "GR-04-013",
+      "name": "奥林匹亚号列车"
+    },
+    {
+      "adcode": "GR-04-014",
+      "name": "帕特雷"
+    },
+    {
+      "adcode": "GR-04-015",
+      "name": "Pineios"
+    },
+    {
+      "adcode": "GR-04-016",
+      "name": "皮尔哥斯"
+    },
+    {
+      "adcode": "GR-04-017",
+      "name": "Thermo"
+    },
+    {
+      "adcode": "GR-04-018",
+      "name": "西阿哈伊亚"
+    },
+    {
+      "adcode": "GR-04-019",
+      "name": "克西罗迈罗"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "西希腊大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西希腊大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

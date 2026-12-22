@@ -1,0 +1,45 @@
+{
+  "adcode": "NL-ZH-014",
+  "name": "哈尔丁斯费尔德－希森丹",
+  "alias": "Hardinxveld-Giessendam",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.8524,
+    51.8326
+  ],
+  "status": "草稿",
+  "summary": "哈丁克斯费尔德-希森丹（，）是荷兰南荷兰省的一个市镇。2004年人口17,828。面积19.35&nbsp;km²，其中2.44&nbsp;km²为水域。",
+  "stats": {
+    "人口": "17,828 人（2004年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哈尔丁斯费尔德－希森丹 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E4%B8%81%E6%96%AF%E8%B4%B9%E5%B0%94%E5%BE%B7%EF%BC%8D%E5%B8%8C%E6%A3%AE%E4%B8%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

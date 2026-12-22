@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NB-013",
+  "name": "布雷达",
+  "alias": "Breda",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    4.7614,
+    51.5851
+  ],
+  "status": "草稿",
+  "summary": "布雷达（，）是荷兰南部北布拉班特省的一个城市和市镇，市名源自荷兰语“”（意为“宽阔的阿河”），指与阿河的汇流处，布雷达市区人口约为20万人。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布雷达 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%9B%B7%E8%BE%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

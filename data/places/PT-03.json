@@ -1,0 +1,113 @@
+{
+  "adcode": "PT-03",
+  "name": "布拉加区",
+  "alias": "BRAGA",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -8.3098,
+    41.553
+  ],
+  "status": "草稿",
+  "summary": "布拉加区位于葡萄牙北部，属北部大区，历史省份为米尼奥省。首府布拉加，面积2,673平方千米，2001年人口831,368人，下分14个市镇、515个堂区。",
+  "stats": {
+    "首府": "布拉加",
+    "面积": "2,673 平方千米",
+    "人口": "831,368（2001年）",
+    "市镇数": "14",
+    "堂区数": "515"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙北部，属北部大区，历史省份为米尼奥省；首府设于布拉加，下辖14个市镇、515个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-03-001",
+      "name": "阿马里什"
+    },
+    {
+      "adcode": "PT-03-002",
+      "name": "Barcelos"
+    },
+    {
+      "adcode": "PT-03-003",
+      "name": "布拉加"
+    },
+    {
+      "adcode": "PT-03-004",
+      "name": "卡贝塞拉什-德巴什图"
+    },
+    {
+      "adcode": "PT-03-005",
+      "name": "塞洛里库-迪巴什图"
+    },
+    {
+      "adcode": "PT-03-006",
+      "name": "埃斯波森迪"
+    },
+    {
+      "adcode": "PT-03-007",
+      "name": "法菲"
+    },
+    {
+      "adcode": "PT-03-008",
+      "name": "Guimaraes"
+    },
+    {
+      "adcode": "PT-03-009",
+      "name": "Povoa de Lanhosa"
+    },
+    {
+      "adcode": "PT-03-010",
+      "name": "特拉什-德博鲁"
+    },
+    {
+      "adcode": "PT-03-011",
+      "name": "米尼奥河畔维埃拉"
+    },
+    {
+      "adcode": "PT-03-012",
+      "name": "Vila Nova de Famalicao"
+    },
+    {
+      "adcode": "PT-03-013",
+      "name": "维拉维尔德市"
+    },
+    {
+      "adcode": "PT-03-014",
+      "name": "维泽拉"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布拉加区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/布拉加区",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

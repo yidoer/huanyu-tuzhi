@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-083",
+  "name": "泰恩河畔纽卡斯尔",
+  "alias": "Newcastle upon Tyne",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.6566,
+    55.0067
+  ],
+  "status": "草稿",
+  "summary": "泰恩河畔纽卡斯尔（，英式发音：，本地发音：；，简称纽卡斯尔）为英格兰泰恩-威尔郡的都市自治市，历史上曾隶属诺森伯兰；其地处泰恩河北岸（故得其名），毗邻桑德兰和北泰因赛德。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "泰恩河畔纽卡斯尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%81%A9%E6%B2%B3%E7%95%94%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

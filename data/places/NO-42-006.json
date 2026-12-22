@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-006",
+  "name": "法尔松",
+  "alias": "Farsund",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    6.7716,
+    58.135
+  ],
+  "status": "草稿",
+  "summary": "法尔松（）是挪威阿格德尔郡的市镇，位于该国南部，面积269平方公里，主要经济活动有工业、旅游业和农业，2012年人口9,433。",
+  "stats": {
+    "面积": "269 平方千米",
+    "人口": "9,433 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "法尔松 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%B0%94%E6%9D%BE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

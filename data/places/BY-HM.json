@@ -1,0 +1,101 @@
+{
+  "adcode": "BY-HM",
+  "name": "明斯克市",
+  "alias": "Minsk City",
+  "level": "province",
+  "parent": "112",
+  "center": [
+    27.6026,
+    53.8835
+  ],
+  "status": "草稿",
+  "summary": "明斯克是白俄罗斯的首都和最大城市，也是明斯克州的首府和独联体的行政中心，位于斯维斯洛奇河畔，为全国政治、经济与文化中心。截至 2021 年 1 月人口约 2,009,786 人（不含郊区），是欧洲人口第 11 多的城市。",
+  "stats": {
+    "地位": "白俄罗斯首都、明斯克州首府、独联体行政中心",
+    "人口": "约 2,009,786（2021 年 1 月，不含郊区）",
+    "河流": "斯维斯洛奇河",
+    "交通": "两条地铁线路，并拥有世界第三大无轨电车系统"
+  },
+  "climate": {
+    "类型": "温带大陆性湿润气候（Dfb）",
+    "气温与降水": "一月均温 −4.5 °C，七月均温 18.5 °C；年降水量 690 毫米；全年多西风与西北风，春秋两季常有雾"
+  },
+  "admin": "",
+  "history": "1067 年初明斯克首次在《往年纪事》中被提及，1101 年起是一个独立君主国家的首都，1129 年被基辅罗斯兼并。1242 年成为不断扩张的立陶宛大公国的一部分，15 世纪逐步获得城市权，16 世纪中叶成为重要的商业城市。",
+  "timeline": [
+    {
+      "period": "1067年",
+      "event": "明斯克首次见于《往年纪事》，当时是波洛茨克公国内的一个省级城市与河畔定居点。",
+      "source": "https://zh.wikipedia.org/wiki/明斯克"
+    },
+    {
+      "period": "1242年",
+      "event": "明斯克成为立陶宛大公国的一部分；1499 年获得城镇特权。",
+      "source": "https://zh.wikipedia.org/wiki/明斯克"
+    },
+    {
+      "period": "1944年",
+      "event": "7 月 3 日苏联红军从德军手中收复明斯克，白俄罗斯独立后将该日定为国庆日。",
+      "source": "https://zh.wikipedia.org/wiki/明斯克"
+    }
+  ],
+  "layout": "战后明斯克被重建，市中心的老街道完全被拆除，新街道按棋盘式纵横交错设计和建立，市内还建起许多新的代表性建筑。1984 年明斯克地铁开通，1989 年一座新机场启用；市内交通以两条地铁为主，并拥有世界第三大无轨电车系统。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣灵大教堂",
+      "level": "教堂",
+      "where": "明斯克",
+      "desc": "明斯克的主要东正教教堂之一，见于条目图集。",
+      "source": "https://zh.wikipedia.org/wiki/明斯克"
+    },
+    {
+      "name": "圣抹大拉玛丽亚东正教教堂",
+      "level": "教堂",
+      "where": "明斯克",
+      "desc": "明斯克的东正教教堂，见于条目图集。",
+      "source": "https://zh.wikipedia.org/wiki/明斯克"
+    },
+    {
+      "name": "明斯克胜利广场",
+      "level": "广场",
+      "where": "明斯克",
+      "desc": "市中心广场，见于条目图集。",
+      "source": "https://zh.wikipedia.org/wiki/明斯克"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BY-HM-001",
+      "name": "明斯克"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM1（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "明斯克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/明斯克",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

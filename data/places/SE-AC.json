@@ -1,0 +1,123 @@
+{
+  "adcode": "SE-AC",
+  "name": "西博滕省",
+  "alias": "Västerbottens län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    17.7956,
+    64.8658
+  ],
+  "status": "草稿",
+  "summary": "西博滕省位于瑞典北部，与西诺尔兰省、耶姆特兰省和北博滕省相邻；西面与挪威诺尔兰接壤，东面濒波的尼亚湾。面积 55432 平方千米，为全国第二大省，2006 年人口 25.76 万。首府于默奥。",
+  "stats": {
+    "首府": "于默奥",
+    "面积": "55432 平方千米（全国第 2 位）",
+    "人口": "257,581（2006 年 12 月 31 日，全国第 13 位）",
+    "人口密度": "每平方千米 5 人",
+    "建立时间": "1638 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1638 年",
+      "event": "西博滕省设立。",
+      "source": "https://zh.wikipedia.org/wiki/西博滕省"
+    }
+  ],
+  "layout": "全省划分为 14 个市镇，除首府于默奥外，谢莱夫特奥、吕克瑟勒、斯图吕曼、威廉敏娜与索舍勒等市镇也在省内。西面与挪威诺尔兰接壤，东面濒波的尼亚湾，并与西诺尔兰省、耶姆特兰省和北博滕省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-AC-001",
+      "name": "比尔霍尔姆"
+    },
+    {
+      "adcode": "SE-AC-002",
+      "name": "多罗泰阿市镇"
+    },
+    {
+      "adcode": "SE-AC-003",
+      "name": "吕克瑟勒市镇"
+    },
+    {
+      "adcode": "SE-AC-004",
+      "name": "马洛市镇"
+    },
+    {
+      "adcode": "SE-AC-005",
+      "name": "北马灵"
+    },
+    {
+      "adcode": "SE-AC-006",
+      "name": "努舍市镇"
+    },
+    {
+      "adcode": "SE-AC-007",
+      "name": "罗伯茨福什市镇"
+    },
+    {
+      "adcode": "SE-AC-008",
+      "name": "谢莱夫特奥市镇"
+    },
+    {
+      "adcode": "SE-AC-009",
+      "name": "索舍勒市镇"
+    },
+    {
+      "adcode": "SE-AC-010",
+      "name": "Storuman"
+    },
+    {
+      "adcode": "SE-AC-011",
+      "name": "于默奥市镇"
+    },
+    {
+      "adcode": "SE-AC-012",
+      "name": "威廉敏娜市镇"
+    },
+    {
+      "adcode": "SE-AC-013",
+      "name": "温德恩"
+    },
+    {
+      "adcode": "SE-AC-014",
+      "name": "文奈斯市镇"
+    },
+    {
+      "adcode": "SE-AC-015",
+      "name": "奥瑟勒市镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西博滕省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西博滕省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

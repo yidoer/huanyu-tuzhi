@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-BY-045",
+  "name": "肯普滕",
+  "alias": "Kempten (Allgäu), Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    10.3081,
+    47.7382
+  ],
+  "status": "草稿",
+  "summary": "阿尔高地区肯普滕（），通称肯普滕（，；，），是德国巴伐利亚州施瓦本行政区的非县辖城市，面积63.28平方千米，人口为人，是仅次于奥格斯堡的施瓦本行政区第二大城市，也是人口共48万的阿尔高地区的政治、教育、行政、商业中心。",
+  "stats": {
+    "面积": "63.28 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "肯普滕 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%82%AF%E6%99%AE%E6%BB%95",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

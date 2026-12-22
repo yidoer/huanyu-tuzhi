@@ -1,0 +1,111 @@
+{
+  "adcode": "SE-T",
+  "name": "厄勒布鲁省",
+  "alias": "Örebro län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    14.9776,
+    59.3582
+  ],
+  "status": "草稿",
+  "summary": "厄勒布鲁省位于瑞典中部，与西约塔兰省、韦姆兰省、达拉纳省、南曼兰省和东约特兰省相邻。面积 8517 平方千米，2006 年人口 27.50 万，人口密度每平方千米 32 人。首府厄勒布鲁。",
+  "stats": {
+    "首府": "厄勒布鲁",
+    "面积": "8517 平方千米（全国第 13 位）",
+    "人口": "275,030（2006 年 12 月 31 日，全国第 10 位）",
+    "人口密度": "每平方千米 32 人",
+    "建立时间": "1634 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1634 年",
+      "event": "厄勒布鲁省设立。",
+      "source": "https://zh.wikipedia.org/wiki/厄勒布鲁省"
+    }
+  ],
+  "layout": "全省划分为 12 个市镇，包括厄勒布鲁、卡尔斯库加、库姆拉、林德斯贝里、努拉、阿斯克松德、哈尔斯贝里、海勒福什与于斯纳尔斯贝里等。省境与西约塔兰省、韦姆兰省、达拉纳省、南曼兰省和东约特兰省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-T-001",
+      "name": "阿斯克松德"
+    },
+    {
+      "adcode": "SE-T-002",
+      "name": "代格福什市镇"
+    },
+    {
+      "adcode": "SE-T-003",
+      "name": "哈尔斯贝里"
+    },
+    {
+      "adcode": "SE-T-004",
+      "name": "海勒福什市镇"
+    },
+    {
+      "adcode": "SE-T-005",
+      "name": "卡尔斯库加市镇"
+    },
+    {
+      "adcode": "SE-T-006",
+      "name": "库姆拉市镇"
+    },
+    {
+      "adcode": "SE-T-007",
+      "name": "拉克索市镇"
+    },
+    {
+      "adcode": "SE-T-008",
+      "name": "Lekeberg"
+    },
+    {
+      "adcode": "SE-T-009",
+      "name": "林德斯贝里"
+    },
+    {
+      "adcode": "SE-T-010",
+      "name": "Ljusnarsberg"
+    },
+    {
+      "adcode": "SE-T-011",
+      "name": "努拉市镇"
+    },
+    {
+      "adcode": "SE-T-012",
+      "name": "厄勒布鲁市镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "厄勒布鲁省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/厄勒布鲁省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

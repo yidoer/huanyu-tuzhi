@@ -1,0 +1,83 @@
+{
+  "adcode": "SE-K",
+  "name": "布莱金厄省",
+  "alias": "Blekinge län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    15.1873,
+    56.2824
+  ],
+  "status": "草稿",
+  "summary": "布莱金厄省位于瑞典南部，濒波罗的海，与斯科讷省、克鲁努贝里省和卡尔马省相邻。面积 2941 平方千米，是瑞典面积最小的省份，2006 年人口 15.14 万，人口密度每平方千米 51 人。首府卡尔斯克鲁纳。",
+  "stats": {
+    "首府": "卡尔斯克鲁纳",
+    "面积": "2941 平方千米（全国第 21 位）",
+    "人口": "151,436（2006 年 12 月 31 日，全国第 19 位）",
+    "人口密度": "每平方千米 51 人",
+    "建立时间": "1683 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1683 年",
+      "event": "布莱金厄省设立。",
+      "source": "https://zh.wikipedia.org/wiki/布萊金厄省"
+    }
+  ],
+  "layout": "全省划分为 5 个市镇：乌洛夫斯特伦、瑟尔沃斯堡、卡尔斯港、龙讷比与卡尔斯克鲁纳。省境濒波罗的海，并与斯科讷省、克鲁努贝里省和卡尔马省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-K-001",
+      "name": "卡尔斯港"
+    },
+    {
+      "adcode": "SE-K-002",
+      "name": "卡尔斯克鲁纳市镇"
+    },
+    {
+      "adcode": "SE-K-003",
+      "name": "乌洛夫斯特伦"
+    },
+    {
+      "adcode": "SE-K-004",
+      "name": "龙讷比市镇"
+    },
+    {
+      "adcode": "SE-K-005",
+      "name": "瑟尔沃斯堡"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布莱金厄省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布萊金厄省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

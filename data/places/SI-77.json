@@ -1,0 +1,46 @@
+{
+  "adcode": "SI-77",
+  "name": "科斯泰尔",
+  "alias": "Kostel",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.8619,
+    45.499
+  ],
+  "status": "草稿",
+  "summary": "科斯泰尔是斯洛文尼亚东南部科斯泰尔市镇下辖的一个村镇，位于库帕河左岸，靠近克罗地亚国境。该地在传统区划上属于下卡尼奥拉，现在属于斯洛文尼亚东南统计区。面积0.6平方公里，2012年人口10人。",
+  "stats": {
+    "面积": "0.6 平方公里",
+    "人口": "10（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科斯泰尔",
+      "url": "https://zh.wikipedia.org/wiki/科斯泰尔",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "PL-SL-008",
+  "name": "格利维采县",
+  "alias": "Gliwice County",
+  "level": "city",
+  "parent": "PL-SL",
+  "center": [
+    18.5393,
+    50.3584
+  ],
+  "status": "草稿",
+  "summary": "格利维采县（），是波兰的县份，位于该国南部，由西里西亚省负责管辖，首府设于格利维采，面积663平方公里，2006年人口114,963，人口密度每平方公里170人。",
+  "stats": {
+    "面积": "663 平方千米",
+    "人口": "114,963 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格利维采县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E5%88%A9%E7%BB%B4%E9%87%87%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

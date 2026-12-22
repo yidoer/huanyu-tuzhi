@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-16-009",
+  "name": "普拉托省",
+  "alias": "Prato",
+  "level": "city",
+  "parent": "IT-16",
+  "center": [
+    11.0932,
+    43.9516
+  ],
+  "status": "草稿",
+  "summary": "普拉托省（）是意大利托斯卡纳大区的一个省，首府普拉托，面积365平方公里，人口248,292（2013年）。该省是1992年时由佛罗伦斯省部分地区成立的。",
+  "stats": {
+    "面积": "365 平方千米",
+    "人口": "248 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普拉托省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%8B%89%E6%89%98%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

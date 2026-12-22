@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-BB-003",
+  "name": "科特布斯",
+  "alias": "Cottbus, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BB",
+  "center": [
+    14.3663,
+    51.7726
+  ],
+  "status": "草稿",
+  "summary": "科特布斯（，；，）是德国勃兰登堡州的非县辖城市，坐落在德国最大的人工湖——东科特布斯湖的湖畔，面积165.63平方千米，人口为人，是该州的第二大城市，仅次于波茨坦，也是卢萨蒂亚地区最大的城市。",
+  "stats": {
+    "面积": "165.63 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科特布斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E7%89%B9%E5%B8%83%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

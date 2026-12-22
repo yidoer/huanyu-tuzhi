@@ -1,0 +1,46 @@
+{
+  "adcode": "MT-50",
+  "name": "Saint Lawerence",
+  "alias": "",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.1977,
+    36.0482
+  ],
+  "status": "草稿",
+  "summary": "圣劳伦斯（San Lawrenz）是戈佐岛西南端的市镇及村庄，面积3.6平方公里，2014年人口748人。地名源自罗马的圣老楞佐，他同时也是该地的主保圣人。",
+  "stats": {
+    "面积": "3.6 平方公里",
+    "人口": "748（2014 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该地名字源自罗马的圣老楞佐（圣劳伦斯），其亦为该地的主保圣人。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "圣劳伦斯 (马耳他) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/圣劳伦斯_(马耳他)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

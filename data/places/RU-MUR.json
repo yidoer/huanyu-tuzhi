@@ -1,0 +1,49 @@
+{
+  "adcode": "RU-MUR",
+  "name": "摩尔曼斯克州",
+  "alias": "Murmansk Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    34.5743,
+    67.8093
+  ],
+  "status": "草稿",
+  "summary": "摩尔曼斯克州位于俄罗斯最西北部，属西北部联邦管区，面积144,900平方公里，2002年人口892,534，首府摩尔曼斯克。该州占有科拉半岛全境，西与挪威、芬兰接壤，东北临白海及巴伦支海。",
+  "stats": {
+    "首府": "摩尔曼斯克",
+    "面积": "144,900平方公里",
+    "人口": "892,534（2002年）",
+    "联邦管区": "西北部联邦管区",
+    "时区": "莫斯科时间（UTC+4，无夏令时）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "该州位于拉普兰地区东部，占有科拉半岛全境；西与挪威及芬兰接境，南与卡累利阿共和国相邻，东北为白海及巴伦支海。境内河流及湖泊众多，主要河流为波诺伊河及瓦尔祖加河，最大的湖泊为伊曼德拉湖；大部分土地为冻原地带或森林冻原地带，南部可见泰加林。人口主要集中于摩尔曼斯克至圣彼得堡的铁路沿线。除首府摩尔曼斯克外，州内还有矿业城市阿帕季特、基洛夫斯克、蒙切戈尔斯克，军港城市北莫尔斯克，以及古老的港城坎达拉克沙及科拉。",
+  "customs": "渔业繁荣，出产磷灰石、铁矿石、铜、镍等，巴伦支海的大陆架上拥有石油。主要人口为俄罗斯人，并有少数萨米人居住。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "摩尔曼斯克州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/摩尔曼斯克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

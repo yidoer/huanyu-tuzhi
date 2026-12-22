@@ -1,0 +1,185 @@
+{
+  "adcode": "HR-02",
+  "name": "克拉皮纳-扎戈列县",
+  "alias": "Krapina-Zagorje",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    15.933,
+    46.0942
+  ],
+  "status": "草稿",
+  "summary": "克拉皮纳-扎戈列县是克罗地亚北部的一个县，西邻斯洛文尼亚，首府克拉皮纳。面积 1,224 平方公里。正文记 2001 年人口 142,432 人，信息框记 2011 年 132,892 人；下分七市、二十五镇，县议会 51 席。",
+  "stats": {
+    "首府": "克拉皮纳",
+    "面积": "1,224 平方千米",
+    "人口": "142,432（2001 年）；信息框作 132,892（2011 年）",
+    "下辖": "七市、二十五镇",
+    "县议会": "51 席"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于克罗地亚北部，西邻斯洛文尼亚。全县下分七市、二十五镇，县议会有 51 席。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-02-001",
+      "name": "下斯图比察"
+    },
+    {
+      "adcode": "HR-02-002",
+      "name": "克拉涅茨"
+    },
+    {
+      "adcode": "HR-02-003",
+      "name": "克拉皮纳"
+    },
+    {
+      "adcode": "HR-02-004",
+      "name": "洛博尔"
+    },
+    {
+      "adcode": "HR-02-005",
+      "name": "奥罗斯拉维"
+    },
+    {
+      "adcode": "HR-02-006",
+      "name": "普雷格拉达"
+    },
+    {
+      "adcode": "HR-02-007",
+      "name": "扎博克"
+    },
+    {
+      "adcode": "HR-02-008",
+      "name": "Grad Zlatar"
+    },
+    {
+      "adcode": "HR-02-009",
+      "name": "Općina Bedekovčina"
+    },
+    {
+      "adcode": "HR-02-010",
+      "name": "Općina Budinšćina"
+    },
+    {
+      "adcode": "HR-02-011",
+      "name": "Općina Desinić"
+    },
+    {
+      "adcode": "HR-02-012",
+      "name": "Općina Gornja Stubica"
+    },
+    {
+      "adcode": "HR-02-013",
+      "name": "Općina Hraščina"
+    },
+    {
+      "adcode": "HR-02-014",
+      "name": "Općina Hum na Sutli"
+    },
+    {
+      "adcode": "HR-02-015",
+      "name": "Općina Jesenje"
+    },
+    {
+      "adcode": "HR-02-016",
+      "name": "Općina Konjščina"
+    },
+    {
+      "adcode": "HR-02-017",
+      "name": "Općina Kraljevec na Sutli"
+    },
+    {
+      "adcode": "HR-02-018",
+      "name": "克拉平斯凯托普利采"
+    },
+    {
+      "adcode": "HR-02-019",
+      "name": "库姆罗韦茨"
+    },
+    {
+      "adcode": "HR-02-020",
+      "name": "Općina Marija Bistrica"
+    },
+    {
+      "adcode": "HR-02-021",
+      "name": "Općina Mače"
+    },
+    {
+      "adcode": "HR-02-022",
+      "name": "Općina Mihovljan"
+    },
+    {
+      "adcode": "HR-02-023",
+      "name": "Općina Novi Golubovec"
+    },
+    {
+      "adcode": "HR-02-024",
+      "name": "Općina Petrovsko"
+    },
+    {
+      "adcode": "HR-02-025",
+      "name": "Općina Radoboj"
+    },
+    {
+      "adcode": "HR-02-026",
+      "name": "Općina Stubičke Toplice"
+    },
+    {
+      "adcode": "HR-02-027",
+      "name": "Općina Sveti Križ Začretje"
+    },
+    {
+      "adcode": "HR-02-028",
+      "name": "Općina Tuhelj"
+    },
+    {
+      "adcode": "HR-02-029",
+      "name": "Općina Veliko Trgovišće"
+    },
+    {
+      "adcode": "HR-02-030",
+      "name": "Općina Zagorska sela"
+    },
+    {
+      "adcode": "HR-02-031",
+      "name": "Općina Zlatar Bistrica"
+    },
+    {
+      "adcode": "HR-02-032",
+      "name": "Općina Đurmanec"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克拉皮纳-扎戈列县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/克拉皮纳-扎戈列县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

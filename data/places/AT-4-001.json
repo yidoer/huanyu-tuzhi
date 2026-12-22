@@ -1,0 +1,43 @@
+{
+  "adcode": "AT-4-001",
+  "name": "因河畔布劳瑙",
+  "alias": "Braunau am Inn",
+  "level": "city",
+  "parent": "AT-4",
+  "center": [
+    13.0861,
+    48.1279
+  ],
+  "status": "草稿",
+  "summary": "因河畔布劳瑙（，）是奥地利上奥地利州的城市，位于奥德边境因河畔，距离林茨约90公里、距离萨尔茨堡约60公里。以阿道夫·希特勒的出生地而闻名。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "因河畔布劳瑙 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9B%A0%E6%B2%B3%E7%95%94%E5%B8%83%E5%8A%B3%E7%91%99",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

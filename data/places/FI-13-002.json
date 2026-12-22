@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-13-002",
+  "name": "约恩苏",
+  "alias": "Joensuu",
+  "level": "city",
+  "parent": "FI-13",
+  "center": [
+    30.3289,
+    62.613
+  ],
+  "status": "草稿",
+  "summary": "约恩苏（）是芬兰北卡累利阿区的一座城市，位于芬兰的东部湖区。城市始建于1848年，居民数量为76,543人（2019年1月31日），经济辐射圈内的人口数量则有11.5万人。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "约恩苏 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E6%81%A9%E8%8B%8F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

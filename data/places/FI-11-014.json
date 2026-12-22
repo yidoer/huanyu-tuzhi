@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-11-014",
+  "name": "派尔凯内",
+  "alias": "Pälkäne",
+  "level": "city",
+  "parent": "FI-11",
+  "center": [
+    24.526,
+    61.3508
+  ],
+  "status": "草稿",
+  "summary": "派尔凯内（）是芬兰中南部皮尔坎马区的市镇。始建于1866年，市镇面积为738.12平方公里，2023年人口数量为6,331人，人口密度为每平方公里11.29人。",
+  "stats": {
+    "面积": "738.12 平方千米",
+    "人口": "6,331 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "派尔凯内 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%BE%E5%B0%94%E5%87%AF%E5%86%85",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

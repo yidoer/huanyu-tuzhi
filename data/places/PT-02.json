@@ -1,0 +1,113 @@
+{
+  "adcode": "PT-02",
+  "name": "贝雅区",
+  "alias": "BEJA",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -7.9439,
+    37.8297
+  ],
+  "status": "草稿",
+  "summary": "贝雅区位于葡萄牙南部，属阿连特茹大区，历史省份为下阿连特茹省。区府贝雅，面积10,225平方千米，2011年人口152,758人，下分14个市镇、100个堂区。",
+  "stats": {
+    "区府": "贝雅",
+    "面积": "10,225 平方千米",
+    "人口": "152,758（2011年）",
+    "市镇数": "14",
+    "堂区数": "100"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙南部，属阿连特茹大区，历史省份为下阿连特茹省；区府设于贝雅，下辖14个市镇、100个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-02-001",
+      "name": "阿尔茹什特雷尔"
+    },
+    {
+      "adcode": "PT-02-002",
+      "name": "Almodovar"
+    },
+    {
+      "adcode": "PT-02-003",
+      "name": "Alvito"
+    },
+    {
+      "adcode": "PT-02-004",
+      "name": "巴兰库什"
+    },
+    {
+      "adcode": "PT-02-005",
+      "name": "Beja"
+    },
+    {
+      "adcode": "PT-02-006",
+      "name": "韦迪堡"
+    },
+    {
+      "adcode": "PT-02-007",
+      "name": "古巴"
+    },
+    {
+      "adcode": "PT-02-008",
+      "name": "Ferriera do Alentejo"
+    },
+    {
+      "adcode": "PT-02-009",
+      "name": "Mertola"
+    },
+    {
+      "adcode": "PT-02-010",
+      "name": "Moura"
+    },
+    {
+      "adcode": "PT-02-011",
+      "name": "奥德米拉"
+    },
+    {
+      "adcode": "PT-02-012",
+      "name": "欧里基"
+    },
+    {
+      "adcode": "PT-02-013",
+      "name": "塞尔帕"
+    },
+    {
+      "adcode": "PT-02-014",
+      "name": "维迪盖拉"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贝雅区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/貝雅區",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

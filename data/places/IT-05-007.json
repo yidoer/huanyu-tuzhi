@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-05-007",
+  "name": "拉韦纳省",
+  "alias": "Ravenna",
+  "level": "city",
+  "parent": "IT-05",
+  "center": [
+    11.9967,
+    44.3714
+  ],
+  "status": "草稿",
+  "summary": "拉韦纳省（）是意大利艾米利亚-罗马涅大区的一个省。面积1,858平方公里，2005年人口365,369人。首府拉韦纳。北倚费拉拉省，西靠博洛尼亚省，南临托斯卡纳大区和弗利-切塞纳省，东边濒临亚得里亚海。",
+  "stats": {
+    "面积": "1,858 平方千米",
+    "人口": "365,369 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉韦纳省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E9%9F%A6%E7%BA%B3%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

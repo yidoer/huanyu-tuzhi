@@ -1,0 +1,759 @@
+{
+  "adcode": "GB-ENG",
+  "name": "英格兰",
+  "alias": "England",
+  "level": "province",
+  "parent": "826",
+  "center": [
+    -1.4646,
+    52.592
+  ],
+  "status": "草稿",
+  "summary": "英格兰位于大不列颠岛东南部，苏格兰以南、威尔斯以东，是英国面积最大、人口最多、经济最发达的一个构成国，传统上与苏格兰以罗马不列颠时期所建的哈德良长城为界。陆地面积 130,279 平方千米，人口约 5,598 万（2023 年），首府伦敦，国家语言为英语。",
+  "stats": {
+    "首府": "伦敦",
+    "面积": "130,279 平方千米（陆地）",
+    "人口": "55,977,178（2023 年普查）",
+    "国家语言": "英语（地区语言：康沃尔语）",
+    "地位": "英国的构成国之一"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "英格兰之所以有这样的地区划分，可以追溯到 5 世纪时盎格鲁-撒克逊人的到来，而英格兰地区在政治上的统一则是从 10 世纪开始的。直到公元 10 世纪之前，英格兰的历史其实很难和整个大不列颠的历史分割开来。英格兰这个名称源自盎格鲁人——大迁徙时期从日德兰半岛和北德平原渡海迁入不列颠的三大日耳曼部落之一，其原名意为「盎格鲁人之地」；公元 927 年英格兰七国时代结束，始称英格兰王国。\n\n历史上，英格兰与苏格兰之间是以罗马不列颠时期所建的哈德良长城为界。1535 年英格兰吞并威尔士，1707 年 5 月 1 日与苏格兰合并。英格兰作为英国经济最强大的地区，整个 18 世纪都是全世界人均 GDP 最高的地区，至 2018 年人均 GDP 已达 32,857 英镑，其 GDP 总额更占整个英国近 90% 之多。",
+  "timeline": [
+    {
+      "period": "5 至 6 世纪",
+      "event": "盎格鲁-撒克逊人渡海迁入不列颠并定居，形成后来英格兰地区的划分基础。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "period": "10 世纪",
+      "event": "英格兰地区在政治上实现统一。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "period": "927 年",
+      "event": "英格兰七国时代结束，始称英格兰王国。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "period": "1535 年",
+      "event": "英格兰吞并威尔士。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "period": "1707 年 5 月 1 日",
+      "event": "英格兰与苏格兰合并。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    }
+  ],
+  "layout": "英格兰大部分地区地势绵延起伏，北部多山区；主要河流包括泰晤士河和塞文河，其中塞文河是英国最长的河流。主要城市包括伦敦、曼彻斯特、利物浦、纽卡斯尔和伯明翰，另有伯明翰、布拉德福德、布里斯托尔、谢菲尔德、考文垂、赫尔河畔京士顿、利兹、莱斯特、诺丁汉、普利茅斯、桑德兰、伍尔弗汉普顿、剑桥、约克、牛津等城市。多佛港附近的英吉利海峡隧道将英国与海峡对岸的法国相连接，英国还有 1,098 个小岛。今日的英格兰共有地区、郡、区与牧区四种不同等级的行政区划：包括地位较特殊的大伦敦在内，英格兰共分为东北英格兰、西北英格兰、约克郡-亨伯、西米德兰、东米德兰、东英格兰、英格兰西南、英格兰东南与大伦敦九个政府级区域；郡级行政区包括 48 个名誉郡、6 个都市郡、28 个非都市郡与 55 个单一管理区；大伦敦底下则有伦敦市与 32 个伦敦自治市。",
+  "customs": "英格兰的国家语言是英语，地区语言为康沃尔语，国教为英格兰教会；2011 年人口普查中，90% 为白人，5% 为亚裔，2.9% 为非裔，2.3% 为多族裔，1.5% 为华裔，0.1% 为阿拉伯裔。英格兰无正式法定国歌，常用〈耶路撒冷〉，通用英国国歌〈天佑国王〉。所谓「英格兰文化」「英格兰文学」和「英国文化」「英国文学」往往难以区分，有时甚至是同义词，著名的英格兰文学家包括杰弗里·乔叟、约翰·弥尔顿、威廉·莎士比亚、简·奥斯丁与托马斯·布朗爵士。",
+  "sights": [
+    {
+      "name": "巨石阵",
+      "level": "史前遗迹",
+      "where": "威尔特郡",
+      "desc": "英格兰最著名的史前巨石建筑遗存。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "name": "哈德良长城",
+      "level": "古罗马长城",
+      "where": "英格兰与苏格兰边界",
+      "desc": "罗马不列颠时期所建，历史上是英格兰与苏格兰之间的界线。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "name": "英吉利海峡隧道",
+      "level": "海底隧道",
+      "where": "多佛港附近",
+      "desc": "将英国与海峡对岸的法国相连接。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "name": "泰晤士河",
+      "level": "河流",
+      "where": "英格兰南部",
+      "desc": "英格兰主要河流之一，流经伦敦。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "name": "塞文河",
+      "level": "河流",
+      "where": "英格兰西部",
+      "desc": "英国最长的河流。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "name": "达特穆尔",
+      "level": "荒野国家公园",
+      "where": "德文郡",
+      "desc": "英格兰西南部的荒野地区，为当地代表性自然景观。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    }
+  ],
+  "people": [
+    {
+      "name": "威廉·莎士比亚",
+      "era": "16 至 17 世纪",
+      "note": "著名的英格兰文学家。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "name": "杰弗里·乔叟",
+      "era": "14 世纪",
+      "note": "著名的英格兰文学家。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "name": "约翰·弥尔顿",
+      "era": "17 世纪",
+      "note": "著名的英格兰文学家。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    },
+    {
+      "name": "简·奥斯丁",
+      "era": "18 至 19 世纪",
+      "note": "著名的英格兰文学家。",
+      "source": "https://zh.wikipedia.org/wiki/英格兰"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GB-ENG-001",
+      "name": "阿德和北道恩"
+    },
+    {
+      "adcode": "GB-ENG-002",
+      "name": "Barking and Dagenham"
+    },
+    {
+      "adcode": "GB-ENG-003",
+      "name": "巴内特"
+    },
+    {
+      "adcode": "GB-ENG-004",
+      "name": "巴斯里区"
+    },
+    {
+      "adcode": "GB-ENG-005",
+      "name": "巴斯和东北萨默塞特"
+    },
+    {
+      "adcode": "GB-ENG-006",
+      "name": "贝德福德"
+    },
+    {
+      "adcode": "GB-ENG-007",
+      "name": "贝克斯利"
+    },
+    {
+      "adcode": "GB-ENG-008",
+      "name": "伯明翰"
+    },
+    {
+      "adcode": "GB-ENG-009",
+      "name": "布莱克本-达文"
+    },
+    {
+      "adcode": "GB-ENG-010",
+      "name": "布莱克浦"
+    },
+    {
+      "adcode": "GB-ENG-011",
+      "name": "博尔顿"
+    },
+    {
+      "adcode": "GB-ENG-012",
+      "name": "伯恩茅斯，基督城和普尔统一管理区"
+    },
+    {
+      "adcode": "GB-ENG-013",
+      "name": "布拉克内尔森林"
+    },
+    {
+      "adcode": "GB-ENG-014",
+      "name": "布拉德福德"
+    },
+    {
+      "adcode": "GB-ENG-015",
+      "name": "Brent"
+    },
+    {
+      "adcode": "GB-ENG-016",
+      "name": "布赖顿-霍夫"
+    },
+    {
+      "adcode": "GB-ENG-017",
+      "name": "布里斯托尔"
+    },
+    {
+      "adcode": "GB-ENG-018",
+      "name": "布罗姆利"
+    },
+    {
+      "adcode": "GB-ENG-019",
+      "name": "白金汉郡"
+    },
+    {
+      "adcode": "GB-ENG-020",
+      "name": "伯里"
+    },
+    {
+      "adcode": "GB-ENG-021",
+      "name": "卡尔德达尔"
+    },
+    {
+      "adcode": "GB-ENG-022",
+      "name": "剑桥郡"
+    },
+    {
+      "adcode": "GB-ENG-023",
+      "name": "卡姆登"
+    },
+    {
+      "adcode": "GB-ENG-024",
+      "name": "中贝德福德郡"
+    },
+    {
+      "adcode": "GB-ENG-025",
+      "name": "柴郡东"
+    },
+    {
+      "adcode": "GB-ENG-026",
+      "name": "柴郡与切斯特"
+    },
+    {
+      "adcode": "GB-ENG-027",
+      "name": "伦敦城"
+    },
+    {
+      "adcode": "GB-ENG-028",
+      "name": "康沃尔郡"
+    },
+    {
+      "adcode": "GB-ENG-029",
+      "name": "达勒姆郡"
+    },
+    {
+      "adcode": "GB-ENG-030",
+      "name": "考文垂"
+    },
+    {
+      "adcode": "GB-ENG-031",
+      "name": "克罗伊登"
+    },
+    {
+      "adcode": "GB-ENG-032",
+      "name": "坎布里亚郡"
+    },
+    {
+      "adcode": "GB-ENG-033",
+      "name": "达灵顿"
+    },
+    {
+      "adcode": "GB-ENG-034",
+      "name": "德比"
+    },
+    {
+      "adcode": "GB-ENG-035",
+      "name": "德比郡"
+    },
+    {
+      "adcode": "GB-ENG-036",
+      "name": "德文郡"
+    },
+    {
+      "adcode": "GB-ENG-037",
+      "name": "唐克斯特"
+    },
+    {
+      "adcode": "GB-ENG-038",
+      "name": "多塞特郡"
+    },
+    {
+      "adcode": "GB-ENG-039",
+      "name": "达德利"
+    },
+    {
+      "adcode": "GB-ENG-040",
+      "name": "伊灵"
+    },
+    {
+      "adcode": "GB-ENG-041",
+      "name": "东约克郡"
+    },
+    {
+      "adcode": "GB-ENG-042",
+      "name": "东萨塞克斯郡"
+    },
+    {
+      "adcode": "GB-ENG-043",
+      "name": "Enfield"
+    },
+    {
+      "adcode": "GB-ENG-044",
+      "name": "埃塞克斯郡"
+    },
+    {
+      "adcode": "GB-ENG-045",
+      "name": "盖茨黑德"
+    },
+    {
+      "adcode": "GB-ENG-046",
+      "name": "格洛斯特郡"
+    },
+    {
+      "adcode": "GB-ENG-047",
+      "name": "格林尼治"
+    },
+    {
+      "adcode": "GB-ENG-048",
+      "name": "Hackney"
+    },
+    {
+      "adcode": "GB-ENG-049",
+      "name": "Halton"
+    },
+    {
+      "adcode": "GB-ENG-050",
+      "name": "Hammersmith and Fulham"
+    },
+    {
+      "adcode": "GB-ENG-051",
+      "name": "汉普郡"
+    },
+    {
+      "adcode": "GB-ENG-052",
+      "name": "Haringey"
+    },
+    {
+      "adcode": "GB-ENG-053",
+      "name": "Harrow"
+    },
+    {
+      "adcode": "GB-ENG-054",
+      "name": "哈特尔浦"
+    },
+    {
+      "adcode": "GB-ENG-055",
+      "name": "Havering"
+    },
+    {
+      "adcode": "GB-ENG-056",
+      "name": "赫里福德郡"
+    },
+    {
+      "adcode": "GB-ENG-057",
+      "name": "赫特福德郡"
+    },
+    {
+      "adcode": "GB-ENG-058",
+      "name": "希灵登"
+    },
+    {
+      "adcode": "GB-ENG-059",
+      "name": "豪恩斯洛"
+    },
+    {
+      "adcode": "GB-ENG-060",
+      "name": "怀特岛郡"
+    },
+    {
+      "adcode": "GB-ENG-061",
+      "name": "锡利群岛"
+    },
+    {
+      "adcode": "GB-ENG-062",
+      "name": "伊斯灵顿"
+    },
+    {
+      "adcode": "GB-ENG-063",
+      "name": "Kensington and Chelsea"
+    },
+    {
+      "adcode": "GB-ENG-064",
+      "name": "肯特郡"
+    },
+    {
+      "adcode": "GB-ENG-065",
+      "name": "赫尔河畔金斯顿"
+    },
+    {
+      "adcode": "GB-ENG-066",
+      "name": "泰晤士河畔金斯顿"
+    },
+    {
+      "adcode": "GB-ENG-067",
+      "name": "柯克利斯"
+    },
+    {
+      "adcode": "GB-ENG-068",
+      "name": "Knowsley"
+    },
+    {
+      "adcode": "GB-ENG-069",
+      "name": "兰贝斯"
+    },
+    {
+      "adcode": "GB-ENG-070",
+      "name": "兰开夏郡"
+    },
+    {
+      "adcode": "GB-ENG-071",
+      "name": "利兹"
+    },
+    {
+      "adcode": "GB-ENG-072",
+      "name": "莱斯特"
+    },
+    {
+      "adcode": "GB-ENG-073",
+      "name": "莱斯特郡"
+    },
+    {
+      "adcode": "GB-ENG-074",
+      "name": "刘易舍姆"
+    },
+    {
+      "adcode": "GB-ENG-075",
+      "name": "林肯郡"
+    },
+    {
+      "adcode": "GB-ENG-076",
+      "name": "利物浦"
+    },
+    {
+      "adcode": "GB-ENG-077",
+      "name": "卢顿"
+    },
+    {
+      "adcode": "GB-ENG-078",
+      "name": "曼彻斯特"
+    },
+    {
+      "adcode": "GB-ENG-079",
+      "name": "梅德韦"
+    },
+    {
+      "adcode": "GB-ENG-080",
+      "name": "默顿"
+    },
+    {
+      "adcode": "GB-ENG-081",
+      "name": "米德尔斯伯勒"
+    },
+    {
+      "adcode": "GB-ENG-082",
+      "name": "米尔顿凯恩斯"
+    },
+    {
+      "adcode": "GB-ENG-083",
+      "name": "泰恩河畔纽卡斯尔"
+    },
+    {
+      "adcode": "GB-ENG-084",
+      "name": "Newham"
+    },
+    {
+      "adcode": "GB-ENG-085",
+      "name": "诺福克郡"
+    },
+    {
+      "adcode": "GB-ENG-086",
+      "name": "东北林肯郡"
+    },
+    {
+      "adcode": "GB-ENG-087",
+      "name": "北林肯郡"
+    },
+    {
+      "adcode": "GB-ENG-088",
+      "name": "北萨默塞特郡"
+    },
+    {
+      "adcode": "GB-ENG-089",
+      "name": "北泰因赛德"
+    },
+    {
+      "adcode": "GB-ENG-090",
+      "name": "北约克郡"
+    },
+    {
+      "adcode": "GB-ENG-091",
+      "name": "北安普敦郡"
+    },
+    {
+      "adcode": "GB-ENG-092",
+      "name": "诺森伯兰郡"
+    },
+    {
+      "adcode": "GB-ENG-093",
+      "name": "诺丁汉"
+    },
+    {
+      "adcode": "GB-ENG-094",
+      "name": "诺丁汉郡"
+    },
+    {
+      "adcode": "GB-ENG-095",
+      "name": "奥尔德姆"
+    },
+    {
+      "adcode": "GB-ENG-096",
+      "name": "牛津郡"
+    },
+    {
+      "adcode": "GB-ENG-097",
+      "name": "彼得伯勒"
+    },
+    {
+      "adcode": "GB-ENG-098",
+      "name": "普利茅斯"
+    },
+    {
+      "adcode": "GB-ENG-099",
+      "name": "朴次茅斯"
+    },
+    {
+      "adcode": "GB-ENG-100",
+      "name": "阅读"
+    },
+    {
+      "adcode": "GB-ENG-101",
+      "name": "雷德布里奇"
+    },
+    {
+      "adcode": "GB-ENG-102",
+      "name": "雷德卡-克利夫兰"
+    },
+    {
+      "adcode": "GB-ENG-103",
+      "name": "Richmond upon Thames"
+    },
+    {
+      "adcode": "GB-ENG-104",
+      "name": "罗奇代尔"
+    },
+    {
+      "adcode": "GB-ENG-105",
+      "name": "罗瑟勒姆"
+    },
+    {
+      "adcode": "GB-ENG-106",
+      "name": "拉特兰"
+    },
+    {
+      "adcode": "GB-ENG-107",
+      "name": "索尔福德"
+    },
+    {
+      "adcode": "GB-ENG-108",
+      "name": "桑德韦尔"
+    },
+    {
+      "adcode": "GB-ENG-109",
+      "name": "Sefton"
+    },
+    {
+      "adcode": "GB-ENG-110",
+      "name": "谢菲尔德"
+    },
+    {
+      "adcode": "GB-ENG-111",
+      "name": "什罗普郡"
+    },
+    {
+      "adcode": "GB-ENG-112",
+      "name": "斯劳"
+    },
+    {
+      "adcode": "GB-ENG-113",
+      "name": "索利哈尔"
+    },
+    {
+      "adcode": "GB-ENG-114",
+      "name": "萨默塞特郡"
+    },
+    {
+      "adcode": "GB-ENG-115",
+      "name": "南格洛斯特郡"
+    },
+    {
+      "adcode": "GB-ENG-116",
+      "name": "南泰因赛德"
+    },
+    {
+      "adcode": "GB-ENG-117",
+      "name": "南安普敦"
+    },
+    {
+      "adcode": "GB-ENG-118",
+      "name": "滨海绍森德"
+    },
+    {
+      "adcode": "GB-ENG-119",
+      "name": "萨瑟克"
+    },
+    {
+      "adcode": "GB-ENG-120",
+      "name": "St. Helens"
+    },
+    {
+      "adcode": "GB-ENG-121",
+      "name": "斯塔福德郡"
+    },
+    {
+      "adcode": "GB-ENG-122",
+      "name": "斯托克波特"
+    },
+    {
+      "adcode": "GB-ENG-123",
+      "name": "蒂斯河畔斯托克顿"
+    },
+    {
+      "adcode": "GB-ENG-124",
+      "name": "特伦特河畔斯托克"
+    },
+    {
+      "adcode": "GB-ENG-125",
+      "name": "萨福克郡"
+    },
+    {
+      "adcode": "GB-ENG-126",
+      "name": "桑德兰"
+    },
+    {
+      "adcode": "GB-ENG-127",
+      "name": "萨里郡"
+    },
+    {
+      "adcode": "GB-ENG-128",
+      "name": "萨顿"
+    },
+    {
+      "adcode": "GB-ENG-129",
+      "name": "威尔特郡"
+    },
+    {
+      "adcode": "GB-ENG-130",
+      "name": "坦姆赛德"
+    },
+    {
+      "adcode": "GB-ENG-131",
+      "name": "特尔福德和雷金"
+    },
+    {
+      "adcode": "GB-ENG-132",
+      "name": "瑟罗克"
+    },
+    {
+      "adcode": "GB-ENG-133",
+      "name": "托贝"
+    },
+    {
+      "adcode": "GB-ENG-134",
+      "name": "Tower Hamlets"
+    },
+    {
+      "adcode": "GB-ENG-135",
+      "name": "特拉福德"
+    },
+    {
+      "adcode": "GB-ENG-136",
+      "name": "韦克菲尔德"
+    },
+    {
+      "adcode": "GB-ENG-137",
+      "name": "沃尔索尔"
+    },
+    {
+      "adcode": "GB-ENG-138",
+      "name": "Waltham Forest"
+    },
+    {
+      "adcode": "GB-ENG-139",
+      "name": "旺兹沃思"
+    },
+    {
+      "adcode": "GB-ENG-140",
+      "name": "沃灵顿"
+    },
+    {
+      "adcode": "GB-ENG-141",
+      "name": "沃里克郡"
+    },
+    {
+      "adcode": "GB-ENG-142",
+      "name": "西伯克郡"
+    },
+    {
+      "adcode": "GB-ENG-143",
+      "name": "西萨塞克斯郡"
+    },
+    {
+      "adcode": "GB-ENG-144",
+      "name": "威斯敏斯特"
+    },
+    {
+      "adcode": "GB-ENG-145",
+      "name": "威根"
+    },
+    {
+      "adcode": "GB-ENG-146",
+      "name": "威尔特郡"
+    },
+    {
+      "adcode": "GB-ENG-147",
+      "name": "Windsor and Maidenhead"
+    },
+    {
+      "adcode": "GB-ENG-148",
+      "name": "Wirral"
+    },
+    {
+      "adcode": "GB-ENG-149",
+      "name": "沃金汉姆"
+    },
+    {
+      "adcode": "GB-ENG-150",
+      "name": "伍尔弗汉普顿"
+    },
+    {
+      "adcode": "GB-ENG-151",
+      "name": "伍斯特郡"
+    },
+    {
+      "adcode": "GB-ENG-152",
+      "name": "约克"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM1（Eurostat- European Commission，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "英格兰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/英格兰",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

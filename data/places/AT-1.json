@@ -1,0 +1,149 @@
+{
+  "adcode": "AT-1",
+  "name": "布尔根兰州",
+  "alias": "Burgenland",
+  "level": "province",
+  "parent": "040",
+  "center": [
+    16.5239,
+    47.5439
+  ],
+  "status": "草稿",
+  "summary": "奥地利最东面的州，东接匈牙利，西邻下奥地利州与施泰尔马克州，面积 3961.80 平方千米，2020 年人口 294,466，首府艾森施塔特。该州成立于 1921 年，是奥地利最年轻、地势最平的州，以红酒与温泉疗养著称。",
+  "stats": {
+    "首府": "艾森施塔特",
+    "面积": "3961.80 平方千米",
+    "人口": "294,466（2020 年）",
+    "建州": "1921 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "布尔根兰在 1920 年与 1921 年以前以德意志民族为主体，最早由罗马帝国控制，之后历经各朝。第一次世界大战以后，经过长时间的斗争和商讨，依据《圣日耳曼条约》和《特里亚农条约》，布尔根兰划归奥地利共和国。\n\n在匈牙利的强烈抗议下，州首府厄登堡（今匈牙利肖普朗）所属地区又进行了一次全民公决，结果多数支持该地区单独保留在匈牙利之内，此次公决的公正性也受到一部分人的质疑。其余部分组成奥地利的布尔根兰州，该州由此成为奥地利最年轻的州。",
+  "timeline": [
+    {
+      "period": "1920—1921年",
+      "event": "依据《圣日耳曼条约》和《特里亚农条约》，布尔根兰划归奥地利共和国。",
+      "source": "https://zh.wikipedia.org/wiki/布尔根兰州"
+    },
+    {
+      "period": "1921年",
+      "event": "厄登堡（今匈牙利肖普朗）所属地区经全民公决多数支持留在匈牙利，其余部分组成奥地利布尔根兰州，该州成为奥地利最年轻的州。",
+      "source": "https://zh.wikipedia.org/wiki/布尔根兰州"
+    },
+    {
+      "period": "1994年",
+      "event": "布尔根兰应用技术大学成立，是该州唯一的高等学府，教学点分设艾森施塔特与萍卡菲尔特。",
+      "source": "https://zh.wikipedia.org/wiki/布尔根兰州"
+    }
+  ],
+  "layout": "州境位于奥地利最东端，东面与匈牙利接壤，西部与下奥地利州、施泰尔马克州为邻，南部丘陵地带与斯洛文尼亚、北部与斯洛伐克各有一小段边界。全州以平原为主，是奥地利地势最平的州；新希德尔湖是欧洲内陆最大的平原湖，占地 330 平方千米，其中 100 平方千米在奥地利境内。经济以葡萄种植和葡萄酒酿造、畜牧业和水果生产为主，因温泉众多而成为疗养胜地，百水设计的温泉疗养区巴德布劳毛位于本州与施泰尔马克州交界处。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "新希德尔湖",
+      "level": "湖泊",
+      "where": "州东部奥匈边境",
+      "desc": "欧洲内陆最大的平原湖，占地 330 平方千米，其中 100 平方千米位于奥地利境内。",
+      "source": "https://zh.wikipedia.org/wiki/布尔根兰州"
+    },
+    {
+      "name": "巴德布劳毛温泉疗养区",
+      "level": "温泉疗养区",
+      "where": "本州与施泰尔马克州交界处",
+      "desc": "由百水（Hundertwasser）设计的温泉疗养区，是奥地利最著名的疗养地之一。",
+      "source": "https://zh.wikipedia.org/wiki/布尔根兰州"
+    },
+    {
+      "name": "艾森施塔特",
+      "level": "首府城市",
+      "where": "州境北部",
+      "desc": "州首府，设有以古典时期音乐家海顿命名的邦立海顿音乐大学。",
+      "source": "https://zh.wikipedia.org/wiki/布尔根兰州"
+    },
+    {
+      "name": "萍卡菲尔特",
+      "level": "城市",
+      "where": "南布尔根兰",
+      "desc": "南布尔根兰的重要城市，布尔根兰应用技术大学的环境与能源管理、保健教学部设于此。",
+      "source": "https://zh.wikipedia.org/wiki/布尔根兰州"
+    }
+  ],
+  "people": [
+    {
+      "name": "海顿",
+      "era": "古典主义时期",
+      "note": "古典时期音乐家，州内邦立海顿音乐大学（Joseoh-Haydn Privathochschule）以他命名。",
+      "source": "https://zh.wikipedia.org/wiki/布尔根兰州"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "布尔根兰红酒",
+      "note": "该州最著名的是红酒，此地产的红酒令全奥地利乃至全欧洲的人都赞不绝口。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "AT-1-001",
+      "name": "Eisenstadt(Stadt)"
+    },
+    {
+      "adcode": "AT-1-002",
+      "name": "艾森斯塔特城郊县"
+    },
+    {
+      "adcode": "AT-1-003",
+      "name": "居辛县"
+    },
+    {
+      "adcode": "AT-1-004",
+      "name": "延纳斯多夫县"
+    },
+    {
+      "adcode": "AT-1-005",
+      "name": "马特斯堡县"
+    },
+    {
+      "adcode": "AT-1-006",
+      "name": "滨湖新锡德尔县"
+    },
+    {
+      "adcode": "AT-1-007",
+      "name": "上普伦多夫县"
+    },
+    {
+      "adcode": "AT-1-008",
+      "name": "上瓦特县"
+    },
+    {
+      "adcode": "AT-1-009",
+      "name": "Rust(Stadt)"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM1（geoBoundaries, Federal Office for Metrology and Survey, Austria，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布尔根兰州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布尔根兰州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

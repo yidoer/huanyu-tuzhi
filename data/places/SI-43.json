@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-43",
+  "name": "戈雷尼亚村-波利亚内市镇",
+  "alias": "Gorenja vas-Poljane",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.1359,
+    46.1148
+  ],
+  "status": "草稿",
+  "summary": "戈雷尼亚村-波利亚内市镇（）是斯洛文尼亚西部的一个市镇，行政中心为戈雷尼亚村。市镇面积为153.3平方公里，2002年人口数量为6,877人。",
+  "stats": {
+    "面积": "153.3 平方千米",
+    "人口": "6,877 人（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "戈雷尼亚村-波利亚内市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%88%88%E9%9B%B7%E5%B0%BC%E4%BA%9A%E6%9D%91-%E6%B3%A2%E5%88%A9%E4%BA%9A%E5%86%85%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Gorenja vas-Poljane"
+}

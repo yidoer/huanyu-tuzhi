@@ -1,0 +1,81 @@
+{
+  "adcode": "HU-ZA",
+  "name": "Zala",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    16.9317,
+    46.6733
+  ],
+  "status": "草稿",
+  "summary": "匈牙利西部的州，西邻奥地利。面积 3,784 平方公里，2015 年人口 277,290。首府为佐洛埃格塞格，全州划分为 6 个区；下设两个州级市、8 个城镇、两个大村和 246 个村庄。",
+  "stats": {
+    "首府": "佐洛埃格塞格",
+    "面积": "3,784 平方公里",
+    "人口": "277,290（2015 年）",
+    "区": "6 个",
+    "市镇": "2 个州级市、8 个城镇、2 个大村、246 个村庄"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-ZA-001",
+      "name": "凯斯特海伊区"
+    },
+    {
+      "adcode": "HU-ZA-002",
+      "name": "伦蒂区"
+    },
+    {
+      "adcode": "HU-ZA-003",
+      "name": "莱泰涅区"
+    },
+    {
+      "adcode": "HU-ZA-004",
+      "name": "瑙吉考尼饶区"
+    },
+    {
+      "adcode": "HU-ZA-005",
+      "name": "佐洛埃格塞格区"
+    },
+    {
+      "adcode": "HU-ZA-006",
+      "name": "佐洛圣格罗特区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "佐洛州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/佐洛州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

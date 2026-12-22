@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-CW-001",
+  "name": "卡洛",
+  "alias": "Carlow",
+  "level": "city",
+  "parent": "IE-CW",
+  "center": [
+    -6.894,
+    52.8316
+  ],
+  "status": "草稿",
+  "summary": "卡洛（英语：；爱尔兰语：）是爱尔兰卡洛郡的一个城镇，为卡洛郡的郡治所在地。总人口23,030人（2011年）。卡洛位于巴罗河东岸，距首都都柏林72公里。",
+  "stats": {
+    "人口": "23,030 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡洛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%B4%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

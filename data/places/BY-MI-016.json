@@ -1,0 +1,46 @@
+{
+  "adcode": "BY-MI-016",
+  "name": "斯卢茨克",
+  "alias": "Slutsk",
+  "level": "city",
+  "parent": "BY-MI",
+  "center": [
+    27.5979,
+    53.0878
+  ],
+  "status": "草稿",
+  "summary": "斯卢茨克（）是白罗斯明斯克州斯卢茨克区内的城市及该区的行政中心，位于首都明斯克以南105公里，毗邻萨利霍尔斯克，面积24.6平方公里，海拔高度250米，2025年人口59,450。",
+  "stats": {
+    "面积": "24.6 平方千米",
+    "人口": "59,450 人（2025年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯卢茨克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%8D%A2%E8%8C%A8%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

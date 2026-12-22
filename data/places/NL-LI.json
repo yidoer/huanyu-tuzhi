@@ -1,0 +1,251 @@
+{
+  "adcode": "NL-LI",
+  "name": "林堡省",
+  "alias": "Limburg",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    5.9339,
+    51.2092
+  ],
+  "status": "草稿",
+  "summary": "林堡省位于荷兰东南部，东边与德国接壤，西南与比利时接壤，省会马斯特里赫特。陆地面积 2,153 平方千米，2005 年人口 1,135,962 人。该省南部是荷兰国境之南，也是荷兰稀有的山丘地形所在，荷兰海拔最高处法尔斯山即位于此。",
+  "stats": {
+    "省会": "马斯特里赫特",
+    "面积": "陆地 2,153 平方千米、水域 56 平方千米（全国第 9 位）",
+    "人口": "1,135,962（2005 年）；1,131,938（2006 年），密度 526 人/平方千米",
+    "宗教": "天主教 80%、新教 3%（1999 年）",
+    "省议会": "63 席"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "林堡省得名于现位于比利时的城堡城市林堡。该省靠近韦斯德尔河谷，与比利时列日省接壤，该地即中世纪林堡公国的领地，沿着马斯河延伸而去可以到列日市；然而环绕着林堡公国的还包含了布拉班特公国、于利希公国、海尔德公国以及列日采邑主教区，多元文化的影响使该省至今保留独特的语言林堡语。\n\n该省的南部同时也是荷兰国境之南，也是该国稀有的山丘地形存在地，荷兰海拔最高处法尔斯山即位于此。法尔斯山位于荷兰、比利时与德国之交界；该地区最重要的河流是马斯河，其流域贯穿该省由南至北，林堡省的地貌也大多被马斯河所影响，该河的土壤沉积成黏土和垆土，造就开采这些土壤的工业兴起。\n\n从前林堡地区以开采泥炭、砾石和煤为主，这些开采业都是国有企业帝斯曼的经营项目，该企业主要业务是化学工业，目前仍在林堡执行业务；汽车工业泊尔（Born）和印刷机工业奥西（Océ）以前也在林堡有经营。林堡也是荷兰全境唯二之一的水果种植区。",
+  "timeline": [
+    {
+      "period": "中世纪",
+      "event": "该地即中世纪林堡公国的领地，周边还有布拉班特公国、于利希公国、海尔德公国与列日采邑主教区，多元文化影响留下独特的林堡语。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    },
+    {
+      "period": "1839 年",
+      "event": "条目信息框将该省的并入年份记为 1839 年。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    },
+    {
+      "period": "1999 年",
+      "event": "省内宗教构成为天主教 80%、新教 3%。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    },
+    {
+      "period": "2005 年",
+      "event": "全省人口为 1,135,962 人。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    }
+  ],
+  "layout": "林堡省位于荷兰东南部，东边与德国接壤，西南边与比利时接壤。南部是该国稀有的山丘地形所在，荷兰海拔最高处法尔斯山位于荷兰、比利时与德国交界；马斯河流域贯穿全省由南至北，地貌大多受其影响。主要城市为省会的马斯特里赫特及其广大郊区，例如南部的锡塔德-赫伦以及包含海尔伦的林堡公园城，北部则有芬洛。全省分为贝克、贝瑟尔、贝亨、布林瑟姆、埃赫特-叙斯特伦、艾斯登-马赫拉滕、亨讷普、许尔彭-维特姆、海尔伦、马斯河畔霍斯特、凯尔克拉德、兰赫拉夫、勒达尔、马斯豪、马斯特里赫特、梅尔森、莫克和米德拉尔、下韦尔特、尼特、翁德班肯、佩尔和马斯、鲁尔达伦、鲁尔蒙德、斯欣嫩、辛珀尔费尔德、锡塔德-赫伦、斯泰恩、法尔斯、赫尔河畔法尔肯堡、芬洛、芬赖、富伦达尔、韦尔特等市镇。",
+  "customs": "林堡省有其自身的语言，称为林堡语，为地区性的小语种，被收入欧洲区域或少数民族语言宪章，大约有一百六十万左右的荷兰人、比利时人及德国人能够讲这种语言。省歌为《In 't Bronsgroen Eikenhout》。省议会共 63 个席次，该省女王专员有别于荷兰其他省份称作总督，由内阁推荐经荷兰君主任命，现任总督为莱昂·弗里森，省议会中自由党是最大党。",
+  "sights": [
+    {
+      "name": "法尔斯山",
+      "level": "荷兰最高点",
+      "where": "荷兰、比利时与德国交界",
+      "desc": "荷兰海拔最高处，该省南部因此成为荷兰稀有的山丘地形存在地。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    },
+    {
+      "name": "马斯特里赫特",
+      "level": "省会",
+      "where": "省境南部",
+      "desc": "林堡省省会与该省主要城市，拥有广大的郊区。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    },
+    {
+      "name": "马斯河",
+      "level": "河流",
+      "where": "贯穿全省由南至北",
+      "desc": "该地区最重要的河流，流域贯穿全省，林堡省的地貌大多受其影响，河水沉积的黏土和垆土造就了开采这些土壤的工业兴起。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    },
+    {
+      "name": "林堡公园城",
+      "level": "城市群",
+      "where": "省境南部",
+      "desc": "马斯特里赫特以南的城市群，包含海尔伦。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    },
+    {
+      "name": "芬洛",
+      "level": "城市",
+      "where": "省境北部",
+      "desc": "林堡省北部的主要城市。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    }
+  ],
+  "people": [
+    {
+      "name": "约翰·雷姆克斯",
+      "era": "现任",
+      "note": "林堡省国王专员。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    },
+    {
+      "name": "莱昂·弗里森",
+      "era": "现任",
+      "note": "林堡省总督（该省对女王／国王专员的称呼），由内阁推荐经荷兰君主任命。",
+      "source": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-LI-001",
+      "name": "Beek"
+    },
+    {
+      "adcode": "NL-LI-002",
+      "name": "贝克达伦"
+    },
+    {
+      "adcode": "NL-LI-003",
+      "name": "Beesel"
+    },
+    {
+      "adcode": "NL-LI-004",
+      "name": "Bergen (L)"
+    },
+    {
+      "adcode": "NL-LI-005",
+      "name": "布林瑟姆"
+    },
+    {
+      "adcode": "NL-LI-006",
+      "name": "埃赫特-叙斯特伦"
+    },
+    {
+      "adcode": "NL-LI-007",
+      "name": "艾斯登-马赫拉滕"
+    },
+    {
+      "adcode": "NL-LI-008",
+      "name": "Gennep"
+    },
+    {
+      "adcode": "NL-LI-009",
+      "name": "古尔彭-威特姆"
+    },
+    {
+      "adcode": "NL-LI-010",
+      "name": "海尔伦"
+    },
+    {
+      "adcode": "NL-LI-011",
+      "name": "霍斯特安德马斯"
+    },
+    {
+      "adcode": "NL-LI-012",
+      "name": "Kerkrade"
+    },
+    {
+      "adcode": "NL-LI-013",
+      "name": "Landgraaf"
+    },
+    {
+      "adcode": "NL-LI-014",
+      "name": "Leudal"
+    },
+    {
+      "adcode": "NL-LI-015",
+      "name": "Maasgouw"
+    },
+    {
+      "adcode": "NL-LI-016",
+      "name": "马斯特里赫特"
+    },
+    {
+      "adcode": "NL-LI-017",
+      "name": "Meerssen"
+    },
+    {
+      "adcode": "NL-LI-018",
+      "name": "莫克和米德拉尔"
+    },
+    {
+      "adcode": "NL-LI-019",
+      "name": "Nederweert"
+    },
+    {
+      "adcode": "NL-LI-020",
+      "name": "皮尔和马斯"
+    },
+    {
+      "adcode": "NL-LI-021",
+      "name": "罗达伦"
+    },
+    {
+      "adcode": "NL-LI-022",
+      "name": "Roermond"
+    },
+    {
+      "adcode": "NL-LI-023",
+      "name": "Simpelveld"
+    },
+    {
+      "adcode": "NL-LI-024",
+      "name": "锡塔德-赫伦"
+    },
+    {
+      "adcode": "NL-LI-025",
+      "name": "施泰因"
+    },
+    {
+      "adcode": "NL-LI-026",
+      "name": "Vaals"
+    },
+    {
+      "adcode": "NL-LI-027",
+      "name": "法肯堡"
+    },
+    {
+      "adcode": "NL-LI-028",
+      "name": "Venlo"
+    },
+    {
+      "adcode": "NL-LI-029",
+      "name": "Venray"
+    },
+    {
+      "adcode": "NL-LI-030",
+      "name": "Voerendaal"
+    },
+    {
+      "adcode": "NL-LI-031",
+      "name": "Weert"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "林堡省 (荷兰) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/林堡省_(荷兰)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,200 @@
+{
+  "adcode": "SE-M",
+  "name": "斯科讷省",
+  "alias": "Skåne län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    13.5979,
+    55.9521
+  ],
+  "status": "草稿",
+  "summary": "斯科讷省位于瑞典最南部，西临厄勒海峡，东南濒波罗的海，与哈兰省、克鲁努贝里省和布莱金厄省相邻。面积 11027 平方千米，2006 年人口 118.45 万。首府马尔默。",
+  "stats": {
+    "首府": "马尔默",
+    "面积": "11027 平方千米（全国第 10 位）",
+    "人口": "1,184,500（2006 年 12 月 31 日，全国第 3 位）",
+    "人口密度": "每平方千米 107 人",
+    "建立时间": "1997 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "斯科讷被认为是北欧民族的发源地，1658 年以前这一地区归属丹麦。\n\n1997 年，马尔默胡斯省与克里斯蒂安斯塔德省合并，组成今日的斯科讷省。",
+  "timeline": [
+    {
+      "period": "1658 年以前",
+      "event": "斯科讷地区归属丹麦。",
+      "source": "https://zh.wikipedia.org/wiki/斯科讷省"
+    },
+    {
+      "period": "1997 年",
+      "event": "马尔默胡斯省与克里斯蒂安斯塔德省合并为斯科讷省。",
+      "source": "https://zh.wikipedia.org/wiki/斯科讷省"
+    }
+  ],
+  "layout": "斯科讷省北面是哈兰省、克鲁努贝里省和布莱金厄省，东南面为波罗的海，西面为厄勒海峡，属厄勒海峡地区的一部分。省域从北到南约 130 公里，占瑞典国土不到 3%，人口约 120 万，占全国总人口的 13%，省内铁路线路密集。主要城市有马尔默、赫尔辛堡、隆德、克里斯蒂安斯塔德、兰斯克鲁纳、于斯塔德、恩厄尔霍尔姆与谢夫灵厄等。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-M-001",
+      "name": "比夫"
+    },
+    {
+      "adcode": "SE-M-002",
+      "name": "布鲁默拉市镇"
+    },
+    {
+      "adcode": "SE-M-003",
+      "name": "Burlöv"
+    },
+    {
+      "adcode": "SE-M-004",
+      "name": "博斯塔德"
+    },
+    {
+      "adcode": "SE-M-005",
+      "name": "埃斯勒夫"
+    },
+    {
+      "adcode": "SE-M-006",
+      "name": "赫尔辛堡"
+    },
+    {
+      "adcode": "SE-M-007",
+      "name": "海斯勒霍尔姆"
+    },
+    {
+      "adcode": "SE-M-008",
+      "name": "赫加奈斯市镇"
+    },
+    {
+      "adcode": "SE-M-009",
+      "name": "赫比市镇"
+    },
+    {
+      "adcode": "SE-M-010",
+      "name": "赫尔 (瑞典)"
+    },
+    {
+      "adcode": "SE-M-011",
+      "name": "克利潘 (瑞典)"
+    },
+    {
+      "adcode": "SE-M-012",
+      "name": "克里斯蒂安斯塔德"
+    },
+    {
+      "adcode": "SE-M-013",
+      "name": "谢夫灵厄市镇"
+    },
+    {
+      "adcode": "SE-M-014",
+      "name": "兰斯克鲁纳市镇"
+    },
+    {
+      "adcode": "SE-M-015",
+      "name": "卢马市镇"
+    },
+    {
+      "adcode": "SE-M-016",
+      "name": "隆德"
+    },
+    {
+      "adcode": "SE-M-017",
+      "name": "马尔默市镇"
+    },
+    {
+      "adcode": "SE-M-018",
+      "name": "乌斯比市镇"
+    },
+    {
+      "adcode": "SE-M-019",
+      "name": "佩什托普"
+    },
+    {
+      "adcode": "SE-M-020",
+      "name": "锡姆里斯港"
+    },
+    {
+      "adcode": "SE-M-021",
+      "name": "舍布市"
+    },
+    {
+      "adcode": "SE-M-022",
+      "name": "斯屈吕普"
+    },
+    {
+      "adcode": "SE-M-023",
+      "name": "斯塔凡斯托普"
+    },
+    {
+      "adcode": "SE-M-024",
+      "name": "斯瓦勒夫"
+    },
+    {
+      "adcode": "SE-M-025",
+      "name": "斯韦达拉市镇"
+    },
+    {
+      "adcode": "SE-M-026",
+      "name": "图默利拉市镇"
+    },
+    {
+      "adcode": "SE-M-027",
+      "name": "特雷勒堡"
+    },
+    {
+      "adcode": "SE-M-028",
+      "name": "韦灵厄市镇"
+    },
+    {
+      "adcode": "SE-M-029",
+      "name": "于斯塔德"
+    },
+    {
+      "adcode": "SE-M-030",
+      "name": "恩厄尔霍尔姆"
+    },
+    {
+      "adcode": "SE-M-031",
+      "name": "奥斯托普"
+    },
+    {
+      "adcode": "SE-M-032",
+      "name": "厄克尔永阿市镇"
+    },
+    {
+      "adcode": "SE-M-033",
+      "name": "东约因厄市镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯科讷省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯科讷省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

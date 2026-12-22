@@ -1,0 +1,138 @@
+{
+  "adcode": "FI-04",
+  "name": "Southern Savonia",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    27.8509,
+    61.8861
+  ],
+  "status": "草稿",
+  "summary": "芬兰东南部的行政区，原属东芬兰省，是芬兰湖区的中心地带，区内最大的湖泊为塞马湖。面积 17,099 平方千米，2021 年 6 月人口 132,435 人，区府米凯利，另有皮耶克赛迈基与萨翁林纳两座城市。",
+  "stats": {
+    "区府": "米凯利",
+    "面积": "17,099.02 平方千米",
+    "人口": "132,435（2021 年 6 月）",
+    "最高点": "225 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "南萨沃区原隶属东芬兰省，是芬兰湖区的中心地带，区内最大的湖泊为塞马湖。\n\n2021 年 1 月 1 日，原属本区的约罗伊宁市镇加入北萨沃区，黑奈韦西则加入北卡累利阿区。2025 年 1 月 1 日，原佩尔顿马市镇并入曼蒂哈尔尤市镇。",
+  "timeline": [
+    {
+      "period": "2021 年 1 月 1 日",
+      "event": "原属南萨沃区的约罗伊宁市镇加入北萨沃区，黑奈韦西市镇加入北卡累利阿区。",
+      "source": "https://zh.wikipedia.org/wiki/南萨沃区"
+    },
+    {
+      "period": "2025 年 1 月 1 日",
+      "event": "原佩尔顿马市镇并入曼蒂哈尔尤市镇。",
+      "source": "https://zh.wikipedia.org/wiki/南萨沃区"
+    }
+  ],
+  "layout": "位于芬兰东南部，西边为派耶特海梅区和中芬兰区，北边为北萨沃区，东边为北卡累利阿区，南边为南卡累利阿区和屈米河谷区。全区面积 17,099 平方公里，是芬兰湖区的中心地带，区内最大湖泊为塞马湖，区内海拔最高点为 225 米。下分十一个市镇，其中米凯利、皮耶克赛迈基与萨翁林纳使用“城市”称呼。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "塞马湖",
+      "level": "湖泊",
+      "where": "南萨沃区境内",
+      "desc": "南萨沃区内的最大湖泊，该区位于芬兰湖区的中心地带。",
+      "source": "https://zh.wikipedia.org/wiki/南萨沃区"
+    },
+    {
+      "name": "萨翁林纳",
+      "level": "城市",
+      "where": "南萨沃区东部",
+      "desc": "南萨沃区使用“城市”称呼的三个市镇之一。",
+      "source": "https://zh.wikipedia.org/wiki/南萨沃区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-04-001",
+      "name": "埃农科斯基"
+    },
+    {
+      "adcode": "FI-04-002",
+      "name": "黑奈韦西"
+    },
+    {
+      "adcode": "FI-04-003",
+      "name": "希文萨尔米"
+    },
+    {
+      "adcode": "FI-04-004",
+      "name": "约罗伊宁"
+    },
+    {
+      "adcode": "FI-04-005",
+      "name": "尤瓦"
+    },
+    {
+      "adcode": "FI-04-006",
+      "name": "康阿斯涅米"
+    },
+    {
+      "adcode": "FI-04-007",
+      "name": "米凯利"
+    },
+    {
+      "adcode": "FI-04-008",
+      "name": "曼蒂哈尔尤"
+    },
+    {
+      "adcode": "FI-04-009",
+      "name": "佩尔顿马"
+    },
+    {
+      "adcode": "FI-04-010",
+      "name": "皮耶克赛迈基"
+    },
+    {
+      "adcode": "FI-04-011",
+      "name": "普马拉"
+    },
+    {
+      "adcode": "FI-04-012",
+      "name": "兰塔萨尔米"
+    },
+    {
+      "adcode": "FI-04-013",
+      "name": "萨翁林纳"
+    },
+    {
+      "adcode": "FI-04-014",
+      "name": "苏尔卡瓦"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南萨沃区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南萨沃区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

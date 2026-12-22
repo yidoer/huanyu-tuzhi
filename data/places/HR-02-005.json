@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-02-005",
+  "name": "奥罗斯拉维",
+  "alias": "Grad Oroslavje",
+  "level": "city",
+  "parent": "HR-02",
+  "center": [
+    15.9037,
+    45.9925
+  ],
+  "status": "草稿",
+  "summary": "奥罗斯拉维是克罗地亚的城镇，位于该国北部，距离首都萨格勒布约40公里，由克拉皮纳-扎戈列县负责管辖，面积26平方公里，2011年人口6,124。",
+  "stats": {
+    "面积": "26 平方千米",
+    "人口": "6,124 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥罗斯拉维 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E7%BD%97%E6%96%AF%E6%8B%89%E7%BB%B4",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

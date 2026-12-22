@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-08-006",
+  "name": "克鲁沙里",
+  "alias": "Krushari",
+  "level": "city",
+  "parent": "BG-08",
+  "center": [
+    27.7406,
+    43.8792
+  ],
+  "status": "草稿",
+  "summary": "克鲁沙里（），是保加利亚的城镇，位于该国东北部，由多布里奇州负责管辖，是克鲁沙里市的首府，面积18.08平方公里，海拔高度208米，2009年人口1,592，人口密度每平方公里88.05人。",
+  "stats": {
+    "面积": "18.08 平方千米",
+    "人口": "1,592 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "克鲁沙里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%B2%81%E6%B2%99%E9%87%8C",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

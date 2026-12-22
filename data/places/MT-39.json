@@ -1,0 +1,60 @@
+{
+  "adcode": "MT-39",
+  "name": "保拉",
+  "alias": "Paola",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.5054,
+    35.8743
+  ],
+  "status": "草稿",
+  "summary": "保拉（Paola，马耳他语 Raħal Ġdid）是马耳他岛东南部的市镇，距首都瓦莱塔5公里，始建于1626年。面积2.5平方公里，2019年人口8,706人。",
+  "stats": {
+    "面积": "2.5 平方公里",
+    "人口": "8,706（2019 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1626年",
+      "event": "保拉始建",
+      "source": "https://zh.wikipedia.org/wiki/保拉 (馬耳他)"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "保拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BF%9D%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "保拉 (馬耳他) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/保拉_(馬耳他)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Paola"
+}

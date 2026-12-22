@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-05-007",
+  "name": "索里亚省",
+  "alias": "Soria",
+  "level": "city",
+  "parent": "ES-05",
+  "center": [
+    -2.5887,
+    41.6208
+  ],
+  "status": "草稿",
+  "summary": "索里亚省（）是西班牙中部的一个省，首府索里亚。索里亚省是西班牙人口最少的省份，也是欧盟人口密度最小的地区之一。同时该省还是西班牙乃至欧盟地区老龄人数最高的省份，2017年有6％的居民年龄超过85岁。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "索里亚省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E9%87%8C%E4%BA%9A%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

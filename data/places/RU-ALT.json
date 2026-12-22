@@ -1,0 +1,55 @@
+{
+  "adcode": "RU-ALT",
+  "name": "阿尔泰边疆区",
+  "alias": "Altai Krai",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    82.6085,
+    52.6079
+  ],
+  "status": "草稿",
+  "summary": "阿尔泰边疆区位于俄罗斯西西伯利亚南部，与哈萨克斯坦接壤，属西伯利亚联邦管区。面积167,996平方公里，2015年人口2,384,812人，行政中心巴尔瑙尔，1937年9月28日自西西伯利亚边疆区析出设区。",
+  "stats": {
+    "行政中心": "巴尔瑙尔",
+    "面积": "167,996 平方公里（俄联邦第22大行政区）",
+    "人口": "2,384,812（2015年）",
+    "人口密度": "14.2 人/平方公里",
+    "联邦管区": "西伯利亚联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1937年9月28日",
+      "event": "阿尔泰边疆区自西西伯利亚边疆区中拆分设立。",
+      "source": "https://zh.wikipedia.org/wiki/阿尔泰边疆区"
+    }
+  ],
+  "layout": "边疆区位于俄罗斯西西伯利亚南部，东西距离约600千米，南北距离约400千米；东部和南部与哈萨克斯坦的东哈萨克斯坦州、巴甫洛达尔州接壤，北部为新西伯利亚州，东北与科麦罗沃州相邻，东南邻阿尔泰共和国。首府巴尔瑙尔距莫斯科直线距离2,940千米、公路距离3,400千米。土地处于西西伯利亚平原与阿尔泰—萨彦的萨莱尔山脉、阿尔泰山山麓之间，山区位于平原的东部和东南部；西部和中部为平均250至260米高的鄂毕高原、约400米高的比斯克—楚米斯斯科亚高地和库伦达平原。境内几乎分布有俄罗斯所有的自然区，包括干草原、森林草原、北方针叶林和山地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔泰边疆区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿尔泰边疆区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

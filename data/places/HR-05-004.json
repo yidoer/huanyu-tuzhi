@@ -1,0 +1,45 @@
+{
+  "adcode": "HR-05-004",
+  "name": "新马罗夫",
+  "alias": "Grad Novi Marof",
+  "level": "city",
+  "parent": "HR-05",
+  "center": [
+    16.3158,
+    46.1683
+  ],
+  "status": "草稿",
+  "summary": "新马罗夫是克罗地亚的城镇，位于该国北部贝德尼亚河右岸，距离首府瓦拉日丁18公里，由瓦拉日丁县负责管辖，该镇在1929至1991年间由南斯拉夫负责管治，2011年人口13,238。",
+  "stats": {
+    "人口": "13,238 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "新马罗夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%A9%AC%E7%BD%97%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-10-001",
+  "name": "安科纳省",
+  "alias": "Ancona",
+  "level": "city",
+  "parent": "IT-10",
+  "center": [
+    13.1553,
+    43.5039
+  ],
+  "status": "草稿",
+  "summary": "安科纳省（）是意大利马尔凯大区的一个省。面积1,940平方公里，2006年人口465,906人。首府安科纳。下分47市镇。",
+  "stats": {
+    "面积": "1,940 平方千米",
+    "人口": "465,906 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "安科纳省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E7%A7%91%E7%BA%B3%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

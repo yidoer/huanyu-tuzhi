@@ -1,0 +1,156 @@
+{
+  "adcode": "ES-03",
+  "name": "加那利群岛",
+  "alias": "Canarias",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -16.125,
+    28.5327
+  ],
+  "status": "草稿",
+  "summary": "加那利群岛是西班牙位置最南的自治区，位于大西洋中、摩洛哥以西100公里处，由八个主岛及若干小岛组成，全部都是火山岛。面积7,446.95平方千米，2021年人口2,172,944，首府为圣克鲁斯-德特内里费与拉斯帕尔马斯两座城市。",
+  "stats": {
+    "首府": "圣克鲁斯-德特内里费与拉斯帕尔马斯（双首府）",
+    "面积": "7,446.95 平方千米（占西班牙的1.5%，排名第13）",
+    "人口": "2,172,944（2021年，西班牙第8位）",
+    "岛屿": "八个主岛及若干小岛，全部为火山岛",
+    "自治区地位": "1982年8月16日"
+  },
+  "climate": {
+    "气候类型": "热带和沙漠气候，受周围海面及夏季信风的影响而有所缓和",
+    "柯本分类": "绝大部分区域具有沙漠气候（BWh）特征",
+    "微气候": "西部岛屿受墨西哥湾暖流影响较湿润，靠近非洲的富埃特文图拉岛和兰萨罗特岛基本是荒漠或半荒漠"
+  },
+  "admin": "",
+  "history": "15世纪，卡斯蒂利亚王国征服当地原住民关切人。后来，由于家庭关系的解体、移民的涌入以及混合种族对西班牙的同化，关切人人数减少了。此后加那利群岛作为西班牙进入拉丁美洲的基地发挥了重要作用，并且由于岛屿的贫困，大量居民迁往古巴、波多黎各和委内瑞拉等地。\n\n1960年代后，群岛决定发展成为一个疗养胜地和旅游目的地，1982年8月16日获得自治区地位。群岛设有两个首府：自1768年以来，除1910年的一段短暂时期外，拉斯帕尔马斯都是该群岛的最大城市，第二大城市是圣克鲁斯-德特内里费；1833年至1927年间，圣克鲁斯-德特内里费是该群岛唯一的首都。第三大城市圣克里斯托瓦尔-德拉拉古纳被联合国教科文组织评为世界遗产。",
+  "timeline": [
+    {
+      "period": "15世纪",
+      "event": "卡斯蒂利亚王国征服当地原住民关切人。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "period": "1768年",
+      "event": "自此以后除1910年的一段短暂时期外，拉斯帕尔马斯一直是该群岛的最大城市。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "period": "1833—1927年",
+      "event": "圣克鲁斯-德特内里费是该群岛唯一的首都。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "period": "1960年代后",
+      "event": "群岛决定发展成为一个疗养胜地和旅游目的地。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "period": "1982年8月16日",
+      "event": "加那利群岛获得自治区地位。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "period": "1991年4月30日",
+      "event": "依第7/1991号法律，金丝雀与加那利海枣被定为群岛的自然象征物。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    }
+  ],
+  "layout": "群岛位于大西洋中、摩洛哥以西100公里处，由八个主岛及若干小岛组成，全部都是火山岛，分属拉斯帕尔马斯省与圣克鲁斯-德特内里费省。根据各岛屿相对于东北信风的位置，各岛气候或者温暖潮湿、或者非常干燥：西部的耶罗岛、拉帕尔马岛和戈梅拉岛受墨西哥湾暖流影响，海平面稍高处即有植物覆盖；由西向东朝向非洲海岸，暖流影响逐渐消失，岛屿也变得越来越干旱。西班牙的13个国家公园中有4个在加那利群岛，比其它自治区都多。",
+  "customs": "群岛居民大部分是基督徒—天主教徒，也有少数伊斯兰教、印度教、犹太教、佛教和中国民间信仰信众；坎德拉里亚圣殿是群岛的主要避难所。拉丁美洲的两位重要传教士佩德罗·贝坦库尔和何塞·安切塔都诞生于加那利群岛。",
+  "sights": [
+    {
+      "name": "泰德国家公园",
+      "level": "国家公园",
+      "where": "特内里费岛",
+      "desc": "西班牙13个国家公园之一，位于特内里费岛，岛的最高处高于海平面4000米左右。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "name": "加拉霍奈国家公园",
+      "level": "国家公园",
+      "where": "拉戈梅拉岛",
+      "desc": "西班牙13个国家公园之一，位于拉戈梅拉岛。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "name": "蒂曼法亚国家公园",
+      "level": "国家公园",
+      "where": "兰萨罗特岛",
+      "desc": "西班牙13个国家公园之一，位于基本是荒漠或半荒漠的兰萨罗特岛。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "name": "塔武连特山国家公园",
+      "level": "国家公园",
+      "where": "拉帕尔马岛",
+      "desc": "西班牙13个国家公园之一，位于拉帕尔马岛。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "name": "马斯帕洛马斯",
+      "level": "沙丘与度假地",
+      "where": "大加那利岛南端",
+      "desc": "大加那利岛南端的沙丘，是群岛风景优美的去处之一。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "name": "圣克里斯托瓦尔-德拉拉古纳",
+      "level": "世界遗产历史城区",
+      "where": "特内里费岛",
+      "desc": "群岛第三大城市，被联合国教科文组织评为世界遗产。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    }
+  ],
+  "people": [
+    {
+      "name": "佩德罗·贝坦库尔",
+      "era": "未详",
+      "note": "天主教圣人，诞生于加那利群岛，是拉丁美洲的重要传教士。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    },
+    {
+      "name": "何塞·安切塔",
+      "era": "未详",
+      "note": "天主教圣人，诞生于加那利群岛，是拉丁美洲的重要传教士。",
+      "source": "https://zh.wikipedia.org/wiki/加那利群岛"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "ES-03-001",
+      "name": "帕尔马斯"
+    },
+    {
+      "adcode": "ES-03-002",
+      "name": "圣克鲁斯-德特内里费省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "加那利群岛 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/加那利群岛",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

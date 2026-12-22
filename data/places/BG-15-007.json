@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-15-007",
+  "name": "克内扎",
+  "alias": "Knezha",
+  "level": "city",
+  "parent": "BG-15",
+  "center": [
+    24.0958,
+    43.4919
+  ],
+  "status": "草稿",
+  "summary": "克内扎是保加利亚的城镇，位于该国北部，距离首府普列文48公里，由普列文州负责管辖，海拔高度136米，该地区自史前时代有人类居住，2009年人口11,191。",
+  "stats": {
+    "人口": "11,191 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "克内扎 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%86%85%E6%89%8E",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

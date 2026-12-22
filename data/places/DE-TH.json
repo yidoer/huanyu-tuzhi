@@ -1,0 +1,228 @@
+{
+  "adcode": "DE-TH",
+  "name": "图林根州",
+  "alias": "Thüringen",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    11.0249,
+    50.9039
+  ],
+  "status": "草稿",
+  "summary": "图林根自由州通称图林根州，是德国十六个联邦州之一，位于德国中部，四周与下萨克森、萨克森-安哈尔特、萨克森、巴伐利亚和黑森接壤。面积 16,200 平方公里，人口 245 万，首府埃尔福特，因绿色植被覆盖良好被称为「德国的绿色心脏」。",
+  "stats": {
+    "首府": "埃尔福特",
+    "面积": "16,200 平方公里（联邦第十一位）",
+    "人口": "245 万（联邦第十二位）",
+    "地区生产总值": "498.7 亿欧元（2010 年）",
+    "行政区": "17 个县、5 个非县辖城市"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "图林根取名于公元三世纪在此定居的图林根人，图林根于公元六世纪受法兰克人统治，成为日后的神圣罗马帝国的一部分。1247 年统治图林根的伯爵绝嗣，随即爆发了图林根王位继承战争（1247 年—1264 年），战后图林根的西半部独立成为黑森，从此再也未能重新成为图林根的一部分；剩余的大部分图林根由附近迈森藩国的维丁王朝统治，是以后萨克森公国及萨克森王国的核心。\n\n维丁王朝于 1485 年分裂，图林根由该王朝的恩斯特系继承；日后又依据萨克森传统在男性继承人中划分继承权，将土地细分为萨克森-魏玛、萨克森-艾森纳赫、萨克森-耶拿、萨克森-迈宁根、萨克森-阿尔滕堡、萨克森-科堡和萨克森-哥达等一系列邦国，史称维丁家族恩斯廷系诸邦国，「图林根」于是成为一个地理概念。在 1806 年由拿破仑主导的莱茵联邦里产生了一系列领土变更，并在日后由欧洲各国参与的维也纳会议（1814—15 年）中建立德意志邦联而得到确定；1871 年普鲁士国王威廉一世成立德意志帝国，此时所谓的图林根邦国包括萨克森-魏玛-艾森纳赫、萨克森-迈宁根、萨克森-阿尔滕堡、萨克森-科堡-哥达等国。\n\n一战后的 1920 年魏玛共和国成立时，这些微小的图林根邦国合并成立一个邦，称为图林根，其中萨克森-科堡经公民投票另行加入巴伐利亚，魏玛成为图林根的新首府。1945 年 7 月图林根为苏联红军占领，由被解散的普鲁士邦划入埃尔福特、米尔豪森和诺德豪森等城市，埃尔福特成为图林根的新首府。1952 年德意志民主共和国解散统治下各邦，另行组织行政区代替，图林根境内由新成立的埃尔福特、格拉和苏尔三个行政区取代；1990 年两德统一，原属东德的图林根三个行政区在轻微修改原有边界后重新恢复成为一个邦。",
+  "timeline": [
+    {
+      "period": "1247年",
+      "event": "统治图林根的伯爵绝嗣，随即爆发图林根王位继承战争（1247 年—1264 年），战后图林根西半部独立成为黑森。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "period": "1485年",
+      "event": "维丁王朝分裂，图林根由该王朝的恩斯特系继承，此后土地被细分为一系列恩斯廷系邦国。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "period": "1920年",
+      "event": "魏玛共和国成立时，微小的图林根邦国合并成立图林根邦，魏玛成为新首府；萨克森-科堡经公民投票另行加入巴伐利亚。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "period": "1945年",
+      "event": "7 月图林根为苏联红军占领，由被解散的普鲁士邦划入埃尔福特、米尔豪森和诺德豪森等城市，埃尔福特成为新首府。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "period": "1952年",
+      "event": "德意志民主共和国解散统治下各邦，图林根境内由新成立的埃尔福特、格拉和苏尔三个行政区取代。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "period": "1990年",
+      "event": "两德统一，原属东德的图林根三个行政区在轻微修改原有边界后重新恢复成为一个邦。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    }
+  ],
+  "layout": "图林根的边界由北顺时针数起包括下萨克森、萨克森-安哈尔特、萨克森、巴伐利亚和黑森。境内最著名的地貌是位于南部的图林根森林，为一个山脉；西北部包括哈茨山脉的一小部分；东部普遍是平原地带，萨勒河由南到北流过该片平原。境内主要城市包括埃尔福特（20 万人）、格拉（11 万人）、耶拿（10.3 万人）、魏玛（6.4 万）、哥达（5 万人）、苏尔（4.67 万人）、诺德豪森（4.5 万人）和艾森纳赫（4.42 万人）；全州划分成 17 个县，另设有 5 个不属于任何县的非县辖城市：埃尔福特、格拉、耶拿、苏尔和魏玛。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "图林根森林",
+      "level": "山脉、自然景观",
+      "where": "州南部",
+      "desc": "图林根境内最著名的地貌，为一个山脉。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "name": "埃尔福特",
+      "level": "州首府",
+      "where": "埃尔福特",
+      "desc": "州内第一大城（20 万人），1945 年后成为图林根首府。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "name": "魏玛",
+      "level": "历史城市",
+      "where": "魏玛",
+      "desc": "1920 年图林根邦成立时成为新首府，人口 6.4 万，为州内 5 个非县辖城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "name": "艾森纳赫",
+      "level": "重要城市",
+      "where": "艾森纳赫",
+      "desc": "州内主要城市之一，人口 4.42 万。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    }
+  ],
+  "people": [
+    {
+      "name": "波多·拉梅洛",
+      "era": "当代",
+      "note": "2014 年至 2020 年、2020 年至今任图林根州州长（左翼党），是 1990 年两德合并后全德首位来自左翼党的州长。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "name": "克里斯蒂娜·利伯克内希特",
+      "era": "当代",
+      "note": "2009 年至 2014 年任图林根州州长，属德国基督教民主联盟。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    },
+    {
+      "name": "托马斯·凯默里希",
+      "era": "当代",
+      "note": "2020 年任图林根州州长，属自由民主党。",
+      "source": "https://zh.wikipedia.org/wiki/图林根"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DE-TH-001",
+      "name": "阿尔滕堡县"
+    },
+    {
+      "adcode": "DE-TH-002",
+      "name": "艾希斯费尔德县"
+    },
+    {
+      "adcode": "DE-TH-003",
+      "name": "爱森纳赫"
+    },
+    {
+      "adcode": "DE-TH-004",
+      "name": "爱尔福特"
+    },
+    {
+      "adcode": "DE-TH-005",
+      "name": "格拉"
+    },
+    {
+      "adcode": "DE-TH-006",
+      "name": "哥达县"
+    },
+    {
+      "adcode": "DE-TH-007",
+      "name": "格赖茨县"
+    },
+    {
+      "adcode": "DE-TH-008",
+      "name": "希尔德堡豪森县"
+    },
+    {
+      "adcode": "DE-TH-009",
+      "name": "伊尔姆县"
+    },
+    {
+      "adcode": "DE-TH-010",
+      "name": "耶拿"
+    },
+    {
+      "adcode": "DE-TH-011",
+      "name": "基夫霍伊瑟县"
+    },
+    {
+      "adcode": "DE-TH-012",
+      "name": "北豪森县"
+    },
+    {
+      "adcode": "DE-TH-013",
+      "name": "萨勒-霍尔茨兰县"
+    },
+    {
+      "adcode": "DE-TH-014",
+      "name": "萨勒-奥尔拉县"
+    },
+    {
+      "adcode": "DE-TH-015",
+      "name": "萨尔费尔德-鲁多尔施塔特县"
+    },
+    {
+      "adcode": "DE-TH-016",
+      "name": "施马卡尔登-迈宁根县"
+    },
+    {
+      "adcode": "DE-TH-017",
+      "name": "松讷贝格县"
+    },
+    {
+      "adcode": "DE-TH-018",
+      "name": "苏尔"
+    },
+    {
+      "adcode": "DE-TH-019",
+      "name": "瑟默达县"
+    },
+    {
+      "adcode": "DE-TH-020",
+      "name": "翁斯特鲁特-海尼希县"
+    },
+    {
+      "adcode": "DE-TH-021",
+      "name": "瓦特堡县"
+    },
+    {
+      "adcode": "DE-TH-022",
+      "name": "魏玛"
+    },
+    {
+      "adcode": "DE-TH-023",
+      "name": "魏玛县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "图林根 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/图林根",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

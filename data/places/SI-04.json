@@ -1,0 +1,45 @@
+{
+  "adcode": "SI-04",
+  "name": "贝尔廷齐",
+  "alias": "Beltinci",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.2317,
+    46.608
+  ],
+  "status": "草稿",
+  "summary": "贝尔廷齐是斯洛文尼亚东北部贝尔廷齐市镇内的城镇及行政中心。2002年有人口2,414人；据该年人口普查，除斯洛文尼亚人之外，当地人口最多的是罗姆人。",
+  "stats": {
+    "人口": "2414（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贝尔廷齐",
+      "url": "https://zh.wikipedia.org/wiki/贝尔廷齐",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

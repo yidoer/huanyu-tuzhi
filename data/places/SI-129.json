@@ -1,0 +1,55 @@
+{
+  "adcode": "SI-129",
+  "name": "奥普洛特尼察",
+  "alias": "Oplotnica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.4488,
+    46.3857
+  ],
+  "status": "草稿",
+  "summary": "奥普洛特尼察是斯洛文尼亚东部奥普洛特尼察市镇的小镇及行政中心，位于德拉维尼亚河左支流奥普洛特尼什契察河上，在斯洛文尼亚科尼采北边。当地属下施蒂利亚传统地区，今包括在波德拉夫统计区内。",
+  "stats": {
+    "面积": "3.60 平方公里",
+    "人口": "1420（2010年）",
+    "海拔": "379 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "Čadram 堂区教堂",
+      "level": "宗教建筑",
+      "where": "Čadram",
+      "desc": "献给施洗约翰，属天主教马里博尔总教区，建于1895年至1899年间。",
+      "source": "https://zh.wikipedia.org/wiki/奧普洛特尼察"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "奥普洛特尼察",
+      "url": "https://zh.wikipedia.org/wiki/奧普洛特尼察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

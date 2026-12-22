@@ -1,0 +1,68 @@
+{
+  "adcode": "SI-122",
+  "name": "穆塔",
+  "alias": "Muta",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.1349,
+    46.6276
+  ],
+  "status": "草稿",
+  "summary": "穆塔是斯洛文尼亚北部穆塔市镇最大的聚居地及行政中心，也是科罗统计区的中心，传统上属下施蒂里亚。Mučka Bistrica 河流经该镇并汇入德拉瓦河。面积5.3平方公里，2012年人口2291人。",
+  "stats": {
+    "面积": "5.3 平方公里",
+    "人口": "2291（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣玛格丽特堂区教堂",
+      "level": "宗教建筑",
+      "where": "穆塔",
+      "desc": "献给圣玛格丽特，属天主教马里博尔总教区；1349年首次见于书面文件，17世纪扩建。",
+      "source": "https://zh.wikipedia.org/wiki/穆塔"
+    },
+    {
+      "name": "施洗约翰教堂",
+      "level": "宗教建筑",
+      "where": "Spodnja Muta 小村",
+      "desc": "11世纪罗马式圆形大厅，后加建早期哥特式圣殿；堂内存14世纪壁画，以及16世纪末至17世纪初的木制彩绘天花板。",
+      "source": "https://zh.wikipedia.org/wiki/穆塔"
+    },
+    {
+      "name": "圣彼得教堂",
+      "level": "宗教建筑",
+      "where": "聚居地南部德拉瓦河岸边",
+      "desc": "建于13世纪的晚期罗马式单中殿建筑，历经数百年多次改建。",
+      "source": "https://zh.wikipedia.org/wiki/穆塔"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "穆塔",
+      "url": "https://zh.wikipedia.org/wiki/穆塔",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

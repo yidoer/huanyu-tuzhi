@@ -1,0 +1,173 @@
+{
+  "adcode": "FI-19",
+  "name": "Finland Proper",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    22.5446,
+    60.5587
+  ],
+  "status": "草稿",
+  "summary": "芬兰西南部的行政区，又按英语译名译为西南芬兰区。面积 10,912.22 平方千米，2026 年 4 月人口 497,895 人，区府及人口最多城市为图尔库——该市是赫尔辛基之前的芬兰首都。区名源于此地是芬兰人部落的发源地。",
+  "stats": {
+    "区府": "图尔库",
+    "面积": "10,912.22 平方千米",
+    "人口": "497,895（2026 年 4 月）",
+    "市镇": "27 个",
+    "区鸟": "寒鸦"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "本区的范围大致与芬兰本部历史省份相同。在历史上，现今芬兰南部地区有三个部落：芬兰人、海梅人和卡累利阿人，芬兰人部落居住的西南芬兰的名称就是“芬兰”（Suomi）。\n\n在 17 世纪芬兰这个名字被用来指代整个芬兰，所以需要一个特定的名字来指代这一块地区。1650 年代文献中出现了拉丁语名字 Fennigia specialiter dicta 和 Fennigia presse dicta，瑞典语名字 Finland för sig sielft 和 Egenteliga Finland 则在 18 世纪后期出现；作为官方用法的 Egentliga Finland 一名出现在 18 世纪末，芬兰语名字 Varsinais-Suomi 大约出现在 1850 年代。",
+  "timeline": [
+    {
+      "period": "1650 年代",
+      "event": "文献中出现了拉丁语名字 Fennigia specialiter dicta 与 Fennigia presse dicta。",
+      "source": "https://zh.wikipedia.org/wiki/芬兰本部区"
+    },
+    {
+      "period": "18 世纪末",
+      "event": "Egentliga Finland 作为官方用法出现。",
+      "source": "https://zh.wikipedia.org/wiki/芬兰本部区"
+    },
+    {
+      "period": "约 1850 年代",
+      "event": "芬兰语名字 Varsinais-Suomi 出现。",
+      "source": "https://zh.wikipedia.org/wiki/芬兰本部区"
+    }
+  ],
+  "layout": "位于芬兰西南部，与萨塔昆塔区、皮尔坎马区、坎塔海梅区、新地区及奥兰区接壤。自然环境与其它地区不同，最显著的生物群落为群岛海和树林，芬兰的昆虫种类中 80% 在当地出现，沿海地区大约有两万个岛屿，区内海拔最高点为 164 米。下分二十七个市镇，其中十一个使用“城市”称号。",
+  "customs": "在芬兰各行政区中本区拥有最多的夏季木屋，2012 年时有 49,000 个。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-19-001",
+      "name": "Aura"
+    },
+    {
+      "adcode": "FI-19-002",
+      "name": "卡里纳"
+    },
+    {
+      "adcode": "FI-19-003",
+      "name": "Kimitoön"
+    },
+    {
+      "adcode": "FI-19-004",
+      "name": "科斯基"
+    },
+    {
+      "adcode": "FI-19-005",
+      "name": "库斯塔维"
+    },
+    {
+      "adcode": "FI-19-006",
+      "name": "莱蒂拉"
+    },
+    {
+      "adcode": "FI-19-007",
+      "name": "列托"
+    },
+    {
+      "adcode": "FI-19-008",
+      "name": "洛伊马"
+    },
+    {
+      "adcode": "FI-19-009",
+      "name": "马尔蒂拉"
+    },
+    {
+      "adcode": "FI-19-011",
+      "name": "马斯库"
+    },
+    {
+      "adcode": "FI-19-012",
+      "name": "米奈迈基"
+    },
+    {
+      "adcode": "FI-19-013",
+      "name": "楠塔利"
+    },
+    {
+      "adcode": "FI-19-014",
+      "name": "诺西艾宁"
+    },
+    {
+      "adcode": "FI-19-015",
+      "name": "奥里佩"
+    },
+    {
+      "adcode": "FI-19-016",
+      "name": "帕伊米奥"
+    },
+    {
+      "adcode": "FI-19-017",
+      "name": "Pargas"
+    },
+    {
+      "adcode": "FI-19-018",
+      "name": "皮海兰塔"
+    },
+    {
+      "adcode": "FI-19-019",
+      "name": "珀于蒂艾"
+    },
+    {
+      "adcode": "FI-19-020",
+      "name": "萨洛"
+    },
+    {
+      "adcode": "FI-19-021",
+      "name": "绍沃 (芬兰)"
+    },
+    {
+      "adcode": "FI-19-022",
+      "name": "索梅罗"
+    },
+    {
+      "adcode": "FI-19-023",
+      "name": "泰瓦斯萨洛"
+    },
+    {
+      "adcode": "FI-19-024",
+      "name": "图尔库"
+    },
+    {
+      "adcode": "FI-19-025",
+      "name": "新考蓬基"
+    },
+    {
+      "adcode": "FI-19-026",
+      "name": "韦赫马"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "芬兰本部区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/芬兰本部区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

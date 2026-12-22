@@ -1,0 +1,104 @@
+{
+  "adcode": "GR-06",
+  "name": "伊奥尼亚群岛大区",
+  "alias": "Ionion Nison",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    20.5401,
+    38.4734
+  ],
+  "status": "草稿",
+  "summary": "希腊十三个大区之一，位于伊奥尼亚海中，首府为克基拉（科孚）。面积2,307平方公里，是13个大区中面积最小者，2021年人口200,726；辖区包括除基西拉岛之外的伊奥尼亚群岛岛屿。",
+  "stats": {
+    "首府": "克基拉（科孚）",
+    "面积": "2,307 平方千米",
+    "人口": "200,726（2021 年）",
+    "专区": "5 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "伊奥尼亚群岛大区设立于1987年的行政区划改革中，包括4个州份。在2010年卡利克拉提斯改革方案中，大区的权力和职责完全重新定义并扩大。基西拉岛在历史上虽然属于伊奥尼亚群岛，但被交由阿提卡大区管辖，因此不在本大区范围内。",
+  "timeline": [
+    {
+      "period": "1987年",
+      "event": "伊奥尼亚群岛大区在行政区划改革中设立，包括4个州份。",
+      "source": "https://zh.wikipedia.org/wiki/伊奧尼亞群島大區"
+    },
+    {
+      "period": "2010年",
+      "event": "卡利克拉提斯改革方案重新定义并扩大大区的权力和职责。",
+      "source": "https://zh.wikipedia.org/wiki/伊奧尼亞群島大區"
+    },
+    {
+      "period": "2011年",
+      "event": "伊奥尼亚群岛区人口207,855人，比2001年减少1.5%，仍为希腊人口密度第三高的大区。",
+      "source": "https://zh.wikipedia.org/wiki/伊奧尼亞群島大區"
+    }
+  ],
+  "layout": "大区位于伊奥尼亚海中，划分为5个专区：克基拉专区、凯法利尼亚专区、伊萨基专区、莱夫卡斯专区与扎金索斯专区。辖区包括除基西拉岛之外的伊奥尼亚群岛中的岛屿。2011年伊奥尼亚群岛区有人口207,855人，比2001年减少了1.5%，但仍然是希腊人口密度第三高的大区；人口最多的岛屿是克基拉岛（科孚岛）。与西希腊大区及伯罗奔尼撒大区一道，本大区受到驻地在帕特雷的伯罗奔尼撒-西希腊-伊奥尼亚群岛权力下放管理局的监督。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "克基拉岛（科孚岛）",
+      "level": "岛屿",
+      "where": "大区首府所在",
+      "desc": "伊奥尼亚群岛区人口最多的岛屿，大区首府克基拉（科孚）位于此处。",
+      "source": "https://zh.wikipedia.org/wiki/伊奧尼亞群島大區"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-06-001",
+      "name": "凯法利尼亚岛"
+    },
+    {
+      "adcode": "GR-06-002",
+      "name": "克基拉岛"
+    },
+    {
+      "adcode": "GR-06-003",
+      "name": "伊萨卡"
+    },
+    {
+      "adcode": "GR-06-004",
+      "name": "莱夫卡斯岛"
+    },
+    {
+      "adcode": "GR-06-005",
+      "name": "帕克西岛"
+    },
+    {
+      "adcode": "GR-06-006",
+      "name": "扎金索斯岛"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伊奧尼亞群島大區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伊奧尼亞群島大區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

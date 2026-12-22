@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-83-021",
+  "name": "瓦埃勒市镇",
+  "alias": "Vejle",
+  "level": "city",
+  "parent": "DK-83",
+  "center": [
+    9.3718,
+    55.7515
+  ],
+  "status": "草稿",
+  "summary": "瓦埃勒市镇（）是丹麦的一个市镇，位于日德兰半岛东部，东临瓦埃勒湾，属南丹麦大区。面积1,066.32平方公里，2009年人口105,884人。",
+  "stats": {
+    "面积": "1,066 平方千米",
+    "人口": "105,884 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦埃勒市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%9F%83%E5%8B%92%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

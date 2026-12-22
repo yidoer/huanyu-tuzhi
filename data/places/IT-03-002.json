@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-03-002",
+  "name": "科森扎省",
+  "alias": "Cosenza",
+  "level": "city",
+  "parent": "IT-03",
+  "center": [
+    16.3225,
+    39.5649
+  ],
+  "status": "草稿",
+  "summary": "科森扎省（）是在意大利卡拉布里亚大区的一个省份。面积6,650平方公里，2005年人口732,615人。首府科森扎。下分150市镇。",
+  "stats": {
+    "面积": "6,650 平方千米",
+    "人口": "732,615 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科森扎省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%A3%AE%E6%89%8E%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

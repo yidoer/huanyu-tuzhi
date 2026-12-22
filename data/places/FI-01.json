@@ -1,0 +1,181 @@
+{
+  "adcode": "FI-01",
+  "name": "Åland Islands",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    20.1203,
+    60.2186
+  ],
+  "status": "草稿",
+  "summary": "奥兰（Åland），又称阿赫韦南马，是芬兰位于波的尼亚湾入口处的群岛自治区。自 1920 年起在国际联盟决议下成为自治区及非军事区，是芬兰唯一的单一瑞典语行政区。面积 6,784 平方千米，2017 年人口 29,489 人，首府玛丽港。",
+  "stats": {
+    "首府": "玛丽港",
+    "面积": "6,784 平方千米",
+    "人口": "29,489（2017 年）",
+    "自治": "1920 年起",
+    "区鸟": "白尾海雕"
+  },
+  "climate": {
+    "气候类型": "凉夏型温带大陆性湿润气候（Dfb）",
+    "特征": "夏季比邻近的瑞典与芬兰大陆更凉快，冬季与瑞典邻近部分差别不大，比芬兰大陆稍暖"
+  },
+  "admin": "",
+  "history": "大约公元前 4000 年，奥兰群岛上出现人类，岛上有青铜时代的村庄以及维京时代的丘堡。\n\n1200 年代，奥兰群岛成为瑞典领土，但于 1809 年 9 月《弗雷德里克港和约》割让予俄国，与芬兰本土同组俄国附庸芬兰大公国。1832 年俄国开始在岛上建造博马尔松德城堡；1854 年克里米亚战争爆发，该城堡在波罗的海战役中被英法舰艇夺取和摧毁，1856 年《巴黎条约》规定奥兰群岛全岛非军事化。\n\n1917 年后岛上居民谋求把该岛割让予瑞典，但芬兰没有割让，反而赋予他们自治地位；居民拒绝接受并把纷争提交至国际联盟。国际联盟决议芬兰继续拥有奥兰群岛主权，但群岛必须成为自治地区，芬兰须保证岛上居民使用瑞典语的权利并保持其文化与地区传统，同时通过国际条约确保奥兰的中立地位，岛上不得建立军事设施和驻守军队。",
+  "timeline": [
+    {
+      "period": "约公元前 4000 年",
+      "event": "奥兰群岛上出现人类。",
+      "source": "https://zh.wikipedia.org/wiki/奧蘭"
+    },
+    {
+      "period": "1200 年代",
+      "event": "奥兰群岛成为瑞典领土。",
+      "source": "https://zh.wikipedia.org/wiki/奧蘭"
+    },
+    {
+      "period": "1809 年 9 月",
+      "event": "《弗雷德里克港和约》将奥兰群岛割让予俄国，与芬兰本土组成俄国附庸芬兰大公国。",
+      "source": "https://zh.wikipedia.org/wiki/奧蘭"
+    },
+    {
+      "period": "1856 年",
+      "event": "《巴黎条约》规定奥兰群岛全岛非军事化。",
+      "source": "https://zh.wikipedia.org/wiki/奧蘭"
+    }
+  ],
+  "layout": "奥兰群岛由奥兰主岛和其东边 6500 多个岛屿及岛礁组成，群岛上的 90% 人口居住在奥兰主岛上，几千个岛屿中只有 60 个岛屿上有人居住。主岛往西距瑞典海岸是 38 公里宽的海面，往东与芬兰的群岛海相连；其唯一的陆地边境位于无人居住的迈尔凯特礁，另外一侧是瑞典。玛丽港距芬兰大陆的海滨城市图尔库约 160 公里，离瑞典首都斯德哥尔摩也是大概同等距离。\n\n奥兰下分 16 个市镇，组合为玛丽港市、奥兰乡村和奥兰群岛三个次区。经济中船运、贸易和旅游业占很大比重，船运约占经济总量的 40%；农业、渔业与食品工业也很重要，风力能源正在快速发展，2011 年 12 月风力电源占奥兰总用电量的 31.48%。奥兰是单独的关税区，主要港口为玛丽港（南部）、贝里港（西部）与奥兰主岛东岸的隆内斯。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "玛丽港",
+      "level": "首府城镇",
+      "where": "奥兰主岛南部",
+      "desc": "奥兰自治区首府，也是奥兰的主要港口之一。",
+      "source": "https://zh.wikipedia.org/wiki/奧蘭"
+    },
+    {
+      "name": "奥兰议会建筑",
+      "level": "政治建筑",
+      "where": "玛丽港",
+      "desc": "奥兰议会所在地，奥兰政府根据议会制原则对议会负责。",
+      "source": "https://zh.wikipedia.org/wiki/奧蘭"
+    },
+    {
+      "name": "博马尔松德城堡",
+      "level": "要塞遗址",
+      "where": "奥兰群岛",
+      "desc": "1832 年俄国开始建造，1854 年克里米亚战争中被英法舰艇夺取和摧毁。",
+      "source": "https://zh.wikipedia.org/wiki/奧蘭"
+    },
+    {
+      "name": "奥兰主岛",
+      "level": "岛屿",
+      "where": "群岛中部",
+      "desc": "群岛中最大岛屿，岛上居住着全群岛 90% 的人口，并有全奥兰群岛仅有的四条主干公路。",
+      "source": "https://zh.wikipedia.org/wiki/奧蘭"
+    },
+    {
+      "name": "迈尔凯特礁",
+      "level": "岛礁",
+      "where": "奥兰与瑞典交界",
+      "desc": "无人居住，是奥兰唯一的陆地边境所在，边境另一侧为瑞典。",
+      "source": "https://zh.wikipedia.org/wiki/奧蘭"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-01-001",
+      "name": "布伦德"
+    },
+    {
+      "adcode": "FI-01-002",
+      "name": "埃克勒"
+    },
+    {
+      "adcode": "FI-01-003",
+      "name": "芬斯特伦"
+    },
+    {
+      "adcode": "FI-01-004",
+      "name": "弗格勒"
+    },
+    {
+      "adcode": "FI-01-005",
+      "name": "Geta"
+    },
+    {
+      "adcode": "FI-01-006",
+      "name": "哈马兰"
+    },
+    {
+      "adcode": "FI-01-007",
+      "name": "约马拉"
+    },
+    {
+      "adcode": "FI-01-008",
+      "name": "库姆灵厄"
+    },
+    {
+      "adcode": "FI-01-009",
+      "name": "雪卡尔"
+    },
+    {
+      "adcode": "FI-01-010",
+      "name": "莱姆兰"
+    },
+    {
+      "adcode": "FI-01-011",
+      "name": "伦帕尔兰"
+    },
+    {
+      "adcode": "FI-01-012",
+      "name": "Mariehamn"
+    },
+    {
+      "adcode": "FI-01-013",
+      "name": "萨尔特维克"
+    },
+    {
+      "adcode": "FI-01-014",
+      "name": "索通阿"
+    },
+    {
+      "adcode": "FI-01-015",
+      "name": "松德"
+    },
+    {
+      "adcode": "FI-01-016",
+      "name": "沃尔德"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥兰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/奧蘭",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

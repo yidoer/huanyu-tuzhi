@@ -1,0 +1,127 @@
+{
+  "adcode": "FI-13",
+  "name": "North Karelia",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    29.9392,
+    62.9178
+  ],
+  "status": "草稿",
+  "summary": "芬兰东部的行政区，原属东芬兰省，1997 年前为北卡累利阿省，东邻俄罗斯。2021 年面积 22,903 平方千米、6 月人口 163,008 人，首府约恩苏。全区下分三个次区、共十三个市镇。",
+  "stats": {
+    "区府": "约恩苏",
+    "面积": "22,903.22 平方千米",
+    "人口": "163,008（2021 年 6 月）",
+    "市镇": "13 个（分属三个次区）",
+    "区鸟": "大杜鹃"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "北卡累利阿区原隶属东芬兰省，1997 年之前为北卡累利阿省，东面与俄罗斯相邻。\n\n2021 年 1 月 1 日，原属南萨沃区的黑奈韦西市镇加入本区。",
+  "timeline": [
+    {
+      "period": "1997 年前",
+      "event": "本区在芬兰旧行政区划中为北卡累利阿省；其后省份重组，本区隶属东芬兰省。",
+      "source": "https://zh.wikipedia.org/wiki/北卡累利阿區"
+    },
+    {
+      "period": "2021 年 1 月 1 日",
+      "event": "原属南萨沃区的黑奈韦西市镇加入北卡累利阿区。",
+      "source": "https://zh.wikipedia.org/wiki/北卡累利阿區"
+    }
+  ],
+  "layout": "位于芬兰东部，东面与俄罗斯相邻。面积 22,903 平方公里，下分约恩苏次区、中卡累利阿次区与皮耶利宁卡累利阿次区三个次区，共十三个市镇，其中五个使用“城市”称呼，首府为约恩苏。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "弦念丸呈",
+      "era": "当代",
+      "note": "在北卡累利阿当地出生，后归化日本籍。",
+      "source": "https://zh.wikipedia.org/wiki/北卡累利阿區"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-13-001",
+      "name": "伊洛曼齐"
+    },
+    {
+      "adcode": "FI-13-002",
+      "name": "约恩苏"
+    },
+    {
+      "adcode": "FI-13-003",
+      "name": "尤卡"
+    },
+    {
+      "adcode": "FI-13-004",
+      "name": "基泰"
+    },
+    {
+      "adcode": "FI-13-005",
+      "name": "孔蒂奥拉赫蒂"
+    },
+    {
+      "adcode": "FI-13-006",
+      "name": "列克萨"
+    },
+    {
+      "adcode": "FI-13-007",
+      "name": "Liperi"
+    },
+    {
+      "adcode": "FI-13-008",
+      "name": "努尔梅斯"
+    },
+    {
+      "adcode": "FI-13-009",
+      "name": "奥托昆普"
+    },
+    {
+      "adcode": "FI-13-010",
+      "name": "波尔维耶尔维"
+    },
+    {
+      "adcode": "FI-13-011",
+      "name": "赖屈莱"
+    },
+    {
+      "adcode": "FI-13-012",
+      "name": "托赫马耶尔维"
+    },
+    {
+      "adcode": "FI-13-013",
+      "name": "瓦尔蒂莫"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北卡累利阿區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北卡累利阿區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

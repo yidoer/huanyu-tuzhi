@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-VI-010",
+  "name": "米奥里",
+  "alias": "Miory",
+  "level": "city",
+  "parent": "BY-VI",
+  "center": [
+    27.8049,
+    55.5884
+  ],
+  "status": "草稿",
+  "summary": "米奥雷（；）是白俄罗斯的城镇，位于首府维捷布斯克以西190公里，由维捷布斯克州负责管辖，2009年人口8,700。第二次世界大战期间，纳粹德国在1941年7月5日占领该镇。",
+  "stats": {
+    "人口": "8,700 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "米奧雷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%A5%A7%E9%9B%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

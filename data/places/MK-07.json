@@ -1,0 +1,56 @@
+{
+  "adcode": "MK-07",
+  "name": "博西洛沃市镇",
+  "alias": "Bosilovo",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.7808,
+    41.4791
+  ],
+  "status": "草稿",
+  "summary": "博西洛沃市镇是北马其顿东南部的一个市镇，属东南统计区，行政中心为博西洛沃村。市镇总面积 161.99 平方公里，2002 年总人口 14,260 人，地处北马其顿与保加利亚、希腊交界的丘陵农业区。",
+  "stats": {
+    "统计区": "东南统计区",
+    "行政中心": "博西洛沃村",
+    "面积": "161.99 平方公里",
+    "人口": "14,260（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东南部，行政中心设在博西洛沃村。条目所列四邻为：西临瓦西莱沃市镇，北邻贝罗沃市镇，东邻诺沃塞洛市镇，南邻斯特鲁米察市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博西洛沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E8%A5%BF%E6%B4%9B%E6%B2%83%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "博西洛沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/博西洛沃市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Bosilovo"
+}

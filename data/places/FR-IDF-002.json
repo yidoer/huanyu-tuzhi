@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-IDF-002",
+  "name": "上塞纳省",
+  "alias": "Hauts-de-Seine",
+  "level": "city",
+  "parent": "FR-IDF",
+  "center": [
+    2.2459,
+    48.8467
+  ],
+  "status": "草稿",
+  "summary": "上塞纳省（，）是法国法兰西岛大区所辖的省份。该省编号为92。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "上塞纳省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%A1%9E%E7%BA%B3%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

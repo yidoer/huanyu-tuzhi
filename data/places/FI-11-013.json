@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-11-013",
+  "name": "蓬卡莱敦",
+  "alias": "Punkalaidun",
+  "level": "city",
+  "parent": "FI-11",
+  "center": [
+    23.1274,
+    61.1163
+  ],
+  "status": "草稿",
+  "summary": "蓬卡莱敦（）是芬兰南部皮尔坎马区的市镇。始建于1639年，市镇面积为364平方公里，2023年人口数量为2,645人，人口密度为每平方公里7.32人。",
+  "stats": {
+    "面积": "364 平方千米",
+    "人口": "2,645 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蓬卡莱敦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%93%AC%E5%8D%A1%E8%8E%B1%E6%95%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

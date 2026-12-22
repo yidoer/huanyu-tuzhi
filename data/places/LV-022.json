@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-022",
+  "name": "采西斯市镇",
+  "alias": "Cēsu novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    25.4191,
+    57.198
+  ],
+  "status": "草稿",
+  "summary": "采西斯市镇是拉脱维亚的市镇，位于该国中部，行政中心为采西斯。市镇面积 2,668.2 平方公里，2018 年人口 46,460 人。市镇设立于 2009 年，2021 年 7 月 1 日与七个市镇合并。",
+  "stats": {
+    "行政中心": "采西斯",
+    "面积": "2,668.2 平方千米",
+    "人口": "46,460（2018 年）",
+    "设立": "2009 年（2021 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "采西斯市镇设立于 2009 年。2021 年 7 月 1 日，原采西斯市镇、阿马塔市镇、新皮耶巴尔加市镇、利加特内市镇、帕高亚市镇、普里埃库利市镇和旧皮耶巴尔加市镇合并成新的采西斯市镇。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "采西斯市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/采西斯市镇"
+    },
+    {
+      "period": "2021 年 7 月 1 日",
+      "event": "原采西斯市镇、阿马塔、新皮耶巴尔加、利加特内、帕高亚、普里埃库利和旧皮耶巴尔加七个市镇合并成新的采西斯市镇。",
+      "source": "https://zh.wikipedia.org/wiki/采西斯市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "采西斯东正教堂",
+      "level": "教堂",
+      "where": "采西斯",
+      "desc": "条目图集所配图片的说明为「采西斯东正教堂」。",
+      "source": "https://zh.wikipedia.org/wiki/采西斯市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "采西斯市镇",
+      "url": "https://zh.wikipedia.org/wiki/采西斯市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

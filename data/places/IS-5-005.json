@@ -1,0 +1,43 @@
+{
+  "adcode": "IS-5-005",
+  "name": "斯卡加比格兹",
+  "alias": "Skagabyggð",
+  "level": "city",
+  "parent": "IS-5",
+  "center": [
+    -20.1994,
+    65.893
+  ],
+  "status": "草稿",
+  "summary": "斯卡加比格兹（，）是冰岛西北区的旧市镇，该市镇由两块包围斯卡加斯特伦市镇的互不联通的区域组成。2021年市镇居民拒绝了和邻近斯卡加斯特伦、布伦迪欧斯及等市镇的合并计划。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯卡加比格兹 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%8D%A1%E5%8A%A0%E6%AF%94%E6%A0%BC%E5%85%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

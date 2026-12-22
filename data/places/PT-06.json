@@ -1,0 +1,151 @@
+{
+  "adcode": "PT-06",
+  "name": "科英布拉区",
+  "alias": "COIMBRA",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -8.3359,
+    40.2044
+  ],
+  "status": "草稿",
+  "summary": "科英布拉区位于葡萄牙中部沿海，属中部大区，北临阿威罗区与维塞乌区，东接瓜达区与布朗库堡区，南邻莱里亚区，西濒大西洋。面积3,947平方千米，2021年人口408,631人，首府科英布拉，下分17个市镇、209个堂区。",
+  "stats": {
+    "首府": "科英布拉",
+    "面积": "3,947 平方千米",
+    "人口": "408,631（2021年）",
+    "市镇数": "17",
+    "堂区数": "209"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "科英布拉区位于葡萄牙中部沿海，属中部大区，历史省份为滨海贝拉省，另有部分位于上贝拉省和下贝拉省。境内拥有葡萄牙最古老的大学——科英布拉大学。\n\n境内最重要的河流是蒙德古河，它是完全位于葡萄牙境内最长的河流，由东向西横穿全境，并在菲盖拉-达福什注入大西洋。该区是葡萄牙中部的教育、工业和旅游中心；除科英布拉大学的学术贡献外，菲盖拉-达福什不仅是重要的渔港和商港，也是著名的海滨疗养胜地。",
+  "timeline": [],
+  "layout": "全区位于葡萄牙中部沿海，北临阿威罗区与维塞乌区，东接瓜达区与布朗库堡区，南邻莱里亚区，西濒大西洋；首府设于科英布拉，下辖17个市镇、209个堂区。蒙德古河自东向西横穿全境，在菲盖拉-达福什注入大西洋。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "科英布拉大学",
+      "level": "大学",
+      "where": "科英布拉",
+      "desc": "葡萄牙最古老的大学，位于区首府科英布拉，是该区学术地位的主要来源。",
+      "source": "https://zh.wikipedia.org/wiki/科英布拉區"
+    },
+    {
+      "name": "蒙德古河",
+      "level": "河流",
+      "where": "横穿全境",
+      "desc": "完全位于葡萄牙境内最长的河流，由东向西横穿全境，在菲盖拉-达福什注入大西洋。",
+      "source": "https://zh.wikipedia.org/wiki/科英布拉區"
+    },
+    {
+      "name": "菲盖拉-达福什",
+      "level": "港口城市",
+      "where": "蒙德古河口",
+      "desc": "蒙德古河入大西洋处的城市，是重要的渔港和商港，也是著名的海滨疗养胜地。",
+      "source": "https://zh.wikipedia.org/wiki/科英布拉區"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-06-001",
+      "name": "阿加尼尔"
+    },
+    {
+      "adcode": "PT-06-002",
+      "name": "Cantanhede"
+    },
+    {
+      "adcode": "PT-06-003",
+      "name": "卡什塔涅拉-德佩拉"
+    },
+    {
+      "adcode": "PT-06-004",
+      "name": "科英布拉"
+    },
+    {
+      "adcode": "PT-06-005",
+      "name": "新孔代沙"
+    },
+    {
+      "adcode": "PT-06-006",
+      "name": "菲盖拉达福什"
+    },
+    {
+      "adcode": "PT-06-007",
+      "name": "Gois"
+    },
+    {
+      "adcode": "PT-06-008",
+      "name": "Lousa"
+    },
+    {
+      "adcode": "PT-06-009",
+      "name": "𫇴藁增二"
+    },
+    {
+      "adcode": "PT-06-010",
+      "name": "科尔武河畔米兰达"
+    },
+    {
+      "adcode": "PT-06-011",
+      "name": "旧蒙特莫尔"
+    },
+    {
+      "adcode": "PT-06-012",
+      "name": "奥利韦拉-杜奥什皮塔尔"
+    },
+    {
+      "adcode": "PT-06-013",
+      "name": "潘皮略萨-迪塞拉"
+    },
+    {
+      "adcode": "PT-06-014",
+      "name": "佩纳科瓦"
+    },
+    {
+      "adcode": "PT-06-015",
+      "name": "佩内拉"
+    },
+    {
+      "adcode": "PT-06-016",
+      "name": "Soure"
+    },
+    {
+      "adcode": "PT-06-017",
+      "name": "Tabua"
+    },
+    {
+      "adcode": "PT-06-018",
+      "name": "波亚里什新镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科英布拉區（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/科英布拉區",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

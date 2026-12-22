@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-09-002",
+  "name": "布雷西亚省",
+  "alias": "Brescia",
+  "level": "city",
+  "parent": "IT-09",
+  "center": [
+    10.3119,
+    45.702
+  ],
+  "status": "草稿",
+  "summary": "布雷西亚省（）是意大利伦巴第大区的一个省。面积1,228平方公里，2005年人口1,169,529人。首府布雷西亚。下分205市镇。",
+  "stats": {
+    "面积": "1,228 平方千米",
+    "人口": "1,169,529 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布雷西亚省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%9B%B7%E8%A5%BF%E4%BA%9A%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

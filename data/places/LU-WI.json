@@ -1,0 +1,106 @@
+{
+  "adcode": "LU-WI",
+  "name": "Canton Wiltz",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    5.9108,
+    49.9367
+  ],
+  "status": "草稿",
+  "summary": "维尔茨县是卢森堡西北部的一个县，首府维尔茨市，属北部区。面积 264.55 平方千米（全国第 3），2018 年人口 16,735 人（第 11）。全县由 7 个市镇组成，1979 年至 2015 年间经四次合并，市镇数目逐步减少。",
+  "stats": {
+    "首府": "维尔茨",
+    "面积": "264.55 平方千米（全国第 3 名）",
+    "人口": "16,735（2018 年，全国第 11 名）",
+    "选区": "北部区",
+    "市镇数": "7"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，维尔茨县曾属于迪基希区。县内市镇经过多次合并：1979 年 1 月 1 日，旧市镇阿尔朗日与梅谢合并为新市镇拉克德拉欧特叙尔；2006 年 1 月 1 日，旧市镇考滕巴赫与维尔沃维尔茨合并为新市镇基施佩尔特；2012 年 1 月 1 日，旧市镇海德沙伊德与诺因豪森并入市镇叙尔河畔埃施；2015 年 1 月 1 日，旧市镇埃施韦勒并入市镇维尔茨。",
+  "timeline": [
+    {
+      "period": "1979 年 1 月 1 日",
+      "event": "旧市镇阿尔朗日与梅谢合并为新市镇拉克德拉欧特叙尔。",
+      "source": "https://zh.wikipedia.org/wiki/维尔茨县"
+    },
+    {
+      "period": "2006 年 1 月 1 日",
+      "event": "旧市镇考滕巴赫与维尔沃维尔茨合并为新市镇基施佩尔特。",
+      "source": "https://zh.wikipedia.org/wiki/维尔茨县"
+    },
+    {
+      "period": "2012 年 1 月 1 日",
+      "event": "旧市镇海德沙伊德与诺因豪森并入市镇叙尔河畔埃施。",
+      "source": "https://zh.wikipedia.org/wiki/维尔茨县"
+    },
+    {
+      "period": "2015 年 1 月 1 日",
+      "event": "旧市镇埃施韦勒并入市镇维尔茨。",
+      "source": "https://zh.wikipedia.org/wiki/维尔茨县"
+    }
+  ],
+  "layout": "维尔茨县位于卢森堡西北部，属北部区，首府为维尔茨市。全县由 7 个市镇组成：布莱德、叙尔河畔埃施、格斯多夫、基施佩尔特、拉克德拉欧特叙尔、维尔茨、温瑟勒。境内最高点海拔 537 米（第 4 名），最低点海拔 233 米（第 11 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-WI-001",
+      "name": "Boulaide"
+    },
+    {
+      "adcode": "LU-WI-002",
+      "name": "Esch-sur-Sûre"
+    },
+    {
+      "adcode": "LU-WI-003",
+      "name": "Goesdorf"
+    },
+    {
+      "adcode": "LU-WI-004",
+      "name": "基施佩尔特"
+    },
+    {
+      "adcode": "LU-WI-005",
+      "name": "Lac de la Haute Sûre"
+    },
+    {
+      "adcode": "LU-WI-006",
+      "name": "Wiltz"
+    },
+    {
+      "adcode": "LU-WI-007",
+      "name": "Winseler"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "维尔茨县",
+      "url": "https://zh.wikipedia.org/wiki/维尔茨县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

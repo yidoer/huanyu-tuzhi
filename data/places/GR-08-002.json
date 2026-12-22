@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-08-002",
+  "name": "阿尔摩皮亚",
+  "alias": "Almopia",
+  "level": "city",
+  "parent": "GR-08",
+  "center": [
+    22.0732,
+    41.0149
+  ],
+  "status": "草稿",
+  "summary": "阿尔摩皮亚（）或埃诺蒂亚，中世纪时期也称莫格莱纳（，，），是希腊中马其顿大区派拉专区的市镇，行政中心为镇。市镇面积为985.8平方公里，2021年人口数量为24,969人。",
+  "stats": {
+    "面积": "985.8 平方千米",
+    "人口": "24,969 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔摩皮亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E6%91%A9%E7%9A%AE%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

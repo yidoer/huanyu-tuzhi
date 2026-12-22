@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-LE",
+  "name": "莱奥瓦区",
+  "alias": "Leova",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.4119,
+    46.5221
+  ],
+  "status": "草稿",
+  "summary": "莱奥瓦区是摩尔多瓦西部的一个区，西邻罗马尼亚，面积 775 平方公里，首府莱奥瓦。2004 年人口 51,056 人，其中摩尔多瓦人占 85.5%，其次是保加利亚人 7.5%、乌克兰人 2.4% 和俄罗斯人 2.3%。",
+  "stats": {
+    "首府": "莱奥瓦",
+    "面积": "775 平方千米",
+    "人口": "51,056（2004 年）；信息框作 44,702（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱奥瓦区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/萊奧瓦區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

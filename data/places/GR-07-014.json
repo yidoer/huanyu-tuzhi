@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-07-014",
+  "name": "普雷韦扎",
+  "alias": "Preveza",
+  "level": "city",
+  "parent": "GR-07",
+  "center": [
+    20.7059,
+    39.1449
+  ],
+  "status": "草稿",
+  "summary": "普雷韦扎（）是希腊伊庇鲁斯大区普雷韦扎专区的市镇，亦为所属专区的首府。市镇面积为380.5平方公里，2021年人口数量为30,841人。",
+  "stats": {
+    "面积": "380.5 平方千米",
+    "人口": "30,841 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普雷韦扎 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%9B%B7%E9%9F%A6%E6%89%8E",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

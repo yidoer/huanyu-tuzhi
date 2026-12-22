@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-23-011",
+  "name": "上马利纳",
+  "alias": "Gorna Malina",
+  "level": "city",
+  "parent": "BG-23",
+  "center": [
+    23.7916,
+    42.717
+  ],
+  "status": "草稿",
+  "summary": "上马利纳（），是保加利亚西部索菲亚州上马利纳市镇的村庄及行政中心，面积14平方公里，海拔高度620米，2015年人口1,544，人口密度每平方公里4.12人。",
+  "stats": {
+    "面积": "14 平方千米",
+    "人口": "1,544 人（2015年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "上马利纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E9%A9%AC%E5%88%A9%E7%BA%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

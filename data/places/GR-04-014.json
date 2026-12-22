@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-04-014",
+  "name": "帕特雷",
+  "alias": "Patras",
+  "level": "city",
+  "parent": "GR-04",
+  "center": [
+    21.7914,
+    38.2048
+  ],
+  "status": "草稿",
+  "summary": "帕特雷，是希腊西希腊大区阿哈伊亚专区的市镇，为所属大区及专区的首府，位于伯罗奔尼撒半岛西北部帕特雷湾畔。历史已超过4,000年。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "帕特雷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E7%89%B9%E9%9B%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

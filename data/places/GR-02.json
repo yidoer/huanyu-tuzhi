@@ -1,0 +1,195 @@
+{
+  "adcode": "GR-02",
+  "name": "东马其顿-色雷斯大区",
+  "alias": "Anatolikis Makedonias kai Thr*",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    25.1396,
+    41.1624
+  ],
+  "status": "草稿",
+  "summary": "希腊13个大区之一，位于希腊东北部，由马其顿历史区域的东部、西色雷斯地区以及萨索斯岛、萨莫色雷斯岛组成，区府科莫蒂尼。面积14,158平方公里，2021年人口562,069，是希腊人均GDP第二低的大区。",
+  "stats": {
+    "首府": "科莫蒂尼",
+    "面积": "14,158 平方千米",
+    "人口": "562,069（2021 年）",
+    "专区": "6 个",
+    "地区生产总值": "72 亿欧元（2018 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "这片区域历史上长期处于各大帝国交替控制。古代色雷斯人与马其顿部族在此活动；先后被马其顿王国、罗马帝国、拜占庭帝国统治；中世纪保加利亚帝国亦多次入主此地。14世纪起逐步被奥斯曼帝国征服，在此统治近五百年。\n\n巴尔干战争之后，1912—1913年东马其顿归入希腊；第一次世界大战结束之后，根据《讷伊条约》，西色雷斯划归希腊。两次世界大战期间该地区边境多次动荡。第二次世界大战与希腊内战之后，大量希腊裔自土耳其迁入本区，同时本地保有规模可观的穆斯林少数族群，主要集中于克桑西、科莫蒂尼周边。",
+  "timeline": [
+    {
+      "period": "1912—1913年",
+      "event": "巴尔干战争之后，东马其顿归入希腊。",
+      "source": "https://zh.wikipedia.org/wiki/东马其顿和色雷斯大区"
+    },
+    {
+      "period": "第一次世界大战后",
+      "event": "根据《讷伊条约》，西色雷斯划归希腊。",
+      "source": "https://zh.wikipedia.org/wiki/东马其顿和色雷斯大区"
+    },
+    {
+      "period": "1987年",
+      "event": "东马其顿和色雷斯大区在行政改革中设立。",
+      "source": "https://zh.wikipedia.org/wiki/东马其顿和色雷斯大区"
+    },
+    {
+      "period": "2010年",
+      "event": "卡利克拉提斯改革方案中，大区的权力和职责完全重新定义并扩大，大区继承原州份的地位及职权。",
+      "source": "https://zh.wikipedia.org/wiki/东马其顿和色雷斯大区"
+    }
+  ],
+  "layout": "大区位于希腊东北部，划分为6个专区：位于马其顿地区的兹拉马专区、卡瓦拉专区、萨索斯专区，和位于色雷斯地区的克桑西专区、罗多彼专区、埃夫罗斯专区。陆路有希腊国家级公路连通塞萨洛尼基，向东抵达土耳其边境口岸，向北设有通往保加利亚的边境通关点。卡瓦拉为本区主要港口，承担岛屿航运与近海货运，亚历山德鲁波利斯也拥有港口；区内有卡瓦拉-梅加斯亚历山德罗国际机场。除大陆居民外，萨索斯岛、萨莫色雷斯岛有岛屿定居人口，萨莫色雷斯岛人口稀少。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "萨莫色雷斯岛圣所考古遗址",
+      "level": "考古遗址",
+      "where": "萨莫色雷斯岛",
+      "desc": "大区重要历史遗存之一，位于萨莫色雷斯岛上。",
+      "source": "https://zh.wikipedia.org/wiki/东马其顿和色雷斯大区"
+    },
+    {
+      "name": "菲利普城古遗址",
+      "level": "考古遗址",
+      "where": "靠近今日卡瓦拉",
+      "desc": "大区重要历史遗存之一，位于今日卡瓦拉附近。",
+      "source": "https://zh.wikipedia.org/wiki/东马其顿和色雷斯大区"
+    },
+    {
+      "name": "科莫蒂尼老城",
+      "level": "历史街区",
+      "where": "科莫蒂尼",
+      "desc": "保留奥斯曼时代的清真寺、桥梁建筑。",
+      "source": "https://zh.wikipedia.org/wiki/东马其顿和色雷斯大区"
+    },
+    {
+      "name": "克桑西老城",
+      "level": "历史街区",
+      "where": "克桑西",
+      "desc": "保留奥斯曼时代的清真寺、桥梁建筑。",
+      "source": "https://zh.wikipedia.org/wiki/东马其顿和色雷斯大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-02-001",
+      "name": "亚历山德鲁波利斯"
+    },
+    {
+      "adcode": "GR-02-002",
+      "name": "Arrianon"
+    },
+    {
+      "adcode": "GR-02-003",
+      "name": "Avdiron"
+    },
+    {
+      "adcode": "GR-02-004",
+      "name": "Didymoteichou"
+    },
+    {
+      "adcode": "GR-02-005",
+      "name": "Doxatou"
+    },
+    {
+      "adcode": "GR-02-006",
+      "name": "Dramas"
+    },
+    {
+      "adcode": "GR-02-007",
+      "name": "Iasmou"
+    },
+    {
+      "adcode": "GR-02-008",
+      "name": "Kato Nevrokopiou"
+    },
+    {
+      "adcode": "GR-02-009",
+      "name": "Kavalas"
+    },
+    {
+      "adcode": "GR-02-010",
+      "name": "Komotinis"
+    },
+    {
+      "adcode": "GR-02-011",
+      "name": "Maronias-Sapon"
+    },
+    {
+      "adcode": "GR-02-012",
+      "name": "Mykis"
+    },
+    {
+      "adcode": "GR-02-013",
+      "name": "Nestou"
+    },
+    {
+      "adcode": "GR-02-014",
+      "name": "Orestiadas"
+    },
+    {
+      "adcode": "GR-02-015",
+      "name": "Pangeou"
+    },
+    {
+      "adcode": "GR-02-016",
+      "name": "Paranestiou"
+    },
+    {
+      "adcode": "GR-02-017",
+      "name": "Prosotsanis"
+    },
+    {
+      "adcode": "GR-02-018",
+      "name": "Samothrakis"
+    },
+    {
+      "adcode": "GR-02-019",
+      "name": "Soufliou"
+    },
+    {
+      "adcode": "GR-02-020",
+      "name": "Thassou"
+    },
+    {
+      "adcode": "GR-02-021",
+      "name": "Topirou"
+    },
+    {
+      "adcode": "GR-02-022",
+      "name": "Xanthis"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "东马其顿和色雷斯大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东马其顿和色雷斯大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

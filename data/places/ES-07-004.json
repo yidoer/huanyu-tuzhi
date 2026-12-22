@@ -1,0 +1,45 @@
+{
+  "adcode": "ES-07-004",
+  "name": "塔拉戈纳省",
+  "alias": "Tarragona",
+  "level": "city",
+  "parent": "ES-07",
+  "center": [
+    0.818,
+    41.0876
+  ],
+  "status": "草稿",
+  "summary": "塔拉戈纳省（；）是西班牙加泰罗尼亚自治区下辖的一个省，位于西班牙东北，濒临地中海。塔拉戈纳省总面积为6 303平方千米，2017年统计人口为791 693人，其中16.6%的人口居住在首府塔拉戈纳市内，省内最高点为海拔1 442米的卡罗山。",
+  "stats": {
+    "面积": "303 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "塔拉戈纳省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E6%8B%89%E6%88%88%E7%BA%B3%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

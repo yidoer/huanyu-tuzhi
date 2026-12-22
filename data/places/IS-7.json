@@ -1,0 +1,100 @@
+{
+  "adcode": "IS-7",
+  "name": "Eastern Region",
+  "alias": "",
+  "level": "province",
+  "parent": "352",
+  "center": [
+    -15.1573,
+    64.9985
+  ],
+  "status": "草稿",
+  "summary": "东部区是冰岛八个地区之一，位于该国东部，面临挪威海，首府为埃伊尔斯塔济。面积 22,721 平方公里，2021 年 1 月人口 13,237 人，下辖 4 个市镇：菲亚扎比格兹、弗廖斯达尔区、穆拉辛与沃普纳菲厄泽。",
+  "stats": {
+    "所属国家": "冰岛",
+    "首府": "埃伊尔斯塔济",
+    "面积": "22,721 平方公里",
+    "人口": "13,237（2021 年 1 月）",
+    "市镇数": "4 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "东部区位于冰岛东部，面临挪威海，首府为埃伊尔斯塔济，下辖 4 个市镇：菲亚扎比格兹、弗廖斯达尔区、穆拉辛与沃普纳菲厄泽。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IS-7-001",
+      "name": "Borgarfjarðarhreppur"
+    },
+    {
+      "adcode": "IS-7-002",
+      "name": "Breiðdalshreppur"
+    },
+    {
+      "adcode": "IS-7-003",
+      "name": "Djúpavogshreppur"
+    },
+    {
+      "adcode": "IS-7-004",
+      "name": "菲亚扎比格兹"
+    },
+    {
+      "adcode": "IS-7-005",
+      "name": "弗廖斯达尔区"
+    },
+    {
+      "adcode": "IS-7-006",
+      "name": "弗约茨达尔谢拉兹"
+    },
+    {
+      "adcode": "IS-7-007",
+      "name": "Seyðisfjarðarkaupstaður"
+    },
+    {
+      "adcode": "IS-7-008",
+      "name": "Sveitarfélagið Hornafjörðu"
+    },
+    {
+      "adcode": "IS-7-009",
+      "name": "Vopnafjarðarhreppur"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "东部区 (冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东部区 (冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "东部区_(冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东部区_(冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

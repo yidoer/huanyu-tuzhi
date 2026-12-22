@@ -1,0 +1,73 @@
+{
+  "adcode": "IE-MO",
+  "name": "梅奥郡",
+  "alias": "Mayo",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -9.3845,
+    53.9241
+  ],
+  "status": "草稿",
+  "summary": "梅奥郡位于爱尔兰岛西北海岸，历史上属康诺特省，郡名在爱尔兰语中意为「长浆果紫杉的平原」。面积 5,586 平方公里，在各郡中列第 3 位，2022 年人口 137,231 人。郡治为卡斯尔巴，主要城镇另有巴利纳与韦斯特波特。",
+  "stats": {
+    "郡治": "卡斯尔巴",
+    "面积": "5,586 平方千米（各郡第 3 位）",
+    "人口": "137,231（2022 年）",
+    "省份": "康诺特",
+    "车辆牌照": "MO"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "郡名「梅奥」（Mayo，爱尔兰语 Contae Mhaigh Eo）意思是「长浆果紫杉的平原」。",
+  "timeline": [],
+  "layout": "位于爱尔兰岛西北海岸；辖下共有三个城镇：卡斯尔巴、巴利纳与韦斯特波特。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-MO-001",
+      "name": "Ballina"
+    },
+    {
+      "adcode": "IE-MO-002",
+      "name": "卡斯尔巴"
+    },
+    {
+      "adcode": "IE-MO-003",
+      "name": "Claremorris—Swinford"
+    },
+    {
+      "adcode": "IE-MO-004",
+      "name": "Westport—Belmullet"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅奥郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/梅奧郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-027",
+  "name": "莫达伦",
+  "alias": "Modalen",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    5.9325,
+    60.8892
+  ],
+  "status": "草稿",
+  "summary": "莫达伦（）是挪威韦斯特兰郡的一个市镇，行政中心为莫村。市镇面积为412平方公里，人口数量为388人（2020年），人口密度为每平方公里1人。",
+  "stats": {
+    "面积": "412 平方千米",
+    "人口": "388 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莫达伦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E8%BE%BE%E4%BC%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

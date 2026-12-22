@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-01-001",
+  "name": "基耶蒂省",
+  "alias": "Chieti",
+  "level": "city",
+  "parent": "IT-01",
+  "center": [
+    14.3822,
+    42.1003
+  ],
+  "status": "草稿",
+  "summary": "基耶蒂省（）是意大利阿布鲁佐大区的一个省。面积2,588平方公里，2001年人口381,993人。首府基耶蒂。下分104市镇。",
+  "stats": {
+    "面积": "2,588 平方千米",
+    "人口": "381,993 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基耶蒂省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E8%80%B6%E8%92%82%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

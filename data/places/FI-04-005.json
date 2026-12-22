@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-04-005",
+  "name": "尤瓦",
+  "alias": "Juva",
+  "level": "city",
+  "parent": "FI-04",
+  "center": [
+    27.8095,
+    61.84
+  ],
+  "status": "草稿",
+  "summary": "尤瓦（）是芬兰东南部南萨沃区的市镇。始建于1442年1月19日，面积1,346平方公里，2013年人口6,841，人口密度为每平方公里5.88人。",
+  "stats": {
+    "面积": "1,346 平方千米",
+    "人口": "6,841 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尤瓦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E7%93%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

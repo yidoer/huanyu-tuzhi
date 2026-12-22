@@ -1,0 +1,159 @@
+{
+  "adcode": "ES-10",
+  "name": "纳瓦拉自治区",
+  "alias": "Comunidad Foral de Navarra",
+  "level": "province",
+  "parent": "724",
+  "center": [
+    -1.6461,
+    42.6671
+  ],
+  "status": "草稿",
+  "summary": "纳瓦拉自治区全称纳瓦拉特许共同体，位于西班牙北部、比利牛斯山西段南麓，仅辖纳瓦拉一省，首府潘普洛纳。面积10,391平方千米，2017年人口643,234，1982年8月16日建立自治，官方语言为西班牙语和巴斯克语。",
+  "stats": {
+    "首府": "潘普洛纳",
+    "面积": "10,391 平方千米（占西班牙的2.2%，排名第11）",
+    "人口": "643,234（2017年）",
+    "建立自治": "1982年8月16日",
+    "官方语言": "西班牙语、巴斯克语"
+  },
+  "climate": {
+    "冬季": "位置偏北，冬季寒冷，冰雪覆盖",
+    "降水": "雨水充足，潘普洛纳年降水量674毫米",
+    "气温": "潘普洛纳年平均气温12.9℃"
+  },
+  "admin": "",
+  "history": "纳瓦拉的名称第一次出现在书面文献上可以追溯到9世纪早期，在法兰克王国史学家艾因哈德对查理曼大帝的编年史著作中，出现了诸如“navarros”的表记。778年，法兰克君主查理大帝南下进军受挫，率兵穿过龙塞斯瓦列斯山口回朝时遭到巴斯克人伏击。824年纳瓦拉王国成立时，当地的巴斯克地区领导人伊尼戈·阿里斯塔加冕为潘普洛纳国王，并领导了反抗法兰克区域政权的斗争；所建立的国家到905年改称为纳瓦拉王国。\n\n1512年后，费尔南多吞并了纳瓦拉王国的南方领土（上纳瓦拉）并宣称继承纳瓦拉王位，1524年上纳瓦拉成为西班牙统一王国的一部分；纳瓦拉的北方（下纳瓦拉）以比利牛斯山为界，依然保持独立，仍称纳瓦拉王国。母亲为纳瓦拉女王胡安娜三世、父亲为纳瓦拉配国王安托万·德·波旁的纳瓦拉的亨利在1589年成为法国国王，使纳瓦拉王国与法国成为同君联合，1620年被正式并入法国，纳瓦拉的剩余部分被整合进法国。1833年，西班牙君主不再自称纳瓦拉君主。1982年8月16日纳瓦拉自治区建立。",
+  "timeline": [
+    {
+      "period": "824年",
+      "event": "纳瓦拉王国成立时，巴斯克地区领导人伊尼戈·阿里斯塔加冕为潘普洛纳国王。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "period": "905年",
+      "event": "所建立的国家改称为纳瓦拉王国。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "period": "1512年",
+      "event": "费尔南多吞并纳瓦拉王国的南方领土（上纳瓦拉）并宣称继承纳瓦拉王位。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "period": "1524年",
+      "event": "上纳瓦拉成为西班牙统一王国的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "period": "1833年",
+      "event": "西班牙君主不再自称纳瓦拉君主。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "period": "1982年8月16日",
+      "event": "纳瓦拉自治区建立。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    }
+  ],
+  "layout": "纳瓦拉地处比利牛斯山西段南麓，这一带山区以丘陵为主，仅南部埃布罗河有些平原。自治区仅辖纳瓦拉一省，首府潘普洛纳位于中部，2013年人口196,955，是自治区最大城市；南部河岸地带有图德拉、埃斯特利亚和塔法利亚等城镇。南部平原种植小麦、芦笋和青椒，矿业以开采钾盐为主，工业集中在首府潘普洛纳一带。",
+  "customs": "纳瓦拉首府潘普洛纳以奔牛节（圣费尔明节）闻名于世。纳瓦拉与邻邦巴斯克地区来往密切，语言有相当的共通性，历史和风俗习惯也大致相同，但由于政治立场不同而各行其道。",
+  "sights": [
+    {
+      "name": "潘普洛纳",
+      "level": "自治区首府",
+      "where": "纳瓦拉中部",
+      "desc": "自治区首府，以奔牛节（圣费尔明节）闻名于世，2013年人口196,955。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "name": "图德拉",
+      "level": "城市",
+      "where": "纳瓦拉南部河岸",
+      "desc": "自治区第二大城市，2013年人口35,369。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "name": "比利牛斯山西段",
+      "level": "山地",
+      "where": "自治区北部",
+      "desc": "纳瓦拉地处比利牛斯山西段南麓，这一带山区以丘陵为主。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "name": "埃布罗河",
+      "level": "河流",
+      "where": "自治区南部",
+      "desc": "自治区南部沿埃布罗河有些平原，是小麦、芦笋和青椒的种植地带。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    }
+  ],
+  "people": [
+    {
+      "name": "方济·沙勿略",
+      "era": "1506年—1552年",
+      "note": "天主教圣人。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "name": "米格尔·塞尔韦特",
+      "era": "1511年—1553年",
+      "note": "人文主义者、神学者。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "name": "圣地亚哥·拉蒙-卡哈尔",
+      "era": "1852年—1934年",
+      "note": "神经解剖学者，诺贝尔生理学或医学奖得主。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    },
+    {
+      "name": "米格尔·安杜兰",
+      "era": "1964年生",
+      "note": "自行车竞技选手，环法自行车赛个人综合5连霸。",
+      "source": "https://zh.wikipedia.org/wiki/纳瓦拉自治区"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "芦笋",
+      "note": "纳瓦拉南部平原种植小麦、芦笋和青椒。"
+    },
+    {
+      "name": "青椒",
+      "note": "纳瓦拉南部平原的主要作物之一。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "ES-10-001",
+      "name": "纳瓦拉自治区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM1（Instituto de Geografico Nacional，2017；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "纳瓦拉自治区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/纳瓦拉自治区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

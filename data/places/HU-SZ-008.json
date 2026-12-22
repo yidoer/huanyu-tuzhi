@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-SZ-008",
+  "name": "大卡洛区",
+  "alias": "Nagykálló",
+  "level": "city",
+  "parent": "HU-SZ",
+  "center": [
+    21.837,
+    47.7965
+  ],
+  "status": "草稿",
+  "summary": "大卡洛区（），是匈牙利索博尔奇-索特马尔-拜赖格州的一个区，总面积377.36平方公里，总人口30,403人（2011年），人口密度81人/平方公里。",
+  "stats": {
+    "面积": "377.36 平方千米",
+    "人口": "30,403 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "大卡洛区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%8D%A1%E6%B4%9B%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

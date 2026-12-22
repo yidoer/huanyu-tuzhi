@@ -1,0 +1,36 @@
+{
+  "adcode": "008",
+  "name": "阿尔巴尼亚",
+  "alias": "",
+  "level": "country",
+  "parent": "world",
+  "center": [
+    20.0036,
+    41.1591
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ALB ADM1（geoBoundaries, Wikipedia，2021；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ALB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-26"
+}

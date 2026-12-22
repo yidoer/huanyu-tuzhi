@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-18-013",
+  "name": "佩内多努",
+  "alias": "Penedono",
+  "level": "city",
+  "parent": "PT-18",
+  "center": [
+    -7.4198,
+    41.0121
+  ],
+  "status": "草稿",
+  "summary": "佩内多努（）是葡萄牙中北部的市镇，由维塞乌区负责管辖，始建于1055年，面积133.71平方公里，2011年人口2,952，人口密度每平方公里22.08人。",
+  "stats": {
+    "面积": "133.71 平方千米",
+    "人口": "2,952 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "佩内多努 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%86%85%E5%A4%9A%E5%8A%AA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

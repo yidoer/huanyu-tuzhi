@@ -1,0 +1,117 @@
+{
+  "adcode": "PT-10",
+  "name": "莱里亚区",
+  "alias": "LEIRIA",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -8.7752,
+    39.7173
+  ],
+  "status": "草稿",
+  "summary": "莱里亚区位于葡萄牙中部大区沿海，历史省份为滨海贝拉省与埃斯特雷马杜拉省。首府莱里亚，面积3,515平方千米，2011年人口470,930人，下分16个市镇、148个堂区。",
+  "stats": {
+    "首府": "莱里亚",
+    "面积": "3,515 平方千米",
+    "人口": "470,930（2011年）",
+    "市镇数": "16",
+    "堂区数": "148"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙中部大区沿海地带，历史省份为滨海贝拉省与埃斯特雷马杜拉省；首府设于莱里亚，下辖16个市镇、148个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-10-001",
+      "name": "Alcobaca"
+    },
+    {
+      "adcode": "PT-10-002",
+      "name": "Alvaiazere"
+    },
+    {
+      "adcode": "PT-10-003",
+      "name": "Ansiao"
+    },
+    {
+      "adcode": "PT-10-004",
+      "name": "Batalha"
+    },
+    {
+      "adcode": "PT-10-005",
+      "name": "邦巴拉尔"
+    },
+    {
+      "adcode": "PT-10-006",
+      "name": "卡尔达斯达赖尼亚"
+    },
+    {
+      "adcode": "PT-10-007",
+      "name": "Figueiro dos Vinhos"
+    },
+    {
+      "adcode": "PT-10-008",
+      "name": "莱里亚"
+    },
+    {
+      "adcode": "PT-10-009",
+      "name": "大马里尼亚"
+    },
+    {
+      "adcode": "PT-10-010",
+      "name": "Nazare"
+    },
+    {
+      "adcode": "PT-10-011",
+      "name": "Obidos"
+    },
+    {
+      "adcode": "PT-10-012",
+      "name": "Pedrogao Grande"
+    },
+    {
+      "adcode": "PT-10-013",
+      "name": "Peniche"
+    },
+    {
+      "adcode": "PT-10-014",
+      "name": "Pombal"
+    },
+    {
+      "adcode": "PT-10-015",
+      "name": "Porto de Mos"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "萊里亞區（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/萊里亞區",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

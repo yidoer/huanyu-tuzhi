@@ -1,0 +1,96 @@
+{
+  "adcode": "FR-PDL",
+  "name": "卢瓦尔河地区大区",
+  "alias": "Pays de la Loire",
+  "level": "province",
+  "parent": "250",
+  "center": [
+    -0.8168,
+    47.4781
+  ],
+  "status": "草稿",
+  "summary": "法国西部的大区，西邻大西洋，地处卢瓦尔河下游及河口地区，首府南特，面积 32,082 平方千米，下辖五省，为 1950 年代创建的大区之一。",
+  "stats": {
+    "首府": "南特",
+    "面积": "32,082 平方千米",
+    "人口": "3,222,061（条目正文；信息框作 3,553,353）",
+    "下辖省份": "5 个（大西洋卢瓦尔、曼恩-卢瓦尔、马耶讷、萨尔特、旺代）",
+    "人均GDP": "27,775 欧元（2012 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "卢瓦尔河地区大区是 1950 年代创建的大区之一，位于法国西部，西邻大西洋，处于卢瓦尔河下游及河口地区。法国大革命时期，这一带曾是保皇派叛乱的重要区域。作为首府南特影响所及的范围，南特是法国少数几个所谓的「平衡大都会」之一。",
+  "timeline": [
+    {
+      "period": "法国大革命时期",
+      "event": "这一地区曾是保皇派叛乱的重要区域。",
+      "source": "https://zh.wikipedia.org/wiki/卢瓦尔河地区大区"
+    },
+    {
+      "period": "1950 年代",
+      "event": "卢瓦尔河地区作为大区之一创建，首府设于南特，南特成为法国少数几个「平衡大都会」之一。",
+      "source": "https://zh.wikipedia.org/wiki/卢瓦尔河地区大区"
+    }
+  ],
+  "layout": "大区位于法国西部，西邻大西洋，处于卢瓦尔河下游及河口地区，面积 32,082 平方千米。下辖五省：大西洋卢瓦尔省（44，省会南特）、曼恩-卢瓦尔省（49，省会昂热）、马耶讷省（53，省会拉瓦勒）、萨尔特省（72，省会勒芒）、旺代省（85，省会永河畔拉罗什）。最大城市与首府为南特，是法国人口第六多的城市，拥有 29 万城市人口与约 90 万都市区人口；昂热约有 40 万人口，是法国西北部第三大就业提供者，仅次于南特与雷恩。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "蒙索罗城堡",
+      "level": "城堡",
+      "where": "大区境内",
+      "desc": "大区条目的图示景观。",
+      "source": "https://zh.wikipedia.org/wiki/卢瓦尔河地区大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FR-PDL-001",
+      "name": "大西洋卢瓦尔省"
+    },
+    {
+      "adcode": "FR-PDL-002",
+      "name": "曼恩-卢瓦尔省"
+    },
+    {
+      "adcode": "FR-PDL-003",
+      "name": "马耶讷省"
+    },
+    {
+      "adcode": "FR-PDL-004",
+      "name": "萨尔特省"
+    },
+    {
+      "adcode": "FR-PDL-005",
+      "name": "旺代省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM1（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢瓦尔河地区大区",
+      "url": "https://zh.wikipedia.org/wiki/卢瓦尔河地区大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

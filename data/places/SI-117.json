@@ -1,0 +1,48 @@
+{
+  "adcode": "SI-117",
+  "name": "莫克罗诺格-特雷贝尔诺市镇",
+  "alias": "Mokronog-Trebelno",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.1575,
+    45.9152
+  ],
+  "status": "草稿",
+  "summary": "莫克罗诺格-特雷贝尔诺市镇是斯洛文尼亚东南部的一个市镇，行政中心为莫克罗诺格。市镇面积71平方公里，2002年人口2844人，人口密度约40人/平方公里。",
+  "stats": {
+    "面积": "71 平方公里",
+    "人口": "2844（2002年）",
+    "人口密度": "约 40 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "莫克羅諾格-特雷貝爾諾市鎮",
+      "url": "https://zh.wikipedia.org/wiki/莫克羅諾格-特雷貝爾諾市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Mokronog-Trebelno"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-07-002",
+  "name": "中楚迈尔卡",
+  "alias": "Central Tzoumerka",
+  "level": "city",
+  "parent": "GR-07",
+  "center": [
+    21.1367,
+    39.3733
+  ],
+  "status": "草稿",
+  "summary": "中楚迈尔卡（）是希腊伊庇鲁斯大区阿尔塔专区的市镇，行政中心为武尔加雷利村。市镇面积为509.2平方公里，2021年人口数量为5,498人。",
+  "stats": {
+    "面积": "509.2 平方千米",
+    "人口": "5,498 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "中楚迈尔卡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%A5%9A%E8%BF%88%E5%B0%94%E5%8D%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

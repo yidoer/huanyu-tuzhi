@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-ARA-012",
+  "name": "萨瓦省",
+  "alias": "Savoie",
+  "level": "city",
+  "parent": "FR-ARA",
+  "center": [
+    6.4428,
+    45.4776
+  ],
+  "status": "草稿",
+  "summary": "萨瓦省（，；阿皮坦语：Savouè；）是法国奥弗涅-罗讷-阿尔卑斯大区所辖的省份。该省编号为73。为历史上萨伏依的一部分。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨瓦省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E7%93%A6%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,54 @@
+{
+  "adcode": "AD-03",
+  "name": "恩坎普",
+  "alias": "Encamp",
+  "level": "province",
+  "parent": "020",
+  "center": [
+    1.652,
+    42.5271
+  ],
+  "status": "草稿",
+  "summary": "安道尔中部偏东的堂区，与卡尼略、埃斯卡尔德斯-恩戈尔达尼以及法国朗格多克-鲁西永大区相邻。面积 74 平方公里，2011 年人口 13,521，海拔 1,238 米。堂区下设若干村落，并与法国鲁亚克结为友好城市。",
+  "stats": {
+    "面积": "74 平方公里",
+    "人口": "13,521（2011 年）",
+    "海拔": "1,238 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于安道尔中部偏东，与卡尼略、埃斯卡尔德斯-恩戈尔达尼及法国朗格多克-鲁西永大区相邻。堂区下辖 Grau Roig、La Mosquera、El Tremat、Les Bons、Pas de la Casa、Vila 等村庄。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AND ADM1（geoBoundaries, Wikimedia Commons，2007；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AND/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "恩坎普 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%81%A9%E5%9D%8E%E6%99%AE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "恩坎普 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/恩坎普",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

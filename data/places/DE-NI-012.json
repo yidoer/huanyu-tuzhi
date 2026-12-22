@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-012",
+  "name": "埃姆登",
+  "alias": "Emden, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    7.1812,
+    53.3609
+  ],
+  "status": "草稿",
+  "summary": "埃姆登（，）是位于德国西北部埃姆斯河畔的港口城市，与比利时泽布吕赫和德国不来梅港同为欧洲三大汽车进出口港口。大众汽车在埃姆登建有生产大众帕萨特的大型工厂，雇员超过10,000人。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃姆登 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%A7%86%E7%99%BB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

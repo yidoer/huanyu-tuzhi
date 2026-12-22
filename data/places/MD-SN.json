@@ -1,0 +1,66 @@
+{
+  "adcode": "MD-SN",
+  "name": "德涅斯特河沿岸",
+  "alias": "Transnistria",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    29.3259,
+    47.3435
+  ],
+  "status": "草稿",
+  "summary": "德涅斯特河左岸自治领土单位是摩尔多瓦共和国议会批准划定的、关于德涅斯特河左岸地区的自治领土单位，但从未实际统治该地区。该单位又译德涅斯特河左岸地区、德涅斯特河左岸行政区，行政中心为蒂拉斯波尔。",
+  "stats": {
+    "行政中心": "蒂拉斯波尔",
+    "面积": "4,163 平方千米",
+    "人口": "424,212（2014 年）",
+    "状态": "法律上划定，从未实际统治"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "从 1980 年代末到 1991 年年底，因为苏联解体，这个地区获得独立。1992 年，德涅斯特河沿岸和摩尔多瓦共和国政府爆发了一场战争，史称德涅斯特河沿岸战争；这场战争最终以德涅斯特河沿岸摩尔达维亚共和国取得胜利并维持独立。",
+  "timeline": [
+    {
+      "period": "1992年",
+      "event": "德涅斯特河沿岸与摩尔多瓦共和国政府爆发德涅斯特河沿岸战争，最终以德涅斯特河沿岸摩尔达维亚共和国维持独立告终。",
+      "source": "https://zh.wikipedia.org/wiki/德涅斯特河左岸自治領土單位"
+    },
+    {
+      "period": "2005年7月22日",
+      "event": "摩尔多瓦共和国议会通过决议，单方面将德涅斯特河沿岸设立为特别行政区域，命名为「具有特殊法律地位的德涅斯特自治领土单位」。",
+      "source": "https://zh.wikipedia.org/wiki/德涅斯特河左岸自治領土單位"
+    }
+  ],
+  "layout": "该自治领土单位的境域与德涅斯特河沿岸摩尔达维亚共和国管辖区域大多重合，但仍有主要区别：宾杰里事实上受德涅斯特河沿岸摩尔达维亚共和国管辖，却被排除在该自治领土单位之外；另有一些由德涅斯特河沿岸声称、实际由摩尔多瓦控制的领土，也不属于该自治领土单位，而被纳入杜伯萨里区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德涅斯特河左岸自治领土单位 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德涅斯特河左岸自治領土單位",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "摩尔多瓦行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/摩尔多瓦行政区划",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

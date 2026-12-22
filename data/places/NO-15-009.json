@@ -1,0 +1,43 @@
+{
+  "adcode": "NO-15-009",
+  "name": "许斯塔维卡",
+  "alias": "Hustadvika",
+  "level": "city",
+  "parent": "NO-15",
+  "center": [
+    7.2253,
+    62.8862
+  ],
+  "status": "草稿",
+  "summary": "许斯塔维卡。该市镇设立于2020年1月1日，由原埃德和弗雷纳两市镇合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "许斯塔维卡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%AE%B8%E6%96%AF%E5%A1%94%E7%BB%B4%E5%8D%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

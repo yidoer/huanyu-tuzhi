@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-ENG-006",
+  "name": "贝德福德",
+  "alias": "Bedford",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -0.476,
+    52.1891
+  ],
+  "status": "草稿",
+  "summary": "百福（）是位于英国百福郡的一个集镇，坐落于东英格兰地区。包括肯普斯顿（Kempston）和比登汉姆（Biddenham）在内的城市区域人口为106,940人。",
+  "stats": {
+    "人口": "106,940 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "百福 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E7%A6%8F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

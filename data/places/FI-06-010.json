@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-06-010",
+  "name": "坦梅拉",
+  "alias": "Tammela",
+  "level": "city",
+  "parent": "FI-06",
+  "center": [
+    23.8325,
+    60.7858
+  ],
+  "status": "草稿",
+  "summary": "坦梅拉（）是芬兰的市镇，位于该国南部，由坎塔海梅区负责管辖，距离福尔萨8公里，始建于1868年，面积715平方公里，2013年人口6,542，人口密度为每平方公里10.2人。",
+  "stats": {
+    "面积": "715 平方千米",
+    "人口": "6,542 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坦梅拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9D%A6%E6%A2%85%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

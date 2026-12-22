@@ -1,0 +1,147 @@
+{
+  "adcode": "HR-21",
+  "name": "City of Zagreb",
+  "alias": "",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    15.9994,
+    45.8103
+  ],
+  "status": "草稿",
+  "summary": "萨格勒布是克罗地亚首都与全国最大城市，同时是萨格勒布县的首府，行政上为直辖市。面积 641 平方公里，2018 年估计人口 810,003 人，市区海拔 122 米，最高处 1,035 米，萨瓦河流经境内。",
+  "stats": {
+    "地位": "首都、直辖市（兼萨格勒布县首府）",
+    "面积": "641 平方千米（市区 162.2、都市区 3,719）",
+    "人口": "810,003（2018 年估计）；792,875（2011 年普查）",
+    "海拔": "122–1,035 米",
+    "下辖": "17 个区域"
+  },
+  "climate": {
+    "气候类型": "海洋性气候（柯本 Cfb），邻近温带大陆性湿润气候的边界，有四季、无明显旱季",
+    "气温": "冬季平均 -0.5°C，夏季平均 22.0°C；每年夏天平均有 17 天气温在 30°C 以上",
+    "降水": "年降水量 856.1 毫米"
+  },
+  "admin": "",
+  "history": "公元一世纪时，现在萨格勒布的城市地区是安达通尼亚（Andautonia）的一个古罗马城镇，位于今天的什奇塔尔耶沃。「萨格勒布」这个名字第一次出现在 1094 年的记载中，当时萨格勒布有两处中心：东部的卡普托尔是萨格勒布大教堂所在地，主要为圣职者布道之地；而西部较大的格拉代茨，主要为农民和商人居住。\n\n格拉代茨和萨格勒布在 1851 年被约西普·耶拉契奇总督统一，耶拉契奇总督广场也是为了纪念他而修建的。1845 年，扬科·卡毛夫成为萨格勒布的第一位市长。1945 年，随着人口快速的膨胀和城市的扩张，萨格勒布成为了克罗地亚的首都。",
+  "timeline": [
+    {
+      "period": "1世纪",
+      "event": "今萨格勒布城区为古罗马城镇安达通尼亚所在地，位于今天的什奇塔尔耶沃。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "period": "1094年",
+      "event": "「萨格勒布」之名首次出现于记载，当时该地有卡普托尔与格拉代茨两处中心。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "period": "1845年",
+      "event": "扬科·卡毛夫成为萨格勒布的第一位市长。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "period": "1851年",
+      "event": "约西普·耶拉契奇总督将格拉代茨与萨格勒布统一。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "period": "1945年",
+      "event": "随人口膨胀与城市扩张，萨格勒布成为克罗地亚的首都。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    }
+  ],
+  "layout": "城市位于克罗地亚西北部梅德韦德尼察山南坡，境内有萨瓦河流过。萨格勒布在克罗地亚行政区划中有着十分特殊的地位（直辖市），被管理细分为 17 个区域，它们大多位处萨瓦河山谷。萨格勒布是全国、西欧、地中海和东南部欧洲最重要的交通枢纽，有通往其他国家的国际列车，市内设有有轨电车。",
+  "customs": "克罗地亚的工业大部分集中在萨格勒布，包括金属、电器设备、纺织、化工、制药、印刷、皮革等，服务业方面有金融、旅游业、贸易等。2004 年萨格勒布人均国内生产总值达 23,730 美元（欧盟平均为 28,114 美元），2005 年平均失业率约 8%，为国内平均失业率之一半。市内足球会有萨格勒布戴拿模足球会，参加克罗地亚足球联赛。萨格勒布大学是现存克罗地亚的大学中最古老的一所。",
+  "sights": [
+    {
+      "name": "耶拉其恰广场",
+      "level": "城市广场",
+      "where": "市中心",
+      "desc": "为纪念统一格拉代茨与萨格勒布的约西普·耶拉契奇总督而修建，是介绍该市时首列的景观。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "name": "米罗戈公墓",
+      "level": "公墓",
+      "where": "市区",
+      "desc": "该市图集顺时钟依序首列的景观之一，与希波纳塔、HOTO 塔、札格瑞布美术馆等同列。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "name": "圣马可广场",
+      "level": "历史广场",
+      "where": "格拉代茨旧城",
+      "desc": "该市图集所列景观之一，位于旧城格拉代茨一带。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "name": "克罗地亚国家剧院",
+      "level": "剧院",
+      "where": "市区",
+      "desc": "该市图集所列代表性建筑之一。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "name": "札格瑞布美术馆",
+      "level": "美术馆",
+      "where": "市区",
+      "desc": "该市图集所列代表性文化设施之一。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "name": "萨格勒布大教堂",
+      "level": "主教座堂",
+      "where": "卡普托尔",
+      "desc": "位于东部卡普托尔，该地历史上是圣职者布道之地。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    }
+  ],
+  "people": [
+    {
+      "name": "约西普·耶拉契奇",
+      "era": "19世纪",
+      "note": "总督，1851 年统一格拉代茨与萨格勒布；耶拉契奇总督广场即为纪念他而修建。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    },
+    {
+      "name": "扬科·卡毛夫",
+      "era": "19世纪",
+      "note": "1845 年成为萨格勒布的第一位市长。",
+      "source": "https://zh.wikipedia.org/wiki/萨格勒布"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-21-001",
+      "name": "萨格勒布"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨格勒布 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/萨格勒布",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

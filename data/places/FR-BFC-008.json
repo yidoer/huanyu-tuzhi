@@ -1,0 +1,45 @@
+{
+  "adcode": "FR-BFC-008",
+  "name": "约讷省",
+  "alias": "Yonne",
+  "level": "city",
+  "parent": "FR-BFC",
+  "center": [
+    3.5633,
+    47.8405
+  ],
+  "status": "草稿",
+  "summary": "约讷省（，）是法国勃艮第-弗朗什-孔泰大区所辖的省份，得名于约讷河。该省编号为89。约讷省是勃艮第-弗朗什-孔泰大区人口第四多的省份，人口为 335,707 人（2019 年）。",
+  "stats": {
+    "人口": "335,707 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "约讷省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E8%AE%B7%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

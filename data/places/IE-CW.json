@@ -1,0 +1,68 @@
+{
+  "adcode": "IE-CW",
+  "name": "卡洛郡",
+  "alias": "Carlow",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -6.8232,
+    52.7295
+  ],
+  "status": "草稿",
+  "summary": "卡洛郡位于爱尔兰岛东南部，历史上属伦斯特省，绝大部分土地位于巴罗河以东。面积 896 平方千米，2011 年人口 54,612 人（正文另作 2006 年 50,349 人），郡治卡洛。",
+  "stats": {
+    "郡治": "卡洛",
+    "面积": "896 平方千米（传统 32 郡中第 31 位）",
+    "人口": "54,612（2011 年）；正文另作 2006 年 50,349 人",
+    "历史省份": "伦斯特省"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "卡洛郡位于爱尔兰岛东南部，绝大部分土地位于巴罗河以东。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-CW-001",
+      "name": "卡洛"
+    },
+    {
+      "adcode": "IE-CW-002",
+      "name": "Muinebeag"
+    },
+    {
+      "adcode": "IE-CW-003",
+      "name": "Tullow"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡洛郡",
+      "url": "https://zh.wikipedia.org/wiki/卡洛郡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

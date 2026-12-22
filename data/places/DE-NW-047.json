@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-047",
+  "name": "施泰因富特县",
+  "alias": "Steinfurt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    7.5795,
+    52.2116
+  ],
+  "status": "草稿",
+  "summary": "施泰因富特县（）是德国北莱茵-威斯特法伦州北部的一个县，隶属于明斯特行政区，首府施泰因富特。该县于1975年通过行政改革由、外加的一部分合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "施泰因富特县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%BD%E6%B3%B0%E5%9B%A0%E5%AF%8C%E7%89%B9%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

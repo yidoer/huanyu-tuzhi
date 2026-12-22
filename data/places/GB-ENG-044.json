@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-044",
+  "name": "埃塞克斯郡",
+  "alias": "Essex",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    0.5585,
+    51.8117
+  ],
+  "status": "草稿",
+  "summary": "雅息士郡（）是英格兰东部的郡。以人口计算，滨海绍森德是第1大镇、第4大区，切尔姆斯福德是第2大镇（亦是郡治），高车士打是第3大镇，巴西尔登是第4大镇；",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃塞克斯郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%A1%9E%E5%85%8B%E6%96%AF%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

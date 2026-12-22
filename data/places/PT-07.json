@@ -1,0 +1,113 @@
+{
+  "adcode": "PT-07",
+  "name": "埃武拉",
+  "alias": "ÉVORA",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -7.8418,
+    38.6039
+  ],
+  "status": "草稿",
+  "summary": "埃武拉区位于葡萄牙中南部内陆，属阿连特茹大区，历史省份为上阿连特茹省。首府埃武拉，面积7,393平方千米，2001年人口173,408人，下分14个市镇、91个堂区。",
+  "stats": {
+    "首府": "埃武拉",
+    "面积": "7,393 平方千米",
+    "人口": "173,408（2001年）",
+    "市镇数": "14",
+    "堂区数": "91"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙中南部内陆，属阿连特茹大区，历史省份为上阿连特茹省；首府设于埃武拉，下辖14个市镇、91个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-07-001",
+      "name": "阿兰德鲁阿尔"
+    },
+    {
+      "adcode": "PT-07-002",
+      "name": "阿拉约卢什"
+    },
+    {
+      "adcode": "PT-07-003",
+      "name": "Borba"
+    },
+    {
+      "adcode": "PT-07-004",
+      "name": "埃什特雷莫什"
+    },
+    {
+      "adcode": "PT-07-005",
+      "name": "Evora"
+    },
+    {
+      "adcode": "PT-07-006",
+      "name": "新蒙特莫尔"
+    },
+    {
+      "adcode": "PT-07-007",
+      "name": "Mora"
+    },
+    {
+      "adcode": "PT-07-008",
+      "name": "Mourao"
+    },
+    {
+      "adcode": "PT-07-009",
+      "name": "Portel"
+    },
+    {
+      "adcode": "PT-07-010",
+      "name": "Redondo"
+    },
+    {
+      "adcode": "PT-07-011",
+      "name": "雷根古什-迪蒙萨拉什"
+    },
+    {
+      "adcode": "PT-07-012",
+      "name": "新文达什"
+    },
+    {
+      "adcode": "PT-07-013",
+      "name": "维亚纳-杜阿连特茹"
+    },
+    {
+      "adcode": "PT-07-014",
+      "name": "Vila Vicosa"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "埃武拉区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/埃武拉区",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

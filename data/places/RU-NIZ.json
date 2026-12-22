@@ -1,0 +1,65 @@
+{
+  "adcode": "RU-NIZ",
+  "name": "下诺夫哥罗德州",
+  "alias": "Nizhny Novgorod Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    44.6085,
+    56.3083
+  ],
+  "status": "草稿",
+  "summary": "下诺夫哥罗德州是俄罗斯联邦主体之一，属伏尔加联邦管区，面积76,900平方公里，2002年人口3,524,028，首府下诺夫哥罗德。伏尔加河流经该州，除下诺夫哥罗德大都市区外，最大的城市是阿尔扎马斯。",
+  "stats": {
+    "首府": "下诺夫哥罗德",
+    "面积": "76,900平方公里",
+    "人口": "3,524,028（2002年）",
+    "成立": "1929年1月14日",
+    "联邦管区": "伏尔加联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "下诺夫哥罗德州成立于1929年1月14日，但从1932年改称高尔基州，以庆祝当时苏联著名作家马克西姆·高尔基的60岁生日。直到苏联解体前夕的1990年改回原名。",
+  "timeline": [
+    {
+      "period": "1929年1月14日",
+      "event": "下诺夫哥罗德州成立",
+      "source": "https://zh.wikipedia.org/wiki/下诺夫哥罗德州"
+    },
+    {
+      "period": "1932年",
+      "event": "改称高尔基州，以庆祝作家马克西姆·高尔基60岁生日",
+      "source": "https://zh.wikipedia.org/wiki/下诺夫哥罗德州"
+    },
+    {
+      "period": "1990年",
+      "event": "苏联解体前夕改回下诺夫哥罗德州原名",
+      "source": "https://zh.wikipedia.org/wiki/下诺夫哥罗德州"
+    }
+  ],
+  "layout": "伏尔加河流经该州。除了下诺夫哥罗德的大都市区（包括捷尔任斯克、博尔和克斯托沃），最大的城市是阿尔扎马斯。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "下诺夫哥罗德州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/下诺夫哥罗德州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

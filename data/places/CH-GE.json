@@ -1,0 +1,67 @@
+{
+  "adcode": "CH-GE",
+  "name": "Genève",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    6.133,
+    46.2205
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士最西南角，几乎完全被法国包围，面积 282.44 平方千米、2017 年人口 495,249，首府日内瓦市，官方名称为「日内瓦共和国与州」。地处日内瓦湖西南端、罗讷河流出地，是加尔文宗教改革的中心，外国居民占比高达四成。",
+  "stats": {
+    "首府": "日内瓦",
+    "面积": "282.44 平方千米",
+    "人口": "495,249（2017 年 12 月 31 日）",
+    "加入联邦": "1815 年",
+    "官方语言": "法语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "日内瓦州于 1815 年加入瑞士联邦。作为加尔文宗教改革的中心，该州传统上一直是基督教新教徒的据点。\n\n然而在 20 世纪后半叶，很大程度上由于来自南欧的移民，该州天主教徒的比例大增，现在他们的数量超过了瑞士归正宗的信众，同时在瑞士本国公民中也有越来越明显的无宗教倾向。尽管如此，该州在官方层面仍被视为新教地区，邻近法国的区域大多信仰天主教。",
+  "timeline": [
+    {
+      "period": "1815年",
+      "event": "日内瓦州加入瑞士联邦。",
+      "source": "https://zh.wikipedia.org/wiki/日内瓦州"
+    }
+  ],
+  "layout": "日内瓦州位于瑞士的西南角，坐落在瑞士法语区，几乎完全被法国所包围。该州与法国安省和上萨瓦省接壤，与法国构成的边界总长为 103 公里，与邻近的沃州边界长度仅为 4.5 公里。州境位于日内瓦湖的西南端，罗讷河从这里流向地中海；第二重要的河流是发源自沙莫尼蒙勃朗、在日内瓦汇入罗讷河的阿尔沃河。该州地貌以丘陵为主，最高点海拔 516 米，位于瑞西；最低点海拔 340 米，也是瑞士的最西端点，位于尚西附近的罗讷河。沃州境内的塞利尼位于日内瓦湖左岸，是日内瓦州的两块飞地。",
+  "customs": "日内瓦州的官方语言是法语，法语手语同样具有官方语言地位。81.04% 的人口使用法语，其他使用人口较多的语种还有英语（10.84%）、葡萄牙语（9.89%）、西班牙语（7.82%）和德语（5.32%）。该州早期语言是法兰克-普罗旺斯语，其书面语在中世纪晚期被法语取代，但仍保持在口语层面直到 20 世纪，日内瓦方言现在已经不再使用。截至 2015 年 12 月 31 日，外国人占总人口的比例为 40.7%，而瑞士全国外国人比例仅为 24.6%。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-GE-001",
+      "name": "Genève"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "日内瓦州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/日内瓦州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

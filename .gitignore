@@ -68,3 +68,12 @@ tools/_cdn/
 
 # Overpass 原始响应缓存（build_city3d.py 用；可随时重下，不进版本库）
 tools/_osm_cache/
+# geoBoundaries 原始边界缓存（tools/build_europe.py 用；可随时重下，不进版本库）
+tools/_gb_cache/
+
+# 欧洲内容层的分片暂存（子代理各写一份，合并进 data/places/ 后即作废）
+tools/_europe_content/
+
+# 欧洲政区编码清单必须入库（保证 adcode 跨重建稳定），先排除再放行
+tools/_europe_manifest.json
+!tools/_europe_manifest.json

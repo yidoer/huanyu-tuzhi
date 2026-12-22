@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-24",
+  "name": "Ialomita",
+  "alias": "",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    27.2545,
+    44.6271
+  ],
+  "status": "草稿",
+  "summary": "雅洛米察县位于罗马尼亚南部，属大瓦拉几亚历史地区与南部发展地区，首府为斯洛博齐亚。面积 4,453 平方公里，2011 年人口 296,572 人，人口密度约每平方公里 58.08 人。",
+  "stats": {
+    "首府": "斯洛博齐亚",
+    "面积": "4,453 平方公里",
+    "人口": "296,572（2011 年）",
+    "人口密度": "58.08 人/平方公里",
+    "历史地区": "大瓦拉几亚"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 3 市、4 镇、59 乡；所辖市为斯洛博齐亚、乌尔济切尼、费泰什蒂。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雅洛米察縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/雅洛米察縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

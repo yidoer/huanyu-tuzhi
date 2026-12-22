@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-07-013",
+  "name": "波戈尼",
+  "alias": "Pogoni",
+  "level": "city",
+  "parent": "GR-07",
+  "center": [
+    20.5009,
+    39.9182
+  ],
+  "status": "草稿",
+  "summary": "波戈尼（）是希腊伊庇鲁斯大区约阿尼纳专区的市镇，行政中心为。市镇面积为701.06平方公里，2021年人口数量为6,848人。",
+  "stats": {
+    "面积": "701.06 平方千米",
+    "人口": "6,848 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波戈尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%88%88%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

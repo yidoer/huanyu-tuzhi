@@ -1,0 +1,113 @@
+{
+  "adcode": "PT-09",
+  "name": "瓜达区",
+  "alias": "GUARDA",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -7.2296,
+    40.6413
+  ],
+  "status": "草稿",
+  "summary": "瓜达区位于葡萄牙中北部内陆，属中部大区，另有部分位于北部大区，历史省份为下贝拉省，另有部分位于山后-上杜罗省。区府瓜达，面积5,518平方千米，2001年人口173,716人，下分14个市镇、336个堂区。",
+  "stats": {
+    "区府": "瓜达",
+    "面积": "5,518 平方千米",
+    "人口": "173,716（2001年）",
+    "市镇数": "14",
+    "堂区数": "336"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙中北部内陆，属中部大区，另有部分位于北部大区；历史省份为下贝拉省，另有部分位于山后-上杜罗省。区府设于瓜达，下辖14个市镇、336个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-09-001",
+      "name": "阿吉亚尔-达贝拉"
+    },
+    {
+      "adcode": "PT-09-002",
+      "name": "Almeida"
+    },
+    {
+      "adcode": "PT-09-003",
+      "name": "塞洛里库-达贝拉"
+    },
+    {
+      "adcode": "PT-09-004",
+      "name": "菲盖拉-迪卡斯特卢罗德里古"
+    },
+    {
+      "adcode": "PT-09-005",
+      "name": "福尔努什-迪阿尔戈德里什"
+    },
+    {
+      "adcode": "PT-09-006",
+      "name": "Gouveia"
+    },
+    {
+      "adcode": "PT-09-007",
+      "name": "Guarda"
+    },
+    {
+      "adcode": "PT-09-008",
+      "name": "曼泰加什"
+    },
+    {
+      "adcode": "PT-09-009",
+      "name": "Meda"
+    },
+    {
+      "adcode": "PT-09-010",
+      "name": "皮涅尔"
+    },
+    {
+      "adcode": "PT-09-011",
+      "name": "萨布加尔"
+    },
+    {
+      "adcode": "PT-09-012",
+      "name": "塞亚"
+    },
+    {
+      "adcode": "PT-09-013",
+      "name": "Trancoso"
+    },
+    {
+      "adcode": "PT-09-014",
+      "name": "Vila Nova de Foz Coa"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "瓜达区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/瓜达区",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,75 @@
+{
+  "adcode": "RU-STA",
+  "name": "斯塔夫罗波尔边疆区",
+  "alias": "Stavropol Krai",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    43.3442,
+    44.9535
+  ],
+  "status": "草稿",
+  "summary": "斯塔夫罗波尔边疆区位于前高加索西部、大高加索山脉北麓，属北高加索联邦管区。面积 66,500 平方公里，2002 年人口 2,735,139，首府斯塔夫罗波尔，以高加索矿泉与细毛羊养殖著称。",
+  "stats": {
+    "首府": "斯塔夫罗波尔",
+    "面积": "66,500 平方公里",
+    "人口": "2,786,281（2010 年人口普查）；2,735,139（2002 年）",
+    "成立": "1924 年 2 月 13 日",
+    "联邦管区": "北高加索联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "条目未设历史章节，仅记边疆区成立于 1924 年 2 月 13 日（信息框另注 1924 年 10 月 17 日为北高加索边疆区设立之日，该建制此后多次改名与调整，才稳定为今日边界）。1931 年 3 月 2 日，米哈伊尔·戈尔巴乔夫生于边疆区普利里沃利诺耶村的俄罗斯族农民家庭。",
+  "timeline": [
+    {
+      "period": "1924年2月13日",
+      "event": "斯塔夫罗波尔边疆区成立；信息框另注 1924 年 10 月 17 日为北高加索边疆区设立之日，该建制经多次改名与区划调整后稳定为今日边界。",
+      "source": "https://zh.wikipedia.org/wiki/斯塔夫罗波尔边疆区"
+    },
+    {
+      "period": "1931年3月2日",
+      "event": "米哈伊尔·戈尔巴乔夫生于边疆区普利里沃利诺耶村的俄罗斯族农民家庭。",
+      "source": "https://zh.wikipedia.org/wiki/斯塔夫罗波尔边疆区"
+    }
+  ],
+  "layout": "边疆区包括北高加索中部与大高加索山脉北坡大部分地区，与罗斯托夫州、克拉斯诺达尔边疆区、卡尔梅克共和国、达吉斯坦共和国、车臣共和国、北奥塞梯-阿兰共和国、卡巴尔达-巴尔卡尔共和国和卡拉恰伊-切尔克斯共和国接壤。交通方面，铁路总长 846 公里、公路长 1.1 万公里，管道运输发达，矿水城有高加索地区最大的机场，斯塔夫罗波尔也有大型机场。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "高加索矿泉",
+      "level": "疗养地",
+      "where": "边疆区南部矿水城一带",
+      "desc": "条目称高加索矿泉水源闻名于全世界，矿水城设有高加索地区最大的机场；边疆区多湖泊，其中有可用于泥疗的盐水湖。",
+      "source": "https://zh.wikipedia.org/wiki/斯塔夫罗波尔边疆区"
+    }
+  ],
+  "people": [
+    {
+      "name": "米哈伊尔·戈尔巴乔夫",
+      "era": "20 世纪",
+      "note": "1931 年 3 月 2 日生于斯塔夫罗波尔边疆区普里里沃利诺耶村的俄罗斯族农民家庭，条目「名人」一节所列。",
+      "source": "https://zh.wikipedia.org/wiki/斯塔夫罗波尔边疆区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯塔夫罗波尔边疆区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯塔夫罗波尔边疆区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

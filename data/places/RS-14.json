@@ -1,0 +1,80 @@
+{
+  "adcode": "RS-14",
+  "name": "博尔区",
+  "alias": "Bor District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    22.2506,
+    44.3161
+  ],
+  "status": "草稿",
+  "summary": "博尔区是塞尔维亚东部的行政区，行政中心为博尔。该区北、东为多瑙河围绕，并与罗马尼亚和保加利亚（部分接壤）相望，面积为3,507平方公里，2022年人口数量为101,100人。全区包括一个城市和三个市镇，共90个聚居地。",
+  "stats": {
+    "行政中心": "博尔",
+    "面积": "3,507 平方公里",
+    "人口": "101,100（2022 年）",
+    "人口密度": "28.8 人/平方公里",
+    "下辖": "1 个城市、3 个市镇，90 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "博尔区的范围包括一个城市和三个市镇：博尔（城市）、克拉多沃、马伊丹佩克、内戈廷。全区共有90个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-14-001",
+      "name": "Bor Municipality"
+    },
+    {
+      "adcode": "RS-14-002",
+      "name": "克拉多沃"
+    },
+    {
+      "adcode": "RS-14-003",
+      "name": "马伊丹佩克"
+    },
+    {
+      "adcode": "RS-14-004",
+      "name": "内戈廷"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博尔区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/博爾區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,231 @@
+{
+  "adcode": "GR-10",
+  "name": "南爱琴海大区",
+  "alias": "Notioy Aigaioy",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    27.6846,
+    36.1552
+  ],
+  "status": "草稿",
+  "summary": "希腊13个大区之一，位于爱琴海中部和西南部，由基克拉泽斯群岛和佐泽卡尼索斯群岛组成，首府为锡罗斯岛上的埃尔穆波利。面积5,286平方公里，2021年人口324,542，辖50个有人定居的岛屿。",
+  "stats": {
+    "首府": "埃尔穆波利（锡罗斯岛）",
+    "面积": "5,286 平方千米",
+    "人口": "324,542（2021 年）",
+    "专区": "13 个",
+    "有人定居岛屿": "50 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "南爱琴大区设立于1987年的行政改革中。在2010年卡利克拉提斯改革方案中，大区的权力和职责完全重新定义并扩大。在卡利克拉提斯改革之前，该大区包括两个州份：基克拉泽斯州（首府埃尔穆波利）和佐泽卡尼索斯州（首府罗得）；自2011年1月1日起，该大区划分为13个专区，大致按照主要大岛来划分。",
+  "timeline": [
+    {
+      "period": "1987年",
+      "event": "南爱琴大区在行政改革中设立，时辖基克拉泽斯州与佐泽卡尼索斯州。",
+      "source": "https://zh.wikipedia.org/wiki/南愛琴大區"
+    },
+    {
+      "period": "2010年",
+      "event": "卡利克拉提斯改革方案重新定义并扩大大区的权力和职责。",
+      "source": "https://zh.wikipedia.org/wiki/南愛琴大區"
+    },
+    {
+      "period": "2011年1月1日",
+      "event": "大区改划分为13个专区，大致按照主要大岛来划分。",
+      "source": "https://zh.wikipedia.org/wiki/南愛琴大區"
+    }
+  ],
+  "layout": "大区位于爱琴海中部和西南部，由基克拉泽斯群岛和佐泽卡尼索斯群岛组成，划分为13个专区：安德罗斯、卡利姆诺斯、卡尔帕索斯-卡索斯英雄岛、凯阿-基斯诺斯、科斯、米洛斯、米科诺斯、纳克索斯、帕罗斯、罗得、锡罗斯、锡拉与蒂诺斯专区。辖区内包括50个有人定居的岛屿。与北爱琴大区一道，南爱琴大区受到驻地在比雷埃夫斯的爱琴权力下放管理局的监督。首府为锡罗斯岛上的埃尔穆波利。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "米科诺斯岛",
+      "level": "岛屿",
+      "where": "基克拉泽斯群岛",
+      "desc": "大区辖区内的旅游胜地之一。",
+      "source": "https://zh.wikipedia.org/wiki/南愛琴大區"
+    },
+    {
+      "name": "圣托里尼",
+      "level": "岛屿",
+      "where": "基克拉泽斯群岛南部",
+      "desc": "大区辖区内的旅游胜地之一，设有锡拉专区。",
+      "source": "https://zh.wikipedia.org/wiki/南愛琴大區"
+    },
+    {
+      "name": "罗得岛",
+      "level": "岛屿",
+      "where": "佐泽卡尼索斯群岛",
+      "desc": "大区辖区内的旅游胜地之一。",
+      "source": "https://zh.wikipedia.org/wiki/南愛琴大區"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-10-001",
+      "name": "阿加索尼西岛"
+    },
+    {
+      "adcode": "GR-10-002",
+      "name": "阿莫尔戈斯岛"
+    },
+    {
+      "adcode": "GR-10-003",
+      "name": "阿纳菲岛"
+    },
+    {
+      "adcode": "GR-10-004",
+      "name": "安德罗斯"
+    },
+    {
+      "adcode": "GR-10-005",
+      "name": "安迪帕罗斯岛"
+    },
+    {
+      "adcode": "GR-10-006",
+      "name": "阿斯蒂帕莱阿岛"
+    },
+    {
+      "adcode": "GR-10-007",
+      "name": "福莱甘兹罗斯岛"
+    },
+    {
+      "adcode": "GR-10-008",
+      "name": "Halki"
+    },
+    {
+      "adcode": "GR-10-009",
+      "name": "Iiton"
+    },
+    {
+      "adcode": "GR-10-010",
+      "name": "卡利姆诺斯岛"
+    },
+    {
+      "adcode": "GR-10-011",
+      "name": "卡尔帕索斯岛"
+    },
+    {
+      "adcode": "GR-10-012",
+      "name": "卡索斯岛"
+    },
+    {
+      "adcode": "GR-10-013",
+      "name": "卡斯泰洛里佐岛"
+    },
+    {
+      "adcode": "GR-10-014",
+      "name": "啄羊鹦鹉"
+    },
+    {
+      "adcode": "GR-10-015",
+      "name": "基莫洛斯岛"
+    },
+    {
+      "adcode": "GR-10-016",
+      "name": "Kithnos"
+    },
+    {
+      "adcode": "GR-10-017",
+      "name": "科斯岛"
+    },
+    {
+      "adcode": "GR-10-018",
+      "name": "利普西岛"
+    },
+    {
+      "adcode": "GR-10-019",
+      "name": "莱罗斯岛"
+    },
+    {
+      "adcode": "GR-10-020",
+      "name": "Mikonos"
+    },
+    {
+      "adcode": "GR-10-021",
+      "name": "米洛斯岛"
+    },
+    {
+      "adcode": "GR-10-022",
+      "name": "纳克索斯和小基克拉泽斯"
+    },
+    {
+      "adcode": "GR-10-023",
+      "name": "尼西罗斯岛"
+    },
+    {
+      "adcode": "GR-10-024",
+      "name": "帕罗斯岛"
+    },
+    {
+      "adcode": "GR-10-025",
+      "name": "帕特莫斯岛"
+    },
+    {
+      "adcode": "GR-10-026",
+      "name": "罗得岛"
+    },
+    {
+      "adcode": "GR-10-027",
+      "name": "圣托里尼"
+    },
+    {
+      "adcode": "GR-10-028",
+      "name": "塞里福斯岛"
+    },
+    {
+      "adcode": "GR-10-029",
+      "name": "锡弗诺斯岛"
+    },
+    {
+      "adcode": "GR-10-030",
+      "name": "锡基诺斯岛"
+    },
+    {
+      "adcode": "GR-10-031",
+      "name": "锡米岛"
+    },
+    {
+      "adcode": "GR-10-032",
+      "name": "锡罗斯岛"
+    },
+    {
+      "adcode": "GR-10-033",
+      "name": "蒂洛斯岛"
+    },
+    {
+      "adcode": "GR-10-034",
+      "name": "蒂诺斯岛"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "南愛琴大區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南愛琴大區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

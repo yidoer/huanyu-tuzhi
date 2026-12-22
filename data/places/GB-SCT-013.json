@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-SCT-013",
+  "name": "福尔柯克",
+  "alias": "Falkirk",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -3.7971,
+    55.9953
+  ],
+  "status": "草稿",
+  "summary": "福尔柯克（，，）是位于苏格兰中部低地的一个城市，在历史上属于。福尔柯克位于苏格兰两大城市格拉斯哥和爱丁堡之间，是福尔柯克议会辖区的行政中心。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "福爾柯克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E7%88%BE%E6%9F%AF%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

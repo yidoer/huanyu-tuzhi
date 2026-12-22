@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-28-002",
+  "name": "埃尔霍沃",
+  "alias": "Elhovo",
+  "level": "city",
+  "parent": "BG-28",
+  "center": [
+    26.5977,
+    42.1234
+  ],
+  "status": "草稿",
+  "summary": "埃尔霍沃 (,从而来；拉丁化elha，意为桤木属)是一个位于保加利亚扬博尔州的小镇，坐落于登萨河东岸。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "埃尔霍沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%B0%94%E9%9C%8D%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

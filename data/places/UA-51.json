@@ -1,0 +1,100 @@
+{
+  "adcode": "UA-51",
+  "name": "Odessa Oblast",
+  "alias": "",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    29.9374,
+    46.5823
+  ],
+  "status": "草稿",
+  "summary": "敖德萨州位于乌克兰西南部，与罗马尼亚、摩尔多瓦接壤，首府敖德萨。面积 33,310 平方公里，是乌克兰面积最大的州，与比利时或荷兰一样大；2015 年人口 2,396,442 人，人口列全国第 6 位。",
+  "stats": {
+    "行政中心": "敖德萨",
+    "面积": "33,310 平方公里（第 1 位）",
+    "人口": "2,396,442（2015 年，第 6 位）",
+    "海岸线": "海岸线和河口岸线长度达 300 公里，国界线 1200 公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "西南部原属比萨拉比亚的一部分，1940 年根据《苏德互不侵犯条约》纳入乌克兰版图，1954 年并入本州，因而当地罗马尼亚人成为少数民族。\n\n2015 年 5 月 30 日，乌克兰总统彼得·波罗申科宣布任命格鲁吉亚前总统米哈伊尔·萨卡什维利为敖德萨州州长。",
+  "timeline": [
+    {
+      "period": "1940年",
+      "event": "西南部原属比萨拉比亚的部分根据《苏德互不侵犯条约》纳入乌克兰版图。",
+      "source": "https://zh.wikipedia.org/wiki/敖德萨州"
+    },
+    {
+      "period": "1954年",
+      "event": "该地区并入敖德萨州，当地罗马尼亚人因而成为少数民族。",
+      "source": "https://zh.wikipedia.org/wiki/敖德萨州"
+    },
+    {
+      "period": "2015年5月30日",
+      "event": "乌克兰总统波罗申科宣布任命格鲁吉亚前总统萨卡什维利为敖德萨州州长。",
+      "source": "https://zh.wikipedia.org/wiki/敖德萨州"
+    }
+  ],
+  "layout": "2020 年 7 月 18 日乌克兰行政区划改革后，敖德萨州划分为 7 个区，这些区再划分为共 91 个市镇。七个区为：贝雷济夫卡区（5,546 平方公里，16 个市镇）、比尔霍罗德-德涅斯特罗夫斯基区（5,177 平方公里，16 个市镇）、博尔赫拉德区（4,477 平方公里，10 个市镇）、伊兹梅尔区（3,505 平方公里，6 个市镇）、敖德萨区（3,946 平方公里，22 个市镇）、波迪利斯克区（7,048 平方公里，12 个市镇）、罗兹迪利纳区（3,568 平方公里，9 个市镇）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "阿克曼要塞",
+      "level": "要塞遗址",
+      "where": "比尔霍罗德-德涅斯特罗夫斯基",
+      "desc": "位于比尔霍罗德-德涅斯特罗夫斯基的要塞遗址，城墙保存至今。",
+      "source": "https://zh.wikipedia.org/wiki/敖德萨州"
+    },
+    {
+      "name": "敖德萨歌剧芭蕾舞剧院",
+      "level": "剧院",
+      "where": "敖德萨",
+      "desc": "州府敖德萨的歌剧与芭蕾舞剧院。",
+      "source": "https://zh.wikipedia.org/wiki/敖德萨州"
+    },
+    {
+      "name": "波将金阶梯",
+      "level": "历史阶梯",
+      "where": "敖德萨",
+      "desc": "敖德萨市内著名的历史阶梯。",
+      "source": "https://zh.wikipedia.org/wiki/敖德萨州"
+    },
+    {
+      "name": "多瑙河生物圈保护区",
+      "level": "自然保护区",
+      "where": "州境西南部多瑙河三角洲",
+      "desc": "位于多瑙河三角洲的生物圈保护区。",
+      "source": "https://zh.wikipedia.org/wiki/敖德萨州"
+    }
+  ],
+  "people": [
+    {
+      "name": "米哈伊尔·萨卡什维利",
+      "era": "21世纪",
+      "note": "格鲁吉亚前总统，2015 年 5 月 30 日被乌克兰总统波罗申科任命为敖德萨州州长。",
+      "source": "https://zh.wikipedia.org/wiki/敖德萨州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "敖德萨州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/敖德萨州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BW-001",
+  "name": "山地-多瑙县",
+  "alias": "Alb-Donau-Kreis",
+  "level": "city",
+  "parent": "DE-BW",
+  "center": [
+    9.8274,
+    48.4017
+  ],
+  "status": "草稿",
+  "summary": "山地-多瑙县（）是德国巴登-符腾堡州蒂宾根行政区的一个县，得名于施瓦本山和多瑙河，首府乌尔姆。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "山地-多瑙县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E5%9C%B0-%E5%A4%9A%E7%91%99%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

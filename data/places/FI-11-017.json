@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-11-017",
+  "name": "坦佩雷",
+  "alias": "Tampere",
+  "level": "city",
+  "parent": "FI-11",
+  "center": [
+    23.8814,
+    61.6293
+  ],
+  "status": "草稿",
+  "summary": "坦佩雷（，），是芬兰皮尔坎马区的城市及该区的区府。面积为689.59平方公里，2023年人口数量为255,066人。该市为芬兰主要交通枢纽之一，亦以“世界桑拿之都”自称。",
+  "stats": {
+    "面积": "689.59 平方千米",
+    "人口": "255,066 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坦佩雷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9D%A6%E4%BD%A9%E9%9B%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

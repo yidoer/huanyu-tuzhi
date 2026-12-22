@@ -1,0 +1,147 @@
+{
+  "adcode": "AT-6",
+  "name": "施泰尔马克州",
+  "alias": "Steiermark",
+  "level": "province",
+  "parent": "040",
+  "center": [
+    15.0128,
+    47.2695
+  ],
+  "status": "草稿",
+  "summary": "奥地利东南部的联邦州，面积 16,401.04 平方千米，为奥地利面积第二大的州，2019 年人口 1,243,052，首府格拉茨。1918 年奥匈帝国解体时施蒂利亚公国被分割，其奥地利部分即今施泰尔马克州。",
+  "stats": {
+    "首府": "格拉茨",
+    "面积": "16,401.04 平方千米",
+    "人口": "1,243,052（2019 年）",
+    "面积排名": "奥地利第二大州"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "由于施蒂利亚公国在奥匈帝国 1918 年解体时被分割，奥地利与斯洛文尼亚两国对「施蒂利亚」的认知不同。斯洛文尼亚的施蒂利亚也可称为下施蒂利亚，与整个奥地利的施泰尔马克州——斯洛文尼亚所认知的上施蒂利亚——相对。\n\n对奥地利而言，奥地利的上施泰尔马克（上施蒂利亚）指施泰尔马克州北部、穆尔河畔布鲁克镇临近的丛林地区。此外还有分别位于格拉茨市东西方的东施泰尔马克（东施蒂利亚）与西施泰尔马克（西施蒂利亚）等地区名词。",
+  "timeline": [
+    {
+      "period": "1918年",
+      "event": "奥匈帝国解体，施蒂利亚公国被分割：斯洛文尼亚部分称下施蒂利亚，奥地利部分即今施泰尔马克州。",
+      "source": "https://zh.wikipedia.org/wiki/施泰尔马克州"
+    },
+    {
+      "period": "2004年",
+      "event": "出身自施泰尔马克州的艾尔弗雷德·耶利内克获得诺贝尔文学奖。",
+      "source": "https://zh.wikipedia.org/wiki/施泰尔马克州"
+    }
+  ],
+  "layout": "州境位于奥地利东南部，与上奥地利州、下奥地利州、萨尔茨堡州、布尔根兰州、克恩顿州以及斯洛文尼亚接壤，面积 16,401.04 平方千米，是奥地利面积第二大的州。首府格拉茨位于州境中部偏东，州域习惯上以格拉茨为中心分为东施泰尔马克与西施泰尔马克，北部穆尔河畔布鲁克镇一带的丛林地区则称上施泰尔马克。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "格拉茨",
+      "level": "首府城市",
+      "where": "州境中部偏东",
+      "desc": "施泰尔马克州首府，州域以它为中心分出东施泰尔马克与西施泰尔马克。",
+      "source": "https://zh.wikipedia.org/wiki/施泰尔马克州"
+    },
+    {
+      "name": "穆尔河畔布鲁克",
+      "level": "城镇",
+      "where": "州境北部",
+      "desc": "其临近的丛林地区即奥地利所称的上施泰尔马克（上施蒂利亚）。",
+      "source": "https://zh.wikipedia.org/wiki/施泰尔马克州"
+    }
+  ],
+  "people": [
+    {
+      "name": "阿诺德·施瓦辛格",
+      "era": "20世纪至今",
+      "note": "出身自施泰尔马克州，美国健身运动员和演员，后来成为美国加利福尼亚州州长。",
+      "source": "https://zh.wikipedia.org/wiki/施泰尔马克州"
+    },
+    {
+      "name": "艾尔弗雷德·耶利内克",
+      "era": "20—21世纪",
+      "note": "出身自施泰尔马克州，2004 年诺贝尔文学奖得主。",
+      "source": "https://zh.wikipedia.org/wiki/施泰尔马克州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "AT-6-001",
+      "name": "布鲁克-米尔茨楚施拉格县"
+    },
+    {
+      "adcode": "AT-6-002",
+      "name": "德意志兰茨贝格县"
+    },
+    {
+      "adcode": "AT-6-003",
+      "name": "Graz(Stadt)"
+    },
+    {
+      "adcode": "AT-6-004",
+      "name": "格拉茨城郊县"
+    },
+    {
+      "adcode": "AT-6-005",
+      "name": "哈特贝格-菲尔斯滕费尔德县"
+    },
+    {
+      "adcode": "AT-6-006",
+      "name": "莱布尼茨县"
+    },
+    {
+      "adcode": "AT-6-007",
+      "name": "莱奥本县"
+    },
+    {
+      "adcode": "AT-6-008",
+      "name": "利岑县"
+    },
+    {
+      "adcode": "AT-6-009",
+      "name": "穆劳县"
+    },
+    {
+      "adcode": "AT-6-010",
+      "name": "穆尔塔尔县"
+    },
+    {
+      "adcode": "AT-6-011",
+      "name": "东南施泰尔马克县"
+    },
+    {
+      "adcode": "AT-6-012",
+      "name": "福伊茨贝格县"
+    },
+    {
+      "adcode": "AT-6-013",
+      "name": "魏茨县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM1（geoBoundaries, Federal Office for Metrology and Survey, Austria，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "施泰尔马克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/施泰尔马克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

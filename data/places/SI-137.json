@@ -1,0 +1,58 @@
+{
+  "adcode": "SI-137",
+  "name": "波德莱赫尼克",
+  "alias": "Podlehnik",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.8653,
+    46.3163
+  ],
+  "status": "草稿",
+  "summary": "波德莱赫尼克是斯洛文尼亚东部哈罗泽山区波德莱赫尼克市镇的聚居地及行政中心。当地传统上属施蒂里亚（下施蒂里亚）地区，现在包含在波德拉夫统计区中。德语旧称 Lichtenegg。",
+  "stats": {
+    "面积": "4.19 平方公里",
+    "人口": "378（2018年）",
+    "海拔": "300 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该聚居地围绕13世纪的莱赫尼克城堡发展起来。该城堡在1532年奥斯曼帝国的袭击中被摧毁，仅留下少数痕迹，如塔和防御沟的地基。最初的城堡小教堂现在是地方教堂，献给圣母玛利亚，并在16和18世纪进行过扩建。",
+  "timeline": [
+    {
+      "period": "13世纪",
+      "event": "聚居地围绕莱赫尼克城堡发展起来。",
+      "source": "https://zh.wikipedia.org/wiki/波德萊赫尼克"
+    },
+    {
+      "period": "1532年",
+      "event": "莱赫尼克城堡在奥斯曼帝国的袭击中被摧毁，仅存塔与防御沟地基等少数痕迹。",
+      "source": "https://zh.wikipedia.org/wiki/波德萊赫尼克"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波德莱赫尼克",
+      "url": "https://zh.wikipedia.org/wiki/波德萊赫尼克",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

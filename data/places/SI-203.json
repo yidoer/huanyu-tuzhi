@@ -1,0 +1,46 @@
+{
+  "adcode": "SI-203",
+  "name": "维塔涅",
+  "alias": "Vitanje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.2935,
+    46.4023
+  ],
+  "status": "草稿",
+  "summary": "维塔涅是斯洛文尼亚东北部维塔涅市镇的城镇及行政中心。城镇面积为1.79平方公里，2020年人口数量为859人。",
+  "stats": {
+    "面积": "1.79 平方公里",
+    "人口": "859（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "维塔涅",
+      "url": "https://zh.wikipedia.org/wiki/维塔涅",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

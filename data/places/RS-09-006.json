@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-09-006",
+  "name": "瓦列沃",
+  "alias": "Valjevo City",
+  "level": "city",
+  "parent": "RS-09",
+  "center": [
+    19.8176,
+    44.2722
+  ],
+  "status": "草稿",
+  "summary": "瓦列沃（）是塞尔维亚西部科卢巴拉区的城市。城市面积为905平方公里，2022年人口数量为82,169人，中心城区的人口数量则为56,145人。",
+  "stats": {
+    "面积": "905 平方千米",
+    "人口": "82,169 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦列沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%88%97%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

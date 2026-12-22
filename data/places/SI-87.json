@@ -1,0 +1,54 @@
+{
+  "adcode": "SI-87",
+  "name": "伦达瓦",
+  "alias": "Lendava",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    16.4449,
+    46.5569
+  ],
+  "status": "草稿",
+  "summary": "伦达瓦，旧称下伦达瓦，是斯洛文尼亚东北部伦达瓦市镇的城镇及行政中心，毗邻与匈牙利接壤的边境。面积5.66平方公里，2019年人口2942人，居民中约四分之一是匈牙利人。镇上的伦达瓦城堡昔日为埃施特哈齐家族所有，现改为博物馆。",
+  "stats": {
+    "面积": "5.66 平方公里",
+    "人口": "2942（2019年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "伦达瓦城堡",
+      "level": "历史建筑",
+      "where": "伦达瓦镇上",
+      "desc": "昔日为埃施特哈齐家族所拥有，现改为博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/伦达瓦"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伦达瓦",
+      "url": "https://zh.wikipedia.org/wiki/伦达瓦",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

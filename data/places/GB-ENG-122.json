@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-122",
+  "name": "斯托克波特",
+  "alias": "Stockport",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.1293,
+    53.3944
+  ],
+  "status": "草稿",
+  "summary": "斯托克波特（）是英国的一座城市。位于英格兰的大曼彻斯特地区。曼彻斯特市中心的东南。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯托克波特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%89%98%E5%85%8B%E6%B3%A2%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BW-028",
+  "name": "内卡尔-奥登瓦尔德县",
+  "alias": "Neckar-Odenwald-Kreis",
+  "level": "city",
+  "parent": "DE-BW",
+  "center": [
+    9.2801,
+    49.4665
+  ],
+  "status": "草稿",
+  "summary": "内卡-奥登林山县（）是德国巴登-符腾堡州的一个县，隶属于卡尔斯鲁厄行政区，首府莫斯巴赫。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "内卡尔-奥登瓦尔德县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%86%85%E5%8D%A1%E5%B0%94-%E5%A5%A5%E7%99%BB%E7%93%A6%E5%B0%94%E5%BE%B7%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

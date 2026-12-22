@@ -1,0 +1,71 @@
+{
+  "adcode": "EE-74",
+  "name": "萨雷县",
+  "alias": "Saare maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    22.5504,
+    58.3919
+  ],
+  "status": "草稿",
+  "summary": "萨雷县是爱沙尼亚西部的一个县，由萨雷马岛和附近小岛组成。面积 2,937.64 平方千米，2021 年人口 33,574 人。首府库雷萨雷。全县包括 3 个乡村型市镇：穆胡、鲁赫努、萨雷马。",
+  "stats": {
+    "首府": "库雷萨雷",
+    "面积": "2,937.64 平方千米",
+    "人口": "33,574（2021 年）",
+    "县长": "Kaido Kaasik",
+    "市镇数": "3（均为乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "萨雷县位于爱沙尼亚西部，由萨雷马岛和附近小岛组成，首府为库雷萨雷。爱沙尼亚的县份下分成市镇，萨雷县包括 3 个乡村型市镇：穆胡（2018 年人口 1,946 人，面积 206 平方千米）、鲁赫努（160 人，12 平方千米）、萨雷马（31,819 人，2,705 平方千米）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "库雷萨雷城堡",
+      "level": "城堡",
+      "where": "库雷萨雷",
+      "desc": "条目信息框图所载的库雷萨雷城堡。",
+      "source": "https://zh.wikipedia.org/wiki/薩雷縣"
+    },
+    {
+      "name": "萨雷马岛",
+      "level": "岛屿",
+      "where": "萨雷县",
+      "desc": "构成萨雷县主体的岛屿，县内萨雷马市镇 2018 年人口 31,819 人。",
+      "source": "https://zh.wikipedia.org/wiki/薩雷縣"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨雷县",
+      "url": "https://zh.wikipedia.org/wiki/萨雷县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "薩雷縣",
+      "url": "https://zh.wikipedia.org/wiki/薩雷縣",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

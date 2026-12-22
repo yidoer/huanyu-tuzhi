@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-13-013",
+  "name": "库克利察",
+  "alias": "Općina Kukljica",
+  "level": "city",
+  "parent": "HR-13",
+  "center": [
+    15.2395,
+    44.0334
+  ],
+  "status": "草稿",
+  "summary": "库克利察（）是克罗地亚南部扎达尔县的市镇，位于乌格连岛上。市镇面积为6.8平方公里，2021年人口数量为628人。该市镇只包括一个聚居地。",
+  "stats": {
+    "面积": "6.8 平方千米",
+    "人口": "628 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库克利察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%93%E5%85%8B%E5%88%A9%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

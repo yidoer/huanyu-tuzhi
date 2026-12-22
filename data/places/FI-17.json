@@ -1,0 +1,135 @@
+{
+  "adcode": "FI-17",
+  "name": "Satakunta",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    22.1475,
+    61.5282
+  ],
+  "status": "草稿",
+  "summary": "芬兰西部的行政区，西临波的尼亚湾。面积 8,269.35 平方千米，2021 年 6 月人口 215,277 人，区府波里。全区下分十六个市镇，其中七个使用“城市”称呼；2021 年洪卡约基市镇并入坎康佩市。",
+  "stats": {
+    "区府": "波里",
+    "面积": "8,269.35 平方千米",
+    "人口": "215,277（2021 年 6 月）",
+    "市镇": "16 个",
+    "区鸟": "蓝山雀"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2021 年 1 月 1 日，洪卡约基市镇并入坎康佩市。",
+  "timeline": [
+    {
+      "period": "2021 年 1 月 1 日",
+      "event": "洪卡约基市镇并入坎康佩市。",
+      "source": "https://zh.wikipedia.org/wiki/薩塔昆塔區"
+    }
+  ],
+  "layout": "位于芬兰西部，西临波的尼亚湾，面积 8,269 平方公里。下分十六个市镇，其中哈尔亚瓦尔塔、胡伊蒂宁、坎康佩、科凯迈基、波里、劳马与乌尔维拉七个使用“城市”称号，区府为波里。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-17-001",
+      "name": "埃乌拉"
+    },
+    {
+      "adcode": "FI-17-002",
+      "name": "埃乌拉约基"
+    },
+    {
+      "adcode": "FI-17-003",
+      "name": "哈尔亚瓦尔塔"
+    },
+    {
+      "adcode": "FI-17-004",
+      "name": "洪卡约基"
+    },
+    {
+      "adcode": "FI-17-005",
+      "name": "胡伊蒂宁"
+    },
+    {
+      "adcode": "FI-17-006",
+      "name": "耶米耶尔维"
+    },
+    {
+      "adcode": "FI-17-007",
+      "name": "坎康佩"
+    },
+    {
+      "adcode": "FI-17-008",
+      "name": "卡尔维亚 (芬兰)"
+    },
+    {
+      "adcode": "FI-17-009",
+      "name": "科凯迈基"
+    },
+    {
+      "adcode": "FI-17-010",
+      "name": "卢维亚"
+    },
+    {
+      "adcode": "FI-17-011",
+      "name": "梅里卡尔维亚"
+    },
+    {
+      "adcode": "FI-17-012",
+      "name": "纳基拉"
+    },
+    {
+      "adcode": "FI-17-013",
+      "name": "波马尔库"
+    },
+    {
+      "adcode": "FI-17-014",
+      "name": "波里"
+    },
+    {
+      "adcode": "FI-17-015",
+      "name": "劳马"
+    },
+    {
+      "adcode": "FI-17-016",
+      "name": "锡凯宁"
+    },
+    {
+      "adcode": "FI-17-017",
+      "name": "赛屈莱"
+    },
+    {
+      "adcode": "FI-17-018",
+      "name": "乌尔维拉"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "薩塔昆塔區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/薩塔昆塔區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

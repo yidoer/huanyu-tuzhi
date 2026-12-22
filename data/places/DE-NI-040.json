@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-NI-040",
+  "name": "萨尔茨吉特",
+  "alias": "Salzgitter, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    10.3708,
+    52.1244
+  ],
+  "status": "草稿",
+  "summary": "萨尔茨吉特（，）是德国下萨克森州的非县辖城市，面积224.49平方千米，人口为人。萨尔茨吉特位于下萨克森州东南部，靠近汉诺威（51千米）、布伦瑞克（23千米）和希尔德斯海姆。",
+  "stats": {
+    "面积": "224.49 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨尔茨吉特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E8%8C%A8%E5%90%89%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

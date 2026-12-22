@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-040",
+  "name": "瓦克斯达尔",
+  "alias": "Vaksdal",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    5.8982,
+    60.689
+  ],
+  "status": "草稿",
+  "summary": "瓦克斯达尔（）是挪威韦斯特兰郡的市镇，位于该国西南部，面积716平方公里，该镇曾经是该地区的工业中心，2008年人口4,106，人口密度为每平方公里6人。",
+  "stats": {
+    "面积": "716 平方千米",
+    "人口": "4,106 人（2008年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦克斯达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%85%8B%E6%96%AF%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

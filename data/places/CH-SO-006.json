@@ -1,0 +1,46 @@
+{
+  "adcode": "CH-SO-006",
+  "name": "索洛图恩",
+  "alias": "Solothurn",
+  "level": "city",
+  "parent": "CH-SO",
+  "center": [
+    7.5316,
+    47.2126
+  ],
+  "status": "草稿",
+  "summary": "索洛图恩（，；，；，）位于瑞士西北部，是索洛图恩州的首府，面积6.29平方公里，2018年12月31日人口为16,773。",
+  "stats": {
+    "面积": "6.29 平方千米",
+    "人口": "16,773 人（2018年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "索洛图恩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E6%B4%9B%E5%9B%BE%E6%81%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

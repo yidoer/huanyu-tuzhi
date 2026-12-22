@@ -1,0 +1,259 @@
+{
+  "adcode": "SE-O",
+  "name": "西约塔兰省",
+  "alias": "Västra Götalands län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    12.84,
+    58.3169
+  ],
+  "status": "草稿",
+  "summary": "西约塔兰省位于瑞典西海岸，濒斯卡格拉克海湾，与韦姆兰省、厄勒布鲁省、东约特兰省、延雪平省和哈兰省相邻。面积 23945 平方千米，2008 年人口 154.73 万。首府哥德堡。",
+  "stats": {
+    "首府": "哥德堡",
+    "面积": "23945 平方千米",
+    "人口": "1,547,298（2008 年）",
+    "市镇数": "49 个",
+    "建立时间": "1998 年 1 月 1 日"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1998 年 1 月 1 日，哥德堡和布胡斯省、艾尔夫斯堡省与斯卡拉堡省合并，设立西约塔兰省，首府定于哥德堡。省务由省长与西约塔兰地区议会共同承担。",
+  "timeline": [
+    {
+      "period": "1998 年 1 月 1 日",
+      "event": "哥德堡和布胡斯省、艾尔夫斯堡省与斯卡拉堡省合并，设立西约塔兰省。",
+      "source": "https://zh.wikipedia.org/wiki/西约塔兰省"
+    }
+  ],
+  "layout": "全省划分为 49 个市镇，除首府哥德堡外，布罗斯、乌德瓦拉、特罗尔海坦、舍夫德、斯卡拉、利德雪平、维纳什堡、阿灵索斯与孔艾尔夫等市镇也在其列。省境濒斯卡格拉克海湾，并与韦姆兰省、厄勒布鲁省、东约特兰省、延雪平省和哈兰省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-O-001",
+      "name": "阿勒市镇"
+    },
+    {
+      "adcode": "SE-O-002",
+      "name": "阿灵索斯市镇"
+    },
+    {
+      "adcode": "SE-O-003",
+      "name": "本茨福什市镇"
+    },
+    {
+      "adcode": "SE-O-004",
+      "name": "博勒比格德"
+    },
+    {
+      "adcode": "SE-O-005",
+      "name": "布罗斯市镇"
+    },
+    {
+      "adcode": "SE-O-006",
+      "name": "Dals-Ed"
+    },
+    {
+      "adcode": "SE-O-007",
+      "name": "埃松阿市镇"
+    },
+    {
+      "adcode": "SE-O-008",
+      "name": "法尔雪平"
+    },
+    {
+      "adcode": "SE-O-009",
+      "name": "费里耶兰达市镇"
+    },
+    {
+      "adcode": "SE-O-010",
+      "name": "戈森堡"
+    },
+    {
+      "adcode": "SE-O-011",
+      "name": "格赖斯托普"
+    },
+    {
+      "adcode": "SE-O-012",
+      "name": "古尔斯蓬"
+    },
+    {
+      "adcode": "SE-O-013",
+      "name": "约特讷市镇"
+    },
+    {
+      "adcode": "SE-O-014",
+      "name": "海尔利永阿市镇"
+    },
+    {
+      "adcode": "SE-O-015",
+      "name": "尤城市镇"
+    },
+    {
+      "adcode": "SE-O-016",
+      "name": "海吕达市镇"
+    },
+    {
+      "adcode": "SE-O-017",
+      "name": "卡尔斯堡"
+    },
+    {
+      "adcode": "SE-O-018",
+      "name": "孔艾尔夫"
+    },
+    {
+      "adcode": "SE-O-019",
+      "name": "莱鲁姆"
+    },
+    {
+      "adcode": "SE-O-020",
+      "name": "利德雪平"
+    },
+    {
+      "adcode": "SE-O-021",
+      "name": "小埃德"
+    },
+    {
+      "adcode": "SE-O-022",
+      "name": "吕瑟希尔"
+    },
+    {
+      "adcode": "SE-O-023",
+      "name": "玛丽斯塔德"
+    },
+    {
+      "adcode": "SE-O-024",
+      "name": "Mark"
+    },
+    {
+      "adcode": "SE-O-025",
+      "name": "梅勒吕德"
+    },
+    {
+      "adcode": "SE-O-026",
+      "name": "蒙克达尔"
+    },
+    {
+      "adcode": "SE-O-027",
+      "name": "默恩达尔"
+    },
+    {
+      "adcode": "SE-O-028",
+      "name": "乌鲁斯特岛"
+    },
+    {
+      "adcode": "SE-O-029",
+      "name": "帕蒂勒市镇"
+    },
+    {
+      "adcode": "SE-O-030",
+      "name": "斯卡拉市镇"
+    },
+    {
+      "adcode": "SE-O-031",
+      "name": "舍夫德市镇"
+    },
+    {
+      "adcode": "SE-O-032",
+      "name": "索特内斯市镇"
+    },
+    {
+      "adcode": "SE-O-033",
+      "name": "斯泰农松德"
+    },
+    {
+      "adcode": "SE-O-034",
+      "name": "斯特伦斯塔德"
+    },
+    {
+      "adcode": "SE-O-035",
+      "name": "斯文永阿市镇"
+    },
+    {
+      "adcode": "SE-O-036",
+      "name": "Tanum"
+    },
+    {
+      "adcode": "SE-O-037",
+      "name": "蒂布鲁市镇"
+    },
+    {
+      "adcode": "SE-O-038",
+      "name": "蒂达霍尔姆"
+    },
+    {
+      "adcode": "SE-O-039",
+      "name": "雪恩岛"
+    },
+    {
+      "adcode": "SE-O-040",
+      "name": "特拉讷穆市镇"
+    },
+    {
+      "adcode": "SE-O-041",
+      "name": "特罗尔海坦"
+    },
+    {
+      "adcode": "SE-O-042",
+      "name": "特勒布达市镇"
+    },
+    {
+      "adcode": "SE-O-043",
+      "name": "乌德瓦拉市镇"
+    },
+    {
+      "adcode": "SE-O-044",
+      "name": "乌尔里瑟港"
+    },
+    {
+      "adcode": "SE-O-045",
+      "name": "瓦拉市镇"
+    },
+    {
+      "adcode": "SE-O-046",
+      "name": "维纳什堡"
+    },
+    {
+      "adcode": "SE-O-047",
+      "name": "沃尔高达市镇"
+    },
+    {
+      "adcode": "SE-O-048",
+      "name": "奥莫尔"
+    },
+    {
+      "adcode": "SE-O-049",
+      "name": "厄克勒市镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西约塔兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西约塔兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

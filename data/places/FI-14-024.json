@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-14-024",
+  "name": "锡卡约基",
+  "alias": "Siikajoki",
+  "level": "city",
+  "parent": "FI-14",
+  "center": [
+    25.0445,
+    64.6597
+  ],
+  "status": "草稿",
+  "summary": "锡卡约基（）是芬兰北博滕区的市镇，位于该国西部锡卡河畔，距离奥卢50公里，始建于1868年，面积1,654平方公里，2013年人口5,617人，人口密度为每平方公里5.34人。",
+  "stats": {
+    "面积": "1,654 平方千米",
+    "人口": "5,617 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "锡卡约基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%94%A1%E5%8D%A1%E7%BA%A6%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

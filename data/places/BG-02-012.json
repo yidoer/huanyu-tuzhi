@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-02-012",
+  "name": "松古尔拉雷",
+  "alias": "Sungurlare",
+  "level": "city",
+  "parent": "BG-02",
+  "center": [
+    26.7992,
+    42.8214
+  ],
+  "status": "草稿",
+  "summary": "松古尔拉雷是保加利亚的城镇，位于该国东南部，距离首府布尔加斯80公里，由布尔加斯州负责管辖，面积39.88平方公里，海拔高度178米，2008年人口3,539，居民主要信奉东正教。",
+  "stats": {
+    "面积": "39.88 平方千米",
+    "人口": "3,539 人（2008年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "松古尔拉雷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%8F%A4%E5%B0%94%E6%8B%89%E9%9B%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

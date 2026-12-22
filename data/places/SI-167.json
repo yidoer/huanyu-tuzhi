@@ -1,0 +1,70 @@
+{
+  "adcode": "SI-167",
+  "name": "塞夫尼察",
+  "alias": "Sevnica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.2689,
+    46.0102
+  ],
+  "status": "草稿",
+  "summary": "塞夫尼察是斯洛文尼亚中部塞夫尼察市镇的城镇及行政中心，位于萨瓦河左岸。城镇面积5.0平方公里，2012年人口4933人。第二次世界大战期间，该镇被划入纳粹德国管治范围。",
+  "stats": {
+    "面积": "5.0 平方公里",
+    "人口": "4933（2012年）",
+    "电话区号": "01"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "塞夫尼察最早出现在1275年的文献记载中，当时的德语名称是利希滕瓦尔德（Lichtenwalde），当时是萨瓦河下游的重要聚落。在中世纪，这里一直是萨尔茨堡采邑总主教区辖下的区域。1322年，它获得了城镇地位。1490年，该镇被哈布斯堡皇帝马克西米连一世占领，之后被施蒂里亚公国併吞。1809至1813年间，它是法国管辖的伊利里亚行省和奥地利帝国之间的边境城镇。1862年，由于铁路的通车，当地经济得到发展。19世纪中期，它成为斯洛文尼亚民族复兴运动的重要中心；1869年，这里举办了最早支持统一斯洛文尼亚的群众集会之一。1919年4月12日，一列由卢布尔雅那开往萨格勒布的客运列车在塞夫尼察火车站附近发生爆炸并引发火灾，三节车厢被完全烧毁，造成13名乘客罹难、90人受伤。1938年，塞夫尼察至特雷布涅的铁路建成通车。二次大战期间，该地区被纳粹德国吞并，大部分斯洛文尼亚居民被驱逐，许多人死于纳粹集中营。战后，该镇重新发展为萨瓦河下游的工业中心。",
+  "timeline": [
+    {
+      "period": "1275年",
+      "event": "塞夫尼察首次见于文献记载，当时德语名称为利希滕瓦尔德（Lichtenwalde）。",
+      "source": "https://zh.wikipedia.org/wiki/塞夫尼察"
+    },
+    {
+      "period": "1322年",
+      "event": "获得城镇地位。",
+      "source": "https://zh.wikipedia.org/wiki/塞夫尼察"
+    },
+    {
+      "period": "1919年4月12日",
+      "event": "一列由卢布尔雅那开往萨格勒布的客运列车在塞夫尼察火车站附近爆炸起火，三节车厢烧毁，13人罹难、90人受伤。",
+      "source": "https://zh.wikipedia.org/wiki/塞夫尼察"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "梅拉尼娅·特朗普",
+      "era": "",
+      "note": "美国第一夫人，条目列为本镇名人。",
+      "source": "https://zh.wikipedia.org/wiki/塞夫尼察"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "塞夫尼察",
+      "url": "https://zh.wikipedia.org/wiki/塞夫尼察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

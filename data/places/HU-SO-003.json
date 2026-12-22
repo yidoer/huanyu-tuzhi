@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-SO-003",
+  "name": "福纽德区",
+  "alias": "Fonyód",
+  "level": "city",
+  "parent": "HU-SO",
+  "center": [
+    17.6649,
+    46.6823
+  ],
+  "status": "草稿",
+  "summary": "福纽德区（），是匈牙利绍莫吉州的一个区，总面积645.44平方公里，总人口33,785人（2011年），人口密度52人/平方公里。",
+  "stats": {
+    "面积": "645.44 平方千米",
+    "人口": "33,785 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "福纽德区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E7%BA%BD%E5%BE%B7%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

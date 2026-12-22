@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-68",
+  "name": "斯特鲁加",
+  "alias": "Struga",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    20.6317,
+    41.2777
+  ],
+  "status": "草稿",
+  "summary": "斯特鲁加市镇是北马其顿共和国的一个市镇，属西南统计区，行政中心为斯特鲁加。市镇总面积 483 平方公里，2002 年人口 63,376 人，南接奥赫里德湖，西侧与阿尔巴尼亚接壤。",
+  "stats": {
+    "统计区": "西南统计区",
+    "行政中心": "斯特鲁加",
+    "面积": "483 平方公里",
+    "人口": "63,376（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇行政中心设在斯特鲁加，南接奥赫里德湖。条目所列相邻单位为：南接奥赫里德湖，东临德巴尔察市镇，北邻中茹帕市镇，西毗韦夫查尼市镇和阿尔巴尼亚。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯特鲁加市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯特魯加市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

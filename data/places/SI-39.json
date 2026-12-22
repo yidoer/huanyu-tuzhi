@@ -1,0 +1,66 @@
+{
+  "adcode": "SI-39",
+  "name": "多尔纳瓦",
+  "alias": "Dornava",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.9904,
+    46.4489
+  ],
+  "status": "草稿",
+  "summary": "多尔纳瓦是斯洛文尼亚东北部多尔纳瓦市镇的聚居地及其行政中心，位于普图伊以东、佩斯尼察河畔，属下施蒂里亚传统地区，现包括在波德拉夫统计区。面积5.7平方公里，2012年人口1277人，海拔218.6米。",
+  "stats": {
+    "面积": "5.7 平方公里",
+    "人口": "1277（2012年）",
+    "海拔": "218.6 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "多尔纳瓦以村北的一座大型巴洛克风格豪宅闻名。它最初是15世纪的一座城堡，1695年被大火烧毁后，由艾登斯（Attems）家族从普图伊领主手中买下，并于1730年左右重建。它是斯洛文尼亚保存最完好的巴洛克豪宅之一。",
+  "timeline": [
+    {
+      "period": "15世纪",
+      "event": "村北建成城堡，为多尔纳瓦豪宅的前身",
+      "source": "https://zh.wikipedia.org/wiki/多尔纳瓦"
+    },
+    {
+      "period": "1695年",
+      "event": "城堡被大火烧毁，艾登斯家族随后购入并于1730年左右重建",
+      "source": "https://zh.wikipedia.org/wiki/多尔纳瓦"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "多尔纳瓦豪宅",
+      "level": "历史建筑",
+      "where": "多尔纳瓦村北",
+      "desc": "大型巴洛克风格豪宅，前身为15世纪城堡，1695年焚毁后由艾登斯家族约1730年重建，是斯洛文尼亚保存最完好的巴洛克豪宅之一。",
+      "source": "https://zh.wikipedia.org/wiki/多尔纳瓦"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多尔纳瓦",
+      "url": "https://zh.wikipedia.org/wiki/多尔纳瓦",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

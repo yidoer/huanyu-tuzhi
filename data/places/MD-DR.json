@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-DR",
+  "name": "德罗基亚区",
+  "alias": "Drochia",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    27.858,
+    48.0372
+  ],
+  "status": "草稿",
+  "summary": "德罗基亚区是摩尔多瓦北部的一个区。面积 769 平方公里（信息框作 1,000），2004 年人口 87,092 人，首府德罗基亚。",
+  "stats": {
+    "首府": "德罗基亚",
+    "面积": "1,000 平方千米（信息框；正文作 769）",
+    "人口": "87,092（2004 年）；信息框作 74,443（2014 年）",
+    "设立": "2003 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德罗基亚区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/德羅基亞區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

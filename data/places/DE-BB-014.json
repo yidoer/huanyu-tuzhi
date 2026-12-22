@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BB-014",
+  "name": "波茨坦-米特尔马克县",
+  "alias": "Potsdam-Mittelmark",
+  "level": "city",
+  "parent": "DE-BB",
+  "center": [
+    12.6892,
+    52.2463
+  ],
+  "status": "草稿",
+  "summary": "波茨坦-米特尔马克县（）是德国勃兰登堡州西部的一个县，县治为巴特贝尔齐希。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波茨坦-米特尔马克县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8C%A8%E5%9D%A6-%E7%B1%B3%E7%89%B9%E5%B0%94%E9%A9%AC%E5%85%8B%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

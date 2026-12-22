@@ -1,0 +1,47 @@
+{
+  "adcode": "MD-CA",
+  "name": "卡胡尔区",
+  "alias": "Cahul",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    28.2889,
+    45.8486
+  ],
+  "status": "草稿",
+  "summary": "卡胡尔区是摩尔多瓦最南部的一个区，西、南邻罗马尼亚（西临普鲁特河，南临多瑙河），东邻乌克兰。面积 1,546 平方公里（正文作 1,147），2004 年人口 119,231 人，首府卡胡尔。",
+  "stats": {
+    "首府": "卡胡尔",
+    "面积": "1,546 平方千米（信息框；正文作 1,147）",
+    "人口": "119,231（2004 年）；信息框作 105,324（2014 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡胡尔区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡胡爾區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

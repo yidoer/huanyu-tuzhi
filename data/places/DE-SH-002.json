@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-SH-002",
+  "name": "迪特马申县",
+  "alias": "Dithmarschen",
+  "level": "city",
+  "parent": "DE-SH",
+  "center": [
+    9.1073,
+    54.1313
+  ],
+  "status": "草稿",
+  "summary": "迪特马申县（Kreis Dithmarschen）是德国石勒苏益格-荷尔斯泰因州西部的一个县，位于汉堡和北弗里斯兰县之间，临北海、易北河、艾德河和基尔运河，得名于，首府海德。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "迪特马申县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%AA%E7%89%B9%E9%A9%AC%E7%94%B3%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

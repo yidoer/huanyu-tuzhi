@@ -1,0 +1,63 @@
+{
+  "adcode": "RU-YAR",
+  "name": "雅罗斯拉夫尔州",
+  "alias": "Yaroslavl Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    39.1436,
+    57.8651
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦主体之一，属中央联邦管区。面积 36,400 平方公里，人口 1,367,398（2002 年），首府雅罗斯拉夫尔距俄罗斯首都莫斯科 282 公里，是俄罗斯的文化宝库之一。",
+  "stats": {
+    "首府": "雅罗斯拉夫尔",
+    "面积": "36,400 平方公里",
+    "人口": "1,367,398（2002 年）",
+    "设州": "1936 年 3 月 11 日",
+    "距莫斯科": "282 公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "雅罗斯拉夫尔州成立于 1936 年 3 月 11 日。",
+  "timeline": [
+    {
+      "period": "1936年3月11日",
+      "event": "雅罗斯拉夫尔州成立。",
+      "source": "https://zh.wikipedia.org/wiki/雅羅斯拉夫爾州"
+    }
+  ],
+  "layout": "首府雅罗斯拉夫尔距俄罗斯首都莫斯科 282 公里，亦邻近圣彼得堡，而且由于公路、铁路、河道交汇，交通便利。雅罗斯拉夫尔州是俄罗斯的文化宝库之一，雅罗斯拉夫尔市本身有许多历史悠久的建筑和教堂，其中包括列入联合国教科文组织世界遗产名录的雅罗斯拉夫尔历史中心；此外，伏尔加河沿岸的自然景观也吸引了大量游客。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "雅罗斯拉夫尔历史中心",
+      "level": "世界遗产",
+      "where": "雅罗斯拉夫尔市",
+      "desc": "列入联合国教科文组织世界遗产名录，市内有许多历史悠久的建筑和教堂。",
+      "source": "https://zh.wikipedia.org/wiki/雅羅斯拉夫爾州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "雅羅斯拉夫爾州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/雅羅斯拉夫爾州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,121 @@
+{
+  "adcode": "PT-08",
+  "name": "法鲁区",
+  "alias": "FARO",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -8.1317,
+    37.2437
+  ],
+  "status": "草稿",
+  "summary": "法鲁区位于葡萄牙最南部，属阿尔加维大区，历史省份为阿尔加维省。首府法鲁，面积4,960平方千米，2009年人口434,023人，下分16个市镇、84个堂区。",
+  "stats": {
+    "首府": "法鲁",
+    "面积": "4,960 平方千米",
+    "人口": "434,023（2009年）",
+    "市镇数": "16",
+    "堂区数": "84"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙南部，属阿尔加维大区，历史省份为阿尔加维省；首府设于法鲁，下辖16个市镇、84个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-08-001",
+      "name": "阿尔布费拉"
+    },
+    {
+      "adcode": "PT-08-002",
+      "name": "阿尔科廷"
+    },
+    {
+      "adcode": "PT-08-003",
+      "name": "Alijezur"
+    },
+    {
+      "adcode": "PT-08-004",
+      "name": "马林堡"
+    },
+    {
+      "adcode": "PT-08-005",
+      "name": "法罗"
+    },
+    {
+      "adcode": "PT-08-006",
+      "name": "Lagoa"
+    },
+    {
+      "adcode": "PT-08-007",
+      "name": "拉各斯"
+    },
+    {
+      "adcode": "PT-08-008",
+      "name": "Loule"
+    },
+    {
+      "adcode": "PT-08-009",
+      "name": "蒙希克"
+    },
+    {
+      "adcode": "PT-08-010",
+      "name": "Olhao"
+    },
+    {
+      "adcode": "PT-08-011",
+      "name": "Portimao"
+    },
+    {
+      "adcode": "PT-08-012",
+      "name": "Sao Bras de Alportel"
+    },
+    {
+      "adcode": "PT-08-013",
+      "name": "Silves"
+    },
+    {
+      "adcode": "PT-08-014",
+      "name": "塔维拉"
+    },
+    {
+      "adcode": "PT-08-015",
+      "name": "Vila Real de Santo Antonio"
+    },
+    {
+      "adcode": "PT-08-016",
+      "name": "比什普镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "法魯區（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/法魯區",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

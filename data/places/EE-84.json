@@ -1,0 +1,64 @@
+{
+  "adcode": "EE-84",
+  "name": "维尔扬迪县",
+  "alias": "Viljandi maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    25.552,
+    58.3363
+  ],
+  "status": "草稿",
+  "summary": "维尔扬迪县是爱沙尼亚南部的一个县，南邻拉脱维亚。面积 3,420.04 平方千米，2021 年人口 45,915 人。首府维尔扬迪。全县划分为 1 个城市型市镇和 3 个乡村型市镇。",
+  "stats": {
+    "首府": "维尔扬迪",
+    "面积": "3,420.04 平方千米",
+    "人口": "45,915（2021 年）",
+    "位置": "南邻拉脱维亚",
+    "市镇数": "4（1 个城市型、3 个乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "维尔扬迪县位于爱沙尼亚南部，南邻拉脱维亚，首府为维尔扬迪。全县划分为一个城市型市镇（维尔扬迪市，2018 年人口 17,758 人，面积 15 平方千米，密度每平方千米 1,183.9 人）和 3 个乡村型市镇：穆尔吉（7,652 人，881 平方千米）、北萨卡拉（8,203 人，1,153 平方千米）、维尔扬迪市镇（13,950 人，1,374 平方千米）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "黑姆塔利庄园酿酒坊",
+      "level": "庄园建筑",
+      "where": "黑姆塔利",
+      "desc": "条目信息框图所载黑姆塔利庄园里的酿酒坊。",
+      "source": "https://zh.wikipedia.org/wiki/维尔扬迪县"
+    },
+    {
+      "name": "维尔扬迪",
+      "level": "首府",
+      "where": "维尔扬迪县",
+      "desc": "维尔扬迪县首府，县内城市型市镇。",
+      "source": "https://zh.wikipedia.org/wiki/维尔扬迪县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "维尔扬迪县",
+      "url": "https://zh.wikipedia.org/wiki/维尔扬迪县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

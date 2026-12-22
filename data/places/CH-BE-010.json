@@ -1,0 +1,43 @@
+{
+  "adcode": "CH-BE-010",
+  "name": "弗鲁蒂根",
+  "alias": "Frutigen",
+  "level": "city",
+  "parent": "CH-BE",
+  "center": [
+    7.6824,
+    46.527
+  ],
+  "status": "草稿",
+  "summary": "弗鲁蒂根（）是瑞士伯尔尼州的一座市镇，人口6648（2005年）。新阿尔卑斯铁路运输计划的勒奇山基线隧道的北入口就位于弗鲁蒂根。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗鲁蒂根 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E9%B2%81%E8%92%82%E6%A0%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

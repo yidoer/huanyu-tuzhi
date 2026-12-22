@@ -1,0 +1,148 @@
+{
+  "adcode": "IT-18",
+  "name": "翁布里亚",
+  "alias": "Umbria",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    12.4901,
+    42.9659
+  ],
+  "status": "草稿",
+  "summary": "翁布里亚位于意大利中部，首府佩鲁贾，与马尔凯、托斯卡纳和拉齐奥大区毗邻。面积 8,456 平方千米，是意大利面积第五小的大区，也是意大利唯一既不临海也不与外国接壤的大区。人口约 88.6 万（2012 年）。多山和丘陵，亚平宁山脉贯穿全区，植被常青，素有意大利的「绿色心脏」之称。",
+  "stats": {
+    "首府": "佩鲁贾",
+    "面积": "8,456 平方千米（佩鲁贾省 6,334 平方千米、特尔尼省 2,122 平方千米）",
+    "人口": "约 88.55 万（2012 年 10 月 30 日；正文另记 834,210，2003 年统计）",
+    "地位": "意大利面积第五小的大区，唯一不临海也不与外国接壤的大区",
+    "最高点": "维托雷峰（2,476 米）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "最早居于此地的居民当属翁布利人和埃特鲁利亚人，公元前 295 年在 Sentino 战役后该地被罗马人征服。在第二次布匿战争期间，汉尼拔在特拉西梅诺湖畔打败罗马大军；随后公元前 40 年，在马克·安东尼和屋大维的内战期间，埃特鲁利亚时期名城重镇佩鲁贾遭到毁灭。\n\n西罗马帝国灭亡之后，该地一直处于东哥特和拜占庭的争夺之中，而伦巴第人于 571 年建立斯波莱多公国（Ducato di Spoleto）。8 世纪查理大帝征服了大部分该地区，后献给教宗，后者通过兼并一些小僭主的领土，在 14 世纪时逐渐形成教宗国直至 18 世纪。随着法国大革命席卷全欧洲，该地成为罗马共和国（1789 至 1799 年）的一部分；拿破仑称帝后成为拿破仑帝国（1809 至 1814 年）的属地，1860 年并入意大利王国。\n\n「翁布里亚」一词原指于公元前 6 世纪时迁徙至此的翁布利人，他们使用翁布里亚语（与拉丁语有语源关系）。现在所指的翁布里亚不同于古罗马时期同一名称所指区域，后者包含今马尔凯北部直至拉维娜，但不含台伯河西岸、佩鲁贾地区（属埃特鲁利亚人）和诺尔恰地区（属萨宾人）。",
+  "timeline": [
+    {
+      "period": "公元前 295 年",
+      "event": "Sentino 战役后，翁布里亚被罗马人征服。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "period": "第二次布匿战争期间",
+      "event": "汉尼拔在特拉西梅诺湖畔打败罗马大军。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "period": "公元前 40 年",
+      "event": "马克·安东尼与屋大维内战期间，名城重镇佩鲁贾遭到毁灭。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "period": "571 年",
+      "event": "伦巴第人建立斯波莱多公国。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "period": "14 世纪",
+      "event": "教宗通过兼并小僭主领土逐渐形成教宗国，延续至 18 世纪。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "period": "1860 年",
+      "event": "翁布里亚并入意大利王国。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    }
+  ],
+  "layout": "大区面积 8,456 平方千米，位于意大利中心，与马尔凯、托斯卡纳和拉齐奥大区毗邻，是意大利唯一不临海也不与外国接壤的大区。全境多山和丘陵，亚平宁山脉贯穿全区，意大利第四大湖特拉西梅诺湖位于其中；最高点位于与马尔凯交接、海拔 2,476 米的维托雷峰，最低点位于台伯河谷盆地的阿提亚诺（96 米）。全区植被丰富常青，自然环境优美，素有意大利的绿色心脏之称（意大利诗人卡尔杜齐语）。首府为佩鲁贾，其他城市有阿西西、卡斯泰洛城、福利尼奥、古比奥、诺尔恰、奥尔维耶托、斯波莱托、托迪等。",
+  "customs": "该地区主要经济支柱为工业、农业和旅游业：农业以橄榄油、葡萄酒的生产为主，工业则以机械、建筑材料生产为大宗；受地理环境所限，发展速度与周围其它地区相比较缓。特色节日有每年 7 月初的翁布里亚爵士节和每年 10 月中旬的欧洲巧克力节。",
+  "sights": [
+    {
+      "name": "特拉西梅诺湖",
+      "level": "湖泊",
+      "where": "大区境内",
+      "desc": "意大利第四大湖，汉尼拔曾在此湖畔打败罗马大军。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "name": "维托雷峰",
+      "level": "山峰",
+      "where": "与马尔凯交界处",
+      "desc": "海拔 2,476 米，为翁布里亚全区最高点。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "name": "翁布里亚国立考古博物馆",
+      "level": "博物馆",
+      "where": "佩鲁贾",
+      "desc": "收藏数十件翁布里亚地区史前文物。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "name": "特拉西梅诺的维纳斯",
+      "level": "史前石雕",
+      "where": "特拉西梅诺湖畔出土",
+      "desc": "出土于特拉西梅诺湖畔的石雕，可上溯至旧石器时代晚期，为当地最著名的史前文物。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "name": "阿西西",
+      "level": "古镇",
+      "where": "大区中部",
+      "desc": "翁布里亚的主要城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    },
+    {
+      "name": "斯波莱托",
+      "level": "古镇",
+      "where": "大区东南部",
+      "desc": "伦巴第人 571 年所建斯波莱多公国的中心，现为区内主要城市之一。",
+      "source": "https://zh.wikipedia.org/wiki/翁布里亚大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "橄榄油",
+      "note": "翁布里亚农业以橄榄油生产为主，与葡萄酒同为当地主要农产品。"
+    },
+    {
+      "name": "葡萄酒",
+      "note": "与橄榄油并列为大区农业的两大主要产品。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "IT-18-001",
+      "name": "佩鲁贾省"
+    },
+    {
+      "adcode": "IT-18-002",
+      "name": "特尔尼省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "翁布里亚大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/翁布里亚大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

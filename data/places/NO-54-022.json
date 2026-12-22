@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-54-022",
+  "name": "灵恩",
+  "alias": "Lyngen",
+  "level": "city",
+  "parent": "NO-54",
+  "center": [
+    20.1062,
+    69.6835
+  ],
+  "status": "草稿",
+  "summary": "灵恩（，，）是挪威特罗姆斯郡的市镇，行政中心为灵塞德村。市镇面积为813平方公里，2023年时人口数量为2,714人，人口密度为3.4人每平方公里。",
+  "stats": {
+    "面积": "813 平方千米",
+    "人口": "2,714 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "灵恩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%81%B5%E6%81%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

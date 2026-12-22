@@ -1,0 +1,46 @@
+{
+  "adcode": "MT-57",
+  "name": "斯维吉",
+  "alias": "Swieqi",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4694,
+    35.9229
+  ],
+  "status": "草稿",
+  "summary": "斯维吉是马耳他岛东北部的市镇，面积3.1平方公里，2019年人口14,452人，距斯利马仅有15分钟公交车程。马耳他语称 Is-Swieqi。",
+  "stats": {
+    "面积": "3.1 平方公里",
+    "人口": "14,452（2019 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯维吉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯维吉",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-06-005",
+  "name": "海门林纳",
+  "alias": "Hämeenlinna",
+  "level": "city",
+  "parent": "FI-06",
+  "center": [
+    24.5856,
+    61.0717
+  ],
+  "status": "草稿",
+  "summary": "海门林纳（，）是一座以“城市”为称号的市镇，居民数量大约为68,000。位于芬兰南部海梅历史省份的中心地带。它是芬兰内陆最古老的城市，并持续到19世纪是最重要的芬兰城市之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海门林纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E9%97%A8%E6%9E%97%E7%BA%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

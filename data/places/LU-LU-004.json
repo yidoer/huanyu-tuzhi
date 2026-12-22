@@ -1,0 +1,43 @@
+{
+  "adcode": "LU-LU-004",
+  "name": "卢森堡",
+  "alias": "Luxembourg",
+  "level": "city",
+  "parent": "LU-LU",
+  "center": [
+    6.125,
+    49.6125
+  ],
+  "status": "草稿",
+  "summary": "卢森堡大公国（、、），简称卢森堡，坐落于西欧腹地，是一座被比利时、德国与法国环绕的内陆国家。其首都卢森堡市作为之一，集中行使着多项欧盟职能，尤其是作为欧洲联盟法院的驻地，掌控着欧盟的最高司法权。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢森堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E6%A3%AE%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

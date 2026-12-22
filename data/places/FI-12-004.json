@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-12-004",
+  "name": "科什奈斯",
+  "alias": "Korsnäs",
+  "level": "city",
+  "parent": "FI-12",
+  "center": [
+    21.2418,
+    62.7831
+  ],
+  "status": "草稿",
+  "summary": "科什奈斯（）是芬兰波赫扬马区的市镇，位于该国西部波的尼亚湾沿岸，始建于1887年，面积1,424.71平方公里，2013年人口2,223，人口密度为每平方公里9.43人。",
+  "stats": {
+    "面积": "1,425 平方千米",
+    "人口": "2,223 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科什奈斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E4%BB%80%E5%A5%88%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

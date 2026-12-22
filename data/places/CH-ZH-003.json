@@ -1,0 +1,46 @@
+{
+  "adcode": "CH-ZH-003",
+  "name": "比拉赫",
+  "alias": "Bülach",
+  "level": "city",
+  "parent": "CH-ZH",
+  "center": [
+    8.5666,
+    47.5162
+  ],
+  "status": "草稿",
+  "summary": "比拉赫（）是瑞士联邦苏黎世州比拉赫区的市镇，距离首府苏黎世16公里，始建于6至7世纪，面积为16.09平方公里，海拔高度428米，2018年12月31日人口为20,443人。",
+  "stats": {
+    "面积": "16.09 平方千米",
+    "人口": "20,443 人（2018年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "比拉赫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E6%8B%89%E8%B5%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

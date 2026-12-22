@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-8-004",
+  "name": "费尔德基希县",
+  "alias": "Feldkirch",
+  "level": "city",
+  "parent": "AT-8",
+  "center": [
+    9.6668,
+    47.268
+  ],
+  "status": "草稿",
+  "summary": "费尔德基希县（）是奥地利福拉尔贝格州的一个县，位于该州的西部，西北邻瑞士，西南邻列支敦士登。面积278.26平方公里。2001年人口93,600人。",
+  "stats": {
+    "面积": "278.26 平方千米",
+    "人口": "93,600 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "费尔德基希县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E5%B0%94%E5%BE%B7%E5%9F%BA%E5%B8%8C%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

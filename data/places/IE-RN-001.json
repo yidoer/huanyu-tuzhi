@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-RN-001",
+  "name": "阿斯隆",
+  "alias": "Athlone",
+  "level": "city",
+  "parent": "IE-RN",
+  "center": [
+    -8.1344,
+    53.4634
+  ],
+  "status": "草稿",
+  "summary": "阿斯隆（、）是爱尔兰共和国的一座城市，位于爱尔兰中部里湖的南岸。2011年人口普查时，阿斯隆有人口20,153人。阿斯隆的地理位置靠近爱尔兰地理中心。",
+  "stats": {
+    "人口": "20,153 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿斯隆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%AF%E9%9A%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

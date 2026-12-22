@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NB-024",
+  "name": "希尔泽和赖恩",
+  "alias": "Gilze en Rijen",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    4.9186,
+    51.5596
+  ],
+  "status": "草稿",
+  "summary": "希尔泽和赖恩（，）是荷兰的一个市镇，位于荷兰南部，在行政区划上属于北布拉班特省。这里有一个空军基地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "希尔泽和赖恩 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E5%B0%94%E6%B3%BD%E5%92%8C%E8%B5%96%E6%81%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

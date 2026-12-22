@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-003",
+  "name": "奥里希县",
+  "alias": "Aurich",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    7.3682,
+    53.4975
+  ],
+  "status": "草稿",
+  "summary": "奥里希县（），位于德国下萨克森州西北部的最外沿，首府奥里希，它还坐落于历史景区东弗里斯兰（Ostfriesland）的中心，北海海岸成了它西、北部的一个天然边界。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥里希县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E9%87%8C%E5%B8%8C%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,119 @@
+{
+  "adcode": "SI-105",
+  "name": "马里博尔",
+  "alias": "Maribor",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.6272,
+    46.5635
+  ],
+  "status": "草稿",
+  "summary": "马里博尔是斯洛文尼亚马里博尔城市市镇内的城市及行政中心，位于德拉瓦河畔，为该国第二大城市，也是下施蒂利亚的最大城市。面积41平方公里，2018年人口94,642人，海拔262米。",
+  "stats": {
+    "面积": "41 平方公里",
+    "人口": "94642（2018年）",
+    "海拔": "262 米",
+    "人口密度": "约 2300 人/平方公里"
+  },
+  "climate": {
+    "类型": "湿润大陆性气候（柯本 Dfb），与海洋性气候（Cfb）接壤",
+    "降水": "年平均约900毫米",
+    "气温": "最热月（7月）平均气温超过20°C；2013年8月8日在马里博尔-塔博尔气象站录得40.6°C"
+  },
+  "admin": "",
+  "history": "马里博尔地区已知最古老的定居点遗迹可追溯到公元前5千年，即铜石并用时代。罗马帝国灭亡后，斯拉夫人定居于此。金字塔山上的城堡于1164年10月20日首次被提及，名为 Castrum Marchburch，城堡之下很快形成聚落；1204年马里博尔作为城堡附近的集市首次被提及，1254年获得城镇特权。1278年哈布斯堡的鲁道夫一世战胜波希米亚国王奥托卡二世后，该镇迅速发展，修筑防御工事，贸易、葡萄栽培与手工业随之兴起。\n1918年奥匈帝国崩溃后，斯洛文尼亚族少校鲁道夫·迈斯特尔夺取了城市控制权，1919年《圣日耳曼条约》确认该城归属塞尔维亚人、克罗地亚人和斯洛文尼亚人王国。1941年，以斯洛文尼亚人为主的下施蒂利亚被纳粹德国吞并；该市在二战后期遭盟军29次轰炸，约47%的城区被毁。战后马里博尔成为南斯拉夫重要的工业中心，1991年斯洛文尼亚独立后，重工业基础因南斯拉夫市场丧失而受到严重冲击。2012年，马里博尔与葡萄牙吉马良斯同被选为欧洲文化之都。",
+  "timeline": [
+    {
+      "period": "1164年",
+      "event": "金字塔山上的城堡以 Castrum Marchburch 之名首次被提及",
+      "source": "https://zh.wikipedia.org/wiki/马里博尔"
+    },
+    {
+      "period": "1254年",
+      "event": "马里博尔获得城镇特权",
+      "source": "https://zh.wikipedia.org/wiki/马里博尔"
+    },
+    {
+      "period": "2012年",
+      "event": "马里博尔与葡萄牙吉马良斯同被选为欧洲文化之都",
+      "source": "https://zh.wikipedia.org/wiki/马里博尔"
+    }
+  ],
+  "layout": "马里博尔市分为11个市辖区（mestne četrti）。德拉瓦河将北部的 Center、Koroška Vrata 和 Ivan Cankar 区与南部其他各区隔开，各城区由四座公路桥、一座铁路桥和一座人行天桥连接。城中有卡尔瓦里山与金字塔山两座山，周围环绕葡萄园，金字塔山上还留有11世纪第一座马里博尔城堡的废墟和19世纪的小教堂。",
+  "customs": "每年6月举行为期两周的伦特节（Lent Festival，以河滨区伦特命名），上演数百场音乐、戏剧等活动，吸引来自世界各地的戏剧、歌剧、芭蕾舞表演者与音乐家。",
+  "sights": [
+    {
+      "name": "马里博尔城堡",
+      "level": "历史建筑",
+      "where": "老城东北侧",
+      "desc": "1478年建于该镇东北侧的第二座城堡，今称马里博尔城堡。",
+      "source": "https://zh.wikipedia.org/wiki/马里博尔"
+    },
+    {
+      "name": "马里博尔大教堂",
+      "level": "宗教建筑",
+      "where": "马里博尔",
+      "desc": "建于13世纪，哥特式风格。",
+      "source": "https://zh.wikipedia.org/wiki/马里博尔"
+    },
+    {
+      "name": "马里博尔犹太会堂",
+      "level": "历史建筑",
+      "where": "马里博尔",
+      "desc": "建于14世纪，是欧洲第二古老的犹太会堂，今为文化活动中心。",
+      "source": "https://zh.wikipedia.org/wiki/马里博尔"
+    },
+    {
+      "name": "老藤之家（Hiša stare trte）",
+      "level": "历史建筑",
+      "where": "伦特河滨区",
+      "desc": "植有世界上最古老的葡萄藤，该藤2004年载入吉尼斯世界纪录，树龄已逾400年。",
+      "source": "https://zh.wikipedia.org/wiki/马里博尔"
+    }
+  ],
+  "people": [
+    {
+      "name": "尼古拉·特斯拉",
+      "era": "19世纪末",
+      "note": "1878年至1879年住在马里博尔，并在此获得第一份工作。",
+      "source": "https://zh.wikipedia.org/wiki/马里博尔"
+    },
+    {
+      "name": "鲁道夫·迈斯特尔",
+      "era": "1918年前后",
+      "note": "斯洛文尼亚族少校，1918年11月夺取马里博尔控制权，今被视为斯洛文尼亚民族英雄。",
+      "source": "https://zh.wikipedia.org/wiki/马里博尔"
+    }
+  ],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "吉巴尼察（gibanica）",
+      "note": "马里博尔特有的奶酪蛋糕。"
+    },
+    {
+      "name": "蘑菇汤配荞麦糊",
+      "note": "当地葡萄酒与烹饪特色菜之一。"
+    }
+  ],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "马里博尔",
+      "url": "https://zh.wikipedia.org/wiki/马里博尔",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

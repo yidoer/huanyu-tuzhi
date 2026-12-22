@@ -1,0 +1,220 @@
+{
+  "adcode": "DE-BB",
+  "name": "勃兰登堡州",
+  "alias": "Brandenburg",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    13.1323,
+    51.8825
+  ],
+  "status": "草稿",
+  "summary": "勃兰登堡州位于德国东北部，是前东德地区面积最大的联邦州，面积约 2.97 万平方千米，人口约 256 万，首府波茨坦。全州环绕首都柏林，逾三分之一面积被自然保护区、森林与湖泊覆盖，是德国水域最密集的联邦州。",
+  "stats": {
+    "首府": "波茨坦",
+    "面积": "29,654.38 平方千米",
+    "人口": "2,556,747（2024年12月31日）",
+    "州长": "迪特马尔·沃伊德克"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "勃兰登堡所处的地区在古代被称为日耳曼尼亚，公元 7 世纪已有西斯拉夫人定居，主要族群是西部的赫韦利人与东部的斯普雷瓦人。948 年皇帝奥托一世设立边侯，建立勃兰登堡与哈弗尔贝格两个教区，但 983 年文德人大起义将帝国势力逐出这一地区。12 世纪德意志国王与皇帝重新控制斯拉夫地区：1134 年皇帝洛泰尔三世将北方边疆区授予阿斯坎尼家族的“大熊”阿尔布雷希特，1150 年他继承勃兰登堡城，夺回该城后的 1157 年被认定为勃兰登堡侯国的成立年份。\n\n中世纪晚期和近代早期，勃兰登堡是神圣罗马帝国七个选侯国之一。1320 年阿斯坎尼家族绝嗣，1323 至 1415 年间先后由维特尔斯巴赫家族与卢森堡王朝统治，1373 至 1415 年属波希米亚王冠领地；1415 年皇帝西吉斯蒙德将选侯地授予霍亨索伦王朝，直至一战末期。1539 年勃兰登堡因应宗教改革改宗新教。1618 年勃兰登堡侯国与普鲁士公国联合组成勃兰登堡-普鲁士，1701 年升格为普鲁士王国，而勃兰登堡仍为国家核心，首都为柏林与波茨坦。\n\n1815 年普鲁士划分省份后，勃兰登堡侯国旧地成为勃兰登堡省，1881 年柏林市自该省分离。纳粹统治与第二次世界大战期间，该省东部针对波兰人的镇压加剧，萨克森豪森集中营设于勃兰登堡；1945 年奥得-尼斯线以东地区归还波兰，剩余地区成为苏占区，1947 年普鲁士被解散。1949 年勃兰登堡成为东德组成州之一，1952 年被废除并划为科特布斯区、法兰克福区与波茨坦区等行政区；1990 年 10 月 3 日两德统一后重新设立，州议会首次会议于同年 10 月 26 日召开。1996 年柏林与勃兰登堡合并的公投因勃兰登堡一方大幅否决而未通过。",
+  "timeline": [
+    {
+      "period": "948年",
+      "event": "皇帝奥托一世设立边侯，并建立勃兰登堡与哈弗尔贝格教区，以加强对奥得河以西斯拉夫人的控制。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "period": "1157年",
+      "event": "阿斯坎尼家族的阿尔布雷希特一世夺回勃兰登堡，此年被认定为勃兰登堡侯国的成立年份。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "period": "1415年",
+      "event": "皇帝西吉斯蒙德将勃兰登堡选侯地授予霍亨索伦王朝，该家族统治至一战末期。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "period": "1815年",
+      "event": "普鲁士划分省份，勃兰登堡侯国旧地成为勃兰登堡省，下设法兰克福行政区与波茨坦行政区。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "period": "1952年",
+      "event": "东德废除勃兰登堡州，将其大部分划入科特布斯区、法兰克福区与波茨坦区。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "period": "1990年",
+      "event": "两德统一后勃兰登堡州重新设立，州议会首次会议于同年 10 月 26 日召开。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    }
+  ],
+  "layout": "勃兰登堡州位于德国东北部，全境处于德国北部低地，冰河时期反复推进的冰盖决定了地表形态，留下几乎独有的冰期与后冰期沉积物，土壤从极度贫瘠的沙地到极为肥沃的土地兼有。该州是德国水域最密集的联邦州，有超过 3000 个天然湖泊和逾 33000 千米河流，其中大部分为人工渠道。南部被视为“原料仓库”，存在巨大的褐煤层，东南部环绕施普伦贝格发现深层铜矿；东部边界是奥得沼泽，西南为弗莱明，北部是乌克马克与普里格尼茨，南部则构成下劳西茨。州内不设行政区，分为 14 个乡村县和 4 个非县辖城市；首府波茨坦是人口最多的城市，科特布斯次之，另有哈弗尔河畔勃兰登堡与奥得河畔法兰克福。",
+  "customs": "宗教改革后勃兰登堡长期以新教信义宗为主，1817 年信义宗与归正宗合并，普鲁士国王腓特烈·威廉三世成为其领袖。现今全州 17.1% 的人口属德国新教教会，3.1% 信奉天主教，79.8% 无宗教信仰，穆斯林人口很少；波茨坦另有两个犹太教组织，以及德国唯一培养拉比的亚伯拉罕·盖格尔学院。州歌为《边区荒原，边区沙地》。",
+  "sights": [
+    {
+      "name": "无忧宫",
+      "level": "宫苑",
+      "where": "波茨坦",
+      "desc": "腓特烈大帝的夏宫，今为世界遗产。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "name": "萨克森豪森集中营",
+      "level": "纪念馆",
+      "where": "勃兰登堡州",
+      "desc": "纳粹时期设于勃兰登堡的集中营，并下辖多处附属营地。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "name": "波茨坦",
+      "level": "首府城市",
+      "where": "柏林西南",
+      "desc": "州首府与人口最多的城市，无忧宫与波茨坦大学所在地。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "name": "哈弗尔河畔勃兰登堡",
+      "level": "城市",
+      "where": "州西部哈弗尔河畔",
+      "desc": "勃兰登堡侯国的起点，今为州西部大城市。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "name": "奥得河畔法兰克福",
+      "level": "城市",
+      "where": "奥得河畔",
+      "desc": "州东部边界城市，维亚德里纳欧洲大学所在地。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    }
+  ],
+  "people": [
+    {
+      "name": "阿尔布雷希特一世（大熊）",
+      "era": "12世纪",
+      "note": "阿斯坎尼家族成员，1134 年获授北方边疆区，1150 年继承勃兰登堡城，被视为侯国创立者。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "name": "腓特烈·威廉（大选侯）",
+      "era": "17世纪",
+      "note": "勃兰登堡-普鲁士统治者，整合国家政权并把王室迁往波茨坦。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "name": "腓特烈大帝",
+      "era": "18世纪",
+      "note": "普鲁士国王，以波茨坦的夏宫无忧宫著称，该宫今为世界遗产。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    },
+    {
+      "name": "迪特马尔·沃伊德克",
+      "era": "当代",
+      "note": "现任勃兰登堡州州长。",
+      "source": "https://zh.wikipedia.org/wiki/勃兰登堡"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DE-BB-001",
+      "name": "巴尔尼姆县"
+    },
+    {
+      "adcode": "DE-BB-002",
+      "name": "哈弗尔河畔勃兰登堡"
+    },
+    {
+      "adcode": "DE-BB-003",
+      "name": "科特布斯"
+    },
+    {
+      "adcode": "DE-BB-004",
+      "name": "达默-施普雷瓦尔德县"
+    },
+    {
+      "adcode": "DE-BB-005",
+      "name": "易北-埃尔斯特县"
+    },
+    {
+      "adcode": "DE-BB-006",
+      "name": "奥得河畔法兰克福"
+    },
+    {
+      "adcode": "DE-BB-007",
+      "name": "哈弗尔兰县"
+    },
+    {
+      "adcode": "DE-BB-008",
+      "name": "梅尔基施-奥得兰县"
+    },
+    {
+      "adcode": "DE-BB-009",
+      "name": "上哈弗尔县"
+    },
+    {
+      "adcode": "DE-BB-010",
+      "name": "上施普雷瓦尔德-劳西茨县"
+    },
+    {
+      "adcode": "DE-BB-011",
+      "name": "奥得-施普雷县"
+    },
+    {
+      "adcode": "DE-BB-012",
+      "name": "东普里格尼茨-鲁平县"
+    },
+    {
+      "adcode": "DE-BB-013",
+      "name": "波茨坦"
+    },
+    {
+      "adcode": "DE-BB-014",
+      "name": "波茨坦-米特尔马克县"
+    },
+    {
+      "adcode": "DE-BB-015",
+      "name": "普里格尼茨县"
+    },
+    {
+      "adcode": "DE-BB-016",
+      "name": "施普雷-奈瑟县"
+    },
+    {
+      "adcode": "DE-BB-017",
+      "name": "泰尔托-弗莱明县"
+    },
+    {
+      "adcode": "DE-BB-018",
+      "name": "乌克马克县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "勃兰登堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/勃兰登堡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

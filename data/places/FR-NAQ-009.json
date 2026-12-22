@@ -1,0 +1,45 @@
+{
+  "adcode": "FR-NAQ-009",
+  "name": "朗德省",
+  "alias": "Landes",
+  "level": "city",
+  "parent": "FR-NAQ",
+  "center": [
+    -0.7837,
+    43.9658
+  ],
+  "status": "草稿",
+  "summary": "朗德省（，；）是法国新阿基坦大区所辖的省份，滨大西洋，省会蒙德马桑。该省编号为40。2019年人口413,690。",
+  "stats": {
+    "人口": "413,690 人（2019年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "朗德省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9C%97%E5%BE%B7%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

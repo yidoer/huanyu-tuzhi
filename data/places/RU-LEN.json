@@ -1,0 +1,77 @@
+{
+  "adcode": "RU-LEN",
+  "name": "Leningrad oblast",
+  "alias": "",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    31.728,
+    59.9419
+  ],
+  "status": "草稿",
+  "summary": "俄罗斯联邦主体之一，属西北部联邦管区，西为波罗的海芬兰湾，并与芬兰、爱沙尼亚接壤。面积 84,500 平方公里，人口 1,716,868（2010 年），2021 年 3 月加特契纳被正式确立为首府。",
+  "stats": {
+    "首府": "加特契纳",
+    "面积": "84,500 平方公里",
+    "人口": "1,716,868（2010 年）",
+    "设州": "1927 年 8 月 1 日"
+  },
+  "climate": {
+    "一月气温": "零下 9℃ 至零下 11℃",
+    "七月气温": "16℃ 至 17℃"
+  },
+  "admin": "",
+  "history": "列宁格勒州包括昔日英格里亚和卡累利阿地峡（即圣彼得堡西北，界乎今日芬兰边境、拉多加湖和英格里亚之间的土地），因列宁格勒（今圣彼得堡）而命名。苏联解体后，列宁格勒恢复旧名为圣彼得堡，作为联邦直辖市而从列宁格勒州独立出来；列宁格勒州为了纪念苏德战争中的列宁格勒保卫战，仍维持原州名。2021 年 3 月，加特契纳被正式确立为列宁格勒州的首府，该州的政府机构将逐步从圣彼得堡迁移到加特契纳。列宁格勒州于 1992 年 7 月 30 日与中国河北省结为友好省州。",
+  "timeline": [
+    {
+      "period": "1992年7月30日",
+      "event": "列宁格勒州与中国河北省结为友好省州。",
+      "source": "https://zh.wikipedia.org/wiki/列宁格勒州"
+    },
+    {
+      "period": "2021年3月",
+      "event": "加特契纳被正式确立为列宁格勒州首府，州政府机构将逐步从圣彼得堡迁往该市。",
+      "source": "https://zh.wikipedia.org/wiki/列宁格勒州"
+    }
+  ],
+  "layout": "州境西为波罗的海的芬兰湾，并与芬兰、爱沙尼亚接壤；在俄罗斯国内则南邻诺夫哥罗德州及普斯科夫州，东面沃洛格达州，北临卡累利阿共和国。州内的湖泊超过 1800 个，与卡累利阿共和国接壤处有欧洲最大的湖——拉多加湖；主要河流有涅瓦河、沃尔霍夫河等，其 55.5% 的面积都是森林。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "拉多加湖",
+      "level": "湖泊",
+      "where": "州境东北部，与卡累利阿共和国接壤处",
+      "desc": "欧洲最大的湖。",
+      "source": "https://zh.wikipedia.org/wiki/列宁格勒州"
+    },
+    {
+      "name": "加特契纳",
+      "level": "首府城市",
+      "where": "州境中部",
+      "desc": "2021 年 3 月被正式确立为州首府，州政府机构将逐步从圣彼得堡迁来。",
+      "source": "https://zh.wikipedia.org/wiki/列宁格勒州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "列宁格勒州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/列宁格勒州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

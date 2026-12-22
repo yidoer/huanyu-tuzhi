@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-61",
+  "name": "伊万奇纳戈里察市镇",
+  "alias": "Ivancna Gorica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.8122,
+    45.9162
+  ],
+  "status": "草稿",
+  "summary": "伊万奇纳戈里察市镇（），是斯洛文尼亚中部的市镇，行政中心为伊万奇纳戈里察。市镇面积为227平方公里，2016年人口数量为16,276人。",
+  "stats": {
+    "面积": "227 平方千米",
+    "人口": "16,276 人（2016年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伊万奇纳戈里察市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E4%B8%87%E5%A5%87%E7%BA%B3%E6%88%88%E9%87%8C%E5%AF%9F%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Ivancna Gorica"
+}

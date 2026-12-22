@@ -1,0 +1,116 @@
+{
+  "adcode": "IS-6",
+  "name": "Northeastern Region",
+  "alias": "",
+  "level": "province",
+  "parent": "352",
+  "center": [
+    -17.0529,
+    65.6047
+  ],
+  "status": "草稿",
+  "summary": "东北区是冰岛八个地区之一，位于该国东北部，首府为阿克雷里。面积 21,968 平方公里，2021 年 1 月人口 30,613 人，下辖 11 个市镇，包括阿克雷里、诺泽辛、埃亚峡湾乡与辛盖亚乡等。",
+  "stats": {
+    "所属国家": "冰岛",
+    "首府": "阿克雷里",
+    "面积": "21,968 平方公里",
+    "人口": "30,613（2021 年 1 月）",
+    "市镇数": "11 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "东北区位于冰岛东北部，首府为阿克雷里，下辖 11 个市镇：阿克雷里、诺泽辛、菲亚德拉比格兹、达尔维屈比格兹、埃亚峡湾乡、赫尔高乡、斯瓦尔巴兹滨海区、格里蒂巴卡区、蒂约尔内斯区、辛盖亚乡与朗加内斯比格兹。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IS-6-001",
+      "name": "Akureyrarkaupstaður"
+    },
+    {
+      "adcode": "IS-6-002",
+      "name": "达尔维屈比格兹"
+    },
+    {
+      "adcode": "IS-6-003",
+      "name": "埃亚峡湾乡"
+    },
+    {
+      "adcode": "IS-6-004",
+      "name": "菲亚德拉比格兹"
+    },
+    {
+      "adcode": "IS-6-005",
+      "name": "格里蒂巴卡区"
+    },
+    {
+      "adcode": "IS-6-006",
+      "name": "赫尔高乡"
+    },
+    {
+      "adcode": "IS-6-007",
+      "name": "朗加内斯比格兹"
+    },
+    {
+      "adcode": "IS-6-008",
+      "name": "诺泽辛"
+    },
+    {
+      "adcode": "IS-6-009",
+      "name": "斯库蒂斯塔扎区"
+    },
+    {
+      "adcode": "IS-6-010",
+      "name": "斯瓦尔巴兹区"
+    },
+    {
+      "adcode": "IS-6-011",
+      "name": "斯瓦尔巴兹滨海区"
+    },
+    {
+      "adcode": "IS-6-012",
+      "name": "蒂约尔内斯区"
+    },
+    {
+      "adcode": "IS-6-013",
+      "name": "辛盖亚乡"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "东北区 (冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东北区 (冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "东北区_(冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/东北区_(冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

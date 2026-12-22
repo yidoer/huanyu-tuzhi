@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-12-012",
+  "name": "卡尔派尼西翁",
+  "alias": "Karpenisi",
+  "level": "city",
+  "parent": "GR-12",
+  "center": [
+    21.7425,
+    38.8738
+  ],
+  "status": "草稿",
+  "summary": "卡尔派尼西翁（，纯正希腊语：），又译为卡尔派尼西，是希腊中希腊大区埃夫里塔尼亚专区的市镇，及该专区的首府。市镇面积为948.6平方公里，2021年人口数量为11,445人。",
+  "stats": {
+    "面积": "948.6 平方千米",
+    "人口": "11,445 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡尔派尼西翁 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%94%E6%B4%BE%E5%B0%BC%E8%A5%BF%E7%BF%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

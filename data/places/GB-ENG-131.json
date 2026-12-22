@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-131",
+  "name": "特尔福德和雷金",
+  "alias": "Telford and Wrekin",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.4897,
+    52.7302
+  ],
+  "status": "草稿",
+  "summary": "特尔福德和雷金（）是英国西密德兰地区的一个有自治市镇地位的单一管理区。1974年以雷金（）为名创立，成为什罗普郡的一个非都会区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特尔福德和雷金 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E5%B0%94%E7%A6%8F%E5%BE%B7%E5%92%8C%E9%9B%B7%E9%87%91",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

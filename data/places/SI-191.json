@@ -1,0 +1,46 @@
+{
+  "adcode": "SI-191",
+  "name": "特尔诺沃村",
+  "alias": "Trnovska vas",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.8885,
+    46.5228
+  ],
+  "status": "草稿",
+  "summary": "特尔诺沃村是斯洛文尼亚东北部特尔诺沃村市镇的聚居地及行政中心。该聚居地面积为5.7平方公里，2016年人口数量为369人。",
+  "stats": {
+    "面积": "5.7 平方公里",
+    "人口": "369（2016年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "特尔诺沃村",
+      "url": "https://zh.wikipedia.org/wiki/特尔诺沃村",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

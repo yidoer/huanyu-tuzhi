@@ -1,0 +1,46 @@
+{
+  "adcode": "DE-SN-008",
+  "name": "迈森县",
+  "alias": "Meißen",
+  "level": "city",
+  "parent": "DE-SN",
+  "center": [
+    13.4829,
+    51.2394
+  ],
+  "status": "草稿",
+  "summary": "迈森县（）是德国萨克森自由州中北部的一个县，县治为迈森，2008年由原迈森县和里萨-格罗森海恩县合并而成。总面积为1454.59平方千米，截至2020年总人口为241,717人。",
+  "stats": {
+    "面积": "1,455 平方千米",
+    "人口": "241,717 人（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "迈森县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%88%E6%A3%AE%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

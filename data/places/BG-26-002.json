@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-26-002",
+  "name": "哈尔曼利",
+  "alias": "Harmanli",
+  "level": "city",
+  "parent": "BG-26",
+  "center": [
+    25.9497,
+    41.912
+  ],
+  "status": "草稿",
+  "summary": "哈尔曼利是保加利亚的城镇，位于该国东南部马里查河畔，距离首府哈斯科沃33公里，由哈斯科沃州负责管辖，海拔高度60米，受大陆性气候影响，2009年人口18,557。",
+  "stats": {
+    "人口": "18,557 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "哈尔曼利 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%9B%BC%E5%88%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

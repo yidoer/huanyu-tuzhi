@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-T-006",
+  "name": "库姆拉市镇",
+  "alias": "Kumla",
+  "level": "city",
+  "parent": "SE-T",
+  "center": [
+    15.157,
+    59.145
+  ],
+  "status": "草稿",
+  "summary": "库姆拉市镇（）是瑞典中部厄勒布鲁省的一个市镇。其治所位于库姆拉。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库姆拉市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%93%E5%A7%86%E6%8B%89%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

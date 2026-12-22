@@ -1,0 +1,45 @@
+{
+  "adcode": "FI-04-010",
+  "name": "皮耶克赛迈基",
+  "alias": "Pieksämäki",
+  "level": "city",
+  "parent": "FI-04",
+  "center": [
+    27.2018,
+    62.2916
+  ],
+  "status": "草稿",
+  "summary": "皮耶克赛迈基（）是芬兰南萨沃区的一个使用“城市”称号的市镇。城市面积为1,836.22平方公里，其中水域面积为267.52平方公里。",
+  "stats": {
+    "面积": "1,836 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "皮耶克赛迈基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E8%80%B6%E5%85%8B%E8%B5%9B%E8%BF%88%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

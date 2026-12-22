@@ -1,0 +1,100 @@
+{
+  "adcode": "BE-01",
+  "name": "Brussels Hoofdstedelijk",
+  "alias": "",
+  "level": "province",
+  "parent": "056",
+  "center": [
+    4.379,
+    50.8344
+  ],
+  "status": "草稿",
+  "summary": "比利时三个大区之一，是弗拉芒布拉班特省的一块内飞地。面积 161.38 平方千米，2022 年 1 月 1 日人口 1,222,637，是比利时人口最稠密的大区。同时属于比利时法语社群和弗拉芒社群，法语与荷兰语均为官方语言，今天法语使用者约占 75%。",
+  "stats": {
+    "首府": "布鲁塞尔",
+    "面积": "161.38 平方千米",
+    "人口": "1,222,637（2022 年 1 月 1 日）",
+    "官方语言": "荷兰语、法语",
+    "成立": "1989 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1970 年 12 月 24 日，“布鲁塞尔大区”一称出现在《比利时宪法》中，该宪法规定比利时有三个大区：瓦隆大区、弗拉芒大区与布鲁塞尔大区。1971 年，布鲁塞尔集聚体成立，负责行使大区职能，但不具有大区的地位。\n\n由于各方未能达成协议，1978 年《埃格蒙条约》实施未果，故 1980 年 8 月 8 日颁布的《关于机构改革的特别法》中没有任何与布鲁塞尔大区有关的条款。直到 1988 年各方才达成协议，并于次年 1 月 12 日颁布特别法，建立了荷法双语的布鲁塞尔首都大区，取代了之前的布鲁塞尔集聚体。",
+  "timeline": [
+    {
+      "period": "1970年12月24日",
+      "event": "“布鲁塞尔大区”一称出现在《比利时宪法》中，该宪法规定比利时有三个大区：瓦隆大区、弗拉芒大区与布鲁塞尔大区。",
+      "source": "https://zh.wikipedia.org/wiki/布鲁塞尔首都大区"
+    },
+    {
+      "period": "1971年",
+      "event": "布鲁塞尔集聚体成立，负责行使大区职能，但不具有大区的地位。",
+      "source": "https://zh.wikipedia.org/wiki/布鲁塞尔首都大区"
+    },
+    {
+      "period": "1978年",
+      "event": "《埃格蒙条约》实施未果，各方仍未就布鲁塞尔大区达成协议。",
+      "source": "https://zh.wikipedia.org/wiki/布鲁塞尔首都大区"
+    },
+    {
+      "period": "1980年8月8日",
+      "event": "颁布的《关于机构改革的特别法》中没有任何与布鲁塞尔大区有关的条款。",
+      "source": "https://zh.wikipedia.org/wiki/布鲁塞尔首都大区"
+    },
+    {
+      "period": "1989年1月12日",
+      "event": "颁布特别法，建立荷法双语的布鲁塞尔首都大区，取代之前的布鲁塞尔集聚体。",
+      "source": "https://zh.wikipedia.org/wiki/布鲁塞尔首都大区"
+    }
+  ],
+  "layout": "面积 161.38 平方千米，分为 1 个区（布鲁塞尔首都区，管辖范围与大区相同）与 19 个市镇。19 个市镇中面积较大的是布鲁塞尔市（32.61 平方千米）、于克勒（22.91 平方千米）与安德莱赫特（17.74 平方千米），面积最小的是圣约斯特滕诺德（1.14 平方千米）与库克尔贝赫（1.17 平方千米）。大区主要由四家交通运营商提供服务：布鲁塞尔市际交通公司（STIB-MIVB）经营电车、地铁和公共汽车，德莱恩（De Lijn）与瓦隆尼亚交通运营商（TEC）经营公共汽车，比利时国家铁路公司（SNCB）经营火车。",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "鲁迪·费福尔特",
+      "era": "2019 年",
+      "note": "社会党（PS）成员，2019 年任布鲁塞尔首都大区首长。",
+      "source": "https://zh.wikipedia.org/wiki/布鲁塞尔首都大区"
+    },
+    {
+      "name": "拉希德·马德兰",
+      "era": "2019 年",
+      "note": "社会党（PS）成员，2019 年任布鲁塞尔首都大区议会议长。",
+      "source": "https://zh.wikipedia.org/wiki/布鲁塞尔首都大区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BE-01-001",
+      "name": "Brussels"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BEL ADM1（Eurostat- European Commission，2022；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BEL ADM2（Statistics Belgium，2015；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布鲁塞尔首都大区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布鲁塞尔首都大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

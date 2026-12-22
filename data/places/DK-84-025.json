@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-84-025",
+  "name": "灵比-措拜克市镇",
+  "alias": "Lyngby-Taarbæk",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    12.5173,
+    55.778
+  ],
+  "status": "草稿",
+  "summary": "灵比-措拜克市镇（）是丹麦的一个市镇，位于西兰岛东北部，位于哥本哈根以北，东隔厄勒海峡与瑞典相望，属首都大区。面积38.88平方公里，2009年人口51,532人。",
+  "stats": {
+    "面积": "38.88 平方千米",
+    "人口": "51,532 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "灵比-措拜克市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%81%B5%E6%AF%94-%E6%8E%AA%E6%8B%9C%E5%85%8B%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

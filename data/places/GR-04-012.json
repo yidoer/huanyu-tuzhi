@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-04-012",
+  "name": "纳夫帕克蒂亚",
+  "alias": "Nafpaktia",
+  "level": "city",
+  "parent": "GR-04",
+  "center": [
+    21.8173,
+    38.5293
+  ],
+  "status": "草稿",
+  "summary": "纳夫帕克蒂亚（）是希腊西希腊大区埃托洛阿卡纳尼亚专区的市镇，行政中心为纳夫帕克托斯镇。市镇面积为876.2平方公里，2021年人口数量为25,065人。",
+  "stats": {
+    "面积": "876.2 平方千米",
+    "人口": "25,065 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "纳夫帕克蒂亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E5%A4%AB%E5%B8%95%E5%85%8B%E8%92%82%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-SL-003",
+  "name": "萨尔布吕肯地区联合体",
+  "alias": "Regionalverband Saarbrücken",
+  "level": "city",
+  "parent": "DE-SL",
+  "center": [
+    6.9573,
+    49.2514
+  ],
+  "status": "草稿",
+  "summary": "萨尔布吕肯地区联合体（）是德国萨尔兰州的一个县级，于2008年1月1日由萨尔布吕肯城市联合体（，于1974年1月1日由和非县辖城市萨尔布吕肯合并而成）改组而成，行政中心萨尔布吕肯。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨尔布吕肯地区联合体 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E5%B8%83%E5%90%95%E8%82%AF%E5%9C%B0%E5%8C%BA%E8%81%94%E5%90%88%E4%BD%93",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

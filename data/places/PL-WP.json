@@ -1,0 +1,212 @@
+{
+  "adcode": "PL-WP",
+  "name": "大波兰省",
+  "alias": "Greater Poland Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    17.2432,
+    52.3308
+  ],
+  "status": "草稿",
+  "summary": "大波兰省位于波兰中西部，首府波兹南，面积 29,826 平方千米，人口 3,359,000 人。1999 年 1 月 1 日由波兹南、卡利什、科宁、皮瓦和莱什诺五省合并而成，辖域与古代地理名称“大波兰”相若，素有“波兰的摇篮”之称，为波兰面积第二大省。",
+  "stats": {
+    "首府": "波兹南",
+    "面积": "29,826 平方千米",
+    "人口": "3,359,000",
+    "人口密度": "每平方千米 112 人",
+    "下辖": "4 个县级市、31 个县，共 226 个市镇"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "大波兰省的现管辖区域于 1999 年 1 月 1 日划定，由前波兹南省、卡利什省、科宁省、皮瓦省和莱什诺省整并而成。其面积与古代波兰的地理名称大波兰相若，当地有“波兰的摇篮”之称。\n\n大波兰是波兰面积第二大省、人口第三多的省份。全省面积 29,826 平方千米，人口 3,359,000 人，人口密度每平方千米 112 人。",
+  "timeline": [
+    {
+      "period": "1975年",
+      "event": "波兰改行 49 个更小的省，且不设县的建制（至 1998 年）。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1998年",
+      "event": "波兰议会通过一系列法律，确定 16 省、县、市镇三级区划，1999 年 1 月 1 日生效。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    },
+    {
+      "period": "1999年1月1日",
+      "event": "波兹南、卡利什、科宁、皮瓦与莱什诺五省整并为大波兰省。",
+      "source": "https://zh.wikipedia.org/wiki/大波蘭省"
+    }
+  ],
+  "layout": "首府波兹南，主要城市还有莱什诺、卡利什和格涅兹诺；全省划分为 4 个县级市、31 个县与 226 个市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-WP-001",
+      "name": "卡利什"
+    },
+    {
+      "adcode": "PL-WP-002",
+      "name": "科宁"
+    },
+    {
+      "adcode": "PL-WP-003",
+      "name": "莱什诺"
+    },
+    {
+      "adcode": "PL-WP-004",
+      "name": "波兹南"
+    },
+    {
+      "adcode": "PL-WP-005",
+      "name": "powiat chodzieski"
+    },
+    {
+      "adcode": "PL-WP-006",
+      "name": "powiat czarnkowsko-trzcianecki"
+    },
+    {
+      "adcode": "PL-WP-007",
+      "name": "powiat gnieźnieński"
+    },
+    {
+      "adcode": "PL-WP-008",
+      "name": "powiat gostyński"
+    },
+    {
+      "adcode": "PL-WP-009",
+      "name": "powiat grodziski"
+    },
+    {
+      "adcode": "PL-WP-010",
+      "name": "powiat jarociński"
+    },
+    {
+      "adcode": "PL-WP-011",
+      "name": "powiat kaliski"
+    },
+    {
+      "adcode": "PL-WP-012",
+      "name": "powiat kolski"
+    },
+    {
+      "adcode": "PL-WP-013",
+      "name": "powiat koniński"
+    },
+    {
+      "adcode": "PL-WP-014",
+      "name": "powiat kościański"
+    },
+    {
+      "adcode": "PL-WP-015",
+      "name": "powiat krotoszyński"
+    },
+    {
+      "adcode": "PL-WP-016",
+      "name": "powiat kępiński"
+    },
+    {
+      "adcode": "PL-WP-017",
+      "name": "powiat leszczyński"
+    },
+    {
+      "adcode": "PL-WP-018",
+      "name": "powiat międzychodzki"
+    },
+    {
+      "adcode": "PL-WP-019",
+      "name": "powiat nowotomyski"
+    },
+    {
+      "adcode": "PL-WP-020",
+      "name": "powiat obornicki"
+    },
+    {
+      "adcode": "PL-WP-022",
+      "name": "powiat ostrzeszowski"
+    },
+    {
+      "adcode": "PL-WP-023",
+      "name": "powiat pilski"
+    },
+    {
+      "adcode": "PL-WP-024",
+      "name": "powiat pleszewski"
+    },
+    {
+      "adcode": "PL-WP-025",
+      "name": "powiat poznański"
+    },
+    {
+      "adcode": "PL-WP-026",
+      "name": "powiat rawicki"
+    },
+    {
+      "adcode": "PL-WP-027",
+      "name": "powiat szamotulski"
+    },
+    {
+      "adcode": "PL-WP-028",
+      "name": "powiat słupecki"
+    },
+    {
+      "adcode": "PL-WP-029",
+      "name": "powiat turecki"
+    },
+    {
+      "adcode": "PL-WP-030",
+      "name": "powiat wolsztyński"
+    },
+    {
+      "adcode": "PL-WP-031",
+      "name": "powiat wrzesiński"
+    },
+    {
+      "adcode": "PL-WP-032",
+      "name": "powiat wągrowiecki"
+    },
+    {
+      "adcode": "PL-WP-033",
+      "name": "powiat złotowski"
+    },
+    {
+      "adcode": "PL-WP-035",
+      "name": "powiat śremski"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "大波兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/大波蘭省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

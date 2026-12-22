@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BW-002",
+  "name": "巴登-巴登",
+  "alias": "Baden-Baden, Stadtkreis",
+  "level": "city",
+  "parent": "DE-BW",
+  "center": [
+    8.2317,
+    48.7483
+  ],
+  "status": "草稿",
+  "summary": "巴登-巴登（，），德国巴登-符腾堡州的非县辖城市，位于德国的西南部，黑森林的西麓，奥斯河谷，邻近卡尔斯鲁厄。巴登-巴登是著名的温泉疗养地、旅游胜地和国际会议城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴登-巴登 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E7%99%BB-%E5%B7%B4%E7%99%BB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

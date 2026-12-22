@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-6-007",
+  "name": "莱奥本县",
+  "alias": "Leoben",
+  "level": "city",
+  "parent": "AT-6",
+  "center": [
+    14.915,
+    47.423
+  ],
+  "status": "草稿",
+  "summary": "莱奥本县（）是奥地利施泰尔马克州所辖的一个县。总面积1099.7平方公里，总人口67767，人口密度62人/平方公里（2001年）。",
+  "stats": {
+    "面积": "1,100 平方千米",
+    "人口": "67,767 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱奥本县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E5%A5%A5%E6%9C%AC%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

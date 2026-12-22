@@ -1,0 +1,46 @@
+{
+  "adcode": "BE-03-002",
+  "name": "列日省",
+  "alias": "Luik",
+  "level": "city",
+  "parent": "BE-03",
+  "center": [
+    5.7397,
+    50.521
+  ],
+  "status": "草稿",
+  "summary": "列日省（，；，；，；，），比利时瓦隆大区省份，与德国、荷兰、卢森堡三国接壤，首府列日，面积3857km²，人口1,106,992（2019年）。",
+  "stats": {
+    "面积": "3,857 平方千米",
+    "人口": "1,106 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BEL ADM2（Statistics Belgium，2015；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BEL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "列日省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%97%A5%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

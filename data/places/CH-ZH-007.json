@@ -1,0 +1,43 @@
+{
+  "adcode": "CH-ZH-007",
+  "name": "霍尔根",
+  "alias": "Horgen",
+  "level": "city",
+  "parent": "CH-ZH",
+  "center": [
+    8.6123,
+    47.2485
+  ],
+  "status": "草稿",
+  "summary": "霍尔根（）是瑞士联邦苏黎世州下属的霍尔根区的中心镇。它位于苏黎世湖西岸，距离苏黎世市中心18公里，也可以算作苏黎世市的郊区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "霍尔根 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E5%B0%94%E6%A0%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

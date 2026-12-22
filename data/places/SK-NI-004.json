@@ -1,0 +1,43 @@
+{
+  "adcode": "SK-NI-004",
+  "name": "尼特拉",
+  "alias": "District of Nitra",
+  "level": "city",
+  "parent": "SK-NI",
+  "center": [
+    18.1091,
+    48.3042
+  ],
+  "status": "草稿",
+  "summary": "尼特拉（）是位于斯洛伐克西部的一个城市，于公元9世纪时曾为大摩拉维亚公国的首都。尼特拉有人口约8.5万，是斯洛伐克第四大城市，也是尼特拉州的首府所在地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尼特拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E7%89%B9%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

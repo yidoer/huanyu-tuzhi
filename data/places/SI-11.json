@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-11",
+  "name": "博韦茨",
+  "alias": "Bovec",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.6238,
+    46.3556
+  ],
+  "status": "草稿",
+  "summary": "博韦茨是斯洛文尼亚西北部博韦茨市镇内的城镇及行政中心，距首都卢布尔雅那136公里，毗邻与奥地利接壤的边境。面积25.22平方公里，海拔434米，2020年人口1,586人。",
+  "stats": {
+    "面积": "25.22 平方公里",
+    "人口": "1586（2020年）",
+    "海拔": "434 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "博韦茨",
+      "url": "https://zh.wikipedia.org/wiki/博韦茨",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

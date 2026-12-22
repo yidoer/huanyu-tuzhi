@@ -1,0 +1,60 @@
+{
+  "adcode": "SI-62",
+  "name": "伊佐拉",
+  "alias": "Izola / Isola",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.624,
+    45.5584
+  ],
+  "status": "草稿",
+  "summary": "伊佐拉是斯洛文尼亚西南部伊佐拉市镇的城镇及行政中心，位于亚得里亚海沿岸的伊斯特拉半岛上，属沿海地区。城镇面积7.46平方公里，2019年人口11556人，海拔2.0米。其名称来源于意大利语 Isola，意为岛屿。",
+  "stats": {
+    "面积": "7.46 平方公里",
+    "人口": "11556（2019年）",
+    "海拔": "2.0 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [
+    {
+      "name": "尼诺·本韦努蒂",
+      "era": "1938年－",
+      "note": "拳击冠军。",
+      "source": "https://zh.wikipedia.org/wiki/伊佐拉"
+    },
+    {
+      "name": "瓦西里·日博加尔",
+      "era": "1975年－",
+      "note": "奥运会帆船金牌得主。",
+      "source": "https://zh.wikipedia.org/wiki/伊佐拉"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伊佐拉 (斯洛文尼亚)",
+      "url": "https://zh.wikipedia.org/wiki/伊佐拉 (斯洛文尼亚)",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

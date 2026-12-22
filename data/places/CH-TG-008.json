@@ -1,0 +1,46 @@
+{
+  "adcode": "CH-TG-008",
+  "name": "魏恩费尔登",
+  "alias": "Weinfelden",
+  "level": "city",
+  "parent": "CH-TG",
+  "center": [
+    9.1112,
+    47.572
+  ],
+  "status": "草稿",
+  "summary": "魏恩费尔登（）是瑞士图尔高州的市镇，位于该国东北部，面积15.5平方公里，海拔高度432米，2012年人口10,646，四成半人口信奉基督教，人口密度每平方公里687人。",
+  "stats": {
+    "面积": "15.5 平方千米",
+    "人口": "10,646 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "魏恩费尔登 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AD%8F%E6%81%A9%E8%B4%B9%E5%B0%94%E7%99%BB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

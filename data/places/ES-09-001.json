@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-09-001",
+  "name": "梅利利亚",
+  "alias": "Melilla",
+  "level": "city",
+  "parent": "ES-09",
+  "center": [
+    -2.9507,
+    35.2909
+  ],
+  "status": "草稿",
+  "summary": "梅利利亚（，）是西班牙的两个自治市之一（另一个是休达），为西班牙位于北非的海外属地，它位于地中海沿岸和马格-{里}-布的最北部。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅利利亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E5%88%A9%E5%88%A9%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

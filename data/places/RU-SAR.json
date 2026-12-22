@@ -1,0 +1,55 @@
+{
+  "adcode": "RU-SAR",
+  "name": "萨拉托夫州",
+  "alias": "Saratov Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    46.797,
+    51.5785
+  ],
+  "status": "草稿",
+  "summary": "萨拉托夫州位于东欧平原东南部，东南与哈萨克斯坦接壤，属伏尔加联邦管区。全州面积 100,200 平方公里，2018 年人口 2,463,950，首府萨拉托夫是伏尔加河上的港口城市，1936 年 12 月 5 日设州。",
+  "stats": {
+    "行政中心": "萨拉托夫",
+    "面积": "100,200 平方公里",
+    "人口": "2,463,950（2018 年）",
+    "成立": "1936 年 12 月 5 日",
+    "联邦管区": "伏尔加联邦管区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1936年12月5日",
+      "event": "萨拉托夫州成立，成为俄罗斯苏维埃联邦社会主义共和国的联邦主体之一。",
+      "source": "https://zh.wikipedia.org/wiki/萨拉托夫州"
+    }
+  ],
+  "layout": "州境位于东欧平原东南部，东南与哈萨克斯坦共和国接壤，属伏尔加联邦管区。行政上设 1 个封闭区（ZATO）、2 个州辖市（萨拉托夫市下分 6 个市辖区）与 38 个地区；地区之下有 5 个地区辖市、27 个市级镇与 618 个委员会。首府萨拉托夫是伏尔加河上的港口。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨拉托夫州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/萨拉托夫州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

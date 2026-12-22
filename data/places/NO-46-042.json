@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-46-042",
+  "name": "沃斯",
+  "alias": "Voss",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    6.4692,
+    60.6869
+  ],
+  "status": "草稿",
+  "summary": "沃斯（）是挪威韦斯特兰郡的市镇，位于该国西南部，面积1,806平方公里，主要经济活动有农业和旅游业，2009年人口13,868，人口密度为每平方公里8人。",
+  "stats": {
+    "面积": "1,806 平方千米",
+    "人口": "13,868 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

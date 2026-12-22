@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BY-025",
+  "name": "多瑙-里斯县",
+  "alias": "Donau-Ries",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    10.7123,
+    48.8069
+  ],
+  "status": "草稿",
+  "summary": "多瑙-里斯县（Landkreis Donau-Ries）是德国巴伐利亚州的一个县，隶属于施瓦本行政区，得名于多瑙河与，首府多瑙沃特。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "多瑙-里斯县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%91%99-%E9%87%8C%E6%96%AF%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

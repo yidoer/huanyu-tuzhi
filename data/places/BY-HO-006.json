@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-HO-006",
+  "name": "戈梅利",
+  "alias": "Gomel",
+  "level": "city",
+  "parent": "BY-HO",
+  "center": [
+    30.9666,
+    52.3202
+  ],
+  "status": "草稿",
+  "summary": "戈梅利（，；）位于白俄罗斯东南部索日河畔，邻近乌克兰边境，是该国第二大城市和戈梅利州的首府，2023年人口数量为501,802人。",
+  "stats": {
+    "人口": "501,802 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "戈梅利 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%88%88%E6%A2%85%E5%88%A9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,70 @@
+{
+  "adcode": "SI-54",
+  "name": "霍尔尤尔",
+  "alias": "Horjul",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.2867,
+    46.0226
+  ],
+  "status": "草稿",
+  "summary": "霍尔尤尔是斯洛文尼亚内卡尼奥拉地区霍尔尤尔市镇的小镇及行政中心，由霍尔尤尔卡溪沼泽山谷北侧的集群村庄发展而来，包括 Vovčne 和 Lipalca 等小村庄。2002年人口1169人，海拔339.8米。",
+  "stats": {
+    "人口": "1169（2002年）",
+    "海拔": "339.8 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "霍尔尤尔的教区历史可追溯至1787年，当时霍尔尤尔教区成立。",
+  "timeline": [
+    {
+      "period": "1526年",
+      "event": "圣玛格丽特教堂首次见于书面资料",
+      "source": "https://zh.wikipedia.org/wiki/霍尔尤尔"
+    },
+    {
+      "period": "1678年",
+      "event": "教堂进行翻修",
+      "source": "https://zh.wikipedia.org/wiki/霍尔尤尔"
+    },
+    {
+      "period": "1787年",
+      "event": "霍尔尤尔教区成立",
+      "source": "https://zh.wikipedia.org/wiki/霍尔尤尔"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣玛格丽特教区教堂",
+      "level": "宗教建筑",
+      "where": "霍尔尤尔镇上",
+      "desc": "属天主教卢布尔雅那总教区，首次见于1526年的书面资料，最初以哥特式风格建造，1678年翻修；1877年由 Janez Šubic 绘制壁画，他并于1876年创作圣玛格丽特祭坛画，主祭坛与侧祭坛出自卢布尔雅那的托曼工。",
+      "source": "https://zh.wikipedia.org/wiki/霍尔尤尔"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "霍尔尤尔",
+      "url": "https://zh.wikipedia.org/wiki/霍尔尤尔",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

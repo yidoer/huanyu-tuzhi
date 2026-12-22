@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-3-003",
+  "name": "达拉比格兹",
+  "alias": "Dalabyggð",
+  "level": "city",
+  "parent": "IS-3",
+  "center": [
+    -21.8537,
+    65.1584
+  ],
+  "status": "草稿",
+  "summary": "达拉比格兹（）是冰岛西部区的市镇。市镇面积为2,421平方公里，人口数量为653人（2023年）。市镇内主要居民点为布扎达吕尔。",
+  "stats": {
+    "面积": "2,421 平方千米",
+    "人口": "653 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "达拉比格兹 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E6%8B%89%E6%AF%94%E6%A0%BC%E5%85%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

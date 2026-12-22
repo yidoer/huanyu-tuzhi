@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-14-003",
+  "name": "奥里斯塔诺省",
+  "alias": "Oristano",
+  "level": "city",
+  "parent": "IT-14",
+  "center": [
+    8.7167,
+    39.9896
+  ],
+  "status": "草稿",
+  "summary": "奥里斯塔诺省（，萨丁语：）是意大利撒丁大区的一个省。面积2,990.45平方公里，2017年7月人口159,474人，是全国人口最少的省份。",
+  "stats": {
+    "面积": "2,990 平方千米",
+    "人口": "159,474 人（2017年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥里斯塔诺省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E9%87%8C%E6%96%AF%E5%A1%94%E8%AF%BA%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

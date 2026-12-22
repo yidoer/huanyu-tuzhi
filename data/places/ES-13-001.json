@@ -1,0 +1,46 @@
+{
+  "adcode": "ES-13-001",
+  "name": "巴达霍斯省",
+  "alias": "Badajoz",
+  "level": "city",
+  "parent": "ES-13",
+  "center": [
+    -6.1416,
+    38.7098
+  ],
+  "status": "草稿",
+  "summary": "巴达霍斯省（，）是西班牙西部埃斯特雷马杜拉自治区的一个省，位于和葡萄牙交界处，于1833年设省，面积为21,766平方千米，是西班牙面积最大的省份，2017年的统计人口为679,884人，首府位于巴达霍斯。",
+  "stats": {
+    "面积": "21,766 平方千米",
+    "人口": "679,884 人（2017年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴达霍斯省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%BE%BE%E9%9C%8D%E6%96%AF%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

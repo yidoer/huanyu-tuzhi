@@ -1,0 +1,52 @@
+{
+  "adcode": "SI-60",
+  "name": "伊利尔斯卡比斯特里察",
+  "alias": "Ilirska Bistrica",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.2864,
+    45.5664
+  ],
+  "status": "草稿",
+  "summary": "伊利尔斯卡比斯特里察是斯洛文尼亚西南部伊利尔斯卡比斯特里察市镇的城镇及行政中心。城镇面积为34.8平方公里，2012年人口数量为4539人。第一次世界大战时期，该镇被划入奥匈帝国管治范围。",
+  "stats": {
+    "面积": "34.8 平方公里",
+    "人口": "4539（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "第一次世界大战时期",
+      "event": "该镇被划入奥匈帝国管治范围",
+      "source": "https://zh.wikipedia.org/wiki/伊利尔斯卡比斯特里察"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伊利尔斯卡比斯特里察",
+      "url": "https://zh.wikipedia.org/wiki/伊利尔斯卡比斯特里察",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-BFC-005",
+  "name": "涅夫勒省",
+  "alias": "Nièvre",
+  "level": "city",
+  "parent": "FR-BFC",
+  "center": [
+    3.5042,
+    47.1157
+  ],
+  "status": "草稿",
+  "summary": "涅夫勒省（，）是法国勃艮第-弗朗什-孔泰大区所辖的省份，名称来自涅夫勒河。该省编号为58。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "涅夫勒省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B6%85%E5%A4%AB%E5%8B%92%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

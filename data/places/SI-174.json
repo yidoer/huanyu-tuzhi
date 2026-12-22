@@ -1,0 +1,48 @@
+{
+  "adcode": "SI-174",
+  "name": "索尔查瓦市镇",
+  "alias": "Solcava",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.6581,
+    46.4049
+  ],
+  "status": "草稿",
+  "summary": "索尔查瓦是斯洛文尼亚北部索尔查瓦市镇的村庄及行政中心。面积12.1平方公里，2013年人口208人，海拔高度643.8米。",
+  "stats": {
+    "面积": "12.1 平方公里",
+    "人口": "208（2013年）",
+    "海拔": "643.8 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "索尔查瓦",
+      "url": "https://zh.wikipedia.org/wiki/索爾查瓦",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Solcava"
+}

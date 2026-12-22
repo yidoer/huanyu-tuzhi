@@ -1,0 +1,46 @@
+{
+  "adcode": "BY-HO-005",
+  "name": "多布鲁什",
+  "alias": "Dobrush",
+  "level": "city",
+  "parent": "BY-HO",
+  "center": [
+    31.4812,
+    52.3439
+  ],
+  "status": "草稿",
+  "summary": "多布鲁什（，）是白俄罗斯戈梅利州多布鲁什区内的城市及该区的行政中心。该市位于首都明斯克东南301公里的伊普季河畔，距离州府戈梅利28公里，由负责管辖，面积1,952平方公里，2009年人口18,330。",
+  "stats": {
+    "面积": "1,952 平方千米",
+    "人口": "18,330 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多布鲁什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%B8%83%E9%B2%81%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

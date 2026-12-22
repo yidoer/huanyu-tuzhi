@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-69",
+  "name": "Strumitsa",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.6336,
+    41.4034
+  ],
+  "status": "草稿",
+  "summary": "斯特鲁米察市镇是北马其顿的一个市镇，属东南统计区，行政中心为斯特鲁米察。市镇总面积 321.49 平方公里，2002 年人口 54,676 人，东南侧与希腊接壤。",
+  "stats": {
+    "统计区": "东南统计区",
+    "行政中心": "斯特鲁米察",
+    "面积": "321.49 平方公里",
+    "人口": "54,676（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东南部，东南界希腊，行政中心设在斯特鲁米察。条目所列相邻单位为：西北面是瓦兰多沃市镇，东北面是孔切市镇，北接瓦西莱沃市镇和博西洛沃市镇，东毗诺沃塞洛市镇，东南面是希腊。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯特鲁米察市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯特魯米察市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

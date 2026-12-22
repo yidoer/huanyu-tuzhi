@@ -1,0 +1,36 @@
+{
+  "adcode": "GR-13-010",
+  "name": "普拉斯蒂拉斯湖",
+  "alias": "Lake Plastiras",
+  "level": "city",
+  "parent": "GR-13",
+  "center": [
+    21.6986,
+    39.2902
+  ],
+  "status": "待补充",
+  "summary": "",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    }
+  ],
+  "updated": "2026-11-26"
+}

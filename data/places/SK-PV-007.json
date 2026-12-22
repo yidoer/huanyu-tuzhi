@@ -1,0 +1,43 @@
+{
+  "adcode": "SK-PV-007",
+  "name": "波普拉德",
+  "alias": "District of Poprad",
+  "level": "city",
+  "parent": "SK-PV",
+  "center": [
+    20.1754,
+    49.0878
+  ],
+  "status": "草稿",
+  "summary": "波普拉德（，）是位于斯洛伐克北部的一个城市。波普拉德是斯洛伐克第十大城市，人口约5.5万。该地和捷克首都布拉格之间有列车运行。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波普拉德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%99%AE%E6%8B%89%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

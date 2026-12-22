@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-07",
+  "name": "Botosani",
+  "alias": "",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    26.7615,
+    47.859
+  ],
+  "status": "草稿",
+  "summary": "博托沙尼县位于罗马尼亚东北部，东临摩尔多瓦、北界乌克兰，属摩尔达维亚历史地区与东北发展地区，首府为博托沙尼。面积 4,986 平方公里，2002 年人口 452,834 人。",
+  "stats": {
+    "首府": "博托沙尼",
+    "面积": "4,986 平方公里",
+    "人口": "452,834（2002 年）",
+    "历史地区": "摩尔达维亚",
+    "发展地区": "东北"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 2 市、5 镇、67 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博托沙尼縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/博托沙尼縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

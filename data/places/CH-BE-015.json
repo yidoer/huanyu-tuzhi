@@ -1,0 +1,46 @@
+{
+  "adcode": "CH-BE-015",
+  "name": "穆捷",
+  "alias": "Moutier",
+  "level": "city",
+  "parent": "CH-BE",
+  "center": [
+    7.3241,
+    47.2677
+  ],
+  "status": "草稿",
+  "summary": "穆捷（，）是瑞士汝拉州的市镇，位于该国西北部，距离德莱蒙10公里，面积19.58平方公里，海拔高度535米，2010年人口7,466，其中约两成居民是外国人。",
+  "stats": {
+    "面积": "19.58 平方千米",
+    "人口": "7,466 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "穆捷 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8D%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

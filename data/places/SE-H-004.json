@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-H-004",
+  "name": "赫格斯比市镇",
+  "alias": "Högsby",
+  "level": "city",
+  "parent": "SE-H",
+  "center": [
+    15.9488,
+    57.1587
+  ],
+  "status": "草稿",
+  "summary": "赫格斯比市镇（）是瑞典东南部卡尔马省的一个市镇。其治所位于。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "赫格斯比市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B5%AB%E6%A0%BC%E6%96%AF%E6%AF%94%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

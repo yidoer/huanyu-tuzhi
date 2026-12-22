@@ -1,0 +1,131 @@
+{
+  "adcode": "GR-14",
+  "name": "北爱琴海大区",
+  "alias": "Voreioy Aigaioy",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    26.1703,
+    39.0091
+  ],
+  "status": "草稿",
+  "summary": "希腊13个大区之一，首府米蒂利尼。面积3,836平方公里，人口194,136，为希腊人口最少的大区，包括北爱琴海诸岛的绝大多数岛屿。",
+  "stats": {
+    "首府": "米蒂利尼",
+    "面积": "3,836 平方千米",
+    "人口": "194,136",
+    "专区": "5 个",
+    "地区生产总值": "25 亿欧元（2018 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "北爱琴大区成立于1987年的行政改革中。在2010年卡利克拉提斯改革方案中，大区的权力和职责完全重新定义并扩大。在卡利克拉提斯改革方案之前，该大区划分为3个州份：萨摩斯州、希俄斯州和莱斯沃斯州；自2011年起该大区划分成5个专区。2018年大区的国内生产总值为25亿欧元，占希腊国内经济产出的1.4%，按购买力平价计算的人均国内生产总值为14,200欧元，为欧盟27国当年平均水平的47%，是希腊以及欧盟范围内工业产值最低的地区之一。",
+  "timeline": [
+    {
+      "period": "1987年",
+      "event": "北爱琴大区在行政改革中成立，时辖萨摩斯州、希俄斯州和莱斯沃斯州。",
+      "source": "https://zh.wikipedia.org/wiki/北愛琴大區"
+    },
+    {
+      "period": "2010年",
+      "event": "卡利克拉提斯改革方案重新定义并扩大大区的权力和职责。",
+      "source": "https://zh.wikipedia.org/wiki/北愛琴大區"
+    },
+    {
+      "period": "2011年",
+      "event": "大区改划分成希俄斯、伊卡里亚、利姆诺斯、莱斯沃斯、萨摩斯5个专区。",
+      "source": "https://zh.wikipedia.org/wiki/北愛琴大區"
+    }
+  ],
+  "layout": "大区包括北爱琴海诸岛的绝大多数岛屿，除了萨索斯岛、萨莫色雷斯岛（隶属于东马其顿和色雷斯大区）以及格克切岛、博兹贾岛（隶属于土耳其恰纳卡莱省）。在北爱琴大区共有9个岛屿：莱斯沃斯岛、希俄斯岛、普萨拉岛、伊努塞斯岛、伊卡里亚岛、富尔尼群岛、利姆诺斯岛、圣埃夫斯特拉蒂奥斯岛和萨摩斯岛。大区划分为希俄斯、伊卡里亚、利姆诺斯、莱斯沃斯、萨摩斯5个专区，首府为米蒂利尼。与南爱琴大区一道，北爱琴大区受到驻地在比雷埃夫斯的爱琴权力下放管理局的监督。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "莱斯沃斯岛",
+      "level": "岛屿",
+      "where": "北爱琴海",
+      "desc": "北爱琴大区9个岛屿之一，设有莱斯沃斯专区。",
+      "source": "https://zh.wikipedia.org/wiki/北愛琴大區"
+    },
+    {
+      "name": "萨摩斯岛",
+      "level": "岛屿",
+      "where": "北爱琴海",
+      "desc": "北爱琴大区9个岛屿之一，设有萨摩斯专区。",
+      "source": "https://zh.wikipedia.org/wiki/北愛琴大區"
+    },
+    {
+      "name": "希俄斯岛",
+      "level": "岛屿",
+      "where": "北爱琴海",
+      "desc": "北爱琴大区9个岛屿之一，设有希俄斯专区。",
+      "source": "https://zh.wikipedia.org/wiki/北愛琴大區"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-14-001",
+      "name": "圣埃夫斯特拉蒂奥斯岛"
+    },
+    {
+      "adcode": "GR-14-002",
+      "name": "希俄斯岛"
+    },
+    {
+      "adcode": "GR-14-003",
+      "name": "富尔尼群岛"
+    },
+    {
+      "adcode": "GR-14-004",
+      "name": "伊卡里亚岛"
+    },
+    {
+      "adcode": "GR-14-005",
+      "name": "利姆诺斯岛"
+    },
+    {
+      "adcode": "GR-14-006",
+      "name": "莱斯沃斯岛"
+    },
+    {
+      "adcode": "GR-14-007",
+      "name": "伊努塞斯岛"
+    },
+    {
+      "adcode": "GR-14-008",
+      "name": "普萨拉岛"
+    },
+    {
+      "adcode": "GR-14-009",
+      "name": "萨摩斯岛"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "北愛琴大區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北愛琴大區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

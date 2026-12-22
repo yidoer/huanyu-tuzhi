@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-HO-014",
+  "name": "彼得里科夫",
+  "alias": "Pyetrykaw",
+  "level": "city",
+  "parent": "BY-HO",
+  "center": [
+    28.5677,
+    52.2852
+  ],
+  "status": "草稿",
+  "summary": "彼得里科夫是白俄罗斯的城镇，距离首府戈梅利290公里的普里皮亚季河左岸，距离莫济里89公里，由戈梅利州负责管辖，2011年人口10,460。",
+  "stats": {
+    "人口": "10,460 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "彼得里科夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%E9%87%8C%E7%A7%91%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-016",
+  "name": "哈尔登",
+  "alias": "Halden",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    11.4971,
+    59.0866
+  ],
+  "status": "草稿",
+  "summary": "哈尔登（，，旧称 或 ）是挪威东福尔郡的市镇，行政中心为哈尔登镇。市镇面积为642平方公里，人口数量为31,175人（2019年），人口密度为每平方公里46人。",
+  "stats": {
+    "面积": "642 平方千米",
+    "人口": "31,175 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "哈尔登 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E7%99%BB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

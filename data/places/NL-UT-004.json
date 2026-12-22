@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-UT-004",
+  "name": "宾斯霍滕",
+  "alias": "Bunschoten",
+  "level": "city",
+  "parent": "NL-UT",
+  "center": [
+    5.3581,
+    52.2423
+  ],
+  "status": "草稿",
+  "summary": "宾斯霍滕（）是荷兰的一个市镇，位于荷兰中部，阿默斯福特以北7公里处。该市在行政区划上属于乌得勒支省。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "宾斯霍滕 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%BE%E6%96%AF%E9%9C%8D%E6%BB%95",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-RP-022",
+  "name": "葡萄酒之路上的诺伊施塔特",
+  "alias": "Neustadt an der Weinstraße, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-RP",
+  "center": [
+    8.1522,
+    49.3419
+  ],
+  "status": "草稿",
+  "summary": "葡萄酒之路旁诺伊施塔特（）是德国莱茵兰-普法尔茨州的非县辖城市，位于普法尔茨州葡萄酒之路（Weinstraße）中部，是德国葡萄酒的酿造中心之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "葡萄酒之路旁诺伊施塔特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E9%85%92%E4%B9%8B%E8%B7%AF%E6%97%81%E8%AF%BA%E4%BC%8A%E6%96%BD%E5%A1%94%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

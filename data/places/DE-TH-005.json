@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-TH-005",
+  "name": "格拉",
+  "alias": "Gera, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-TH",
+  "center": [
+    12.0827,
+    50.894
+  ],
+  "status": "草稿",
+  "summary": "格拉（，）是德国图林根州的非县辖城市，曾是的县治与东德时期格拉区的首府，面积152.19平方千米，人口为人。",
+  "stats": {
+    "面积": "152.19 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

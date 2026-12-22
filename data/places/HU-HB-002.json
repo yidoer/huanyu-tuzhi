@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-HB-002",
+  "name": "拜赖焦新村区",
+  "alias": "Berettyóújfalu",
+  "level": "city",
+  "parent": "HU-HB",
+  "center": [
+    21.535,
+    47.1276
+  ],
+  "status": "草稿",
+  "summary": "拜赖焦新村区（），是匈牙利豪伊杜-比豪尔州的一个区，总面积1,073.90平方公里，总人口44,995人（2011年），人口密度42人/平方公里。",
+  "stats": {
+    "面积": "1,074 平方千米",
+    "人口": "44,995 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "拜赖焦新村区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E8%B5%96%E7%84%A6%E6%96%B0%E6%9D%91%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-03-003",
+  "name": "贝洛斯拉夫",
+  "alias": "Beloslav",
+  "level": "city",
+  "parent": "BG-03",
+  "center": [
+    27.7239,
+    43.1847
+  ],
+  "status": "草稿",
+  "summary": "贝洛斯拉夫（）是保加利亚的城镇，位于该国东部，距离首府瓦尔纳19公里，由瓦尔纳州负责管辖，海拔高度74米，是该国的交通和工业中心，2009年人口7,937。",
+  "stats": {
+    "人口": "7,937 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贝洛斯拉夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E6%B4%9B%E6%96%AF%E6%8B%89%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

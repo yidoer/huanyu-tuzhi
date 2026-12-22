@@ -1,0 +1,43 @@
+{
+  "adcode": "FI-17-014",
+  "name": "波里",
+  "alias": "Pori",
+  "level": "city",
+  "parent": "FI-17",
+  "center": [
+    22.0209,
+    61.5903
+  ],
+  "status": "草稿",
+  "summary": "波里（，）是芬兰萨塔昆塔区的一座城市，位于科凯迈基河注入波的尼亚湾处。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%87%8C",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

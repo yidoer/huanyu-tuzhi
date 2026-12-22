@@ -1,0 +1,62 @@
+{
+  "adcode": "LI-10",
+  "name": "特里森贝格",
+  "alias": "Triesenberg",
+  "level": "province",
+  "parent": "438",
+  "center": [
+    9.5744,
+    47.1199
+  ],
+  "status": "草稿",
+  "summary": "列支敦士登中部的市镇，面积 29.8 平方千米，2020 年 6 月人口 2,642，平均海拔由 884 米至 1000 米不等，属高地选区。14 世纪由移民建立，居民保有一种独特方言。",
+  "stats": {
+    "面积": "29.8 平方千米",
+    "人口": "2,642（2020 年 6 月）",
+    "海拔": "884—1000 米",
+    "邮编": "9497"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "特里森贝格于 14 世纪由移民建立，这些移民及其后代都会说一种独特的方言，特里森贝格市政府也积极鼓励这种方言。除当地方言外，居民亦使用标准德语以及阿勒曼尼语。",
+  "timeline": [
+    {
+      "period": "14 世纪",
+      "event": "特里森贝格由移民建立，其后代保有一种独特方言。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E6%A3%AE%E8%B4%9D%E6%A0%BC"
+    }
+  ],
+  "layout": "东部为阿尔卑斯山，西部为广大的莱茵河冲积平原。市镇包括 8 个村落：加夫莱、马尔本、马塞沙、罗滕博登、锡卢姆、施泰格、叙卡、旺格贝格。马尔本是列支敦士登国内唯一的滑雪场，离奥地利边界不远。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "马尔本滑雪场",
+      "level": "滑雪场",
+      "where": "特里森贝格市镇马尔本",
+      "desc": "列支敦士登国内唯一的滑雪场，离奥地利边界不远。",
+      "source": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E6%A3%AE%E8%B4%9D%E6%A0%BC"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LIE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LIE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特里森贝格 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E6%A3%AE%E8%B4%9D%E6%A0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

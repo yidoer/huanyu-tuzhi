@@ -1,0 +1,99 @@
+{
+  "adcode": "UA-61",
+  "name": "捷尔诺波尔州",
+  "alias": "Ternopil Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    25.6481,
+    49.4019
+  ],
+  "status": "草稿",
+  "summary": "捷尔诺波尔州位于乌克兰西部，又按乌克兰语名译为泰尔诺皮尔州，面积 13,823 平方公里，州府捷尔诺波尔，位于德涅斯特河的支流塞雷特河河畔。该州是乌克兰最小的地区之一，但已发现超过 100 个洞穴，并有 34 座城堡。",
+  "stats": {
+    "州府": "捷尔诺波尔",
+    "面积": "13,823 平方公里（第 22 位）",
+    "人口": "1,052,312（2021 年，第 23 位）",
+    "别名": "泰尔诺皮尔州"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该地原属奥匈帝国加利西亚的一部分，第一次世界大战后归波兰，1939 年成为苏联一部分。\n\n这个州是在第二次世界大战期间创建的，当时纳粹德国和后来的苏联入侵波兰。由于该地区的波兰国家政策（安抚行动），许多人首先赞成苏联入侵东加利西亚；不久之后，苏维埃安全机构开始了猎巫，许多当地人口不分种族背景被流放到西伯利亚。1939 年 12 月 4 日，西乌克兰的省份划分被废除，并被现有的苏维埃行政区划所取代，捷尔诺波尔州（原来的塔诺波尔州）主要是基于塔诺波尔省和沃伦省的南部成立。",
+  "timeline": [
+    {
+      "period": "第一次世界大战后",
+      "event": "该地归波兰。",
+      "source": "https://zh.wikipedia.org/wiki/捷尔诺波尔州"
+    },
+    {
+      "period": "1939年",
+      "event": "该地成为苏联一部分。",
+      "source": "https://zh.wikipedia.org/wiki/捷尔诺波尔州"
+    },
+    {
+      "period": "1939年12月4日",
+      "event": "西乌克兰的省份划分被废除，捷尔诺波尔州（原塔诺波尔州）基于塔诺波尔省和沃伦省南部成立。",
+      "source": "https://zh.wikipedia.org/wiki/捷尔诺波尔州"
+    }
+  ],
+  "layout": "2020 年 7 月 18 日乌克兰行政区划改革后，捷尔诺波尔州划分为 3 个区：克雷梅内茨区、捷尔诺波尔区、乔尔特基夫区，每个区再划分为若干市镇。2020 年 7 月前，捷尔诺波尔州划分为 17 个区和 1 个州辖市。该地区的自然奇观之一是其洞穴综合体：虽然捷尔诺波尔州是乌克兰最小的地区之一，但到目前为止已经发现了超过 100 个洞穴，科学家认为这只是该地区所有可能洞穴的 20%；最大的洞穴是 Optymistychna 洞穴，总长度为 230 公里，在欧亚大陆各个洞穴之间排在世界第五名。该地区有 20% 的土地是黑钙土，德涅斯特峡谷穿过这里，被认为是乌克兰长达 250 公里的特殊地景之一。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "兹巴拉日城堡",
+      "level": "城堡",
+      "where": "兹巴拉日",
+      "desc": "该州 34 座城堡中最著名的一座，其防御工事单独扩大了 16 公顷；1649 年夏天城堡是博格丹·赫梅利尼茨基军队与波兰立陶宛联邦军队之间对峙的中心，这些事件后来被亨利克·显克微支的小说《火与剑》所描述。",
+      "source": "https://zh.wikipedia.org/wiki/捷尔诺波尔州"
+    },
+    {
+      "name": "Optymistychna 洞穴",
+      "level": "洞穴",
+      "where": "州境内",
+      "desc": "该州最大的洞穴，总长度 230 公里，在欧亚大陆各个洞穴之间排在世界第五名。",
+      "source": "https://zh.wikipedia.org/wiki/捷尔诺波尔州"
+    },
+    {
+      "name": "德涅斯特峡谷",
+      "level": "峡谷",
+      "where": "州境南部",
+      "desc": "德涅斯特峡谷穿过该州，被认为是乌克兰长达 250 公里的特殊地景之一。",
+      "source": "https://zh.wikipedia.org/wiki/捷尔诺波尔州"
+    }
+  ],
+  "people": [
+    {
+      "name": "博格丹·赫梅利尼茨基",
+      "era": "17世纪",
+      "note": "1649 年夏天，兹巴拉日城堡是其军队与波兰立陶宛联邦军队对峙的中心。",
+      "source": "https://zh.wikipedia.org/wiki/捷尔诺波尔州"
+    },
+    {
+      "name": "亨利克·显克微支",
+      "era": "19世纪至20世纪初",
+      "note": "波兰诺贝尔奖获得者，其小说《火与剑》描述了 1649 年兹巴拉日城堡的对峙事件。",
+      "source": "https://zh.wikipedia.org/wiki/捷尔诺波尔州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "捷尔诺波尔州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/捷尔诺波尔州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

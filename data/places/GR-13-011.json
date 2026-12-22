@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-13-011",
+  "name": "拉里萨",
+  "alias": "Larissa",
+  "level": "city",
+  "parent": "GR-13",
+  "center": [
+    22.2894,
+    39.597
+  ],
+  "status": "草稿",
+  "summary": "拉里萨（）是希腊色萨利大区拉里萨专区的市镇，为所属大区及专区的首府，也是大区内的最大城市。拉里萨是希腊重要的商业和工业中心，也是国内的交通枢纽，有道路和铁路连接港口沃洛斯、塞萨洛尼基及雅典。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "拉里萨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E9%87%8C%E8%90%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

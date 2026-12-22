@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-MV-008",
+  "name": "罗斯托克",
+  "alias": "Rostock, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-MV",
+  "center": [
+    12.1409,
+    54.1471
+  ],
+  "status": "草稿",
+  "summary": "汉萨城罗斯托克（德语：Hansestadt Rostock）位于德国北部，人口接近20万，是梅克伦堡-前波美拉尼亚州最大的城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗斯托克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%96%AF%E6%89%98%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

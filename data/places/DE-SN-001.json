@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-SN-001",
+  "name": "包岑县",
+  "alias": "Bautzen",
+  "level": "city",
+  "parent": "DE-SN",
+  "center": [
+    14.231,
+    51.2689
+  ],
+  "status": "草稿",
+  "summary": "包岑县（）是德国萨克森自由州面积最大的一个县，位于该州东部，县治为包岑。2008年由原包岑县、卡门茨县和霍耶斯韦达合并而成。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "包岑县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%85%E5%B2%91%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

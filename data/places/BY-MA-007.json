@@ -1,0 +1,46 @@
+{
+  "adcode": "BY-MA-007",
+  "name": "格卢斯克",
+  "alias": "Hlusk",
+  "level": "city",
+  "parent": "BY-MA",
+  "center": [
+    28.6864,
+    52.8911
+  ],
+  "status": "草稿",
+  "summary": "格卢斯克区（；）是白俄罗斯东部莫吉廖夫州的一个区，行政中心为，面积1,335.44平方公里，2009年人口16,457，人口密度每平方公里12.32人。",
+  "stats": {
+    "面积": "1,335 平方千米",
+    "人口": "16,457 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "格盧斯克區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E7%9B%A7%E6%96%AF%E5%85%8B%E5%8D%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

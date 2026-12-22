@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BB-006",
+  "name": "奥得河畔法兰克福",
+  "alias": "Frankfurt (Oder), Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BB",
+  "center": [
+    14.4903,
+    52.3248
+  ],
+  "status": "草稿",
+  "summary": "奥得河畔法兰克福（，）是位于奥得河西岸，勃兰登堡州东部的一个非县辖城市。位于奥得河对岸的波兰城市斯武比采曾经是该市的一个区，在第二次世界大战以后因为德波边界奥得河-尼斯河线而设市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥得河畔法兰克福 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%BE%97%E6%B2%B3%E7%95%94%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

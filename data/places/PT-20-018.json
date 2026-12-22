@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-20-018",
+  "name": "坎普自由镇",
+  "alias": "Vila Franca do Campo",
+  "level": "city",
+  "parent": "PT-20",
+  "center": [
+    -25.4133,
+    37.7496
+  ],
+  "status": "草稿",
+  "summary": "坎普自由镇（，）是葡萄牙亚速尔自治区的市镇，位于亚速尔群岛的圣米格尔岛中南部。始建于1472年。市镇面积为77.97平方公里，2011年人口数量为10,323人。",
+  "stats": {
+    "面积": "77.97 平方千米",
+    "人口": "10,323 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "坎普自由镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9D%8E%E6%99%AE%E8%87%AA%E7%94%B1%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,65 @@
+{
+  "adcode": "SI-189",
+  "name": "特尔博夫列",
+  "alias": "Trbovlje",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.05,
+    46.1412
+  ],
+  "status": "草稿",
+  "summary": "特尔博夫列是斯洛文尼亚特尔博夫列市镇的城市及其行政中心，位于斯洛文尼亚中部萨瓦河谷萨瓦河左岸小支流的山谷中。德语称 Trifail（特里法伊尔）。",
+  "stats": {
+    "面积": "10.2 平方公里",
+    "人口": "13822（2020年）",
+    "海拔": "307 米",
+    "邮编": "1420"
+  },
+  "climate": {
+    "柯本气候分类": "Cfb（温带海洋性气候）"
+  },
+  "admin": "",
+  "history": "特尔博夫列以其悠久的煤炭开采历史而闻名，也以特尔博夫列发电站而闻名，该发电站是欧盟最高的360米烟囱所在地。",
+  "timeline": [],
+  "layout": "",
+  "customs": "斯洛文尼亚工业乐团 Laibach 起源于特尔博夫列。当地很大一部分民众将自己描述为无神论者，比例排在第三位，仅次于天主教徒与「不回应」者。",
+  "sights": [
+    {
+      "name": "特尔博夫列博物馆",
+      "level": "博物馆",
+      "where": "特尔博夫列",
+      "desc": "斯洛文尼亚语称 Zasavski Muzej Trbovlje，有很大一部分专门介绍当地的采矿历史。",
+      "source": "https://zh.wikipedia.org/wiki/特爾博夫列"
+    },
+    {
+      "name": "特尔博夫列发电站",
+      "level": "工业遗产",
+      "where": "特尔博夫列",
+      "desc": "以拥有欧盟最高的360米烟囱而闻名。",
+      "source": "https://zh.wikipedia.org/wiki/特爾博夫列"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "特尔博夫列",
+      "url": "https://zh.wikipedia.org/wiki/特爾博夫列",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

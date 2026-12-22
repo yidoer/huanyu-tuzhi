@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-05-027",
+  "name": "维索科",
+  "alias": "Općina Visoko",
+  "level": "city",
+  "parent": "HR-05",
+  "center": [
+    16.3251,
+    46.0832
+  ],
+  "status": "草稿",
+  "summary": "维索科（）是波斯尼亚和黑塞哥维那实体之一波黑联邦泽尼察-多博伊州的城市及市镇，位于波黑中部，泽尼察市和萨拉热窝市之间。市镇面积为230.8平方公里，2013年人口数量为39,938人，其中11,205人居住在同名中心城区。",
+  "stats": {
+    "面积": "230.8 平方千米",
+    "人口": "39,938 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "维索科 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E7%B4%A2%E7%A7%91",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

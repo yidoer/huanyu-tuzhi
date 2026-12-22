@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-1-006",
+  "name": "滨湖新锡德尔县",
+  "alias": "Neusiedl am See",
+  "level": "city",
+  "parent": "AT-1",
+  "center": [
+    16.9183,
+    47.8816
+  ],
+  "status": "草稿",
+  "summary": "滨湖新锡德尔县（）是奥地利布尔根兰州所辖的一个县。总面积1038.7平方公里，总人口51730，人口密度50人/平方公里（2001年）。",
+  "stats": {
+    "面积": "1,039 平方千米",
+    "人口": "51,730 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "滨湖新锡德尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%BB%A8%E6%B9%96%E6%96%B0%E9%94%A1%E5%BE%B7%E5%B0%94%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

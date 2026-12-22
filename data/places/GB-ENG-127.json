@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-127",
+  "name": "萨里郡",
+  "alias": "Surrey",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -0.4212,
+    51.2481
+  ],
+  "status": "草稿",
+  "summary": "萨里郡（），英格兰东南部的郡。是个历史悠久也是伦敦四周诸郡之一。泰晤士河流经萨里后，向东北流向大伦敦。以人口计算，沃金是第1大镇，吉尔福德是第2大镇，泰晤士河畔沃尔顿是第3大镇，坎伯利是第4大镇；",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨里郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E9%87%8C%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

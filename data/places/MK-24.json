@@ -1,0 +1,47 @@
+{
+  "adcode": "MK-24",
+  "name": "加齐巴巴市镇",
+  "alias": "Gazi Baba",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.5151,
+    42.0322
+  ],
+  "status": "草稿",
+  "summary": "加齐巴巴市镇是北马其顿的一个市镇，为组成首都斯科普里市的 10 个市镇之一。市镇总面积 110.86 平方公里，2020 年人口 72,576 人，位于斯科普里市域东部。",
+  "stats": {
+    "面积": "110.86 平方公里",
+    "人口": "72,576（2020 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇为组成首都斯科普里市的 10 个市镇之一，位于斯科普里市域东部。条目所列相邻单位为：南临彼得罗韦茨市镇、斯图代尼查尼市镇和艾罗德龙市镇，西接岑塔尔市镇、查伊尔市镇和布泰尔市镇，东北面是利普科沃市镇，东邻阿拉契诺沃市镇和伊林登市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "加齐巴巴市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/加齊巴巴市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Gazi Baba"
+}

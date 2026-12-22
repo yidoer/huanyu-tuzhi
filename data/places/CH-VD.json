@@ -1,0 +1,165 @@
+{
+  "adcode": "CH-VD",
+  "name": "Vaud",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    6.6587,
+    46.5714
+  ],
+  "status": "草稿",
+  "summary": "瑞士西部罗曼地（法语区）的一个州，首府与最大城市均为洛桑，1803 年 2 月 19 日加入瑞士联邦。面积 3,212 平方千米，2017 年 12 月 31 日人口 793,129，是瑞士面积第四大、人口第三多的州，官方语言为法语。",
+  "stats": {
+    "首府": "洛桑",
+    "面积": "3,212 平方千米",
+    "人口": "793,129（2017 年 12 月 31 日）",
+    "加入联邦": "1803 年",
+    "官方语言": "法语"
+  },
+  "climate": {
+    "年平均最高气温": "约 14°C",
+    "年平均最低气温": "约 6°C",
+    "年降水量": "1,100–1,200 毫米，年平均雨日 104 天"
+  },
+  "admin": "",
+  "history": "沃州在拿破仑调停时期才首次形成今天的版图，并于 1803 年 2 月 19 日加入瑞士联邦。加入联邦之时，沃州人口为 144,507，仅次于伯尔尼州和苏黎世州；当时居民多数从事农业并生活在农村地区，只有 42% 的人口居住在日内瓦湖地区，今天这一比例为 70%。\n\n沃州之名可追溯到史前德语中的 Wald 一词，意为树木繁茂的地方；法语名 Vaud 则源自把史前德语中 l 的发音元音化，并将 a 与 l 形成的双元音变为法兰克-普罗旺斯语的单元音。1850 年以后，沃州人口增长了三倍多，从不到 20 万增加到 70 多万；1960 年至 2013 年间，约 10 万名外国人在沃州获得瑞士国籍。",
+  "timeline": [
+    {
+      "period": "1803年2月19日",
+      "event": "沃州加入瑞士联邦；其今天的版图在拿破仑调停时期首次形成。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    },
+    {
+      "period": "1850年以后",
+      "event": "沃州人口增长了三倍多，从不到 20 万增加到 70 多万。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    },
+    {
+      "period": "1960–2013年",
+      "event": "约 10 万名外国人在沃州获得瑞士国籍；2007 年至 2011 年间入籍的居民有 40% 在瑞士出生。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    },
+    {
+      "period": "2002年",
+      "event": "沃州旅游业收入为 45.6 亿瑞士法郎，旅游业从业人数超过 22,510，占该州总工作岗位的 8.6%。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    }
+  ],
+  "layout": "位于瑞士西部，南至日内瓦湖，北到纳沙泰尔湖；西北与法国安省、汝拉省和杜省交界，西南与日内瓦州接壤，东南与瓦莱州毗邻，东部与弗里堡州和伯尔尼州相接，东北与纳沙泰尔州接壤，并以日内瓦湖为界与法国上萨瓦省接壤。全州地跨汝拉山、瑞士高原与阿尔卑斯山三大地形区，瑞士只有沃州与伯尔尼州如此；最高点位于迪亚布勒雷峰，最低点位于日内瓦湖（海拔 372 米）。湖泊占全州面积 12.23%（393 平方公里），河流与小溪占 0.29%（9.4 平方公里）。首府洛桑人口 138,905，为州内人口最多的城市，其后是沃韦与蒙特勒（46,401 人）、埃格勒（37,100 人）和伊韦尔东（30,143 人）。州议会实行一院制，由 150 名议员组成；州政府由 7 名成员组成；瑞士联邦最高法院设于洛桑。",
+  "customs": "沃州旅游业发达，日内瓦湖北岸洛桑与蒙特勒之间的东段因气候适宜、风景优美加上度假设施完善，被誉为瑞士的里维埃拉。东南的拉韦-莫尔克勒拥有瑞士温度最高的温泉之一，水温高达 69℃；纳沙泰尔湖边的伊韦尔东是著名的温泉疗养中心，其含硫泉水自罗马时代享誉至今。",
+  "sights": [
+    {
+      "name": "洛桑",
+      "level": "州首府",
+      "where": "日内瓦湖北岸",
+      "desc": "沃州首府与人口最多的城市（138,905 人），州内经济中心，第三产业占比约 72%，瑞士联邦最高法院亦设于此。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    },
+    {
+      "name": "蒙特勒",
+      "level": "度假城市",
+      "where": "日内瓦湖畔",
+      "desc": "与沃韦同为州内人口次多的城市（46,401 人），属日内瓦湖东段气候宜人、度假设施完善的旅游区。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    },
+    {
+      "name": "沃韦",
+      "level": "城市",
+      "where": "日内瓦湖畔",
+      "desc": "州内人口次多的城市之一（与蒙特勒合计 46,401 人），世界最大的食品集团雀巢总部设于此。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    },
+    {
+      "name": "拉沃葡萄园梯田",
+      "level": "葡萄园梯田",
+      "where": "日内瓦湖北岸，洛桑与蒙特勒之间",
+      "desc": "日内瓦湖北岸的葡萄园梯田，是州内最著名的旅游景观之一。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    },
+    {
+      "name": "汝拉山谷",
+      "level": "山谷",
+      "where": "州境西北部汝拉山",
+      "desc": "瑞士钟表业的发祥地，是瑞士手工手表制造的中心。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    },
+    {
+      "name": "拉韦-莫尔克勒",
+      "level": "温泉",
+      "where": "州境东南部",
+      "desc": "拥有瑞士温度最高的温泉之一，水温高达 69℃。",
+      "source": "https://zh.wikipedia.org/wiki/沃州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-VD-001",
+      "name": "Aigle"
+    },
+    {
+      "adcode": "CH-VD-002",
+      "name": "Broye-Vully"
+    },
+    {
+      "adcode": "CH-VD-003",
+      "name": "Gros-de-Vaud"
+    },
+    {
+      "adcode": "CH-VD-004",
+      "name": "Jura-North Vaudois"
+    },
+    {
+      "adcode": "CH-VD-005",
+      "name": "洛桑"
+    },
+    {
+      "adcode": "CH-VD-006",
+      "name": "Lavaux-Oron"
+    },
+    {
+      "adcode": "CH-VD-007",
+      "name": "莫尔日"
+    },
+    {
+      "adcode": "CH-VD-008",
+      "name": "尼永"
+    },
+    {
+      "adcode": "CH-VD-009",
+      "name": "Ouest lausannois"
+    },
+    {
+      "adcode": "CH-VD-010",
+      "name": "Pays-d'Enhaut"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沃州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

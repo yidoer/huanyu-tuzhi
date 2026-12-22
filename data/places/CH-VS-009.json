@@ -1,0 +1,43 @@
+{
+  "adcode": "CH-VS-009",
+  "name": "拉龙",
+  "alias": "Raron",
+  "level": "city",
+  "parent": "CH-VS",
+  "center": [
+    8.0954,
+    46.3636
+  ],
+  "status": "草稿",
+  "summary": "拉龙（德语：、法语：、意大利语：）是瑞士瓦莱州的一座市镇，人口1896（2002年）。诗人赖纳·马利亚·里尔克安葬在拉龙一处教堂的墓地中。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉龙 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E9%BE%99",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

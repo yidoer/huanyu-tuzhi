@@ -1,0 +1,101 @@
+{
+  "adcode": "BG-03",
+  "name": "瓦尔纳州",
+  "alias": "Varna",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    27.5813,
+    43.1875
+  ],
+  "status": "草稿",
+  "summary": "瓦尔纳州位于保加利亚东部黑海沿岸。全州面积 3,820 平方公里，2006 年人口 496,768 人，人口密度约每平方公里 130 人。州府瓦尔纳，下分 12 个市镇，居民大多信奉东正教。",
+  "stats": {
+    "首府": "瓦尔纳",
+    "面积": "3,820 平方公里",
+    "人口": "496,768（2006 年）",
+    "市镇": "12 个",
+    "车牌省码": "B"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚东部黑海沿岸，面积 3,820 平方公里，人口密度每平方公里 130 人，下设 12 个市镇，州府为瓦尔纳。条目所载时区为欧洲东部时间（UTC+2，夏令时 UTC+3），车牌省码为 B。",
+  "customs": "该州大多数居民信奉东正教。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-03-001",
+      "name": "Aksakovo"
+    },
+    {
+      "adcode": "BG-03-002",
+      "name": "Avren"
+    },
+    {
+      "adcode": "BG-03-003",
+      "name": "贝洛斯拉夫"
+    },
+    {
+      "adcode": "BG-03-005",
+      "name": "德尔戈波尔"
+    },
+    {
+      "adcode": "BG-03-006",
+      "name": "代夫尼亚"
+    },
+    {
+      "adcode": "BG-03-007",
+      "name": "下奇夫利克"
+    },
+    {
+      "adcode": "BG-03-008",
+      "name": "Provadiya"
+    },
+    {
+      "adcode": "BG-03-009",
+      "name": "苏沃罗沃"
+    },
+    {
+      "adcode": "BG-03-010",
+      "name": "沃尔奇多尔"
+    },
+    {
+      "adcode": "BG-03-011",
+      "name": "瓦尔纳"
+    },
+    {
+      "adcode": "BG-03-012",
+      "name": "韦特里诺"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "瓦尔纳州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/瓦尔纳州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

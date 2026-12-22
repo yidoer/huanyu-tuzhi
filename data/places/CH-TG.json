@@ -1,0 +1,89 @@
+{
+  "adcode": "CH-TG",
+  "name": "Thurgau",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    9.0929,
+    47.5687
+  ],
+  "status": "草稿",
+  "summary": "瑞士北部的一个州，首府弗劳恩费尔德，北以莱茵河为界与德国、奥地利相邻，南接圣加仑州，西邻苏黎世州与沙夫豪森州。面积 991 平方千米，2006 年人口 235,764，多数居民讲德语，约三分之二信奉新教。",
+  "stats": {
+    "首府": "弗劳恩费尔德",
+    "面积": "991 平方千米",
+    "人口": "235,764（2006 年）",
+    "加入联邦": "1803 年",
+    "官方语言": "德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境北以莱茵河为界，与德国及奥地利相邻，南接圣加仑州，西邻苏黎世州与沙夫豪森州。多数居民的主要语言是德语。",
+  "customs": "约三分之二的人口信仰新教，其余大多是天主教徒。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-TG-001",
+      "name": "阿尔邦"
+    },
+    {
+      "adcode": "CH-TG-002",
+      "name": "比绍夫斯采尔"
+    },
+    {
+      "adcode": "CH-TG-003",
+      "name": "博登湖"
+    },
+    {
+      "adcode": "CH-TG-004",
+      "name": "迪森霍芬"
+    },
+    {
+      "adcode": "CH-TG-005",
+      "name": "弗劳恩费尔德"
+    },
+    {
+      "adcode": "CH-TG-006",
+      "name": "克罗伊茨林根"
+    },
+    {
+      "adcode": "CH-TG-007",
+      "name": "施泰克博恩"
+    },
+    {
+      "adcode": "CH-TG-008",
+      "name": "魏恩费尔登"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "图尔高州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/图尔高州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

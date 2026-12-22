@@ -1,0 +1,45 @@
+{
+  "adcode": "BG-23-010",
+  "name": "戈代奇",
+  "alias": "Godech",
+  "level": "city",
+  "parent": "BG-23",
+  "center": [
+    23.0462,
+    43.0691
+  ],
+  "status": "草稿",
+  "summary": "戈代奇（）是保加利亚西部索菲亚州戈代奇市镇的城镇及行政中心，距离首都索菲亚50公里，毗邻与塞尔维亚接壤的边境，位于塞尔维亚以东20公里，海拔高度692米，受大陆性气候影响，2006年人口4,663，居民主要信奉东正教。",
+  "stats": {
+    "人口": "4,663 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "戈代奇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%88%88%E4%BB%A3%E5%A5%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

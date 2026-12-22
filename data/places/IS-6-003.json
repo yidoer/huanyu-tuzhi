@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-6-003",
+  "name": "埃亚峡湾乡",
+  "alias": "Eyjafjarðarsveit",
+  "level": "city",
+  "parent": "IS-6",
+  "center": [
+    -18.1947,
+    65.3032
+  ],
+  "status": "草稿",
+  "summary": "埃亚峡湾乡（）是冰岛东北区的市镇。市镇面积为1,775平方公里，人口数量为1,171人（2023年）。该市镇大部分位于内陆，其北部顶端与埃亚峡湾接壤。",
+  "stats": {
+    "面积": "1,775 平方千米",
+    "人口": "1,171 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃亚峡湾乡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E4%BA%9A%E5%B3%A1%E6%B9%BE%E4%B9%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

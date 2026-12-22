@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-14-004",
+  "name": "蓬特韦德拉省",
+  "alias": "Pontevedra",
+  "level": "city",
+  "parent": "ES-14",
+  "center": [
+    -8.461,
+    42.4357
+  ],
+  "status": "草稿",
+  "summary": "蓬特韦德拉省（西班牙语：Provincia de Pontevedra）为西班牙西北部的一个省份，位于加利西亚自治区的西南部。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蓬特韋德拉省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%93%AC%E7%89%B9%E9%9F%8B%E5%BE%B7%E6%8B%89%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

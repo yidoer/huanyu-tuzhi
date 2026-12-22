@@ -1,0 +1,46 @@
+{
+  "adcode": "BY-BR-009",
+  "name": "科布林",
+  "alias": "Kobryn",
+  "level": "city",
+  "parent": "BY-BR",
+  "center": [
+    24.5091,
+    52.1583
+  ],
+  "status": "草稿",
+  "summary": "科布林（；）是白俄罗斯布列斯特州科布林区内的城市及该区的行政中心。该市位于州府布列斯特以东52公里，始建于1494年，面积26平方公里，海拔高度485英尺，2008年人口2000。",
+  "stats": {
+    "面积": "26 平方千米",
+    "人口": "2,000 人（2008年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科布林 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%B8%83%E6%9E%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

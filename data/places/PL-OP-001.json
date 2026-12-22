@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-OP-001",
+  "name": "奥波莱",
+  "alias": "Opole",
+  "level": "city",
+  "parent": "PL-OP",
+  "center": [
+    17.9177,
+    50.6794
+  ],
+  "status": "草稿",
+  "summary": "奥波莱（，；；）是位于波兰西南部奥得河畔的一座城市，也是奥波莱省的首府，人口约12万。市内有多个铁路车站，有通往卡托维兹和华沙等城市的列车，是重要的工业都市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥波莱 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%B3%A2%E8%8E%B1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

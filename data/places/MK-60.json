@@ -1,0 +1,46 @@
+{
+  "adcode": "MK-60",
+  "name": "Rankovtse",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.136,
+    42.2088
+  ],
+  "status": "草稿",
+  "summary": "兰科夫采市镇是北马其顿的一个市镇，市镇总面积 240.71 平方公里，2002 年人口 4,144 人。市镇北接塞尔维亚，东临克里瓦帕兰卡市镇，南毗克拉托沃市镇，西邻旧纳戈里查内市镇。",
+  "stats": {
+    "面积": "240.71 平方公里",
+    "人口": "4,144（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇北接塞尔维亚。条目所列相邻单位为：北接塞尔维亚，东临克里瓦帕兰卡市镇，南毗克拉托沃市镇，西邻旧纳戈里查内市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "兰科夫采市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蘭科夫采市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

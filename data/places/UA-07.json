@@ -1,0 +1,65 @@
+{
+  "adcode": "UA-07",
+  "name": "沃伦州",
+  "alias": "Volyn Oblast",
+  "level": "province",
+  "parent": "804",
+  "center": [
+    24.8705,
+    51.1909
+  ],
+  "status": "草稿",
+  "summary": "沃伦州位于乌克兰西北部，州府为卢茨克，与波兰、白俄罗斯接壤。全州面积 20,143 平方公里，2022 年人口 1,021,356 人。该州原属基辅罗斯，1939 年根据《苏德互不侵犯条约》被苏联吞并。",
+  "stats": {
+    "州府": "卢茨克",
+    "面积": "20,143 平方公里",
+    "人口": "1,021,356（2022 年）",
+    "面积排名": "第 20 位",
+    "人口排名": "第 24 位"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "沃伦原本属基辅罗斯，先后被加利西亚-沃伦公国、立陶宛、波兰立陶宛联邦统治。1795 年改属俄罗斯帝国，第一次世界大战后归波兰。1939 年根据《苏德互不侵犯条约》被苏联吞并，苏联时期称沃伦自治州。",
+  "timeline": [
+    {
+      "period": "1795年",
+      "event": "沃伦改属俄罗斯帝国。",
+      "source": "https://zh.wikipedia.org/wiki/沃伦州"
+    },
+    {
+      "period": "第一次世界大战后",
+      "event": "沃伦归波兰。",
+      "source": "https://zh.wikipedia.org/wiki/沃伦州"
+    },
+    {
+      "period": "1939年",
+      "event": "根据《苏德互不侵犯条约》，沃伦被苏联吞并，苏联时期称沃伦自治州。",
+      "source": "https://zh.wikipedia.org/wiki/沃伦州"
+    }
+  ],
+  "layout": "2020 年乌克兰行政区划改革后，沃伦州划分为 4 个区：沃洛德米尔区（2558.2 平方公里、11 个市镇）、卡明-卡希尔斯基区（4693.4 平方公里、5 个市镇）、科韦利区（7647.9 平方公里、23 个市镇）、卢茨克区（5247.8 平方公里、15 个市镇），每个区再下分为若干市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen UKR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/UKR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃伦州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/沃伦州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

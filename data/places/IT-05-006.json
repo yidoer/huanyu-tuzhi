@@ -1,0 +1,45 @@
+{
+  "adcode": "IT-05-006",
+  "name": "皮亚琴察省",
+  "alias": "Piacenza",
+  "level": "city",
+  "parent": "IT-05",
+  "center": [
+    9.6205,
+    44.8673
+  ],
+  "status": "草稿",
+  "summary": "皮亚琴察省（）是意大利艾米利亚-罗马涅大区的一个省，首府皮亚琴察，2001年人口263,855。",
+  "stats": {
+    "人口": "263,855 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "皮亚琴察省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E4%BA%9A%E7%90%B4%E5%AF%9F%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

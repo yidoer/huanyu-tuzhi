@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-34",
+  "name": "多布罗瓦-波尔霍夫格拉代茨市镇",
+  "alias": "Dobrova-Polhov Gradec",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.3114,
+    46.0618
+  ],
+  "status": "草稿",
+  "summary": "多布罗瓦-波尔霍夫格拉代茨市镇（），是斯洛文尼亚的一个市镇，行政中心为多布罗瓦。市镇面积为117.5平方公里，2002年人口数量为6,691人。",
+  "stats": {
+    "面积": "117.5 平方千米",
+    "人口": "6,691 人（2002年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "多布罗瓦-波尔霍夫格拉代茨市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%B8%83%E7%BD%97%E7%93%A6-%E6%B3%A2%E5%B0%94%E9%9C%8D%E5%A4%AB%E6%A0%BC%E6%8B%89%E4%BB%A3%E8%8C%A8%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Dobrova-Polhov Gradec"
+}

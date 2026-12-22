@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-09-013",
+  "name": "坎达诺斯-塞利诺",
+  "alias": "Kantanos-Selino",
+  "level": "city",
+  "parent": "GR-09",
+  "center": [
+    23.7361,
+    35.2993
+  ],
+  "status": "草稿",
+  "summary": "坎达诺斯-塞利诺（）是希腊克里特大区哈尼亚专区的一个市镇，位于克里特岛西南角。行政中心为。市镇面积为376.3平方公里，2011年人口数量为5,431人。",
+  "stats": {
+    "面积": "376.3 平方千米",
+    "人口": "5,431 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "坎达诺斯-塞利诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9D%8E%E8%BE%BE%E8%AF%BA%E6%96%AF-%E5%A1%9E%E5%88%A9%E8%AF%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

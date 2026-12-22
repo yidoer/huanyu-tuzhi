@@ -1,0 +1,45 @@
+{
+  "adcode": "IT-14-002",
+  "name": "努奥罗省",
+  "alias": "Nuoro",
+  "level": "city",
+  "parent": "IT-14",
+  "center": [
+    9.3691,
+    40.1819
+  ],
+  "status": "草稿",
+  "summary": "努奥罗省（；）是意大利撒丁大区的一个省，省会努奥罗。面积3990.51平方公里，人口为人。该省下辖53个市镇。努奥罗省成立于1927年。",
+  "stats": {
+    "面积": "3,991 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "努奥罗省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8A%AA%E5%A5%A5%E7%BD%97%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

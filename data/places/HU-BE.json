@@ -1,0 +1,92 @@
+{
+  "adcode": "HU-BE",
+  "name": "贝凯什",
+  "alias": "Békés",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    20.9931,
+    46.7283
+  ],
+  "status": "草稿",
+  "summary": "贝凯什州位于匈牙利东南部，与罗马尼亚接壤，首府贝凯什乔包。全州面积 5,630 平方公里，人口 351,148（2015 年）。下辖 9 个区，市镇方面设 1 个州级市、21 个镇、8 个大村和 45 个村。",
+  "stats": {
+    "首府": "贝凯什乔包",
+    "面积": "5,630 平方公里",
+    "人口": "351,148（2015 年）",
+    "区份": "9 个区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全州划分为 9 个区：贝凯什乔包区、贝凯什区、焦毛恩德勒德区、久洛区、迈泽科瓦奇哈佐区、奥罗什哈佐区、绍尔考德区、索尔沃什区、赛格豪洛姆区。市镇上下设 1 个州级市、21 个镇、8 个大村和 45 个村。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-BE-001",
+      "name": "贝凯什区"
+    },
+    {
+      "adcode": "HU-BE-002",
+      "name": "贝凯什乔包区"
+    },
+    {
+      "adcode": "HU-BE-003",
+      "name": "焦毛恩德勒德区"
+    },
+    {
+      "adcode": "HU-BE-004",
+      "name": "久洛区"
+    },
+    {
+      "adcode": "HU-BE-005",
+      "name": "迈泽科瓦奇哈佐区"
+    },
+    {
+      "adcode": "HU-BE-006",
+      "name": "奥罗什哈佐"
+    },
+    {
+      "adcode": "HU-BE-007",
+      "name": "绍尔考德区"
+    },
+    {
+      "adcode": "HU-BE-008",
+      "name": "索尔沃什区"
+    },
+    {
+      "adcode": "HU-BE-009",
+      "name": "赛格豪洛姆"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贝凯什州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/贝凯什州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,125 @@
+{
+  "adcode": "IT-17",
+  "name": "特伦蒂诺-上阿迪杰",
+  "alias": "Trentino-Alto Adige",
+  "level": "province",
+  "parent": "380",
+  "center": [
+    11.2821,
+    46.4415
+  ],
+  "status": "草稿",
+  "summary": "特伦蒂诺-上阿迪杰是意大利北部的一个特殊地位大区，德语与拉定语称特伦蒂诺-南蒂罗尔，由多数人说意大利语的特伦托省与多数人说德语的南蒂罗尔省两个分区组成。面积 13,607 平方千米，人口约 107 万（2019 年），首府特伦托。环境极为多山，覆盖多洛米蒂山大部及南阿尔卑斯山。",
+  "stats": {
+    "首府": "特伦托",
+    "面积": "13,606.87 平方千米",
+    "人口": "约 107.23 万（2019 年 1 月 1 日）",
+    "地位": "意大利特殊地位大区（自治区）",
+    "官方语言": "意大利语、德语（南蒂罗尔）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "由 11 世纪开始，区内的一部分由特伦托及布里申的亲王主教统治，被神圣罗马帝国皇帝给予大量的世俗权力，并多于其本身的职权。该区是蒂罗尔伯国的一部分，由 14 世纪开始是哈布斯堡王室的领地，这个状况于 19 世纪初神圣罗马帝国解散后完结：主教的职位在 1803 年被政府取缔，该区重新被给予哈布斯堡王室。两年后，当奥地利在奥斯特里茨战役中溃败之后，整个地区被拿破仑的傀儡意大利王国吞并；拿破仑被打败后，1815 年该区重归奥地利统治。\n\n第一次世界大战期间，奥匈帝国军队与意大利军队主要的战役于阿尔卑斯山及多洛米蒂山发生，以控制南蒂罗尔这个战略目标。奥匈帝国在战争中的崩溃令意大利军队可以于 1918 年占领该区，而对该区的统治亦于战后的和约得到确定，于圣日耳曼条约之下意大利被授予特伦蒂诺及南蒂罗尔。该区在直至 1919 年被意大利吞并前是奥匈帝国的一部分，在 1919 年至 1947 年间被称为特伦托威尼斯。",
+  "timeline": [
+    {
+      "period": "11 世纪起",
+      "event": "区内一部分由特伦托及布里申的亲王主教统治，受神圣罗马帝国皇帝给予大量世俗权力。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    },
+    {
+      "period": "14 世纪起",
+      "event": "该区作为蒂罗尔伯国的一部分，成为哈布斯堡王室的领地。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    },
+    {
+      "period": "1803 年",
+      "event": "主教的职位被取缔，该区重新被给予哈布斯堡王室。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    },
+    {
+      "period": "1815 年",
+      "event": "拿破仑被打败后，该区重归奥地利统治。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    },
+    {
+      "period": "1918 年",
+      "event": "奥匈帝国在战争中崩溃，意大利军队占领该区。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    },
+    {
+      "period": "1919 年",
+      "event": "圣日耳曼条约之下意大利被授予特伦蒂诺及南蒂罗尔。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    }
+  ],
+  "layout": "自治区面积 13,607 平方千米（5,256 平方英里），北界与奥地利相邻，西邻伦巴第大区，南邻威尼托大区。环境极为多山，覆盖多洛米蒂山大部及南阿尔卑斯山；横过阿尔卑斯山最低的关口布伦纳罗山口，位于自治区北面与奥地利的边界之上。肥沃的山谷生产酒、生果、奶类制品及木材，并有制纸、化工及金属工业，该区是水力发电能源一个主要的来源地，旅游业也是区内重要的收入来源，并以冬季滑雪闻名。",
+  "customs": "该区由两个分区组成，分别是多数人说意大利语的特伦托省及多数人说德语的南蒂罗尔省。区内的种族以说意大利语者为主（总数大约 60%）及说德语者（大约 35%），另有少数人说拉定语（约 5%）；在南蒂罗尔或波尔查诺地区主要通行的语言是德语（人口大约 68%），但在博尔扎诺则有四分之三的人口说意大利语，特伦托省则只有很少讲德语的人。不同于南蒂罗尔，对说少数民族语言的人的保护在特伦托省较少。",
+  "sights": [
+    {
+      "name": "多洛米蒂山",
+      "level": "山脉",
+      "where": "自治区大部",
+      "desc": "自治区环境极为多山，覆盖多洛米蒂山大部及南阿尔卑斯山。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    },
+    {
+      "name": "布伦纳罗山口",
+      "level": "山口",
+      "where": "自治区北面与奥地利边界",
+      "desc": "横过阿尔卑斯山最低的关口，位于自治区北面与奥地利的边界之上。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    },
+    {
+      "name": "特伦托",
+      "level": "首府城市",
+      "where": "特伦托省",
+      "desc": "大区首府，特伦托省为多数人说意大利语的分区。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    },
+    {
+      "name": "博尔扎诺",
+      "level": "城市",
+      "where": "南蒂罗尔",
+      "desc": "南蒂罗尔的主要城市，人口约 46 万居住于博尔扎诺一带，市内四分之三的人口说意大利语。",
+      "source": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IT-17-001",
+      "name": "波尔查诺"
+    },
+    {
+      "adcode": "IT-17-002",
+      "name": "特伦托"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM2（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特伦蒂诺-上阿迪杰大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/特伦蒂诺-上阿迪杰大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

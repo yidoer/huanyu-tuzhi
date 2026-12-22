@@ -1,0 +1,45 @@
+{
+  "adcode": "NL-ZH-016",
+  "name": "亨德里克-伊多-安巴赫特",
+  "alias": "Hendrik-Ido-Ambacht",
+  "level": "city",
+  "parent": "NL-ZH",
+  "center": [
+    4.6388,
+    51.8418
+  ],
+  "status": "草稿",
+  "summary": "亨德里克-伊多-安巴赫特（，）是荷兰南荷兰省的一个市镇。2008年人口25.120。它位于艾瑟尔蒙德岛上，与兹韦恩德雷赫特、里德凯尔克和诺德河（Noord）相邻。",
+  "stats": {
+    "人口": "25.12 人（2008年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "亨德里克-伊多-安巴赫特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%BE%B7%E9%87%8C%E5%85%8B-%E4%BC%8A%E5%A4%9A-%E5%AE%89%E5%B7%B4%E8%B5%AB%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

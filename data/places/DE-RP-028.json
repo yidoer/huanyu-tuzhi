@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-RP-028",
+  "name": "施派尔",
+  "alias": "Speyer, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-RP",
+  "center": [
+    8.4349,
+    49.3297
+  ],
+  "status": "草稿",
+  "summary": "施派尔（，）是位于德国莱茵兰-普法尔茨州莱茵河畔的一座非县辖城市，总面积42.71平方千米，截至总人口为人。",
+  "stats": {
+    "面积": "42.71 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "施派尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%BD%E6%B4%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

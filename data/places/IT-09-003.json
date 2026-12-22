@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-09-003",
+  "name": "科莫省",
+  "alias": "Como",
+  "level": "city",
+  "parent": "IT-09",
+  "center": [
+    9.1528,
+    45.929
+  ],
+  "status": "草稿",
+  "summary": "科莫省（）是意大利伦巴第大区的一个省。面积1,279平方公里，2015年人口599,905人。首府科莫。下分148市镇。",
+  "stats": {
+    "面积": "1,279 平方千米",
+    "人口": "599,905 人（2015年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科莫省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E8%8E%AB%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,128 @@
+{
+  "adcode": "SE-W",
+  "name": "达拉纳省",
+  "alias": "Dalarnas län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    14.3499,
+    60.9534
+  ],
+  "status": "草稿",
+  "summary": "达拉纳省位于瑞典中部，以锡利扬湖为中心，西面与挪威的海德马克郡和南特伦德拉格郡接壤，与耶姆特兰省、耶夫勒堡省、西曼兰省、厄勒布鲁省和韦姆兰省相邻。面积 29193 平方千米，2006 年人口 27.57 万。首府法伦。",
+  "stats": {
+    "首府": "法伦",
+    "面积": "29193 平方千米（全国第 4 位）",
+    "人口": "275,711（2006 年 12 月 31 日，全国第 8 位）",
+    "人口密度": "每平方千米 9 人",
+    "建立时间": "1647 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "达拉纳省于 1647 年建省，原名科帕尔贝里省（Kopparberg，意为“铜山”）。1997 年，省名改为达拉纳。",
+  "timeline": [
+    {
+      "period": "1647 年",
+      "event": "设省，名为科帕尔贝里省（Kopparberg，意为“铜山”）。",
+      "source": "https://zh.wikipedia.org/wiki/达拉纳省"
+    },
+    {
+      "period": "1997 年",
+      "event": "科帕尔贝里省更名为达拉纳省。",
+      "source": "https://zh.wikipedia.org/wiki/达拉纳省"
+    }
+  ],
+  "layout": "全省划分为 15 个市镇：阿沃斯塔、博伦厄、法伦、冈内夫、海德穆拉、莱克桑德、卢德维卡、马隆赛伦、穆拉、乌沙、赖特维克、斯梅杰巴肯、赛特、万斯布鲁与艾尔夫达伦。省域以锡利扬湖为中心，西面与挪威海德马克郡、南特伦德拉格郡接壤，并与耶姆特兰省、耶夫勒堡省、西曼兰省、厄勒布鲁省和韦姆兰省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-W-001",
+      "name": "阿沃斯塔市镇"
+    },
+    {
+      "adcode": "SE-W-002",
+      "name": "博伦厄市镇"
+    },
+    {
+      "adcode": "SE-W-003",
+      "name": "法伦"
+    },
+    {
+      "adcode": "SE-W-004",
+      "name": "Gagnef"
+    },
+    {
+      "adcode": "SE-W-005",
+      "name": "海德穆拉市镇"
+    },
+    {
+      "adcode": "SE-W-006",
+      "name": "莱克桑德"
+    },
+    {
+      "adcode": "SE-W-007",
+      "name": "卢德维卡市镇"
+    },
+    {
+      "adcode": "SE-W-008",
+      "name": "Malung-Sälen"
+    },
+    {
+      "adcode": "SE-W-009",
+      "name": "穆拉市镇"
+    },
+    {
+      "adcode": "SE-W-010",
+      "name": "乌沙市镇"
+    },
+    {
+      "adcode": "SE-W-011",
+      "name": "赖特维克"
+    },
+    {
+      "adcode": "SE-W-012",
+      "name": "斯梅杰巴肯"
+    },
+    {
+      "adcode": "SE-W-013",
+      "name": "赛特 (瑞典)"
+    },
+    {
+      "adcode": "SE-W-014",
+      "name": "万斯布鲁市镇"
+    },
+    {
+      "adcode": "SE-W-015",
+      "name": "艾尔夫河谷"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "达拉纳省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/达拉纳省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

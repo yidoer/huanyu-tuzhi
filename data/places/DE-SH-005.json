@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-SH-005",
+  "name": "劳恩堡公国县",
+  "alias": "Herzogtum Lauenburg",
+  "level": "city",
+  "parent": "DE-SH",
+  "center": [
+    10.6019,
+    53.589
+  ],
+  "status": "草稿",
+  "summary": "劳恩堡公国县（Kreis Herzogtum Lauenburg）是德国石勒苏益格-荷尔斯泰因州的一个县，得名于历史上的劳恩堡公国，首府拉策堡。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "劳恩堡公国县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8A%B3%E6%81%A9%E5%A0%A1%E5%85%AC%E5%9B%BD%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

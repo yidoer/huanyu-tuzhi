@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-NB-028",
+  "name": "海尔蒙德",
+  "alias": "Helmond",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    5.657,
+    51.4761
+  ],
+  "status": "草稿",
+  "summary": "海尔蒙德（）是荷兰的市镇和城市，位于该国东南部，由北布拉邦省负责管辖，始建于1000年左右，面积54.56平方公里，2012年人口88,798，人口密度为每平方公里1,627人。",
+  "stats": {
+    "面积": "54.56 平方千米",
+    "人口": "88,798 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海尔蒙德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%B0%94%E8%92%99%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

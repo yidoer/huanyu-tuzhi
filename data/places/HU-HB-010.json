@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-HB-010",
+  "name": "皮什珀克洛达尼区",
+  "alias": "Püspökladány",
+  "level": "city",
+  "parent": "HU-HB",
+  "center": [
+    21.2291,
+    47.2773
+  ],
+  "status": "草稿",
+  "summary": "皮什珀克洛达尼区（），是匈牙利豪伊杜-比豪尔州的一个区，总面积729.04平方公里，总人口40,426人（2011年），人口密度55人/平方公里。",
+  "stats": {
+    "面积": "729.04 平方千米",
+    "人口": "40,426 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "皮什珀克洛达尼区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E4%BB%80%E7%8F%80%E5%85%8B%E6%B4%9B%E8%BE%BE%E5%B0%BC%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

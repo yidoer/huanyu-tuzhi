@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-115",
+  "name": "米斯利尼亚",
+  "alias": "Mislinja",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.2199,
+    46.447
+  ],
+  "status": "草稿",
+  "summary": "米斯利尼亚是斯洛文尼亚东北部米斯利尼亚市镇的聚居地及行政中心。面积43.03平方公里，2019年人口1,862人，海拔598米。",
+  "stats": {
+    "面积": "43.03 平方公里",
+    "人口": "1862（2019年）",
+    "海拔": "598 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "米斯利尼亚",
+      "url": "https://zh.wikipedia.org/wiki/米斯利尼亚",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,177 @@
+{
+  "adcode": "DE-ST",
+  "name": "萨克森-安哈尔特州",
+  "alias": "Sachsen-Anhalt",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    11.7007,
+    52.0132
+  ],
+  "status": "草稿",
+  "summary": "萨克森-安哈尔特州位于德国中部偏东，与下萨克森州、勃兰登堡州、萨克森州和图林根州相邻，面积 20,451 平方公里，人口约 214 万，州府马格德堡。面积在德国各联邦州中排名第 8，人口排名第 11，境内有多个世界遗产。",
+  "stats": {
+    "州府": "马格德堡",
+    "面积": "20,451 平方公里（德国第 8 位）",
+    "人口": "约 214 万（德国第 11 位）",
+    "地区生产总值": "521.6 亿欧元（2010 年）",
+    "行政区": "3 个非县辖城市、11 个县"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "萨克森-安哈尔特是一个非常年轻的州，第二次世界大战后才成立。1945 年 7 月，苏联占领当局将原来普鲁士的萨克森省与安哈尔特自由州合并成立萨克森-安哈尔特州，1947 年 7 月 21 日正式成立，并于 1949 年成为德意志民主共和国的一部分；1952 年 7 月 23 日它就被解散了（东德当时废弃了州作为行政区，直接国内分地区和县，以加强中央对地区的控制），划分为哈雷区和马格德堡区。1990 年 10 月 28 日两德合并后再度成立，成为德意志联邦共和国的新联邦州之一。\n\n从历史上看，它的主要部分是普鲁士的萨克森省，加上二战以前的安哈尔特自由邦和不伦瑞克公国的一部分。",
+  "timeline": [
+    {
+      "period": "1945年",
+      "event": "7 月苏联占领当局将原来普鲁士的萨克森省与安哈尔特自由州合并，成立萨克森-安哈尔特州。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    },
+    {
+      "period": "1947年",
+      "event": "7 月 21 日萨克森-安哈尔特州正式成立，1949 年成为德意志民主共和国的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    },
+    {
+      "period": "1952年",
+      "event": "7 月 23 日州被解散，划分为哈雷区和马格德堡区。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    },
+    {
+      "period": "1990年",
+      "event": "10 月 28 日两德合并后再度成立，成为德意志联邦共和国的新联邦州之一。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    }
+  ],
+  "layout": "州境北部是平原，这里的城市与北德的城市有着共同的历史关系，其中有些是汉萨同盟的成员；中部是肥沃的马格德堡平原；西南部是哈茨山；南部靠近萨克森的边界上以哈雷为中心是一个重要的工业区（有「化学三角」之称）。马格德堡的优点是交通方便，这座城市位于中欧东西交通要道之上，从巴黎通向华沙甚至莫斯科的高速公路和铁路经过这里，从德国西部通向首都柏林的高速列车也通过此处，贯通中欧的中欧运河和从捷克既可以航行的易北河在这里相交。到 2003 年为止全州划分为三个行政区，2004 年 1 月 1 日起行政区被取消，2007 年划分为 3 个非县辖城市（马格德堡、德绍-罗斯劳、哈雷）和 11 个县（萨尔茨韦德尔-阿尔特马克、施滕达尔、伯尔德、耶里肖地区、哈茨、萨尔茨兰、安哈特-比特费尔德、维滕贝格、曼斯费尔德-南哈茨、萨勒、布尔根兰）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "哈茨山",
+      "level": "自然景区",
+      "where": "州西南部",
+      "desc": "哈茨山区是德国的一个重要的国内旅游区。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    },
+    {
+      "name": "马格德堡",
+      "level": "州府",
+      "where": "马格德堡",
+      "desc": "州府与中部工业区的中心，位于中欧东西交通要道上，中欧运河与易北河在此相交。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    },
+    {
+      "name": "萨勒河畔哈雷",
+      "level": "非县辖城市、工业区中心",
+      "where": "哈雷",
+      "desc": "州内 3 个非县辖城市之一（面积 135.01 平方公里），南部以哈雷为中心的工业区有「化学三角」之称。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    },
+    {
+      "name": "德绍-罗斯劳",
+      "level": "非县辖城市",
+      "where": "德绍-罗斯劳",
+      "desc": "州内 3 个非县辖城市之一，面积 244.62 平方公里。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    },
+    {
+      "name": "路德城维滕贝格",
+      "level": "重要城市",
+      "where": "维滕贝格",
+      "desc": "条目列为州内重要城市之一，同时是维滕贝格县的首府。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    }
+  ],
+  "people": [
+    {
+      "name": "斯文·舒尔茨",
+      "era": "当代",
+      "note": "条目所载州长，属德国基督教民主联盟。",
+      "source": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DE-ST-001",
+      "name": "萨尔茨韦德尔-阿尔特马克县"
+    },
+    {
+      "adcode": "DE-ST-002",
+      "name": "安哈尔特-比特费尔德县"
+    },
+    {
+      "adcode": "DE-ST-003",
+      "name": "布尔根兰县"
+    },
+    {
+      "adcode": "DE-ST-004",
+      "name": "伯尔德县"
+    },
+    {
+      "adcode": "DE-ST-005",
+      "name": "德绍-罗斯劳"
+    },
+    {
+      "adcode": "DE-ST-006",
+      "name": "萨勒河畔哈雷"
+    },
+    {
+      "adcode": "DE-ST-007",
+      "name": "哈尔茨县"
+    },
+    {
+      "adcode": "DE-ST-008",
+      "name": "耶里肖地区县"
+    },
+    {
+      "adcode": "DE-ST-009",
+      "name": "马格德堡"
+    },
+    {
+      "adcode": "DE-ST-010",
+      "name": "曼斯费尔德-南哈尔茨县"
+    },
+    {
+      "adcode": "DE-ST-011",
+      "name": "萨勒县"
+    },
+    {
+      "adcode": "DE-ST-012",
+      "name": "萨尔茨兰县"
+    },
+    {
+      "adcode": "DE-ST-013",
+      "name": "施滕达尔县"
+    },
+    {
+      "adcode": "DE-ST-014",
+      "name": "维滕贝格县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨克森-安哈尔特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/萨克森-安哈尔特",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

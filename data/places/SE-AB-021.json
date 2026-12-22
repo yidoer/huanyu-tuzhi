@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-AB-021",
+  "name": "乌普兰斯韦斯比市镇",
+  "alias": "Upplands Väsby",
+  "level": "city",
+  "parent": "SE-AB",
+  "center": [
+    17.9086,
+    59.5282
+  ],
+  "status": "草稿",
+  "summary": "乌普兰斯韦斯比市镇（）是瑞典中东部斯德哥尔摩省的一个市镇。该市治所位于乌普兰斯韦斯比，共有35,977位居民（2005年）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌普兰斯韦斯比市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E6%99%AE%E5%85%B0%E6%96%AF%E9%9F%A6%E6%96%AF%E6%AF%94%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

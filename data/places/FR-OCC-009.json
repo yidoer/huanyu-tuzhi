@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-OCC-009",
+  "name": "洛特省",
+  "alias": "Lot",
+  "level": "city",
+  "parent": "FR-OCC",
+  "center": [
+    1.6055,
+    44.6246
+  ],
+  "status": "草稿",
+  "summary": "洛特省（，；）是法国奥克西塔尼大区所辖的省份，得名于洛特河。该省编号为46。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "洛特省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E7%89%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

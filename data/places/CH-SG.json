@@ -1,0 +1,136 @@
+{
+  "adcode": "CH-SG",
+  "name": "圣加仑",
+  "alias": "St. Gallen",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    9.2946,
+    47.2534
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士东北部，面积 2,026 平方千米、2005 年人口 459,999，行政中心圣加仑，是瑞士人口第五大州、面积第六大州。北隔博登湖与德国巴伐利亚相望，东面莱茵河对岸即奥地利和列支敦士登，内、外阿彭策尔两个半州完全嵌在州境之内。",
+  "stats": {
+    "首府": "圣加仑",
+    "面积": "2,026 平方千米",
+    "人口": "459,999（2005 年）",
+    "加入联邦": "1803 年",
+    "官方语言": "德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "圣加仑州代表了圣加仑修道院所属的土地。1798 年拿破仑成立的赫尔维蒂共和国把圣加仑州的范围内划入森蒂斯州内，之后，圣加仑州恢复独立身份，于 1803 年加入瑞士邦联，并于 1890 年立宪。\n\n自 2003 年起，圣加仑州的行政划分以选区代替了原来的区，这与瑞士大部分州份不同；全州共分 8 个选区，辖下再分为 75 个市镇。",
+  "timeline": [
+    {
+      "period": "1798年",
+      "event": "拿破仑成立的赫尔维蒂共和国把圣加仑州的范围内划入森蒂斯州内。",
+      "source": "https://zh.wikipedia.org/wiki/圣加仑州"
+    },
+    {
+      "period": "1803年",
+      "event": "圣加仑州恢复独立身份，加入瑞士邦联。",
+      "source": "https://zh.wikipedia.org/wiki/圣加仑州"
+    },
+    {
+      "period": "1890年",
+      "event": "立宪。",
+      "source": "https://zh.wikipedia.org/wiki/圣加仑州"
+    },
+    {
+      "period": "2003年",
+      "event": "以选区代替原来的区，全州分为 8 个选区、75 个市镇。",
+      "source": "https://zh.wikipedia.org/wiki/圣加仑州"
+    }
+  ],
+  "layout": "圣加仑州北隔博登湖（康斯坦斯湖）与德国巴伐利亚州相望；东面是莱茵河谷，莱茵河的对岸就是奥地利和列支敦士登；南边与格劳宾登、格拉鲁斯及施维茨等州份接壤；西邻苏黎世州及图尔高州。内、外阿彭策尔两个半州完全嵌在圣加仑州之内。北部的博登湖与莱茵河边是低地，地势向南边的山地升高，州内四分之一土地是森林，超过一半面积是阿尔卑斯草地。高地的农业以饲养牛只及出产牛奶为主，低地则以种植水果及出产酒类为主；工业有光学产品、烟火、化学品及医药。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "巴特拉加茨温泉",
+      "level": "温泉疗养地",
+      "where": "萨尔甘斯乡选区",
+      "desc": "州内的温泉，与州内大量滑雪场一同吸引大量游客到来。",
+      "source": "https://zh.wikipedia.org/wiki/圣加仑州"
+    },
+    {
+      "name": "博登湖",
+      "level": "湖泊",
+      "where": "州境北界",
+      "desc": "又称康斯坦斯湖，州境北面隔此湖与德国巴伐利亚州相望。",
+      "source": "https://zh.wikipedia.org/wiki/圣加仑州"
+    },
+    {
+      "name": "莱茵河谷",
+      "level": "河谷",
+      "where": "州境东侧",
+      "desc": "州境东面的河谷地带，莱茵河对岸即奥地利和列支敦士登。",
+      "source": "https://zh.wikipedia.org/wiki/圣加仑州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-SG-001",
+      "name": "Münchwilen"
+    },
+    {
+      "adcode": "CH-SG-002",
+      "name": "Rheintal"
+    },
+    {
+      "adcode": "CH-SG-003",
+      "name": "罗尔沙赫"
+    },
+    {
+      "adcode": "CH-SG-004",
+      "name": "Sankt Gallen"
+    },
+    {
+      "adcode": "CH-SG-005",
+      "name": "Sarganserland"
+    },
+    {
+      "adcode": "CH-SG-006",
+      "name": "See-Gaster"
+    },
+    {
+      "adcode": "CH-SG-007",
+      "name": "Toggenburg"
+    },
+    {
+      "adcode": "CH-SG-008",
+      "name": "Werdenberg"
+    },
+    {
+      "adcode": "CH-SG-009",
+      "name": "Wil"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "圣加仑州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/圣加仑州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

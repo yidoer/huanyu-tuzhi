@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-HO-003",
+  "name": "布达卡沙廖瓦",
+  "alias": "Buda-Kashalyova",
+  "level": "city",
+  "parent": "BY-HO",
+  "center": [
+    30.5673,
+    52.7085
+  ],
+  "status": "草稿",
+  "summary": "布达卡沙廖瓦（），又按俄语名译为布达科舍廖沃（），是白俄罗斯戈梅利州的城市，位于首府戈梅利西南48公里，距离首都明斯克256公里，镇上有博物、教堂和火车站，2009年人口9,016人。",
+  "stats": {
+    "人口": "9,016 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布达卡沙廖瓦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E8%BE%BE%E5%8D%A1%E6%B2%99%E5%BB%96%E7%93%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

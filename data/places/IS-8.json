@@ -1,0 +1,120 @@
+{
+  "adcode": "IS-8",
+  "name": "Southern Region",
+  "alias": "",
+  "level": "province",
+  "parent": "352",
+  "center": [
+    -19.361,
+    64.0815
+  ],
+  "status": "草稿",
+  "summary": "南部区是冰岛八个地区之一，位于该国西南部，首府为塞尔福斯。面积 24,256 平方公里，2020 年人口 29,001 人，下辖 15 个市镇，包括惠拉盖尔济、韦斯特曼纳埃亚尔与霍尔纳菲厄泽等。",
+  "stats": {
+    "所属国家": "冰岛",
+    "首府": "塞尔福斯",
+    "面积": "24,256 平方公里",
+    "人口": "29,001（2020 年）",
+    "市镇数": "15 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "南部区位于冰岛西南部，首府为塞尔福斯，下辖 15 个市镇：阿堡、奥萨区、布劳斯科加比格兹、弗洛阿区、格里姆斯内斯-格拉夫宁区、霍尔纳菲厄泽、赫吕纳曼纳区、惠拉盖尔济、米达尔区、奥佛斯（厄尔菲斯）、东朗高尔辛、外朗高尔辛、斯卡夫陶区、斯凯扎-格努普韦里亚区与韦斯特曼纳埃亚尔。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IS-8-001",
+      "name": "布劳斯科加比格兹"
+    },
+    {
+      "adcode": "IS-8-002",
+      "name": "弗洛阿区"
+    },
+    {
+      "adcode": "IS-8-003",
+      "name": "格里姆斯内斯-格拉夫宁区"
+    },
+    {
+      "adcode": "IS-8-004",
+      "name": "赫吕纳曼纳区"
+    },
+    {
+      "adcode": "IS-8-005",
+      "name": "Hveragerðisbær"
+    },
+    {
+      "adcode": "IS-8-006",
+      "name": "米达尔区"
+    },
+    {
+      "adcode": "IS-8-007",
+      "name": "东朗高尔辛"
+    },
+    {
+      "adcode": "IS-8-008",
+      "name": "外朗高尔辛"
+    },
+    {
+      "adcode": "IS-8-009",
+      "name": "斯卡夫陶区"
+    },
+    {
+      "adcode": "IS-8-010",
+      "name": "斯凯扎-格努普韦里亚区"
+    },
+    {
+      "adcode": "IS-8-011",
+      "name": "阿堡"
+    },
+    {
+      "adcode": "IS-8-012",
+      "name": "厄尔菲斯"
+    },
+    {
+      "adcode": "IS-8-013",
+      "name": "Vestmannaeyjabær"
+    },
+    {
+      "adcode": "IS-8-014",
+      "name": "奥萨区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南部区 (冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南部区 (冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "南部区_(冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南部区_(冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,45 @@
+{
+  "adcode": "HR-20-001",
+  "name": "穆尔斯科斯雷迪什切",
+  "alias": "Grad Mursko Središće",
+  "level": "city",
+  "parent": "HR-20",
+  "center": [
+    16.4398,
+    46.5019
+  ],
+  "status": "草稿",
+  "summary": "穆尔斯科斯雷迪什切是克罗地亚的城镇，位于该国北部穆尔河畔，由梅吉穆列县负责管辖，海拔高度160米，主要经济活动是纺织业和旅游业，2011年人口6,334。",
+  "stats": {
+    "人口": "6,334 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "穆尔斯科斯雷迪什切 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A9%86%E5%B0%94%E6%96%AF%E7%A7%91%E6%96%AF%E9%9B%B7%E8%BF%AA%E4%BB%80%E5%88%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

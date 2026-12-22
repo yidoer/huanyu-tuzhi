@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-HE-007",
+  "name": "彼得瓦沙劳区",
+  "alias": "Pétervására",
+  "level": "city",
+  "parent": "HU-HE",
+  "center": [
+    20.0994,
+    47.9971
+  ],
+  "status": "草稿",
+  "summary": "彼得瓦沙劳区（），是匈牙利赫维什州的一个区，总面积475.07平方公里，总人口22398人（2007年1月1日），人口密度47.1人/平方公里。",
+  "stats": {
+    "面积": "475.07 平方千米",
+    "人口": "22,398 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "彼得瓦沙劳区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%E7%93%A6%E6%B2%99%E5%8A%B3%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

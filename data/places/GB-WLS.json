@@ -1,0 +1,232 @@
+{
+  "adcode": "GB-WLS",
+  "name": "威尔士",
+  "alias": "Wales",
+  "level": "province",
+  "parent": "826",
+  "center": [
+    -3.7651,
+    52.3361
+  ],
+  "status": "草稿",
+  "summary": "威尔士是英国的一个构成国，位于大不列颠岛西南部，东界英格兰，西临圣乔治海峡，南面布里斯托尔湾，北靠爱尔兰海。面积 20,779 平方千米，人口约 327 万（2022 年），首府和最大城市为加的夫。全境多山，最高峰为斯诺登山，威尔士语和英语同为官方语言。",
+  "stats": {
+    "首府": "加的夫",
+    "面积": "20,779 平方千米",
+    "人口": "3,267,501（2022 年普查）",
+    "官方语言": "威尔士语、英语",
+    "最高峰": "斯诺登山（1,085 米）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "威尔士发现的最早人类遗骸是距今二十三万年尼安德特人的颚骨，发现于北威尔士埃尔威河谷。威尔士的凯尔特人在罗马帝国时期曾被罗马人统治，但并未被盎格鲁-萨克逊人征服过；在中世纪，威尔士曾有众多凯尔特系小部族国家，威尔士人长期以来都对外来侵略进行顽强抵抗。1057 年格鲁菲德·阿颇·卢埃林统一威尔士，1216 年威尔士公国初步形成，1282 年后威尔士被置入英格兰的支配之下。\n\n1284 年 3 月 3 日的卢德兰法令确立了英格兰对威尔士的统治安排。1536 年威尔士和英格兰签署《英威联合法案》，威尔士自此正式和英格兰统合；虽然统合，但始终有很多威尔士人不认为自己是英格兰人。1997 年威尔士通过国民投票决定设立自己的议会，1998 年 7 月 31 日权力下放正式生效。",
+  "timeline": [
+    {
+      "period": "1057 年",
+      "event": "格鲁菲德·阿颇·卢埃林统一威尔士。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "period": "1216 年",
+      "event": "威尔士公国初步形成。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "period": "1282 年后",
+      "event": "威尔士被置入英格兰的支配之下。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "period": "1284 年 3 月 3 日",
+      "event": "卢德兰法令颁布，确立英格兰在威尔士的统治。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "period": "1536 年",
+      "event": "威尔士与英格兰签署《英威联合法案》，正式统合。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "period": "1997 年",
+      "event": "威尔士通过国民投票决定设立自己的议会，并于 1998 年 7 月 31 日实施权力下放。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    }
+  ],
+  "layout": "威尔士在大不列颠岛的西南部，由半岛和近海岛屿组成，最大岛是安格尔西岛；东面与英格兰为边界，另外三面环海：西临圣乔治海峡与卡迪根湾，南面布里斯托尔湾，北靠爱尔兰海。全岛全长 274 公里，宽 97 公里，总面积 20,779 平方千米，拥有超过 1,200 公里长的海岸线。威尔士多山地形，主要分布在三个区域：西北的史诺多尼亚地区、中部的坎布里安山脉和南部的布雷肯，山区是过去冰河时期所形成的特殊地形；史诺多尼亚的斯诺登山海拔 1,085 米、相对高度 1,038 米，是威尔士最高峰，也是英国第三高山、不列颠群岛第四高山。英国最长的河流塞文河源自威尔士的坎布里安山脉。首府和最大城市为加的夫，官方人口数据包括其建成区和加的夫湾周围的珀纳斯以及上游的卡菲利和庞特普里斯，是威尔士最大的都会圈。现分为 22 个一元行政单位。",
+  "customs": "威尔士语和英语是威尔士的官方语言，根据 2021 年人口统计，威尔士语的使用人口占 17.8%（53.8 万人），当地的英语方言被称为威尔士英语。克鲁斯琴是威尔士最古老的传统乐器之一；中世纪威震欧洲的英格兰长弓缘起于威尔士，由威尔士传到整个英格兰，变成英格兰军队的主力武器。1960 年代英国人 Richard Booth 在威尔士城镇瓦伊河畔海伊前后开设 6 间书店，小镇上有 10 万本书的供应或流动，摇身一变成为全球二手书之都，这一成功启发了世界各地挣扎求存的农村社区自我改造为书城或书村。",
+  "sights": [
+    {
+      "name": "哈勒赫城堡",
+      "level": "世界遗产",
+      "where": "北威尔士斯诺多尼亚海岸边缘",
+      "desc": "1986 年入选世界遗产名录，是爱德华一世统治期间修建的一系列城堡之一，属环绕斯诺多尼亚的铁环城堡，1283 年 4 月开始建造。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "name": "斯诺登山",
+      "level": "山峰",
+      "where": "史诺多尼亚地区",
+      "desc": "海拔 1,085 米、相对高度 1,038 米，为威尔士最高峰、英国第三高山。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "name": "威尔士国家图书馆",
+      "level": "图书馆",
+      "where": "阿伯里斯特威斯",
+      "desc": "威尔士最大的图书馆，藏有威尔士境内出版的每一本书籍。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "name": "安格尔西岛",
+      "level": "岛屿",
+      "where": "威尔士西北部",
+      "desc": "威尔士近海岛屿中最大的一座，面积 714 平方千米。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "name": "布雷肯",
+      "level": "山地",
+      "where": "威尔士南部",
+      "desc": "威尔士多山地形三个主要分布区之一。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "name": "瓦伊河畔海伊",
+      "level": "书村",
+      "where": "威尔士东部",
+      "desc": "1960 年代起开设多家书店，成为全球二手书之都。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    }
+  ],
+  "people": [
+    {
+      "name": "格鲁菲德·阿颇·卢埃林",
+      "era": "11 世纪",
+      "note": "1057 年统一威尔士。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    },
+    {
+      "name": "理查德·布斯（Richard Booth）",
+      "era": "20 至 21 世纪",
+      "note": "1960 年代在瓦伊河畔海伊开设多家书店，使小镇成为全球二手书之都。",
+      "source": "https://zh.wikipedia.org/wiki/威尔士"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GB-WLS-001",
+      "name": "布莱奈格温特"
+    },
+    {
+      "adcode": "GB-WLS-002",
+      "name": "布里真德市"
+    },
+    {
+      "adcode": "GB-WLS-003",
+      "name": "卡菲利"
+    },
+    {
+      "adcode": "GB-WLS-004",
+      "name": "加地夫"
+    },
+    {
+      "adcode": "GB-WLS-005",
+      "name": "卡马森郡"
+    },
+    {
+      "adcode": "GB-WLS-006",
+      "name": "锡尔迪金"
+    },
+    {
+      "adcode": "GB-WLS-007",
+      "name": "康威"
+    },
+    {
+      "adcode": "GB-WLS-008",
+      "name": "登比郡"
+    },
+    {
+      "adcode": "GB-WLS-009",
+      "name": "弗林特郡"
+    },
+    {
+      "adcode": "GB-WLS-010",
+      "name": "圭内斯"
+    },
+    {
+      "adcode": "GB-WLS-011",
+      "name": "安格西岛"
+    },
+    {
+      "adcode": "GB-WLS-012",
+      "name": "梅瑟蒂德菲尔地区"
+    },
+    {
+      "adcode": "GB-WLS-013",
+      "name": "蒙茅斯郡"
+    },
+    {
+      "adcode": "GB-WLS-014",
+      "name": "下塔尔波特港"
+    },
+    {
+      "adcode": "GB-WLS-015",
+      "name": "纽波特"
+    },
+    {
+      "adcode": "GB-WLS-016",
+      "name": "彭布罗克郡"
+    },
+    {
+      "adcode": "GB-WLS-017",
+      "name": "波厄斯郡"
+    },
+    {
+      "adcode": "GB-WLS-018",
+      "name": "朗达卡嫩塔夫"
+    },
+    {
+      "adcode": "GB-WLS-019",
+      "name": "斯旺西"
+    },
+    {
+      "adcode": "GB-WLS-020",
+      "name": "托法恩自治市"
+    },
+    {
+      "adcode": "GB-WLS-021",
+      "name": "格拉摩根谷"
+    },
+    {
+      "adcode": "GB-WLS-022",
+      "name": "雷克瑟姆"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM1（Eurostat- European Commission，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "威尔士 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/威尔士",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

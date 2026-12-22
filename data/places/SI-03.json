@@ -1,0 +1,62 @@
+{
+  "adcode": "SI-03",
+  "name": "阿帕切市镇",
+  "alias": "Apace",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.8735,
+    46.693
+  ],
+  "status": "草稿",
+  "summary": "阿帕切是斯洛文尼亚东北部阿帕切市镇的城镇及行政中心。城镇面积4.4平方公里，2020年人口543人。当地堂区教堂奉献于圣母升天，始建于15至16世纪。",
+  "stats": {
+    "面积": "4.4 平方公里",
+    "人口": "543（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣母升天堂区教堂",
+      "level": "宗教建筑",
+      "where": "阿帕切",
+      "desc": "奉献于圣母升天，隶属天主教马里博尔总教区，始建于15至16世纪。",
+      "source": "https://zh.wikipedia.org/wiki/阿帕切"
+    },
+    {
+      "name": "阿帕切庄园",
+      "level": "历史建筑",
+      "where": "阿帕切附近",
+      "desc": "始建于17世纪，最初为巴洛克风格，19世纪改建为新古典主义风格。",
+      "source": "https://zh.wikipedia.org/wiki/阿帕切"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿帕切",
+      "url": "https://zh.wikipedia.org/wiki/阿帕切",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Apace"
+}

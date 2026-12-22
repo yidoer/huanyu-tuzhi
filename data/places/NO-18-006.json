@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-18-006",
+  "name": "博德",
+  "alias": "Bodø",
+  "level": "city",
+  "parent": "NO-18",
+  "center": [
+    14.826,
+    67.2409
+  ],
+  "status": "草稿",
+  "summary": "博德（ ；；；）是挪威诺尔兰郡的一个市镇，行政中心为博德镇。市镇面积为1,395.33平方公里，2023年人口数量为53,259人。",
+  "stats": {
+    "面积": "1,395 平方千米",
+    "人口": "53,259 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

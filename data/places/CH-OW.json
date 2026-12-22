@@ -1,0 +1,130 @@
+{
+  "adcode": "CH-OW",
+  "name": "Obwalden",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    8.2433,
+    46.8523
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士中部，面积 491 平方千米、2004 年人口 33,300，首府萨尔嫩，传统上是「半州」，但宪法中已无此分类。1291 年与乌里、施维茨在吕特利缔结盟约，是瑞士邦联的创始成员；最高点铁力士峰海拔 3,238 米。",
+  "stats": {
+    "首府": "萨尔嫩",
+    "面积": "491 平方千米",
+    "人口": "33,300（2004 年）",
+    "加入联邦": "1291 年",
+    "官方语言": "德语",
+    "最高点": "铁力士峰 3,238 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "上瓦尔登州境内最早的聚落是凯尔特人和罗马人，阿勒曼尼人在公元八世纪开始移居此地。1291 年，由上瓦尔登及下瓦尔登组成的翁特瓦尔登与施维茨及乌里为抵抗哈布斯堡王朝，于琉森湖畔的吕特利（Rütli）缔结盟约，瑞士邦联从此诞生。十三及十四世纪期间，上瓦尔登州拥有自己的政府，并与下瓦尔登有一个联合议会。\n\n1403 年，上瓦尔登为了扩张领土去建立干酪及牲畜的市集，遂与乌里州一起侵略莱文蒂纳地区（Leventina，即现在的提契诺州）。十六世纪初，很多上瓦尔登人去当雇佣兵，因此累积了大笔财富。\n\n1798 至 1803 年间，拿破仑占领瑞士并建立赫尔维蒂共和国，上瓦尔登失去了独立地位，但人民首次能享有基本的政治权利。1815 年，恩格尔贝格（Engelberg）修道院和同名的市镇加入上瓦尔登州。",
+  "timeline": [
+    {
+      "period": "8世纪",
+      "event": "阿勒曼尼人开始移居上瓦尔登一带。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    },
+    {
+      "period": "1291年",
+      "event": "翁特瓦尔登与施维茨、乌里在吕特利缔结盟约，瑞士邦联从此诞生。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    },
+    {
+      "period": "1403年",
+      "event": "为扩张领土以建立干酪及牲畜市集，上瓦尔登与乌里州一起侵略莱文蒂纳地区。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    },
+    {
+      "period": "1798年",
+      "event": "拿破仑占领瑞士并建立赫尔维蒂共和国，上瓦尔登失去独立地位，但人民首次享有基本政治权利。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    },
+    {
+      "period": "1815年",
+      "event": "恩格尔贝格修道院和同名的市镇加入上瓦尔登州。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    }
+  ],
+  "layout": "上瓦尔登州位于瑞士中部，州境包含一小部分琉森湖，完全在境内的湖泊有萨尔嫩湖（Sarnersee）及隆格恩湖（Lungerersee）。最高点为铁力士峰（Titlis），海拔 3,238 米；最低点为琉森湖，海拔 434 米。由于面积太小，该州没有区级划分，辖下共有七个市级行政区：萨尔嫩、克恩斯、萨克瑟恩、阿尔普纳赫、吉斯维尔、隆格恩、恩格尔贝格，其中市政府享有很大程度的自治权，三分之二的税收直接交到市政府手上。",
+  "customs": "当地团体致力保护上瓦尔登的传统文化，例如传统音乐、舞蹈、服饰、戏剧、节日及庆典等。",
+  "sights": [
+    {
+      "name": "铁力士峰",
+      "level": "山峰",
+      "where": "州境南部",
+      "desc": "海拔 3,238 米，是上瓦尔登州的最高点。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    },
+    {
+      "name": "萨尔嫩湖",
+      "level": "湖泊",
+      "where": "萨尔嫩附近",
+      "desc": "完全位于州境内的湖泊之一。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    },
+    {
+      "name": "隆格恩湖",
+      "level": "湖泊",
+      "where": "隆格恩附近",
+      "desc": "完全位于州境内的湖泊之一。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    },
+    {
+      "name": "恩格尔贝格修道院",
+      "level": "修道院",
+      "where": "恩格尔贝格",
+      "desc": "1815 年随同名市镇一起加入上瓦尔登州。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    }
+  ],
+  "people": [
+    {
+      "name": "约瑟夫·加罗维",
+      "era": "现代",
+      "note": "上瓦尔登出身的作曲家。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    },
+    {
+      "name": "弗朗茨·布赫尔",
+      "era": "现代",
+      "note": "上瓦尔登出身的画家。",
+      "source": "https://zh.wikipedia.org/wiki/上瓦尔登州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-OW-001",
+      "name": "Obwalden"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "上瓦尔登州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/上瓦尔登州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

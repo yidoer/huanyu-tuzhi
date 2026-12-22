@@ -1,0 +1,55 @@
+{
+  "adcode": "LT-KL",
+  "name": "Klaipeda County",
+  "alias": "克莱佩达县",
+  "level": "province",
+  "parent": "440",
+  "center": [
+    21.5058,
+    55.754
+  ],
+  "status": "草稿",
+  "summary": "克莱佩达县是立陶宛十个县份之一，位于该国西部，是其中唯一沿海的县份。面积 5,222 平方千米，2020 年人口 319,958 人，首府克莱佩达，下辖 7 个市镇。",
+  "stats": {
+    "首府": "克莱佩达",
+    "面积": "5,222 平方千米（占全国总面积 8%）",
+    "人口": "319,958（2020 年，十县中第三，占全国 11.4%）",
+    "市镇数": "7",
+    "沿海": "立陶宛唯一沿海的县"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2010 年 7 月 1 日",
+      "event": "立陶宛撤销县级行政机构，克莱佩达县此后仅保留为领土及统计单位。",
+      "source": "https://zh.wikipedia.org/wiki/克莱佩达县"
+    }
+  ],
+  "layout": "克莱佩达县位于立陶宛西部，是唯一沿海的县份。全县下设 7 个市镇：克莱佩达市、克莱佩达区、克雷廷加区、内林加、帕兰加市、斯库奥达斯区、希卢泰区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LTU ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LTU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克莱佩达县",
+      "url": "https://zh.wikipedia.org/wiki/克莱佩达县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

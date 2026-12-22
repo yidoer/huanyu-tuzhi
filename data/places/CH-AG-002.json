@@ -1,0 +1,43 @@
+{
+  "adcode": "CH-AG-002",
+  "name": "巴登",
+  "alias": "Baden",
+  "level": "city",
+  "parent": "CH-AG",
+  "center": [
+    8.3068,
+    47.4571
+  ],
+  "status": "草稿",
+  "summary": "巴登（），是一个德国历史地名，位于德国西南部的施瓦本，为今天巴登-符腾堡州的一部分。巴登全境呈L形，西面隔莱茵河与法国、普法尔茨相望，南边与瑞士相隔一条莱茵河，北面与黑森接壤，东北与巴伐利亚共享一小段边界，东部与符腾堡、霍亨索伦为邻。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴登 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E7%99%BB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

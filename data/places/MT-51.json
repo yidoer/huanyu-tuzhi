@@ -1,0 +1,46 @@
+{
+  "adcode": "MT-51",
+  "name": "Saint Paul's Bay",
+  "alias": "",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.3994,
+    35.9368
+  ],
+  "status": "草稿",
+  "summary": "圣保罗湾城（St. Paul's Bay，马耳他语 San Pawl il-Baħar）是马耳他岛东北岸的市镇，距首都瓦莱塔16公里，面积14.47平方公里，2021年人口32,042人，为马耳他人口最多的市镇。六至九月间居民与游客涌入，人口会翻倍至约6万人。",
+  "stats": {
+    "面积": "14.47 平方公里",
+    "人口": "32,042（2021 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "该市镇是一个大型的住宅及商业区域，也是购物、休闲及餐饮中心，夏季人口随本地居民与游客涌入而大幅增长。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "聖保羅灣城 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/聖保羅灣城",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

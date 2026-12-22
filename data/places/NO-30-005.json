@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-005",
+  "name": "德拉门",
+  "alias": "Drammen",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    10.1498,
+    59.7144
+  ],
+  "status": "草稿",
+  "summary": "德拉门（，），是挪威布斯克吕郡的市镇。市镇面积为137平方公里，2023年人口数量为104,109人。德拉门为河边港口城市，位于挪威东边最人口密集的地方，该国首都奥斯陆的西南方约44公里外。",
+  "stats": {
+    "面积": "137 平方千米",
+    "人口": "104,109 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德拉门 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%8B%89%E9%97%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

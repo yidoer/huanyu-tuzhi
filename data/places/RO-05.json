@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-05",
+  "name": "比霍尔县",
+  "alias": "Bihor",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    22.2092,
+    46.9419
+  ],
+  "status": "草稿",
+  "summary": "比霍尔县位于罗马尼亚西北部，西邻匈牙利，属克里沙纳历史地区与西北发展地区，首府为奥拉迪亚。面积 7,544 平方公里，2002 年人口 600,223 人，其中 48.6% 的人口居住在城镇。",
+  "stats": {
+    "首府": "奥拉迪亚",
+    "面积": "7,544 平方公里",
+    "人口": "600,223（2002 年）",
+    "城镇化率": "48.6%（2002 年）",
+    "发展地区": "西北"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 4 市、6 镇、90 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "比霍爾縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/比霍爾縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "CH-GR-005",
+  "name": "因河",
+  "alias": "Inn",
+  "level": "city",
+  "parent": "CH-GR",
+  "center": [
+    10.2602,
+    46.7536
+  ],
+  "status": "草稿",
+  "summary": "因河（，；；）是流经瑞士、奥地利和德国的一条河，它是多瑙河的支流，全长518.5公里。因河发源于瑞士阿尔卑斯山，朝着东北方向流入奥地利，过了蒂罗尔州及其首府因斯布鲁克后又折向东，沿着库夫施泰因区和德国巴伐利亚的边界继续向前流淌。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "因河 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9B%A0%E6%B2%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,53 @@
+{
+  "adcode": "MT-44",
+  "name": "格伦迪",
+  "alias": "Qrendi",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.4513,
+    35.8305
+  ],
+  "status": "草稿",
+  "summary": "格伦迪是马耳他岛南部的市镇及村庄，面积4.9平方公里，2021年人口3,148人。马耳他语称 Il-Qrendi。",
+  "stats": {
+    "面积": "4.9 平方公里",
+    "人口": "3,148（2021 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格伦迪 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E4%BC%A6%E8%BF%AA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "格伦迪 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/格伦迪",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

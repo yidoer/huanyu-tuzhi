@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-13-003",
+  "name": "亚戈迪纳",
+  "alias": "Jagodina City",
+  "level": "city",
+  "parent": "RS-13",
+  "center": [
+    21.2041,
+    43.9897
+  ],
+  "status": "草稿",
+  "summary": "亚戈迪纳（，）是塞尔维亚中部波莫拉夫列区的城市及该区的行政中心，距塞尔维亚首都贝尔格莱德以南136公里。城市面积为470平方公里，2022年人口数量为64,644人，中心城区的人口数量则为34,892人。",
+  "stats": {
+    "面积": "470 平方千米",
+    "人口": "64,644 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "亚戈迪纳 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E6%88%88%E8%BF%AA%E7%BA%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-056",
+  "name": "利瓦尼市镇",
+  "alias": "Līvānu novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    26.3503,
+    56.3715
+  ],
+  "status": "草稿",
+  "summary": "利瓦尼市镇是拉脱维亚的市镇，行政中心为利瓦尼。市镇面积 622.56 平方公里，2021 年人口 10,636 人。市镇设立于 1999 年，2009 年有三个行政堂区并入。",
+  "stats": {
+    "行政中心": "利瓦尼",
+    "面积": "622.56 平方千米",
+    "人口": "10,636（2021 年）",
+    "设立": "1999 年（2009 年合并）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "利瓦尼市镇设立于 1999 年。2009 年有三个行政堂区并入利瓦尼市镇。",
+  "timeline": [
+    {
+      "period": "1999 年",
+      "event": "利瓦尼市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/利瓦尼市镇"
+    },
+    {
+      "period": "2009 年",
+      "event": "三个行政堂区并入利瓦尼市镇。",
+      "source": "https://zh.wikipedia.org/wiki/利瓦尼市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "利瓦尼路德宗教堂",
+      "level": "教堂",
+      "where": "利瓦尼",
+      "desc": "条目图集所配图片的说明为「利瓦尼路德宗教堂」。",
+      "source": "https://zh.wikipedia.org/wiki/利瓦尼市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利瓦尼市镇",
+      "url": "https://zh.wikipedia.org/wiki/利瓦尼市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

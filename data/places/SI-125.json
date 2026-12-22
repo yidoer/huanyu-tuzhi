@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-125",
+  "name": "Nempeter-Vrtojba",
+  "alias": "",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.6468,
+    45.9155
+  ],
+  "status": "草稿",
+  "summary": "圣彼得-弗尔托伊巴市镇是斯洛文尼亚西部的一个市镇，行政中心为戈里察附近圣彼得。市镇面积15平方公里，2010年人口6269人，人口密度约420人/平方公里。",
+  "stats": {
+    "面积": "15 平方公里",
+    "人口": "6269（2010年）",
+    "人口密度": "约 420 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "聖彼得-弗爾托伊巴市鎮",
+      "url": "https://zh.wikipedia.org/wiki/聖彼得-弗爾托伊巴市鎮",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

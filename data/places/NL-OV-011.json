@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-OV-011",
+  "name": "霍夫范特文特",
+  "alias": "Hof van Twente",
+  "level": "city",
+  "parent": "NL-OV",
+  "center": [
+    6.59,
+    52.2364
+  ],
+  "status": "草稿",
+  "summary": "霍夫范特文特（，意为“特文特地区的花园”）是位于荷兰上艾瑟尔省特文特地区西南部的一个市镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "霍夫范特文特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E5%A4%AB%E8%8C%83%E7%89%B9%E6%96%87%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,103 @@
+{
+  "adcode": "LU-ME",
+  "name": "Canton Mersch",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    6.1167,
+    49.7564
+  ],
+  "status": "草稿",
+  "summary": "梅尔施县是卢森堡中部的一个县，首府梅尔施，属中部区。面积 223.90 平方千米（全国第 6），2018 年人口 32,112 人（第 5）。全县由 10 个市镇组成；它与卢森堡县是仅有的两个完全被其他县包围的县，不与外国接壤。",
+  "stats": {
+    "首府": "梅尔施",
+    "面积": "223.90 平方千米（全国第 6 名）",
+    "人口": "32,112（2018 年，全国第 5 名）",
+    "选区": "中部区",
+    "市镇数": "10"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，梅尔施县曾属于卢森堡区。2018 年 1 月 1 日，旧市镇阿泰尔河畔伯旺日与坦唐日合并为新市镇黑尔珀克纳普，这一名称源自市镇内的同名山丘。",
+  "timeline": [
+    {
+      "period": "2018 年 1 月 1 日",
+      "event": "旧市镇阿泰尔河畔伯旺日与坦唐日合并为新市镇黑尔珀克纳普，其名称源自市镇内的同名山丘。",
+      "source": "https://zh.wikipedia.org/wiki/梅尔施县"
+    }
+  ],
+  "layout": "梅尔施县位于卢森堡中部，属中部区，首府为梅尔施。全县由 10 个市镇组成：比森、科尔马-贝格、菲施巴赫、黑芬根、黑尔珀克纳普、拉罗谢特、林特根、洛伦茨韦勒、梅尔施、诺门。它是除卢森堡县以外唯一一个完全被其他县包围的县，因此没有与其他国家交界。境内最高点海拔 436 米（第 6 名），最低点海拔 201 米（第 6 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-ME-001",
+      "name": "Bissen"
+    },
+    {
+      "adcode": "LU-ME-002",
+      "name": "Colmar-Berg"
+    },
+    {
+      "adcode": "LU-ME-003",
+      "name": "Fischbach"
+    },
+    {
+      "adcode": "LU-ME-004",
+      "name": "Heffingen"
+    },
+    {
+      "adcode": "LU-ME-005",
+      "name": "黑尔珀克纳普"
+    },
+    {
+      "adcode": "LU-ME-006",
+      "name": "Larochette"
+    },
+    {
+      "adcode": "LU-ME-007",
+      "name": "Lintgen"
+    },
+    {
+      "adcode": "LU-ME-008",
+      "name": "Lorentzweiler"
+    },
+    {
+      "adcode": "LU-ME-009",
+      "name": "Mersch"
+    },
+    {
+      "adcode": "LU-ME-010",
+      "name": "Nommern"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "梅尔施县",
+      "url": "https://zh.wikipedia.org/wiki/梅尔施县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

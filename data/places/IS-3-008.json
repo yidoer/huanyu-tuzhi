@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-3-008",
+  "name": "斯科拉达尔区",
+  "alias": "Skorradalshreppur",
+  "level": "city",
+  "parent": "IS-3",
+  "center": [
+    -21.4536,
+    64.4908
+  ],
+  "status": "草稿",
+  "summary": "斯科拉达尔区（）是冰岛西部区的市镇。市镇面积为216平方公里，人口数量为75人（2023年）。主要经济活动为农业。",
+  "stats": {
+    "面积": "216 平方千米",
+    "人口": "75 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯科拉达尔区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E7%A7%91%E6%8B%89%E8%BE%BE%E5%B0%94%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

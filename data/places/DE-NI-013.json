@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-013",
+  "name": "埃姆斯兰县",
+  "alias": "Emsland",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    7.4027,
+    52.7383
+  ],
+  "status": "草稿",
+  "summary": "埃姆斯兰县（）是德国下萨克森州西部的一个县，县名取自埃姆斯兰地区（该地区得名于埃姆斯河），首府梅彭。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃姆斯兰县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%A7%86%E6%96%AF%E5%85%B0%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,49 @@
+{
+  "adcode": "RO-38",
+  "name": "Timis",
+  "alias": "",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    21.3762,
+    45.7435
+  ],
+  "status": "草稿",
+  "summary": "蒂米什县位于罗马尼亚西部，西北邻匈牙利、西南邻塞尔维亚，属巴纳特历史地区与西部发展地区，首府为蒂米什瓦拉。面积 8,697 平方公里，是全国面积最大的县，2002 年人口 659,512 人。",
+  "stats": {
+    "首府": "蒂米什瓦拉",
+    "面积": "8,697 平方公里",
+    "人口": "659,512（2002 年）",
+    "历史地区": "巴纳特",
+    "发展地区": "西部"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全县划分为 2 市、8 镇、89 乡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂米什縣 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蒂米什縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

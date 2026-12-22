@@ -1,0 +1,97 @@
+{
+  "adcode": "PT-16",
+  "name": "维亚纳堡",
+  "alias": "VIANA DO CASTELO",
+  "level": "province",
+  "parent": "620",
+  "center": [
+    -8.5071,
+    41.8779
+  ],
+  "status": "草稿",
+  "summary": "维亚纳堡区位于葡萄牙最北部，属北部大区，历史省份为米尼奥省。首府维亚纳堡，面积2,255平方千米，正文记2001年人口250,273人，下分10个市镇、290个堂区。",
+  "stats": {
+    "首府": "维亚纳堡",
+    "面积": "2,255 平方千米",
+    "人口": "250,273（2001年；信息框另记 2006 年 252,011）",
+    "市镇数": "10",
+    "堂区数": "290"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全区位于葡萄牙最北部，属北部大区，历史省份为米尼奥省；首府设于维亚纳堡，下辖10个市镇、290个堂区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PT-16-001",
+      "name": "阿尔库什-迪瓦尔德维什"
+    },
+    {
+      "adcode": "PT-16-002",
+      "name": "卡米尼亚"
+    },
+    {
+      "adcode": "PT-16-003",
+      "name": "Melgaco"
+    },
+    {
+      "adcode": "PT-16-004",
+      "name": "Moncao"
+    },
+    {
+      "adcode": "PT-16-005",
+      "name": "帕雷迪什-迪科拉"
+    },
+    {
+      "adcode": "PT-16-006",
+      "name": "蓬蒂-达巴尔卡"
+    },
+    {
+      "adcode": "PT-16-007",
+      "name": "蓬蒂-迪利马"
+    },
+    {
+      "adcode": "PT-16-008",
+      "name": "Valenca"
+    },
+    {
+      "adcode": "PT-16-009",
+      "name": "维亚纳堡"
+    },
+    {
+      "adcode": "PT-16-010",
+      "name": "塞尔韦拉新镇"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM1（DG Territory，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "维亚纳堡区（中文维基百科条目）",
+      "url": "https://zh.wikipedia.org/wiki/维亚纳堡区",
+      "publisher": "维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

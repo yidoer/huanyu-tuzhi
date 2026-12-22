@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-028",
+  "name": "伦内尔",
+  "alias": "Lunner",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    10.6634,
+    60.2449
+  ],
+  "status": "草稿",
+  "summary": "伦内尔（）是挪威阿克什胡斯郡的市镇，行政中心为罗阿村。市镇面积为292平方公里，人口数量为9,003人（2015年），人口密度为每平方公里31人。",
+  "stats": {
+    "面积": "292 平方千米",
+    "人口": "9,003 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伦内尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E5%86%85%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,207 @@
+{
+  "adcode": "GR-13",
+  "name": "色萨利大区",
+  "alias": "Thessalias",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    22.2153,
+    39.5333
+  ],
+  "status": "草稿",
+  "summary": "希腊传统地理区域及现今大区之一，首府拉里萨。面积14,037平方公里，2021年人口687,527。拥有希腊面积最大的内陆平原色萨利平原，是希腊最重要的粮食产区，境内迈泰奥拉为世界文化遗产。",
+  "stats": {
+    "首府": "拉里萨",
+    "面积": "14,037 平方千米",
+    "人口": "687,527（2021 年）",
+    "专区": "5 个",
+    "市镇": "25 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "色萨利是古希腊重要历史地区，传说为半人马族群的故土，在古希腊神话中占有重要地位。古典时代存在色萨利同盟；先后归入马其顿王国、罗马马其顿行省；拜占庭时期为巴尔干重要行省。在长达四个半世纪的奥斯曼帝国统治之下，色萨利大部分土地为封建大庄园。\n\n1881年，根据《柏林条约》，色萨利并入现代希腊国家。1941—1944年二战被轴心国占领，之后又经历希腊内战。迈泰奥拉修道院在战乱之中得以保存，成为希腊东正教圣地。\n\n色萨利大区设立于1987年希腊行政改革；在2010—2011年卡利克拉提斯行政区划改革之后，该大区划分为5个专区并再下分为25个市镇。大区实行民选区长制度，大区议会承担区域立法审议职能，专区只保留有限行政权限。",
+  "timeline": [
+    {
+      "period": "1881年",
+      "event": "根据《柏林条约》，色萨利并入现代希腊国家。",
+      "source": "https://zh.wikipedia.org/wiki/色萨利大区"
+    },
+    {
+      "period": "1941—1944年",
+      "event": "二战期间被轴心国占领，之后又经历希腊内战；迈泰奥拉修道院在战乱中得以保存。",
+      "source": "https://zh.wikipedia.org/wiki/色萨利大区"
+    },
+    {
+      "period": "1987年",
+      "event": "色萨利大区设立。",
+      "source": "https://zh.wikipedia.org/wiki/色萨利大区"
+    },
+    {
+      "period": "2010—2011年",
+      "event": "卡利克拉提斯行政区划改革后，大区划分为5个专区，并再下分为25个市镇。",
+      "source": "https://zh.wikipedia.org/wiki/色萨利大区"
+    }
+  ],
+  "layout": "色萨利大区位于希腊北部，与同名的古色萨利区域大致相当。北边为希腊马其顿的两个大区，西边为伊庇鲁斯大区，南边为中希腊大区，东边为爱琴海，大区也包括北斯波拉泽斯群岛的一部分。本区拥有希腊面积最大的内陆平原色萨利平原，是希腊最重要的粮食产区；四周被群山环绕，北部为奥林匹斯山脉，西部是品都斯山脉，南部为奥萨山等山地。皮尼奥斯河贯穿色萨利大平原，向东注入爱琴海，是本区最重要河流。东部马格尼西亚半岛伸入爱琴海，沿岸拥有海湾与度假海岸。辖卡尔季察、拉里萨、马格尼西亚、特里卡拉与斯波拉泽斯5个专区，再下分为25个市镇。主要城市有拉里萨（首府）、沃洛斯、特里卡拉、卡尔季察；沃洛斯是大区主要港口城市，连通斯波拉泽斯各岛屿，拉里萨是希腊北部铁路枢纽。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "迈泰奥拉",
+      "level": "世界文化遗产",
+      "where": "大区西部",
+      "desc": "巨大砂岩岩柱之上矗立着多座东正教修道院，被列入世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/色萨利大区"
+    },
+    {
+      "name": "特里卡拉古城",
+      "level": "古城",
+      "where": "特里卡拉",
+      "desc": "古城内有阿斯克勒庇俄斯圣所。",
+      "source": "https://zh.wikipedia.org/wiki/色萨利大区"
+    },
+    {
+      "name": "沃洛斯",
+      "level": "港口城市",
+      "where": "马格尼西亚半岛",
+      "desc": "大区主要港口城市，承担货运以及前往斯波拉泽斯群岛的轮渡。",
+      "source": "https://zh.wikipedia.org/wiki/色萨利大区"
+    },
+    {
+      "name": "斯波拉泽斯群岛",
+      "level": "群岛",
+      "where": "爱琴海北部",
+      "desc": "斯波拉泽斯专区的范围包括爱琴海北部的若干岛屿。",
+      "source": "https://zh.wikipedia.org/wiki/色萨利大区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-13-001",
+      "name": "Agia"
+    },
+    {
+      "adcode": "GR-13-002",
+      "name": "阿尔米罗斯"
+    },
+    {
+      "adcode": "GR-13-003",
+      "name": "阿洛尼索斯岛"
+    },
+    {
+      "adcode": "GR-13-004",
+      "name": "阿尔伊塞亚"
+    },
+    {
+      "adcode": "GR-13-005",
+      "name": "埃拉松"
+    },
+    {
+      "adcode": "GR-13-006",
+      "name": "法尔卡佐纳"
+    },
+    {
+      "adcode": "GR-13-007",
+      "name": "法尔萨拉"
+    },
+    {
+      "adcode": "GR-13-008",
+      "name": "卡尔季察"
+    },
+    {
+      "adcode": "GR-13-009",
+      "name": "基莱莱尔"
+    },
+    {
+      "adcode": "GR-13-010",
+      "name": "普拉斯蒂拉斯湖"
+    },
+    {
+      "adcode": "GR-13-011",
+      "name": "拉里萨"
+    },
+    {
+      "adcode": "GR-13-012",
+      "name": "迈泰奥拉"
+    },
+    {
+      "adcode": "GR-13-013",
+      "name": "穆扎基"
+    },
+    {
+      "adcode": "GR-13-014",
+      "name": "帕拉马斯"
+    },
+    {
+      "adcode": "GR-13-015",
+      "name": "皮利"
+    },
+    {
+      "adcode": "GR-13-016",
+      "name": "里加斯·费雷奥斯"
+    },
+    {
+      "adcode": "GR-13-017",
+      "name": "斯基亚索斯岛"
+    },
+    {
+      "adcode": "GR-13-018",
+      "name": "斯科派洛斯岛"
+    },
+    {
+      "adcode": "GR-13-019",
+      "name": "索法泽斯"
+    },
+    {
+      "adcode": "GR-13-020",
+      "name": "南皮利翁"
+    },
+    {
+      "adcode": "GR-13-021",
+      "name": "Tempi"
+    },
+    {
+      "adcode": "GR-13-022",
+      "name": "特里卡拉"
+    },
+    {
+      "adcode": "GR-13-023",
+      "name": "蒂尔纳沃斯"
+    },
+    {
+      "adcode": "GR-13-024",
+      "name": "沃洛斯"
+    },
+    {
+      "adcode": "GR-13-025",
+      "name": "扎戈拉-穆雷西"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "色萨利大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/色萨利大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-01-003",
+  "name": "佩斯卡拉省",
+  "alias": "Pescara",
+  "level": "city",
+  "parent": "IT-01",
+  "center": [
+    13.984,
+    42.3321
+  ],
+  "status": "草稿",
+  "summary": "佩斯卡拉省 （）是意大利阿布鲁佐大区的一个省。面积1,225平方公里，2001年人口295,463人。首府佩斯卡拉。下分46市镇。",
+  "stats": {
+    "面积": "1,225 平方千米",
+    "人口": "295,463 人（2001年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "佩斯卡拉省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E6%96%AF%E5%8D%A1%E6%8B%89%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

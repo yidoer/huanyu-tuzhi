@@ -1,0 +1,97 @@
+{
+  "adcode": "HR-11",
+  "name": "波热加-斯拉沃尼亚县",
+  "alias": "Požega-Slavonia",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    17.5726,
+    45.4049
+  ],
+  "status": "草稿",
+  "summary": "波热加-斯拉沃尼亚县是克罗地亚斯拉沃尼亚中部的一个县，首府波热加。正文记面积 1,823 平方公里、2001 年人口 85,831 人；下分四市、六镇，县议会有 41 席。信息框另记 2011 年人口 78,034 人。",
+  "stats": {
+    "首府": "波热加",
+    "面积": "1,823 平方千米",
+    "人口": "85,831（2001 年）；78,034（2011 年）",
+    "下辖": "四市、六镇",
+    "县议会": "41 席"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于斯拉沃尼亚中部。全县下分四市、六镇，县议会有 41 席。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-11-001",
+      "name": "库特耶沃"
+    },
+    {
+      "adcode": "HR-11-002",
+      "name": "利皮克"
+    },
+    {
+      "adcode": "HR-11-003",
+      "name": "帕克拉茨"
+    },
+    {
+      "adcode": "HR-11-004",
+      "name": "普莱泰尔尼察"
+    },
+    {
+      "adcode": "HR-11-005",
+      "name": "Grad Požega"
+    },
+    {
+      "adcode": "HR-11-006",
+      "name": "Općina Brestovac"
+    },
+    {
+      "adcode": "HR-11-007",
+      "name": "Općina Jakšić"
+    },
+    {
+      "adcode": "HR-11-008",
+      "name": "Općina Kaptol"
+    },
+    {
+      "adcode": "HR-11-009",
+      "name": "Općina Velika"
+    },
+    {
+      "adcode": "HR-11-010",
+      "name": "Općina Čaglin"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "波热加-斯拉沃尼亚县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波熱加-斯拉沃尼亞縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

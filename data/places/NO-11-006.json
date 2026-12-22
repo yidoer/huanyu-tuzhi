@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-11-006",
+  "name": "耶尔默兰",
+  "alias": "Hjelmeland",
+  "level": "city",
+  "parent": "NO-11",
+  "center": [
+    6.4515,
+    59.2227
+  ],
+  "status": "草稿",
+  "summary": "耶尔默兰（）是挪威罗加兰郡的城市镇，位于该国南部，面积1,089平方公里，主要经济活动有渔业和水果种植，2004年人口2,747，人口密度每平方公里3人。",
+  "stats": {
+    "面积": "1,089 平方千米",
+    "人口": "2,747 人（2004年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "耶尔默兰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%B6%E5%B0%94%E9%BB%98%E5%85%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

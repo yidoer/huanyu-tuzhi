@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-03-025",
+  "name": "伊利乌波利斯",
+  "alias": "Ilioupoli",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.7716,
+    37.9299
+  ],
+  "status": "草稿",
+  "summary": "伊利乌波利斯（，纯正希腊语：）是希腊阿提卡大区中雅典专区的市镇，位于雅典都会区的中南部，在雅典市中心东南方向6公里处。市镇面积为12.7平方公里，2021年人口数量为76,730人。",
+  "stats": {
+    "面积": "12.7 平方千米",
+    "人口": "76,730 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "伊利乌波利斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E5%88%A9%E4%B9%8C%E6%B3%A2%E5%88%A9%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

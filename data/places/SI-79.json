@@ -1,0 +1,53 @@
+{
+  "adcode": "SI-79",
+  "name": "克拉尼",
+  "alias": "Kranj",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    14.3341,
+    46.255
+  ],
+  "status": "草稿",
+  "summary": "克拉尼是斯洛文尼亚克拉尼城市市镇的城市及行政中心，为斯洛文尼亚人口第四多的城市，位于首都卢布尔雅那西北20公里，是重要的工业城市。面积26.3平方公里，2020年人口37941人。",
+  "stats": {
+    "面积": "26.3 平方公里",
+    "人口": "37941（2020年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "克拉尼位于首都卢布尔雅那西北20公里，市中心保存有完好的中世纪建筑。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "克拉尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "克拉尼",
+      "url": "https://zh.wikipedia.org/wiki/克拉尼",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

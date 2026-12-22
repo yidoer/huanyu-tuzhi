@@ -1,0 +1,112 @@
+{
+  "adcode": "LU-LU",
+  "name": "卢森堡",
+  "alias": "Canton Luxembourg",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    6.1698,
+    49.6172
+  ],
+  "status": "草稿",
+  "summary": "卢森堡县是卢森堡南部的一个县，首府卢森堡城，属中央区。面积 238.46 平方千米（全国第 5），2018 年人口 182,607 人，为全国人口最多的县。全县由 11 个市镇组成，完全被其他县包围，不与外国接壤。",
+  "stats": {
+    "首府": "卢森堡城",
+    "面积": "238.46 平方千米（全国第 5 名）",
+    "人口": "182,607（2018 年，全国第 1 名）",
+    "选区": "中央区",
+    "市镇数": "11"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，卢森堡县曾属于卢森堡区。1920 年 3 月 26 日，旧市镇 Hamm、Hollerich 与 Rollingergrund（均来自卢森堡县）合并为市镇卢森堡；1920 年 7 月 1 日，旧市镇 Eich（来自卢森堡县）并入市镇卢森堡。",
+  "timeline": [
+    {
+      "period": "1920 年 3 月 26 日",
+      "event": "旧市镇 Hamm、Hollerich 与 Rollingergrund 合并为市镇卢森堡。",
+      "source": "https://zh.wikipedia.org/wiki/卢森堡县"
+    },
+    {
+      "period": "1920 年 7 月 1 日",
+      "event": "旧市镇 Eich 并入市镇卢森堡。",
+      "source": "https://zh.wikipedia.org/wiki/卢森堡县"
+    }
+  ],
+  "layout": "卢森堡县位于卢森堡南部，属中央区，首府为卢森堡城。全县由 11 个市镇组成：贝尔特朗日、孔特恩、埃斯珀朗日、卢森堡、下安文、桑德韦勒、许特朗日、施泰因瑟尔、施特拉森、瓦尔弗当日、魏勒拉图尔。它是除梅尔施县以外唯一一个完全被其他县包围的县，因此没有与其他国家交界。境内最高点海拔 429 米（第 8 名），最低点海拔 228 米（第 8 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-LU-001",
+      "name": "贝尔特朗日"
+    },
+    {
+      "adcode": "LU-LU-002",
+      "name": "Contern"
+    },
+    {
+      "adcode": "LU-LU-003",
+      "name": "Hesperange"
+    },
+    {
+      "adcode": "LU-LU-004",
+      "name": "卢森堡"
+    },
+    {
+      "adcode": "LU-LU-005",
+      "name": "Niederanven"
+    },
+    {
+      "adcode": "LU-LU-006",
+      "name": "桑德韦勒"
+    },
+    {
+      "adcode": "LU-LU-007",
+      "name": "Schuttrange"
+    },
+    {
+      "adcode": "LU-LU-008",
+      "name": "Steinsel"
+    },
+    {
+      "adcode": "LU-LU-009",
+      "name": "Strassen"
+    },
+    {
+      "adcode": "LU-LU-010",
+      "name": "Walferdange"
+    },
+    {
+      "adcode": "LU-LU-011",
+      "name": "Weiler-la-Tour"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢森堡县",
+      "url": "https://zh.wikipedia.org/wiki/卢森堡县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

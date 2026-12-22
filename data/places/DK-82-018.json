@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-82-018",
+  "name": "南久斯兰自治市",
+  "alias": "Syddjurs",
+  "level": "city",
+  "parent": "DK-82",
+  "center": [
+    10.5267,
+    56.301
+  ],
+  "status": "草稿",
+  "summary": "南久斯兰市镇（）是丹麦的一个市镇，位于日德兰半岛东北部的久斯兰半岛南部。属中日德兰大区。面积696.34平方公里，2009年人口41,314 人。",
+  "stats": {
+    "面积": "696.34 平方千米",
+    "人口": "41,314 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南久斯蘭市鎮 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%B9%85%E6%96%AF%E8%98%AD%E5%B8%82%E9%8E%AE",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

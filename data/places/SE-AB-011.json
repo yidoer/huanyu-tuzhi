@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-AB-011",
+  "name": "尼奈斯港",
+  "alias": "Nynäshamn",
+  "level": "city",
+  "parent": "SE-AB",
+  "center": [
+    17.8655,
+    58.9875
+  ],
+  "status": "草稿",
+  "summary": "尼奈斯港（）是瑞典斯德哥尔摩省尼奈斯港市镇的城区，2010年有13,510名居民。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "尼奈斯港 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%A5%88%E6%96%AF%E6%B8%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

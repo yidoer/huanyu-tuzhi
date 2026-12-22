@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NB-020",
+  "name": "埃滕-勒尔",
+  "alias": "Etten-Leur",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    4.645,
+    51.5783
+  ],
+  "status": "草稿",
+  "summary": "埃滕-勒尔（，）是荷兰北布拉班特省的一个市镇，由原来的埃滕和勒尔两地合并而来。这两个镇的历史都可以追溯到中世纪，梵高和他的家人曾迁居于埃滕。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃滕-勒尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E6%BB%95-%E5%8B%92%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

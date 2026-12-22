@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BY-019",
+  "name": "科堡",
+  "alias": "Coburg, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    10.9644,
+    50.2639
+  ],
+  "status": "草稿",
+  "summary": "科堡（，）是德国巴伐利亚州的非县辖城市，位于巴伐利亚北部的边缘，隶属于上弗兰肯行政区，也是科堡县的首府。1971年，当地建立了。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科堡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%A0%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

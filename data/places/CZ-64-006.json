@@ -1,0 +1,46 @@
+{
+  "adcode": "CZ-64-006",
+  "name": "维什科夫县",
+  "alias": "Vyškov",
+  "level": "city",
+  "parent": "CZ-64",
+  "center": [
+    16.9661,
+    49.2397
+  ],
+  "status": "草稿",
+  "summary": "维什科夫县（），是捷克的县份，位于该国东南部，由南摩拉维亚州负责管辖，首府设于维什科夫，面积876平方公里，2007年人口86,763，人口密度每平方公里99人。",
+  "stats": {
+    "面积": "876 平方千米",
+    "人口": "86,763 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "维什科夫县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E4%BB%80%E7%A7%91%E5%A4%AB%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

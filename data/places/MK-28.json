@@ -1,0 +1,56 @@
+{
+  "adcode": "MK-28",
+  "name": "格拉德斯科市镇",
+  "alias": "Gradsko",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.8768,
+    41.6037
+  ],
+  "status": "草稿",
+  "summary": "格拉德斯科市镇是北马其顿的一个市镇，属瓦尔达尔统计区，行政中心为格拉德斯科村。市镇总面积 236.19 平方公里，2019 年人口 3,464 人，北临韦莱斯市镇与洛佐沃市镇。",
+  "stats": {
+    "统计区": "瓦尔达尔统计区",
+    "行政中心": "格拉德斯科村",
+    "面积": "236.19 平方公里",
+    "人口": "3,464（2019 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿中部，行政中心设在格拉德斯科村。条目所列相邻单位为：北临韦莱斯市镇和洛佐沃市镇，东接什蒂普市镇，西面是查什卡市镇，南邻罗索曼市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格拉德斯科市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E5%BE%B7%E6%96%AF%E7%A7%91%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "格拉德斯科市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/格拉德斯科市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Gradsko"
+}

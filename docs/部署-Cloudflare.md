@@ -1,13 +1,11 @@
-# 寰宇图志 · Cloudflare 部署与私有访问
+# 寰宇图志 · Cloudflare 部署与公开访问
 
-> 最后更新：2026-10-22
+> 最后更新：2026-12-22
 
-本站是纯静态站点，本页说明两种部署形态：
-
-1. **公开部署**：Cloudflare Pages 直接托管，任何拿到 URL 的人都能访问。
-2. **私有访问（短期目标）**：在 Pages 前面加一层 Cloudflare Access（Zero Trust），
-   未登录的人连 HTML 都拿不到。GitHub Pages 的免费档不支持私有仓库，也做不到
-   「只给授权用户看」，因此私有访问必须走 Cloudflare。
+本站是纯静态站点，当前**公开托管**在 Cloudflare Pages 上，任何拿到 URL 的人都能
+访问。历史上曾用 Cloudflare Access（Zero Trust）给整站加过登录验证；2026-12-22
+已删除全部 Access 应用，根域名与预览域名都不再要求登录。下文保留 Access 的配置
+步骤，供需要时重新启用。
 
 ## 前置
 
@@ -57,33 +55,33 @@ cd C:/Users/34748/Documents/寰宇图志
 node tools/check_25p_render.cjs && node tools/check_lane_images.cjs
 ```
 
-## 二、私有访问：前置 Cloudflare Access
+## 二、登录验证：Cloudflare Access（可选，当前已关闭）
 
 Access 是「谁有资格打开」，不是「内容加密」——授权用户登录后，浏览器仍能
 `fetch` 到 `data/places/*.json`。它适合限制「谁能看」，不适合阻止「被授权用户
 拿走底层数据」。
 
-步骤（Dashboard → Zero Trust → Access → Applications → Add）：
+**当前状态（2026-12-22 实测）**：不再启用。原先有两个 Self-hosted 应用：
+`huanyu-tuzhi`（`huanyu-tuzhi-4z4.pages.dev`）与 `huanyu-tuzhi-wildcard`
+（`*.huanyu-tuzhi-4z4.pages.dev`，覆盖每次部署的预览域名），两者均已删除。
+账号的 Access 应用列表（`/accounts/{id}/access/apps`）为空；根路径与
+`/data/index.json` 直接返回 200，不再 302 到 `cloudflareaccess.com`。
+此前（2026-10-22 起）整站曾一律 302 到 `summer-frog-bcd4.cloudflareaccess.com`
+的登录页。
+
+如以后要重新加验证，步骤（Dashboard → Zero Trust → Access → Applications → Add）：
 
 1. 选 **Self-hosted**，应用名随意（如 `huanyu-tuzhi`）。
 2. 域名填 Pages 的域名 `huanyu-tuzhi-4z4.pages.dev`（或你绑定的自定义域名）。
    **带随机后缀**——填 `huanyu-tuzhi.pages.dev` 保护的是别人的站点。
+   预览域名是 `*.huanyu-tuzhi-4z4.pages.dev`，要另外建一个通配应用。
 3. 路径填 `/`（整站）。
 4. Policy：允许规则用 **Emails** 指定你自己的邮箱，或一个允许的邮箱域名。
 5. 验证方式选 **One-time PIN**（发到邮箱的一次性验证码）或已有的 IdP。
 
 配好后，未登录访问会看到 Cloudflare 拦截页；授权邮箱收到验证码即可进入。
-免费档含 50 个用户，足够个人/小团队短期使用。
-
-注意 Access 是**按主机名**匹配的，`<hash>.huanyu-tuzhi-4z4.pages.dev` 这类
-每次部署新产生的预览域名同样在被拦截范围内，不需要重复配置。
-
-当前线上状态（2026-10-25 实测）：Access 已生效，整站（含
-`/LICENSE`、`/docs/*.md`、不存在的路径）一律 302 到
-`summer-frog-bcd4.cloudflareaccess.com` 的登录页；Access 应用列表在 API 里
-查不到（`/accounts/{id}/access/apps` 返回空），说明规则很可能是按域名
-（Access → Domains / 或以 Workers 形式绑定）配置的，而不是 Self-hosted
-application。改规则时先确认它在哪一层，别在应用列表里找不到就以为没配。
+Access 按主机名匹配：只建根域名应用时，`<hash>.huanyu-tuzhi-4z4.pages.dev`
+这类每次部署新产生的预览域名不会被拦截，需要通配应用覆盖。
 
 ## 三、安全基线
 
@@ -107,4 +105,3 @@ application。改规则时先确认它在哪一层，别在应用列表里找不
   真要重新登录，只在交互终端 `npx wrangler login`。
 - **要保护「数据」而不只是「谁能看」**：把专有数据拆到带鉴权的 Workers API
   （见仓库 `tools/api.py` 与商业化路线），而不是靠整站 Access。
-

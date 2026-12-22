@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-ENG-017",
+  "name": "布里斯托尔",
+  "alias": "Bristol, City of",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -2.6023,
+    51.4674
+  ],
+  "status": "草稿",
+  "summary": "布里斯托（，；大陆及译）是英格兰西南部的城市，也是英格兰的一个名誉郡及单一管理区。布里斯托西临爱尔兰海，人口472,500人（2021年），比2011年的428,200人口数多44,300人（10％）。",
+  "stats": {
+    "人口": "472,500 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布里斯托尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%87%8C%E6%96%AF%E6%89%98%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

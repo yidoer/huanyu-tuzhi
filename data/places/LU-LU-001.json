@@ -1,0 +1,43 @@
+{
+  "adcode": "LU-LU-001",
+  "name": "贝尔特朗日",
+  "alias": "Bertrange",
+  "level": "city",
+  "parent": "LU-LU",
+  "center": [
+    6.0396,
+    49.6002
+  ],
+  "status": "草稿",
+  "summary": "贝尔特朗日（，；，；，）是卢森堡西南部的一个市镇，距离卢森堡城以西6.5公里。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝尔特朗日 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%94%E7%89%B9%E6%9C%97%E6%97%A5",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

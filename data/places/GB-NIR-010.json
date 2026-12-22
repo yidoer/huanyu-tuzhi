@@ -1,0 +1,45 @@
+{
+  "adcode": "GB-NIR-010",
+  "name": "纽里",
+  "alias": "Newry, Mourne and Down",
+  "level": "city",
+  "parent": "GB-NIR",
+  "center": [
+    -6.0681,
+    54.2357
+  ],
+  "status": "草稿",
+  "summary": "纽里（、）位于爱尔兰岛纽里河畔，人口27,433人（2001年），是北爱尔兰第四大城市。纽里于1144年由熙笃会修道院建立，是北爱尔兰最古老的城镇之一。",
+  "stats": {
+    "人口": "27,433 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "纽里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E9%87%8C",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,103 @@
+{
+  "adcode": "FI-16",
+  "name": "Päijät-Häme",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    25.7594,
+    61.1843
+  ],
+  "status": "草稿",
+  "summary": "芬兰南部的行政区，面积 6,941.71 平方千米，2026 年 4 月人口 204,438 人，区府拉赫蒂。全区下分十个市镇，其中黑诺拉、拉赫蒂与奥里马蒂拉使用“城市”称呼；伊蒂市镇于 2021 年自屈米河谷区划入。",
+  "stats": {
+    "区府": "拉赫蒂",
+    "面积": "6,941.71 平方千米",
+    "人口": "204,438（2026 年 4 月）",
+    "市镇": "10 个",
+    "区鸟": "白背啄木鸟"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "2021 年 1 月 1 日，原属屈米河谷区的伊蒂市镇加入派耶特海梅区。",
+  "timeline": [
+    {
+      "period": "2021 年 1 月 1 日",
+      "event": "原属屈米河谷区的伊蒂市镇加入派耶特海梅区。",
+      "source": "https://zh.wikipedia.org/wiki/派耶特海梅区"
+    }
+  ],
+  "layout": "位于芬兰南部，面积 6,942 平方公里，下分十个市镇，其中黑诺拉、拉赫蒂与奥里马蒂拉三个使用“城市”称呼，区府为拉赫蒂。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FI-16-001",
+      "name": "阿西卡拉"
+    },
+    {
+      "adcode": "FI-16-002",
+      "name": "哈尔托拉"
+    },
+    {
+      "adcode": "FI-16-003",
+      "name": "黑诺拉"
+    },
+    {
+      "adcode": "FI-16-004",
+      "name": "霍罗拉"
+    },
+    {
+      "adcode": "FI-16-005",
+      "name": "伊蒂"
+    },
+    {
+      "adcode": "FI-16-006",
+      "name": "凯尔克莱"
+    },
+    {
+      "adcode": "FI-16-007",
+      "name": "拉赫蒂"
+    },
+    {
+      "adcode": "FI-16-008",
+      "name": "奥里马蒂拉"
+    },
+    {
+      "adcode": "FI-16-009",
+      "name": "帕达斯约基"
+    },
+    {
+      "adcode": "FI-16-010",
+      "name": "叙斯迈"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "派耶特海梅区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/派耶特海梅区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "IT-09-008",
+  "name": "米兰省",
+  "alias": "Milano",
+  "level": "city",
+  "parent": "IT-09",
+  "center": [
+    9.1226,
+    45.4615
+  ],
+  "status": "草稿",
+  "summary": "米兰省（）是意大利伦巴第大区曾经的一个省，首府为米兰。该省的城市化程度高，在意大利各省人口密度排名中居第三位，居民人数超过2,000人/平方公里2，仅次于那不勒斯省和毗邻的蒙扎和布里安扎省。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "米兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%85%B0%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

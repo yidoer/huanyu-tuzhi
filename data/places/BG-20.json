@@ -1,0 +1,72 @@
+{
+  "adcode": "BG-20",
+  "name": "斯利文州",
+  "alias": "Sliven",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    26.2147,
+    42.6683
+  ],
+  "status": "草稿",
+  "summary": "斯利文州位于保加利亚东南部。全州面积 3,544 平方公里，2006 年人口 218,747 人，州府为斯利文，下分 4 个市镇。该州大多数居民信奉东正教。",
+  "stats": {
+    "首府": "斯利文",
+    "面积": "3,544 平方公里",
+    "人口": "218,747（2006 年）",
+    "市镇": "4 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚东南部。全州面积 3,544 平方公里，下设 4 个市镇，州府为斯利文。",
+  "customs": "该州大多数居民信奉东正教。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-20-001",
+      "name": "Kotel"
+    },
+    {
+      "adcode": "BG-20-002",
+      "name": "新扎戈拉"
+    },
+    {
+      "adcode": "BG-20-003",
+      "name": "斯利文"
+    },
+    {
+      "adcode": "BG-20-004",
+      "name": "Tvarditsa"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "斯利文州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯利文州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

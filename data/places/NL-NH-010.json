@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NH-010",
+  "name": "登海尔德",
+  "alias": "Den Helder",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    4.7853,
+    52.94
+  ],
+  "status": "草稿",
+  "summary": "登海尔德（，）是荷兰北荷兰省的一个市镇和城市。登海尔德占据了北荷兰半岛的最北端。它是该国主要的海军基地所在地。皇家TESO（Royal TESO）渡船服务在登海尔德和北面临近的荷兰弗里西亚群岛中的泰瑟尔岛之间开展运输业务。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "登海尔德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%99%BB%E6%B5%B7%E5%B0%94%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

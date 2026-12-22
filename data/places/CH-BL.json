@@ -1,0 +1,99 @@
+{
+  "adcode": "CH-BL",
+  "name": "Basel-Landschaft",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    7.7022,
+    47.4517
+  ],
+  "status": "草稿",
+  "summary": "位于瑞士西北边境的半州，面积 518 平方千米，2020 年人口 290,765，首府利斯塔尔。原与巴塞尔城市州同属巴塞尔州，因乡村地区分离而成为两个半州之一，1501 年加入瑞士联邦。",
+  "stats": {
+    "首府": "利斯塔尔",
+    "面积": "518 平方千米",
+    "人口": "290,765（2020 年）",
+    "加入联邦": "1501 年",
+    "官方语言": "德语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "巴塞尔乡村州位于瑞士西北边境，曾与巴塞尔城市州同属巴塞尔州，后因乡村地区分裂而成为两个半州。\n\n该州于 1501 年加入瑞士联邦。1833 年，巴塞尔乡村半州从当时的巴塞尔州中分离出去，巴塞尔城市半州如今的州界也由此形成。",
+  "timeline": [
+    {
+      "period": "1501年",
+      "event": "加入瑞士联邦。",
+      "source": "https://zh.wikipedia.org/wiki/巴塞尔乡村州"
+    },
+    {
+      "period": "1833年",
+      "event": "巴塞尔乡村半州从巴塞尔州中分离，与巴塞尔城市半州分列为两个半州。",
+      "source": "https://zh.wikipedia.org/wiki/巴塞尔城市州"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-BL-001",
+      "name": "阿勒海姆"
+    },
+    {
+      "adcode": "CH-BL-002",
+      "name": "Dorneck"
+    },
+    {
+      "adcode": "CH-BL-003",
+      "name": "劳芬"
+    },
+    {
+      "adcode": "CH-BL-004",
+      "name": "利斯塔尔"
+    },
+    {
+      "adcode": "CH-BL-005",
+      "name": "锡萨赫"
+    },
+    {
+      "adcode": "CH-BL-006",
+      "name": "Waldenburg"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "巴塞尔乡村州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴塞尔乡村州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "巴塞尔城市州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/巴塞尔城市州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,172 @@
+{
+  "adcode": "FI-15",
+  "name": "Northern Savonia",
+  "alias": "",
+  "level": "province",
+  "parent": "246",
+  "center": [
+    27.4803,
+    63.1553
+  ],
+  "status": "草稿",
+  "summary": "芬兰东部湖区腹地的行政区，原属东芬兰省，1997 年前为库奥皮奥省。面积 21,077.95 平方千米，2021 年 6 月人口 248,179 人，区府库奥皮奥。区内最知名水体为卡拉韦西湖，是萨沃文化的核心区域。",
+  "stats": {
+    "区府": "库奥皮奥",
+    "面积": "21,077.95 平方千米",
+    "人口": "248,179（2021 年 6 月）",
+    "市镇": "19 个",
+    "区鸟": "黑喉潜鸟"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "此地是萨沃人传统核心聚居区域，萨沃方言与本土民俗文化在此保存完整，瑞典统治时期归入萨沃领地。\n\n芬兰旧行政区划时代，本区主体为库奥皮奥省；1997 年芬兰省级行政区重组，库奥皮奥省撤销，北萨沃纳入新设立的东芬兰省。2010 年芬兰废除所有省建制，北萨沃正式作为一级行政区运作。\n\n2021 年 1 月 1 日实施跨行政区调整：原隶属于南萨沃区的约罗伊宁市镇划入北萨沃区，是近年芬兰为数不多的大区边界变更。区内持续推进市镇合并，整合小型乡村聚落。",
+  "timeline": [
+    {
+      "period": "1997 年",
+      "event": "芬兰省级行政区重组，库奥皮奥省撤销，北萨沃纳入新设立的东芬兰省。",
+      "source": "https://zh.wikipedia.org/wiki/北薩沃區"
+    },
+    {
+      "period": "2010 年",
+      "event": "芬兰废除所有省建制，北萨沃正式作为一级行政区运作。",
+      "source": "https://zh.wikipedia.org/wiki/北薩沃區"
+    },
+    {
+      "period": "2021 年 1 月 1 日",
+      "event": "原属南萨沃区的约罗伊宁市镇划入北萨沃区。",
+      "source": "https://zh.wikipedia.org/wiki/北薩沃區"
+    }
+  ],
+  "layout": "地处芬兰东部湖区腹地，西邻中芬兰区，北接凯努区与北卡累利阿区，东边毗邻北卡累利阿区，南部与南萨沃区接壤。属典型冰川塑造的萨沃湖区地貌，境内湖泊密布、森林广袤，众多中小型湖泊与河道构成密集水系，以冰碛丘陵、湖盆地貌为主。\n\n区府库奥皮奥为本区经济、教育、医疗中心，全区支柱产业包含林业、食品工业、金属加工、医疗健康产业与湖区旅游。库奥皮奥拥有大学与医疗科技园，是芬兰东部重要科教中心，并设有机场，铁路主线贯通该市。",
+  "customs": "北萨沃是萨沃文化发源地，以特色方言、传统食物（萨沃炖肉）、民间歌谣闻名，常年举办地方民俗节庆。",
+  "sights": [
+    {
+      "name": "普伊约山",
+      "level": "山丘",
+      "where": "库奥皮奥",
+      "desc": "城市地标，山顶设有观景塔普伊约塔，是北欧知名滑雪胜地，夏季可供徒步观光。",
+      "source": "https://zh.wikipedia.org/wiki/北薩沃區"
+    },
+    {
+      "name": "卡拉韦西湖",
+      "level": "湖泊",
+      "where": "北萨沃区境内",
+      "desc": "芬兰东部大型湖泊，湖区遍布度假木屋，提供游船、垂钓等休闲项目。",
+      "source": "https://zh.wikipedia.org/wiki/北薩沃區"
+    },
+    {
+      "name": "普伊约滑雪跳台",
+      "level": "冬季运动场地",
+      "where": "库奥皮奥",
+      "desc": "知名冬季运动场地，承办国际跳台滑雪赛事。",
+      "source": "https://zh.wikipedia.org/wiki/北薩沃區"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [
+    {
+      "name": "萨沃炖肉",
+      "note": "萨沃地方传统食物之一，条目将其与萨沃方言、民间歌谣并列为当地文化特色。"
+    }
+  ],
+  "districts": [
+    {
+      "adcode": "FI-15-001",
+      "name": "伊萨尔米"
+    },
+    {
+      "adcode": "FI-15-002",
+      "name": "凯泰莱"
+    },
+    {
+      "adcode": "FI-15-003",
+      "name": "基乌鲁韦西"
+    },
+    {
+      "adcode": "FI-15-004",
+      "name": "东北萨沃次区"
+    },
+    {
+      "adcode": "FI-15-006",
+      "name": "库奥皮奥"
+    },
+    {
+      "adcode": "FI-15-007",
+      "name": "拉平拉赫蒂"
+    },
+    {
+      "adcode": "FI-15-008",
+      "name": "莱佩维尔塔"
+    },
+    {
+      "adcode": "FI-15-009",
+      "name": "皮耶拉韦西"
+    },
+    {
+      "adcode": "FI-15-010",
+      "name": "劳塔兰皮"
+    },
+    {
+      "adcode": "FI-15-011",
+      "name": "劳塔瓦拉"
+    },
+    {
+      "adcode": "FI-15-012",
+      "name": "锡林耶尔维"
+    },
+    {
+      "adcode": "FI-15-013",
+      "name": "松卡耶尔维"
+    },
+    {
+      "adcode": "FI-15-014",
+      "name": "苏奥嫩约基"
+    },
+    {
+      "adcode": "FI-15-015",
+      "name": "泰尔沃"
+    },
+    {
+      "adcode": "FI-15-016",
+      "name": "图斯涅米"
+    },
+    {
+      "adcode": "FI-15-017",
+      "name": "Varkaus"
+    },
+    {
+      "adcode": "FI-15-018",
+      "name": "韦桑托"
+    },
+    {
+      "adcode": "FI-15-019",
+      "name": "维耶雷迈"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北薩沃區 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/北薩沃區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

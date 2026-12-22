@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-BD-004",
+  "name": "耶利瓦勒市镇",
+  "alias": "Gällivare",
+  "level": "city",
+  "parent": "SE-BD",
+  "center": [
+    20.0889,
+    67.2968
+  ],
+  "status": "草稿",
+  "summary": "耶利瓦勒市镇（）是瑞典北部北博滕省的一个市镇。其治所位于耶利瓦勒。该市镇是瑞典的第三大市镇，但它从未与其他实体合并过。是享誉百年的矿山之城，其铁矿以品质优、储量大著称。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "耶利瓦勒市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%80%B6%E5%88%A9%E7%93%A6%E5%8B%92%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

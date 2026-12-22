@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-24-001",
+  "name": "达斯卡洛夫兄弟村",
+  "alias": "Bratya Daskalovi",
+  "level": "city",
+  "parent": "BG-24",
+  "center": [
+    25.1949,
+    42.3289
+  ],
+  "status": "草稿",
+  "summary": "达斯卡洛夫兄弟村（）是保加利亚中南部旧扎戈拉州达斯卡洛夫兄弟市镇的村庄及行政中心，面积35.19平方公里，海拔高度671米，2009年人口750。",
+  "stats": {
+    "面积": "35.19 平方千米",
+    "人口": "750 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "达斯卡洛夫兄弟村 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E6%96%AF%E5%8D%A1%E6%B4%9B%E5%A4%AB%E5%85%84%E5%BC%9F%E6%9D%91",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

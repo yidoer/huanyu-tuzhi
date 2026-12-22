@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-12-009",
+  "name": "佐里扎",
+  "alias": "Dorida",
+  "level": "city",
+  "parent": "GR-12",
+  "center": [
+    22.0964,
+    38.5182
+  ],
+  "status": "草稿",
+  "summary": "佐里扎（），是希腊中希腊大区福基斯专区的市镇，行政中心为利佐里基翁村。市镇面积为998.9平方公里，2021年人口数量为12,304人。",
+  "stats": {
+    "面积": "998.9 平方千米",
+    "人口": "12,304 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "佐里扎 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%90%E9%87%8C%E6%89%8E",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-18",
+  "name": "Delchevo",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.7661,
+    41.9422
+  ],
+  "status": "草稿",
+  "summary": "代尔切沃市镇是北马其顿共和国东部的一个市镇，行政中心为代尔切沃。市镇总面积 422.39 平方公里，总人口 17,505 人，东北侧与保加利亚接壤，辖 1 镇、21 村。",
+  "stats": {
+    "行政中心": "代尔切沃",
+    "面积": "422.39 平方公里",
+    "人口": "17,505",
+    "下辖居民点": "1 镇、21 村"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东部，东北界保加利亚，行政中心设在代尔切沃，共辖 1 镇、21 村。条目所列相邻单位为：东北临保加利亚，西临马其顿卡梅尼察市镇、维尼察市镇，南邻贝罗沃市镇、佩赫切沃市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "代尔切沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/代尔切沃市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-22-004",
+  "name": "皮罗特",
+  "alias": "Pirot Municipality",
+  "level": "city",
+  "parent": "RS-22",
+  "center": [
+    22.6401,
+    43.204
+  ],
+  "status": "草稿",
+  "summary": "皮罗特（）是塞尔维亚东南部皮罗特区的城市及行政中心。城市面积为1,232平方公里，2022年人口数量为49,601人，中心城区的人口数量则为34,942人。",
+  "stats": {
+    "面积": "1,232 平方千米",
+    "人口": "49,601 人（2022年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "皮罗特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E7%BD%97%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

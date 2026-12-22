@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-13-001",
+  "name": "伊洛曼齐",
+  "alias": "Ilomantsi",
+  "level": "city",
+  "parent": "FI-13",
+  "center": [
+    30.9959,
+    62.8377
+  ],
+  "status": "草稿",
+  "summary": "伊洛曼齐 (，) 是芬兰北卡累利阿区的市镇，位于该国东部，始建于1875年，面积3,173平方公里，2021年3月人口4,744，人口密度为每平方公里1.72人，伊洛曼齐的哈图瓦拉村（）处于芬兰的最东端。",
+  "stats": {
+    "面积": "3,173 平方千米",
+    "人口": "4,744 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊洛曼齐 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%B4%9B%E6%9B%BC%E9%BD%90",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

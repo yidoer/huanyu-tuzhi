@@ -1,0 +1,43 @@
+{
+  "adcode": "CH-ZH-011",
+  "name": "温特图尔",
+  "alias": "Winterthur",
+  "level": "city",
+  "parent": "CH-ZH",
+  "center": [
+    8.7779,
+    47.5076
+  ],
+  "status": "草稿",
+  "summary": "温特图尔（）是瑞士联邦苏黎世州温特图尔区的市镇，2018年12月31日人口数为111,840，亦是该国第六大人口聚居地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "温特图尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E7%89%B9%E5%9B%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

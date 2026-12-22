@@ -1,0 +1,53 @@
+{
+  "adcode": "MT-36",
+  "name": "蒙沙尔",
+  "alias": "Munxar",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.2262,
+    36.0286
+  ],
+  "status": "草稿",
+  "summary": "蒙沙尔是戈佐岛南岸的市镇，面积2.8平方公里，2014年人口1,454人。马耳他语称 Il-Munxar。",
+  "stats": {
+    "面积": "2.8 平方公里",
+    "人口": "1,454（2014 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒙沙尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E6%B2%99%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "蒙沙尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蒙沙尔",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

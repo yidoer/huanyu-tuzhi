@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-HE-012",
+  "name": "林堡-魏尔堡县",
+  "alias": "Limburg-Weilburg",
+  "level": "city",
+  "parent": "DE-HE",
+  "center": [
+    8.1994,
+    50.4274
+  ],
+  "status": "草稿",
+  "summary": "林堡-魏尔堡县（）是德国黑森州吉森行政区的一个县，首府兰河畔林堡。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "林堡-魏尔堡县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9E%97%E5%A0%A1-%E9%AD%8F%E5%B0%94%E5%A0%A1%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

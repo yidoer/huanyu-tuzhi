@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-022",
+  "name": "索尔陶-法林博斯特尔县",
+  "alias": "Heidekreis",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    9.7694,
+    52.9283
+  ],
+  "status": "草稿",
+  "summary": "海德县（）是德国下萨克森州的一个县，县治为巴特法灵博斯特尔。该县原名为索尔陶-法灵博斯特尔县（），2011年8月1日改为现名称。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "索尔陶-法林博斯特尔县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B4%A2%E5%B0%94%E9%99%B6-%E6%B3%95%E6%9E%97%E5%8D%9A%E6%96%AF%E7%89%B9%E5%B0%94%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

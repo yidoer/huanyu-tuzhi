@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-14-002",
+  "name": "克拉多沃",
+  "alias": "Kladovo Municipality",
+  "level": "city",
+  "parent": "RS-14",
+  "center": [
+    22.4794,
+    44.5744
+  ],
+  "status": "草稿",
+  "summary": "克拉多沃（，；或）是塞尔维亚的城镇，由博尔州负责管辖，位于该国东部多瑙河右岸，面积629平方公里，海拔高度67米，镇上有水力发电站，2011年人口8,913。",
+  "stats": {
+    "面积": "629 平方千米",
+    "人口": "8,913 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克拉多沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E5%A4%9A%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

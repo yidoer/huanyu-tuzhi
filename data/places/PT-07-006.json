@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-07-006",
+  "name": "新蒙特莫尔",
+  "alias": "Montemor-o-Novo",
+  "level": "city",
+  "parent": "PT-07",
+  "center": [
+    -8.3136,
+    38.69
+  ],
+  "status": "草稿",
+  "summary": "新蒙特莫尔（Montemor-o-Novo）是葡萄牙的一座城市。面积1233.0平方公里。有人口18,485人，其中市区人口12,000人。",
+  "stats": {
+    "面积": "1,233 平方千米",
+    "人口": "18,485 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "新蒙特莫尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E8%92%99%E7%89%B9%E8%8E%AB%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

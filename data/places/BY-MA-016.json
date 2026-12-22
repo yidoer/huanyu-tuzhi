@@ -1,0 +1,46 @@
+{
+  "adcode": "BY-MA-016",
+  "name": "克里切夫",
+  "alias": "Krychaw",
+  "level": "city",
+  "parent": "BY-MA",
+  "center": [
+    31.6277,
+    53.7411
+  ],
+  "status": "草稿",
+  "summary": "克里切夫（，；，）是白俄罗斯莫吉廖夫州克里切夫区内的城市及该区的行政中心，位于索日河的右岸，距离与俄罗斯接壤边境约20公里，面积10.7平方公里，2023年人口数量为23,469人。",
+  "stats": {
+    "面积": "10.7 平方千米",
+    "人口": "23,469 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "克里切夫 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%87%8C%E5%88%87%E5%A4%AB",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

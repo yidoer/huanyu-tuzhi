@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-HB-004",
+  "name": "不来梅哈芬",
+  "alias": "Bremerhaven, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-HB",
+  "center": [
+    8.5764,
+    53.543
+  ],
+  "status": "草稿",
+  "summary": "不来梅哈芬（，）位于德国西北部威悉河的入海口，与不来梅组成了德国最小的联邦州不来梅州，两市之间有60公里的距离。它是位于易北河和威悉河下游之间的“易北-威悉三角地带”的中心城市，也是德国北海沿海城市中唯一一个人口超过十万的大型城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "不来梅哈芬 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E6%9D%A5%E6%A2%85%E5%93%88%E8%8A%AC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

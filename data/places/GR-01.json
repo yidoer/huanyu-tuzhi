@@ -1,0 +1,142 @@
+{
+  "adcode": "GR-01",
+  "name": "阿索斯山",
+  "alias": "Agion Oros",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    24.1969,
+    40.2668
+  ],
+  "status": "草稿",
+  "summary": "希腊东北部圣山半岛上的山与东正教修行中心，希腊境内自治政体，由20座修道院组成，直接受君士坦丁堡普世牧首区管辖。半岛面积335.6平方公里，山高2033米，2011年人口1811，首府卡里埃，1988年列入世界遗产。",
+  "stats": {
+    "首府": "卡里埃",
+    "面积": "335.6 平方千米",
+    "人口": "1,811（2011 年）",
+    "最高海拔": "2,033 米",
+    "修道院": "20 座"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在希腊神话中，阿索斯是巨人与天神战争时巨人族的一员，他将一块巨石掷向海神波塞顿，使其跌入爱琴海，化为圣山半岛。古希腊历史学家希罗多德记述来自利姆诺斯岛的皮拉斯基族人移民至此半岛，当时称作 Acte 或 Akte；斯特拉波记录了半岛上的五座城市。公元前483年，半岛位于波斯王泽克西斯一世入侵的路线上，他在地峡开通运河使舰队通过；亚历山大大帝逝世后，建筑师 Dinocrates 曾提议将整座山雕成亚历山大的雕像。\n\n公元4世纪修士已来到阿索斯山，可能更早至3世纪。在背教者尤利安统治时期（361—363年）山上的教堂被摧毁，狄奥多西一世时期（383—395年）摧毁异教徒神殿。726年有文献记载从阿索斯山看见席拉火山喷发，说明当时已有居民。860年左右僧侣 Efthymios the Young 到来并在住处周围建起僧侣庵社；883年与885年的文件与金币声明阿索斯山属于僧侣，俗人、农夫或牧人不得定居。962年在卡里埃建造 Protaton 中心大教堂，次年得皇帝尼基弗鲁斯二世支持开始建造大拉伏拉修道院。\n\n1430年奥斯曼帝国接管阿索斯山，向修道院征收重税并长期任其自生自灭。1912年第一次巴尔干战争期间土耳其人被希腊海军逐出，第一次世界大战后半岛正式归属希腊；依据神圣共同体1913年10月3日通过的法令及伦敦条约、布加勒斯特条约、纳伊条约、色佛尔条约和洛桑条约，阿索斯山自治区被认定为希腊的一部分。根据希腊宪法，阿索斯山政治上自治，由20所主要修道院组成神圣共同体管理，首府卡里埃为省长驻地。自1988年以来阿索斯山被列为世界遗产。",
+  "timeline": [
+    {
+      "period": "公元前483年",
+      "event": "波斯王泽克西斯一世入侵路线经半岛，他在地峡开通运河，使入侵舰队得以通过。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "period": "962—963年",
+      "event": "962年在卡里埃建造 Protaton 中心大教堂；次年得皇帝尼基弗鲁斯二世支持，大拉伏拉修道院开始建造。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "period": "1430年",
+      "event": "奥斯曼帝国接管阿索斯山，向修道院征收重税，并长期任由其自生自灭。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "period": "1913年",
+      "event": "神圣共同体通过法令，配合伦敦、布加勒斯特、纳伊、色佛尔、洛桑等条约，阿索斯山自治区被认定为希腊的一部分。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "period": "1988年",
+      "event": "阿索斯山被列入世界遗产。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    }
+  ],
+  "layout": "圣山半岛位于马其顿中部哈尔基季基半岛最东边的一条延伸部分，向爱琴海突出，宽度介于7至12公里之间，面积335.6平方公里；阿索斯山本体山坡陡峭，拥有茂密的森林，高度为2,033米。半岛周围海域较为危险，尤其在半岛尾部。虽然与内陆相连，但实际上只能经由渡船抵达，Agios Panteleimon 与 Axion Estin 两艘渡轮每日视天候往返达夫尼，并短暂停靠西海岸的部分修道院。修道院建筑由环绕中庭的连续高大建筑组成，兼具防御功能，外观形似城堡，入口为隧道状并配厚重覆铁木门；每座修道院或寺院都有称作 arsanas 的小港接收海上补给，常筑于坚固的高塔。",
+  "customs": "传说圣母玛利亚将半岛定为神圣区域，宣告女性和小孩永远不得踏足，僧侣称此地为「童贞马利亚的花园」；实际上为减少性诱惑，妇女在半岛上被彻底禁止，连雌性家畜也在禁止之列（据称猫和蛋鸡除外，因猫能捕鼠、蛋鸡能提供绘制圣像画所需的新鲜蛋黄），违者惩罚为监禁一到两年，欧洲议会曾两度催促希腊改变此规定但被回绝。阿索斯山保留罗马时期的儒略历，官方文书与日常生活均使用儒略历，比公历晚13天。访客须跟随修道院祈祷、共同用餐、工作与休息的行程，日落时修道院大门关闭，日出时才重新开启。",
+  "sights": [
+    {
+      "name": "大拉伏拉修道院",
+      "level": "修道院",
+      "where": "圣山半岛",
+      "desc": "963年在皇帝尼基弗鲁斯二世支持下开始建造，至今仍是20座修道院中最大、最著名的一座。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "name": "圣潘代莱蒙修道院",
+      "level": "修道院",
+      "where": "圣山半岛",
+      "desc": "20座修道院中属于俄罗斯的一座，使用俄语，有35名僧侣。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "name": "希利安达里乌修道院",
+      "level": "修道院",
+      "where": "圣山半岛",
+      "desc": "属于塞尔维亚的修道院，使用塞尔维亚语，有46名僧侣；2004年3月的野火烧毁其一大块区域。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "name": "佐格拉夫修道院",
+      "level": "修道院",
+      "where": "圣山半岛",
+      "desc": "属于保加利亚的修道院，使用保加利亚语，有15名僧侣。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "name": "卡里埃",
+      "level": "行政中心",
+      "where": "圣山半岛",
+      "desc": "首府兼行政中心，省长驻地，962年在此建造 Protaton 中心大教堂，保存有972年拜占庭皇帝约翰一世签署的金玺诏书。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    }
+  ],
+  "people": [
+    {
+      "name": "阿索斯",
+      "era": "希腊神话",
+      "note": "巨人族一员，将巨石掷向海神波塞顿使其跌入爱琴海，化为圣山半岛；另一版本说波塞顿用此山埋葬战败的巨人。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "name": "格里高利·帕拉马斯",
+      "era": "14 世纪",
+      "note": "14世纪静修（hesychasm）神学冲突中，该修行实践行于阿索斯山并由他保御。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    },
+    {
+      "name": "彼得七世",
+      "era": "2004 年",
+      "note": "亚历山大牧首，2004年9月12日前往阿索斯山途中，在半岛外爱琴海的直升机坠机意外中与其余16人去世。",
+      "source": "https://zh.wikipedia.org/wiki/阿索斯山"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-01-001",
+      "name": "Mount Anthos"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿索斯山 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/阿索斯山",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "NO-34-015",
+  "name": "利勒哈默尔",
+  "alias": "Lillehammer",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    10.3913,
+    61.128
+  ],
+  "status": "草稿",
+  "summary": "利勒哈默尔（，），挪威内陆郡一城市，曾举办1994年冬季奥林匹克运动会及2016年冬季青年奥林匹克运动会。1973年发生利勒哈默尔暗杀事件。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利勒哈默尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%A9%E5%8B%92%E5%93%88%E9%BB%98%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

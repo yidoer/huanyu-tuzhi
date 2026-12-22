@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-37",
+  "name": "Konche",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.394,
+    41.5252
+  ],
+  "status": "草稿",
+  "summary": "孔切市镇是北马其顿共和国东南部的一个市镇，属东南统计区，行政中心为孔切村。市镇总面积 233.05 平方公里，2002 年人口 3,536 人，北临什蒂普市镇。",
+  "stats": {
+    "统计区": "东南统计区",
+    "行政中心": "孔切村",
+    "面积": "233.05 平方公里",
+    "人口": "3,536（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东南部，行政中心设在孔切村。条目所列相邻单位为：北临什蒂普市镇，东邻拉多维什市镇和瓦西莱沃市镇，西接内戈蒂诺市镇和代米尔卡皮亚市镇，南邻斯特鲁米察市镇和瓦兰多沃市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "孔切市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/孔切市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

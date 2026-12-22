@@ -1,0 +1,99 @@
+{
+  "adcode": "SE-D",
+  "name": "南曼兰省",
+  "alias": "Södermanlands län",
+  "level": "province",
+  "parent": "752",
+  "center": [
+    16.6891,
+    59.0861
+  ],
+  "status": "草稿",
+  "summary": "南曼兰省位于瑞典东南海岸，濒波罗的海，与斯德哥尔摩省、厄勒布鲁省、西曼兰省、乌普萨拉省和东约特兰省相邻。面积 6060 平方千米，2017 年人口 29.07 万，人口密度每平方千米 43 人。首府尼雪平。",
+  "stats": {
+    "首府": "尼雪平",
+    "面积": "6060 平方千米（全国第 18 位）",
+    "人口": "290,711（2017 年）",
+    "人口密度": "每平方千米 43 人",
+    "建立时间": "1634 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1634 年",
+      "event": "南曼兰省设立。",
+      "source": "https://zh.wikipedia.org/wiki/南曼兰省"
+    }
+  ],
+  "layout": "南曼兰省划分为 9 个市镇，除首府尼雪平外，还有埃斯基尔斯蒂纳、卡特琳娜霍尔姆、斯特兰奈斯、弗伦、格内斯塔、乌克瑟勒松德、特鲁萨与温奥克。省境濒波罗的海，并与斯德哥尔摩省、厄勒布鲁省、西曼兰省、乌普萨拉省和东约特兰省相邻。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SE-D-001",
+      "name": "埃斯基尔斯蒂纳市镇"
+    },
+    {
+      "adcode": "SE-D-002",
+      "name": "弗伦"
+    },
+    {
+      "adcode": "SE-D-003",
+      "name": "格内斯塔市镇"
+    },
+    {
+      "adcode": "SE-D-004",
+      "name": "卡特琳娜霍尔姆"
+    },
+    {
+      "adcode": "SE-D-005",
+      "name": "尼雪平"
+    },
+    {
+      "adcode": "SE-D-006",
+      "name": "乌克瑟勒松德"
+    },
+    {
+      "adcode": "SE-D-007",
+      "name": "斯特兰奈斯市镇"
+    },
+    {
+      "adcode": "SE-D-008",
+      "name": "特鲁萨市镇"
+    },
+    {
+      "adcode": "SE-D-009",
+      "name": "温奥克"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM1（geoBoundaries, Erik Frohne，2009；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "南曼兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/南曼兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

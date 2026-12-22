@@ -1,0 +1,63 @@
+{
+  "adcode": "EE-67",
+  "name": "派尔努县",
+  "alias": "Pärnu maakond",
+  "level": "province",
+  "parent": "233",
+  "center": [
+    24.5658,
+    58.3973
+  ],
+  "status": "草稿",
+  "summary": "派尔努县是爱沙尼亚西南部的一个县，西临里加湾，南邻拉脱维亚。面积 5,418.73 平方千米，为爱沙尼亚面积最大的县；2021 年人口 86,756 人。首府派尔努。全县划分为 1 个城市型市镇和 6 个乡村型市镇。",
+  "stats": {
+    "首府": "派尔努",
+    "面积": "5,418.73 平方千米（全国最大）",
+    "人口": "86,756（2021 年）",
+    "位置": "西临里加湾，南邻拉脱维亚",
+    "市镇数": "7（1 个城市型、6 个乡村型）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "派尔努县境内有已知爱沙尼亚境内最早的人类定居点，位于从辛迪镇沿派尔努河上游两公里普利村附近，其历史可追溯至公元前 8500 年的中石器时代。",
+  "timeline": [
+    {
+      "period": "公元前 8500 年（中石器时代）",
+      "event": "派尔努县境内出现已知爱沙尼亚最早的人类定居点，位于从辛迪镇沿派尔努河上游两公里普利村附近。",
+      "source": "https://zh.wikipedia.org/wiki/派尔努县"
+    }
+  ],
+  "layout": "派尔努县位于爱沙尼亚西南部，西临里加湾，南邻拉脱维亚，北面为莱内县和拉普拉县，东面为耶尔瓦县和维尔扬迪县，首府为派尔努。全县划分为一个城市型市镇（派尔努）和 6 个乡村型市镇（黑德梅斯泰、基赫努、莱内兰纳、北派尔努马、萨尔德、托里）；其中派尔努市镇 2018 年人口 51,649 人、面积 855 平方千米，为县内人口最多的市镇。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "派尔努",
+      "level": "首府",
+      "where": "派尔努县",
+      "desc": "派尔努县首府，县内城市型市镇，2018 年人口 51,649 人。",
+      "source": "https://zh.wikipedia.org/wiki/派尔努县"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen EST ADM1（OpenStreetMap, Wambacher，2016；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EST/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "派尔努县",
+      "url": "https://zh.wikipedia.org/wiki/派尔努县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

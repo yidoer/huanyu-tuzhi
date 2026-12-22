@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-01-010",
+  "name": "贝代尼察",
+  "alias": "Općina Bedenica",
+  "level": "city",
+  "parent": "HR-01",
+  "center": [
+    16.2442,
+    46.0383
+  ],
+  "status": "草稿",
+  "summary": "贝代尼察（）是克罗地亚萨格勒布县的市镇，行政中心为同名村庄。该市镇位于圣伊万-泽利纳附近。市镇面积为21.5平方公里，2021年人口数量为1,266人。",
+  "stats": {
+    "面积": "21.5 平方千米",
+    "人口": "1,266 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝代尼察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E4%BB%A3%E5%B0%BC%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

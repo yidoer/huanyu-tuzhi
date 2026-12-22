@@ -1,0 +1,54 @@
+{
+  "adcode": "LI-04",
+  "name": "摩尔人",
+  "alias": "Mauren",
+  "level": "province",
+  "parent": "438",
+  "center": [
+    9.5572,
+    47.2126
+  ],
+  "status": "草稿",
+  "summary": "列支敦士登的市镇，面积 7.5 平方千米，2020 年 6 月人口 4,395，海拔 453 米，属低地选区，下辖沙恩瓦尔德。毛伦首次见于文献是在 1178 年，当时称作「Muron」。",
+  "stats": {
+    "面积": "7.5 平方千米",
+    "人口": "4,395（2020 年 6 月）",
+    "海拔": "453 米",
+    "邮编": "9493"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "毛伦首次出现于文献中是在 1178 年，称作「Muron」。",
+  "timeline": [
+    {
+      "period": "1178 年",
+      "event": "毛伦首次出现于文献记载中，称作「Muron」。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E4%BC%A6_%28%E5%88%97%E6%94%AF%E6%95%A6%E5%A3%AB%E7%99%BB%29"
+    }
+  ],
+  "layout": "属列支敦士登低地选区，下辖沙恩瓦尔德（Schaanwald）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LIE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LIE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "毛伦 (列支敦士登) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E4%BC%A6_%28%E5%88%97%E6%94%AF%E6%95%A6%E5%A3%AB%E7%99%BB%29",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,276 @@
+{
+  "adcode": "GR-08",
+  "name": "中马其顿大区",
+  "alias": "Kentrikis Makedonias",
+  "level": "province",
+  "parent": "300",
+  "center": [
+    22.9571,
+    40.7426
+  ],
+  "status": "草稿",
+  "summary": "希腊13个大区之一，覆盖希腊马其顿传统地区中部，面积18,810.52平方公里，2021年人口1,795,669，为希腊人口最多的大区，首府塞萨洛尼基。境内有希腊最大平原与最高峰奥林匹斯山。",
+  "stats": {
+    "首府": "塞萨洛尼基",
+    "面积": "18,810.52 平方千米",
+    "人口": "1,795,669（2021 年）",
+    "专区": "7 个",
+    "市镇": "38 个",
+    "最高峰": "奥林匹斯山 2,918 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "该地区是古代马其顿王国的核心故土。佩拉（派拉专区境内）是古代马其顿王国的首都、亚历山大大帝的出生地；韦里亚（贝罗亚）、迪翁均为古典时代重要城邦。罗马时期此地归入马其顿行省；拜占庭时代，塞萨洛尼基是帝国巴尔干地区最重要的都市。\n\n14世纪以后区域逐步被奥斯曼帝国统治，塞萨洛尼基成为奥斯曼巴尔干的商贸重镇。巴尔干战争结束后的1913年，这片土地正式归入希腊版图。20世纪经历人口交换、第二次世界大战、希腊内战，塑造了今日的人口与社会格局。",
+  "timeline": [
+    {
+      "period": "1913年",
+      "event": "巴尔干战争结束后，这片土地正式归入希腊版图。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    },
+    {
+      "period": "1987年",
+      "event": "中马其顿大区在行政区划改革中设立。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    },
+    {
+      "period": "2010年",
+      "event": "卡利克拉提斯改革方案中，大区权力和职责完全重新定义并扩大，下分为7个专区、38个市镇。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    }
+  ],
+  "layout": "大区位于希腊北部，北边与北马其顿和保加利亚接壤，南边为沿海地带，海岸上有四个海湾。中马其顿基本上为低地，有很多河流，希腊最大的平原位于此大区。大区内最高山峰为奥林匹斯山（2,918米），最大的河流为阿利阿克蒙河，注入塞尔迈湾；湖泊有科罗尼亚湖、沃尔维湖、多伊兰湖及凯尔基尼湖。海岸为连续性、平坦、多沙的海岸，适合游泳（河口及塞萨洛尼基住宅区的岸边除外）。大区下分为哈尔基季基、伊马夏、基尔基斯、派拉、皮埃里亚、塞雷和塞萨洛尼基7个专区，再下分为38个市镇。虽然阿索斯山在地理上为中马其顿地区的一部分，但在行政上不属于该大区，而是希腊主权之下的单独自治实体。公路方面希腊1号国道（E75）纵贯大区，塞萨洛尼基港为希腊北部第一大港，塞萨洛尼基马其顿国际机场为本大区航空枢纽。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "佩拉",
+      "level": "考古遗址",
+      "where": "派拉专区境内",
+      "desc": "古马其顿王国首都，亚历山大大帝出生地，大型考古遗址。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    },
+    {
+      "name": "迪翁",
+      "level": "考古遗址",
+      "where": "奥林匹斯山下",
+      "desc": "奥林匹斯山下的古代圣城。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    },
+    {
+      "name": "塞萨洛尼基老城",
+      "level": "历史城区",
+      "where": "塞萨洛尼基",
+      "desc": "大量拜占庭教堂，列入世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    },
+    {
+      "name": "奥林匹斯山国家公园",
+      "level": "国家公园",
+      "where": "大区南部",
+      "desc": "大区内最高山峰奥林匹斯山（2,918米）所在，是登山徒步的旅游支柱之一。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    },
+    {
+      "name": "韦里亚（贝罗亚）古罗马-拜占庭遗址",
+      "level": "考古遗址",
+      "where": "韦里亚",
+      "desc": "古典时代重要城邦，留有古罗马-拜占庭遗址。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    },
+    {
+      "name": "哈尔基季基半岛古代城邦遗址",
+      "level": "考古遗址",
+      "where": "哈尔基季基半岛",
+      "desc": "哈尔基季基半岛上留有古代城邦遗址。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    }
+  ],
+  "people": [
+    {
+      "name": "亚历山大大帝",
+      "era": "古代马其顿",
+      "note": "出生于古代马其顿王国首都佩拉（今派拉专区境内）。",
+      "source": "https://zh.wikipedia.org/wiki/中马其顿大区"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "GR-08-001",
+      "name": "亚历山大"
+    },
+    {
+      "adcode": "GR-08-002",
+      "name": "阿尔摩皮亚"
+    },
+    {
+      "adcode": "GR-08-003",
+      "name": "安派洛基皮-迈奈迈尼"
+    },
+    {
+      "adcode": "GR-08-004",
+      "name": "安菲波利斯"
+    },
+    {
+      "adcode": "GR-08-005",
+      "name": "Aristotelis"
+    },
+    {
+      "adcode": "GR-08-006",
+      "name": "哈尔基宗"
+    },
+    {
+      "adcode": "GR-08-007",
+      "name": "德尔塔"
+    },
+    {
+      "adcode": "GR-08-008",
+      "name": "Dion-Olympus"
+    },
+    {
+      "adcode": "GR-08-009",
+      "name": "埃德萨"
+    },
+    {
+      "adcode": "GR-08-010",
+      "name": "Emmanouil Pappas"
+    },
+    {
+      "adcode": "GR-08-011",
+      "name": "Irakleia"
+    },
+    {
+      "adcode": "GR-08-012",
+      "name": "卡拉马里亚"
+    },
+    {
+      "adcode": "GR-08-013",
+      "name": "Kassandra"
+    },
+    {
+      "adcode": "GR-08-014",
+      "name": "卡泰里尼"
+    },
+    {
+      "adcode": "GR-08-015",
+      "name": "基尔基斯"
+    },
+    {
+      "adcode": "GR-08-016",
+      "name": "科尔泽利奥-埃沃斯莫斯"
+    },
+    {
+      "adcode": "GR-08-017",
+      "name": "兰加扎斯"
+    },
+    {
+      "adcode": "GR-08-018",
+      "name": "Naousa"
+    },
+    {
+      "adcode": "GR-08-019",
+      "name": "新普罗蓬迪扎"
+    },
+    {
+      "adcode": "GR-08-020",
+      "name": "新济赫尼"
+    },
+    {
+      "adcode": "GR-08-021",
+      "name": "奈阿波利斯-锡凯艾"
+    },
+    {
+      "adcode": "GR-08-023",
+      "name": "奥雷奥卡斯特龙"
+    },
+    {
+      "adcode": "GR-08-024",
+      "name": "Paionia"
+    },
+    {
+      "adcode": "GR-08-025",
+      "name": "帕夫洛斯·梅拉斯"
+    },
+    {
+      "adcode": "GR-08-026",
+      "name": "培拉"
+    },
+    {
+      "adcode": "GR-08-027",
+      "name": "波利伊罗斯"
+    },
+    {
+      "adcode": "GR-08-028",
+      "name": "Pydna - Kolindros"
+    },
+    {
+      "adcode": "GR-08-029",
+      "name": "皮莱阿-霍尔蒂阿蒂斯"
+    },
+    {
+      "adcode": "GR-08-030",
+      "name": "塞雷"
+    },
+    {
+      "adcode": "GR-08-031",
+      "name": "辛迪基"
+    },
+    {
+      "adcode": "GR-08-032",
+      "name": "锡索尼亚半岛"
+    },
+    {
+      "adcode": "GR-08-033",
+      "name": "斯基兹拉"
+    },
+    {
+      "adcode": "GR-08-034",
+      "name": "塞尔迈科斯"
+    },
+    {
+      "adcode": "GR-08-035",
+      "name": "泰尔米"
+    },
+    {
+      "adcode": "GR-08-036",
+      "name": "塞萨洛尼基"
+    },
+    {
+      "adcode": "GR-08-037",
+      "name": "韦里亚"
+    },
+    {
+      "adcode": "GR-08-038",
+      "name": "维萨尔蒂亚"
+    },
+    {
+      "adcode": "GR-08-039",
+      "name": "Volvi"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM2（EuroGeoGraphics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "中马其顿大区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/中马其顿大区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

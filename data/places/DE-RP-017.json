@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-RP-017",
+  "name": "兰道",
+  "alias": "Landau in der Pfalz, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-RP",
+  "center": [
+    8.0576,
+    49.2219
+  ],
+  "status": "草稿",
+  "summary": "普法尔茨地区兰道（，），通称兰道（；：Landaach），是德国莱茵兰-普法尔茨州的非县辖城市，也是南魏恩施特拉瑟县的县治，面积82.94平方千米，人口为人。",
+  "stats": {
+    "面积": "82.94 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "兰道 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E9%81%93",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

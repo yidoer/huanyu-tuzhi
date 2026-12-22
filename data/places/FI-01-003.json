@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-01-003",
+  "name": "芬斯特伦",
+  "alias": "Finström",
+  "level": "city",
+  "parent": "FI-01",
+  "center": [
+    19.9126,
+    60.2645
+  ],
+  "status": "草稿",
+  "summary": "芬斯特伦（）是芬兰奥兰自治区一市镇，面积172平方公里，该地区自维京人时期有人类居住，2013年人口2,538，人口密度为每平方公里20.59人。",
+  "stats": {
+    "面积": "172 平方千米",
+    "人口": "2,538 人（2013年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "芬斯特伦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8A%AC%E6%96%AF%E7%89%B9%E4%BC%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

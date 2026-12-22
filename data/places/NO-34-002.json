@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-34-002",
+  "name": "多夫勒",
+  "alias": "Dovre",
+  "level": "city",
+  "parent": "NO-34",
+  "center": [
+    9.4586,
+    62.0789
+  ],
+  "status": "草稿",
+  "summary": "多夫勒（）是挪威的一个市镇，位于内陆郡，行政中心为多夫勒村。市镇面积为1,364平方公里，人口数量为2,883人（2004年），人口密度为每平方公里2.13人。",
+  "stats": {
+    "面积": "1,364 平方千米",
+    "人口": "2,883 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "多夫勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%A4%AB%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

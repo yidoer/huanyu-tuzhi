@@ -1,0 +1,48 @@
+{
+  "adcode": "MD-GL",
+  "name": "格洛代尼区",
+  "alias": "Glodeni",
+  "level": "province",
+  "parent": "498",
+  "center": [
+    27.5074,
+    47.7401
+  ],
+  "status": "草稿",
+  "summary": "格洛代尼区是摩尔多瓦西北部的一个区，西邻罗马尼亚，面积 754.1 平方公里，首府格洛代尼。2004 年人口 60,975 人，其中摩尔多瓦人占 76.0%，其次是乌克兰人 19.5%、俄罗斯人 2.8%。",
+  "stats": {
+    "首府": "格洛代尼",
+    "面积": "754.1 平方千米（信息框作 754）",
+    "人口": "60,975（2004 年）；信息框作 51,306（2014 年）",
+    "设立": "2002 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MDA ADM1（UNHCR, OCHA FISS，2020；Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MDA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格洛代尼区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/格洛代尼區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

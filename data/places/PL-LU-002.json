@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-LU-002",
+  "name": "海乌姆",
+  "alias": "Chełm",
+  "level": "city",
+  "parent": "PL-LU",
+  "center": [
+    23.4835,
+    51.1359
+  ],
+  "status": "草稿",
+  "summary": "海乌姆（，；）是波兰东部卢布林省的城市，座落于布格河支流畔，波乌边境以西21公里。建立于10世纪，1377年并入波兰，1795年属奥地利，1815年转属俄国。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海乌姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E4%B9%8C%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

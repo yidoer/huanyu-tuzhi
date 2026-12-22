@@ -1,0 +1,92 @@
+{
+  "adcode": "RS-12",
+  "name": "Sumadija District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    20.7806,
+    44.1161
+  ],
+  "status": "草稿",
+  "summary": "舒马迪亚区是塞尔维亚中部的行政区，行政中心为克拉古耶瓦茨。行政区面积为2,387平方公里，2022年人口数量为269,728人，人口密度为每平方公里113.0人。全区包括一个城市和六个市镇，共174个聚居地。",
+  "stats": {
+    "行政中心": "克拉古耶瓦茨",
+    "面积": "2,387 平方公里",
+    "人口": "269,728（2022 年）",
+    "人口密度": "113.0 人/平方公里",
+    "下辖": "1 个城市、6 个市镇，174 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "舒马迪亚区的范围包括一个城市和六个市镇：克拉古耶瓦茨（城市）、阿兰杰洛瓦茨、巴托契纳、克尼奇、拉波沃、拉查、托波拉。全区共有174个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-12-001",
+      "name": "Arandjelovac Municipality"
+    },
+    {
+      "adcode": "RS-12-002",
+      "name": "Batocina Municipality"
+    },
+    {
+      "adcode": "RS-12-003",
+      "name": "Knic Municipality"
+    },
+    {
+      "adcode": "RS-12-004",
+      "name": "克拉古耶瓦茨"
+    },
+    {
+      "adcode": "RS-12-005",
+      "name": "拉波沃"
+    },
+    {
+      "adcode": "RS-12-006",
+      "name": "Raca Municipality"
+    },
+    {
+      "adcode": "RS-12-007",
+      "name": "托波拉"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "舒马迪亚区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/舒馬迪亞區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

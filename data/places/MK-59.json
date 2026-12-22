@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-59",
+  "name": "Radovish",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.5001,
+    41.658
+  ],
+  "status": "草稿",
+  "summary": "拉多维什市镇是北马其顿的一个市镇，属东南统计区，行政中心为拉多维什。市镇面积为 608 平方公里，2002 年人口 28,244 人，北接兹尔诺夫齐市镇，东临贝罗沃市镇。",
+  "stats": {
+    "统计区": "东南统计区",
+    "行政中心": "拉多维什",
+    "面积": "608 平方公里",
+    "人口": "28,244（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东南部，行政中心设在拉多维什。条目所列相邻单位为：北接兹尔诺夫齐市镇，东北面是维尼察市镇，东临贝罗沃市镇，东南面是瓦西莱沃市镇，西南面是孔切市镇，西临什蒂普市镇，西北面是卡尔宾齐市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉多维什市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/拉多維什市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

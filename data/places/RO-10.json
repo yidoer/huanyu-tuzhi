@@ -1,0 +1,99 @@
+{
+  "adcode": "RO-10",
+  "name": "Bucuresti",
+  "alias": "",
+  "level": "province",
+  "parent": "642",
+  "center": [
+    26.0866,
+    44.4429
+  ],
+  "status": "草稿",
+  "summary": "布加勒斯特是罗马尼亚首都，也是该国最大城市与政治、经济、文化中心，行政地位相当于一个县。位于罗马尼亚东南部瓦拉几亚平原中部、登博维察河畔，面积 228 平方公里，人口近 200 万，有「小巴黎」之称，按人口计是欧盟第六大都市。",
+  "stats": {
+    "面积": "228 平方公里",
+    "人口": "1,829,897（2019 年 1 月 1 日估计）",
+    "人口密度": "8,026 人/平方公里",
+    "建城": "1459 年",
+    "都市区面积": "1,811 平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "布加勒斯特已有 500 多年历史。1459 年成为罗马尼亚要塞，1574 年发展成为城市，1659 年起成为瓦拉几亚公国首都，1862 年成为统一的罗马尼亚国家首都。1877 年 5 月 9 日罗马尼亚在此宣布独立。1947 年为罗马尼亚人民共和国首都；1960 年社会主义国家共产党和工人党在此召开布加勒斯特会议；1977 年发生地震。1989 年爆发革命，此后成为新罗马尼亚的首都，经济不断发展。",
+  "timeline": [
+    {
+      "period": "1459 年",
+      "event": "布加勒斯特成为罗马尼亚要塞。",
+      "source": "https://zh.wikipedia.org/wiki/布加勒斯特"
+    },
+    {
+      "period": "1574 年",
+      "event": "发展成为城市。",
+      "source": "https://zh.wikipedia.org/wiki/布加勒斯特"
+    },
+    {
+      "period": "1659 年",
+      "event": "起成为瓦拉几亚公国首都。",
+      "source": "https://zh.wikipedia.org/wiki/布加勒斯特"
+    },
+    {
+      "period": "1862 年",
+      "event": "成为统一的罗马尼亚国家首都。",
+      "source": "https://zh.wikipedia.org/wiki/布加勒斯特"
+    }
+  ],
+  "layout": "布加勒斯特划分为 6 个行政分区（sectoare），分区基本上从市中心点径向分割，编号按顺时针方向从 1 到 6。每个行政分区再下分为多个市区（cartiere），但市区并非正式的行政区划单位。第 1 分区有 Băneasa、Pipera、Floreasca；第 2 分区有 Pantelimon、Colentina、Obor；第 3 分区有 Vitan、Titan、Centru Civic；第 4 分区有 Berceni、Olteniței；第 5 分区有 Rahova、Ferentari、Cotroceni；第 6 分区有 Giulești、Drumul Taberei、Militari、Crângași。该市设市长一名，各区区长一名，均由市民选举产生。",
+  "customs": "据 2002 年人口普查，布加勒斯特人口中 96.9% 是罗马尼亚人，第二大民族是罗姆人（1.4%），其他民族有匈牙利人（0.3%）、犹太人（0.1%）、土耳其人（0.1%）、中国人（0.1%）和德国人（0.1%）。宗教信仰上，96.1% 的居民信仰罗马尼亚正教会，1.2% 信仰罗马天主教，0.5% 是穆斯林，0.4% 信仰罗马尼亚东仪天主教；不过只有 18% 的人口每个礼拜至少参加一次宗教活动。",
+  "sights": [
+    {
+      "name": "罗马尼亚人民宫",
+      "level": "建筑",
+      "where": "布加勒斯特",
+      "desc": "条目称其「号称是世界第二大建筑物」。",
+      "source": "https://zh.wikipedia.org/wiki/布加勒斯特"
+    },
+    {
+      "name": "罗马尼亚雅典娜剧院",
+      "level": "剧院",
+      "where": "布加勒斯特",
+      "desc": "条目首图组列为城市代表景观之一。",
+      "source": "https://zh.wikipedia.org/wiki/布加勒斯特"
+    },
+    {
+      "name": "胜利大街",
+      "level": "历史街道",
+      "where": "布加勒斯特",
+      "desc": "条目首图组列为城市代表景观之一。",
+      "source": "https://zh.wikipedia.org/wiki/布加勒斯特"
+    },
+    {
+      "name": "斯塔夫罗波莱奥斯修道院",
+      "level": "修道院",
+      "where": "布加勒斯特利普斯卡尼区",
+      "desc": "与卡鲁库贝雷同处利普斯卡尼区，为条目首图组所展示的街区景观。",
+      "source": "https://zh.wikipedia.org/wiki/布加勒斯特"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ROU ADM1（World Bank，2017；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ROU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布加勒斯特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布加勒斯特",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

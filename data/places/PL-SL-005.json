@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-SL-005",
+  "name": "琴斯托霍瓦",
+  "alias": "Częstochowa",
+  "level": "city",
+  "parent": "PL-SL",
+  "center": [
+    19.1183,
+    50.8053
+  ],
+  "status": "草稿",
+  "summary": "琴斯托霍瓦（，；）是波兰南部城市，人口约20万，位于瓦尔塔河河畔、克拉科夫-琴斯托霍瓦高地。原本是琴斯托霍瓦省（1975—98年）首府，1999年省分整并后属于西里西亚省。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "琴斯托霍瓦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%90%B4%E6%96%AF%E6%89%98%E9%9C%8D%E7%93%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

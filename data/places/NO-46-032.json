@@ -1,0 +1,43 @@
+{
+  "adcode": "NO-46-032",
+  "name": "斯塔半岛",
+  "alias": "Stad",
+  "level": "city",
+  "parent": "NO-46",
+  "center": [
+    5.7584,
+    61.9733
+  ],
+  "status": "草稿",
+  "summary": "斯塔半岛（），或称斯塔兰讷半岛（），是挪威韦斯特兰郡斯塔市镇的一个半岛。它的气候严酷多风，该国最高的最高风速通常记录在该海角。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯塔半岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A1%94%E5%8D%8A%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

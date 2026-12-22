@@ -1,0 +1,45 @@
+{
+  "adcode": "BY-VI-003",
+  "name": "恰什尼基",
+  "alias": "Chashniki",
+  "level": "city",
+  "parent": "BY-VI",
+  "center": [
+    29.1549,
+    54.7402
+  ],
+  "status": "草稿",
+  "summary": "恰什尼基（；）是白俄罗斯维捷布斯克州恰什尼基区内的城市及该区的行政中心。该市位于首都明斯克东北148公里，2011年人口9,077。",
+  "stats": {
+    "人口": "9,077 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "恰什尼基 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%81%B0%E4%BB%80%E5%B0%BC%E5%9F%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-015",
+  "name": "利勒桑",
+  "alias": "Lillesand",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    8.2986,
+    58.236
+  ],
+  "status": "草稿",
+  "summary": "利勒桑（）是挪威阿格德尔郡的市镇，位于该国南部北海沿岸。面积为190.25平方公里，截至2010年人口为9,465人，人口密度为每平方公里52.5人。",
+  "stats": {
+    "面积": "190.25 平方千米",
+    "人口": "9,465 人（2010年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "利勒桑 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%A9%E5%8B%92%E6%A1%91",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

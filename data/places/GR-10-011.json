@@ -1,0 +1,45 @@
+{
+  "adcode": "GR-10-011",
+  "name": "卡尔帕索斯岛",
+  "alias": "Karpathos",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    27.1395,
+    35.6073
+  ],
+  "status": "草稿",
+  "summary": "卡尔帕索斯岛（），希腊东南部爱琴海岛屿，为佐泽卡尼索斯群岛中第2大岛。该岛面积300.15平方公里，为希腊第15大岛屿。",
+  "stats": {
+    "面积": "300.15 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡尔帕索斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%94%E5%B8%95%E7%B4%A2%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

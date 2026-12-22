@@ -1,0 +1,46 @@
+{
+  "adcode": "DK-84-024",
+  "name": "伊斯霍伊市镇",
+  "alias": "Ishøj",
+  "level": "city",
+  "parent": "DK-84",
+  "center": [
+    12.3183,
+    55.6199
+  ],
+  "status": "草稿",
+  "summary": "伊斯霍伊市镇（）是丹麦的一个市镇，位于西兰岛东北部，位于哥本哈根西南，临克厄湾，属首都大区。面积25.94平方公里，2009年人口20,756人。",
+  "stats": {
+    "面积": "25.94 平方千米",
+    "人口": "20,756 人（2009年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊斯霍伊市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E9%9C%8D%E4%BC%8A%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

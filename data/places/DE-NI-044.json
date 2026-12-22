@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NI-044",
+  "name": "于尔岑县",
+  "alias": "Uelzen",
+  "level": "city",
+  "parent": "DE-NI",
+  "center": [
+    10.5476,
+    52.9836
+  ],
+  "status": "草稿",
+  "summary": "于尔岑县（Landkreis Uelzen）位于德国下萨克森州东部。相邻吉夫霍恩县、策勒县、海德县、吕肖-丹嫩贝格县以及吕讷堡县，首府于尔岑。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "于尔岑县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%8E%E5%B0%94%E5%B2%91%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-NW-025",
+  "name": "科隆",
+  "alias": "Köln, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-NW",
+  "center": [
+    6.9733,
+    50.9456
+  ],
+  "status": "草稿",
+  "summary": "科隆（，；科隆方言：Kölle；又译古龙或歌伦）是德国第四大城市，北莱茵-威斯特法伦州最大的城市。它是莱茵兰地区的经济、文化和历史中心。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科隆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E9%9A%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

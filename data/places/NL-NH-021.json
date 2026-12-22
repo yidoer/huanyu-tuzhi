@@ -1,0 +1,45 @@
+{
+  "adcode": "NL-NH-021",
+  "name": "海洛",
+  "alias": "Heiloo",
+  "level": "city",
+  "parent": "NL-NH",
+  "center": [
+    4.7086,
+    52.5999
+  ],
+  "status": "草稿",
+  "summary": "海洛（荷兰语：Heiloo）是荷兰的一个市镇和城市，在行政区划上属于北荷兰省。海洛位于西弗里斯兰地区。2017年，海洛有人口23,003人。",
+  "stats": {
+    "人口": "23,003 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海洛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E6%B4%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

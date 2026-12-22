@@ -1,0 +1,56 @@
+{
+  "adcode": "CY-06",
+  "name": "Kyrenia",
+  "alias": "",
+  "level": "province",
+  "parent": "196",
+  "center": [
+    33.2409,
+    35.3036
+  ],
+  "status": "草稿",
+  "summary": "凯里尼亚区是塞浦路斯面积最小的区，主要城镇为凯里尼亚。该区目前由北塞浦路斯当局控制，是塞浦路斯六个区中唯一完全由北塞方面控制的区，北塞方面设有同名区份；塞浦路斯共和国在尼科西亚勒德拉宫附近设有「流亡」行政机构。",
+  "stats": {
+    "所属国家": "塞浦路斯",
+    "主要城镇": "凯里尼亚",
+    "面积": "塞浦路斯面积最小的区",
+    "控制方": "北塞浦路斯当局"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "凯里尼亚区的主要城镇为凯里尼亚，是塞浦路斯面积最小的区。该区目前由北塞浦路斯当局控制，是塞浦路斯六个区中唯一完全由北塞方面控制的区，北塞方面设有同名区份；塞浦路斯共和国在尼科西亚勒德拉宫附近设有该区的「流亡」行政机构。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "勒德拉宫",
+      "level": "建筑",
+      "where": "尼科西亚",
+      "desc": "塞浦路斯共和国在尼科西亚勒德拉宫附近设有凯里尼亚区的「流亡」行政机构。",
+      "source": "https://zh.wikipedia.org/wiki/凯里尼亚区"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CYP ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CYP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "凯里尼亚区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/凯里尼亚区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

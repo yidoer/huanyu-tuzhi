@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-09-005",
+  "name": "莱科省",
+  "alias": "Lecco",
+  "level": "city",
+  "parent": "IT-09",
+  "center": [
+    9.3856,
+    45.9042
+  ],
+  "status": "草稿",
+  "summary": "莱科省（）是意大利伦巴第大区的一个省。面积805.61平方公里，2017年人口337,211人。首府莱科。下分87市镇。",
+  "stats": {
+    "面积": "805.61 平方千米",
+    "人口": "337,211 人（2017年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "莱科省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E7%A7%91%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

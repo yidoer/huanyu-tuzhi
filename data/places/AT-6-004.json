@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-6-004",
+  "name": "格拉茨城郊县",
+  "alias": "Graz-Umgebung",
+  "level": "city",
+  "parent": "AT-6",
+  "center": [
+    15.3908,
+    47.1219
+  ],
+  "status": "草稿",
+  "summary": "格拉茨城郊县（）是奥地利施泰尔马克州所辖的一个县。总面积1100.7平方公里，总人口136234，人口密度124人/平方公里（2001年）。",
+  "stats": {
+    "面积": "1,101 平方千米",
+    "人口": "136,234 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "格拉茨城郊县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E8%8C%A8%E5%9F%8E%E9%83%8A%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

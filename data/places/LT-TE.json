@@ -1,0 +1,54 @@
+{
+  "adcode": "LT-TE",
+  "name": "Telsiai County",
+  "alias": "泰尔希艾县",
+  "level": "province",
+  "parent": "440",
+  "center": [
+    22.1647,
+    56.0015
+  ],
+  "status": "草稿",
+  "summary": "特尔希艾县是立陶宛十个县份之一，位于该国西北部。面积 4,349 平方千米，2020 年人口 130,613 人，首府特尔希艾，下辖 4 个市镇。",
+  "stats": {
+    "首府": "特尔希艾",
+    "面积": "4,349 平方千米（占全国总面积 6.7%）",
+    "人口": "130,613（2020 年，十县中第八，占全国 5.1%）",
+    "市镇数": "4"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "2010 年 7 月 1 日",
+      "event": "立陶宛撤销县级行政机构，特尔希艾县此后仅保留为领土及统计单位。",
+      "source": "https://zh.wikipedia.org/wiki/特尔希艾县"
+    }
+  ],
+  "layout": "特尔希艾县位于立陶宛西北部。全县下设 4 个市镇：马热伊基艾区、普伦盖区、里塔瓦斯、特尔希艾区。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LTU ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LTU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特尔希艾县",
+      "url": "https://zh.wikipedia.org/wiki/特尔希艾县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

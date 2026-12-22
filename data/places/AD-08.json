@@ -1,0 +1,55 @@
+{
+  "adcode": "AD-08",
+  "name": "Escaldes-Engordany",
+  "alias": "",
+  "level": "province",
+  "parent": "020",
+  "center": [
+    1.5936,
+    42.4866
+  ],
+  "status": "草稿",
+  "summary": "安道尔南部的堂区，北邻首都安道尔城，东接恩坎普，南与圣胡利娅-德洛里亚、西班牙加泰罗尼亚自治区相邻。面积 30 平方公里，2005 年人口 14,395，人口密度每平方公里约 480 人，海拔 1,050 米。",
+  "stats": {
+    "面积": "30 平方公里",
+    "人口": "14,395（2005 年）",
+    "海拔": "1,050 米",
+    "人口密度": "479.83 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于安道尔南部，与安道尔城、恩坎普、圣胡利娅-德洛里亚三堂区及西班牙加泰罗尼亚自治区相邻。堂区下辖 Escaldes、Engordany、El Fener、Els Vilars d'Engordany、Engolasters 等村落。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AND ADM1（geoBoundaries, Wikimedia Commons，2007；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AND/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃斯卡尔德斯-恩戈尔达尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E6%96%AF%E5%8D%A1%E5%B0%94%E5%BE%B7%E6%96%AF-%E6%81%A9%E6%88%88%E5%B0%94%E8%BE%BE%E5%B0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "埃斯卡尔德斯-恩戈尔达尼 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/埃斯卡尔德斯-恩戈尔达尼",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

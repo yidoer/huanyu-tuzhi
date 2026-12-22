@@ -1,0 +1,80 @@
+{
+  "adcode": "ME-06",
+  "name": "采蒂涅",
+  "alias": "Cetinje Municipality",
+  "level": "province",
+  "parent": "499",
+  "center": [
+    18.9082,
+    42.4691
+  ],
+  "status": "草稿",
+  "summary": "黑山西部的城市，曾长期是黑山首都，在黑山历史上具有特殊地位。现为黑山宪法所订的王家旧都（prijestonica），正式首都则为波德戈里察。市域面积 910 平方公里，2003 年人口 15,137。",
+  "stats": {
+    "面积": "910 平方公里",
+    "人口": "15,137（2003 年）",
+    "地位": "宪法订定的王家旧都（prijestonica）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "采蒂涅曾长期是黑山的首都，在国史上具有特殊地位。第二次世界大战期间，此处是意大利王国所设傀儡政权蒙特内哥罗军政府的首府。\n\n采蒂涅如今是黑山宪法所订定的王家旧都（prijestonica），正式首都则是波德戈里察。",
+  "timeline": [
+    {
+      "period": "二战期间",
+      "event": "采蒂涅成为意大利王国傀儡政权蒙特内哥罗军政府的首府。",
+      "source": "https://zh.wikipedia.org/wiki/采蒂涅"
+    },
+    {
+      "period": "现行宪法",
+      "event": "采蒂涅被定为黑山的王家旧都（prijestonica），首都则为波德戈里察。",
+      "source": "https://zh.wikipedia.org/wiki/采蒂涅"
+    }
+  ],
+  "layout": "采蒂涅位于黑山西部，历史上长期作为黑山都城。市内主要景观包括蒙特内哥罗国家博物馆、采蒂涅修道院，以及位于采蒂涅的总统府。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "蒙特内哥罗国家博物馆",
+      "level": "博物馆",
+      "where": "采蒂涅市区",
+      "desc": "位于采蒂涅城内的国家博物馆，是当地主要景观之一。",
+      "source": "https://zh.wikipedia.org/wiki/采蒂涅"
+    },
+    {
+      "name": "采蒂涅修道院",
+      "level": "修道院",
+      "where": "采蒂涅市区",
+      "desc": "采蒂涅城内的修道院，为当地标志性景观之一。",
+      "source": "https://zh.wikipedia.org/wiki/采蒂涅"
+    },
+    {
+      "name": "总统府",
+      "level": "历史建筑",
+      "where": "采蒂涅市区",
+      "desc": "位于采蒂涅的总统府，是旧都身份留下的官署建筑。",
+      "source": "https://zh.wikipedia.org/wiki/采蒂涅"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MNE ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MNE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "采蒂涅 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/采蒂涅",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

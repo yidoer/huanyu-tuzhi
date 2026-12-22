@@ -1,0 +1,46 @@
+{
+  "adcode": "CZ-42-004",
+  "name": "洛乌尼县",
+  "alias": "Louny",
+  "level": "city",
+  "parent": "CZ-42",
+  "center": [
+    13.6271,
+    50.2943
+  ],
+  "status": "草稿",
+  "summary": "洛乌尼县（），是捷克的县份，位于该国西北部，由乌斯季州负责管辖，首府设于洛乌尼，面积1,118平方公里，2007年人口88,247，人口密度每平方公里79人。",
+  "stats": {
+    "面积": "1,118 平方千米",
+    "人口": "88,247 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CZE ADM2（geoBoundaries, Wikimedia Commons，2010；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CZE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "洛乌尼县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E4%B9%8C%E5%B0%BC%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

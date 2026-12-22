@@ -1,0 +1,77 @@
+{
+  "adcode": "IE-WW",
+  "name": "威克洛郡",
+  "alias": "Wicklow",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -6.3724,
+    52.9788
+  ],
+  "status": "草稿",
+  "summary": "威克洛郡位于爱尔兰岛东部海岸，历史上属伦斯特省。面积 2,024 平方公里，2011 年人口 136,640 人，首府为威克洛。郡格言为爱尔兰语「Meanma Saor」，意为「自由精神」。",
+  "stats": {
+    "郡治": "威克洛",
+    "面积": "2,024 平方千米",
+    "人口": "136,640（2011 年）",
+    "省份": "伦斯特",
+    "车辆牌照": "WW"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上属伦斯特省。郡格言「Meanma Saor」意为「自由精神」。",
+  "timeline": [],
+  "layout": "位于爱尔兰岛东部海岸：北接都柏林郡，南邻韦克斯福德郡，东临爱尔兰海，西接基尔代尔郡，西南为卡洛郡。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-WW-001",
+      "name": "阿克洛"
+    },
+    {
+      "adcode": "IE-WW-002",
+      "name": "Baltinglass"
+    },
+    {
+      "adcode": "IE-WW-003",
+      "name": "Bray"
+    },
+    {
+      "adcode": "IE-WW-004",
+      "name": "格雷斯通斯"
+    },
+    {
+      "adcode": "IE-WW-005",
+      "name": "威克洛"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "威克洛郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/威克洛郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

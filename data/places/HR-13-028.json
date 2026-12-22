@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-13-028",
+  "name": "特孔",
+  "alias": "Općina Tkon",
+  "level": "city",
+  "parent": "HR-13",
+  "center": [
+    15.4204,
+    43.903
+  ],
+  "status": "草稿",
+  "summary": "特孔（）是克罗地亚南部扎达尔县的市镇，位于帕什曼岛上。市镇面积为14.9平方公里，2021年人口数量为748人。该市镇包括两个聚居地。",
+  "stats": {
+    "面积": "14.9 平方千米",
+    "人口": "748 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特孔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E5%AD%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

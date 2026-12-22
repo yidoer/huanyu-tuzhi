@@ -1,0 +1,45 @@
+{
+  "adcode": "SE-AB-025",
+  "name": "韦姆德市镇",
+  "alias": "Värmdö",
+  "level": "city",
+  "parent": "SE-AB",
+  "center": [
+    18.5129,
+    59.3071
+  ],
+  "status": "草稿",
+  "summary": "韦姆德市镇（）是瑞典中东部斯德哥尔摩省的一个市镇。是该市镇的治所。截至2005年，该市镇共有人口9,682名，居民主要聚居于海拔37米的主岛上。",
+  "stats": {
+    "人口": "9 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "韦姆德市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9F%A6%E5%A7%86%E5%BE%B7%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

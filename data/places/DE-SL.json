@@ -1,0 +1,133 @@
+{
+  "adcode": "DE-SL",
+  "name": "萨尔兰州",
+  "alias": "Saarland",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    6.9531,
+    49.3844
+  ],
+  "status": "草稿",
+  "summary": "萨尔兰州位于德国西南部，与莱茵兰-普法尔茨州、法国洛林地区以及卢森堡、比利时瓦隆大区接壤，面积约 2,570 平方公里，人口 1,006,864（2022 年 12 月 31 日），首府萨尔布吕肯，是德国除城市州外面积最小的一个州。",
+  "stats": {
+    "首府": "萨尔布吕肯",
+    "面积": "2,570 平方公里",
+    "人口": "1,006,864（2022 年 12 月 31 日）",
+    "地区生产总值": "300.6 亿欧元（2010 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上萨尔兰曾经数易其主，仅最近 200 年就有 8 次之多。一战后，根据《凡尔赛和约》「萨尔盆地地区」从德国划分出来归国际联盟管辖，实际则由法国控制，萨尔矿区由法国独占 15 年，以作为法国在战争期间被毁坏矿井的补偿；条约还提出，在 15 年期满之后由公民投票决定萨尔的未来，1935 年超过 90% 的当地居民选择回归德国。\n\n二战中萨尔遭受了沉重的轰炸，战后萨尔地区再度被盟军交由法国托管，成为萨尔保护领而未加入西德。1946 年法国在该地区推行自治，并从 1940 年代末到 1950 年代初一直试图让萨尔成为一个独立的国家，但终究未能成功；1955 年 10 月 23 日经萨尔地区公民投票，多数居民希望该地区早日回归德国。1956 年西德与法国在卢森堡签订《萨尔条约》（因此又称《卢森堡条约》），约定原萨尔地区于 1957 年 1 月 1 日起回归德国版图，随后并成立「萨尔兰州」。",
+  "timeline": [
+    {
+      "period": "一战后",
+      "event": "根据《凡尔赛和约》「萨尔盆地地区」从德国划分出来归国际联盟管辖，实际由法国控制，萨尔矿区由法国独占 15 年。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔兰州"
+    },
+    {
+      "period": "1935年",
+      "event": "超过 90% 的当地居民在公民投票中选择回归德国。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔兰州"
+    },
+    {
+      "period": "1946年",
+      "event": "法国在萨尔地区推行自治，此后一直试图让萨尔成为独立的国家，但终究未能成功。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔兰州"
+    },
+    {
+      "period": "1955年",
+      "event": "10 月 23 日经萨尔地区公民投票，多数居民希望该地区早日回归德国。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔兰州"
+    },
+    {
+      "period": "1956年",
+      "event": "西德与法国在卢森堡签订《萨尔条约》（又称《卢森堡条约》），约定原萨尔地区于 1957 年 1 月 1 日起回归德国版图。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔兰州"
+    },
+    {
+      "period": "1957年",
+      "event": "1 月 1 日原萨尔地区回归德国版图，随后成立「萨尔兰州」。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔兰州"
+    }
+  ],
+  "layout": "州境位于德国西南部，与莱茵兰-普法尔茨州、法国洛林地区以及卢森堡接壤，面积只有约 2600 平方公里，是德国除不来梅州、汉堡和柏林等城市州外最小的一个州，首府萨尔布吕肯。萨尔兰州与上述地区以及比利时瓦隆大区等五处，共同构成「萨洛卢」，以彰显德法双语文化交流之在地特色。工业主要沿州内城镇分布：萨尔路易有福特汽车，洪堡有博世公司、舍弗乐集团和米其林轮胎，萨尔布吕肯有采埃孚等工厂，提供了大部分的工业就业岗位；经营超过一百年的弗尔克林根钢铁厂位于弗尔克林根，如今萨尔钢铁股份公司仍扮演着重要的角色。教育方面，萨尔布吕肯设有 1948 年由法国政府通过法国南锡大学协助创立的萨尔兰大学，其法学和计算机科学专业在全德享有声誉，马克斯·普朗克学会也选址该校成立马克斯·普朗克计算机科学研究所，洪堡校区的医学专业研究水平在德国领先。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "弗尔克林根钢铁厂",
+      "level": "世界文化遗产",
+      "where": "弗尔克林根",
+      "desc": "经营超过一百年，代表了钢铁工业的黄金时期，1994 年入选联合国教科文组织世界文化遗产名录。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔兰州"
+    },
+    {
+      "name": "萨尔布吕肯",
+      "level": "州府、大学城",
+      "where": "萨尔布吕肯",
+      "desc": "州首府，萨尔兰大学主校区与马克斯·普朗克计算机科学研究所所在地，法学和计算机科学专业在全德享有声誉。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔兰州"
+    }
+  ],
+  "people": [
+    {
+      "name": "安克·雷林格",
+      "era": "当代",
+      "note": "条目所载萨尔兰州州长，属德国社会民主党。",
+      "source": "https://zh.wikipedia.org/wiki/萨尔兰州"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DE-SL-001",
+      "name": "梅尔齐希-瓦登县"
+    },
+    {
+      "adcode": "DE-SL-002",
+      "name": "诺因基兴县"
+    },
+    {
+      "adcode": "DE-SL-003",
+      "name": "萨尔布吕肯地区联合体"
+    },
+    {
+      "adcode": "DE-SL-004",
+      "name": "萨尔路易县"
+    },
+    {
+      "adcode": "DE-SL-005",
+      "name": "萨尔普法尔茨县"
+    },
+    {
+      "adcode": "DE-SL-006",
+      "name": "圣文德尔县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨尔兰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/萨尔兰州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

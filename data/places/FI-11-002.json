@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-11-002",
+  "name": "海门屈勒",
+  "alias": "Hämeenkyrö",
+  "level": "city",
+  "parent": "FI-11",
+  "center": [
+    23.1791,
+    61.6235
+  ],
+  "status": "草稿",
+  "summary": "海门屈勒（，），是芬兰西南部皮尔坎马区的市镇。距离坦佩雷36公里，历史超过700年，市镇面积为505.1平方公里，2023年人口数量为10,316人。",
+  "stats": {
+    "面积": "505.1 平方千米",
+    "人口": "10,316 人（2023年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海门屈勒 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E9%97%A8%E5%B1%88%E5%8B%92",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

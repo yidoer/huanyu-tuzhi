@@ -1,0 +1,47 @@
+{
+  "adcode": "SI-138",
+  "name": "波德韦尔卡",
+  "alias": "Podvelka",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.3592,
+    46.595
+  ],
+  "status": "草稿",
+  "summary": "波德韦尔卡是斯洛文尼亚东北部波德韦尔卡市镇的村庄及行政中心。它位于下施蒂利亚传统地区，属于科罗统计区。该聚居地位于德拉瓦河右岸的马里博尔至德拉沃格勒铁路线上。",
+  "stats": {
+    "面积": "3.66 平方公里",
+    "人口": "299（2019年）",
+    "海拔": "350.6 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "波德韦尔卡",
+      "url": "https://zh.wikipedia.org/wiki/波德韋爾卡",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-10-034",
+  "name": "蒂诺斯岛",
+  "alias": "Tinos",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    25.1162,
+    37.6062
+  ],
+  "status": "草稿",
+  "summary": "蒂诺斯岛。行政上该岛组成为南爱琴大区蒂诺斯专区内的唯一市镇蒂诺斯。岛上的首府为蒂诺斯镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "蒂诺斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E8%AF%BA%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

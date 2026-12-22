@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-031",
+  "name": "克罗伊登",
+  "alias": "Croydon",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -0.0869,
+    51.3557
+  ],
+  "status": "草稿",
+  "summary": "克罗伊登（）是南伦敦的一个镇，位于克罗伊登区内，地处查令十字以南9.5英里，它是大伦敦的11个大都会中心之一。在历史上克罗伊登曾是萨里郡的一部分。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克洛敦 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%B4%9B%E6%95%A6",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

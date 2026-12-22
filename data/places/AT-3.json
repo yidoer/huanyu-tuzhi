@@ -1,0 +1,177 @@
+{
+  "adcode": "AT-3",
+  "name": "下奥地利州",
+  "alias": "Niederösterreich",
+  "level": "province",
+  "parent": "040",
+  "center": [
+    15.766,
+    48.2713
+  ],
+  "status": "草稿",
+  "summary": "奥地利东北部的州，面积 19,186 平方千米，是奥地利面积最大的州，2020 年 1 月 1 日人口 1,684,623，首府圣帕尔滕。它与上奥地利州、维也纳州共同构成奥地利的历史核心地区，2000 年与中国浙江省结为友好省州。",
+  "stats": {
+    "首府": "圣帕尔滕",
+    "面积": "19,186 平方千米",
+    "人口": "1,684,623（2020 年 1 月 1 日）",
+    "面积排名": "奥地利第一大州",
+    "友好省州": "中国浙江省（2000 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "下奥地利与上奥地利、维也纳州共同组成奥地利的历史核心地区。1922 年以前，维也纳一直属于下奥地利州，州政府也长期设在首都维也纳。\n\n1986 年，该州经公民表决将首府定于圣帕尔滕，在此之前州政府一直设于维也纳。2000 年，下奥地利与中国浙江省结为友好省州。",
+  "timeline": [
+    {
+      "period": "1922年",
+      "event": "维也纳自下奥地利州分立，此后下奥地利州的州界与今日大致相同。",
+      "source": "https://zh.wikipedia.org/wiki/下奥地利州"
+    },
+    {
+      "period": "1986年",
+      "event": "经公民表决，下奥地利州将首府定于圣帕尔滕；此前州政府一直设在维也纳。",
+      "source": "https://zh.wikipedia.org/wiki/下奥地利州"
+    },
+    {
+      "period": "2000年",
+      "event": "该州与中国浙江省结为友好省州。",
+      "source": "https://zh.wikipedia.org/wiki/下奥地利州"
+    }
+  ],
+  "layout": "下奥地利是奥地利面积最大的州，人口仅次于维也纳州，与上奥地利州、维也纳州共同构成奥地利的历史核心地区。州政府长期设在首都维也纳，1922 年维也纳脱离下奥地利成为独立联邦州之后，州政府仍留驻维也纳，直至 1986 年经公民表决将首府定于圣帕尔滕。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣帕尔滕",
+      "level": "首府城市",
+      "where": "州境中部",
+      "desc": "1986 年经公民表决定为下奥地利州首府，此前州政府一直设在维也纳。",
+      "source": "https://zh.wikipedia.org/wiki/下奥地利州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "AT-3-001",
+      "name": "阿姆施泰滕县"
+    },
+    {
+      "adcode": "AT-3-002",
+      "name": "Baden"
+    },
+    {
+      "adcode": "AT-3-003",
+      "name": "莱塔河畔布鲁克县"
+    },
+    {
+      "adcode": "AT-3-004",
+      "name": "格明德县"
+    },
+    {
+      "adcode": "AT-3-005",
+      "name": "根瑟恩多夫县"
+    },
+    {
+      "adcode": "AT-3-006",
+      "name": "霍拉布伦县"
+    },
+    {
+      "adcode": "AT-3-007",
+      "name": "霍恩县"
+    },
+    {
+      "adcode": "AT-3-008",
+      "name": "科尔新堡县"
+    },
+    {
+      "adcode": "AT-3-009",
+      "name": "Krems an der Donau(Stadt)"
+    },
+    {
+      "adcode": "AT-3-010",
+      "name": "Krems(Land)"
+    },
+    {
+      "adcode": "AT-3-011",
+      "name": "利林费尔德县"
+    },
+    {
+      "adcode": "AT-3-012",
+      "name": "梅尔克县"
+    },
+    {
+      "adcode": "AT-3-013",
+      "name": "米斯特尔巴赫县"
+    },
+    {
+      "adcode": "AT-3-014",
+      "name": "默德林县"
+    },
+    {
+      "adcode": "AT-3-015",
+      "name": "诺因基兴县"
+    },
+    {
+      "adcode": "AT-3-016",
+      "name": "Sankt Pölten(Land)"
+    },
+    {
+      "adcode": "AT-3-017",
+      "name": "Sankt Pölten(Stadt)"
+    },
+    {
+      "adcode": "AT-3-018",
+      "name": "沙伊布斯县"
+    },
+    {
+      "adcode": "AT-3-019",
+      "name": "图尔恩县"
+    },
+    {
+      "adcode": "AT-3-020",
+      "name": "塔亚河畔魏德霍芬县"
+    },
+    {
+      "adcode": "AT-3-021",
+      "name": "Waidhofen an der Ybbs(Stadt)"
+    },
+    {
+      "adcode": "AT-3-022",
+      "name": "Wiener Neustadt(Land)"
+    },
+    {
+      "adcode": "AT-3-023",
+      "name": "Wiener Neustadt(Stadt)"
+    },
+    {
+      "adcode": "AT-3-024",
+      "name": "茨韦特尔县"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM1（geoBoundaries, Federal Office for Metrology and Survey, Austria，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "下奥地利州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/下奥地利州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

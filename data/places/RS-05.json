@@ -1,0 +1,80 @@
+{
+  "adcode": "RS-05",
+  "name": "West Backa District",
+  "alias": "",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    19.1992,
+    45.7147
+  ],
+  "status": "草稿",
+  "summary": "西巴奇卡区是塞尔维亚伏伊伏丁那自治省西北部的行政区，行政中心为松博尔。该区北邻匈牙利，西邻克罗地亚，行政区面积为2,420平方公里，2020年人口数量为154,491人。全区包括一个城市和三个市镇，共37个聚居地。",
+  "stats": {
+    "行政中心": "松博尔",
+    "面积": "2,420 平方公里",
+    "人口": "154,491（2020 年）",
+    "人口密度": "63.8 人/平方公里",
+    "下辖": "1 个城市、3 个市镇，37 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "西巴奇卡区的范围包括一个城市和三个市镇：松博尔（城市）、阿帕廷、库拉、奥扎齐。全区共有37个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-05-001",
+      "name": "阿帕廷"
+    },
+    {
+      "adcode": "RS-05-002",
+      "name": "Kula Municipality"
+    },
+    {
+      "adcode": "RS-05-003",
+      "name": "Odzaci Municipality"
+    },
+    {
+      "adcode": "RS-05-004",
+      "name": "松博尔"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "西巴奇卡区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/西巴奇卡區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

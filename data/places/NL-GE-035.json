@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-GE-035",
+  "name": "上贝蒂沃",
+  "alias": "Overbetuwe",
+  "level": "city",
+  "parent": "NL-GE",
+  "center": [
+    5.7783,
+    51.9243
+  ],
+  "status": "草稿",
+  "summary": "上贝蒂沃（Overbetuwe）是荷兰的一个市镇，在行政区划上属于海尔德兰省。上贝蒂沃设立于2001年1月1日，由市镇埃尔斯特（Elst）、海特伦（Heteren）和法尔堡（Valburg）合并而成，其中行政中心位于埃尔斯特。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "上贝蒂沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E8%B4%9D%E8%92%82%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

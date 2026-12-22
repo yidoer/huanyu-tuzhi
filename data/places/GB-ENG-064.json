@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-064",
+  "name": "肯特郡",
+  "alias": "Kent",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    0.7327,
+    51.2194
+  ],
+  "status": "草稿",
+  "summary": "肯特郡（），英国英格兰东南部的郡。以人口计算，坎特伯雷市是第1大（亦是唯一一个）城市、第1大自治市镇（Borough），梅德斯通是第2大自治市镇；",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "肯特郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%82%AF%E7%89%B9%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,56 @@
+{
+  "adcode": "MK-21",
+  "name": "多伊兰市镇",
+  "alias": "Dojran",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    22.6847,
+    41.2396
+  ],
+  "status": "草稿",
+  "summary": "多伊兰市镇是北马其顿东南部的一个市镇，属东南统计区，行政中心为旧多伊兰村。市镇总面积 129.16 平方公里，总人口 3,426 人（2017 年），南侧与希腊接壤。",
+  "stats": {
+    "统计区": "东南统计区",
+    "行政中心": "旧多伊兰村",
+    "面积": "129.16 平方公里",
+    "人口": "3,426（2017 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿东南部，南界希腊，行政中心设在旧多伊兰村。条目所列相邻单位为：西临波格丹齐市镇，北邻瓦兰多沃市镇，南邻希腊。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "多伊兰市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%8A%E5%85%B0%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "多伊兰市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/多伊兰市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Dojran"
+}

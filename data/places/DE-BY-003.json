@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-BY-003",
+  "name": "安贝格",
+  "alias": "Amberg, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-BY",
+  "center": [
+    11.8454,
+    49.4509
+  ],
+  "status": "草稿",
+  "summary": "安贝格（，）是德国巴伐利亚州东部的上巴伐利亚区普法尔茨的一座非县辖城市， 位于纽伦堡以东约60千米的菲尔斯河畔，是欧洲现存最完好的中世纪城市之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "安贝格 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E8%B4%9D%E6%A0%BC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,165 @@
+{
+  "adcode": "DE-HB",
+  "name": "不来梅",
+  "alias": "Bremen",
+  "level": "province",
+  "parent": "276",
+  "center": [
+    8.7287,
+    53.1802
+  ],
+  "status": "草稿",
+  "summary": "不来梅汉萨自由市简称不来梅州，是德国面积最小的州，也是仅有的三个城市州之一，面积 408 平方千米，两市居民共约 66.4 万。州域由相距 60 千米的不来梅与不来梅港两市组成，均位于威悉河畔，四周被下萨克森州完全包围。",
+  "stats": {
+    "首府": "不来梅",
+    "面积": "408 平方千米（不来梅 327 平方千米）",
+    "人口": "两市居民共约 66.4 万",
+    "经济总量": "GDP 277.3 亿欧元（2010年），约占德国 1.1%",
+    "最高点": "弗里德霍斯特公园，32.5 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1806 年神圣罗马帝国解体时，自 1646 年以来一直存在的自由帝国城市不来梅未被纳入其中，也没有被并入周围的任何君主国，而是与汉堡一起被承认为拥有主权的自由汉萨同盟城市，直到 1873 年当地使用的货币仍是不来梅塔勒。1811 年，为执行拿破仑对英国实施禁运的柏林法令，法兰西第一帝国吞并了这个城邦；1815 年维也纳会议上，不来梅代表、后来的市长约翰·施密特成功游说，使该市恢复独立，成为新德意志邦联内 39 个主权邦国之一。1827 年，不来梅从汉诺威王国手中购买威悉河口的土地用于建造新海港不来梅港，这确保了它仍是德国移民前往美洲的主要登船港口，并发展成为德国后期殖民贸易的转口港。\n\n1867 年，即普鲁士击败奥地利并吞并汉诺威的第二年，不来梅加入北德意志邦联；1871 年德意志帝国成立后成为其 26 个组成邦之一。作为国际港口与工业中心，不来梅具有强烈的左翼与自由主义传统：1913 年 1 月最后一次帝国国会选举中社会民主党获得 53.4% 的选票，左翼自由党获得 41.4%，只有 5.1% 投给保守党。1933 年 3 月全国选举后纳粹党在不来梅仍只获得 32.7% 的选票，但一体化过程中行政参议院被迫辞职、市民议会被解散，此后 12 年不来梅由帝国总督直接管辖，当地犹太社区（1933 年初登记 1438 人）被完全抹除。\n\n二战期间盟军轰炸摧毁或严重损坏了该市 60% 的建筑结构，包括大部分历史中心；1945 年 4 月下旬英军进入不来梅，随后将其移交给美国，成为美国占领区西柏林与德国南部的补给港。1947 年不来梅恢复州身份，1949 年起再次称为不来梅自由汉萨市，成为德意志联邦共和国的组成州。战后经济随 1950 至 1960 年代的经济奇迹繁荣，大批来自土耳其与南欧的外来务工人员在此定居；重工业未能从 1973 年石油价格冲击中恢复，主要造船厂威悉股份公司（巅峰时雇用 16000 名工人）与不来梅伏尔铿公司分别于 1983 年和 1997 年关闭。",
+  "timeline": [
+    {
+      "period": "1811年",
+      "event": "为执行拿破仑对英国禁运的柏林法令，法兰西第一帝国吞并不来梅城邦。",
+      "source": "https://zh.wikipedia.org/wiki/不來梅州"
+    },
+    {
+      "period": "1815年",
+      "event": "维也纳会议上不来梅代表约翰·施密特游说成功，该市恢复独立并成为德意志邦联主权邦国之一。",
+      "source": "https://zh.wikipedia.org/wiki/不來梅州"
+    },
+    {
+      "period": "1827年",
+      "event": "不来梅从汉诺威王国购买威悉河口土地，用于建造新海港不来梅港。",
+      "source": "https://zh.wikipedia.org/wiki/不來梅州"
+    },
+    {
+      "period": "1871年",
+      "event": "德意志帝国成立，不来梅成为其 26 个组成邦之一。",
+      "source": "https://zh.wikipedia.org/wiki/不來梅州"
+    },
+    {
+      "period": "1945年",
+      "event": "4 月下旬英军进入不来梅，随后该市被移交给美国，成为美占区西柏林与德国南部的补给港。",
+      "source": "https://zh.wikipedia.org/wiki/不來梅州"
+    },
+    {
+      "period": "1947年",
+      "event": "不来梅恢复州身份，1949 年起再次称为不来梅自由汉萨市。",
+      "source": "https://zh.wikipedia.org/wiki/不來梅州"
+    }
+  ],
+  "layout": "不来梅州由两块互不相连的领土组成：首府不来梅（正式名称为“不来梅直辖市”，327 平方千米）与不来梅港市。两地都位于威悉河畔，不来梅港位于威悉河下游河口、西临北海，可通往海上航线；两地均被邻近的下萨克森州完全包围，彼此相距约 60 千米。全州地势低平，最高点为弗里德霍斯特公园，海拔仅 32.5 米。不来梅市区沿威悉河展开，历史上的码头堤岸施拉赫特今为餐馆、酒吧与赌场聚集的滨河地带。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "不来梅市政厅",
+      "level": "世界遗产",
+      "where": "不来梅老城",
+      "desc": "威悉文艺复兴风格建筑，属世界文化遗产。",
+      "source": "https://zh.wikipedia.org/wiki/不来梅"
+    },
+    {
+      "name": "罗兰骑士雕像",
+      "level": "雕像",
+      "where": "不来梅市政厅前",
+      "desc": "象征着不来梅独立的直辖市地位。",
+      "source": "https://zh.wikipedia.org/wiki/不来梅"
+    },
+    {
+      "name": "不来梅的城市乐手",
+      "level": "纪念雕塑",
+      "where": "不来梅老城",
+      "desc": "格林童话《不来梅的城市乐手》题材雕塑，为德国童话之路的终点。",
+      "source": "https://zh.wikipedia.org/wiki/不来梅"
+    },
+    {
+      "name": "不来梅酒窖",
+      "level": "历史酒窖",
+      "where": "市政厅地下室",
+      "desc": "位于市政厅地下，是德国最古老和著名的酒窖之一。",
+      "source": "https://zh.wikipedia.org/wiki/不来梅"
+    },
+    {
+      "name": "施诺尔区",
+      "level": "历史街区",
+      "where": "不来梅老城",
+      "desc": "中世纪渔民居住区，今为窄巷与传统建筑构成的老城街区。",
+      "source": "https://zh.wikipedia.org/wiki/不来梅"
+    },
+    {
+      "name": "箍桶匠街",
+      "level": "街道",
+      "where": "不来梅老城",
+      "desc": "以手工艺商品店著称的街道，沿街另有箍桶匠街博物馆。",
+      "source": "https://zh.wikipedia.org/wiki/不来梅"
+    }
+  ],
+  "people": [
+    {
+      "name": "卡尔·卡斯滕斯",
+      "era": "20世纪",
+      "note": "1914 至 1992 年在世，1979 至 1984 年任德国联邦总统。",
+      "source": "https://zh.wikipedia.org/wiki/不来梅"
+    },
+    {
+      "name": "路德维希·克魏德",
+      "era": "19—20世纪",
+      "note": "1858 至 1941 年在世，历史学家与政治家，1927 年获诺贝尔和平奖。",
+      "source": "https://zh.wikipedia.org/wiki/不来梅"
+    },
+    {
+      "name": "詹姆斯·拉斯特",
+      "era": "20世纪",
+      "note": "1929 至 2015 年在世，轻音乐作曲家与指挥家。",
+      "source": "https://zh.wikipedia.org/wiki/不来梅"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "DE-HB-002",
+      "name": "不来梅"
+    },
+    {
+      "adcode": "DE-HB-004",
+      "name": "不来梅哈芬"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM1（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "不來梅州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/不來梅州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "不来梅 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/不来梅",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

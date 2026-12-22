@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-15-009",
+  "name": "特拉帕尼省",
+  "alias": "Trapani",
+  "level": "city",
+  "parent": "IT-15",
+  "center": [
+    12.7064,
+    37.811
+  ],
+  "status": "草稿",
+  "summary": "特拉帕尼省（）是意大利西西里大区的一个省。面积2,460平方公里，2005年人口434,435人。首府特拉帕尼。下分25个市镇。",
+  "stats": {
+    "面积": "2,460 平方千米",
+    "人口": "434,435 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "特拉帕尼省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%89%B9%E6%8B%89%E5%B8%95%E5%B0%BC%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

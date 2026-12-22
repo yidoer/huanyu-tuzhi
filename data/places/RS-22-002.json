@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-22-002",
+  "name": "贝拉帕兰卡",
+  "alias": "Bela Palanka Municipality",
+  "level": "city",
+  "parent": "RS-22",
+  "center": [
+    22.2907,
+    43.2448
+  ],
+  "status": "草稿",
+  "summary": "贝拉帕兰卡是塞尔维亚的城镇，由皮罗特州负责管辖，位于该国东南部，距离首府皮罗特25公里，毗邻与保加利亚接壤的边境，面积551平方公里，海拔高度394米，2011年人口8,112。",
+  "stats": {
+    "面积": "551 平方千米",
+    "人口": "8,112 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "贝拉帕兰卡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E6%8B%89%E5%B8%95%E5%85%B0%E5%8D%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

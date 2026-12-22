@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-18-010",
+  "name": "沃德年",
+  "alias": "Grad Vodnjan",
+  "level": "city",
+  "parent": "HR-18",
+  "center": [
+    13.8416,
+    44.9667
+  ],
+  "status": "草稿",
+  "summary": "沃德年（；）是克罗地亚西部伊斯特拉县的城市，位于伊斯特拉半岛最大城市普拉以北10公里。辖区面积为101.0平方公里，2021年人口数量为5,838人。",
+  "stats": {
+    "面积": "101 平方千米",
+    "人口": "5,838 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃德年 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E5%BE%B7%E5%B9%B4",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

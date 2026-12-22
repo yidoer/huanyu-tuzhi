@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-M-017",
+  "name": "马尔默市镇",
+  "alias": "Malmö",
+  "level": "city",
+  "parent": "SE-M",
+  "center": [
+    13.0441,
+    55.5876
+  ],
+  "status": "草稿",
+  "summary": "马尔默市镇（）是瑞典南部斯科讷省的一个市镇。其治所位于马尔默。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "马尔默市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%B0%94%E9%BB%98%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "BG-10-003",
+  "name": "杜普尼察",
+  "alias": "Dupnitsa",
+  "level": "city",
+  "parent": "BG-10",
+  "center": [
+    23.1419,
+    42.2756
+  ],
+  "status": "草稿",
+  "summary": "杜普尼察（保加利亚语︰Дупница）是保加利亚西部丘斯滕迪尔州的小镇，位于索菲亚以南约65公里，海拔高度500米，是热门的渡假胜地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "杜普尼察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%99%AE%E5%B0%BC%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

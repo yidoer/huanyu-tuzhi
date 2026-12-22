@@ -1,0 +1,53 @@
+{
+  "adcode": "SI-46",
+  "name": "上拉德戈纳",
+  "alias": "Gornja Radgona",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    15.9615,
+    46.6361
+  ],
+  "status": "草稿",
+  "summary": "上拉德戈纳是斯洛文尼亚东北部上拉德戈纳市镇的城镇及其行政中心，位于穆尔河畔，毗邻与奥地利接壤的边境。城镇面积为3平方公里，海拔高度206米，2020年人口数量为3086人。该镇始建于12世纪，该地区自新石器时代已有人类居住。",
+  "stats": {
+    "面积": "3 平方公里",
+    "人口": "3086（2020年）",
+    "海拔": "206 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "上拉德戈纳始建于12世纪，其所在地区自新石器时代已有人类居住。",
+  "timeline": [
+    {
+      "period": "12世纪",
+      "event": "上拉德戈纳建镇",
+      "source": "https://zh.wikipedia.org/wiki/上拉德戈纳"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "上拉德戈纳",
+      "url": "https://zh.wikipedia.org/wiki/上拉德戈纳",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

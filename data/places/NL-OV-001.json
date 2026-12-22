@@ -1,0 +1,46 @@
+{
+  "adcode": "NL-OV-001",
+  "name": "阿尔默洛",
+  "alias": "Almelo",
+  "level": "city",
+  "parent": "NL-OV",
+  "center": [
+    6.6582,
+    52.3479
+  ],
+  "status": "草稿",
+  "summary": "阿尔默洛（，）是荷兰上艾瑟尔省的城市和市镇，位于该国东部，距离与德国接壤的边境10公里，面积69.4平方公里，2007年人口72,103，人口密度为每平方公里1,069人。",
+  "stats": {
+    "面积": "69.4 平方千米",
+    "人口": "72,103 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿尔默洛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E9%BB%98%E6%B4%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

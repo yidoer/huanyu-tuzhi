@@ -1,0 +1,43 @@
+{
+  "adcode": "IE-CO-003",
+  "name": "科芙",
+  "alias": "Cobh",
+  "level": "city",
+  "parent": "IE-CO",
+  "center": [
+    -8.3772,
+    51.9639
+  ],
+  "status": "草稿",
+  "summary": "科夫（，，；）是爱尔兰科克郡南海岸的海港城镇。科夫位于科克湾大岛的南侧，并与穗岛、浩尔柏洛岛隔海相望。镇上的圣柯曼大教堂，是爱尔兰和克莱恩教区最高的建筑物之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科芙 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E8%8A%99",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

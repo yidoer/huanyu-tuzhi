@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-07-011",
+  "name": "北楚迈尔卡",
+  "alias": "North Tzoumerka",
+  "level": "city",
+  "parent": "GR-07",
+  "center": [
+    21.0483,
+    39.5405
+  ],
+  "status": "草稿",
+  "summary": "北楚迈尔卡（）是希腊伊庇鲁斯大区约阿尼纳专区的市镇，行政中心为村。市镇面积为358.33平方公里，2021年人口数量为5,058人。",
+  "stats": {
+    "面积": "358.33 平方千米",
+    "人口": "5,058 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "北楚迈尔卡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%A5%9A%E8%BF%88%E5%B0%94%E5%8D%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

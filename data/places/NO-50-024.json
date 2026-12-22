@@ -1,0 +1,43 @@
+{
+  "adcode": "NO-50-024",
+  "name": "奥克兰",
+  "alias": "Orkland",
+  "level": "city",
+  "parent": "NO-50",
+  "center": [
+    9.6463,
+    63.2685
+  ],
+  "status": "草稿",
+  "summary": "奥克兰（； 或 ），老华侨译作屋仑，是新西兰的一个都会区，为新西兰人囗最多的城市，也是北岛最大的城市。人口约150万，聚居了全国约32％的人口，也是世界上波利尼西亚人最多的城市。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥克兰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%85%8B%E5%85%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,101 @@
+{
+  "adcode": "BG-26",
+  "name": "哈斯科沃州",
+  "alias": "Haskovo",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    25.9206,
+    41.8537
+  ],
+  "status": "草稿",
+  "summary": "哈斯科沃州位于保加利亚南部，南邻土耳其和希腊。全州面积 5,543 平方公里，2006 年人口 307,067 人，首府为哈斯科沃，下分 11 个市镇。2001 年人口普查中该州 82.03% 的居民信奉东正教，12.17% 信奉伊斯兰教。",
+  "stats": {
+    "首府": "哈斯科沃",
+    "面积": "5,543 平方公里",
+    "人口": "307,067（2006 年）",
+    "市镇": "11 个",
+    "车牌省码": "X"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚南部，南邻土耳其和希腊。全州面积 5,543 平方公里，下设 11 个市镇，首府为哈斯科沃。条目所载时区为欧洲东部时间（UTC+2，夏令时 UTC+3），车牌省码为 X。",
+  "customs": "据 2001 年人口普查，该州宗教信仰构成为：东正教 227,593 人（82.03%）、伊斯兰教 33,780 人（12.17%）、新教 1,846 人（0.67%）、其他 1,833 人（0.66%）、未提及宗教 12,000 人（4.32%）、罗马天主教 426 人（0.15%），总计 277,478 人。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-26-001",
+      "name": "季米特洛夫格勒"
+    },
+    {
+      "adcode": "BG-26-002",
+      "name": "哈尔曼利"
+    },
+    {
+      "adcode": "BG-26-003",
+      "name": "哈斯科沃"
+    },
+    {
+      "adcode": "BG-26-004",
+      "name": "伊瓦伊洛夫格勒"
+    },
+    {
+      "adcode": "BG-26-005",
+      "name": "柳比梅茨"
+    },
+    {
+      "adcode": "BG-26-006",
+      "name": "马贾罗沃"
+    },
+    {
+      "adcode": "BG-26-007",
+      "name": "米内拉尔尼巴尼"
+    },
+    {
+      "adcode": "BG-26-008",
+      "name": "西美昂诺夫格勒"
+    },
+    {
+      "adcode": "BG-26-009",
+      "name": "Stambolovo"
+    },
+    {
+      "adcode": "BG-26-010",
+      "name": "斯维伦格勒"
+    },
+    {
+      "adcode": "BG-26-011",
+      "name": "托波洛夫格勒"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "哈斯科沃州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/哈斯科沃州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

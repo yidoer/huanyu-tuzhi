@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-E-007",
+  "name": "北雪平",
+  "alias": "Norrköping",
+  "level": "city",
+  "parent": "SE-E",
+  "center": [
+    16.2868,
+    58.6177
+  ],
+  "status": "草稿",
+  "summary": "北雪平（，），又译为诺尔雪平，是位于瑞典南部约塔兰北部、东约特兰的一座城市。2006年初统计人口约为12万，是瑞典的十大城市之一。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "北雪平 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E9%9B%AA%E5%B9%B3",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

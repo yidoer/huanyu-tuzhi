@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-42-025",
+  "name": "奥瑟拉尔",
+  "alias": "Åseral",
+  "level": "city",
+  "parent": "NO-42",
+  "center": [
+    7.3999,
+    58.6998
+  ],
+  "status": "草稿",
+  "summary": "奥塞拉尔（）是挪威阿格德尔郡的一个市镇。区政中心位于许尔谢比格达，面积为887平方公里，2008年人口为905人，人口密度 为1人/平方公里。",
+  "stats": {
+    "面积": "887 平方千米",
+    "人口": "905 人（2008年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥瑟拉尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E7%91%9F%E6%8B%89%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

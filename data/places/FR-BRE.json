@@ -1,0 +1,94 @@
+{
+  "adcode": "FR-BRE",
+  "name": "布列塔尼半岛",
+  "alias": "Bretagne",
+  "level": "province",
+  "parent": "250",
+  "center": [
+    -2.8415,
+    48.1776
+  ],
+  "status": "草稿",
+  "summary": "布列塔尼半岛是法国西北部的一个半岛，历史上在文化与行政上同为一个地区，位于阿摩里卡西部，北部面向英伦海峡，南部对着比斯开湾。整个半岛面积34,023平方千米，2012年人口4,550,418人，最大城市为南特与雷恩。凯尔特人是半岛最早的居民，5世纪凯尔特布立吞人大批迁入。",
+  "stats": {
+    "面积": "34,023 平方千米",
+    "人口": "4,550,418（2012年）",
+    "最大城市": "南特、雷恩、布雷斯特、圣纳泽尔、坎佩尔、洛里昂、瓦讷、圣马洛、圣布里厄",
+    "格言": "Kentoc'h mervel eget bezañ saotret（宁作玉碎，不作瓦全）",
+    "区歌": "《吾父之故土》（Bro Gozh ma Zadoù）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "凯尔特人是布列塔尼半岛最早的居民，大约于公元前2000多年时出现，布列塔尼也是昔日的六个凯尔特邦国之一。后来半岛被凯撒征服，成为罗马的鲁格顿西斯行省。5世纪时，凯尔特布立吞人大量迁入，故这块西北端地区被称作“布列塔尼”，外号“小不列颠”，与“大不列颠”相对。\n\n布列塔尼半岛由克洛维一世征服，但无论是墨洛温王朝还是加洛林王朝都未能完全统治此地域。13世纪法国提出领土要求，但一直到15世纪，这里还是独立的邦国。1532年，布列塔尼与法兰西王国合并，失去其公国地位，被并入法国而成为法国的一个省，其省级地位一直持续到法国大革命时期。",
+  "timeline": [
+    {
+      "period": "约公元前2000多年",
+      "event": "凯尔特人出现，为布列塔尼半岛最早的居民。",
+      "source": "https://zh.wikipedia.org/wiki/布列塔尼半岛"
+    },
+    {
+      "period": "5世纪",
+      "event": "凯尔特布立吞人大量迁入，这块西北端地区遂被称作“布列塔尼”。",
+      "source": "https://zh.wikipedia.org/wiki/布列塔尼半岛"
+    },
+    {
+      "period": "13—15世纪",
+      "event": "法国提出领土要求，但直到15世纪这里仍是独立的邦国。",
+      "source": "https://zh.wikipedia.org/wiki/布列塔尼半岛"
+    },
+    {
+      "period": "1532年",
+      "event": "布列塔尼与法兰西王国合并，失去公国地位，成为法国的一个省。",
+      "source": "https://zh.wikipedia.org/wiki/布列塔尼半岛"
+    }
+  ],
+  "layout": "布列塔尼半岛位于阿摩里卡西部，北部面向英伦海峡，南部对着比斯开湾，整个半岛面积34,023平方千米。主要城市有南特、雷恩、布雷斯特、圣纳泽尔、坎佩尔、洛里昂、瓦讷、圣马洛与圣布里厄。",
+  "customs": "布列塔尼在布列塔尼语中称Breizh，在加洛语中称Bertaèyn，是昔日的六个凯尔特邦国之一，至今仍以凯尔特文化认同著称。当地使用白底黑横纹的布列塔尼旗帜，地区格言为“宁作玉碎，不作瓦全”，区歌为《吾父之故土》。",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "FR-BRE-001",
+      "name": "Côtes d'Armor"
+    },
+    {
+      "adcode": "FR-BRE-002",
+      "name": "菲尼斯泰尔省"
+    },
+    {
+      "adcode": "FR-BRE-003",
+      "name": "伊勒-维莱讷省"
+    },
+    {
+      "adcode": "FR-BRE-004",
+      "name": "莫尔比昂省"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM1（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布列塔尼半岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布列塔尼半岛",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

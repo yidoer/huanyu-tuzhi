@@ -1,0 +1,109 @@
+{
+  "adcode": "BG-02",
+  "name": "布尔加斯州",
+  "alias": "Burgas",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    27.3051,
+    42.4873
+  ],
+  "status": "草稿",
+  "summary": "布尔加斯州位于保加利亚东南部，东临黑海，南邻土耳其。面积 7,748.1 平方公里，为全国面积最大的州份，2022 年人口 378,596 人。州府布尔加斯，下分 13 个市镇。",
+  "stats": {
+    "首府": "布尔加斯",
+    "面积": "7,748.1 平方公里（全国面积最大的州份）",
+    "人口": "378,596（2022 年）",
+    "市镇": "13 个",
+    "人口密度": "49 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚东南部，东临黑海，南邻土耳其，面积 7,748.1 平方公里，是全国面积最大的州份。全州划分为 13 个市镇，条目表格所列 2009 年人口（括号内为行政中心人口）为：艾托斯市镇 30,450 人（21,067 人）、布尔加斯市镇 206,343 人（193,765 人）、卡梅诺市镇 12,395 人（4,848 人）、卡尔诺巴特市镇 26,576 人（18,480 人）、小特尔诺沃市镇 3,807 人（2,449 人）、内塞伯尔市镇 25,311 人（11,626 人）、波摩里埃市镇 27,557 人（13,569 人）、普里莫尔斯科市镇 7,332 人（3,340 人）、鲁恩市镇 28,217 人（2,282 人）、索佐波尔市镇 15,578 人（5,410 人）、斯雷代茨市镇 16,261 人（9,238 人）、松古尔拉雷市镇 13,079 人（3,416 人）、察雷沃市镇 9,413 人（5,884 人）。车牌省码为 A。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-02-001",
+      "name": "艾托斯"
+    },
+    {
+      "adcode": "BG-02-002",
+      "name": "布尔加斯"
+    },
+    {
+      "adcode": "BG-02-003",
+      "name": "卡梅诺"
+    },
+    {
+      "adcode": "BG-02-004",
+      "name": "卡尔诺巴特"
+    },
+    {
+      "adcode": "BG-02-005",
+      "name": "小特尔诺沃"
+    },
+    {
+      "adcode": "BG-02-006",
+      "name": "内塞伯尔"
+    },
+    {
+      "adcode": "BG-02-007",
+      "name": "波莫里埃"
+    },
+    {
+      "adcode": "BG-02-008",
+      "name": "普里莫尔斯科"
+    },
+    {
+      "adcode": "BG-02-009",
+      "name": "鲁恩"
+    },
+    {
+      "adcode": "BG-02-010",
+      "name": "索佐波尔"
+    },
+    {
+      "adcode": "BG-02-011",
+      "name": "Sredets"
+    },
+    {
+      "adcode": "BG-02-012",
+      "name": "松古尔拉雷"
+    },
+    {
+      "adcode": "BG-02-013",
+      "name": "察雷沃"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "布尔加斯州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/布尔加斯州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

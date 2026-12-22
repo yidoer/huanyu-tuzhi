@@ -1,0 +1,46 @@
+{
+  "adcode": "IT-20-002",
+  "name": "帕多瓦省",
+  "alias": "Padova",
+  "level": "city",
+  "parent": "IT-20",
+  "center": [
+    11.8078,
+    45.3492
+  ],
+  "status": "草稿",
+  "summary": "帕多瓦省（）是意大利威尼托大区的一个省。面积2,142平方公里，2005年人口849,857人。首府帕多瓦。下分102市镇。",
+  "stats": {
+    "面积": "2,142 平方千米",
+    "人口": "849,857 人（2005年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "帕多瓦省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E5%A4%9A%E7%93%A6%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

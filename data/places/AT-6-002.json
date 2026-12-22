@@ -1,0 +1,46 @@
+{
+  "adcode": "AT-6-002",
+  "name": "德意志兰茨贝格县",
+  "alias": "Deutschlandsberg",
+  "level": "city",
+  "parent": "AT-6",
+  "center": [
+    15.1993,
+    46.8078
+  ],
+  "status": "草稿",
+  "summary": "德意志兰茨贝格县（）是奥地利施泰尔马克州所辖的一个县。总面积863.5平方公里，总人口61498，人口密度71人/平方公里（2001年）。",
+  "stats": {
+    "面积": "863.5 平方千米",
+    "人口": "61,498 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "德意志兰茨贝格县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%85%B0%E8%8C%A8%E8%B4%9D%E6%A0%BC%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

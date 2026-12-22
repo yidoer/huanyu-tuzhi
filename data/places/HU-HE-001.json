@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-HE-001",
+  "name": "贝洛帕特福尔沃伊区",
+  "alias": "Bélapátfalva",
+  "level": "city",
+  "parent": "HU-HE",
+  "center": [
+    20.374,
+    48.0772
+  ],
+  "status": "草稿",
+  "summary": "贝洛帕特福尔沃区（），是匈牙利赫维什州的一个区，总面积180.89平方公里，总人口8,978人（2011年），人口密度50人/平方公里。",
+  "stats": {
+    "面积": "180.89 平方千米",
+    "人口": "8,978 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "贝洛帕特福尔沃伊区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E6%B4%9B%E5%B8%95%E7%89%B9%E7%A6%8F%E5%B0%94%E6%B2%83%E4%BC%8A%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

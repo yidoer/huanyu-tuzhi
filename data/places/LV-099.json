@@ -1,0 +1,67 @@
+{
+  "adcode": "LV-099",
+  "name": "图库姆斯市镇",
+  "alias": "Tukuma novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    23.0207,
+    56.9453
+  ],
+  "status": "草稿",
+  "summary": "拉脱维亚中部的市镇，行政中心为图库姆斯，面积 2,450 平方公里，2021 年人口 44,411 人。2009 年设立，2021 年 7 月 1 日与恩古雷、新皮尔斯、坎达瓦三市镇合并，辖区范围与原图库姆斯区相同。",
+  "stats": {
+    "行政中心": "图库姆斯",
+    "面积": "2,450 平方公里",
+    "人口": "44,411（2021 年）",
+    "设立": "2009 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "图库姆斯市镇设立于 2009 年。2021 年 7 月 1 日，图库姆斯市镇、恩古雷市镇、新皮尔斯市镇及坎达瓦市镇合并为新的图库姆斯市镇，新市镇与 2009 年之前的图库姆斯区的范围相同。",
+  "timeline": [
+    {
+      "period": "2009年",
+      "event": "图库姆斯市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/圖庫姆斯市镇"
+    },
+    {
+      "period": "2021年7月1日",
+      "event": "图库姆斯市镇、恩古雷市镇、新皮尔斯市镇及坎达瓦市镇合并为新的图库姆斯市镇，范围与 2009 年前的图库姆斯区相同。",
+      "source": "https://zh.wikipedia.org/wiki/圖庫姆斯市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [
+    {
+      "name": "图库姆斯天主教堂",
+      "level": "教堂",
+      "where": "行政中心图库姆斯",
+      "desc": "图库姆斯的天主教堂，条目以其作为该市镇的代表图像。",
+      "source": "https://zh.wikipedia.org/wiki/圖庫姆斯市镇"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "圖庫姆斯市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/圖庫姆斯市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,120 @@
+{
+  "adcode": "SK-KI",
+  "name": "科希策州",
+  "alias": "Region of Košice",
+  "level": "province",
+  "parent": "703",
+  "center": [
+    21.2663,
+    48.6974
+  ],
+  "status": "草稿",
+  "summary": "科希策州位于斯洛伐克东南部，与匈牙利和乌克兰接壤，面积 6,752 平方千米，2021 年人口 782,216 人。州府科希策。全州下设 11 个区，其中 4 个区组成为科希策市；区下再划分为 440 个市镇，其中 17 个为市。",
+  "stats": {
+    "州府": "科希策",
+    "面积": "6,752 平方千米",
+    "人口": "782,216（2021 年）",
+    "区份": "11 个区",
+    "市镇": "440 个（其中 17 个为市）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "斯洛伐克自 1949 年起（1990 至 1996 年除外）划分为多个州份，州的数量、边界和功能变化过几次。1996 年重新推出州份划分，自 1996 年 7 月 24 日起全国划分为 8 个州，每个州的名称与其首府相同。\n\n自 2002 年起，斯洛伐克划分为 8 个自治州（samosprávny kraj），在宪法上称为高级领土单位（vyšší územný celok，简称 VÚC）。自治州的领土及边界跟原先的州相同，主要不同点是自治州的机构由选举产生的州长和州议会自治，而原先州的机构由政府任命；州下分为区（okres），全国共有 79 个区。\n\n科希策州位于斯洛伐克东南部，与匈牙利和乌克兰接壤，下设 11 个区，其中 4 个区组成为科希策市。区下再划分为 440 个市镇，其中 17 个为市；州域海拔介于 94 米至 1,476 米之间。",
+  "timeline": [
+    {
+      "period": "1949年",
+      "event": "斯洛伐克开始划分州份（1990 至 1996 年间中断）。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "1996年7月24日",
+      "event": "斯洛伐克重新划分州份，全国设 8 个州，科希策州为其中之一。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "2002年",
+      "event": "斯洛伐克设立 8 个自治州，州机构改由选举产生的州长和州议会自治。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    }
+  ],
+  "layout": "州府为科希策，全州下设 11 个区：盖尔尼察区、科希策 1 区、科希策 2 区、科希策 3 区、科希策 4 区、科希策郊区、米哈洛夫采区、罗日尼亚瓦区、索布兰采区、斯皮什新村区与特雷比绍夫区。区下再划分为 440 个市镇，其中 17 个为市。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SK-KI-001",
+      "name": "盖尔尼察"
+    },
+    {
+      "adcode": "SK-KI-002",
+      "name": "District of Kolice I"
+    },
+    {
+      "adcode": "SK-KI-003",
+      "name": "District of Kolice II"
+    },
+    {
+      "adcode": "SK-KI-004",
+      "name": "District of Kolice III"
+    },
+    {
+      "adcode": "SK-KI-005",
+      "name": "District of Kolice IV"
+    },
+    {
+      "adcode": "SK-KI-006",
+      "name": "米哈洛夫采"
+    },
+    {
+      "adcode": "SK-KI-007",
+      "name": "District of Ronnava"
+    },
+    {
+      "adcode": "SK-KI-008",
+      "name": "索布兰采"
+    },
+    {
+      "adcode": "SK-KI-009",
+      "name": "District of Spieskn Novo Ves"
+    },
+    {
+      "adcode": "SK-KI-010",
+      "name": "District of Trebi ov"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "科希策州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/科希策州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "斯洛伐克州份 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯洛伐克州份",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

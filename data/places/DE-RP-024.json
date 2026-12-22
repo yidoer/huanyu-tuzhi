@@ -1,0 +1,45 @@
+{
+  "adcode": "DE-RP-024",
+  "name": "皮尔马森斯",
+  "alias": "Pirmasens, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-RP",
+  "center": [
+    7.5945,
+    49.1972
+  ],
+  "status": "草稿",
+  "summary": "皮尔马森斯（，；）是德国莱茵兰-普法尔茨州的非县辖城市，也是西南普法尔茨县（1997年之前名为“皮尔马森斯县”）的县治，位于普法尔茨林山的西沿，面积61.36平方千米，人口为人。",
+  "stats": {
+    "面积": "61.36 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "皮尔马森斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%B0%94%E9%A9%AC%E6%A3%AE%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

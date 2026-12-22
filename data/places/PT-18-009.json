@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-18-009",
+  "name": "内拉什",
+  "alias": "Nelas",
+  "level": "city",
+  "parent": "PT-18",
+  "center": [
+    -7.8958,
+    40.5614
+  ],
+  "status": "草稿",
+  "summary": "内拉什（），是葡萄牙的城镇，位于该国中北部，由维塞乌区负责管辖，始建于1140年，面积125.71平方公里，2011年人口14,037，该城镇人口密度每平方公里111.66人。",
+  "stats": {
+    "面积": "125.71 平方千米",
+    "人口": "14,037 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "内拉什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%86%85%E6%8B%89%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

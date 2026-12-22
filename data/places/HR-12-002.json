@@ -1,0 +1,45 @@
+{
+  "adcode": "HR-12-002",
+  "name": "斯拉沃尼亚布罗德",
+  "alias": "Grad Slavonski Brod",
+  "level": "city",
+  "parent": "HR-12",
+  "center": [
+    18.0008,
+    45.1631
+  ],
+  "status": "草稿",
+  "summary": "斯拉沃尼亚布罗德（，）是克罗地亚的一个城市。2007年时有人口61,823人。位于克罗地亚首都萨格勒布东南197公里处。",
+  "stats": {
+    "人口": "61,823 人（2007年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯拉沃尼亚布罗德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%8B%89%E6%B2%83%E5%B0%BC%E4%BA%9A%E5%B8%83%E7%BD%97%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

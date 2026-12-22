@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-Y-004",
+  "name": "松兹瓦尔",
+  "alias": "Sundsvall",
+  "level": "city",
+  "parent": "SE-Y",
+  "center": [
+    16.9023,
+    62.5061
+  ],
+  "status": "草稿",
+  "summary": "松兹瓦尔 （）为瑞典中北部港口城市，属西诺尔兰省管辖，人口约4万9千人。滨波的尼亚湾，近永安河口，港口冬季封冻。松兹瓦尔建城于1621年。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "松兹瓦尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%85%B9%E7%93%A6%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

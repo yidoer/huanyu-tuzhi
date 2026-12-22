@@ -1,0 +1,43 @@
+{
+  "adcode": "DK-85-008",
+  "name": "洛兰市镇",
+  "alias": "Lolland",
+  "level": "city",
+  "parent": "DK-85",
+  "center": [
+    11.2946,
+    54.8037
+  ],
+  "status": "草稿",
+  "summary": "洛兰市镇（）是丹麦的一个市镇，位于第四大岛洛兰岛西部，并含法伊岛、费姆岛等附属岛屿，隔朗厄兰海峡与朗厄兰岛相望，隔费默海峡与德国费马恩岛相望，属西兰大区。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DNK ADM2（geoBoundaries, Wikimedia Commons，2018；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DNK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "洛兰市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%85%B0%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

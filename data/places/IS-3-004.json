@@ -1,0 +1,46 @@
+{
+  "adcode": "IS-3-004",
+  "name": "埃亚-米克拉霍尔特区",
+  "alias": "Eyja- og Miklaholtshreppur",
+  "level": "city",
+  "parent": "IS-3",
+  "center": [
+    -22.5847,
+    64.869
+  ],
+  "status": "草稿",
+  "summary": "埃亚-米克拉霍尔特区（）是冰岛西部区的市镇。市镇面积为384平方公里，人口数量为114人（2023年）。主要经济活动为农业。",
+  "stats": {
+    "面积": "384 平方千米",
+    "人口": "114 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃亚-米克拉霍尔特区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E4%BA%9A-%E7%B1%B3%E5%85%8B%E6%8B%89%E9%9C%8D%E5%B0%94%E7%89%B9%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

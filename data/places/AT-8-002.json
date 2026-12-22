@@ -1,0 +1,45 @@
+{
+  "adcode": "AT-8-002",
+  "name": "布雷根茨县",
+  "alias": "Bregenz",
+  "level": "city",
+  "parent": "AT-8",
+  "center": [
+    9.9317,
+    47.406
+  ],
+  "status": "草稿",
+  "summary": "布雷根茨县（）是奥地利福拉尔贝格州的一个县，位于该州的北部，北邻德国巴伐利亚州，西邻瑞士，并辖康斯坦茨湖的一部分。面积863.33平方公里。",
+  "stats": {
+    "面积": "863.33 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AUT ADM2（Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer，2017；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布雷根茨县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%9B%B7%E6%A0%B9%E8%8C%A8%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

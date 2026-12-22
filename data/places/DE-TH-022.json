@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-TH-022",
+  "name": "魏玛",
+  "alias": "Weimar, Kreisfreie Stadt",
+  "level": "city",
+  "parent": "DE-TH",
+  "center": [
+    11.3179,
+    50.9783
+  ],
+  "status": "草稿",
+  "summary": "魏玛（，）位于德国中部的图林根州，埃特斯山的山脚，伊尔姆河的河畔。德国历史上第一个统一共和国──魏玛共和国和历史上第一部民主宪法正是在这里诞生。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "魏玛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AD%8F%E7%8E%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

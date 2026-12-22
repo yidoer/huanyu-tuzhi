@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-SO-002",
+  "name": "斯莱戈",
+  "alias": "Sligo",
+  "level": "city",
+  "parent": "IE-SO",
+  "center": [
+    -8.5332,
+    54.2675
+  ],
+  "status": "草稿",
+  "summary": "斯莱戈（，；，）是爱尔兰斯莱戈郡的一个城镇，位于该郡北部海滨。总人口19,452（2014年）。该城镇为斯莱戈郡郡治，也是爱尔兰西北部最大的城镇。",
+  "stats": {
+    "人口": "19 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯莱戈 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E8%8E%B1%E6%88%88",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

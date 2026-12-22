@@ -1,0 +1,228 @@
+{
+  "adcode": "HR-18",
+  "name": "伊斯特拉县",
+  "alias": "Istria",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    13.8925,
+    45.1998
+  ],
+  "status": "草稿",
+  "summary": "伊斯特拉县位于克罗地亚最西部的伊斯特拉半岛上，东南、南、西三面环亚德里亚海，北为斯洛文尼亚，县府帕津。面积 2,820 平方公里，2001 年人口 206,344 人，官方语言包含意大利语；下分十市、三十一镇。",
+  "stats": {
+    "县府": "帕津",
+    "面积": "2,820 平方千米",
+    "人口": "206,344（2001 年）；信息框作 208,055（2011 年）",
+    "下辖": "十市、三十一镇",
+    "官方语言": "克罗地亚语、意大利语"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于伊斯特拉半岛，东南、南、西三面环亚德里亚海，北为斯洛文尼亚，东与克罗地亚其他地方相连。全县下分十市、三十一镇，县议会有 41 席。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-18-001",
+      "name": "布耶"
+    },
+    {
+      "adcode": "HR-18-002",
+      "name": "布泽特"
+    },
+    {
+      "adcode": "HR-18-003",
+      "name": "拉宾"
+    },
+    {
+      "adcode": "HR-18-004",
+      "name": "Grad Novigrad"
+    },
+    {
+      "adcode": "HR-18-005",
+      "name": "帕津"
+    },
+    {
+      "adcode": "HR-18-006",
+      "name": "波雷奇"
+    },
+    {
+      "adcode": "HR-18-007",
+      "name": "普拉"
+    },
+    {
+      "adcode": "HR-18-008",
+      "name": "罗维尼"
+    },
+    {
+      "adcode": "HR-18-009",
+      "name": "乌马格"
+    },
+    {
+      "adcode": "HR-18-010",
+      "name": "沃德年"
+    },
+    {
+      "adcode": "HR-18-011",
+      "name": "Općina Bale"
+    },
+    {
+      "adcode": "HR-18-012",
+      "name": "巴尔班"
+    },
+    {
+      "adcode": "HR-18-013",
+      "name": "布尔托尼格拉"
+    },
+    {
+      "adcode": "HR-18-014",
+      "name": "采罗夫列"
+    },
+    {
+      "adcode": "HR-18-015",
+      "name": "法扎纳"
+    },
+    {
+      "adcode": "HR-18-016",
+      "name": "丰塔纳"
+    },
+    {
+      "adcode": "HR-18-017",
+      "name": "格拉契什切"
+    },
+    {
+      "adcode": "HR-18-018",
+      "name": "格罗日年"
+    },
+    {
+      "adcode": "HR-18-019",
+      "name": "坎法纳尔"
+    },
+    {
+      "adcode": "HR-18-020",
+      "name": "卡罗伊巴"
+    },
+    {
+      "adcode": "HR-18-021",
+      "name": "Općina Kaštelir - Labinci"
+    },
+    {
+      "adcode": "HR-18-022",
+      "name": "克尔尚"
+    },
+    {
+      "adcode": "HR-18-023",
+      "name": "拉尼什切"
+    },
+    {
+      "adcode": "HR-18-024",
+      "name": "利日年"
+    },
+    {
+      "adcode": "HR-18-025",
+      "name": "Općina Lupoglav"
+    },
+    {
+      "adcode": "HR-18-026",
+      "name": "马尔查纳"
+    },
+    {
+      "adcode": "HR-18-027",
+      "name": "梅杜林"
+    },
+    {
+      "adcode": "HR-18-028",
+      "name": "莫托文"
+    },
+    {
+      "adcode": "HR-18-029",
+      "name": "奥普尔塔利"
+    },
+    {
+      "adcode": "HR-18-030",
+      "name": "皮钱"
+    },
+    {
+      "adcode": "HR-18-031",
+      "name": "Općina Raša"
+    },
+    {
+      "adcode": "HR-18-032",
+      "name": "Općina Sveta Nedelja"
+    },
+    {
+      "adcode": "HR-18-033",
+      "name": "圣洛夫雷奇"
+    },
+    {
+      "adcode": "HR-18-034",
+      "name": "Općina Sveti Petar u Šumi"
+    },
+    {
+      "adcode": "HR-18-035",
+      "name": "Općina Svetvinčenat"
+    },
+    {
+      "adcode": "HR-18-036",
+      "name": "Općina Tar-Vabriga"
+    },
+    {
+      "adcode": "HR-18-037",
+      "name": "Općina Tinjan"
+    },
+    {
+      "adcode": "HR-18-038",
+      "name": "Općina Višnjan"
+    },
+    {
+      "adcode": "HR-18-039",
+      "name": "Općina Vižinada"
+    },
+    {
+      "adcode": "HR-18-040",
+      "name": "弗尔萨尔"
+    },
+    {
+      "adcode": "HR-18-041",
+      "name": "Općina Žminj"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "伊斯特拉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伊斯特拉县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "伊斯特拉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/伊斯特拉縣",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

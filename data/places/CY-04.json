@@ -1,0 +1,55 @@
+{
+  "adcode": "CY-04",
+  "name": "Famagusta",
+  "alias": "",
+  "level": "province",
+  "parent": "196",
+  "center": [
+    33.9171,
+    35.2901
+  ],
+  "status": "草稿",
+  "summary": "法马古斯塔区位于塞浦路斯北部，首府为法马古斯塔。该区大部分地区为北塞浦路斯所控制，一小部分由以希腊族为主体的塞浦路斯共和国政府控制，政府控制区 2021 年人口 51,500 人；全区下分 8 个市镇和 90 个社区。",
+  "stats": {
+    "所属国家": "塞浦路斯",
+    "首府": "法马古斯塔",
+    "人口": "51,500（2021 年，政府控制区内）",
+    "市镇与社区": "8 个市镇、90 个社区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "法马古斯塔区位于塞浦路斯北部，首府为法马古斯塔，全区下分为 8 个市镇和 90 个社区。该区大部分地区为北塞浦路斯所控制，一小部分为以希腊族为主体的塞浦路斯共和国政府控制；土控部分被北塞当局划分为同名区份与伊斯凯莱区。已列出的 8 个市镇为阿坎苏（北塞）、圣纳帕、泽里尼亚、法马古斯塔（北塞）、莱夫科尼科（北塞）、利西（北塞）、帕拉利姆尼与索蒂拉。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CYP ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CYP/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "法马古斯塔区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/法马古斯塔区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "Census of Population and Housing 2021, Preliminary Results",
+      "url": "https://www.cystat.gov.cy/en/PressRelease?id=66208",
+      "publisher": "塞浦路斯共和国统计局",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

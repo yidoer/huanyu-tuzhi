@@ -1,0 +1,46 @@
+{
+  "adcode": "RS-15-001",
+  "name": "博列瓦茨",
+  "alias": "Boljevac Municipality",
+  "level": "city",
+  "parent": "RS-15",
+  "center": [
+    21.8999,
+    43.8652
+  ],
+  "status": "草稿",
+  "summary": "博列瓦茨是塞尔维亚的城镇，由札那查尔州负责管辖，位于该国东部，面积828平方公里，据2011年人口普查，博列瓦茨有人口12994人，大部分居民信奉东正教。",
+  "stats": {
+    "面积": "828 平方千米",
+    "人口": "12,994 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "博列瓦茨 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E5%88%97%E7%93%A6%E8%8C%A8",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

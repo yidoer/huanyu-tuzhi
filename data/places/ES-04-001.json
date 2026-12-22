@@ -1,0 +1,43 @@
+{
+  "adcode": "ES-04-001",
+  "name": "坎塔布里亚自治区",
+  "alias": "Cantabria",
+  "level": "city",
+  "parent": "ES-04",
+  "center": [
+    -4.0295,
+    43.1971
+  ],
+  "status": "草稿",
+  "summary": "坎塔布里亚自治区（）是西班牙的自治区。它北邻坎塔布连海、南接卡斯蒂利亚-莱昂、西邻阿斯图里亚斯、东连巴斯克地区。首府桑坦德，是区内最大的城市和主要工业中心。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "坎塔布里亚自治区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9D%8E%E5%A1%94%E5%B8%83%E9%87%8C%E4%BA%9A%E8%87%AA%E6%B2%BB%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

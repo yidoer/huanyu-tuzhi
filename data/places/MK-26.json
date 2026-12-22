@@ -1,0 +1,46 @@
+{
+  "adcode": "MK-26",
+  "name": "Gjorche Petrov",
+  "alias": "",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.3195,
+    42.0588
+  ],
+  "status": "草稿",
+  "summary": "乔尔切彼得罗夫市镇是北马其顿的一个市镇，市镇总面积 66.93 平方公里，2020 年人口 42,854 人，北侧与塞尔维亚接壤，东邻丘切尔桑代沃市镇。",
+  "stats": {
+    "面积": "66.93 平方公里",
+    "人口": "42,854（2020 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿北部，北接塞尔维亚。条目所列相邻单位为：西北面是萨拉伊市镇，东南面是卡尔波什市镇，东临丘切尔桑代沃市镇，北接塞尔维亚。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乔尔切彼得罗夫市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/乔尔切彼得罗夫市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

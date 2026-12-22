@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-06-015",
+  "name": "佩内拉",
+  "alias": "Penela",
+  "level": "city",
+  "parent": "PT-06",
+  "center": [
+    -8.4005,
+    40.0547
+  ],
+  "status": "草稿",
+  "summary": "佩内拉（，），是葡萄牙的城镇，位于该国中部，由科英布拉区负责管辖，始建于1137年，面积132.49平方公里，2011年人口5,983，该城镇人口密度每平方公里132.49人。",
+  "stats": {
+    "面积": "132.49 平方千米",
+    "人口": "5,983 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "佩内拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%86%85%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

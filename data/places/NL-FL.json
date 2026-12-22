@@ -1,0 +1,168 @@
+{
+  "adcode": "NL-FL",
+  "name": "弗莱福兰省",
+  "alias": "Flevoland",
+  "level": "province",
+  "parent": "528",
+  "center": [
+    5.5152,
+    52.5504
+  ],
+  "status": "草稿",
+  "summary": "弗莱福兰省位于荷兰中部，全境皆为艾瑟尔湖的海埔新生地，由东北圩田与弗莱福圩田组成。1986 年 1 月 1 日建省，为荷兰第 12 个、最新的省份。首府莱利斯塔德，最大城市阿尔梅勒，2005 年人口约 365,300 人。",
+  "stats": {
+    "首府": "莱利斯塔德",
+    "面积": "2,343 平方公里（条目另列陆地 1,419 平方千米、水域 993 平方千米；全国第 11 位）",
+    "人口": "370,656（2006 年），密度 261 人/平方千米",
+    "建省": "1986 年 1 月 1 日（全国第 12 省，最新省份）",
+    "市镇数": "6 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在经历 1916 年水灾之后，荷兰决定封闭并开垦荷兰内海须德海，开始须德海工程。1932 年，能完全隔离海水的阿夫鲁戴克大堤完工，须德海随之改名为艾瑟尔湖。\n\n新湖泊最早开垦的部分是东北圩田，这片新土地包含了前于尔克和斯霍克兰岛，并由上艾瑟尔省管辖；之后在 1957 年和 1968 年分别开垦了东南部和西南部地区。沿着旧海岸保留狭窄水域，使岸边城镇仍能通往海洋，弗莱福圩田因此成为藉由桥梁连结本土的人工岛。1986 年，三个市镇投票决定独立成新省份。\n\n弗莱福兰以记载在古罗马资料中的弗莱福湖命名，该湖是当时的一个内陆湖泊，位于之后形成的须德海南端。在拓干弗莱福圩田时发现了许多二战时期坠毁于艾瑟尔湖的飞行器残骸，还发现了更新世的哺乳动物化石。",
+  "timeline": [
+    {
+      "period": "1916 年",
+      "event": "水灾之后，荷兰决定封闭并开垦须德海，开始须德海工程。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "period": "1932 年",
+      "event": "能完全隔离海水的阿夫鲁戴克大堤完工，须德海随之改名为艾瑟尔湖。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "period": "1957 年、1968 年",
+      "event": "继东北圩田之后，分别开垦了东南部和西南部地区。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "period": "1966 年",
+      "event": "以须德海工程关键人物科内利斯·莱利命名的莱利斯塔德建立。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "period": "1972 年 1 月 1 日",
+      "event": "德龙滕、斯维夫特班特与比丁豪曾三个聚落合并为新市镇德龙滕。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "period": "1986 年 1 月 1 日",
+      "event": "三个市镇投票决定独立，弗莱福兰建省，成为荷兰第 12 省与最新的省份。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    }
+  ],
+  "layout": "弗莱福兰位于荷兰中部，东北接弗里斯兰省、西南接北荷兰省、南接乌得勒支省、东南接海尔德兰省、东接上艾瑟尔省。全境皆为艾瑟尔湖的海埔新生地，由东北圩田以及被费吕沃湖、霍伊湖与本土隔开的东弗莱福兰、南弗莱福兰组成，全省分为阿尔梅勒、德龙滕、莱利斯塔德、诺德奥斯特波尔德、于尔克、泽沃尔德 6 个市镇。铁路有弗莱福线（北荷兰省韦斯普至莱利斯塔德）与汉萨线（莱利斯塔德至上艾瑟尔省兹沃勒），境内车站包括阿尔梅勒港口、阿尔梅勒音乐区、阿尔梅勒中心、阿尔梅勒公园区、外阿尔梅勒、阿尔梅勒东法尔德斯、莱利斯塔德中心与德龙滕等站。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "东法尔德斯普拉森",
+      "level": "自然公园",
+      "where": "弗莱福圩田西部",
+      "desc": "一片有着浅池、小岛和沼泽的景观，最初被预定为工业用地，因植物和动物群自然生长而转为自然公园，新铁路路线也因此改道。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "name": "阿夫鲁戴克大堤",
+      "level": "堤坝",
+      "where": "须德海海口",
+      "desc": "1932 年完工，能完全隔离海水，须德海因此改名为艾瑟尔湖。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "name": "莱利斯塔德",
+      "level": "首府",
+      "where": "弗莱福圩田中部",
+      "desc": "1966 年建立，以在须德海工程设计与实现中扮演关键角色的科内利斯·莱利命名。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "name": "阿尔梅勒",
+      "level": "最大城市",
+      "where": "弗莱福圩田西南部",
+      "desc": "由阿尔梅勒-港湾（1976 年）、阿尔梅勒-城区（1980 年）、外阿尔梅勒（1984 年）等居住地逐步组成，2003 年起又建设上霍伊、阿尔梅勒-森林与阿尔梅勒-港口；「阿尔梅勒」是弗莱福湖在中世纪早期的名字。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "name": "于尔克",
+      "level": "旧岛",
+      "where": "东北圩田",
+      "desc": "东北圩田开垦前的岛屿之一，与斯霍克兰岛一同被纳入这片新土地。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "name": "弗莱福圩田",
+      "level": "人工岛",
+      "where": "艾瑟尔湖",
+      "desc": "东弗莱福兰与南弗莱福兰周围分别为费吕沃湖和霍伊湖，与本土相隔，使这两座圩田成为世界最大的人工岛。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    }
+  ],
+  "people": [
+    {
+      "name": "科内利斯·莱利",
+      "era": "须德海工程时期",
+      "note": "在须德海工程的设计与实现中扮演关键角色，莱利斯塔德即以他命名。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    },
+    {
+      "name": "Leen Verbeek",
+      "era": "现任",
+      "note": "弗莱福兰省国王专员。",
+      "source": "https://zh.wikipedia.org/wiki/弗莱福兰省"
+    }
+  ],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "NL-FL-001",
+      "name": "阿尔默勒"
+    },
+    {
+      "adcode": "NL-FL-002",
+      "name": "德龙滕"
+    },
+    {
+      "adcode": "NL-FL-003",
+      "name": "莱利斯塔德"
+    },
+    {
+      "adcode": "NL-FL-004",
+      "name": "东北圩田"
+    },
+    {
+      "adcode": "NL-FL-005",
+      "name": "于尔克"
+    },
+    {
+      "adcode": "NL-FL-006",
+      "name": "泽沃德"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM1（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "弗莱福兰省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/弗莱福兰省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

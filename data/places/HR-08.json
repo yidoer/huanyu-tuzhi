@@ -1,0 +1,213 @@
+{
+  "adcode": "HR-08",
+  "name": "滨海-山区县",
+  "alias": "Primorje-Gorski Kotar",
+  "level": "province",
+  "parent": "191",
+  "center": [
+    14.6447,
+    45.2329
+  ],
+  "status": "草稿",
+  "summary": "滨海-山区县是克罗地亚西部的一个县，因包括克瓦内尔湾、克罗地亚北海岸和山区而得名，北邻斯洛文尼亚，首府里耶卡。正文记面积 3,582 平方公里、2001 年人口 323,214 人；信息框记 2021 年 266,183 人。",
+  "stats": {
+    "首府": "里耶卡",
+    "面积": "3,582 平方千米（信息框作 3,588）",
+    "人口": "323,214（2001 年）；266,183（2021 年）",
+    "下辖": "十四市、二十一镇",
+    "县议会": "42 席"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "县境位于克罗地亚西部，北邻斯洛文尼亚，因包括克瓦内尔湾、克罗地亚北海岸和山区而得名。全县下分十四市、二十一镇，县议会有 42 席。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HR-08-001",
+      "name": "Grad Bakar"
+    },
+    {
+      "adcode": "HR-08-002",
+      "name": "茨里克韦尼察"
+    },
+    {
+      "adcode": "HR-08-003",
+      "name": "代尔尼采"
+    },
+    {
+      "adcode": "HR-08-004",
+      "name": "卡斯塔夫"
+    },
+    {
+      "adcode": "HR-08-005",
+      "name": "克拉列维察"
+    },
+    {
+      "adcode": "HR-08-006",
+      "name": "新维诺多尔斯基"
+    },
+    {
+      "adcode": "HR-08-007",
+      "name": "奥帕蒂亚"
+    },
+    {
+      "adcode": "HR-08-008",
+      "name": "Grad Rab"
+    },
+    {
+      "adcode": "HR-08-009",
+      "name": "里耶卡"
+    },
+    {
+      "adcode": "HR-08-010",
+      "name": "弗尔博夫斯科"
+    },
+    {
+      "adcode": "HR-08-011",
+      "name": "查巴尔"
+    },
+    {
+      "adcode": "HR-08-012",
+      "name": "布罗德莫拉维采"
+    },
+    {
+      "adcode": "HR-08-013",
+      "name": "Općina Fužine"
+    },
+    {
+      "adcode": "HR-08-014",
+      "name": "耶莱涅"
+    },
+    {
+      "adcode": "HR-08-015",
+      "name": "克拉纳"
+    },
+    {
+      "adcode": "HR-08-016",
+      "name": "科斯特雷纳"
+    },
+    {
+      "adcode": "HR-08-017",
+      "name": "Općina Lokve"
+    },
+    {
+      "adcode": "HR-08-018",
+      "name": "Općina Lopar"
+    },
+    {
+      "adcode": "HR-08-019",
+      "name": "洛夫兰"
+    },
+    {
+      "adcode": "HR-08-020",
+      "name": "Općina Malinska - Dubašnica"
+    },
+    {
+      "adcode": "HR-08-021",
+      "name": "马图利"
+    },
+    {
+      "adcode": "HR-08-022",
+      "name": "莫什切尼奇卡德拉加"
+    },
+    {
+      "adcode": "HR-08-023",
+      "name": "姆尔科帕利"
+    },
+    {
+      "adcode": "HR-08-024",
+      "name": "奥米沙利"
+    },
+    {
+      "adcode": "HR-08-025",
+      "name": "Općina Ravna Gora"
+    },
+    {
+      "adcode": "HR-08-026",
+      "name": "斯克拉德"
+    },
+    {
+      "adcode": "HR-08-027",
+      "name": "Općina Vinodolska općina"
+    },
+    {
+      "adcode": "HR-08-028",
+      "name": "维什科沃"
+    },
+    {
+      "adcode": "HR-08-029",
+      "name": "查夫莱"
+    },
+    {
+      "adcode": "HR-08-030",
+      "name": "Otok Cres"
+    },
+    {
+      "adcode": "HR-08-031",
+      "name": "Otok Ilovik"
+    },
+    {
+      "adcode": "HR-08-032",
+      "name": "Otok Krk"
+    },
+    {
+      "adcode": "HR-08-033",
+      "name": "Otok Losinj"
+    },
+    {
+      "adcode": "HR-08-034",
+      "name": "Otok Plavnik"
+    },
+    {
+      "adcode": "HR-08-035",
+      "name": "Otok Susak"
+    },
+    {
+      "adcode": "HR-08-036",
+      "name": "Otok Unije"
+    },
+    {
+      "adcode": "HR-08-037",
+      "name": "Otok Vele Orjule"
+    },
+    {
+      "adcode": "HR-08-038",
+      "name": "Otok Vele Srakane"
+    },
+    {
+      "adcode": "HR-08-039",
+      "name": "Otok Zeca"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "滨海-山区县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/滨海-山区县",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

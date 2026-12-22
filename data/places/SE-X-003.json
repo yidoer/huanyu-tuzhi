@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-X-003",
+  "name": "胡福什市镇",
+  "alias": "Hofors",
+  "level": "city",
+  "parent": "SE-X",
+  "center": [
+    16.433,
+    60.5149
+  ],
+  "status": "草稿",
+  "summary": "胡福什市镇（）是瑞典中东部耶夫勒堡省的一个市镇。其治所位于，约有7,400名居民。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "胡福什市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E7%A6%8F%E4%BB%80%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-NB-022",
+  "name": "海尔德罗普-米尔罗",
+  "alias": "Geldrop-Mierlo",
+  "level": "city",
+  "parent": "NL-NB",
+  "center": [
+    5.5876,
+    51.4313
+  ],
+  "status": "草稿",
+  "summary": "海尔德罗普-米尔洛（）是荷兰南部的一个市镇，在行政区划上属于北布拉班特省。海尔德罗普-米尔洛是在2004年1月1日由海尔德罗普和米尔洛两个市镇合并而成创建的新市镇。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "海尔德罗普-米尔罗 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%B0%94%E5%BE%B7%E7%BD%97%E6%99%AE-%E7%B1%B3%E5%B0%94%E7%BD%97",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

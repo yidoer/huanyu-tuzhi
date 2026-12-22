@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-ARA-004",
+  "name": "康塔尔省",
+  "alias": "Cantal",
+  "level": "city",
+  "parent": "FR-ARA",
+  "center": [
+    2.669,
+    45.0513
+  ],
+  "status": "草稿",
+  "summary": "康塔尔省（，）是法国奥弗涅-罗讷-阿尔卑斯大区所辖的省份。该省编号为15。康塔尔省得名于康塔尔山脉。康塔尔省与多姆山省、上卢瓦尔省、阿韦龙省、洛特省、洛泽尔省、科雷兹省相邻。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "康塔尔省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E5%A1%94%E5%B0%94%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

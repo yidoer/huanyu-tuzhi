@@ -1,0 +1,43 @@
+{
+  "adcode": "GR-08-004",
+  "name": "安菲波利斯",
+  "alias": "Amphipolis",
+  "level": "city",
+  "parent": "GR-08",
+  "center": [
+    23.943,
+    40.8989
+  ],
+  "status": "草稿",
+  "summary": "安菲波利斯（；），《圣经和合本》译为暗妃坡里，作为一个宏伟的古希腊城邦而广为人知，后来成为罗马帝国的一座城市，现在在这里仍然能看到很多其引人注目的遗迹。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "安菲波利斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E8%8F%B2%E6%B3%A2%E5%88%A9%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

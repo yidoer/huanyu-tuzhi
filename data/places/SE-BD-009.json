@@ -1,0 +1,43 @@
+{
+  "adcode": "SE-BD-009",
+  "name": "吕勒奥市镇",
+  "alias": "Luleå",
+  "level": "city",
+  "parent": "SE-BD",
+  "center": [
+    22.0578,
+    65.8058
+  ],
+  "status": "草稿",
+  "summary": "吕勒奥市镇（）是瑞典北部北博滕省的一个市镇。其治所位于吕勒奥，亦是北博滕省的首府。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SWE ADM2（geoBoundaries, Wikimedia Commons，2017；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SWE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "吕勒奥市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%90%95%E5%8B%92%E5%A5%A5%E5%B8%82%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

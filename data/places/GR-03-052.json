@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-03-052",
+  "name": "派拉马",
+  "alias": "Perama",
+  "level": "city",
+  "parent": "GR-03",
+  "center": [
+    23.5849,
+    37.9752
+  ],
+  "status": "草稿",
+  "summary": "派拉马（），是希腊阿提卡大区比雷埃夫斯专区的市镇，为一港口城镇，距离比雷埃夫斯市中心10公里。市镇面积为14.73平方公里，人口数量为25,389人（2011年），人口密度1,724 /km2（2011）。",
+  "stats": {
+    "面积": "14.73 平方千米",
+    "人口": "25,389 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "派拉马 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B4%BE%E6%8B%89%E9%A9%AC",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

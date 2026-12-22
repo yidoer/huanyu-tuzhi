@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-SCT-002",
+  "name": "阿伯丁郡",
+  "alias": "Aberdeenshire",
+  "level": "city",
+  "parent": "GB-SCT",
+  "center": [
+    -2.63,
+    57.2415
+  ],
+  "status": "草稿",
+  "summary": "阿伯丁郡（，）位于苏格兰东北部，气候严寒。现时的阿伯丁郡地界还包括了过去的其他两个郡。虽然郡议会位于亚伯丁市内，但其范围不包括亚伯丁市，是苏格兰唯一议会不在境内的行政单位。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿伯丁郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BC%AF%E4%B8%81%E9%83%A1",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

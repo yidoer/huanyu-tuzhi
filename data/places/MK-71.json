@@ -1,0 +1,48 @@
+{
+  "adcode": "MK-71",
+  "name": "圣尼古莱",
+  "alias": "Sveti Nikole",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.9695,
+    41.8962
+  ],
+  "status": "草稿",
+  "summary": "圣尼古莱市镇是北马其顿的一个市镇，属瓦尔达尔统计区，行政中心为圣尼古莱。市镇总面积 482.89 平方公里，2002 年人口 18,497 人，北临库马诺沃市镇与克拉托沃市镇。",
+  "stats": {
+    "统计区": "瓦尔达尔统计区",
+    "行政中心": "圣尼古莱",
+    "面积": "482.89 平方公里",
+    "人口": "18,497（2002 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇行政中心设在圣尼古莱。条目所列相邻单位为：北临库马诺沃市镇和克拉托沃市镇，东接普罗比什蒂普市镇，南毗什蒂普市镇和洛佐沃市镇，西邻韦莱斯市镇和彼得罗韦茨市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "圣尼古莱市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/聖尼古萊市鎮",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

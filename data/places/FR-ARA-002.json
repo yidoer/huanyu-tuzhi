@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-ARA-002",
+  "name": "阿列省",
+  "alias": "Allier",
+  "level": "city",
+  "parent": "FR-ARA",
+  "center": [
+    3.1876,
+    46.3936
+  ],
+  "status": "草稿",
+  "summary": "阿列（，）是法国的一个省（编号03），位于法国中央。属于奥弗涅-罗讷-阿尔卑斯大区。阿列省的名字来自于横贯该省的阿列河。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿列省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%88%97%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

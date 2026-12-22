@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-01-007",
+  "name": "约马拉",
+  "alias": "Jomala",
+  "level": "city",
+  "parent": "FI-01",
+  "center": [
+    19.9029,
+    60.1431
+  ],
+  "status": "草稿",
+  "summary": "约马拉是芬兰的城镇，由奥兰群岛负责管辖，面积687平方公里，该城镇自公元前2500至2000年有人类居住，2012年人口4,354，人口密度为每平方公里30.5人。",
+  "stats": {
+    "面积": "687 平方千米",
+    "人口": "4,354 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "约马拉 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E9%A9%AC%E6%8B%89",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

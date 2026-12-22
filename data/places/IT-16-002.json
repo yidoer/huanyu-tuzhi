@@ -1,0 +1,43 @@
+{
+  "adcode": "IT-16-002",
+  "name": "佛罗伦斯省",
+  "alias": "Firenze",
+  "level": "city",
+  "parent": "IT-16",
+  "center": [
+    11.2912,
+    43.8175
+  ],
+  "status": "草稿",
+  "summary": "佛罗伦斯省（；）曾是意大利托斯卡纳大区东北部的省。佛罗伦萨市既是佛罗伦斯省的省会，也是托斯卡纳大区的首府。该地是意大利文艺复兴的诞生地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ITA ADM3（ISTAT, National Institute of Statistics，2023；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "佛罗伦斯省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BD%9B%E7%BD%97%E4%BC%A6%E6%96%AF%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

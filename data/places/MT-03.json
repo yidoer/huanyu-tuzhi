@@ -1,0 +1,71 @@
+{
+  "adcode": "MT-03",
+  "name": "比尔古",
+  "alias": "Birgu",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.5248,
+    35.8869
+  ],
+  "status": "草稿",
+  "summary": "比尔古（Il-Birgu），又名维托里奥萨（Vittoriosa），是马耳他的市镇，位于瓦莱塔南面的小半岛上，濒临大港。市镇面积0.5平方公里，2019年人口2,489人，与科斯皮夸、森格莱阿合称中世纪马耳他的三镇。",
+  "stats": {
+    "面积": "0.5 平方公里",
+    "人口": "2,489（2019 年）",
+    "邮政编码": "BRG",
+    "电话区号": "356"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1530年",
+      "event": "比尔古成为圣约翰骑士团在马耳他岛上的第一处驻地",
+      "source": "https://zh.wikipedia.org/wiki/比尔古"
+    },
+    {
+      "period": "1565年",
+      "event": "马耳他围城战中为骑士团抵御奥斯曼土耳其人入侵的重要据点，得胜后改名维托里奥萨",
+      "source": "https://zh.wikipedia.org/wiki/比尔古"
+    },
+    {
+      "period": "1570年以前",
+      "event": "比尔古长期作为马耳他的都城",
+      "source": "https://zh.wikipedia.org/wiki/比尔古"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "比尔古 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E5%B0%94%E5%8F%A4",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "比尔古 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/比尔古",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

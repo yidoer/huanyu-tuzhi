@@ -1,0 +1,45 @@
+{
+  "adcode": "GR-10-010",
+  "name": "卡利姆诺斯岛",
+  "alias": "Kalymnos",
+  "level": "city",
+  "parent": "GR-10",
+  "center": [
+    26.9984,
+    36.9906
+  ],
+  "status": "草稿",
+  "summary": "卡利姆诺斯岛（）是爱琴海佐泽卡尼索斯群岛中的一个希腊岛屿，位于科斯岛和莱罗斯岛之间，离罗得岛有2至5个小时的海路。2021年岛上人口数量为17,752人，仅次于科斯岛和罗得岛。",
+  "stats": {
+    "人口": "17,752 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡利姆诺斯岛 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%88%A9%E5%A7%86%E8%AF%BA%E6%96%AF%E5%B2%9B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

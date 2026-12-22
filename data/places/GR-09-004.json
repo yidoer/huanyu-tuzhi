@@ -1,0 +1,46 @@
+{
+  "adcode": "GR-09-004",
+  "name": "阿波科罗纳斯",
+  "alias": "Apokoronas",
+  "level": "city",
+  "parent": "GR-09",
+  "center": [
+    24.2008,
+    35.3712
+  ],
+  "status": "草稿",
+  "summary": "阿波科罗纳斯（）是希腊克里特大区哈尼亚专区的一个市镇，位于克里特岛西北部、哈尼亚东边。市镇面积为315.5平方公里，2011年人口数量为12,807人。",
+  "stats": {
+    "面积": "315.5 平方千米",
+    "人口": "12,807 人（2011年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GRC ADM3（geoBoundaries, Wikimedia Commons，2010；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "阿波科罗纳斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E7%A7%91%E7%BD%97%E7%BA%B3%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

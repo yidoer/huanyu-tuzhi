@@ -1,0 +1,54 @@
+{
+  "adcode": "LV-068",
+  "name": "奥莱内市镇",
+  "alias": "Olaines novads",
+  "level": "province",
+  "parent": "428",
+  "center": [
+    23.9867,
+    56.7756
+  ],
+  "status": "草稿",
+  "summary": "奥莱内市镇是拉脱维亚的市镇，位于该国中部，行政中心为奥莱内。市镇面积 298.54 平方公里，2021 年人口 19,705 人。该市镇设立于 2009 年。",
+  "stats": {
+    "行政中心": "奥莱内",
+    "面积": "298.54 平方千米",
+    "人口": "19,705（2021 年）",
+    "设立": "2009 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "奥莱内市镇设立于 2009 年。",
+  "timeline": [
+    {
+      "period": "2009 年",
+      "event": "奥莱内市镇设立。",
+      "source": "https://zh.wikipedia.org/wiki/奥莱内市镇"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LVA ADM1（Geoportal of Latvia，2021；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LVA/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "奥莱内市镇",
+      "url": "https://zh.wikipedia.org/wiki/奥莱内市镇",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

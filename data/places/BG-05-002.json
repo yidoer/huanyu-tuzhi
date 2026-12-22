@@ -1,0 +1,46 @@
+{
+  "adcode": "BG-05-002",
+  "name": "博伊尼察",
+  "alias": "Boynitsa",
+  "level": "city",
+  "parent": "BG-05",
+  "center": [
+    22.5085,
+    43.9854
+  ],
+  "status": "草稿",
+  "summary": "博伊尼察（），是保加利亚西北部维丁州博伊尼察市镇的村庄及行政中心，面积63平方公里，海拔高度286米，2015年人口508，人口密度每平方公里8.05人。",
+  "stats": {
+    "面积": "63 平方千米",
+    "人口": "508 人（2015年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "博伊尼察 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E4%BC%8A%E5%B0%BC%E5%AF%9F",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

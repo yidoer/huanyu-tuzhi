@@ -1,0 +1,46 @@
+{
+  "adcode": "SK-BC-003",
+  "name": "布雷兹诺",
+  "alias": "District of Brezno",
+  "level": "city",
+  "parent": "SK-BC",
+  "center": [
+    19.7362,
+    48.8133
+  ],
+  "status": "草稿",
+  "summary": "布雷兹诺（）是斯洛伐克的城镇，位于该国中部，由班斯卡-比斯特里察州负责管辖，面积121.96平方公里，海拔高度486米，2006年人口22,221，其中六成居民信奉罗马天主教。",
+  "stats": {
+    "面积": "121.96 平方千米",
+    "人口": "22,221 人（2006年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "布雷兹诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%9B%B7%E5%85%B9%E8%AF%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

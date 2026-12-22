@@ -1,0 +1,46 @@
+{
+  "adcode": "PT-16-002",
+  "name": "卡米尼亚",
+  "alias": "Caminha",
+  "level": "city",
+  "parent": "PT-16",
+  "center": [
+    -8.7892,
+    41.8531
+  ],
+  "status": "草稿",
+  "summary": "卡米尼亚（），是智利的城镇，位于该国北部塔拉帕卡大区的艾尔塔马鲁加尔省，面积2,200.2平方公里，海拔高度2,406米，2012年人口1,156人，人口密度每平方公里0.53人。",
+  "stats": {
+    "面积": "2,200 平方千米",
+    "人口": "1,156 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "卡米尼亚 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%B1%B3%E5%B0%BC%E4%BA%9A",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

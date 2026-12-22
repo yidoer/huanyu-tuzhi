@@ -1,0 +1,124 @@
+{
+  "adcode": "SK-ZI",
+  "name": "日利纳州",
+  "alias": "Region of Žilina",
+  "level": "province",
+  "parent": "703",
+  "center": [
+    19.1773,
+    49.1775
+  ],
+  "status": "草稿",
+  "summary": "日利纳州位于斯洛伐克北部，与波兰和捷克接壤，面积 6,809 平方千米，2011 年人口 688,851 人。州府日利纳。全州划分为 11 个区，区下再划分 315 个市镇，其中 18 个为市；州域海拔介于 301 米至 2,495 米之间。",
+  "stats": {
+    "州府": "日利纳",
+    "面积": "6,808.58 平方千米",
+    "人口": "688,851（2011 年）",
+    "区份": "11 个区",
+    "市镇": "315 个（其中 18 个为市）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "斯洛伐克自 1949 年起（1990 至 1996 年除外）划分为多个州份，州的数量、边界和功能变化过几次。1996 年重新推出州份划分，自 1996 年 7 月 24 日起全国划分为 8 个州，每个州的名称与其首府相同。\n\n自 2002 年起，斯洛伐克划分为 8 个自治州（samosprávny kraj），在宪法上称为高级领土单位（vyšší územný celok，简称 VÚC）。自治州的领土及边界跟原先的州相同，主要不同点是自治州的机构由选举产生的州长和州议会自治，而原先州的机构由政府任命；州下分为区（okres），全国共有 79 个区。\n\n日利纳州位于斯洛伐克北部，与波兰和捷克接壤，划分为 11 个区。区下再划分为 315 个市镇，其中 18 个为市；州域海拔介于 301 米至 2,495 米之间。",
+  "timeline": [
+    {
+      "period": "1949年",
+      "event": "斯洛伐克开始划分州份（1990 至 1996 年间中断）。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "1996年7月24日",
+      "event": "斯洛伐克重新划分州份，全国设 8 个州，日利纳州为其中之一。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    },
+    {
+      "period": "2002年",
+      "event": "斯洛伐克设立 8 个自治州，州机构改由选举产生的州长和州议会自治。",
+      "source": "https://zh.wikipedia.org/wiki/斯洛伐克州份"
+    }
+  ],
+  "layout": "州府为日利纳，全州划分为 11 个区：比特恰区、恰德察区、下库宾区、基苏察新城区、利普托夫斯基米库拉什区、马丁区、纳梅斯托沃区、鲁容贝罗克区、图尔钱斯凯特普利采区、特夫尔多辛区及日利纳区。区下再划分为 315 个市镇，其中 18 个为市；州域海拔介于 301 米至 2,495 米之间。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "SK-ZI-001",
+      "name": "District of Bytca"
+    },
+    {
+      "adcode": "SK-ZI-002",
+      "name": "District of Cadca"
+    },
+    {
+      "adcode": "SK-ZI-003",
+      "name": "District of Dolne Kub"
+    },
+    {
+      "adcode": "SK-ZI-004",
+      "name": "District of Kysucki Novi Mesto"
+    },
+    {
+      "adcode": "SK-ZI-005",
+      "name": "District of Liptovsk"
+    },
+    {
+      "adcode": "SK-ZI-006",
+      "name": "马丁"
+    },
+    {
+      "adcode": "SK-ZI-007",
+      "name": "District of Numestovo"
+    },
+    {
+      "adcode": "SK-ZI-008",
+      "name": "District of Pilina"
+    },
+    {
+      "adcode": "SK-ZI-009",
+      "name": "District of Ruromberok"
+    },
+    {
+      "adcode": "SK-ZI-010",
+      "name": "District of Turcianske Teplice"
+    },
+    {
+      "adcode": "SK-ZI-011",
+      "name": "District of Tvrdo"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVK ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SVK ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVK/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "日利纳州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/日利纳州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "斯洛伐克州份 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/斯洛伐克州份",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

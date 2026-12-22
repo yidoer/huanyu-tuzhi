@@ -1,0 +1,45 @@
+{
+  "adcode": "CH-BE-007",
+  "name": "库特拉里",
+  "alias": "Courtelary",
+  "level": "city",
+  "parent": "CH-BE",
+  "center": [
+    7.0965,
+    47.1768
+  ],
+  "status": "草稿",
+  "summary": "库特拉里（）是瑞士联邦伯尔尼州伯尔尼汝拉的首府和市镇。该市镇面积为22.24平方千米，海拔高度695米，2018年12月31日人口数为1,437。",
+  "stats": {
+    "面积": "22.24 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库特拉里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%93%E7%89%B9%E6%8B%89%E9%87%8C",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

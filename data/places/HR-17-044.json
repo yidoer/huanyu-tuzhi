@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-17-044",
+  "name": "普契什恰",
+  "alias": "Općina Pučišća",
+  "level": "city",
+  "parent": "HR-17",
+  "center": [
+    16.7303,
+    43.3163
+  ],
+  "status": "草稿",
+  "summary": "普契什恰（）是克罗地亚南部斯普利特-达尔马提亚县的市镇，位于布拉奇岛东部。市镇面积为106.2平方公里，2021年人口数量为1,926人，以其美丽的海滩而著称。",
+  "stats": {
+    "面积": "106.2 平方千米",
+    "人口": "1,926 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "普契什恰 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E5%A5%91%E4%BB%80%E6%81%B0",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

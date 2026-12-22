@@ -1,0 +1,43 @@
+{
+  "adcode": "PT-14-020",
+  "name": "新托里什",
+  "alias": "Torres Novas",
+  "level": "city",
+  "parent": "PT-14",
+  "center": [
+    -8.5814,
+    39.5494
+  ],
+  "status": "草稿",
+  "summary": "新托里什 （）是葡萄牙圣塔伦区的一个自治市，位中部大区。该市人口约为36717人（根据2011年的人口普查），市中心约有1.5万居民，面积仅为。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "新托里什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%89%98%E9%87%8C%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

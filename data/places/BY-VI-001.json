@@ -1,0 +1,43 @@
+{
+  "adcode": "BY-VI-001",
+  "name": "别申科维奇",
+  "alias": "Beshankovichy",
+  "level": "city",
+  "parent": "BY-VI",
+  "center": [
+    29.511,
+    55.0466
+  ],
+  "status": "草稿",
+  "summary": "别申科维奇是白俄罗斯维捷布斯克州的一个市级镇，也是别申科维奇区的行政中心，它位于道加瓦河沿岸以及奥尔沙和列佩利之间的铁路线上。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BLR ADM2（geoBoundaries, CIESIN，2005；Creative Commons Attribution 3.0 License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BLR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "别申科维奇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%88%AB%E7%94%B3%E7%A7%91%E7%BB%B4%E5%A5%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,55 @@
+{
+  "adcode": "MK-42",
+  "name": "库马诺沃",
+  "alias": "Kumanovo",
+  "level": "province",
+  "parent": "807",
+  "center": [
+    21.789,
+    42.09
+  ],
+  "status": "草稿",
+  "summary": "库马诺沃市镇是北马其顿的一个市镇，属东北统计区，行政中心为库马诺沃。市镇总面积 509.48 平方公里，总人口 105,484 人，共辖 1 镇 49 村，北邻塞尔维亚。",
+  "stats": {
+    "统计区": "东北统计区",
+    "行政中心": "库马诺沃",
+    "面积": "509.48 平方公里",
+    "人口": "105,484"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于北马其顿北部，北邻塞尔维亚，行政中心设在库马诺沃，共辖 1 镇 49 村。条目所列相邻单位为：北邻塞尔维亚，东邻克拉托沃市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MKD ADM2（EuroGeographics, Regional IM Working Group - Europe，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MKD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "库马诺沃 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%93%E9%A9%AC%E8%AF%BA%E6%B2%83",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "库马诺沃市镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/库马诺沃市镇",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,54 @@
+{
+  "adcode": "MC-05",
+  "name": "Larvotto",
+  "alias": "",
+  "level": "province",
+  "parent": "492",
+  "center": [
+    7.4342,
+    43.7459
+  ],
+  "status": "草稿",
+  "summary": "蒙特卡洛东北部的住宅区，是摩纳哥 10 个现代区之一。人口 5,443，面积 0.34 平方千米（2008 年普查），按人口是摩纳哥最大的行政区，按面积是第二大（次于丰维埃耶）。",
+  "stats": {
+    "面积": "0.34 平方千米",
+    "人口": "5,443（2008 年普查）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "位于国家东南部、蒙特卡洛东部，通常被认为是蒙特卡洛的一部分，尽管它是独立的行政区。这里政府机构很少，不过摩纳哥唯一的会议中心在这里。拉沃托是仅次于蒙特卡洛的住宅/旅游区，绿地多，住宅通常比邻近的圣罗曼或圣米歇尔高一两成。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "摩纳哥会议中心",
+      "level": "会议中心",
+      "where": "拉沃托区",
+      "desc": "摩纳哥唯一的会议中心。",
+      "source": "https://zh.wikipedia.org/wiki/%E6%8B%89%E6%B2%83%E6%89%98"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MCO ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MCO/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "拉沃托 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E6%B2%83%E6%89%98",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

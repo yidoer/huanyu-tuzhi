@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-PD-001",
+  "name": "比亚韦斯托克",
+  "alias": "Białystok",
+  "level": "city",
+  "parent": "PL-PD",
+  "center": [
+    23.1588,
+    53.1322
+  ],
+  "status": "草稿",
+  "summary": "比亚韦斯托克（，）是波兰东北部的最大城市，波德拉谢省首府，位于华沙北部大约180公里的地方，接近白俄罗斯边界。因此，在此城市也形成了一个白俄罗斯少数民族社群。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "比亚韦斯托克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E4%BA%9A%E9%9F%A6%E6%96%AF%E6%89%98%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

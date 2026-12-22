@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-GE-003",
+  "name": "阿纳姆",
+  "alias": "Arnhem",
+  "level": "city",
+  "parent": "NL-GE",
+  "center": [
+    5.8926,
+    52.0012
+  ],
+  "status": "草稿",
+  "summary": "阿纳姆（，或 ）是荷兰海尔德兰省的首府，位于荷兰东部，人口大约17万。阿纳姆是一个绿荫环抱、热闹繁华的现代都市，这里充满艺术和文化气息，被誉为欧洲时尚之都。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿纳姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E7%BA%B3%E5%A7%86",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

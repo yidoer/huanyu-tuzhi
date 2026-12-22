@@ -1,0 +1,48 @@
+{
+  "adcode": "RU-NVS",
+  "name": "新西伯利亚州",
+  "alias": "Novosibirsk Oblast",
+  "level": "province",
+  "parent": "643",
+  "center": [
+    79.77,
+    55.2763
+  ],
+  "status": "草稿",
+  "summary": "新西伯利亚州位于西西伯利亚平原东南部，是俄罗斯联邦主体之一，面积178,200平方公里，2002年人口2,692,251，首府新西伯利亚。该州南部与哈萨克斯坦接壤。",
+  "stats": {
+    "首府": "新西伯利亚",
+    "面积": "178,200平方公里",
+    "人口": "2,692,251（2002年）",
+    "位置": "西西伯利亚平原东南部，南部与哈萨克斯坦接壤"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "中世纪时，该地区由西伯利亚鞑靼人和铁列乌特人居住。",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen RUS ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/RUS/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "新西伯利亚州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/新西伯利亚州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

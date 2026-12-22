@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-30-007",
+  "name": "埃内巴克",
+  "alias": "Enebakk",
+  "level": "city",
+  "parent": "NO-30",
+  "center": [
+    11.1029,
+    59.7666
+  ],
+  "status": "草稿",
+  "summary": "埃内巴克（）是挪威阿克什胡斯郡的一个市镇，行政中心为。市镇面积为233平方公里，2004年人口数量为9,233人。埃内巴克于1838年1月1日成为一个市镇。",
+  "stats": {
+    "面积": "233 平方千米",
+    "人口": "9,233 人（2004年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "埃内巴克 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%86%85%E5%B7%B4%E5%85%8B",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

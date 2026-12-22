@@ -1,0 +1,69 @@
+{
+  "adcode": "IE-RN",
+  "name": "罗斯康芒郡",
+  "alias": "Roscommon",
+  "level": "province",
+  "parent": "372",
+  "center": [
+    -8.2465,
+    53.7237
+  ],
+  "status": "草稿",
+  "summary": "罗斯康芒郡位于爱尔兰岛中部，历史上属康诺特省，面积 2,547 平方公里，2011 年人口 64,065 人，郡治为罗斯康芒。郡议会格言为拉丁语「Constans Hiberniae Cor」，意为「坚定的爱尔兰之心」。",
+  "stats": {
+    "郡治": "罗斯康芒",
+    "面积": "2,547 平方千米",
+    "人口": "64,065（2011 年）",
+    "省份": "康诺特",
+    "车辆牌照": "RN"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "历史上属康诺特省。郡议会格言为拉丁语「Constans Hiberniae Cor」，意为「坚定的爱尔兰之心」。",
+  "timeline": [],
+  "layout": "位于爱尔兰岛中部。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IE-RN-001",
+      "name": "阿斯隆"
+    },
+    {
+      "adcode": "IE-RN-002",
+      "name": "博伊尔"
+    },
+    {
+      "adcode": "IE-RN-003",
+      "name": "马达加斯加之战"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM1（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "罗斯康芒郡 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/羅斯康芒郡",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

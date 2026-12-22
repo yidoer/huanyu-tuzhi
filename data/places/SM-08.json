@@ -1,0 +1,61 @@
+{
+  "adcode": "SM-08",
+  "name": "蒙特贾尔迪诺",
+  "alias": "Montegiardino",
+  "level": "province",
+  "parent": "674",
+  "center": [
+    12.4826,
+    43.9071
+  ],
+  "status": "草稿",
+  "summary": "圣马力诺九个市镇（堡）之一，与菲奥伦蒂诺、法埃塔诺为邻。面积 3.31 平方公里，2018 年 5 月人口 967，海拔 340 米，仅含 1 个村。1463 年并入圣马力诺，是该国最后一次领土扩大。",
+  "stats": {
+    "面积": "3.31 平方公里",
+    "人口": "967（2018 年 5 月）",
+    "海拔": "340 米",
+    "并入圣马力诺": "1463 年"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1463 年，蒙特贾尔迪诺并入圣马力诺，这是圣马力诺最后一次领土扩大。",
+  "timeline": [
+    {
+      "period": "1463 年",
+      "event": "蒙特贾尔迪诺并入圣马力诺，是该国最后一次领土扩大。",
+      "source": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E8%B4%BE%E5%B0%94%E8%BF%AA%E8%AF%BA"
+    }
+  ],
+  "layout": "与菲奥伦蒂诺、法埃塔诺为邻，市镇分为 1 个村。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SMR ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SMR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "蒙特贾尔迪诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%99%E7%89%B9%E8%B4%BE%E5%B0%94%E8%BF%AA%E8%AF%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "蒙特贾尔迪诺 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/蒙特贾尔迪诺",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

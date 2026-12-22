@@ -1,0 +1,46 @@
+{
+  "adcode": "HU-BA-002",
+  "name": "科姆洛区",
+  "alias": "Komló",
+  "level": "city",
+  "parent": "HU-BA",
+  "center": [
+    18.2754,
+    46.2449
+  ],
+  "status": "草稿",
+  "summary": "科姆洛区（），是匈牙利巴兰尼亚州的一个区，总面积292.48平方公里，总人口35,489人（2011年），人口密度121人/平方公里。",
+  "stats": {
+    "面积": "292.48 平方千米",
+    "人口": "35,489 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科姆洛区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%A7%86%E6%B4%9B%E5%8C%BA",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

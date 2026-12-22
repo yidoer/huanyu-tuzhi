@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-UT-026",
+  "name": "宰斯特",
+  "alias": "Zeist",
+  "level": "city",
+  "parent": "NL-UT",
+  "center": [
+    5.2552,
+    52.102
+  ],
+  "status": "草稿",
+  "summary": "宰斯特（）是一位于荷兰中部的市镇，位于乌得勒支省东部。辖区内共有居民65057人（2021年1月来自荷兰统计局），占地约50 km² （其中只有极少量的水域）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "宰斯特 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%B0%E6%96%AF%E7%89%B9",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

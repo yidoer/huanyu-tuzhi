@@ -1,0 +1,130 @@
+{
+  "adcode": "BG-16",
+  "name": "普罗夫迪夫州",
+  "alias": "Plovdiv",
+  "level": "province",
+  "parent": "100",
+  "center": [
+    24.7967,
+    42.267
+  ],
+  "status": "草稿",
+  "summary": "普罗夫迪夫州位于保加利亚中部。全州面积 5,973 平方公里，2006 年人口 755,570 人，人口密度每平方公里 118 人。州府为普罗夫迪夫，下分 18 个市镇，车牌省码为 PB。",
+  "stats": {
+    "首府": "普罗夫迪夫",
+    "面积": "5,973 平方公里",
+    "人口": "755,570（2006 年）",
+    "人口密度": "118 人/平方公里",
+    "市镇": "18 个",
+    "车牌省码": "PB"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "州境位于保加利亚中部。全州面积 5,973 平方公里，人口密度每平方公里 118 人，下设 18 个市镇，州府为普罗夫迪夫。条目所载时区为欧洲东部时间（UTC+2，夏令时 UTC+3），车牌省码为 PB，州政府官网为 pd.government.bg。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "BG-16-001",
+      "name": "阿塞诺夫格勒"
+    },
+    {
+      "adcode": "BG-16-002",
+      "name": "布雷佐沃"
+    },
+    {
+      "adcode": "BG-16-003",
+      "name": "Hisarya"
+    },
+    {
+      "adcode": "BG-16-004",
+      "name": "Kaloyanovo"
+    },
+    {
+      "adcode": "BG-16-005",
+      "name": "卡尔洛沃"
+    },
+    {
+      "adcode": "BG-16-006",
+      "name": "克里奇姆"
+    },
+    {
+      "adcode": "BG-16-007",
+      "name": "库克伦"
+    },
+    {
+      "adcode": "BG-16-008",
+      "name": "拉基火山"
+    },
+    {
+      "adcode": "BG-16-009",
+      "name": "马里查河"
+    },
+    {
+      "adcode": "BG-16-010",
+      "name": "五一镇"
+    },
+    {
+      "adcode": "BG-16-011",
+      "name": "佩鲁什蒂察"
+    },
+    {
+      "adcode": "BG-16-012",
+      "name": "普罗夫迪夫"
+    },
+    {
+      "adcode": "BG-16-013",
+      "name": "Rakovski"
+    },
+    {
+      "adcode": "BG-16-014",
+      "name": "洛多皮"
+    },
+    {
+      "adcode": "BG-16-015",
+      "name": "萨多沃"
+    },
+    {
+      "adcode": "BG-16-016",
+      "name": "Saedinenie"
+    },
+    {
+      "adcode": "BG-16-017",
+      "name": "索波特"
+    },
+    {
+      "adcode": "BG-16-018",
+      "name": "斯坦博利斯基"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen BGR ADM1（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen BGR ADM2（geoBoundaries, Wikimedia，2019；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/BGR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "普罗夫迪夫州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/普罗夫迪夫州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

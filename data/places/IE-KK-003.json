@@ -1,0 +1,45 @@
+{
+  "adcode": "IE-KK-003",
+  "name": "基尔肯尼市",
+  "alias": "Kilkenny City",
+  "level": "city",
+  "parent": "IE-KK",
+  "center": [
+    -7.2694,
+    52.666
+  ],
+  "status": "草稿",
+  "summary": "基尔肯尼（；）是爱尔兰基尔肯尼郡的一个城镇，位于诺尔河畔。2016年的总人口为26512人。该城镇为基尔肯尼郡郡治。",
+  "stats": {
+    "人口": "26,512 人（2016年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen IRL ADM2（Ordnance Survey Ireland，2024；Creative Commons Attribution 4.0 (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/IRL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "基尔肯尼市 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E5%B0%94%E8%82%AF%E5%B0%BC%E5%B8%82",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

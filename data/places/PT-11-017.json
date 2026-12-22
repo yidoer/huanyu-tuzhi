@@ -1,0 +1,45 @@
+{
+  "adcode": "PT-11-017",
+  "name": "希拉自由镇",
+  "alias": "Vila Franca de Xira",
+  "level": "city",
+  "parent": "PT-11",
+  "center": [
+    -8.9916,
+    38.9755
+  ],
+  "status": "草稿",
+  "summary": "希拉自由镇（，）是葡萄牙里斯本区的市镇。面积317.7平方公里。人口有133,224人。位于塔霍河的西岸，葡萄牙首都里斯本东北32公里处。",
+  "stats": {
+    "面积": "317.7 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen PRT ADM2（Wikipedia，2020；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "希拉自由镇 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E6%8B%89%E8%87%AA%E7%94%B1%E9%95%87",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

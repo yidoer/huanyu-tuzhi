@@ -1,0 +1,43 @@
+{
+  "adcode": "NL-DR-001",
+  "name": "阿恩亨泽",
+  "alias": "Aa en Hunze",
+  "level": "city",
+  "parent": "NL-DR",
+  "center": [
+    6.7273,
+    52.993
+  ],
+  "status": "草稿",
+  "summary": "阿和欣泽（，）是荷兰德伦特省的一个市镇，位于荷兰东北部。该地名中的“阿”（Aa）以及“欣泽”（Hunze）是当地的两条小河的名称。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NLD ADM2（National Georegister，2022；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NLD/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "阿恩亨泽 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%81%A9%E4%BA%A8%E6%B3%BD",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

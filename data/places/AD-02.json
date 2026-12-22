@@ -1,0 +1,63 @@
+{
+  "adcode": "AD-02",
+  "name": "卡尼略",
+  "alias": "Canillo",
+  "level": "province",
+  "parent": "020",
+  "center": [
+    1.6613,
+    42.586
+  ],
+  "status": "草稿",
+  "summary": "安道尔东北部的堂区，北与法国南部比利牛斯大区相接，南邻奥尔迪诺与恩坎普。堂区面积 121 平方公里，2011 年人口 4,826，海拔 1,526 米。境内仍保存着农牧业，被视为安道尔的宗教中心，12 世纪的罗马式教堂圣若安·德·卡塞列斯即在本堂区。",
+  "stats": {
+    "面积": "121 平方公里",
+    "人口": "4,826（2011 年）",
+    "海拔": "1,526 米",
+    "人口密度": "42.12 人/平方公里"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "地处安道尔东北部，与奥尔迪诺、恩坎普两堂区及法国南部比利牛斯大区接壤。境内保有农牧业，同时也提供旅游服务，是安道尔人观念中的宗教中心。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "圣若安·德·卡塞列斯教堂",
+      "level": "罗马式教堂",
+      "where": "卡尼略堂区",
+      "desc": "堂区条目所摄的 12 世纪罗马式教堂。",
+      "source": "https://zh.wikipedia.org/wiki/卡尼略"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen AND ADM1（geoBoundaries, Wikimedia Commons，2007；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AND/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡尼略 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%BC%E7%95%A5",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "卡尼略 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卡尼略",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

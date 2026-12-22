@@ -1,0 +1,45 @@
+{
+  "adcode": "SI-02",
+  "name": "安卡兰",
+  "alias": "Ankaran / Ancarano",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.6916,
+    45.5963
+  ],
+  "status": "草稿",
+  "summary": "安卡兰是斯洛文尼亚西南部安卡兰市镇内的城镇及行政中心，位于斯洛文尼亚沿海地区，靠近与意大利的边界。2016年人口3235人。",
+  "stats": {
+    "人口": "3235（2016年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "安卡兰",
+      "url": "https://zh.wikipedia.org/wiki/安卡兰",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

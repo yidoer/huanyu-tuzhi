@@ -1,0 +1,93 @@
+{
+  "adcode": "LU-CL",
+  "name": "Canton Clervaux",
+  "alias": "",
+  "level": "province",
+  "parent": "442",
+  "center": [
+    6.013,
+    50.0651
+  ],
+  "status": "草稿",
+  "summary": "克莱沃县是卢森堡北部的一个县，首府克莱沃，属北部区。面积 342.17 平方千米，为全国面积最大的县；2018 年人口 18,081 人，居第 10 位。境内最高点海拔 559 米，亦为全国之首。全县由 5 个市镇组成。",
+  "stats": {
+    "首府": "克莱沃",
+    "面积": "342.17 平方千米（全国第 1 名）",
+    "人口": "18,081（2018 年，全国第 10 名）",
+    "选区": "北部区",
+    "市镇数": "5"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "在 2015 年卢森堡废除区之前，克莱沃县曾属于迪基希区。县内市镇经多次合并：1978 年 1 月 1 日，旧市镇 Asselborn、Boevange、Hachiville 与 Oberwampach 合并为新市镇万克朗日，成立万克朗日的法律于 1977 年 10 月 31 日获得通过；2009 年 5 月 29 日，旧市镇 Heinerscheid 与 Munshausen 并入市镇克莱沃；2012 年 1 月 1 日，旧市镇 Consthum 与 Hosingen（均来自克莱沃县）和 Hoscheid（原属迪基希县）合并为新市镇帕克霍辛根。",
+  "timeline": [
+    {
+      "period": "1978 年 1 月 1 日",
+      "event": "旧市镇 Asselborn、Boevange、Hachiville 与 Oberwampach 合并为新市镇万克朗日。",
+      "source": "https://zh.wikipedia.org/wiki/克莱沃县"
+    },
+    {
+      "period": "2009 年 5 月 29 日",
+      "event": "旧市镇 Heinerscheid 与 Munshausen 并入市镇克莱沃。",
+      "source": "https://zh.wikipedia.org/wiki/克莱沃县"
+    },
+    {
+      "period": "2012 年 1 月 1 日",
+      "event": "Consthum、Hosingen 与 Hoscheid 合并为新市镇帕克霍辛根。",
+      "source": "https://zh.wikipedia.org/wiki/克莱沃县"
+    }
+  ],
+  "layout": "克莱沃县位于卢森堡北部，属北部区，首府为克莱沃。全县由 5 个市镇组成：克莱沃、帕克霍辛根、特鲁瓦维耶日、魏斯万帕赫、万克朗日。境内最高点海拔 559 米，为全国各县之首；最低点海拔 230 米（第 9 名）。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "LU-CL-001",
+      "name": "Clervaux"
+    },
+    {
+      "adcode": "LU-CL-002",
+      "name": "Parc Hosingen"
+    },
+    {
+      "adcode": "LU-CL-003",
+      "name": "Troisvierges"
+    },
+    {
+      "adcode": "LU-CL-004",
+      "name": "Weiswampach"
+    },
+    {
+      "adcode": "LU-CL-005",
+      "name": "Wincrange"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen LUX ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen LUX ADM2（Le Gouvernement du Grande Duche de Luxembourg，2018；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/LUX/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克莱沃县",
+      "url": "https://zh.wikipedia.org/wiki/克莱沃县",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

@@ -1,0 +1,168 @@
+{
+  "adcode": "PL-LU",
+  "name": "卢布林省",
+  "alias": "Lublin Voivodeship",
+  "level": "province",
+  "parent": "616",
+  "center": [
+    22.9003,
+    51.2207
+  ],
+  "status": "草稿",
+  "summary": "卢布林省位于波兰东部，首府卢布林，面积 25,155 平方千米，2002 年人口 2,199,100 人。省内最大城市卢布林约 35.8 万人，另有海乌姆、扎莫希奇、比亚瓦-波德拉斯卡、普瓦维等城市；下分 4 个县级市、20 个县，共 213 个市镇。",
+  "stats": {
+    "首府": "卢布林",
+    "面积": "25,155 平方千米",
+    "人口": "2,199,100（2002 年）",
+    "下辖": "4 个县级市、20 个县",
+    "市镇": "213 个"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "旧卢布林省 1965 年面积 24,829 平方千米、人口 1,900,500 人；1998 年面积 6,793 平方千米、人口 1,027,300 人。\n\n1998 年波兰议会通过一系列法律，将全国改划为 16 个省并重新引入县的区划，新制于 1999 年 1 月 1 日生效，卢布林省为现行 16 省之一。",
+  "timeline": [
+    {
+      "period": "1965年",
+      "event": "旧卢布林省面积 24,829 平方千米，人口 1,900,500 人。",
+      "source": "https://zh.wikipedia.org/wiki/卢布林省"
+    },
+    {
+      "period": "1998年",
+      "event": "旧卢布林省面积 6,793 平方千米，人口 1,027,300 人。",
+      "source": "https://zh.wikipedia.org/wiki/卢布林省"
+    },
+    {
+      "period": "1999年1月1日",
+      "event": "1998 年议会立法确定的新省制生效，卢布林省为现行 16 省之一。",
+      "source": "https://zh.wikipedia.org/wiki/波蘭行政區劃"
+    }
+  ],
+  "layout": "省内城市以卢布林为首（358,251 人），其他依次为海乌姆（70,841 人）、扎莫希奇（66,674 人）、比亚瓦-波德拉斯卡（58,047 人）、普瓦维（55,125 人）、斯维德尼克（42,797 人）与克拉希尼克（38,767 人）。全省划分为 4 个县级市、20 个县和 213 个市镇。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "PL-LU-001",
+      "name": "比亚瓦-波德拉斯卡"
+    },
+    {
+      "adcode": "PL-LU-002",
+      "name": "海乌姆"
+    },
+    {
+      "adcode": "PL-LU-003",
+      "name": "卢布林"
+    },
+    {
+      "adcode": "PL-LU-004",
+      "name": "扎莫希奇"
+    },
+    {
+      "adcode": "PL-LU-005",
+      "name": "powiat bialski"
+    },
+    {
+      "adcode": "PL-LU-006",
+      "name": "powiat biłgorajski"
+    },
+    {
+      "adcode": "PL-LU-007",
+      "name": "powiat chełmski"
+    },
+    {
+      "adcode": "PL-LU-008",
+      "name": "powiat hrubieszowski"
+    },
+    {
+      "adcode": "PL-LU-009",
+      "name": "powiat janowski"
+    },
+    {
+      "adcode": "PL-LU-010",
+      "name": "powiat krasnostawski"
+    },
+    {
+      "adcode": "PL-LU-011",
+      "name": "powiat kraśnicki"
+    },
+    {
+      "adcode": "PL-LU-012",
+      "name": "powiat lubartowski"
+    },
+    {
+      "adcode": "PL-LU-013",
+      "name": "powiat lubelski"
+    },
+    {
+      "adcode": "PL-LU-015",
+      "name": "powiat parczewski"
+    },
+    {
+      "adcode": "PL-LU-016",
+      "name": "powiat puławski"
+    },
+    {
+      "adcode": "PL-LU-017",
+      "name": "powiat radzyński"
+    },
+    {
+      "adcode": "PL-LU-018",
+      "name": "powiat rycki"
+    },
+    {
+      "adcode": "PL-LU-019",
+      "name": "powiat tomaszowski"
+    },
+    {
+      "adcode": "PL-LU-020",
+      "name": "powiat włodawski"
+    },
+    {
+      "adcode": "PL-LU-021",
+      "name": "powiat zamojski"
+    },
+    {
+      "adcode": "PL-LU-022",
+      "name": "powiat łukowski"
+    },
+    {
+      "adcode": "PL-LU-023",
+      "name": "powiat łęczyński"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卢布林省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/卢布林省",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "波兰行政区划 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/波蘭行政區劃",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

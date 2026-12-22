@@ -1,0 +1,88 @@
+{
+  "adcode": "RS-23",
+  "name": "亚布拉尼察区",
+  "alias": "Jablanica District",
+  "level": "province",
+  "parent": "688",
+  "center": [
+    21.8962,
+    42.9181
+  ],
+  "status": "草稿",
+  "summary": "亚布拉尼察区是塞尔维亚南部的行政区，行政中心为莱斯科瓦茨。该区西邻科索沃，东邻保加利亚，面积为2,769平方公里，2022年人口数量为184,502人，人口密度为每平方公里66.6人。全区包括一个城市和五个市镇，共336个聚居地。",
+  "stats": {
+    "行政中心": "莱斯科瓦茨",
+    "面积": "2,769 平方公里",
+    "人口": "184,502（2022 年）",
+    "人口密度": "66.6 人/平方公里",
+    "下辖": "1 个城市、5 个市镇，336 个聚居地"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "亚布拉尼察区的范围包括一个城市和五个市镇：莱斯科瓦茨（城市）、博伊尼克、茨尔纳特拉瓦、莱巴内、梅德韦贾、弗拉索廷采。全区共有336个聚居地。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "RS-23-001",
+      "name": "Bojnik Municipality"
+    },
+    {
+      "adcode": "RS-23-002",
+      "name": "茨尔纳特拉瓦"
+    },
+    {
+      "adcode": "RS-23-003",
+      "name": "莱巴内"
+    },
+    {
+      "adcode": "RS-23-004",
+      "name": "莱斯科瓦茨"
+    },
+    {
+      "adcode": "RS-23-005",
+      "name": "Medvedja Municipality"
+    },
+    {
+      "adcode": "RS-23-006",
+      "name": "弗拉索廷采"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SRB ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen SRB ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SRB/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "亚布拉尼察区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/亚布拉尼察区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "塞尔维亚行政区 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/塞爾維亞行政區",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

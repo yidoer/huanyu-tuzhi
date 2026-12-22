@@ -1,0 +1,43 @@
+{
+  "adcode": "PL-WP-001",
+  "name": "卡利什",
+  "alias": "Kalisz",
+  "level": "city",
+  "parent": "PL-WP",
+  "center": [
+    18.0761,
+    51.7439
+  ],
+  "status": "草稿",
+  "summary": "卡利什 （，）是位于波兰大波兰省的城市，坐落于普罗斯纳河河畔，人口约9万，是大波兰省第二大城市。卡利什是一个重要的区域工业及商业中心，市内有许多知名的工厂，如卡莉西亚钢琴厂。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen POL ADM2（Geoboundaries, OpenStreetMap，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/POL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "卡利什 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%88%A9%E4%BB%80",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

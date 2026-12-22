@@ -1,0 +1,43 @@
+{
+  "adcode": "FR-PAC-006",
+  "name": "沃克吕兹省",
+  "alias": "Vaucluse",
+  "level": "city",
+  "parent": "FR-PAC",
+  "center": [
+    5.1773,
+    44.0071
+  ],
+  "status": "草稿",
+  "summary": "沃克吕兹省（，； 或 ），法国东南部普罗旺斯-阿尔卑斯-蔚蓝海岸大区所辖的省份，省份编号84，2019年时有561,469人口，省会为亚维农。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FRA ADM2（Institut national de l'information géographique et forestière (IGN-F)，2022；Etalab Open License 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "沃克吕兹省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%83%E5%85%8B%E5%90%95%E5%85%B9%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

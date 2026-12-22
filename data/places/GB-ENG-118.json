@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-118",
+  "name": "滨海绍森德",
+  "alias": "Southend-on-Sea",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    0.711,
+    51.5484
+  ],
+  "status": "草稿",
+  "summary": "滨海绍森德（，）是一个位于英格兰埃塞克斯郡的城市、单一管理区，位于伦敦以东，处于泰晤士河口北部，是埃塞克斯郡滨海度假胜地。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "滨海绍森德 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%BB%A8%E6%B5%B7%E7%BB%8D%E6%A3%AE%E5%BE%B7",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

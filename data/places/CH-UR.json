@@ -1,0 +1,116 @@
+{
+  "adcode": "CH-UR",
+  "name": "Uri",
+  "alias": "",
+  "level": "province",
+  "parent": "756",
+  "center": [
+    8.6289,
+    46.772
+  ],
+  "status": "草稿",
+  "summary": "瑞士中部较小的一个州，为瑞士三个创始联邦州之一，首府阿尔特多夫，官方语言德语。境内主要河流为罗伊斯河，全州即该河最上游的集水区，河水在州北流入四州湖；最高点达马施托克山海拔 3,630 米，最低点为琉森湖的 434 米。",
+  "stats": {
+    "首府": "阿尔特多夫",
+    "加入瑞士": "1291 年",
+    "官方语言": "德语",
+    "最高点": "达马施托克山，3,630 米",
+    "最低点": "琉森湖，434 米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "1291 年，为对抗神圣罗马帝国的暴政，乌里与施维茨、翁特瓦尔登结盟发誓。1848 年，瑞士通过第一部宪法，乌里成为瑞士的第四个州。\n\n1853 年，乌里装设第一条电报线。1875 年，格申嫩自瓦森拆分出来，自成一市镇。2021 年，鲍恩与塞多夫整并，鲍恩成为塞多夫的外飞地。",
+  "timeline": [
+    {
+      "period": "1291年",
+      "event": "为对抗神圣罗马帝国的暴政，乌里、施维茨与翁特瓦尔登结盟发誓。",
+      "source": "https://zh.wikipedia.org/wiki/乌里州"
+    },
+    {
+      "period": "1848年",
+      "event": "瑞士通过第一部宪法，乌里成为瑞士的第四个州。",
+      "source": "https://zh.wikipedia.org/wiki/乌里州"
+    },
+    {
+      "period": "1853年",
+      "event": "装设第一条电报线。",
+      "source": "https://zh.wikipedia.org/wiki/乌里州"
+    },
+    {
+      "period": "1875年",
+      "event": "格申嫩自瓦森拆分出来，自成一市镇。",
+      "source": "https://zh.wikipedia.org/wiki/乌里州"
+    },
+    {
+      "period": "2021年",
+      "event": "鲍恩与塞多夫整并，鲍恩成为塞多夫的外飞地。",
+      "source": "https://zh.wikipedia.org/wiki/乌里州"
+    }
+  ],
+  "layout": "州境位于中瑞士的东南部，主要河流为罗伊斯河，整个乌里州即该河的最上游集水区，该河在州北流入四州湖。与人口较多的州不同，乌里在州与市镇层级之间未设区；自 1848 年以来，国民院选举向来只分配一席，全州只划分为单一选区。州内辖 19 个市镇，阿尔特多夫为首府。地方上讲乌里州德语，属顶瑞士德语分支。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "达马施托克山",
+      "level": "山峰",
+      "where": "州境内",
+      "desc": "州内最高点，海拔 3,630 米。",
+      "source": "https://zh.wikipedia.org/wiki/乌里州"
+    },
+    {
+      "name": "琉森湖",
+      "level": "湖泊",
+      "where": "州境北侧",
+      "desc": "罗伊斯河在州北流入四州湖（琉森湖），湖面 434 米处为州内最低点。",
+      "source": "https://zh.wikipedia.org/wiki/乌里州"
+    },
+    {
+      "name": "塞多夫",
+      "level": "市镇",
+      "where": "琉森湖畔",
+      "desc": "琉森湖滨的市镇；2021 年鲍恩并入塞多夫，鲍恩成为其外飞地。",
+      "source": "https://zh.wikipedia.org/wiki/乌里州"
+    },
+    {
+      "name": "阿尔尼湖",
+      "level": "湖泊",
+      "where": "州境内",
+      "desc": "条目以其湖景作为题图。",
+      "source": "https://zh.wikipedia.org/wiki/乌里州"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "CH-UR-001",
+      "name": "Uri"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen CHE ADM1（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen CHE ADM2（Federal Office of Topography swisstopo，2022；Federal Office of Topography swisstopo License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/CHE/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "乌里州 - 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/乌里州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

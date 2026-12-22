@@ -1,0 +1,43 @@
+{
+  "adcode": "DE-TH-014",
+  "name": "萨勒-奥尔拉县",
+  "alias": "Saale-Orla-Kreis",
+  "level": "city",
+  "parent": "DE-TH",
+  "center": [
+    11.7106,
+    50.5809
+  ],
+  "status": "草稿",
+  "summary": "萨勒-奥拉县（）是德国图林根州东南部的一个县，得名于萨勒河和，县府施莱茨。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen DEU ADM3（Federal Agency for Cartography and Geodesy，2021；Data license Germany - Attribution - Version 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "萨勒-奥尔拉县 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%8B%92-%E5%A5%A5%E5%B0%94%E6%8B%89%E5%8E%BF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

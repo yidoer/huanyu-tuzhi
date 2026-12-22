@@ -1,0 +1,49 @@
+{
+  "adcode": "MT-13",
+  "name": "艾因西莱姆",
+  "alias": "Ghajnsielem",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.3015,
+    36.0253
+  ],
+  "status": "草稿",
+  "summary": "艾因西莱姆（Għajnsielem）是马耳他戈佐岛东南海岸线上的市镇，辖区范围还包括整个科米诺岛。市镇面积7.2平方公里，截至2014年3月有常住人口3,200人；地名意为“宁静之泉”。",
+  "stats": {
+    "面积": "7.2 平方公里",
+    "人口": "3,200（2014 年 3 月）",
+    "邮政编码": "GSM",
+    "所属地区": "戈佐地区"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "市镇位于戈佐岛东南海岸线上，辖境除本土外还包括整个科米诺岛。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "艾因西莱姆 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/艾因西莱姆",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29",
+  "nameFixedFrom": "Ghajnsielem"
+}

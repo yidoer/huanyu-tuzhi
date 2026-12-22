@@ -1,0 +1,46 @@
+{
+  "adcode": "HR-17-027",
+  "name": "克利斯",
+  "alias": "Općina Klis",
+  "level": "city",
+  "parent": "HR-17",
+  "center": [
+    16.4472,
+    43.6174
+  ],
+  "status": "草稿",
+  "summary": "克利斯。市镇面积为149.1平方公里，2021年人口数量为5,226人。该市镇包括9个聚居地。",
+  "stats": {
+    "面积": "149.1 平方千米",
+    "人口": "5,226 人（2021年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HRV ADM2（Open Street Map, geoBoundaries，2021；Creative Commons Attribution-ShareAlike 2.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HRV/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "克利斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%88%A9%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

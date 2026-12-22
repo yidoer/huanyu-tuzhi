@@ -1,0 +1,93 @@
+{
+  "adcode": "HU-JN",
+  "name": "Jász-Nagykun-Szolnok",
+  "alias": "",
+  "level": "province",
+  "parent": "348",
+  "center": [
+    20.3776,
+    47.2468
+  ],
+  "status": "草稿",
+  "summary": "亚斯-瑙吉孔-索尔诺克州位于匈牙利中部，首府索尔诺克。全州面积 5,581.61 平方公里，面积列全国第 8 位；人口 371,271（2018 年），人口数列全国第 9 位。下辖 9 个区。",
+  "stats": {
+    "首府": "索尔诺克",
+    "面积": "5,581.61 平方公里（全国第 8 位）",
+    "人口": "371,271（2018 年，全国第 9 位）",
+    "区份": "9 个区",
+    "ISO 代码": "HU-JN"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "全州分为 9 个区：亚索帕蒂区、亚斯贝雷尼区、考尔曹格区、孔海杰什区、孔圣马尔通区、迈泽图尔区、索尔诺克区、蒂萨菲赖德区、特勒克圣米克洛什区。市镇上下设 1 个州级市、21 个城镇、4 个大村和 52 个村庄。首府索尔诺克，州内有蒂萨河流经，肯杰尔附近有风车。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "HU-JN-001",
+      "name": "亚索帕蒂区"
+    },
+    {
+      "adcode": "HU-JN-002",
+      "name": "亚斯贝雷尼区"
+    },
+    {
+      "adcode": "HU-JN-003",
+      "name": "考尔曹格区"
+    },
+    {
+      "adcode": "HU-JN-004",
+      "name": "孔海杰什区"
+    },
+    {
+      "adcode": "HU-JN-005",
+      "name": "Kunszentmártonj"
+    },
+    {
+      "adcode": "HU-JN-006",
+      "name": "迈泽图尔区"
+    },
+    {
+      "adcode": "HU-JN-007",
+      "name": "索尔诺克区"
+    },
+    {
+      "adcode": "HU-JN-008",
+      "name": "蒂萨菲赖德区"
+    },
+    {
+      "adcode": "HU-JN-009",
+      "name": "特勒克圣米克洛什区"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen HUN ADM1（geoBoundaries, Wikimedia Commons，2011；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen HUN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/HUN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "亚斯-瑙吉孔-索尔诺克州 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/亚斯-瑙吉孔-索尔诺克州",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

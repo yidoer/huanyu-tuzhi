@@ -1,0 +1,43 @@
+{
+  "adcode": "GB-ENG-099",
+  "name": "朴次茅斯",
+  "alias": "Portsmouth",
+  "level": "city",
+  "parent": "GB-ENG",
+  "center": [
+    -1.0707,
+    50.8215
+  ],
+  "status": "草稿",
+  "summary": "朴茨茅斯（， ）是英格兰东南部汉普郡、南临索伦特海峡的港埠城市，东北距伦敦、西北距南安普敦，人口23.81万（2011年）。",
+  "stats": {},
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen GBR ADM2（Office for National Statistics Open Geography Portal，2019；Open Government Licence v3.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "朴茨茅斯 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9C%B4%E8%8C%A8%E8%8C%85%E6%96%AF",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

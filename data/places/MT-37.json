@@ -1,0 +1,59 @@
+{
+  "adcode": "MT-37",
+  "name": "纳杜尔",
+  "alias": "Nadur",
+  "level": "province",
+  "parent": "470",
+  "center": [
+    14.2939,
+    36.0488
+  ],
+  "status": "草稿",
+  "summary": "纳杜尔是戈佐岛东北岸高地上的市镇，面积7.2平方公里，2014年人口4,509人，1932年设立为市镇。马耳他语称 In-Nadur。",
+  "stats": {
+    "面积": "7.2 平方公里",
+    "人口": "4,509（2014 年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1932年",
+      "event": "纳杜尔设立为市镇",
+      "source": "https://zh.wikipedia.org/wiki/纳杜尔"
+    }
+  ],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen MLT ADM1（geoBoundaries, d-maps.com，2022；Public Domain）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/MLT/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "纳杜尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E6%9D%9C%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "纳杜尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/纳杜尔",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

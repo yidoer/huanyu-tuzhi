@@ -1,0 +1,46 @@
+{
+  "adcode": "FI-08-022",
+  "name": "维塔萨里",
+  "alias": "Viitasaari",
+  "level": "city",
+  "parent": "FI-08",
+  "center": [
+    25.8213,
+    63.1019
+  ],
+  "status": "草稿",
+  "summary": "维塔萨里（）是芬兰中芬兰区的市镇，位于该国中部，距离于韦斯屈莱98公里，面积1,589.13平方公里，2012年人口7,049，其中约99%居民的母语是芬兰语。",
+  "stats": {
+    "面积": "1,589 平方千米",
+    "人口": "7,049 人（2012年）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen FIN ADM3（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FIN/ADM3/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "维塔萨里 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%A1%94%E8%90%A8%E9%87%8C",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,46 @@
+{
+  "adcode": "NO-50-035",
+  "name": "斯彻达尔",
+  "alias": "Stjørdal",
+  "level": "city",
+  "parent": "NO-50",
+  "center": [
+    11.2122,
+    63.4648
+  ],
+  "status": "草稿",
+  "summary": "斯彻达尔（ ）是挪威特伦德拉格郡的一个市镇。该市设立于1838年，之后曾划分为几个较小的市镇，1962年又重新合并，现辖区面积938平方公里，人口20616人（2008年）。",
+  "stats": {
+    "面积": "938 平方千米",
+    "人口": "20,616 人"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen NOR ADM2（2021，2021；CC0 1.0 Universal (CC0 1.0) Public Domain Dedication）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NOR/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "斯彻达尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%BD%BB%E8%BE%BE%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

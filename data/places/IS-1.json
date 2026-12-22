@@ -1,0 +1,123 @@
+{
+  "adcode": "IS-1",
+  "name": "Capital Region",
+  "alias": "",
+  "level": "province",
+  "parent": "352",
+  "center": [
+    -21.6565,
+    64.1755
+  ],
+  "status": "草稿",
+  "summary": "首都区是指雷克雅未克及其周围六个市镇组成的冰岛地区，位于冰岛西南部法赫萨湾东南岸，是国内最大的都市地区。面积 1,062 平方公里，2020 年人口 233,034 人，约占冰岛总人口的 64%，而面积仅略超过全国总面积的 1%。",
+  "stats": {
+    "所属国家": "冰岛",
+    "面积": "1,062 平方公里",
+    "人口": "233,034（2020 年）",
+    "人口密度": "214.9 人/平方公里",
+    "市镇数": "7 个（含雷克雅未克）"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [
+    {
+      "period": "1920 年",
+      "event": "首都区人口 21,441 人，占冰岛总人口的 22.70%。",
+      "source": "https://zh.wikipedia.org/wiki/首都区_(冰岛)"
+    },
+    {
+      "period": "1950 年",
+      "event": "首都区人口 65,080 人，占冰岛总人口的 45.10%。",
+      "source": "https://zh.wikipedia.org/wiki/首都区_(冰岛)"
+    },
+    {
+      "period": "2010 年",
+      "event": "首都区人口 200,907 人，占冰岛总人口的 63.25%。",
+      "source": "https://zh.wikipedia.org/wiki/首都区_(冰岛)"
+    }
+  ],
+  "layout": "首都区由雷克雅未克及其周围六个市镇组成，共七个市镇，每个市镇有各自选出的市镇议会；各市镇政府在废弃物政策、整合的公交系统及共同的消防队等领域广泛合作。该地区位于冰岛西南部法赫萨湾东南岸，面积由组成市镇的面积算出（1,062 平方公里），包含大面积内陆，而不仅是约 120 平方公里的城市核心地带。七个市镇中雷克雅未克人口最多（2020 年 1 月 1 日 131,136 人，277.1 平方公里），乔萨尔区人口最少但面积最大（287.7 平方公里），塞尔蒂亚纳内斯面积最小（2.3 平方公里，4,726 人）。",
+  "customs": "",
+  "sights": [
+    {
+      "name": "雷克雅未克",
+      "level": "城市",
+      "where": "首都区",
+      "desc": "冰岛首都，首都区内人口最多的市镇，2020 年 1 月 1 日有 131,136 名居民，面积 277.1 平方公里。",
+      "source": "https://zh.wikipedia.org/wiki/首都区_(冰岛)"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [
+    {
+      "adcode": "IS-1-001",
+      "name": "加尔扎拜尔"
+    },
+    {
+      "adcode": "IS-1-002",
+      "name": "Hafnarfjarðarbær"
+    },
+    {
+      "adcode": "IS-1-003",
+      "name": "乔萨尔区"
+    },
+    {
+      "adcode": "IS-1-004",
+      "name": "Kópavogsbær"
+    },
+    {
+      "adcode": "IS-1-005",
+      "name": "莫斯费德斯拜尔"
+    },
+    {
+      "adcode": "IS-1-006",
+      "name": "Reykjavíkurborg"
+    },
+    {
+      "adcode": "IS-1-007",
+      "name": "Seltjarnarnesbær"
+    }
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ISL ADM1（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM1/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "geoBoundaries gbOpen ISL ADM2（National Land Survey of Iceland，2016；Creative Commons Attribution 4.0 International (CC BY 4.0)）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ISL/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "首都区 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/首都区",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "首都区 (冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/首都区 (冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    },
+    {
+      "title": "首都区_(冰岛) — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/首都区_(冰岛)",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

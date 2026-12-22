@@ -1,0 +1,73 @@
+{
+  "adcode": "SI-75",
+  "name": "科佩尔",
+  "alias": "Koper / Capodistria",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.8208,
+    45.5172
+  ],
+  "status": "草稿",
+  "summary": "科佩尔是斯洛文尼亚科佩尔城市市镇的城市及其行政中心，位于西南部与意大利的边境地区、亚得里亚海北端，是斯洛文尼亚全国唯一的商业港口，斯洛文尼亚语和意大利语同为该市官方语言。面积13平方公里，2011年人口24996人。",
+  "stats": {
+    "面积": "13 平方公里",
+    "人口": "24996（2011年）",
+    "人口密度": "1928 人/平方公里"
+  },
+  "climate": {
+    "类型": "副热带湿润气候",
+    "气温与降水": "年均气温14.4℃；年均降雨1056毫米（44英寸）"
+  },
+  "admin": "",
+  "history": "科佩尔起源于亚得里亚海北部科佩尔湾东南部岛上建立的定居点，罗马人称之为 Insula Caprea（山羊岛）或 Capro，其后发展为 Aegida，拉丁语名称 Capris 更为流行，今日 Koper 一词即由 Capris 变音而来。568年，附近罗马城市特尔盖斯特（今的里雅斯特）大量市民为躲避伦巴德人入侵逃来该市，使其开始繁荣；当时该市处于东罗马帝国治下，并曾为纪念查士丁尼二世而改名“查士丁诺波尔”。此后该地并入伦巴底王国，又随伦巴底并入法兰克王国，8世纪时阿瓦尔人也曾短暂占领。932年起科佩尔与威尼斯建立稳定贸易关系，1035年康拉德二世授予其自治市镇地位；1232年划入阿奎莱亚大主教区，1278年随该区并入威尼斯共和国，改名 Caput Histriae（伊斯特拉之首），今日 Capodistria 一词即来源于此。16世纪瘟疫使人口急剧下降，1719年的里雅斯特成为自由港又使其失去贸易垄断地位。第一次世界大战后科佩尔被割让给意大利，二战后作为的里雅斯特自由区B区的一部分，于1954年并入南斯拉夫；1991年斯洛文尼亚独立后，科佩尔成为其唯一的商业港口。",
+  "timeline": [
+    {
+      "period": "568年",
+      "event": "特尔盖斯特市民为避伦巴德人入侵逃来，科佩尔开始繁荣",
+      "source": "https://zh.wikipedia.org/wiki/科佩尔"
+    },
+    {
+      "period": "1278年",
+      "event": "随阿奎莱亚大主教区并入威尼斯共和国，改名 Caput Histriae",
+      "source": "https://zh.wikipedia.org/wiki/科佩尔"
+    },
+    {
+      "period": "1954年",
+      "event": "作为的里雅斯特自由区B区的一部分并入南斯拉夫",
+      "source": "https://zh.wikipedia.org/wiki/科佩尔"
+    }
+  ],
+  "layout": "科佩尔位于亚得里亚海北端科佩尔湾东南部，城市起源于岛上建立的定居点。",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "科佩尔 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E4%BD%A9%E5%B0%94",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-29",
+      "tier": "S2"
+    },
+    {
+      "title": "科佩尔",
+      "url": "https://zh.wikipedia.org/wiki/科佩尔",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}

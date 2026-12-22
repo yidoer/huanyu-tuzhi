@@ -1,0 +1,45 @@
+{
+  "adcode": "ES-16-001",
+  "name": "里奥哈省",
+  "alias": "Rioja, La",
+  "level": "city",
+  "parent": "ES-16",
+  "center": [
+    -2.5173,
+    42.2751
+  ],
+  "status": "草稿",
+  "summary": "里奥哈省（），是秘鲁的省份，位于该国中北部圣马丁大区，首府是里奥哈，始建于1935年12月6日，海拔高度848米，面积2,535平方公里，2007年人104,882，人口密度为每平方公里41.37人。",
+  "stats": {
+    "面积": "2,535 平方千米"
+  },
+  "climate": {},
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "",
+  "customs": "",
+  "sights": [],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen ESP ADM2（El Instituto Nacional de Estadstica，2018；National Institute of Statistics (INE) Data License）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-26",
+      "tier": "S0"
+    },
+    {
+      "title": "里奥哈省 — 维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%A5%A5%E5%93%88%E7%9C%81",
+      "publisher": "维基百科（中文）",
+      "accessed": "2026-11-30",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-30"
+}

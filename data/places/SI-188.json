@@ -1,0 +1,71 @@
+{
+  "adcode": "SI-188",
+  "name": "托尔明",
+  "alias": "Tolmin",
+  "level": "province",
+  "parent": "705",
+  "center": [
+    13.8089,
+    46.1699
+  ],
+  "status": "草稿",
+  "summary": "托尔明是斯洛文尼亚西北部托尔明市镇的小镇及行政中心。意大利语称 Tolmino，德语称 Tolmein。",
+  "stats": {
+    "面积": "1.7 平方公里",
+    "人口": "3525（2012年）",
+    "人口密度": "1284 人/平方公里"
+  },
+  "climate": {
+    "柯本气候分类": "Cfb（温带海洋性气候）"
+  },
+  "admin": "",
+  "history": "",
+  "timeline": [],
+  "layout": "托尔明的主要景点是其老城区中心、现代化的体育公园以及山上的千年城堡遗址。博物馆、图书馆、学校和城镇的开放空间全年为各种活动、展览和展示提供场地。托尔明地区也是斯洛文尼亚和国外艺术家的热门目的地。",
+  "customs": "自2004年以来，托尔明以「Metalcamp」音乐节而闻名，自2013年起该节改称「Metaldays」，每年吸引来自整个欧洲和世界其他地区约10,000人。在托尔明举行的其他节日还有朋克摇滚节日和 Overjam 雷鬼音乐节。",
+  "sights": [
+    {
+      "name": "托尔明老城中心",
+      "level": "历史街区",
+      "where": "托尔明",
+      "desc": "镇上的老城区中心，是当地主要景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/托爾明"
+    },
+    {
+      "name": "托尔明城堡遗址",
+      "level": "城堡遗址",
+      "where": "托尔明山上",
+      "desc": "山上的千年城堡遗址，为镇上主要景点之一。",
+      "source": "https://zh.wikipedia.org/wiki/托爾明"
+    },
+    {
+      "name": "圣母升天堂区教堂",
+      "level": "宗教建筑",
+      "where": "托尔明",
+      "desc": "镇上的堂区教堂献给圣母升天，属天主教科佩尔教区。",
+      "source": "https://zh.wikipedia.org/wiki/托爾明"
+    }
+  ],
+  "people": [],
+  "heritage": [],
+  "foods": [],
+  "districts": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "geoBoundaries gbOpen SVN ADM2（OpenStreetMap, Wambacher，2017；Open Data Commons Open Database License 1.0）",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/SVN/ADM2/",
+      "publisher": "geoBoundaries（William & Mary geoLab）",
+      "accessed": "2026-11-27",
+      "tier": "S0"
+    },
+    {
+      "title": "托尔明",
+      "url": "https://zh.wikipedia.org/wiki/托爾明",
+      "publisher": "中文维基百科",
+      "accessed": "2026-11-26",
+      "tier": "S2"
+    }
+  ],
+  "updated": "2026-11-29"
+}
