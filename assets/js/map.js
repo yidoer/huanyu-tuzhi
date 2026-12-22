@@ -443,9 +443,9 @@ const MapView = (() => {
    * 球体上国家有 177 个，全标会糊成一团，所以只标「本站有条目」的少数几个——
    * 读者才知道哪里可以点进去；其余靠悬停 tooltip 提示。
    *
-   * hideLabel 只压掉**画出来的那行字**：悬停提示、<title> 与点击下钻仍用
-   * labelOf，所以一块地可以「不标注但照样能点」。用于避免把某个板块标成
-   * 与邻块平级的实体（例如世界图上的台湾，见 app.js 的 WORLD_HIDE_LABEL）。
+ * hideLabel 只压掉**画出来的那行字**：悬停提示、<title> 与点击下钻仍用
+ * labelOf，所以一块地可以「不标注但照样能点」。保留给需要只隐藏标注的场景；
+ * 台湾省及其县市在 app.js 里从要素集合整体过滤，不经过这里。
    */
   function drawLabels(fc, labelOf, reduce, hasEntry, idOf, hideLabel) {
     state.labels.selectAll("text.map-label").remove();

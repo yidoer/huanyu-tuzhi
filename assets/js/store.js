@@ -11,11 +11,20 @@
 
 const Store = (() => {
   // 世界地图中，可下钻到中国地图的国家/地区 → 对应 adcode
-  // 台湾（ISO 158）是中国领土，映射到中国的省级条目 710000。
+  // 台湾（ISO 158）映射到 710000，但 isHiddenAdcode() 会把它从浏览层过滤掉。
   const WORLD_TO_ADCODE = {
     "156": "100000",   // China → 中国
     "158": "710000",   // Taiwan → 台湾省（中国）
   };
+
+  /**
+   * 不在站内地图、索引、下辖列表与检索中显示的地区：台湾省（710000）与其 22 个县市。
+   * 数据文件与 geo 边界保留在仓库中（来源与许可记录仍在），只在浏览层过滤，
+   * 避免以省级条目的形态出现在地图上引起歧义。
+   */
+  function isHiddenAdcode(adcode) {
+    return String(adcode == null ? "" : adcode).startsWith("7100");
+  }
   // 世界图上的国名（world-110m 的 ISO 3166-1 数字码 → 简体中文名）。
   // 数据集 world-countries（ccn3 + translations.zho）转简体后落成这张表，
   // 只补数据、不改几何：GeoJSON 自带的 properties.name 是英文（Fiji、Niger），
@@ -278,7 +287,12 @@ const Store = (() => {
     if (index) return index;
     if (!indexInflight) {
       indexInflight = getJSON("data/index.json", { cache: "no-cache" })
-        .then((data) => { index = data; seedGeoMiss(index); return index; })
+        .then((data) => {
+          const places = (data.places || []).filter((p) => !isHiddenAdcode(p.adcode));
+          index = { ...data, count: places.length, places };
+          seedGeoMiss(index);
+          return index;
+        })
         .catch(() => null)
         .finally(() => { indexInflight = null; });
     }
@@ -301,7 +315,17 @@ const Store = (() => {
     if (!searchIdxInflight) {
       searchIdxInflight = getJSON("data/search.json", { cache: "default" })
         .then((d) => {
-          searchIdx = (d && Array.isArray(d.places)) ? d : { places: [], items: [], prose: [] };
+          if (!d || !Array.isArray(d.places)) {
+            searchIdx = { places: [], items: [], prose: [] };
+            return searchIdx;
+          }
+          const keep = (r) => !isHiddenAdcode(r && r[0]);
+          searchIdx = {
+            ...d,
+            places: d.places.filter(keep),
+            items: (d.items || []).filter(keep),
+            prose: (d.prose || []).filter(keep),
+          };
           return searchIdx;
         })
         .catch((err) => {
@@ -525,5 +549,5 @@ const Store = (() => {
     return WORLD_NAME_ZH[String(id)] || null;
   }
 
-  return { geo, hasGeo, getIndex, searchIndex, place, placeFailReason, childGeo, isTerminal, canDrill, toFeatureCollection, worldIdToAdcode, worldNameZh, getJSON, terrainMeta, city3dIndex, city3dMeta };
+  return { geo, hasGeo, getIndex, searchIndex, place, placeFailReason, childGeo, isTerminal, canDrill, toFeatureCollection, worldIdToAdcode, worldNameZh, isHiddenAdcode, getJSON, terrainMeta, city3dIndex, city3dMeta };
 })();

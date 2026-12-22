@@ -470,17 +470,6 @@
     return it ? it.name : id;
   }
 
-  /**
-   * 世界图上**不画文字标注**的板块（几何、悬停提示与下钻都不受影响）。
-   *
-   * world-atlas 把台湾画成一个独立的 ISO 板块（158），与国家板块同级；本站的
-   * 数据里它是中国的省级条目（710000，parent=100000）。两者并排各写一行名字，
-   * 「台湾省」就会被读成一个与中国平级的国家——这是要避免的歧义。所以世界图
-   * 只画它的陆地、保留悬停与下钻，不落那行字；进入中国地图后台湾省照常标注，
-   * 那一层它是省，和其余 33 个省级板块同级。
-   */
-  const WORLD_HIDE_LABEL = new Set(["710000"]);
-
   /** 要素 → 本站 adcode。世界图把 ISO 数字码映射到中国条目（156→100000、158→710000）。 */
   function featureAdcode(f, isWorld) {
     const p = (f && f.properties) || {};
@@ -595,7 +584,7 @@
     leave3d();
 
     const selfItem = indexMap.get(id);
-    // 末端条目（区县，以及无下级边界的省直辖县级市/台湾省）：只显示条目，
+    // 末端条目（区县，以及无下级边界的省直辖县级市）：只显示条目，
     // 保留地图现状（不 clear、不重绘），并高亮它——否则从市下钻到区县时
     // 整张地图会被清空，读者失去方位。
     const isLeaf = id !== "world" && selfItem && !Store.canDrill(id, selfItem);
@@ -686,6 +675,9 @@
           return !/Antarctica|Fr\. S\. Antarctic/i.test(nm);
         });
       }
+      // 台湾省及其县市不在地图上显示：连几何、标注、悬停与下钻一起去掉。
+      // 数据文件仍保留在仓库里，只在浏览层过滤。
+      fc.features = fc.features.filter(f => !Store.isHiddenAdcode(featureAdcode(f, isWorld)));
 
       // 下级列表（用于侧栏「下辖区域」与检索）
       const children = fc.features.map(f => {
@@ -700,7 +692,6 @@
         globe: isWorld && dl.globe,     // 球体仅用于世界图
         idOf: f => featureAdcode(f, isWorld),
         labelOf: f => featureLabel(f, isWorld),
-        hideLabelOf: isWorld ? (f => WORLD_HIDE_LABEL.has(featureAdcode(f, true))) : null,
         activeId: null,
         hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
         onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
@@ -766,13 +757,14 @@
     const fc = Store.toFeatureCollection(raw);
     if (!fc || !fc.features.length) return;
     const isWorld = pid === "world";
+    fc.features = fc.features.filter(f => !Store.isHiddenAdcode(featureAdcode(f, isWorld)));
+    if (!fc.features.length) return;
     MapView.render(mapEl, {
       key: pid,
       fc,
       level: isWorld ? "world" : "province",
       idOf: f => featureAdcode(f, isWorld),
       labelOf: f => (f.properties || {}).name || "",
-      hideLabelOf: isWorld ? (f => WORLD_HIDE_LABEL.has(featureAdcode(f, true))) : null,
       activeId: id,
       hasEntryOf: (rid) => indexMap.has(rid) || (isWorld && !!Store.worldIdToAdcode(rid)),
       onSelect: (rid, f) => onRegionClick(rid, isWorld, f),
@@ -803,7 +795,7 @@
   async function onRegionClick(rid, isWorld, feature) {
     if (navigating) return;
 
-    // rid 已由 idOf 归一化：世界地图上返回的是 adcode（中国 100000、台湾 710000）。
+    // rid 已由 idOf 归一化：世界地图上返回的是 adcode（如中国 100000）。
     const targetId = rid;
     const fromId = currentId;   // 飞行动画期间若导航已变，下面不再覆盖它
 
@@ -1000,7 +992,12 @@
     }
     SearchView.close();
 
-    const id = parseHash();
+    let id = parseHash();
+    // 已隐藏的地区（台湾省及其县市）不接受深链：回到世界图，不展示条目。
+    if (Store.isHiddenAdcode(id)) {
+      history.replaceState(null, "", "#/");
+      id = "world";
+    }
     // 从非世界图返回世界图（浏览器后退、面包屑「世界」、顶栏「世界」按钮）
     // 时回到默认球体：昼夜/自转都只在球上，平面世界图只是它的一种替代
     // 视图，不该被「上次离开时的状态」粘住。若用户就停留在世界图上

@@ -123,6 +123,7 @@ jobs:
           curl -fsS http://127.0.0.1:8777/index.html > /dev/null
 
           node tools/check_search.cjs
+          node tools/check_world_label.cjs
           node tools/check_ui_focus.cjs
           node tools/check_ui_interaction.cjs
           node tools/check_25p_render.cjs

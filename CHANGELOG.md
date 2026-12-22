@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (Taiwan Province hidden from the browsing layer)
+
+- **Taiwan Province and its 22 county-level units no longer appear on the map.**
+  The world map (globe and flat) drops ISO 158 / adcode 710000, and the China map
+  drops adcode 710000 together with its child features. They are also filtered out
+  of the index, search index, hover/title and drill-down; direct links such as
+  `#/710000` or `#/710001` fall back to the world map. The underlying
+  `data/places/710*.json` and `geo/710000.json` files stay in the repository with
+  their sources untouched. `Store.isHiddenAdcode()` centralizes the filter, and
+  `tools/check_world_label.cjs` is rewritten to assert the new behaviour and added
+  to CI.
+
 ### Added (Europe content brought up to the China-region standard)
 
 Europe's entries now carry the same prose structure as the China region — the
