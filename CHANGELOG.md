@@ -1628,7 +1628,8 @@ exists.
 - **Published as a public GitHub repository** at
   <https://github.com/yidoer/huanyu-tuzhi> (code MIT, prose and structured
   content CC BY-SA 4.0, images under their own licences; see `LICENSE`,
-  `LICENSE-CONTENT`, `NOTICE`).
+  `LICENSE-CONTENT`, `NOTICE`), with a GitHub Pages mirror at
+  <https://yidoer.github.io/huanyu-tuzhi/> built by `.github/workflows/pages.yml`.
 
 ## [1.6.2] - 2026-10-11
 

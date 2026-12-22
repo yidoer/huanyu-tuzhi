@@ -47,6 +47,10 @@ wrangler。打包后它断言两件事：15 个必需文件（站点运行时会
 站点用 hash 路由 + 相对路径，在根路径与子路径下都能工作
 （`tools/check_subpath.cjs` 已覆盖子路径形态）。
 
+GitHub 仓库 <https://github.com/yidoer/huanyu-tuzhi> 每次 push 到 `master`
+也会通过 `.github/workflows/pages.yml` 发布一份 GitHub Pages 镜像：
+**<https://yidoer.github.io/huanyu-tuzhi/>**（子路径形态）。
+
 上传前建议先在暂存目录上跑一遍浏览器回归，本地通过再传：
 
 ```bash
